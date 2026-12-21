@@ -26,65 +26,11 @@ export interface DataAwsccEc2VpcPeeringConnectionPeerVpcPeeringConnectionOptions
 }
 
 export function dataAwsccEc2VpcPeeringConnectionPeerVpcPeeringConnectionOptionsToTerraform(struct?: DataAwsccEc2VpcPeeringConnectionPeerVpcPeeringConnectionOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2VpcPeeringConnectionVpcPeeringConnectionOptionsToTerraform(struct);
 }
-
 
 export function dataAwsccEc2VpcPeeringConnectionPeerVpcPeeringConnectionOptionsToHclTerraform(struct?: DataAwsccEc2VpcPeeringConnectionPeerVpcPeeringConnectionOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2VpcPeeringConnectionPeerVpcPeeringConnectionOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2VpcPeeringConnectionPeerVpcPeeringConnectionOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2VpcPeeringConnectionPeerVpcPeeringConnectionOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // allow_dns_resolution_from_remote_vpc - computed: true, optional: false, required: false
-  public get allowDnsResolutionFromRemoteVpc() {
-    return this.getBooleanAttribute('allow_dns_resolution_from_remote_vpc');
-  }
-
-  // allow_multipath_resilience - computed: true, optional: false, required: false
-  public get allowMultipathResilience() {
-    return this.getBooleanAttribute('allow_multipath_resilience');
-  }
-
-  // multipath_resilience_mode - computed: true, optional: false, required: false
-  public get multipathResilienceMode() {
-    return this.getStringAttribute('multipath_resilience_mode');
-  }
+  return dataAwsccEc2VpcPeeringConnectionVpcPeeringConnectionOptionsToHclTerraform(struct);
 }
 export interface DataAwsccEc2VpcPeeringConnectionTags {
 }
@@ -333,7 +279,7 @@ export class DataAwsccEc2VpcPeeringConnection extends cdktn.TerraformDataSource 
   }
 
   // peer_vpc_peering_connection_options - computed: true, optional: false, required: false
-  private _peerVpcPeeringConnectionOptions = new DataAwsccEc2VpcPeeringConnectionPeerVpcPeeringConnectionOptionsOutputReference(this, "peer_vpc_peering_connection_options");
+  private _peerVpcPeeringConnectionOptions = new DataAwsccEc2VpcPeeringConnectionVpcPeeringConnectionOptionsOutputReference(this, "peer_vpc_peering_connection_options");
   public get peerVpcPeeringConnectionOptions() {
     return this._peerVpcPeeringConnectionOptions;
   }

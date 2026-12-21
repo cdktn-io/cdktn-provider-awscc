@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.NewAiopsInvestigationGroup(scope Construct, id *string, config AiopsInvestigationGroupConfig) AiopsInvestigationGroup
 ```
@@ -550,7 +550,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.AiopsInvestigationGroup_IsConstruct(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.AiopsInvestigationGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ aiopsinvestigationgroup.AiopsInvestigationGroup_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.AiopsInvestigationGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -610,7 +610,7 @@ aiopsinvestigationgroup.AiopsInvestigationGroup_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.AiopsInvestigationGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1125,7 +1125,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupChatbotNotificationChannels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 &aiopsinvestigationgroup.AiopsInvestigationGroupChatbotNotificationChannels {
 	ChatConfigurationArns: *[]*string,
@@ -1171,7 +1171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 &aiopsinvestigationgroup.AiopsInvestigationGroupConfig {
 	Connection: interface{},
@@ -1184,7 +1184,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationg
 	Name: *string,
 	ChatbotNotificationChannels: interface{},
 	CrossAccountConfigurations: interface{},
-	EncryptionConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.aiopsInvestigationGroup.AiopsInvestigationGroupEncryptionConfig,
+	EncryptionConfig: github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3.aiopsInvestigationGroup.AiopsInvestigationGroupEncryptionConfig,
 	InvestigationGroupPolicy: *string,
 	IsCloudTrailEventHistoryEnabled: interface{},
 	RetentionInDays: *f64,
@@ -1429,7 +1429,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupCrossAccountConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 &aiopsinvestigationgroup.AiopsInvestigationGroupCrossAccountConfigurations {
 	SourceRoleArn: *string,
@@ -1463,7 +1463,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupEncryptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 &aiopsinvestigationgroup.AiopsInvestigationGroupEncryptionConfig {
 	EncryptionConfigurationType: *string,
@@ -1509,7 +1509,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 &aiopsinvestigationgroup.AiopsInvestigationGroupTags {
 	Key: *string,
@@ -1557,7 +1557,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupChatbotNotificationChannelsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.NewAiopsInvestigationGroupChatbotNotificationChannelsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AiopsInvestigationGroupChatbotNotificationChannelsList
 ```
@@ -1717,7 +1717,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupChatbotNotificationChannelsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.NewAiopsInvestigationGroupChatbotNotificationChannelsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AiopsInvestigationGroupChatbotNotificationChannelsOutputReference
 ```
@@ -2042,7 +2042,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupCrossAccountConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.NewAiopsInvestigationGroupCrossAccountConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AiopsInvestigationGroupCrossAccountConfigurationsList
 ```
@@ -2202,7 +2202,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupCrossAccountConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.NewAiopsInvestigationGroupCrossAccountConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AiopsInvestigationGroupCrossAccountConfigurationsOutputReference
 ```
@@ -2498,7 +2498,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupEncryptionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.NewAiopsInvestigationGroupEncryptionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AiopsInvestigationGroupEncryptionConfigOutputReference
 ```
@@ -2805,7 +2805,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.NewAiopsInvestigationGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AiopsInvestigationGroupTagsList
 ```
@@ -2965,7 +2965,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.aiopsInvestigationGroup.AiopsInvestigationGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/aiopsinvestigationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aiops/v3/aiopsinvestigationgroup"
 
 aiopsinvestigationgroup.NewAiopsInvestigationGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AiopsInvestigationGroupTagsOutputReference
 ```

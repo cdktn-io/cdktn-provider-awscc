@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDeadlineLimit.DataAwsccDeadlineLimit.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelimit"
 
 dataawsccdeadlinelimit.NewDataAwsccDeadlineLimit(scope Construct, id *string, config DataAwsccDeadlineLimitConfig) DataAwsccDeadlineLimit
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDeadlineLimit.DataAwsccDeadlineLimit.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelimit"
 
 dataawsccdeadlinelimit.DataAwsccDeadlineLimit_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDeadlineLimit.DataAwsccDeadlineLimit.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelimit"
 
 dataawsccdeadlinelimit.DataAwsccDeadlineLimit_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdeadlinelimit.DataAwsccDeadlineLimit_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDeadlineLimit.DataAwsccDeadlineLimit.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelimit"
 
 dataawsccdeadlinelimit.DataAwsccDeadlineLimit_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdeadlinelimit.DataAwsccDeadlineLimit_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDeadlineLimit.DataAwsccDeadlineLimit.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelimit"
 
 dataawsccdeadlinelimit.DataAwsccDeadlineLimit_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDeadlineLimit.DataAwsccDeadlineLimitConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelimit"
 
 &dataawsccdeadlinelimit.DataAwsccDeadlineLimitConfig {
 	Connection: interface{},

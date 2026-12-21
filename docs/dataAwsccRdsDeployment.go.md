@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeployment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 dataawsccrdsdeployment.NewDataAwsccRdsDeployment(scope Construct, id *string, config DataAwsccRdsDeploymentConfig) DataAwsccRdsDeployment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeployment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 dataawsccrdsdeployment.DataAwsccRdsDeployment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeployment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 dataawsccrdsdeployment.DataAwsccRdsDeployment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrdsdeployment.DataAwsccRdsDeployment_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeployment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 dataawsccrdsdeployment.DataAwsccRdsDeployment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrdsdeployment.DataAwsccRdsDeployment_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeployment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 dataawsccrdsdeployment.DataAwsccRdsDeployment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -831,7 +831,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeploymentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 &dataawsccrdsdeployment.DataAwsccRdsDeploymentConfig {
 	Connection: interface{},
@@ -952,7 +952,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeploymentSwitchoverDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 &dataawsccrdsdeployment.DataAwsccRdsDeploymentSwitchoverDetails {
 
@@ -965,7 +965,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeploym
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeploymentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 &dataawsccrdsdeployment.DataAwsccRdsDeploymentTags {
 
@@ -978,7 +978,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeploym
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeploymentTasks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 &dataawsccrdsdeployment.DataAwsccRdsDeploymentTasks {
 
@@ -993,7 +993,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeploym
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeploymentSwitchoverDetailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 dataawsccrdsdeployment.NewDataAwsccRdsDeploymentSwitchoverDetailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRdsDeploymentSwitchoverDetailsList
 ```
@@ -1142,7 +1142,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeploymentSwitchoverDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 dataawsccrdsdeployment.NewDataAwsccRdsDeploymentSwitchoverDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRdsDeploymentSwitchoverDetailsOutputReference
 ```
@@ -1442,7 +1442,7 @@ func InternalValue() DataAwsccRdsDeploymentSwitchoverDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeploymentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 dataawsccrdsdeployment.NewDataAwsccRdsDeploymentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRdsDeploymentTagsList
 ```
@@ -1591,7 +1591,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeploymentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 dataawsccrdsdeployment.NewDataAwsccRdsDeploymentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRdsDeploymentTagsOutputReference
 ```
@@ -1880,7 +1880,7 @@ func InternalValue() DataAwsccRdsDeploymentTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeploymentTasksList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 dataawsccrdsdeployment.NewDataAwsccRdsDeploymentTasksList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRdsDeploymentTasksList
 ```
@@ -2029,7 +2029,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsDeployment.DataAwsccRdsDeploymentTasksOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsdeployment"
 
 dataawsccrdsdeployment.NewDataAwsccRdsDeploymentTasksOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRdsDeploymentTasksOutputReference
 ```

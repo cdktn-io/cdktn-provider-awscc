@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorWorkloadEstimates.DataAwsccBcmpricingcalculatorWorkloadEstimates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorworkloadestimates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorworkloadestimates"
 
 dataawsccbcmpricingcalculatorworkloadestimates.NewDataAwsccBcmpricingcalculatorWorkloadEstimates(scope Construct, id *string, config DataAwsccBcmpricingcalculatorWorkloadEstimatesConfig) DataAwsccBcmpricingcalculatorWorkloadEstimates
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorWorkloadEstimates.DataAwsccBcmpricingcalculatorWorkloadEstimates.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorworkloadestimates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorworkloadestimates"
 
 dataawsccbcmpricingcalculatorworkloadestimates.DataAwsccBcmpricingcalculatorWorkloadEstimates_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorWorkloadEstimates.DataAwsccBcmpricingcalculatorWorkloadEstimates.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorworkloadestimates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorworkloadestimates"
 
 dataawsccbcmpricingcalculatorworkloadestimates.DataAwsccBcmpricingcalculatorWorkloadEstimates_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbcmpricingcalculatorworkloadestimates.DataAwsccBcmpricingcalculatorWork
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorWorkloadEstimates.DataAwsccBcmpricingcalculatorWorkloadEstimates.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorworkloadestimates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorworkloadestimates"
 
 dataawsccbcmpricingcalculatorworkloadestimates.DataAwsccBcmpricingcalculatorWorkloadEstimates_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbcmpricingcalculatorworkloadestimates.DataAwsccBcmpricingcalculatorWork
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorWorkloadEstimates.DataAwsccBcmpricingcalculatorWorkloadEstimates.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorworkloadestimates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorworkloadestimates"
 
 dataawsccbcmpricingcalculatorworkloadestimates.DataAwsccBcmpricingcalculatorWorkloadEstimates_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBcmpricingcalculatorWorkloadEstimates.DataAwsccBcmpricingcalculatorWorkloadEstimatesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmpricingcalculatorworkloadestimates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmpricingcalculator/v3/dataawsccbcmpricingcalculatorworkloadestimates"
 
 &dataawsccbcmpricingcalculatorworkloadestimates.DataAwsccBcmpricingcalculatorWorkloadEstimatesConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportappSlackChannelConfiguration.DataAwsccSupportappSlackChannelConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackchannelconfiguration"
 
 dataawsccsupportappslackchannelconfiguration.NewDataAwsccSupportappSlackChannelConfiguration(scope Construct, id *string, config DataAwsccSupportappSlackChannelConfigurationConfig) DataAwsccSupportappSlackChannelConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSupportappSlackChannelConfiguration.DataAwsccSupportappSlackChannelConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackchannelconfiguration"
 
 dataawsccsupportappslackchannelconfiguration.DataAwsccSupportappSlackChannelConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSupportappSlackChannelConfiguration.DataAwsccSupportappSlackChannelConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackchannelconfiguration"
 
 dataawsccsupportappslackchannelconfiguration.DataAwsccSupportappSlackChannelConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsupportappslackchannelconfiguration.DataAwsccSupportappSlackChannelConf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSupportappSlackChannelConfiguration.DataAwsccSupportappSlackChannelConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackchannelconfiguration"
 
 dataawsccsupportappslackchannelconfiguration.DataAwsccSupportappSlackChannelConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsupportappslackchannelconfiguration.DataAwsccSupportappSlackChannelConf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSupportappSlackChannelConfiguration.DataAwsccSupportappSlackChannelConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackchannelconfiguration"
 
 dataawsccsupportappslackchannelconfiguration.DataAwsccSupportappSlackChannelConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSupportappSlackChannelConfiguration.DataAwsccSupportappSlackChannelConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackchannelconfiguration"
 
 &dataawsccsupportappslackchannelconfiguration.DataAwsccSupportappSlackChannelConfigurationConfig {
 	Connection: interface{},

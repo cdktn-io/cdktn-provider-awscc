@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudformationHookDefaultVersion.DataAwsccCloudformationHookDefaultVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhookdefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhookdefaultversion"
 
 dataawscccloudformationhookdefaultversion.NewDataAwsccCloudformationHookDefaultVersion(scope Construct, id *string, config DataAwsccCloudformationHookDefaultVersionConfig) DataAwsccCloudformationHookDefaultVersion
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudformationHookDefaultVersion.DataAwsccCloudformationHookDefaultVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhookdefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhookdefaultversion"
 
 dataawscccloudformationhookdefaultversion.DataAwsccCloudformationHookDefaultVersion_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudformationHookDefaultVersion.DataAwsccCloudformationHookDefaultVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhookdefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhookdefaultversion"
 
 dataawscccloudformationhookdefaultversion.DataAwsccCloudformationHookDefaultVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudformationhookdefaultversion.DataAwsccCloudformationHookDefaultVers
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudformationHookDefaultVersion.DataAwsccCloudformationHookDefaultVersion.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhookdefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhookdefaultversion"
 
 dataawscccloudformationhookdefaultversion.DataAwsccCloudformationHookDefaultVersion_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudformationhookdefaultversion.DataAwsccCloudformationHookDefaultVers
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudformationHookDefaultVersion.DataAwsccCloudformationHookDefaultVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhookdefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhookdefaultversion"
 
 dataawscccloudformationhookdefaultversion.DataAwsccCloudformationHookDefaultVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudformationHookDefaultVersion.DataAwsccCloudformationHookDefaultVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhookdefaultversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhookdefaultversion"
 
 &dataawscccloudformationhookdefaultversion.DataAwsccCloudformationHookDefaultVersionConfig {
 	Connection: interface{},

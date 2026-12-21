@@ -340,149 +340,11 @@ export interface ApigatewayDeploymentStageDescriptionCanarySetting {
 }
 
 export function apigatewayDeploymentStageDescriptionCanarySettingToTerraform(struct?: ApigatewayDeploymentStageDescriptionCanarySetting | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    percent_traffic: cdktn.numberToTerraform(struct!.percentTraffic),
-    stage_variable_overrides: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.stageVariableOverrides),
-    use_stage_cache: cdktn.booleanToTerraform(struct!.useStageCache),
-  }
+  return apigatewayDeploymentDeploymentCanarySettingsToTerraform(struct);
 }
-
 
 export function apigatewayDeploymentStageDescriptionCanarySettingToHclTerraform(struct?: ApigatewayDeploymentStageDescriptionCanarySetting | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    percent_traffic: {
-      value: cdktn.numberToHclTerraform(struct!.percentTraffic),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    stage_variable_overrides: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.stageVariableOverrides),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    use_stage_cache: {
-      value: cdktn.booleanToHclTerraform(struct!.useStageCache),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApigatewayDeploymentStageDescriptionCanarySettingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ApigatewayDeploymentStageDescriptionCanarySetting | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._percentTraffic !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.percentTraffic = this._percentTraffic;
-    }
-    if (this._stageVariableOverrides !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stageVariableOverrides = this._stageVariableOverrides;
-    }
-    if (this._useStageCache !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useStageCache = this._useStageCache;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApigatewayDeploymentStageDescriptionCanarySetting | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._percentTraffic = undefined;
-      this._stageVariableOverrides = undefined;
-      this._useStageCache = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._percentTraffic = value.percentTraffic;
-      this._stageVariableOverrides = value.stageVariableOverrides;
-      this._useStageCache = value.useStageCache;
-    }
-  }
-
-  // percent_traffic - computed: true, optional: true, required: false
-  private _percentTraffic?: number; 
-  public get percentTraffic() {
-    return this.getNumberAttribute('percent_traffic');
-  }
-  public set percentTraffic(value: number) {
-    this._percentTraffic = value;
-  }
-  public resetPercentTraffic() {
-    this._percentTraffic = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get percentTrafficInput() {
-    return this._percentTraffic;
-  }
-
-  // stage_variable_overrides - computed: true, optional: true, required: false
-  private _stageVariableOverrides?: { [key: string]: string }; 
-  public get stageVariableOverrides() {
-    return this.getStringMapAttribute('stage_variable_overrides');
-  }
-  public set stageVariableOverrides(value: { [key: string]: string }) {
-    this._stageVariableOverrides = value;
-  }
-  public resetStageVariableOverrides() {
-    this._stageVariableOverrides = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stageVariableOverridesInput() {
-    return this._stageVariableOverrides;
-  }
-
-  // use_stage_cache - computed: true, optional: true, required: false
-  private _useStageCache?: boolean | cdktn.IResolvable; 
-  public get useStageCache() {
-    return this.getBooleanAttribute('use_stage_cache');
-  }
-  public set useStageCache(value: boolean | cdktn.IResolvable) {
-    this._useStageCache = value;
-  }
-  public resetUseStageCache() {
-    this._useStageCache = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useStageCacheInput() {
-    return this._useStageCache;
-  }
+  return apigatewayDeploymentDeploymentCanarySettingsToHclTerraform(struct);
 }
 export interface ApigatewayDeploymentStageDescriptionMethodSettings {
   /**
@@ -1182,7 +1044,7 @@ export function apigatewayDeploymentStageDescriptionToTerraform(struct?: Apigate
     cache_data_encrypted: cdktn.booleanToTerraform(struct!.cacheDataEncrypted),
     cache_ttl_in_seconds: cdktn.numberToTerraform(struct!.cacheTtlInSeconds),
     caching_enabled: cdktn.booleanToTerraform(struct!.cachingEnabled),
-    canary_setting: apigatewayDeploymentStageDescriptionCanarySettingToTerraform(struct!.canarySetting),
+    canary_setting: apigatewayDeploymentDeploymentCanarySettingsToTerraform(struct!.canarySetting),
     client_certificate_id: cdktn.stringToTerraform(struct!.clientCertificateId),
     data_trace_enabled: cdktn.booleanToTerraform(struct!.dataTraceEnabled),
     description: cdktn.stringToTerraform(struct!.description),
@@ -1242,10 +1104,10 @@ export function apigatewayDeploymentStageDescriptionToHclTerraform(struct?: Apig
       storageClassType: "boolean",
     },
     canary_setting: {
-      value: apigatewayDeploymentStageDescriptionCanarySettingToHclTerraform(struct!.canarySetting),
+      value: apigatewayDeploymentDeploymentCanarySettingsToHclTerraform(struct!.canarySetting),
       isBlock: true,
       type: "struct",
-      storageClassType: "ApigatewayDeploymentStageDescriptionCanarySetting",
+      storageClassType: "ApigatewayDeploymentDeploymentCanarySettings",
     },
     client_certificate_id: {
       value: cdktn.stringToHclTerraform(struct!.clientCertificateId),
@@ -1572,7 +1434,7 @@ export class ApigatewayDeploymentStageDescriptionOutputReference extends cdktn.C
   }
 
   // canary_setting - computed: true, optional: true, required: false
-  private _canarySetting = new ApigatewayDeploymentStageDescriptionCanarySettingOutputReference(this, "canary_setting");
+  private _canarySetting = new ApigatewayDeploymentDeploymentCanarySettingsOutputReference(this, "canary_setting");
   public get canarySetting() {
     return this._canarySetting;
   }
@@ -1583,7 +1445,7 @@ export class ApigatewayDeploymentStageDescriptionOutputReference extends cdktn.C
     this._canarySetting.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get canarySettingInput() {
+  public get canarySettingInput(): ApigatewayDeploymentStageDescriptionCanarySetting | cdktn.IResolvable | undefined {
     return this._canarySetting.internalValue;
   }
 

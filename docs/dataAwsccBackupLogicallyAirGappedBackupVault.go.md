@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupLogicallyAirGappedBackupVault.DataAwsccBackupLogicallyAirGappedBackupVault.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplogicallyairgappedbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplogicallyairgappedbackupvault"
 
 dataawsccbackuplogicallyairgappedbackupvault.NewDataAwsccBackupLogicallyAirGappedBackupVault(scope Construct, id *string, config DataAwsccBackupLogicallyAirGappedBackupVaultConfig) DataAwsccBackupLogicallyAirGappedBackupVault
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBackupLogicallyAirGappedBackupVault.DataAwsccBackupLogicallyAirGappedBackupVault.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplogicallyairgappedbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplogicallyairgappedbackupvault"
 
 dataawsccbackuplogicallyairgappedbackupvault.DataAwsccBackupLogicallyAirGappedBackupVault_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBackupLogicallyAirGappedBackupVault.DataAwsccBackupLogicallyAirGappedBackupVault.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplogicallyairgappedbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplogicallyairgappedbackupvault"
 
 dataawsccbackuplogicallyairgappedbackupvault.DataAwsccBackupLogicallyAirGappedBackupVault_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbackuplogicallyairgappedbackupvault.DataAwsccBackupLogicallyAirGappedBa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBackupLogicallyAirGappedBackupVault.DataAwsccBackupLogicallyAirGappedBackupVault.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplogicallyairgappedbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplogicallyairgappedbackupvault"
 
 dataawsccbackuplogicallyairgappedbackupvault.DataAwsccBackupLogicallyAirGappedBackupVault_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbackuplogicallyairgappedbackupvault.DataAwsccBackupLogicallyAirGappedBa
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBackupLogicallyAirGappedBackupVault.DataAwsccBackupLogicallyAirGappedBackupVault.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplogicallyairgappedbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplogicallyairgappedbackupvault"
 
 dataawsccbackuplogicallyairgappedbackupvault.DataAwsccBackupLogicallyAirGappedBackupVault_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupLogicallyAirGappedBackupVault.DataAwsccBackupLogicallyAirGappedBackupVaultConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplogicallyairgappedbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplogicallyairgappedbackupvault"
 
 &dataawsccbackuplogicallyairgappedbackupvault.DataAwsccBackupLogicallyAirGappedBackupVaultConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupLogicallyAirGappedBackupVault.DataAwsccBackupLogicallyAirGappedBackupVaultNotifications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplogicallyairgappedbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplogicallyairgappedbackupvault"
 
 &dataawsccbackuplogicallyairgappedbackupvault.DataAwsccBackupLogicallyAirGappedBackupVaultNotifications {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplogi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupLogicallyAirGappedBackupVault.DataAwsccBackupLogicallyAirGappedBackupVaultNotificationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuplogicallyairgappedbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackuplogicallyairgappedbackupvault"
 
 dataawsccbackuplogicallyairgappedbackupvault.NewDataAwsccBackupLogicallyAirGappedBackupVaultNotificationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBackupLogicallyAirGappedBackupVaultNotificationsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrant.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 dataawsccs3accessgrant.NewDataAwsccS3AccessGrant(scope Construct, id *string, config DataAwsccS3AccessGrantConfig) DataAwsccS3AccessGrant
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrant.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 dataawsccs3accessgrant.DataAwsccS3AccessGrant_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrant.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 dataawsccs3accessgrant.DataAwsccS3AccessGrant_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3accessgrant.DataAwsccS3AccessGrant_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrant.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 dataawsccs3accessgrant.DataAwsccS3AccessGrant_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3accessgrant.DataAwsccS3AccessGrant_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrant.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 dataawsccs3accessgrant.DataAwsccS3AccessGrant_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrantAccessGrantsLocationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 &dataawsccs3accessgrant.DataAwsccS3AccessGrantAccessGrantsLocationConfiguration {
 
@@ -745,7 +745,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrantConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 &dataawsccs3accessgrant.DataAwsccS3AccessGrantConfig {
 	Connection: interface{},
@@ -866,7 +866,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrantGrantee.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 &dataawsccs3accessgrant.DataAwsccS3AccessGrantGrantee {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrantTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 &dataawsccs3accessgrant.DataAwsccS3AccessGrantTags {
 
@@ -894,7 +894,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrantAccessGrantsLocationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 dataawsccs3accessgrant.NewDataAwsccS3AccessGrantAccessGrantsLocationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3AccessGrantAccessGrantsLocationConfigurationOutputReference
 ```
@@ -1154,7 +1154,7 @@ func InternalValue() DataAwsccS3AccessGrantAccessGrantsLocationConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrantGranteeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 dataawsccs3accessgrant.NewDataAwsccS3AccessGrantGranteeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3AccessGrantGranteeOutputReference
 ```
@@ -1425,7 +1425,7 @@ func InternalValue() DataAwsccS3AccessGrantGrantee
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrantTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 dataawsccs3accessgrant.NewDataAwsccS3AccessGrantTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccS3AccessGrantTagsList
 ```
@@ -1574,7 +1574,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3AccessGrant.DataAwsccS3AccessGrantTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3accessgrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3accessgrant"
 
 dataawsccs3accessgrant.NewDataAwsccS3AccessGrantTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccS3AccessGrantTagsOutputReference
 ```

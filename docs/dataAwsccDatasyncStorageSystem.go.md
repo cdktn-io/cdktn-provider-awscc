@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystem.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 dataawsccdatasyncstoragesystem.NewDataAwsccDatasyncStorageSystem(scope Construct, id *string, config DataAwsccDatasyncStorageSystemConfig) DataAwsccDatasyncStorageSystem
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystem.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 dataawsccdatasyncstoragesystem.DataAwsccDatasyncStorageSystem_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystem.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 dataawsccdatasyncstoragesystem.DataAwsccDatasyncStorageSystem_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdatasyncstoragesystem.DataAwsccDatasyncStorageSystem_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystem.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 dataawsccdatasyncstoragesystem.DataAwsccDatasyncStorageSystem_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdatasyncstoragesystem.DataAwsccDatasyncStorageSystem_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystem.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 dataawsccdatasyncstoragesystem.DataAwsccDatasyncStorageSystem_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 &dataawsccdatasyncstoragesystem.DataAwsccDatasyncStorageSystemConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemServerConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 &dataawsccdatasyncstoragesystem.DataAwsccDatasyncStorageSystemServerConfiguration {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncst
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemServerCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 &dataawsccdatasyncstoragesystem.DataAwsccDatasyncStorageSystemServerCredentials {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncst
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 &dataawsccdatasyncstoragesystem.DataAwsccDatasyncStorageSystemTags {
 
@@ -905,7 +905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncst
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemServerConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 dataawsccdatasyncstoragesystem.NewDataAwsccDatasyncStorageSystemServerConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDatasyncStorageSystemServerConfigurationOutputReference
 ```
@@ -1176,7 +1176,7 @@ func InternalValue() DataAwsccDatasyncStorageSystemServerConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemServerCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 dataawsccdatasyncstoragesystem.NewDataAwsccDatasyncStorageSystemServerCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDatasyncStorageSystemServerCredentialsOutputReference
 ```
@@ -1447,7 +1447,7 @@ func InternalValue() DataAwsccDatasyncStorageSystemServerCredentials
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 dataawsccdatasyncstoragesystem.NewDataAwsccDatasyncStorageSystemTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDatasyncStorageSystemTagsList
 ```
@@ -1596,7 +1596,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasyncstoragesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasyncstoragesystem"
 
 dataawsccdatasyncstoragesystem.NewDataAwsccDatasyncStorageSystemTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDatasyncStorageSystemTagsOutputReference
 ```

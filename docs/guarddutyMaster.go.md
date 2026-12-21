@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.guarddutyMaster.GuarddutyMaster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutymaster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutymaster"
 
 guarddutymaster.NewGuarddutyMaster(scope Construct, id *string, config GuarddutyMasterConfig) GuarddutyMaster
 ```
@@ -442,7 +442,7 @@ func ResetInvitationId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.guarddutyMaster.GuarddutyMaster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutymaster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutymaster"
 
 guarddutymaster.GuarddutyMaster_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.guarddutyMaster.GuarddutyMaster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutymaster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutymaster"
 
 guarddutymaster.GuarddutyMaster_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ guarddutymaster.GuarddutyMaster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.guarddutyMaster.GuarddutyMaster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutymaster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutymaster"
 
 guarddutymaster.GuarddutyMaster_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ guarddutymaster.GuarddutyMaster_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.guarddutyMaster.GuarddutyMaster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutymaster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutymaster"
 
 guarddutymaster.GuarddutyMaster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -808,7 +808,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.guarddutyMaster.GuarddutyMasterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutymaster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutymaster"
 
 &guarddutymaster.GuarddutyMasterConfig {
 	Connection: interface{},

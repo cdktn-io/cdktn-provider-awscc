@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.NewDataAwsccWorkspaceswebDataProtectionSettings(scope Construct, id *string, config DataAwsccWorkspaceswebDataProtectionSettingsConfig) DataAwsccWorkspaceswebDataProtectionSettings
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettings.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectionSettings_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettings.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectionSettings_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectio
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettings.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectionSettings_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectio
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettings.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectionSettings_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 &dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectionSettingsConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 &dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfiguration {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatterns.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 &dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatterns {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsCustomPattern.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 &dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsCustomPattern {
 
@@ -881,7 +881,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsRedactionPlaceHolder.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 &dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsRedactionPlaceHolder {
 
@@ -894,7 +894,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 &dataawsccworkspaceswebdataprotectionsettings.DataAwsccWorkspaceswebDataProtectionSettingsTags {
 
@@ -909,7 +909,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsCustomPatternOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.NewDataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsCustomPatternOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsCustomPatternOutputReference
 ```
@@ -1202,7 +1202,7 @@ func InternalValue() DataAwsccWorkspaceswebDataProtectionSettingsInlineRedaction
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.NewDataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsList
 ```
@@ -1351,7 +1351,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.NewDataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsOutputReference
 ```
@@ -1684,7 +1684,7 @@ func InternalValue() DataAwsccWorkspaceswebDataProtectionSettingsInlineRedaction
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsRedactionPlaceHolderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.NewDataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsRedactionPlaceHolderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationInlineRedactionPatternsRedactionPlaceHolderOutputReference
 ```
@@ -1955,7 +1955,7 @@ func InternalValue() DataAwsccWorkspaceswebDataProtectionSettingsInlineRedaction
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.NewDataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccWorkspaceswebDataProtectionSettingsInlineRedactionConfigurationOutputReference
 ```
@@ -2248,7 +2248,7 @@ func InternalValue() DataAwsccWorkspaceswebDataProtectionSettingsInlineRedaction
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.NewDataAwsccWorkspaceswebDataProtectionSettingsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWorkspaceswebDataProtectionSettingsTagsList
 ```
@@ -2397,7 +2397,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebDataProtectionSettings.DataAwsccWorkspaceswebDataProtectionSettingsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebdataprotectionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebdataprotectionsettings"
 
 dataawsccworkspaceswebdataprotectionsettings.NewDataAwsccWorkspaceswebDataProtectionSettingsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWorkspaceswebDataProtectionSettingsTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChatbotSlackChannelConfiguration.DataAwsccChatbotSlackChannelConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotslackchannelconfiguration"
 
 dataawsccchatbotslackchannelconfiguration.NewDataAwsccChatbotSlackChannelConfiguration(scope Construct, id *string, config DataAwsccChatbotSlackChannelConfigurationConfig) DataAwsccChatbotSlackChannelConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccChatbotSlackChannelConfiguration.DataAwsccChatbotSlackChannelConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotslackchannelconfiguration"
 
 dataawsccchatbotslackchannelconfiguration.DataAwsccChatbotSlackChannelConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccChatbotSlackChannelConfiguration.DataAwsccChatbotSlackChannelConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotslackchannelconfiguration"
 
 dataawsccchatbotslackchannelconfiguration.DataAwsccChatbotSlackChannelConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccchatbotslackchannelconfiguration.DataAwsccChatbotSlackChannelConfigurat
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccChatbotSlackChannelConfiguration.DataAwsccChatbotSlackChannelConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotslackchannelconfiguration"
 
 dataawsccchatbotslackchannelconfiguration.DataAwsccChatbotSlackChannelConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccchatbotslackchannelconfiguration.DataAwsccChatbotSlackChannelConfigurat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccChatbotSlackChannelConfiguration.DataAwsccChatbotSlackChannelConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotslackchannelconfiguration"
 
 dataawsccchatbotslackchannelconfiguration.DataAwsccChatbotSlackChannelConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChatbotSlackChannelConfiguration.DataAwsccChatbotSlackChannelConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotslackchannelconfiguration"
 
 &dataawsccchatbotslackchannelconfiguration.DataAwsccChatbotSlackChannelConfigurationConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChatbotSlackChannelConfiguration.DataAwsccChatbotSlackChannelConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotslackchannelconfiguration"
 
 &dataawsccchatbotslackchannelconfiguration.DataAwsccChatbotSlackChannelConfigurationTags {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotsla
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChatbotSlackChannelConfiguration.DataAwsccChatbotSlackChannelConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotslackchannelconfiguration"
 
 dataawsccchatbotslackchannelconfiguration.NewDataAwsccChatbotSlackChannelConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccChatbotSlackChannelConfigurationTagsList
 ```
@@ -1028,7 +1028,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChatbotSlackChannelConfiguration.DataAwsccChatbotSlackChannelConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotslackchannelconfiguration"
 
 dataawsccchatbotslackchannelconfiguration.NewDataAwsccChatbotSlackChannelConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccChatbotSlackChannelConfigurationTagsOutputReference
 ```

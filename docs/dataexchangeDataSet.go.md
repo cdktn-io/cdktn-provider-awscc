@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeDataSet.DataexchangeDataSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangedataset"
 
 dataexchangedataset.NewDataexchangeDataSet(scope Construct, id *string, config DataexchangeDataSetConfig) DataexchangeDataSet
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataexchangeDataSet.DataexchangeDataSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangedataset"
 
 dataexchangedataset.DataexchangeDataSet_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataexchangeDataSet.DataexchangeDataSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangedataset"
 
 dataexchangedataset.DataexchangeDataSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ dataexchangedataset.DataexchangeDataSet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.dataexchangeDataSet.DataexchangeDataSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangedataset"
 
 dataexchangedataset.DataexchangeDataSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ dataexchangedataset.DataexchangeDataSet_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataexchangeDataSet.DataexchangeDataSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangedataset"
 
 dataexchangedataset.DataexchangeDataSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -898,7 +898,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataexchangeDataSet.DataexchangeDataSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangedataset"
 
 &dataexchangedataset.DataexchangeDataSetConfig {
 	Connection: interface{},
@@ -1064,7 +1064,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataexchangeDataSet.DataexchangeDataSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangedataset"
 
 &dataexchangedataset.DataexchangeDataSetTags {
 	Key: *string,
@@ -1112,7 +1112,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeDataSet.DataexchangeDataSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangedataset"
 
 dataexchangedataset.NewDataexchangeDataSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataexchangeDataSetTagsList
 ```
@@ -1272,7 +1272,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeDataSet.DataexchangeDataSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangedataset"
 
 dataexchangedataset.NewDataexchangeDataSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataexchangeDataSetTagsOutputReference
 ```

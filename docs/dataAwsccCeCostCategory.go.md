@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategory.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccecostcategory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawscccecostcategory"
 
 dataawscccecostcategory.NewDataAwsccCeCostCategory(scope Construct, id *string, config DataAwsccCeCostCategoryConfig) DataAwsccCeCostCategory
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategory.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccecostcategory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawscccecostcategory"
 
 dataawscccecostcategory.DataAwsccCeCostCategory_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategory.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccecostcategory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawscccecostcategory"
 
 dataawscccecostcategory.DataAwsccCeCostCategory_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccecostcategory.DataAwsccCeCostCategory_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategory.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccecostcategory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawscccecostcategory"
 
 dataawscccecostcategory.DataAwsccCeCostCategory_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccecostcategory.DataAwsccCeCostCategory_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategory.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccecostcategory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawscccecostcategory"
 
 dataawscccecostcategory.DataAwsccCeCostCategory_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategoryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccecostcategory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawscccecostcategory"
 
 &dataawscccecostcategory.DataAwsccCeCostCategoryConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategoryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccecostcategory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawscccecostcategory"
 
 &dataawscccecostcategory.DataAwsccCeCostCategoryTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccecostcate
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategoryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccecostcategory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawscccecostcategory"
 
 dataawscccecostcategory.NewDataAwsccCeCostCategoryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCeCostCategoryTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategoryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccecostcategory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawscccecostcategory"
 
 dataawscccecostcategory.NewDataAwsccCeCostCategoryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCeCostCategoryTagsOutputReference
 ```

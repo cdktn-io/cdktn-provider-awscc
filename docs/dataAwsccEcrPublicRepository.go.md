@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepository.DataAwsccEcrPublicRepository.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepository"
 
 dataawsccecrpublicrepository.NewDataAwsccEcrPublicRepository(scope Construct, id *string, config DataAwsccEcrPublicRepositoryConfig) DataAwsccEcrPublicRepository
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepository.DataAwsccEcrPublicRepository.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepository"
 
 dataawsccecrpublicrepository.DataAwsccEcrPublicRepository_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepository.DataAwsccEcrPublicRepository.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepository"
 
 dataawsccecrpublicrepository.DataAwsccEcrPublicRepository_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccecrpublicrepository.DataAwsccEcrPublicRepository_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepository.DataAwsccEcrPublicRepository.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepository"
 
 dataawsccecrpublicrepository.DataAwsccEcrPublicRepository_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccecrpublicrepository.DataAwsccEcrPublicRepository_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepository.DataAwsccEcrPublicRepository.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepository"
 
 dataawsccecrpublicrepository.DataAwsccEcrPublicRepository_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepository.DataAwsccEcrPublicRepositoryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepository"
 
 &dataawsccecrpublicrepository.DataAwsccEcrPublicRepositoryConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepository.DataAwsccEcrPublicRepositoryRepositoryCatalogData.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepository"
 
 &dataawsccecrpublicrepository.DataAwsccEcrPublicRepositoryRepositoryCatalogData {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepository.DataAwsccEcrPublicRepositoryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepository"
 
 &dataawsccecrpublicrepository.DataAwsccEcrPublicRepositoryTags {
 
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepository.DataAwsccEcrPublicRepositoryRepositoryCatalogDataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepository"
 
 dataawsccecrpublicrepository.NewDataAwsccEcrPublicRepositoryRepositoryCatalogDataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEcrPublicRepositoryRepositoryCatalogDataOutputReference
 ```
@@ -1130,7 +1130,7 @@ func InternalValue() DataAwsccEcrPublicRepositoryRepositoryCatalogData
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepository.DataAwsccEcrPublicRepositoryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepository"
 
 dataawsccecrpublicrepository.NewDataAwsccEcrPublicRepositoryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEcrPublicRepositoryTagsList
 ```
@@ -1279,7 +1279,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrPublicRepository.DataAwsccEcrPublicRepositoryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpublicrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpublicrepository"
 
 dataawsccecrpublicrepository.NewDataAwsccEcrPublicRepositoryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEcrPublicRepositoryTagsOutputReference
 ```

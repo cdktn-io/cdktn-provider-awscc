@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraygroup"
 
 dataawsccxraygroup.NewDataAwsccXrayGroup(scope Construct, id *string, config DataAwsccXrayGroupConfig) DataAwsccXrayGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraygroup"
 
 dataawsccxraygroup.DataAwsccXrayGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraygroup"
 
 dataawsccxraygroup.DataAwsccXrayGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccxraygroup.DataAwsccXrayGroup_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraygroup"
 
 dataawsccxraygroup.DataAwsccXrayGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccxraygroup.DataAwsccXrayGroup_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraygroup"
 
 dataawsccxraygroup.DataAwsccXrayGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraygroup"
 
 &dataawsccxraygroup.DataAwsccXrayGroupConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupInsightsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraygroup"
 
 &dataawsccxraygroup.DataAwsccXrayGroupInsightsConfiguration {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraygroup"
 
 &dataawsccxraygroup.DataAwsccXrayGroupTags {
 
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupInsightsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraygroup"
 
 dataawsccxraygroup.NewDataAwsccXrayGroupInsightsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccXrayGroupInsightsConfigurationOutputReference
 ```
@@ -1097,7 +1097,7 @@ func InternalValue() DataAwsccXrayGroupInsightsConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraygroup"
 
 dataawsccxraygroup.NewDataAwsccXrayGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccXrayGroupTagsList
 ```
@@ -1246,7 +1246,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraygroup"
 
 dataawsccxraygroup.NewDataAwsccXrayGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccXrayGroupTagsOutputReference
 ```

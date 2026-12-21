@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaShare.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 batchquotashare.NewBatchQuotaShare(scope Construct, id *string, config BatchQuotaShareConfig) BatchQuotaShare
 ```
@@ -495,7 +495,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaShare.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 batchquotashare.BatchQuotaShare_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaShare.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 batchquotashare.BatchQuotaShare_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ batchquotashare.BatchQuotaShare_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaShare.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 batchquotashare.BatchQuotaShare_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ batchquotashare.BatchQuotaShare_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaShare.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 batchquotashare.BatchQuotaShare_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -960,7 +960,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaShareCapacityLimits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 &batchquotashare.BatchQuotaShareCapacityLimits {
 	CapacityUnit: *string,
@@ -1012,7 +1012,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaShareConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 &batchquotashare.BatchQuotaShareConfig {
 	Connection: interface{},
@@ -1024,8 +1024,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
 	Provisioners: *[]interface{},
 	CapacityLimits: interface{},
 	JobQueue: *string,
-	PreemptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchQuotaShare.BatchQuotaSharePreemptionConfiguration,
-	ResourceSharingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchQuotaShare.BatchQuotaShareResourceSharingConfiguration,
+	PreemptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchQuotaShare.BatchQuotaSharePreemptionConfiguration,
+	ResourceSharingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchQuotaShare.BatchQuotaShareResourceSharingConfiguration,
 	QuotaShareName: *string,
 	State: *string,
 	Tags: *map[string]*string,
@@ -1234,7 +1234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaSharePreemptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 &batchquotashare.BatchQuotaSharePreemptionConfiguration {
 	InSharePreemption: *string,
@@ -1268,7 +1268,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaShareResourceSharingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 &batchquotashare.BatchQuotaShareResourceSharingConfiguration {
 	Strategy: *string,
@@ -1324,7 +1324,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaShareCapacityLimitsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 batchquotashare.NewBatchQuotaShareCapacityLimitsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BatchQuotaShareCapacityLimitsList
 ```
@@ -1484,7 +1484,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaShareCapacityLimitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 batchquotashare.NewBatchQuotaShareCapacityLimitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BatchQuotaShareCapacityLimitsOutputReference
 ```
@@ -1795,7 +1795,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaSharePreemptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 batchquotashare.NewBatchQuotaSharePreemptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchQuotaSharePreemptionConfigurationOutputReference
 ```
@@ -2066,7 +2066,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchQuotaShare.BatchQuotaShareResourceSharingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchquotashare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchquotashare"
 
 batchquotashare.NewBatchQuotaShareResourceSharingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchQuotaShareResourceSharingConfigurationOutputReference
 ```

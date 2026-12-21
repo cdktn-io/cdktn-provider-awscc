@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayRouteTableAssociation.DataAwsccEc2TransitGatewayRouteTableAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewayroutetableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewayroutetableassociation"
 
 dataawsccec2transitgatewayroutetableassociation.NewDataAwsccEc2TransitGatewayRouteTableAssociation(scope Construct, id *string, config DataAwsccEc2TransitGatewayRouteTableAssociationConfig) DataAwsccEc2TransitGatewayRouteTableAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayRouteTableAssociation.DataAwsccEc2TransitGatewayRouteTableAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewayroutetableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewayroutetableassociation"
 
 dataawsccec2transitgatewayroutetableassociation.DataAwsccEc2TransitGatewayRouteTableAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayRouteTableAssociation.DataAwsccEc2TransitGatewayRouteTableAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewayroutetableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewayroutetableassociation"
 
 dataawsccec2transitgatewayroutetableassociation.DataAwsccEc2TransitGatewayRouteTableAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2transitgatewayroutetableassociation.DataAwsccEc2TransitGatewayRouteT
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayRouteTableAssociation.DataAwsccEc2TransitGatewayRouteTableAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewayroutetableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewayroutetableassociation"
 
 dataawsccec2transitgatewayroutetableassociation.DataAwsccEc2TransitGatewayRouteTableAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2transitgatewayroutetableassociation.DataAwsccEc2TransitGatewayRouteT
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayRouteTableAssociation.DataAwsccEc2TransitGatewayRouteTableAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewayroutetableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewayroutetableassociation"
 
 dataawsccec2transitgatewayroutetableassociation.DataAwsccEc2TransitGatewayRouteTableAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayRouteTableAssociation.DataAwsccEc2TransitGatewayRouteTableAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewayroutetableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewayroutetableassociation"
 
 &dataawsccec2transitgatewayroutetableassociation.DataAwsccEc2TransitGatewayRouteTableAssociationConfig {
 	Connection: interface{},

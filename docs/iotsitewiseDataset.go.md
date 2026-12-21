@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDataset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.NewIotsitewiseDataset(scope Construct, id *string, config IotsitewiseDatasetConfig) IotsitewiseDataset
 ```
@@ -516,7 +516,7 @@ func ResetWorkspaceName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDataset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.IotsitewiseDataset_IsConstruct(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDataset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.IotsitewiseDataset_IsTerraformElement(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ iotsitewisedataset.IotsitewiseDataset_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDataset.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.IotsitewiseDataset_IsTerraformResource(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ iotsitewisedataset.IotsitewiseDataset_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDataset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.IotsitewiseDataset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -992,7 +992,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 &iotsitewisedataset.IotsitewiseDatasetConfig {
 	Connection: interface{},
@@ -1003,9 +1003,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	DatasetName: *string,
-	DatasetConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotsitewiseDataset.IotsitewiseDatasetDatasetConfig,
+	DatasetConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3.iotsitewiseDataset.IotsitewiseDatasetDatasetConfig,
 	DatasetDescription: *string,
-	DatasetSource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotsitewiseDataset.IotsitewiseDatasetDatasetSource,
+	DatasetSource: github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3.iotsitewiseDataset.IotsitewiseDatasetDatasetSource,
 	DatasetType: *string,
 	Tags: interface{},
 	WorkspaceName: *string,
@@ -1206,10 +1206,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetDatasetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 &iotsitewisedataset.IotsitewiseDatasetDatasetConfig {
-	Session: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotsitewiseDataset.IotsitewiseDatasetDatasetConfigSession,
+	Session: github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3.iotsitewiseDataset.IotsitewiseDatasetDatasetConfigSession,
 }
 ```
 
@@ -1240,7 +1240,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetDatasetConfigSession.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 &iotsitewisedataset.IotsitewiseDatasetDatasetConfigSession {
 	SessionEndTime: *string,
@@ -1290,10 +1290,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetDatasetSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 &iotsitewisedataset.IotsitewiseDatasetDatasetSource {
-	SourceDetail: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotsitewiseDataset.IotsitewiseDatasetDatasetSourceSourceDetail,
+	SourceDetail: github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3.iotsitewiseDataset.IotsitewiseDatasetDatasetSourceSourceDetail,
 	SourceFormat: *string,
 	SourceType: *string,
 }
@@ -1356,10 +1356,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetDatasetSourceSourceDetail.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 &iotsitewisedataset.IotsitewiseDatasetDatasetSourceSourceDetail {
-	Kendra: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotsitewiseDataset.IotsitewiseDatasetDatasetSourceSourceDetailKendra,
+	Kendra: github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3.iotsitewiseDataset.IotsitewiseDatasetDatasetSourceSourceDetailKendra,
 }
 ```
 
@@ -1390,7 +1390,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetDatasetSourceSourceDetailKendra.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 &iotsitewisedataset.IotsitewiseDatasetDatasetSourceSourceDetailKendra {
 	KnowledgeBaseArn: *string,
@@ -1440,7 +1440,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 &iotsitewisedataset.IotsitewiseDatasetTags {
 	Key: *string,
@@ -1488,7 +1488,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetDatasetConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.NewIotsitewiseDatasetDatasetConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotsitewiseDatasetDatasetConfigOutputReference
 ```
@@ -1779,7 +1779,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetDatasetConfigSessionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.NewIotsitewiseDatasetDatasetConfigSessionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotsitewiseDatasetDatasetConfigSessionOutputReference
 ```
@@ -2086,7 +2086,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetDatasetSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.NewIotsitewiseDatasetDatasetSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotsitewiseDatasetDatasetSourceOutputReference
 ```
@@ -2435,7 +2435,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetDatasetSourceSourceDetailKendraOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.NewIotsitewiseDatasetDatasetSourceSourceDetailKendraOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotsitewiseDatasetDatasetSourceSourceDetailKendraOutputReference
 ```
@@ -2742,7 +2742,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetDatasetSourceSourceDetailOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.NewIotsitewiseDatasetDatasetSourceSourceDetailOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotsitewiseDatasetDatasetSourceSourceDetailOutputReference
 ```
@@ -3033,7 +3033,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.NewIotsitewiseDatasetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotsitewiseDatasetTagsList
 ```
@@ -3193,7 +3193,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewiseDataset.IotsitewiseDatasetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsitewisedataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/iotsitewisedataset"
 
 iotsitewisedataset.NewIotsitewiseDatasetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotsitewiseDatasetTagsOutputReference
 ```

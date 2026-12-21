@@ -200,175 +200,31 @@ export interface DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegr
 }
 
 export function dataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigToTerraform(struct?: DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppsyncChannelNamespaceHandlerConfigsOnPublishIntegrationLambdaConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigToHclTerraform(struct?: DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // invoke_type - computed: true, optional: false, required: false
-  public get invokeType() {
-    return this.getStringAttribute('invoke_type');
-  }
+  return dataAwsccAppsyncChannelNamespaceHandlerConfigsOnPublishIntegrationLambdaConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration {
 }
 
 export function dataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationToTerraform(struct?: DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppsyncChannelNamespaceHandlerConfigsOnPublishIntegrationToTerraform(struct);
 }
-
 
 export function dataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationToHclTerraform(struct?: DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // data_source_name - computed: true, optional: false, required: false
-  public get dataSourceName() {
-    return this.getStringAttribute('data_source_name');
-  }
-
-  // lambda_config - computed: true, optional: false, required: false
-  private _lambdaConfig = new DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigOutputReference(this, "lambda_config");
-  public get lambdaConfig() {
-    return this._lambdaConfig;
-  }
+  return dataAwsccAppsyncChannelNamespaceHandlerConfigsOnPublishIntegrationToHclTerraform(struct);
 }
 export interface DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribe {
 }
 
 export function dataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeToTerraform(struct?: DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribe): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppsyncChannelNamespaceHandlerConfigsOnPublishToTerraform(struct);
 }
-
 
 export function dataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeToHclTerraform(struct?: DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribe): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribe | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribe | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // behavior - computed: true, optional: false, required: false
-  public get behavior() {
-    return this.getStringAttribute('behavior');
-  }
-
-  // integration - computed: true, optional: false, required: false
-  private _integration = new DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationOutputReference(this, "integration");
-  public get integration() {
-    return this._integration;
-  }
+  return dataAwsccAppsyncChannelNamespaceHandlerConfigsOnPublishToHclTerraform(struct);
 }
 export interface DataAwsccAppsyncChannelNamespaceHandlerConfigs {
 }
@@ -426,7 +282,7 @@ export class DataAwsccAppsyncChannelNamespaceHandlerConfigsOutputReference exten
   }
 
   // on_subscribe - computed: true, optional: false, required: false
-  private _onSubscribe = new DataAwsccAppsyncChannelNamespaceHandlerConfigsOnSubscribeOutputReference(this, "on_subscribe");
+  private _onSubscribe = new DataAwsccAppsyncChannelNamespaceHandlerConfigsOnPublishOutputReference(this, "on_subscribe");
   public get onSubscribe() {
     return this._onSubscribe;
   }
@@ -510,76 +366,11 @@ export interface DataAwsccAppsyncChannelNamespaceSubscribeAuthModes {
 }
 
 export function dataAwsccAppsyncChannelNamespaceSubscribeAuthModesToTerraform(struct?: DataAwsccAppsyncChannelNamespaceSubscribeAuthModes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppsyncChannelNamespacePublishAuthModesToTerraform(struct);
 }
-
 
 export function dataAwsccAppsyncChannelNamespaceSubscribeAuthModesToHclTerraform(struct?: DataAwsccAppsyncChannelNamespaceSubscribeAuthModes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppsyncChannelNamespaceSubscribeAuthModesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccAppsyncChannelNamespaceSubscribeAuthModes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppsyncChannelNamespaceSubscribeAuthModes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // auth_type - computed: true, optional: false, required: false
-  public get authType() {
-    return this.getStringAttribute('auth_type');
-  }
-}
-
-export class DataAwsccAppsyncChannelNamespaceSubscribeAuthModesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccAppsyncChannelNamespaceSubscribeAuthModesOutputReference {
-    return new DataAwsccAppsyncChannelNamespaceSubscribeAuthModesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccAppsyncChannelNamespacePublishAuthModesToHclTerraform(struct);
 }
 export interface DataAwsccAppsyncChannelNamespaceTags {
 }
@@ -771,7 +562,7 @@ export class DataAwsccAppsyncChannelNamespace extends cdktn.TerraformDataSource 
   }
 
   // subscribe_auth_modes - computed: true, optional: false, required: false
-  private _subscribeAuthModes = new DataAwsccAppsyncChannelNamespaceSubscribeAuthModesList(this, "subscribe_auth_modes", false);
+  private _subscribeAuthModes = new DataAwsccAppsyncChannelNamespacePublishAuthModesList(this, "subscribe_auth_modes", false);
   public get subscribeAuthModes() {
     return this._subscribeAuthModes;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRcsAgent.DataAwsccSmsvoiceRcsAgent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicercsagent"
 
 dataawsccsmsvoicercsagent.NewDataAwsccSmsvoiceRcsAgent(scope Construct, id *string, config DataAwsccSmsvoiceRcsAgentConfig) DataAwsccSmsvoiceRcsAgent
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRcsAgent.DataAwsccSmsvoiceRcsAgent.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicercsagent"
 
 dataawsccsmsvoicercsagent.DataAwsccSmsvoiceRcsAgent_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRcsAgent.DataAwsccSmsvoiceRcsAgent.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicercsagent"
 
 dataawsccsmsvoicercsagent.DataAwsccSmsvoiceRcsAgent_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsmsvoicercsagent.DataAwsccSmsvoiceRcsAgent_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRcsAgent.DataAwsccSmsvoiceRcsAgent.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicercsagent"
 
 dataawsccsmsvoicercsagent.DataAwsccSmsvoiceRcsAgent_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsmsvoicercsagent.DataAwsccSmsvoiceRcsAgent_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRcsAgent.DataAwsccSmsvoiceRcsAgent.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicercsagent"
 
 dataawsccsmsvoicercsagent.DataAwsccSmsvoiceRcsAgent_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -809,7 +809,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRcsAgent.DataAwsccSmsvoiceRcsAgentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicercsagent"
 
 &dataawsccsmsvoicercsagent.DataAwsccSmsvoiceRcsAgentConfig {
 	Connection: interface{},
@@ -930,7 +930,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRcsAgent.DataAwsccSmsvoiceRcsAgentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicercsagent"
 
 &dataawsccsmsvoicercsagent.DataAwsccSmsvoiceRcsAgentTags {
 
@@ -943,7 +943,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicerc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRcsAgent.DataAwsccSmsvoiceRcsAgentTestingAgent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicercsagent"
 
 &dataawsccsmsvoicercsagent.DataAwsccSmsvoiceRcsAgentTestingAgent {
 
@@ -958,7 +958,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicerc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRcsAgent.DataAwsccSmsvoiceRcsAgentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicercsagent"
 
 dataawsccsmsvoicercsagent.NewDataAwsccSmsvoiceRcsAgentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSmsvoiceRcsAgentTagsList
 ```
@@ -1107,7 +1107,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRcsAgent.DataAwsccSmsvoiceRcsAgentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicercsagent"
 
 dataawsccsmsvoicercsagent.NewDataAwsccSmsvoiceRcsAgentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSmsvoiceRcsAgentTagsOutputReference
 ```
@@ -1396,7 +1396,7 @@ func InternalValue() DataAwsccSmsvoiceRcsAgentTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRcsAgent.DataAwsccSmsvoiceRcsAgentTestingAgentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicercsagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicercsagent"
 
 dataawsccsmsvoicercsagent.NewDataAwsccSmsvoiceRcsAgentTestingAgentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSmsvoiceRcsAgentTestingAgentOutputReference
 ```

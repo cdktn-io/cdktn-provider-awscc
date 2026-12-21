@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessCollectionGroup.DataAwsccOpensearchserverlessCollectionGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesscollectiongroup"
 
 dataawsccopensearchserverlesscollectiongroup.NewDataAwsccOpensearchserverlessCollectionGroup(scope Construct, id *string, config DataAwsccOpensearchserverlessCollectionGroupConfig) DataAwsccOpensearchserverlessCollectionGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessCollectionGroup.DataAwsccOpensearchserverlessCollectionGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesscollectiongroup"
 
 dataawsccopensearchserverlesscollectiongroup.DataAwsccOpensearchserverlessCollectionGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessCollectionGroup.DataAwsccOpensearchserverlessCollectionGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesscollectiongroup"
 
 dataawsccopensearchserverlesscollectiongroup.DataAwsccOpensearchserverlessCollectionGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccopensearchserverlesscollectiongroup.DataAwsccOpensearchserverlessCollec
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessCollectionGroup.DataAwsccOpensearchserverlessCollectionGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesscollectiongroup"
 
 dataawsccopensearchserverlesscollectiongroup.DataAwsccOpensearchserverlessCollectionGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccopensearchserverlesscollectiongroup.DataAwsccOpensearchserverlessCollec
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessCollectionGroup.DataAwsccOpensearchserverlessCollectionGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesscollectiongroup"
 
 dataawsccopensearchserverlesscollectiongroup.DataAwsccOpensearchserverlessCollectionGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessCollectionGroup.DataAwsccOpensearchserverlessCollectionGroupCapacityLimits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesscollectiongroup"
 
 &dataawsccopensearchserverlesscollectiongroup.DataAwsccOpensearchserverlessCollectionGroupCapacityLimits {
 
@@ -723,7 +723,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearch
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessCollectionGroup.DataAwsccOpensearchserverlessCollectionGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesscollectiongroup"
 
 &dataawsccopensearchserverlesscollectiongroup.DataAwsccOpensearchserverlessCollectionGroupConfig {
 	Connection: interface{},
@@ -844,7 +844,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessCollectionGroup.DataAwsccOpensearchserverlessCollectionGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesscollectiongroup"
 
 &dataawsccopensearchserverlesscollectiongroup.DataAwsccOpensearchserverlessCollectionGroupTags {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearch
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessCollectionGroup.DataAwsccOpensearchserverlessCollectionGroupCapacityLimitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesscollectiongroup"
 
 dataawsccopensearchserverlesscollectiongroup.NewDataAwsccOpensearchserverlessCollectionGroupCapacityLimitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccOpensearchserverlessCollectionGroupCapacityLimitsOutputReference
 ```
@@ -1152,7 +1152,7 @@ func InternalValue() DataAwsccOpensearchserverlessCollectionGroupCapacityLimits
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessCollectionGroup.DataAwsccOpensearchserverlessCollectionGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesscollectiongroup"
 
 dataawsccopensearchserverlesscollectiongroup.NewDataAwsccOpensearchserverlessCollectionGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccOpensearchserverlessCollectionGroupTagsList
 ```
@@ -1301,7 +1301,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessCollectionGroup.DataAwsccOpensearchserverlessCollectionGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesscollectiongroup"
 
 dataawsccopensearchserverlesscollectiongroup.NewDataAwsccOpensearchserverlessCollectionGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccOpensearchserverlessCollectionGroupTagsOutputReference
 ```

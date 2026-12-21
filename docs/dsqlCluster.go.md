@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dsqlCluster.DsqlCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 dsqlcluster.NewDsqlCluster(scope Construct, id *string, config DsqlClusterConfig) DsqlCluster
 ```
@@ -516,7 +516,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dsqlCluster.DsqlCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 dsqlcluster.DsqlCluster_IsConstruct(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dsqlCluster.DsqlCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 dsqlcluster.DsqlCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ dsqlcluster.DsqlCluster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.dsqlCluster.DsqlCluster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 dsqlcluster.DsqlCluster_IsTerraformResource(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ dsqlcluster.DsqlCluster_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dsqlCluster.DsqlCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 dsqlcluster.DsqlCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1047,7 +1047,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dsqlCluster.DsqlClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 &dsqlcluster.DsqlClusterConfig {
 	Connection: interface{},
@@ -1060,7 +1060,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
 	DeletionProtectionEnabled: interface{},
 	KmsEncryptionKey: *string,
 	MetricGroups: interface{},
-	MultiRegionProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dsqlCluster.DsqlClusterMultiRegionProperties,
+	MultiRegionProperties: github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3.dsqlCluster.DsqlClusterMultiRegionProperties,
 	PolicyDocument: *string,
 	Tags: interface{},
 }
@@ -1243,7 +1243,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dsqlCluster.DsqlClusterEncryptionDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 &dsqlcluster.DsqlClusterEncryptionDetails {
 
@@ -1256,7 +1256,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dsqlCluster.DsqlClusterMetricGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 &dsqlcluster.DsqlClusterMetricGroups {
 	MetricGroup: *string,
@@ -1290,7 +1290,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dsqlCluster.DsqlClusterMultiRegionProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 &dsqlcluster.DsqlClusterMultiRegionProperties {
 	Clusters: *[]*string,
@@ -1338,7 +1338,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dsqlCluster.DsqlClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 &dsqlcluster.DsqlClusterTags {
 	Key: *string,
@@ -1394,7 +1394,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dsqlCluster.DsqlClusterEncryptionDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 dsqlcluster.NewDsqlClusterEncryptionDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DsqlClusterEncryptionDetailsOutputReference
 ```
@@ -1676,7 +1676,7 @@ func InternalValue() DsqlClusterEncryptionDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dsqlCluster.DsqlClusterMetricGroupsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 dsqlcluster.NewDsqlClusterMetricGroupsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DsqlClusterMetricGroupsList
 ```
@@ -1836,7 +1836,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dsqlCluster.DsqlClusterMetricGroupsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 dsqlcluster.NewDsqlClusterMetricGroupsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DsqlClusterMetricGroupsOutputReference
 ```
@@ -2132,7 +2132,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dsqlCluster.DsqlClusterMultiRegionPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 dsqlcluster.NewDsqlClusterMultiRegionPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DsqlClusterMultiRegionPropertiesOutputReference
 ```
@@ -2439,7 +2439,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dsqlCluster.DsqlClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 dsqlcluster.NewDsqlClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DsqlClusterTagsList
 ```
@@ -2599,7 +2599,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dsqlCluster.DsqlClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dsqlcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dsql/v3/dsqlcluster"
 
 dsqlcluster.NewDsqlClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DsqlClusterTagsOutputReference
 ```

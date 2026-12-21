@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.uxcAccountCustomization.UxcAccountCustomization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/uxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/uxcaccountcustomization"
 
 uxcaccountcustomization.NewUxcAccountCustomization(scope Construct, id *string, config UxcAccountCustomizationConfig) UxcAccountCustomization
 ```
@@ -456,7 +456,7 @@ func ResetVisibleServices()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.uxcAccountCustomization.UxcAccountCustomization.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/uxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/uxcaccountcustomization"
 
 uxcaccountcustomization.UxcAccountCustomization_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.uxcAccountCustomization.UxcAccountCustomization.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/uxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/uxcaccountcustomization"
 
 uxcaccountcustomization.UxcAccountCustomization_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ uxcaccountcustomization.UxcAccountCustomization_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.uxcAccountCustomization.UxcAccountCustomization.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/uxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/uxcaccountcustomization"
 
 uxcaccountcustomization.UxcAccountCustomization_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ uxcaccountcustomization.UxcAccountCustomization_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.uxcAccountCustomization.UxcAccountCustomization.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/uxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/uxcaccountcustomization"
 
 uxcaccountcustomization.UxcAccountCustomization_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -833,7 +833,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.uxcAccountCustomization.UxcAccountCustomizationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/uxcaccountcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/uxc/v3/uxcaccountcustomization"
 
 &uxcaccountcustomization.UxcAccountCustomizationConfig {
 	Connection: interface{},

@@ -497,117 +497,11 @@ export interface LookoutequipmentInferenceSchedulerDataOutputConfigurationS3Outp
 }
 
 export function lookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfigurationToTerraform(struct?: LookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-  }
+  return lookoutequipmentInferenceSchedulerDataInputConfigurationS3InputConfigurationToTerraform(struct);
 }
-
 
 export function lookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfigurationToHclTerraform(struct?: LookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): LookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucket = undefined;
-      this._prefix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucket = value.bucket;
-      this._prefix = value.prefix;
-    }
-  }
-
-  // bucket - computed: false, optional: false, required: true
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
+  return lookoutequipmentInferenceSchedulerDataInputConfigurationS3InputConfigurationToHclTerraform(struct);
 }
 export interface LookoutequipmentInferenceSchedulerDataOutputConfiguration {
   /**
@@ -631,7 +525,7 @@ export function lookoutequipmentInferenceSchedulerDataOutputConfigurationToTerra
   }
   return {
     kms_key_id: cdktn.stringToTerraform(struct!.kmsKeyId),
-    s3_output_configuration: lookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfigurationToTerraform(struct!.s3OutputConfiguration),
+    s3_output_configuration: lookoutequipmentInferenceSchedulerDataInputConfigurationS3InputConfigurationToTerraform(struct!.s3OutputConfiguration),
   }
 }
 
@@ -649,10 +543,10 @@ export function lookoutequipmentInferenceSchedulerDataOutputConfigurationToHclTe
       storageClassType: "string",
     },
     s3_output_configuration: {
-      value: lookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfigurationToHclTerraform(struct!.s3OutputConfiguration),
+      value: lookoutequipmentInferenceSchedulerDataInputConfigurationS3InputConfigurationToHclTerraform(struct!.s3OutputConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "LookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfiguration",
+      storageClassType: "LookoutequipmentInferenceSchedulerDataInputConfigurationS3InputConfiguration",
     },
   };
 
@@ -725,7 +619,7 @@ export class LookoutequipmentInferenceSchedulerDataOutputConfigurationOutputRefe
   }
 
   // s3_output_configuration - computed: false, optional: false, required: true
-  private _s3OutputConfiguration = new LookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfigurationOutputReference(this, "s3_output_configuration");
+  private _s3OutputConfiguration = new LookoutequipmentInferenceSchedulerDataInputConfigurationS3InputConfigurationOutputReference(this, "s3_output_configuration");
   public get s3OutputConfiguration() {
     return this._s3OutputConfiguration;
   }
@@ -733,7 +627,7 @@ export class LookoutequipmentInferenceSchedulerDataOutputConfigurationOutputRefe
     this._s3OutputConfiguration.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3OutputConfigurationInput() {
+  public get s3OutputConfigurationInput(): LookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfiguration | cdktn.IResolvable | undefined {
     return this._s3OutputConfiguration.internalValue;
   }
 }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancer.DataAwsccLightsailLoadBalancer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancer"
 
 dataawscclightsailloadbalancer.NewDataAwsccLightsailLoadBalancer(scope Construct, id *string, config DataAwsccLightsailLoadBalancerConfig) DataAwsccLightsailLoadBalancer
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancer.DataAwsccLightsailLoadBalancer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancer"
 
 dataawscclightsailloadbalancer.DataAwsccLightsailLoadBalancer_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancer.DataAwsccLightsailLoadBalancer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancer"
 
 dataawscclightsailloadbalancer.DataAwsccLightsailLoadBalancer_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclightsailloadbalancer.DataAwsccLightsailLoadBalancer_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancer.DataAwsccLightsailLoadBalancer.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancer"
 
 dataawscclightsailloadbalancer.DataAwsccLightsailLoadBalancer_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclightsailloadbalancer.DataAwsccLightsailLoadBalancer_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancer.DataAwsccLightsailLoadBalancer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancer"
 
 dataawscclightsailloadbalancer.DataAwsccLightsailLoadBalancer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancer.DataAwsccLightsailLoadBalancerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancer"
 
 &dataawscclightsailloadbalancer.DataAwsccLightsailLoadBalancerConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancer.DataAwsccLightsailLoadBalancerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancer"
 
 &dataawscclightsailloadbalancer.DataAwsccLightsailLoadBalancerTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaill
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancer.DataAwsccLightsailLoadBalancerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancer"
 
 dataawscclightsailloadbalancer.NewDataAwsccLightsailLoadBalancerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLightsailLoadBalancerTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailLoadBalancer.DataAwsccLightsailLoadBalancerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailloadbalancer"
 
 dataawscclightsailloadbalancer.NewDataAwsccLightsailLoadBalancerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLightsailLoadBalancerTagsOutputReference
 ```

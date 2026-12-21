@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbParameterGroup.DataAwsccMemorydbParameterGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbparametergroup"
 
 dataawsccmemorydbparametergroup.NewDataAwsccMemorydbParameterGroup(scope Construct, id *string, config DataAwsccMemorydbParameterGroupConfig) DataAwsccMemorydbParameterGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMemorydbParameterGroup.DataAwsccMemorydbParameterGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbparametergroup"
 
 dataawsccmemorydbparametergroup.DataAwsccMemorydbParameterGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMemorydbParameterGroup.DataAwsccMemorydbParameterGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbparametergroup"
 
 dataawsccmemorydbparametergroup.DataAwsccMemorydbParameterGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmemorydbparametergroup.DataAwsccMemorydbParameterGroup_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMemorydbParameterGroup.DataAwsccMemorydbParameterGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbparametergroup"
 
 dataawsccmemorydbparametergroup.DataAwsccMemorydbParameterGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmemorydbparametergroup.DataAwsccMemorydbParameterGroup_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMemorydbParameterGroup.DataAwsccMemorydbParameterGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbparametergroup"
 
 dataawsccmemorydbparametergroup.DataAwsccMemorydbParameterGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMemorydbParameterGroup.DataAwsccMemorydbParameterGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbparametergroup"
 
 &dataawsccmemorydbparametergroup.DataAwsccMemorydbParameterGroupConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMemorydbParameterGroup.DataAwsccMemorydbParameterGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbparametergroup"
 
 &dataawsccmemorydbparametergroup.DataAwsccMemorydbParameterGroupTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbpa
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbParameterGroup.DataAwsccMemorydbParameterGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbparametergroup"
 
 dataawsccmemorydbparametergroup.NewDataAwsccMemorydbParameterGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMemorydbParameterGroupTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbParameterGroup.DataAwsccMemorydbParameterGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbparametergroup"
 
 dataawsccmemorydbparametergroup.NewDataAwsccMemorydbParameterGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMemorydbParameterGroupTagsOutputReference
 ```

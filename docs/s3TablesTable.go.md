@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTable(scope Construct, id *string, config S3TablesTableConfig) S3TablesTable
 ```
@@ -542,7 +542,7 @@ func ResetWithoutMetadata()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTable.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.S3TablesTable_IsConstruct(x interface{}) *bool
 ```
@@ -574,7 +574,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTable.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.S3TablesTable_IsTerraformElement(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ s3tablestable.S3TablesTable_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTable.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.S3TablesTable_IsTerraformResource(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ s3tablestable.S3TablesTable_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTable.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.S3TablesTable_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1095,7 +1095,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableCompaction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableCompaction {
 	Status: *string,
@@ -1145,7 +1145,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableConfig {
 	Connection: interface{},
@@ -1159,10 +1159,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
 	OpenTableFormat: *string,
 	TableBucketArn: *string,
 	TableName: *string,
-	Compaction: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3TablesTable.S3TablesTableCompaction,
-	IcebergMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3TablesTable.S3TablesTableIcebergMetadata,
-	SnapshotManagement: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3TablesTable.S3TablesTableSnapshotManagement,
-	StorageClassConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3TablesTable.S3TablesTableStorageClassConfiguration,
+	Compaction: github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3.s3TablesTable.S3TablesTableCompaction,
+	IcebergMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3.s3TablesTable.S3TablesTableIcebergMetadata,
+	SnapshotManagement: github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3.s3TablesTable.S3TablesTableSnapshotManagement,
+	StorageClassConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3.s3TablesTable.S3TablesTableStorageClassConfiguration,
 	Tags: interface{},
 	WithoutMetadata: *string,
 }
@@ -1413,13 +1413,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableIcebergMetadata {
-	IcebergPartitionSpec: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpec,
-	IcebergSchema: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchema,
-	IcebergSchemaV2: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2,
-	IcebergSortOrder: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrder,
+	IcebergPartitionSpec: github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpec,
+	IcebergSchema: github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchema,
+	IcebergSchemaV2: github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2,
+	IcebergSortOrder: github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrder,
 	TableProperties: *map[string]*string,
 }
 ```
@@ -1511,7 +1511,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableIcebergMetadataIcebergPartitionSpec {
 	Fields: interface{},
@@ -1561,7 +1561,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpecFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableIcebergMetadataIcebergPartitionSpecFields {
 	FieldId: *f64,
@@ -1643,7 +1643,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableIcebergMetadataIcebergSchema {
 	SchemaFieldList: interface{},
@@ -1677,7 +1677,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStruct {
 	Id: *f64,
@@ -1762,7 +1762,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableIcebergMetadataIcebergSchemaV2 {
 	IdentifierFieldIds: *[]*f64,
@@ -1846,7 +1846,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStruct {
 	Doc: *string,
@@ -1949,7 +1949,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrder.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableIcebergMetadataIcebergSortOrder {
 	Fields: interface{},
@@ -1999,7 +1999,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrderFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableIcebergMetadataIcebergSortOrderFields {
 	Direction: *string,
@@ -2081,7 +2081,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableSnapshotManagement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableSnapshotManagement {
 	MaxSnapshotAgeHours: *f64,
@@ -2147,7 +2147,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableStorageClassConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableStorageClassConfiguration {
 	StorageClass: *string,
@@ -2181,7 +2181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 &s3tablestable.S3TablesTableTags {
 	Key: *string,
@@ -2233,7 +2233,7 @@ Tag value can only contain alphanumeric characters, spaces, _, ., /, =, +, -, an
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableCompactionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableCompactionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3TablesTableCompactionOutputReference
 ```
@@ -2540,7 +2540,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergPartitionSpecFieldsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsList
 ```
@@ -2700,7 +2700,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergPartitionSpecFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsOutputReference
 ```
@@ -3083,7 +3083,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergPartitionSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3TablesTableIcebergMetadataIcebergPartitionSpecOutputReference
 ```
@@ -3403,7 +3403,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3TablesTableIcebergMetadataIcebergSchemaOutputReference
 ```
@@ -3694,7 +3694,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructList
 ```
@@ -3854,7 +3854,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructOutputReference
 ```
@@ -4237,7 +4237,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergSchemaV2OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3TablesTableIcebergMetadataIcebergSchemaV2OutputReference
 ```
@@ -4615,7 +4615,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructList
 ```
@@ -4775,7 +4775,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructOutputReference
 ```
@@ -5187,7 +5187,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrderFieldsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergSortOrderFieldsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3TablesTableIcebergMetadataIcebergSortOrderFieldsList
 ```
@@ -5347,7 +5347,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrderFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergSortOrderFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3TablesTableIcebergMetadataIcebergSortOrderFieldsOutputReference
 ```
@@ -5730,7 +5730,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataIcebergSortOrderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3TablesTableIcebergMetadataIcebergSortOrderOutputReference
 ```
@@ -6050,7 +6050,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableIcebergMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3TablesTableIcebergMetadataOutputReference
 ```
@@ -6496,7 +6496,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableSnapshotManagementOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableSnapshotManagementOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3TablesTableSnapshotManagementOutputReference
 ```
@@ -6832,7 +6832,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableStorageClassConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableStorageClassConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3TablesTableStorageClassConfigurationOutputReference
 ```
@@ -7110,7 +7110,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3TablesTableTagsList
 ```
@@ -7270,7 +7270,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3tablestable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/s3tablestable"
 
 s3tablestable.NewS3TablesTableTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3TablesTableTagsOutputReference
 ```

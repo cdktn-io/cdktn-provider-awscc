@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccInvoicingInvoiceUnits.DataAwsccInvoicingInvoiceUnits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinvoicinginvoiceunits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/dataawsccinvoicinginvoiceunits"
 
 dataawsccinvoicinginvoiceunits.NewDataAwsccInvoicingInvoiceUnits(scope Construct, id *string, config DataAwsccInvoicingInvoiceUnitsConfig) DataAwsccInvoicingInvoiceUnits
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccInvoicingInvoiceUnits.DataAwsccInvoicingInvoiceUnits.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinvoicinginvoiceunits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/dataawsccinvoicinginvoiceunits"
 
 dataawsccinvoicinginvoiceunits.DataAwsccInvoicingInvoiceUnits_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccInvoicingInvoiceUnits.DataAwsccInvoicingInvoiceUnits.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinvoicinginvoiceunits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/dataawsccinvoicinginvoiceunits"
 
 dataawsccinvoicinginvoiceunits.DataAwsccInvoicingInvoiceUnits_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccinvoicinginvoiceunits.DataAwsccInvoicingInvoiceUnits_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccInvoicingInvoiceUnits.DataAwsccInvoicingInvoiceUnits.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinvoicinginvoiceunits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/dataawsccinvoicinginvoiceunits"
 
 dataawsccinvoicinginvoiceunits.DataAwsccInvoicingInvoiceUnits_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccinvoicinginvoiceunits.DataAwsccInvoicingInvoiceUnits_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccInvoicingInvoiceUnits.DataAwsccInvoicingInvoiceUnits.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinvoicinginvoiceunits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/dataawsccinvoicinginvoiceunits"
 
 dataawsccinvoicinginvoiceunits.DataAwsccInvoicingInvoiceUnits_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccInvoicingInvoiceUnits.DataAwsccInvoicingInvoiceUnitsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinvoicinginvoiceunits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/invoicing/v3/dataawsccinvoicinginvoiceunits"
 
 &dataawsccinvoicinginvoiceunits.DataAwsccInvoicingInvoiceUnitsConfig {
 	Connection: interface{},

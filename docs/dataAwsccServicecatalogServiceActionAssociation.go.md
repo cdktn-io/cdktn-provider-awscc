@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogServiceActionAssociation.DataAwsccServicecatalogServiceActionAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogserviceactionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogserviceactionassociation"
 
 dataawsccservicecatalogserviceactionassociation.NewDataAwsccServicecatalogServiceActionAssociation(scope Construct, id *string, config DataAwsccServicecatalogServiceActionAssociationConfig) DataAwsccServicecatalogServiceActionAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicecatalogServiceActionAssociation.DataAwsccServicecatalogServiceActionAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogserviceactionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogserviceactionassociation"
 
 dataawsccservicecatalogserviceactionassociation.DataAwsccServicecatalogServiceActionAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicecatalogServiceActionAssociation.DataAwsccServicecatalogServiceActionAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogserviceactionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogserviceactionassociation"
 
 dataawsccservicecatalogserviceactionassociation.DataAwsccServicecatalogServiceActionAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicecatalogserviceactionassociation.DataAwsccServicecatalogServiceAc
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicecatalogServiceActionAssociation.DataAwsccServicecatalogServiceActionAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogserviceactionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogserviceactionassociation"
 
 dataawsccservicecatalogserviceactionassociation.DataAwsccServicecatalogServiceActionAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicecatalogserviceactionassociation.DataAwsccServicecatalogServiceAc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicecatalogServiceActionAssociation.DataAwsccServicecatalogServiceActionAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogserviceactionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogserviceactionassociation"
 
 dataawsccservicecatalogserviceactionassociation.DataAwsccServicecatalogServiceActionAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicecatalogServiceActionAssociation.DataAwsccServicecatalogServiceActionAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogserviceactionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogserviceactionassociation"
 
 &dataawsccservicecatalogserviceactionassociation.DataAwsccServicecatalogServiceActionAssociationConfig {
 	Connection: interface{},

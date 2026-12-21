@@ -45,120 +45,11 @@ export interface CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskCo
 }
 
 export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighActionToTerraform(struct?: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighAction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    event_action: cdktn.stringToTerraform(struct!.eventAction),
-    notify: cdktn.booleanToTerraform(struct!.notify),
-  }
+  return cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionToTerraform(struct);
 }
-
 
 export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighActionToHclTerraform(struct?: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighAction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    event_action: {
-      value: cdktn.stringToHclTerraform(struct!.eventAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    notify: {
-      value: cdktn.booleanToHclTerraform(struct!.notify),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighAction | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._eventAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.eventAction = this._eventAction;
-    }
-    if (this._notify !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.notify = this._notify;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighAction | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._eventAction = undefined;
-      this._notify = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._eventAction = value.eventAction;
-      this._notify = value.notify;
-    }
-  }
-
-  // event_action - computed: true, optional: true, required: false
-  private _eventAction?: string; 
-  public get eventAction() {
-    return this.getStringAttribute('event_action');
-  }
-  public set eventAction(value: string) {
-    this._eventAction = value;
-  }
-  public resetEventAction() {
-    this._eventAction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get eventActionInput() {
-    return this._eventAction;
-  }
-
-  // notify - computed: true, optional: true, required: false
-  private _notify?: boolean | cdktn.IResolvable; 
-  public get notify() {
-    return this.getBooleanAttribute('notify');
-  }
-  public set notify(value: boolean | cdktn.IResolvable) {
-    this._notify = value;
-  }
-  public resetNotify() {
-    this._notify = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get notifyInput() {
-    return this._notify;
-  }
+  return cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionToHclTerraform(struct);
 }
 export interface CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowAction {
   /**
@@ -299,120 +190,11 @@ export interface CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskCo
 }
 
 export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumActionToTerraform(struct?: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumAction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    event_action: cdktn.stringToTerraform(struct!.eventAction),
-    notify: cdktn.booleanToTerraform(struct!.notify),
-  }
+  return cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionToTerraform(struct);
 }
-
 
 export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumActionToHclTerraform(struct?: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumAction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    event_action: {
-      value: cdktn.stringToHclTerraform(struct!.eventAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    notify: {
-      value: cdktn.booleanToHclTerraform(struct!.notify),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumAction | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._eventAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.eventAction = this._eventAction;
-    }
-    if (this._notify !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.notify = this._notify;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumAction | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._eventAction = undefined;
-      this._notify = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._eventAction = value.eventAction;
-      this._notify = value.notify;
-    }
-  }
-
-  // event_action - computed: true, optional: true, required: false
-  private _eventAction?: string; 
-  public get eventAction() {
-    return this.getStringAttribute('event_action');
-  }
-  public set eventAction(value: string) {
-    this._eventAction = value;
-  }
-  public resetEventAction() {
-    this._eventAction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get eventActionInput() {
-    return this._eventAction;
-  }
-
-  // notify - computed: true, optional: true, required: false
-  private _notify?: boolean | cdktn.IResolvable; 
-  public get notify() {
-    return this.getBooleanAttribute('notify');
-  }
-  public set notify(value: boolean | cdktn.IResolvable) {
-    this._notify = value;
-  }
-  public resetNotify() {
-    this._notify = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get notifyInput() {
-    return this._notify;
-  }
+  return cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionToHclTerraform(struct);
 }
 export interface CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActions {
   /**
@@ -435,9 +217,9 @@ export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskCon
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    high_action: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighActionToTerraform(struct!.highAction),
+    high_action: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionToTerraform(struct!.highAction),
     low_action: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionToTerraform(struct!.lowAction),
-    medium_action: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumActionToTerraform(struct!.mediumAction),
+    medium_action: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionToTerraform(struct!.mediumAction),
   }
 }
 
@@ -449,10 +231,10 @@ export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskCon
   }
   const attrs = {
     high_action: {
-      value: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighActionToHclTerraform(struct!.highAction),
+      value: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionToHclTerraform(struct!.highAction),
       isBlock: true,
       type: "struct",
-      storageClassType: "CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighAction",
+      storageClassType: "CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowAction",
     },
     low_action: {
       value: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionToHclTerraform(struct!.lowAction),
@@ -461,10 +243,10 @@ export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskCon
       storageClassType: "CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowAction",
     },
     medium_action: {
-      value: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumActionToHclTerraform(struct!.mediumAction),
+      value: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionToHclTerraform(struct!.mediumAction),
       isBlock: true,
       type: "struct",
-      storageClassType: "CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumAction",
+      storageClassType: "CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowAction",
     },
   };
 
@@ -527,7 +309,7 @@ export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfig
   }
 
   // high_action - computed: true, optional: true, required: false
-  private _highAction = new CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighActionOutputReference(this, "high_action");
+  private _highAction = new CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionOutputReference(this, "high_action");
   public get highAction() {
     return this._highAction;
   }
@@ -538,7 +320,7 @@ export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfig
     this._highAction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get highActionInput() {
+  public get highActionInput(): CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsHighAction | cdktn.IResolvable | undefined {
     return this._highAction.internalValue;
   }
 
@@ -559,7 +341,7 @@ export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfig
   }
 
   // medium_action - computed: true, optional: true, required: false
-  private _mediumAction = new CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumActionOutputReference(this, "medium_action");
+  private _mediumAction = new CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsLowActionOutputReference(this, "medium_action");
   public get mediumAction() {
     return this._mediumAction;
   }
@@ -570,7 +352,7 @@ export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfig
     this._mediumAction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mediumActionInput() {
+  public get mediumActionInput(): CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationActionsMediumAction | cdktn.IResolvable | undefined {
     return this._mediumAction.internalValue;
   }
 }
@@ -590,149 +372,11 @@ export interface CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskCo
 }
 
 export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailToTerraform(struct?: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    html_body: cdktn.stringToTerraform(struct!.htmlBody),
-    subject: cdktn.stringToTerraform(struct!.subject),
-    text_body: cdktn.stringToTerraform(struct!.textBody),
-  }
+  return cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToTerraform(struct);
 }
-
 
 export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailToHclTerraform(struct?: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    html_body: {
-      value: cdktn.stringToHclTerraform(struct!.htmlBody),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subject: {
-      value: cdktn.stringToHclTerraform(struct!.subject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text_body: {
-      value: cdktn.stringToHclTerraform(struct!.textBody),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._htmlBody !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.htmlBody = this._htmlBody;
-    }
-    if (this._subject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subject = this._subject;
-    }
-    if (this._textBody !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.textBody = this._textBody;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._htmlBody = undefined;
-      this._subject = undefined;
-      this._textBody = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._htmlBody = value.htmlBody;
-      this._subject = value.subject;
-      this._textBody = value.textBody;
-    }
-  }
-
-  // html_body - computed: true, optional: true, required: false
-  private _htmlBody?: string; 
-  public get htmlBody() {
-    return this.getStringAttribute('html_body');
-  }
-  public set htmlBody(value: string) {
-    this._htmlBody = value;
-  }
-  public resetHtmlBody() {
-    this._htmlBody = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get htmlBodyInput() {
-    return this._htmlBody;
-  }
-
-  // subject - computed: true, optional: true, required: false
-  private _subject?: string; 
-  public get subject() {
-    return this.getStringAttribute('subject');
-  }
-  public set subject(value: string) {
-    this._subject = value;
-  }
-  public resetSubject() {
-    this._subject = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subjectInput() {
-    return this._subject;
-  }
-
-  // text_body - computed: true, optional: true, required: false
-  private _textBody?: string; 
-  public get textBody() {
-    return this.getStringAttribute('text_body');
-  }
-  public set textBody(value: string) {
-    this._textBody = value;
-  }
-  public resetTextBody() {
-    this._textBody = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textBodyInput() {
-    return this._textBody;
-  }
+  return cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToHclTerraform(struct);
 }
 export interface CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmail {
   /**
@@ -910,149 +554,11 @@ export interface CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskCo
 }
 
 export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailToTerraform(struct?: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    html_body: cdktn.stringToTerraform(struct!.htmlBody),
-    subject: cdktn.stringToTerraform(struct!.subject),
-    text_body: cdktn.stringToTerraform(struct!.textBody),
-  }
+  return cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToTerraform(struct);
 }
-
 
 export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailToHclTerraform(struct?: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    html_body: {
-      value: cdktn.stringToHclTerraform(struct!.htmlBody),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subject: {
-      value: cdktn.stringToHclTerraform(struct!.subject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text_body: {
-      value: cdktn.stringToHclTerraform(struct!.textBody),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._htmlBody !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.htmlBody = this._htmlBody;
-    }
-    if (this._subject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subject = this._subject;
-    }
-    if (this._textBody !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.textBody = this._textBody;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._htmlBody = undefined;
-      this._subject = undefined;
-      this._textBody = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._htmlBody = value.htmlBody;
-      this._subject = value.subject;
-      this._textBody = value.textBody;
-    }
-  }
-
-  // html_body - computed: true, optional: true, required: false
-  private _htmlBody?: string; 
-  public get htmlBody() {
-    return this.getStringAttribute('html_body');
-  }
-  public set htmlBody(value: string) {
-    this._htmlBody = value;
-  }
-  public resetHtmlBody() {
-    this._htmlBody = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get htmlBodyInput() {
-    return this._htmlBody;
-  }
-
-  // subject - computed: true, optional: true, required: false
-  private _subject?: string; 
-  public get subject() {
-    return this.getStringAttribute('subject');
-  }
-  public set subject(value: string) {
-    this._subject = value;
-  }
-  public resetSubject() {
-    this._subject = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subjectInput() {
-    return this._subject;
-  }
-
-  // text_body - computed: true, optional: true, required: false
-  private _textBody?: string; 
-  public get textBody() {
-    return this.getStringAttribute('text_body');
-  }
-  public set textBody(value: string) {
-    this._textBody = value;
-  }
-  public resetTextBody() {
-    this._textBody = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textBodyInput() {
-    return this._textBody;
-  }
+  return cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToHclTerraform(struct);
 }
 export interface CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfiguration {
   /**
@@ -1087,10 +593,10 @@ export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskCon
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    block_email: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailToTerraform(struct!.blockEmail),
+    block_email: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToTerraform(struct!.blockEmail),
     from: cdktn.stringToTerraform(struct!.from),
     mfa_email: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToTerraform(struct!.mfaEmail),
-    no_action_email: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailToTerraform(struct!.noActionEmail),
+    no_action_email: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToTerraform(struct!.noActionEmail),
     reply_to: cdktn.stringToTerraform(struct!.replyTo),
     source_arn: cdktn.stringToTerraform(struct!.sourceArn),
   }
@@ -1104,10 +610,10 @@ export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskCon
   }
   const attrs = {
     block_email: {
-      value: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailToHclTerraform(struct!.blockEmail),
+      value: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToHclTerraform(struct!.blockEmail),
       isBlock: true,
       type: "struct",
-      storageClassType: "CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail",
+      storageClassType: "CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmail",
     },
     from: {
       value: cdktn.stringToHclTerraform(struct!.from),
@@ -1122,10 +628,10 @@ export function cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskCon
       storageClassType: "CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmail",
     },
     no_action_email: {
-      value: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailToHclTerraform(struct!.noActionEmail),
+      value: cognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToHclTerraform(struct!.noActionEmail),
       isBlock: true,
       type: "struct",
-      storageClassType: "CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail",
+      storageClassType: "CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmail",
     },
     reply_to: {
       value: cdktn.stringToHclTerraform(struct!.replyTo),
@@ -1218,7 +724,7 @@ export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfig
   }
 
   // block_email - computed: true, optional: true, required: false
-  private _blockEmail = new CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailOutputReference(this, "block_email");
+  private _blockEmail = new CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailOutputReference(this, "block_email");
   public get blockEmail() {
     return this._blockEmail;
   }
@@ -1229,7 +735,7 @@ export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfig
     this._blockEmail.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get blockEmailInput() {
+  public get blockEmailInput(): CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail | cdktn.IResolvable | undefined {
     return this._blockEmail.internalValue;
   }
 
@@ -1266,7 +772,7 @@ export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfig
   }
 
   // no_action_email - computed: true, optional: true, required: false
-  private _noActionEmail = new CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailOutputReference(this, "no_action_email");
+  private _noActionEmail = new CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailOutputReference(this, "no_action_email");
   public get noActionEmail() {
     return this._noActionEmail;
   }
@@ -1277,7 +783,7 @@ export class CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfig
     this._noActionEmail.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get noActionEmailInput() {
+  public get noActionEmailInput(): CognitoUserPoolRiskConfigurationAttachmentAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail | cdktn.IResolvable | undefined {
     return this._noActionEmail.internalValue;
   }
 

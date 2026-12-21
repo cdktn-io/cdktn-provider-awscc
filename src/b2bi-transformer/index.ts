@@ -1332,120 +1332,11 @@ export interface B2BiTransformerInputConversionFormatOptionsX12 {
 }
 
 export function b2BiTransformerInputConversionFormatOptionsX12ToTerraform(struct?: B2BiTransformerInputConversionFormatOptionsX12 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    transaction_set: cdktn.stringToTerraform(struct!.transactionSet),
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+  return b2BiTransformerEdiTypeX12DetailsToTerraform(struct);
 }
-
 
 export function b2BiTransformerInputConversionFormatOptionsX12ToHclTerraform(struct?: B2BiTransformerInputConversionFormatOptionsX12 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    transaction_set: {
-      value: cdktn.stringToHclTerraform(struct!.transactionSet),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiTransformerInputConversionFormatOptionsX12OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): B2BiTransformerInputConversionFormatOptionsX12 | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._transactionSet !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.transactionSet = this._transactionSet;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiTransformerInputConversionFormatOptionsX12 | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._transactionSet = undefined;
-      this._version = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._transactionSet = value.transactionSet;
-      this._version = value.version;
-    }
-  }
-
-  // transaction_set - computed: true, optional: true, required: false
-  private _transactionSet?: string; 
-  public get transactionSet() {
-    return this.getStringAttribute('transaction_set');
-  }
-  public set transactionSet(value: string) {
-    this._transactionSet = value;
-  }
-  public resetTransactionSet() {
-    this._transactionSet = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get transactionSetInput() {
-    return this._transactionSet;
-  }
-
-  // version - computed: true, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+  return b2BiTransformerEdiTypeX12DetailsToHclTerraform(struct);
 }
 export interface B2BiTransformerInputConversionFormatOptions {
   /**
@@ -1460,7 +1351,7 @@ export function b2BiTransformerInputConversionFormatOptionsToTerraform(struct?: 
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    x12: b2BiTransformerInputConversionFormatOptionsX12ToTerraform(struct!.x12),
+    x12: b2BiTransformerEdiTypeX12DetailsToTerraform(struct!.x12),
   }
 }
 
@@ -1472,10 +1363,10 @@ export function b2BiTransformerInputConversionFormatOptionsToHclTerraform(struct
   }
   const attrs = {
     x12: {
-      value: b2BiTransformerInputConversionFormatOptionsX12ToHclTerraform(struct!.x12),
+      value: b2BiTransformerEdiTypeX12DetailsToHclTerraform(struct!.x12),
       isBlock: true,
       type: "struct",
-      storageClassType: "B2BiTransformerInputConversionFormatOptionsX12",
+      storageClassType: "B2BiTransformerEdiTypeX12Details",
     },
   };
 
@@ -1526,7 +1417,7 @@ export class B2BiTransformerInputConversionFormatOptionsOutputReference extends 
   }
 
   // x12 - computed: true, optional: true, required: false
-  private _x12 = new B2BiTransformerInputConversionFormatOptionsX12OutputReference(this, "x12");
+  private _x12 = new B2BiTransformerEdiTypeX12DetailsOutputReference(this, "x12");
   public get x12() {
     return this._x12;
   }
@@ -1537,7 +1428,7 @@ export class B2BiTransformerInputConversionFormatOptionsOutputReference extends 
     this._x12.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get x12Input() {
+  public get x12Input(): B2BiTransformerInputConversionFormatOptionsX12 | cdktn.IResolvable | undefined {
     return this._x12.internalValue;
   }
 }
@@ -1836,91 +1727,11 @@ export interface B2BiTransformerOutputConversionAdvancedOptionsX12SplitOptions {
 }
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12SplitOptionsToTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12SplitOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    split_by: cdktn.stringToTerraform(struct!.splitBy),
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12SplitOptionsToTerraform(struct);
 }
-
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12SplitOptionsToHclTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12SplitOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    split_by: {
-      value: cdktn.stringToHclTerraform(struct!.splitBy),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiTransformerOutputConversionAdvancedOptionsX12SplitOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): B2BiTransformerOutputConversionAdvancedOptionsX12SplitOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._splitBy !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.splitBy = this._splitBy;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiTransformerOutputConversionAdvancedOptionsX12SplitOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._splitBy = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._splitBy = value.splitBy;
-    }
-  }
-
-  // split_by - computed: true, optional: true, required: false
-  private _splitBy?: string; 
-  public get splitBy() {
-    return this.getStringAttribute('split_by');
-  }
-  public set splitBy(value: string) {
-    this._splitBy = value;
-  }
-  public resetSplitBy() {
-    this._splitBy = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get splitByInput() {
-    return this._splitBy;
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12SplitOptionsToHclTerraform(struct);
 }
 export interface B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule {
   /**
@@ -1938,149 +1749,11 @@ export interface B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOpti
 }
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleToTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    codes_to_add: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.codesToAdd),
-    codes_to_remove: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.codesToRemove),
-    element_id: cdktn.stringToTerraform(struct!.elementId),
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleToTerraform(struct);
 }
-
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleToHclTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    codes_to_add: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.codesToAdd),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    codes_to_remove: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.codesToRemove),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    element_id: {
-      value: cdktn.stringToHclTerraform(struct!.elementId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._codesToAdd !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.codesToAdd = this._codesToAdd;
-    }
-    if (this._codesToRemove !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.codesToRemove = this._codesToRemove;
-    }
-    if (this._elementId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.elementId = this._elementId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._codesToAdd = undefined;
-      this._codesToRemove = undefined;
-      this._elementId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._codesToAdd = value.codesToAdd;
-      this._codesToRemove = value.codesToRemove;
-      this._elementId = value.elementId;
-    }
-  }
-
-  // codes_to_add - computed: true, optional: true, required: false
-  private _codesToAdd?: string[]; 
-  public get codesToAdd() {
-    return this.getListAttribute('codes_to_add');
-  }
-  public set codesToAdd(value: string[]) {
-    this._codesToAdd = value;
-  }
-  public resetCodesToAdd() {
-    this._codesToAdd = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get codesToAddInput() {
-    return this._codesToAdd;
-  }
-
-  // codes_to_remove - computed: true, optional: true, required: false
-  private _codesToRemove?: string[]; 
-  public get codesToRemove() {
-    return this.getListAttribute('codes_to_remove');
-  }
-  public set codesToRemove(value: string[]) {
-    this._codesToRemove = value;
-  }
-  public resetCodesToRemove() {
-    this._codesToRemove = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get codesToRemoveInput() {
-    return this._codesToRemove;
-  }
-
-  // element_id - computed: true, optional: true, required: false
-  private _elementId?: string; 
-  public get elementId() {
-    return this.getStringAttribute('element_id');
-  }
-  public set elementId(value: string) {
-    this._elementId = value;
-  }
-  public resetElementId() {
-    this._elementId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get elementIdInput() {
-    return this._elementId;
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleToHclTerraform(struct);
 }
 export interface B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule {
   /**
@@ -2098,149 +1771,11 @@ export interface B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOpti
 }
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleToTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    element_id: cdktn.stringToTerraform(struct!.elementId),
-    max_length: cdktn.numberToTerraform(struct!.maxLength),
-    min_length: cdktn.numberToTerraform(struct!.minLength),
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleToTerraform(struct);
 }
-
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleToHclTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    element_id: {
-      value: cdktn.stringToHclTerraform(struct!.elementId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    max_length: {
-      value: cdktn.numberToHclTerraform(struct!.maxLength),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_length: {
-      value: cdktn.numberToHclTerraform(struct!.minLength),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._elementId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.elementId = this._elementId;
-    }
-    if (this._maxLength !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxLength = this._maxLength;
-    }
-    if (this._minLength !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minLength = this._minLength;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._elementId = undefined;
-      this._maxLength = undefined;
-      this._minLength = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._elementId = value.elementId;
-      this._maxLength = value.maxLength;
-      this._minLength = value.minLength;
-    }
-  }
-
-  // element_id - computed: true, optional: true, required: false
-  private _elementId?: string; 
-  public get elementId() {
-    return this.getStringAttribute('element_id');
-  }
-  public set elementId(value: string) {
-    this._elementId = value;
-  }
-  public resetElementId() {
-    this._elementId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get elementIdInput() {
-    return this._elementId;
-  }
-
-  // max_length - computed: true, optional: true, required: false
-  private _maxLength?: number; 
-  public get maxLength() {
-    return this.getNumberAttribute('max_length');
-  }
-  public set maxLength(value: number) {
-    this._maxLength = value;
-  }
-  public resetMaxLength() {
-    this._maxLength = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxLengthInput() {
-    return this._maxLength;
-  }
-
-  // min_length - computed: true, optional: true, required: false
-  private _minLength?: number; 
-  public get minLength() {
-    return this.getNumberAttribute('min_length');
-  }
-  public set minLength(value: number) {
-    this._minLength = value;
-  }
-  public resetMinLength() {
-    this._minLength = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minLengthInput() {
-    return this._minLength;
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleToHclTerraform(struct);
 }
 export interface B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule {
   /**
@@ -2254,120 +1789,11 @@ export interface B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOpti
 }
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleToTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    element_position: cdktn.stringToTerraform(struct!.elementPosition),
-    requirement: cdktn.stringToTerraform(struct!.requirement),
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleToTerraform(struct);
 }
-
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleToHclTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    element_position: {
-      value: cdktn.stringToHclTerraform(struct!.elementPosition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    requirement: {
-      value: cdktn.stringToHclTerraform(struct!.requirement),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._elementPosition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.elementPosition = this._elementPosition;
-    }
-    if (this._requirement !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requirement = this._requirement;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._elementPosition = undefined;
-      this._requirement = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._elementPosition = value.elementPosition;
-      this._requirement = value.requirement;
-    }
-  }
-
-  // element_position - computed: true, optional: true, required: false
-  private _elementPosition?: string; 
-  public get elementPosition() {
-    return this.getStringAttribute('element_position');
-  }
-  public set elementPosition(value: string) {
-    this._elementPosition = value;
-  }
-  public resetElementPosition() {
-    this._elementPosition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get elementPositionInput() {
-    return this._elementPosition;
-  }
-
-  // requirement - computed: true, optional: true, required: false
-  private _requirement?: string; 
-  public get requirement() {
-    return this.getStringAttribute('requirement');
-  }
-  public set requirement(value: string) {
-    this._requirement = value;
-  }
-  public resetRequirement() {
-    this._requirement = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requirementInput() {
-    return this._requirement;
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleToHclTerraform(struct);
 }
 export interface B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules {
   /**
@@ -2385,171 +1811,11 @@ export interface B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOpti
 }
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesToTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    code_list_validation_rule: b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleToTerraform(struct!.codeListValidationRule),
-    element_length_validation_rule: b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleToTerraform(struct!.elementLengthValidationRule),
-    element_requirement_validation_rule: b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleToTerraform(struct!.elementRequirementValidationRule),
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesToTerraform(struct);
 }
-
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesToHclTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    code_list_validation_rule: {
-      value: b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleToHclTerraform(struct!.codeListValidationRule),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule",
-    },
-    element_length_validation_rule: {
-      value: b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleToHclTerraform(struct!.elementLengthValidationRule),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule",
-    },
-    element_requirement_validation_rule: {
-      value: b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleToHclTerraform(struct!.elementRequirementValidationRule),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._codeListValidationRule?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.codeListValidationRule = this._codeListValidationRule?.internalValue;
-    }
-    if (this._elementLengthValidationRule?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.elementLengthValidationRule = this._elementLengthValidationRule?.internalValue;
-    }
-    if (this._elementRequirementValidationRule?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.elementRequirementValidationRule = this._elementRequirementValidationRule?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._codeListValidationRule.internalValue = undefined;
-      this._elementLengthValidationRule.internalValue = undefined;
-      this._elementRequirementValidationRule.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._codeListValidationRule.internalValue = value.codeListValidationRule;
-      this._elementLengthValidationRule.internalValue = value.elementLengthValidationRule;
-      this._elementRequirementValidationRule.internalValue = value.elementRequirementValidationRule;
-    }
-  }
-
-  // code_list_validation_rule - computed: true, optional: true, required: false
-  private _codeListValidationRule = new B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleOutputReference(this, "code_list_validation_rule");
-  public get codeListValidationRule() {
-    return this._codeListValidationRule;
-  }
-  public putCodeListValidationRule(value: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule) {
-    this._codeListValidationRule.internalValue = value;
-  }
-  public resetCodeListValidationRule() {
-    this._codeListValidationRule.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get codeListValidationRuleInput() {
-    return this._codeListValidationRule.internalValue;
-  }
-
-  // element_length_validation_rule - computed: true, optional: true, required: false
-  private _elementLengthValidationRule = new B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleOutputReference(this, "element_length_validation_rule");
-  public get elementLengthValidationRule() {
-    return this._elementLengthValidationRule;
-  }
-  public putElementLengthValidationRule(value: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule) {
-    this._elementLengthValidationRule.internalValue = value;
-  }
-  public resetElementLengthValidationRule() {
-    this._elementLengthValidationRule.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get elementLengthValidationRuleInput() {
-    return this._elementLengthValidationRule.internalValue;
-  }
-
-  // element_requirement_validation_rule - computed: true, optional: true, required: false
-  private _elementRequirementValidationRule = new B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleOutputReference(this, "element_requirement_validation_rule");
-  public get elementRequirementValidationRule() {
-    return this._elementRequirementValidationRule;
-  }
-  public putElementRequirementValidationRule(value: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule) {
-    this._elementRequirementValidationRule.internalValue = value;
-  }
-  public resetElementRequirementValidationRule() {
-    this._elementRequirementValidationRule.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get elementRequirementValidationRuleInput() {
-    return this._elementRequirementValidationRule.internalValue;
-  }
-}
-
-export class B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesList extends cdktn.ComplexList {
-  public internalValue? : B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesOutputReference {
-    return new B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesToHclTerraform(struct);
 }
 export interface B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions {
   /**
@@ -2559,91 +1825,11 @@ export interface B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOpti
 }
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsToTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    validation_rules: cdktn.listMapper(b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesToTerraform, false)(struct!.validationRules),
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsToTerraform(struct);
 }
-
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsToHclTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    validation_rules: {
-      value: cdktn.listMapperHcl(b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesToHclTerraform, false)(struct!.validationRules),
-      isBlock: true,
-      type: "list",
-      storageClassType: "B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._validationRules?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.validationRules = this._validationRules?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._validationRules.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._validationRules.internalValue = value.validationRules;
-    }
-  }
-
-  // validation_rules - computed: true, optional: true, required: false
-  private _validationRules = new B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesList(this, "validation_rules", false);
-  public get validationRules() {
-    return this._validationRules;
-  }
-  public putValidationRules(value: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules[] | cdktn.IResolvable) {
-    this._validationRules.internalValue = value;
-  }
-  public resetValidationRules() {
-    this._validationRules.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get validationRulesInput() {
-    return this._validationRules.internalValue;
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsToHclTerraform(struct);
 }
 export interface B2BiTransformerOutputConversionAdvancedOptionsX12 {
   /**
@@ -2657,120 +1843,11 @@ export interface B2BiTransformerOutputConversionAdvancedOptionsX12 {
 }
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ToTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    split_options: b2BiTransformerOutputConversionAdvancedOptionsX12SplitOptionsToTerraform(struct!.splitOptions),
-    validation_options: b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsToTerraform(struct!.validationOptions),
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ToTerraform(struct);
 }
-
 
 export function b2BiTransformerOutputConversionAdvancedOptionsX12ToHclTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptionsX12 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    split_options: {
-      value: b2BiTransformerOutputConversionAdvancedOptionsX12SplitOptionsToHclTerraform(struct!.splitOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "B2BiTransformerOutputConversionAdvancedOptionsX12SplitOptions",
-    },
-    validation_options: {
-      value: b2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsToHclTerraform(struct!.validationOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiTransformerOutputConversionAdvancedOptionsX12OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): B2BiTransformerOutputConversionAdvancedOptionsX12 | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._splitOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.splitOptions = this._splitOptions?.internalValue;
-    }
-    if (this._validationOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.validationOptions = this._validationOptions?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiTransformerOutputConversionAdvancedOptionsX12 | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._splitOptions.internalValue = undefined;
-      this._validationOptions.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._splitOptions.internalValue = value.splitOptions;
-      this._validationOptions.internalValue = value.validationOptions;
-    }
-  }
-
-  // split_options - computed: true, optional: true, required: false
-  private _splitOptions = new B2BiTransformerOutputConversionAdvancedOptionsX12SplitOptionsOutputReference(this, "split_options");
-  public get splitOptions() {
-    return this._splitOptions;
-  }
-  public putSplitOptions(value: B2BiTransformerOutputConversionAdvancedOptionsX12SplitOptions) {
-    this._splitOptions.internalValue = value;
-  }
-  public resetSplitOptions() {
-    this._splitOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get splitOptionsInput() {
-    return this._splitOptions.internalValue;
-  }
-
-  // validation_options - computed: true, optional: true, required: false
-  private _validationOptions = new B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsOutputReference(this, "validation_options");
-  public get validationOptions() {
-    return this._validationOptions;
-  }
-  public putValidationOptions(value: B2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions) {
-    this._validationOptions.internalValue = value;
-  }
-  public resetValidationOptions() {
-    this._validationOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get validationOptionsInput() {
-    return this._validationOptions.internalValue;
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsX12ToHclTerraform(struct);
 }
 export interface B2BiTransformerOutputConversionAdvancedOptions {
   /**
@@ -2780,91 +1857,11 @@ export interface B2BiTransformerOutputConversionAdvancedOptions {
 }
 
 export function b2BiTransformerOutputConversionAdvancedOptionsToTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    x12: b2BiTransformerOutputConversionAdvancedOptionsX12ToTerraform(struct!.x12),
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsToTerraform(struct);
 }
-
 
 export function b2BiTransformerOutputConversionAdvancedOptionsToHclTerraform(struct?: B2BiTransformerOutputConversionAdvancedOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    x12: {
-      value: b2BiTransformerOutputConversionAdvancedOptionsX12ToHclTerraform(struct!.x12),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "B2BiTransformerOutputConversionAdvancedOptionsX12",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiTransformerOutputConversionAdvancedOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): B2BiTransformerOutputConversionAdvancedOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._x12?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.x12 = this._x12?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiTransformerOutputConversionAdvancedOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._x12.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._x12.internalValue = value.x12;
-    }
-  }
-
-  // x12 - computed: true, optional: true, required: false
-  private _x12 = new B2BiTransformerOutputConversionAdvancedOptionsX12OutputReference(this, "x12");
-  public get x12() {
-    return this._x12;
-  }
-  public putX12(value: B2BiTransformerOutputConversionAdvancedOptionsX12) {
-    this._x12.internalValue = value;
-  }
-  public resetX12() {
-    this._x12.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get x12Input() {
-    return this._x12.internalValue;
-  }
+  return b2BiTransformerInputConversionAdvancedOptionsToHclTerraform(struct);
 }
 export interface B2BiTransformerOutputConversionFormatOptionsX12 {
   /**
@@ -2878,120 +1875,11 @@ export interface B2BiTransformerOutputConversionFormatOptionsX12 {
 }
 
 export function b2BiTransformerOutputConversionFormatOptionsX12ToTerraform(struct?: B2BiTransformerOutputConversionFormatOptionsX12 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    transaction_set: cdktn.stringToTerraform(struct!.transactionSet),
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+  return b2BiTransformerEdiTypeX12DetailsToTerraform(struct);
 }
-
 
 export function b2BiTransformerOutputConversionFormatOptionsX12ToHclTerraform(struct?: B2BiTransformerOutputConversionFormatOptionsX12 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    transaction_set: {
-      value: cdktn.stringToHclTerraform(struct!.transactionSet),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiTransformerOutputConversionFormatOptionsX12OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): B2BiTransformerOutputConversionFormatOptionsX12 | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._transactionSet !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.transactionSet = this._transactionSet;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiTransformerOutputConversionFormatOptionsX12 | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._transactionSet = undefined;
-      this._version = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._transactionSet = value.transactionSet;
-      this._version = value.version;
-    }
-  }
-
-  // transaction_set - computed: true, optional: true, required: false
-  private _transactionSet?: string; 
-  public get transactionSet() {
-    return this.getStringAttribute('transaction_set');
-  }
-  public set transactionSet(value: string) {
-    this._transactionSet = value;
-  }
-  public resetTransactionSet() {
-    this._transactionSet = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get transactionSetInput() {
-    return this._transactionSet;
-  }
-
-  // version - computed: true, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+  return b2BiTransformerEdiTypeX12DetailsToHclTerraform(struct);
 }
 export interface B2BiTransformerOutputConversionFormatOptions {
   /**
@@ -3001,91 +1889,11 @@ export interface B2BiTransformerOutputConversionFormatOptions {
 }
 
 export function b2BiTransformerOutputConversionFormatOptionsToTerraform(struct?: B2BiTransformerOutputConversionFormatOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    x12: b2BiTransformerOutputConversionFormatOptionsX12ToTerraform(struct!.x12),
-  }
+  return b2BiTransformerInputConversionFormatOptionsToTerraform(struct);
 }
-
 
 export function b2BiTransformerOutputConversionFormatOptionsToHclTerraform(struct?: B2BiTransformerOutputConversionFormatOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    x12: {
-      value: b2BiTransformerOutputConversionFormatOptionsX12ToHclTerraform(struct!.x12),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "B2BiTransformerOutputConversionFormatOptionsX12",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiTransformerOutputConversionFormatOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): B2BiTransformerOutputConversionFormatOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._x12?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.x12 = this._x12?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiTransformerOutputConversionFormatOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._x12.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._x12.internalValue = value.x12;
-    }
-  }
-
-  // x12 - computed: true, optional: true, required: false
-  private _x12 = new B2BiTransformerOutputConversionFormatOptionsX12OutputReference(this, "x12");
-  public get x12() {
-    return this._x12;
-  }
-  public putX12(value: B2BiTransformerOutputConversionFormatOptionsX12) {
-    this._x12.internalValue = value;
-  }
-  public resetX12() {
-    this._x12.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get x12Input() {
-    return this._x12.internalValue;
-  }
+  return b2BiTransformerInputConversionFormatOptionsToHclTerraform(struct);
 }
 export interface B2BiTransformerOutputConversion {
   /**
@@ -3108,8 +1916,8 @@ export function b2BiTransformerOutputConversionToTerraform(struct?: B2BiTransfor
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    advanced_options: b2BiTransformerOutputConversionAdvancedOptionsToTerraform(struct!.advancedOptions),
-    format_options: b2BiTransformerOutputConversionFormatOptionsToTerraform(struct!.formatOptions),
+    advanced_options: b2BiTransformerInputConversionAdvancedOptionsToTerraform(struct!.advancedOptions),
+    format_options: b2BiTransformerInputConversionFormatOptionsToTerraform(struct!.formatOptions),
     to_format: cdktn.stringToTerraform(struct!.toFormat),
   }
 }
@@ -3122,16 +1930,16 @@ export function b2BiTransformerOutputConversionToHclTerraform(struct?: B2BiTrans
   }
   const attrs = {
     advanced_options: {
-      value: b2BiTransformerOutputConversionAdvancedOptionsToHclTerraform(struct!.advancedOptions),
+      value: b2BiTransformerInputConversionAdvancedOptionsToHclTerraform(struct!.advancedOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "B2BiTransformerOutputConversionAdvancedOptions",
+      storageClassType: "B2BiTransformerInputConversionAdvancedOptions",
     },
     format_options: {
-      value: b2BiTransformerOutputConversionFormatOptionsToHclTerraform(struct!.formatOptions),
+      value: b2BiTransformerInputConversionFormatOptionsToHclTerraform(struct!.formatOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "B2BiTransformerOutputConversionFormatOptions",
+      storageClassType: "B2BiTransformerInputConversionFormatOptions",
     },
     to_format: {
       value: cdktn.stringToHclTerraform(struct!.toFormat),
@@ -3200,7 +2008,7 @@ export class B2BiTransformerOutputConversionOutputReference extends cdktn.Comple
   }
 
   // advanced_options - computed: true, optional: true, required: false
-  private _advancedOptions = new B2BiTransformerOutputConversionAdvancedOptionsOutputReference(this, "advanced_options");
+  private _advancedOptions = new B2BiTransformerInputConversionAdvancedOptionsOutputReference(this, "advanced_options");
   public get advancedOptions() {
     return this._advancedOptions;
   }
@@ -3211,12 +2019,12 @@ export class B2BiTransformerOutputConversionOutputReference extends cdktn.Comple
     this._advancedOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get advancedOptionsInput() {
+  public get advancedOptionsInput(): B2BiTransformerOutputConversionAdvancedOptions | cdktn.IResolvable | undefined {
     return this._advancedOptions.internalValue;
   }
 
   // format_options - computed: true, optional: true, required: false
-  private _formatOptions = new B2BiTransformerOutputConversionFormatOptionsOutputReference(this, "format_options");
+  private _formatOptions = new B2BiTransformerInputConversionFormatOptionsOutputReference(this, "format_options");
   public get formatOptions() {
     return this._formatOptions;
   }
@@ -3227,7 +2035,7 @@ export class B2BiTransformerOutputConversionOutputReference extends cdktn.Comple
     this._formatOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get formatOptionsInput() {
+  public get formatOptionsInput(): B2BiTransformerOutputConversionFormatOptions | cdktn.IResolvable | undefined {
     return this._formatOptions.internalValue;
   }
 

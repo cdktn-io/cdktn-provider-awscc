@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2RouteResponse.DataAwsccApigatewayv2RouteResponse.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2routeresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2routeresponse"
 
 dataawsccapigatewayv2routeresponse.NewDataAwsccApigatewayv2RouteResponse(scope Construct, id *string, config DataAwsccApigatewayv2RouteResponseConfig) DataAwsccApigatewayv2RouteResponse
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApigatewayv2RouteResponse.DataAwsccApigatewayv2RouteResponse.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2routeresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2routeresponse"
 
 dataawsccapigatewayv2routeresponse.DataAwsccApigatewayv2RouteResponse_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApigatewayv2RouteResponse.DataAwsccApigatewayv2RouteResponse.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2routeresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2routeresponse"
 
 dataawsccapigatewayv2routeresponse.DataAwsccApigatewayv2RouteResponse_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapigatewayv2routeresponse.DataAwsccApigatewayv2RouteResponse_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApigatewayv2RouteResponse.DataAwsccApigatewayv2RouteResponse.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2routeresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2routeresponse"
 
 dataawsccapigatewayv2routeresponse.DataAwsccApigatewayv2RouteResponse_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapigatewayv2routeresponse.DataAwsccApigatewayv2RouteResponse_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApigatewayv2RouteResponse.DataAwsccApigatewayv2RouteResponse.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2routeresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2routeresponse"
 
 dataawsccapigatewayv2routeresponse.DataAwsccApigatewayv2RouteResponse_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayv2RouteResponse.DataAwsccApigatewayv2RouteResponseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2routeresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2routeresponse"
 
 &dataawsccapigatewayv2routeresponse.DataAwsccApigatewayv2RouteResponseConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayv2RouteResponse.DataAwsccApigatewayv2RouteResponseResponseParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2routeresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2routeresponse"
 
 &dataawsccapigatewayv2routeresponse.DataAwsccApigatewayv2RouteResponseResponseParameters {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigateway
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2RouteResponse.DataAwsccApigatewayv2RouteResponseResponseParametersMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2routeresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2routeresponse"
 
 dataawsccapigatewayv2routeresponse.NewDataAwsccApigatewayv2RouteResponseResponseParametersMap(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApigatewayv2RouteResponseResponseParametersMap
 ```
@@ -971,7 +971,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2RouteResponse.DataAwsccApigatewayv2RouteResponseResponseParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2routeresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2routeresponse"
 
 dataawsccapigatewayv2routeresponse.NewDataAwsccApigatewayv2RouteResponseResponseParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) DataAwsccApigatewayv2RouteResponseResponseParametersOutputReference
 ```

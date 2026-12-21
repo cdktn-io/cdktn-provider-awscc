@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.syntheticsGroup.SyntheticsGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/syntheticsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/syntheticsgroup"
 
 syntheticsgroup.NewSyntheticsGroup(scope Construct, id *string, config SyntheticsGroupConfig) SyntheticsGroup
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.syntheticsGroup.SyntheticsGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/syntheticsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/syntheticsgroup"
 
 syntheticsgroup.SyntheticsGroup_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.syntheticsGroup.SyntheticsGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/syntheticsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/syntheticsgroup"
 
 syntheticsgroup.SyntheticsGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ syntheticsgroup.SyntheticsGroup_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.syntheticsGroup.SyntheticsGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/syntheticsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/syntheticsgroup"
 
 syntheticsgroup.SyntheticsGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ syntheticsgroup.SyntheticsGroup_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.syntheticsGroup.SyntheticsGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/syntheticsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/syntheticsgroup"
 
 syntheticsgroup.SyntheticsGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -839,7 +839,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.syntheticsGroup.SyntheticsGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/syntheticsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/syntheticsgroup"
 
 &syntheticsgroup.SyntheticsGroupConfig {
 	Connection: interface{},
@@ -985,7 +985,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.syntheticsGroup.SyntheticsGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/syntheticsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/syntheticsgroup"
 
 &syntheticsgroup.SyntheticsGroupTags {
 	Key: *string,
@@ -1041,7 +1041,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.syntheticsGroup.SyntheticsGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/syntheticsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/syntheticsgroup"
 
 syntheticsgroup.NewSyntheticsGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SyntheticsGroupTagsList
 ```
@@ -1201,7 +1201,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.syntheticsGroup.SyntheticsGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/syntheticsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/syntheticsgroup"
 
 syntheticsgroup.NewSyntheticsGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SyntheticsGroupTagsOutputReference
 ```

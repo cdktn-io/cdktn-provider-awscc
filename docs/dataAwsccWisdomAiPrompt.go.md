@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPrompt.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 dataawsccwisdomaiprompt.NewDataAwsccWisdomAiPrompt(scope Construct, id *string, config DataAwsccWisdomAiPromptConfig) DataAwsccWisdomAiPrompt
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPrompt.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 dataawsccwisdomaiprompt.DataAwsccWisdomAiPrompt_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPrompt.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 dataawsccwisdomaiprompt.DataAwsccWisdomAiPrompt_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccwisdomaiprompt.DataAwsccWisdomAiPrompt_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPrompt.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 dataawsccwisdomaiprompt.DataAwsccWisdomAiPrompt_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccwisdomaiprompt.DataAwsccWisdomAiPrompt_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPrompt.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 dataawsccwisdomaiprompt.DataAwsccWisdomAiPrompt_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPromptConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 &dataawsccwisdomaiprompt.DataAwsccWisdomAiPromptConfig {
 	Connection: interface{},
@@ -897,7 +897,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPromptInferenceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 &dataawsccwisdomaiprompt.DataAwsccWisdomAiPromptInferenceConfiguration {
 
@@ -910,7 +910,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaipr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPromptTemplateConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 &dataawsccwisdomaiprompt.DataAwsccWisdomAiPromptTemplateConfiguration {
 
@@ -923,7 +923,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaipr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 &dataawsccwisdomaiprompt.DataAwsccWisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfiguration {
 
@@ -938,7 +938,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaipr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPromptInferenceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 dataawsccwisdomaiprompt.NewDataAwsccWisdomAiPromptInferenceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccWisdomAiPromptInferenceConfigurationOutputReference
 ```
@@ -1231,7 +1231,7 @@ func InternalValue() DataAwsccWisdomAiPromptInferenceConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPromptTemplateConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 dataawsccwisdomaiprompt.NewDataAwsccWisdomAiPromptTemplateConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccWisdomAiPromptTemplateConfigurationOutputReference
 ```
@@ -1491,7 +1491,7 @@ func InternalValue() DataAwsccWisdomAiPromptTemplateConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomAiPrompt.DataAwsccWisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomaiprompt"
 
 dataawsccwisdomaiprompt.NewDataAwsccWisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccWisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfigurationOutputReference
 ```

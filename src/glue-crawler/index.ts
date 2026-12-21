@@ -1471,200 +1471,11 @@ export interface GlueCrawlerTargetsIcebergTargets {
 }
 
 export function glueCrawlerTargetsIcebergTargetsToTerraform(struct?: GlueCrawlerTargetsIcebergTargets | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    connection_name: cdktn.stringToTerraform(struct!.connectionName),
-    exclusions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.exclusions),
-    maximum_traversal_depth: cdktn.numberToTerraform(struct!.maximumTraversalDepth),
-    paths: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.paths),
-  }
+  return glueCrawlerTargetsHudiTargetsToTerraform(struct);
 }
-
 
 export function glueCrawlerTargetsIcebergTargetsToHclTerraform(struct?: GlueCrawlerTargetsIcebergTargets | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    connection_name: {
-      value: cdktn.stringToHclTerraform(struct!.connectionName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exclusions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.exclusions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    maximum_traversal_depth: {
-      value: cdktn.numberToHclTerraform(struct!.maximumTraversalDepth),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    paths: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.paths),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueCrawlerTargetsIcebergTargetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GlueCrawlerTargetsIcebergTargets | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._connectionName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.connectionName = this._connectionName;
-    }
-    if (this._exclusions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exclusions = this._exclusions;
-    }
-    if (this._maximumTraversalDepth !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maximumTraversalDepth = this._maximumTraversalDepth;
-    }
-    if (this._paths !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.paths = this._paths;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueCrawlerTargetsIcebergTargets | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._connectionName = undefined;
-      this._exclusions = undefined;
-      this._maximumTraversalDepth = undefined;
-      this._paths = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._connectionName = value.connectionName;
-      this._exclusions = value.exclusions;
-      this._maximumTraversalDepth = value.maximumTraversalDepth;
-      this._paths = value.paths;
-    }
-  }
-
-  // connection_name - computed: true, optional: true, required: false
-  private _connectionName?: string; 
-  public get connectionName() {
-    return this.getStringAttribute('connection_name');
-  }
-  public set connectionName(value: string) {
-    this._connectionName = value;
-  }
-  public resetConnectionName() {
-    this._connectionName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get connectionNameInput() {
-    return this._connectionName;
-  }
-
-  // exclusions - computed: true, optional: true, required: false
-  private _exclusions?: string[]; 
-  public get exclusions() {
-    return this.getListAttribute('exclusions');
-  }
-  public set exclusions(value: string[]) {
-    this._exclusions = value;
-  }
-  public resetExclusions() {
-    this._exclusions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exclusionsInput() {
-    return this._exclusions;
-  }
-
-  // maximum_traversal_depth - computed: true, optional: true, required: false
-  private _maximumTraversalDepth?: number; 
-  public get maximumTraversalDepth() {
-    return this.getNumberAttribute('maximum_traversal_depth');
-  }
-  public set maximumTraversalDepth(value: number) {
-    this._maximumTraversalDepth = value;
-  }
-  public resetMaximumTraversalDepth() {
-    this._maximumTraversalDepth = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maximumTraversalDepthInput() {
-    return this._maximumTraversalDepth;
-  }
-
-  // paths - computed: true, optional: true, required: false
-  private _paths?: string[]; 
-  public get paths() {
-    return this.getListAttribute('paths');
-  }
-  public set paths(value: string[]) {
-    this._paths = value;
-  }
-  public resetPaths() {
-    this._paths = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathsInput() {
-    return this._paths;
-  }
-}
-
-export class GlueCrawlerTargetsIcebergTargetsList extends cdktn.ComplexList {
-  public internalValue? : GlueCrawlerTargetsIcebergTargets[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GlueCrawlerTargetsIcebergTargetsOutputReference {
-    return new GlueCrawlerTargetsIcebergTargetsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return glueCrawlerTargetsHudiTargetsToHclTerraform(struct);
 }
 export interface GlueCrawlerTargetsJdbcTargets {
   /**
@@ -2398,7 +2209,7 @@ export function glueCrawlerTargetsToTerraform(struct?: GlueCrawlerTargets | cdkt
     delta_targets: cdktn.listMapper(glueCrawlerTargetsDeltaTargetsToTerraform, false)(struct!.deltaTargets),
     dynamo_db_targets: cdktn.listMapper(glueCrawlerTargetsDynamoDbTargetsToTerraform, false)(struct!.dynamoDbTargets),
     hudi_targets: cdktn.listMapper(glueCrawlerTargetsHudiTargetsToTerraform, false)(struct!.hudiTargets),
-    iceberg_targets: cdktn.listMapper(glueCrawlerTargetsIcebergTargetsToTerraform, false)(struct!.icebergTargets),
+    iceberg_targets: cdktn.listMapper(glueCrawlerTargetsHudiTargetsToTerraform, false)(struct!.icebergTargets),
     jdbc_targets: cdktn.listMapper(glueCrawlerTargetsJdbcTargetsToTerraform, false)(struct!.jdbcTargets),
     mongo_db_targets: cdktn.listMapper(glueCrawlerTargetsMongoDbTargetsToTerraform, false)(struct!.mongoDbTargets),
     s3_targets: cdktn.listMapper(glueCrawlerTargetsS3TargetsToTerraform, false)(struct!.s3Targets),
@@ -2437,10 +2248,10 @@ export function glueCrawlerTargetsToHclTerraform(struct?: GlueCrawlerTargets | c
       storageClassType: "GlueCrawlerTargetsHudiTargetsList",
     },
     iceberg_targets: {
-      value: cdktn.listMapperHcl(glueCrawlerTargetsIcebergTargetsToHclTerraform, false)(struct!.icebergTargets),
+      value: cdktn.listMapperHcl(glueCrawlerTargetsHudiTargetsToHclTerraform, false)(struct!.icebergTargets),
       isBlock: true,
       type: "list",
-      storageClassType: "GlueCrawlerTargetsIcebergTargetsList",
+      storageClassType: "GlueCrawlerTargetsHudiTargetsList",
     },
     jdbc_targets: {
       value: cdktn.listMapperHcl(glueCrawlerTargetsJdbcTargetsToHclTerraform, false)(struct!.jdbcTargets),
@@ -2615,7 +2426,7 @@ export class GlueCrawlerTargetsOutputReference extends cdktn.ComplexObject {
   }
 
   // iceberg_targets - computed: true, optional: true, required: false
-  private _icebergTargets = new GlueCrawlerTargetsIcebergTargetsList(this, "iceberg_targets", false);
+  private _icebergTargets = new GlueCrawlerTargetsHudiTargetsList(this, "iceberg_targets", false);
   public get icebergTargets() {
     return this._icebergTargets;
   }
@@ -2626,7 +2437,7 @@ export class GlueCrawlerTargetsOutputReference extends cdktn.ComplexObject {
     this._icebergTargets.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get icebergTargetsInput() {
+  public get icebergTargetsInput(): GlueCrawlerTargetsIcebergTargets[] | cdktn.IResolvable | undefined {
     return this._icebergTargets.internalValue;
   }
 

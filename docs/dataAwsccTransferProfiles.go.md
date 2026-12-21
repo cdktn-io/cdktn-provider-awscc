@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferProfiles.DataAwsccTransferProfiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferprofiles"
 
 dataawscctransferprofiles.NewDataAwsccTransferProfiles(scope Construct, id *string, config DataAwsccTransferProfilesConfig) DataAwsccTransferProfiles
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccTransferProfiles.DataAwsccTransferProfiles.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferprofiles"
 
 dataawscctransferprofiles.DataAwsccTransferProfiles_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccTransferProfiles.DataAwsccTransferProfiles.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferprofiles"
 
 dataawscctransferprofiles.DataAwsccTransferProfiles_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscctransferprofiles.DataAwsccTransferProfiles_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccTransferProfiles.DataAwsccTransferProfiles.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferprofiles"
 
 dataawscctransferprofiles.DataAwsccTransferProfiles_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscctransferprofiles.DataAwsccTransferProfiles_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccTransferProfiles.DataAwsccTransferProfiles.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferprofiles"
 
 dataawscctransferprofiles.DataAwsccTransferProfiles_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferProfiles.DataAwsccTransferProfilesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferprofiles"
 
 &dataawscctransferprofiles.DataAwsccTransferProfilesConfig {
 	Connection: interface{},

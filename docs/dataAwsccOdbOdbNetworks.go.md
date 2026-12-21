@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOdbOdbNetworks.DataAwsccOdbOdbNetworks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbodbnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbodbnetworks"
 
 dataawsccodbodbnetworks.NewDataAwsccOdbOdbNetworks(scope Construct, id *string, config DataAwsccOdbOdbNetworksConfig) DataAwsccOdbOdbNetworks
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOdbOdbNetworks.DataAwsccOdbOdbNetworks.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbodbnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbodbnetworks"
 
 dataawsccodbodbnetworks.DataAwsccOdbOdbNetworks_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOdbOdbNetworks.DataAwsccOdbOdbNetworks.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbodbnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbodbnetworks"
 
 dataawsccodbodbnetworks.DataAwsccOdbOdbNetworks_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccodbodbnetworks.DataAwsccOdbOdbNetworks_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOdbOdbNetworks.DataAwsccOdbOdbNetworks.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbodbnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbodbnetworks"
 
 dataawsccodbodbnetworks.DataAwsccOdbOdbNetworks_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccodbodbnetworks.DataAwsccOdbOdbNetworks_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOdbOdbNetworks.DataAwsccOdbOdbNetworks.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbodbnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbodbnetworks"
 
 dataawsccodbodbnetworks.DataAwsccOdbOdbNetworks_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOdbOdbNetworks.DataAwsccOdbOdbNetworksConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbodbnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbodbnetworks"
 
 &dataawsccodbodbnetworks.DataAwsccOdbOdbNetworksConfig {
 	Connection: interface{},

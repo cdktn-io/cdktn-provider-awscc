@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisChannels.DataAwsccKinesisChannels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesischannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesischannels"
 
 dataawscckinesischannels.NewDataAwsccKinesisChannels(scope Construct, id *string, config DataAwsccKinesisChannelsConfig) DataAwsccKinesisChannels
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKinesisChannels.DataAwsccKinesisChannels.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesischannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesischannels"
 
 dataawscckinesischannels.DataAwsccKinesisChannels_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKinesisChannels.DataAwsccKinesisChannels.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesischannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesischannels"
 
 dataawscckinesischannels.DataAwsccKinesisChannels_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckinesischannels.DataAwsccKinesisChannels_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKinesisChannels.DataAwsccKinesisChannels.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesischannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesischannels"
 
 dataawscckinesischannels.DataAwsccKinesisChannels_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckinesischannels.DataAwsccKinesisChannels_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKinesisChannels.DataAwsccKinesisChannels.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesischannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesischannels"
 
 dataawscckinesischannels.DataAwsccKinesisChannels_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKinesisChannels.DataAwsccKinesisChannelsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesischannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesischannels"
 
 &dataawscckinesischannels.DataAwsccKinesisChannelsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforce.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 sagemakerworkforce.NewSagemakerWorkforce(scope Construct, id *string, config SagemakerWorkforceConfig) SagemakerWorkforce
 ```
@@ -542,7 +542,7 @@ func ResetWorkforceVpcConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforce.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 sagemakerworkforce.SagemakerWorkforce_IsConstruct(x interface{}) *bool
 ```
@@ -574,7 +574,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforce.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 sagemakerworkforce.SagemakerWorkforce_IsTerraformElement(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ sagemakerworkforce.SagemakerWorkforce_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforce.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 sagemakerworkforce.SagemakerWorkforce_IsTerraformResource(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ sagemakerworkforce.SagemakerWorkforce_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforce.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 sagemakerworkforce.SagemakerWorkforce_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1018,7 +1018,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceCognitoConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 &sagemakerworkforce.SagemakerWorkforceCognitoConfig {
 	ClientId: *string,
@@ -1068,7 +1068,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 &sagemakerworkforce.SagemakerWorkforceConfig {
 	Connection: interface{},
@@ -1079,12 +1079,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	WorkforceName: *string,
-	CognitoConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerWorkforce.SagemakerWorkforceCognitoConfig,
+	CognitoConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerWorkforce.SagemakerWorkforceCognitoConfig,
 	IpAddressType: *string,
-	OidcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerWorkforce.SagemakerWorkforceOidcConfig,
-	SourceIpConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerWorkforce.SagemakerWorkforceSourceIpConfig,
+	OidcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerWorkforce.SagemakerWorkforceOidcConfig,
+	SourceIpConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerWorkforce.SagemakerWorkforceSourceIpConfig,
 	Tags: interface{},
-	WorkforceVpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerWorkforce.SagemakerWorkforceWorkforceVpcConfig,
+	WorkforceVpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerWorkforce.SagemakerWorkforceWorkforceVpcConfig,
 }
 ```
 
@@ -1284,7 +1284,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceOidcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 &sagemakerworkforce.SagemakerWorkforceOidcConfig {
 	AuthenticationRequestExtraParams: *map[string]*string,
@@ -1462,7 +1462,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceSourceIpConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 &sagemakerworkforce.SagemakerWorkforceSourceIpConfig {
 	Cidrs: *[]*string,
@@ -1496,7 +1496,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 &sagemakerworkforce.SagemakerWorkforceTags {
 	Key: *string,
@@ -1546,7 +1546,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceWorkforceVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 &sagemakerworkforce.SagemakerWorkforceWorkforceVpcConfig {
 	SecurityGroupIds: *[]*string,
@@ -1614,7 +1614,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceCognitoConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 sagemakerworkforce.NewSagemakerWorkforceCognitoConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerWorkforceCognitoConfigOutputReference
 ```
@@ -1921,7 +1921,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceOidcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 sagemakerworkforce.NewSagemakerWorkforceOidcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerWorkforceOidcConfigOutputReference
 ```
@@ -2460,7 +2460,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceSourceIpConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 sagemakerworkforce.NewSagemakerWorkforceSourceIpConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerWorkforceSourceIpConfigOutputReference
 ```
@@ -2738,7 +2738,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 sagemakerworkforce.NewSagemakerWorkforceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerWorkforceTagsList
 ```
@@ -2898,7 +2898,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 sagemakerworkforce.NewSagemakerWorkforceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerWorkforceTagsOutputReference
 ```
@@ -3223,7 +3223,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkforce.SagemakerWorkforceWorkforceVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerworkforce"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerworkforce"
 
 sagemakerworkforce.NewSagemakerWorkforceWorkforceVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerWorkforceWorkforceVpcConfigOutputReference
 ```

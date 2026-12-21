@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSignerProfilePermission.DataAwsccSignerProfilePermission.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsignerprofilepermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/signer/v3/dataawsccsignerprofilepermission"
 
 dataawsccsignerprofilepermission.NewDataAwsccSignerProfilePermission(scope Construct, id *string, config DataAwsccSignerProfilePermissionConfig) DataAwsccSignerProfilePermission
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSignerProfilePermission.DataAwsccSignerProfilePermission.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsignerprofilepermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/signer/v3/dataawsccsignerprofilepermission"
 
 dataawsccsignerprofilepermission.DataAwsccSignerProfilePermission_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSignerProfilePermission.DataAwsccSignerProfilePermission.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsignerprofilepermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/signer/v3/dataawsccsignerprofilepermission"
 
 dataawsccsignerprofilepermission.DataAwsccSignerProfilePermission_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsignerprofilepermission.DataAwsccSignerProfilePermission_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSignerProfilePermission.DataAwsccSignerProfilePermission.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsignerprofilepermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/signer/v3/dataawsccsignerprofilepermission"
 
 dataawsccsignerprofilepermission.DataAwsccSignerProfilePermission_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsignerprofilepermission.DataAwsccSignerProfilePermission_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSignerProfilePermission.DataAwsccSignerProfilePermission.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsignerprofilepermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/signer/v3/dataawsccsignerprofilepermission"
 
 dataawsccsignerprofilepermission.DataAwsccSignerProfilePermission_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSignerProfilePermission.DataAwsccSignerProfilePermissionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsignerprofilepermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/signer/v3/dataawsccsignerprofilepermission"
 
 &dataawsccsignerprofilepermission.DataAwsccSignerProfilePermissionConfig {
 	Connection: interface{},

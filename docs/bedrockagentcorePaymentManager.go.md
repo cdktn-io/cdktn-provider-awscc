@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManager.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.NewBedrockagentcorePaymentManager(scope Construct, id *string, config BedrockagentcorePaymentManagerConfig) BedrockagentcorePaymentManager
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManager.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.BedrockagentcorePaymentManager_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManager.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.BedrockagentcorePaymentManager_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ bedrockagentcorepaymentmanager.BedrockagentcorePaymentManager_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManager.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.BedrockagentcorePaymentManager_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ bedrockagentcorepaymentmanager.BedrockagentcorePaymentManager_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManager.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.BedrockagentcorePaymentManager_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -980,10 +980,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 &bedrockagentcorepaymentmanager.BedrockagentcorePaymentManagerAuthorizerConfiguration {
-	CustomJwtAuthorizer: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizer,
+	CustomJwtAuthorizer: github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizer,
 }
 ```
 
@@ -1012,7 +1012,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 &bedrockagentcorepaymentmanager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizer {
 	AllowedAudience: *[]*string,
@@ -1100,10 +1100,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaims.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 &bedrockagentcorepaymentmanager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaims {
-	AuthorizingClaimMatchValue: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValue,
+	AuthorizingClaimMatchValue: github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValue,
 	InboundTokenClaimName: *string,
 	InboundTokenClaimValueType: *string,
 }
@@ -1160,11 +1160,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 &bedrockagentcorepaymentmanager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValue {
 	ClaimMatchOperator: *string,
-	ClaimMatchValue: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValue,
+	ClaimMatchValue: github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValue,
 }
 ```
 
@@ -1206,7 +1206,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 &bedrockagentcorepaymentmanager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValue {
 	MatchValueString: *string,
@@ -1252,7 +1252,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 &bedrockagentcorepaymentmanager.BedrockagentcorePaymentManagerConfig {
 	Connection: interface{},
@@ -1265,7 +1265,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepay
 	AuthorizerType: *string,
 	Name: *string,
 	RoleArn: *string,
-	AuthorizerConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfiguration,
+	AuthorizerConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfiguration,
 	Description: *string,
 	Tags: interface{},
 }
@@ -1450,7 +1450,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 &bedrockagentcorepaymentmanager.BedrockagentcorePaymentManagerTags {
 	Key: *string,
@@ -1500,7 +1500,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerWorkloadIdentityDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 &bedrockagentcorepaymentmanager.BedrockagentcorePaymentManagerWorkloadIdentityDetails {
 
@@ -1515,7 +1515,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepay
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValueOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.NewBedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValueOutputReference
 ```
@@ -1822,7 +1822,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.NewBedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueOutputReference
 ```
@@ -2142,7 +2142,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.NewBedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsList
 ```
@@ -2302,7 +2302,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.NewBedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsOutputReference
 ```
@@ -2669,7 +2669,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.NewBedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockagentcorePaymentManagerAuthorizerConfigurationCustomJwtAuthorizerOutputReference
 ```
@@ -3076,7 +3076,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerAuthorizerConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.NewBedrockagentcorePaymentManagerAuthorizerConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockagentcorePaymentManagerAuthorizerConfigurationOutputReference
 ```
@@ -3367,7 +3367,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.NewBedrockagentcorePaymentManagerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockagentcorePaymentManagerTagsList
 ```
@@ -3527,7 +3527,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.NewBedrockagentcorePaymentManagerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockagentcorePaymentManagerTagsOutputReference
 ```
@@ -3852,7 +3852,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcorePaymentManager.BedrockagentcorePaymentManagerWorkloadIdentityDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockagentcorepaymentmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/bedrockagentcorepaymentmanager"
 
 bedrockagentcorepaymentmanager.NewBedrockagentcorePaymentManagerWorkloadIdentityDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockagentcorePaymentManagerWorkloadIdentityDetailsOutputReference
 ```

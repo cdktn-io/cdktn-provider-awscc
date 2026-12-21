@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPiPerfReports.DataAwsccPiPerfReports.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpiperfreports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pi/v3/dataawsccpiperfreports"
 
 dataawsccpiperfreports.NewDataAwsccPiPerfReports(scope Construct, id *string, config DataAwsccPiPerfReportsConfig) DataAwsccPiPerfReports
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccPiPerfReports.DataAwsccPiPerfReports.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpiperfreports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pi/v3/dataawsccpiperfreports"
 
 dataawsccpiperfreports.DataAwsccPiPerfReports_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccPiPerfReports.DataAwsccPiPerfReports.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpiperfreports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pi/v3/dataawsccpiperfreports"
 
 dataawsccpiperfreports.DataAwsccPiPerfReports_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccpiperfreports.DataAwsccPiPerfReports_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccPiPerfReports.DataAwsccPiPerfReports.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpiperfreports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pi/v3/dataawsccpiperfreports"
 
 dataawsccpiperfreports.DataAwsccPiPerfReports_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccpiperfreports.DataAwsccPiPerfReports_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccPiPerfReports.DataAwsccPiPerfReports.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpiperfreports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pi/v3/dataawsccpiperfreports"
 
 dataawsccpiperfreports.DataAwsccPiPerfReports_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPiPerfReports.DataAwsccPiPerfReportsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpiperfreports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pi/v3/dataawsccpiperfreports"
 
 &dataawsccpiperfreports.DataAwsccPiPerfReportsConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPiPerfReports.DataAwsccPiPerfReportsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpiperfreports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pi/v3/dataawsccpiperfreports"
 
 &dataawsccpiperfreports.DataAwsccPiPerfReportsTags {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpiperfrepo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPiPerfReports.DataAwsccPiPerfReportsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpiperfreports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pi/v3/dataawsccpiperfreports"
 
 dataawsccpiperfreports.NewDataAwsccPiPerfReportsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccPiPerfReportsTagsList
 ```
@@ -1006,7 +1006,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPiPerfReports.DataAwsccPiPerfReportsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpiperfreports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pi/v3/dataawsccpiperfreports"
 
 dataawsccpiperfreports.NewDataAwsccPiPerfReportsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccPiPerfReportsTagsOutputReference
 ```

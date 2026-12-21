@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapability.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapability(scope Construct, id *string, config EksCapabilityConfig) EksCapability
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.eksCapability.EksCapability.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.EksCapability_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.eksCapability.EksCapability.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.EksCapability_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ ekscapability.EksCapability_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.eksCapability.EksCapability.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.EksCapability_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ ekscapability.EksCapability_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.eksCapability.EksCapability.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.EksCapability_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -984,7 +984,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 &ekscapability.EksCapabilityConfig {
 	Connection: interface{},
@@ -999,7 +999,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
 	DeletePropagationPolicy: *string,
 	RoleArn: *string,
 	Type: *string,
-	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eksCapability.EksCapabilityConfiguration,
+	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3.eksCapability.EksCapabilityConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1208,11 +1208,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 &ekscapability.EksCapabilityConfiguration {
-	Ack: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eksCapability.EksCapabilityConfigurationAck,
-	ArgoCd: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eksCapability.EksCapabilityConfigurationArgoCd,
+	Ack: github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3.eksCapability.EksCapabilityConfigurationAck,
+	ArgoCd: github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3.eksCapability.EksCapabilityConfigurationArgoCd,
 }
 ```
 
@@ -1260,7 +1260,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationAck.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 &ekscapability.EksCapabilityConfigurationAck {
 	DisabledServices: *[]*string,
@@ -1310,13 +1310,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCd.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 &ekscapability.EksCapabilityConfigurationArgoCd {
-	AwsIdc: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eksCapability.EksCapabilityConfigurationArgoCdAwsIdc,
+	AwsIdc: github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3.eksCapability.EksCapabilityConfigurationArgoCdAwsIdc,
 	EndpointPrefix: *string,
 	Namespace: *string,
-	NetworkAccess: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.eksCapability.EksCapabilityConfigurationArgoCdNetworkAccess,
+	NetworkAccess: github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3.eksCapability.EksCapabilityConfigurationArgoCdNetworkAccess,
 	RbacRoleMappings: interface{},
 }
 ```
@@ -1416,7 +1416,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCdAwsIdc.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 &ekscapability.EksCapabilityConfigurationArgoCdAwsIdc {
 	IdcInstanceArn: *string,
@@ -1466,7 +1466,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCdNetworkAccess.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 &ekscapability.EksCapabilityConfigurationArgoCdNetworkAccess {
 	VpceIds: *[]*string,
@@ -1502,7 +1502,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCdRbacRoleMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 &ekscapability.EksCapabilityConfigurationArgoCdRbacRoleMappings {
 	Identities: interface{},
@@ -1554,7 +1554,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCdRbacRoleMappingsIdentities.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 &ekscapability.EksCapabilityConfigurationArgoCdRbacRoleMappingsIdentities {
 	Id: *string,
@@ -1607,7 +1607,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCapability.EksCapabilityTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 &ekscapability.EksCapabilityTags {
 	Key: *string,
@@ -1663,7 +1663,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationAckOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapabilityConfigurationAckOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EksCapabilityConfigurationAckOutputReference
 ```
@@ -1970,7 +1970,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCdAwsIdcOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapabilityConfigurationArgoCdAwsIdcOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EksCapabilityConfigurationArgoCdAwsIdcOutputReference
 ```
@@ -2288,7 +2288,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCdNetworkAccessOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapabilityConfigurationArgoCdNetworkAccessOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EksCapabilityConfigurationArgoCdNetworkAccessOutputReference
 ```
@@ -2566,7 +2566,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapabilityConfigurationArgoCdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EksCapabilityConfigurationArgoCdOutputReference
 ```
@@ -3010,7 +3010,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCdRbacRoleMappingsIdentitiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapabilityConfigurationArgoCdRbacRoleMappingsIdentitiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EksCapabilityConfigurationArgoCdRbacRoleMappingsIdentitiesList
 ```
@@ -3170,7 +3170,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCdRbacRoleMappingsIdentitiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapabilityConfigurationArgoCdRbacRoleMappingsIdentitiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EksCapabilityConfigurationArgoCdRbacRoleMappingsIdentitiesOutputReference
 ```
@@ -3495,7 +3495,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCdRbacRoleMappingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapabilityConfigurationArgoCdRbacRoleMappingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EksCapabilityConfigurationArgoCdRbacRoleMappingsList
 ```
@@ -3655,7 +3655,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationArgoCdRbacRoleMappingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapabilityConfigurationArgoCdRbacRoleMappingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EksCapabilityConfigurationArgoCdRbacRoleMappingsOutputReference
 ```
@@ -3993,7 +3993,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapabilityConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapabilityConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EksCapabilityConfigurationOutputReference
 ```
@@ -4326,7 +4326,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapabilityTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapabilityTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EksCapabilityTagsList
 ```
@@ -4486,7 +4486,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCapability.EksCapabilityTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscapability"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscapability"
 
 ekscapability.NewEksCapabilityTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EksCapabilityTagsOutputReference
 ```

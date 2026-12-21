@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53CidrCollection.DataAwsccRoute53CidrCollection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53cidrcollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53cidrcollection"
 
 dataawsccroute53cidrcollection.NewDataAwsccRoute53CidrCollection(scope Construct, id *string, config DataAwsccRoute53CidrCollectionConfig) DataAwsccRoute53CidrCollection
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53CidrCollection.DataAwsccRoute53CidrCollection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53cidrcollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53cidrcollection"
 
 dataawsccroute53cidrcollection.DataAwsccRoute53CidrCollection_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53CidrCollection.DataAwsccRoute53CidrCollection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53cidrcollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53cidrcollection"
 
 dataawsccroute53cidrcollection.DataAwsccRoute53CidrCollection_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53cidrcollection.DataAwsccRoute53CidrCollection_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53CidrCollection.DataAwsccRoute53CidrCollection.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53cidrcollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53cidrcollection"
 
 dataawsccroute53cidrcollection.DataAwsccRoute53CidrCollection_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53cidrcollection.DataAwsccRoute53CidrCollection_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53CidrCollection.DataAwsccRoute53CidrCollection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53cidrcollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53cidrcollection"
 
 dataawsccroute53cidrcollection.DataAwsccRoute53CidrCollection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53CidrCollection.DataAwsccRoute53CidrCollectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53cidrcollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53cidrcollection"
 
 &dataawsccroute53cidrcollection.DataAwsccRoute53CidrCollectionConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53CidrCollection.DataAwsccRoute53CidrCollectionLocations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53cidrcollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53cidrcollection"
 
 &dataawsccroute53cidrcollection.DataAwsccRoute53CidrCollectionLocations {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53cid
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53CidrCollection.DataAwsccRoute53CidrCollectionLocationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53cidrcollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53cidrcollection"
 
 dataawsccroute53cidrcollection.NewDataAwsccRoute53CidrCollectionLocationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRoute53CidrCollectionLocationsList
 ```
@@ -951,7 +951,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53CidrCollection.DataAwsccRoute53CidrCollectionLocationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53cidrcollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53cidrcollection"
 
 dataawsccroute53cidrcollection.NewDataAwsccRoute53CidrCollectionLocationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRoute53CidrCollectionLocationsOutputReference
 ```

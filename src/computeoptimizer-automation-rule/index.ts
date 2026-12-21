@@ -234,142 +234,11 @@ export interface ComputeoptimizerAutomationRuleCriteriaEbsVolumeType {
 }
 
 export function computeoptimizerAutomationRuleCriteriaEbsVolumeTypeToTerraform(struct?: ComputeoptimizerAutomationRuleCriteriaEbsVolumeType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return computeoptimizerAutomationRuleCriteriaRegionToTerraform(struct);
 }
-
 
 export function computeoptimizerAutomationRuleCriteriaEbsVolumeTypeToHclTerraform(struct?: ComputeoptimizerAutomationRuleCriteriaEbsVolumeType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeoptimizerAutomationRuleCriteriaEbsVolumeType | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeoptimizerAutomationRuleCriteriaEbsVolumeType | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._values = value.values;
-    }
-  }
-
-  // comparison - computed: true, optional: true, required: false
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  public resetComparison() {
-    this._comparison = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class ComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeList extends cdktn.ComplexList {
-  public internalValue? : ComputeoptimizerAutomationRuleCriteriaEbsVolumeType[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeOutputReference {
-    return new ComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeoptimizerAutomationRuleCriteriaRegionToHclTerraform(struct);
 }
 export interface ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings {
   /**
@@ -383,142 +252,11 @@ export interface ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings {
 }
 
 export function computeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsToTerraform(struct?: ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    values: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.values),
-  }
+  return computeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToTerraform(struct);
 }
-
 
 export function computeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsToHclTerraform(struct?: ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._values = value.values;
-    }
-  }
-
-  // comparison - computed: true, optional: true, required: false
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  public resetComparison() {
-    this._comparison = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: number[]; 
-  public get values() {
-    return this.getNumberListAttribute('values');
-  }
-  public set values(value: number[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsList extends cdktn.ComplexList {
-  public internalValue? : ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsOutputReference {
-    return new ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToHclTerraform(struct);
 }
 export interface ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays {
   /**
@@ -532,142 +270,11 @@ export interface ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays {
 }
 
 export function computeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysToTerraform(struct?: ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    values: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.values),
-  }
+  return computeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToTerraform(struct);
 }
-
 
 export function computeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysToHclTerraform(struct?: ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._values = value.values;
-    }
-  }
-
-  // comparison - computed: true, optional: true, required: false
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  public resetComparison() {
-    this._comparison = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: number[]; 
-  public get values() {
-    return this.getNumberListAttribute('values');
-  }
-  public set values(value: number[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysList extends cdktn.ComplexList {
-  public internalValue? : ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysOutputReference {
-    return new ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToHclTerraform(struct);
 }
 export interface ComputeoptimizerAutomationRuleCriteriaRegion {
   /**
@@ -830,142 +437,11 @@ export interface ComputeoptimizerAutomationRuleCriteriaResourceArn {
 }
 
 export function computeoptimizerAutomationRuleCriteriaResourceArnToTerraform(struct?: ComputeoptimizerAutomationRuleCriteriaResourceArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return computeoptimizerAutomationRuleCriteriaRegionToTerraform(struct);
 }
-
 
 export function computeoptimizerAutomationRuleCriteriaResourceArnToHclTerraform(struct?: ComputeoptimizerAutomationRuleCriteriaResourceArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeoptimizerAutomationRuleCriteriaResourceArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeoptimizerAutomationRuleCriteriaResourceArn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeoptimizerAutomationRuleCriteriaResourceArn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._values = value.values;
-    }
-  }
-
-  // comparison - computed: true, optional: true, required: false
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  public resetComparison() {
-    this._comparison = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class ComputeoptimizerAutomationRuleCriteriaResourceArnList extends cdktn.ComplexList {
-  public internalValue? : ComputeoptimizerAutomationRuleCriteriaResourceArn[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeoptimizerAutomationRuleCriteriaResourceArnOutputReference {
-    return new ComputeoptimizerAutomationRuleCriteriaResourceArnOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeoptimizerAutomationRuleCriteriaRegionToHclTerraform(struct);
 }
 export interface ComputeoptimizerAutomationRuleCriteriaResourceTag {
   /**
@@ -1161,142 +637,11 @@ export interface ComputeoptimizerAutomationRuleCriteriaRestartNeeded {
 }
 
 export function computeoptimizerAutomationRuleCriteriaRestartNeededToTerraform(struct?: ComputeoptimizerAutomationRuleCriteriaRestartNeeded | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return computeoptimizerAutomationRuleCriteriaRegionToTerraform(struct);
 }
-
 
 export function computeoptimizerAutomationRuleCriteriaRestartNeededToHclTerraform(struct?: ComputeoptimizerAutomationRuleCriteriaRestartNeeded | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ComputeoptimizerAutomationRuleCriteriaRestartNeededOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ComputeoptimizerAutomationRuleCriteriaRestartNeeded | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ComputeoptimizerAutomationRuleCriteriaRestartNeeded | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._values = value.values;
-    }
-  }
-
-  // comparison - computed: true, optional: true, required: false
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  public resetComparison() {
-    this._comparison = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class ComputeoptimizerAutomationRuleCriteriaRestartNeededList extends cdktn.ComplexList {
-  public internalValue? : ComputeoptimizerAutomationRuleCriteriaRestartNeeded[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ComputeoptimizerAutomationRuleCriteriaRestartNeededOutputReference {
-    return new ComputeoptimizerAutomationRuleCriteriaRestartNeededOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return computeoptimizerAutomationRuleCriteriaRegionToHclTerraform(struct);
 }
 export interface ComputeoptimizerAutomationRuleCriteria {
   /**
@@ -1340,13 +685,13 @@ export function computeoptimizerAutomationRuleCriteriaToTerraform(struct?: Compu
   }
   return {
     ebs_volume_size_in_gib: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToTerraform, false)(struct!.ebsVolumeSizeInGib),
-    ebs_volume_type: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaEbsVolumeTypeToTerraform, false)(struct!.ebsVolumeType),
-    estimated_monthly_savings: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsToTerraform, false)(struct!.estimatedMonthlySavings),
-    look_back_period_in_days: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysToTerraform, false)(struct!.lookBackPeriodInDays),
+    ebs_volume_type: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaRegionToTerraform, false)(struct!.ebsVolumeType),
+    estimated_monthly_savings: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToTerraform, false)(struct!.estimatedMonthlySavings),
+    look_back_period_in_days: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToTerraform, false)(struct!.lookBackPeriodInDays),
     region: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaRegionToTerraform, false)(struct!.region),
-    resource_arn: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaResourceArnToTerraform, false)(struct!.resourceArn),
+    resource_arn: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaRegionToTerraform, false)(struct!.resourceArn),
     resource_tag: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaResourceTagToTerraform, false)(struct!.resourceTag),
-    restart_needed: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaRestartNeededToTerraform, false)(struct!.restartNeeded),
+    restart_needed: cdktn.listMapper(computeoptimizerAutomationRuleCriteriaRegionToTerraform, false)(struct!.restartNeeded),
   }
 }
 
@@ -1364,22 +709,22 @@ export function computeoptimizerAutomationRuleCriteriaToHclTerraform(struct?: Co
       storageClassType: "ComputeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibList",
     },
     ebs_volume_type: {
-      value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaEbsVolumeTypeToHclTerraform, false)(struct!.ebsVolumeType),
+      value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaRegionToHclTerraform, false)(struct!.ebsVolumeType),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeList",
+      storageClassType: "ComputeoptimizerAutomationRuleCriteriaRegionList",
     },
     estimated_monthly_savings: {
-      value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsToHclTerraform, false)(struct!.estimatedMonthlySavings),
+      value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToHclTerraform, false)(struct!.estimatedMonthlySavings),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsList",
+      storageClassType: "ComputeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibList",
     },
     look_back_period_in_days: {
-      value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysToHclTerraform, false)(struct!.lookBackPeriodInDays),
+      value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToHclTerraform, false)(struct!.lookBackPeriodInDays),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysList",
+      storageClassType: "ComputeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibList",
     },
     region: {
       value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaRegionToHclTerraform, false)(struct!.region),
@@ -1388,10 +733,10 @@ export function computeoptimizerAutomationRuleCriteriaToHclTerraform(struct?: Co
       storageClassType: "ComputeoptimizerAutomationRuleCriteriaRegionList",
     },
     resource_arn: {
-      value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaResourceArnToHclTerraform, false)(struct!.resourceArn),
+      value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaRegionToHclTerraform, false)(struct!.resourceArn),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeoptimizerAutomationRuleCriteriaResourceArnList",
+      storageClassType: "ComputeoptimizerAutomationRuleCriteriaRegionList",
     },
     resource_tag: {
       value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaResourceTagToHclTerraform, false)(struct!.resourceTag),
@@ -1400,10 +745,10 @@ export function computeoptimizerAutomationRuleCriteriaToHclTerraform(struct?: Co
       storageClassType: "ComputeoptimizerAutomationRuleCriteriaResourceTagList",
     },
     restart_needed: {
-      value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaRestartNeededToHclTerraform, false)(struct!.restartNeeded),
+      value: cdktn.listMapperHcl(computeoptimizerAutomationRuleCriteriaRegionToHclTerraform, false)(struct!.restartNeeded),
       isBlock: true,
       type: "list",
-      storageClassType: "ComputeoptimizerAutomationRuleCriteriaRestartNeededList",
+      storageClassType: "ComputeoptimizerAutomationRuleCriteriaRegionList",
     },
   };
 
@@ -1512,7 +857,7 @@ export class ComputeoptimizerAutomationRuleCriteriaOutputReference extends cdktn
   }
 
   // ebs_volume_type - computed: true, optional: true, required: false
-  private _ebsVolumeType = new ComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeList(this, "ebs_volume_type", false);
+  private _ebsVolumeType = new ComputeoptimizerAutomationRuleCriteriaRegionList(this, "ebs_volume_type", false);
   public get ebsVolumeType() {
     return this._ebsVolumeType;
   }
@@ -1523,12 +868,12 @@ export class ComputeoptimizerAutomationRuleCriteriaOutputReference extends cdktn
     this._ebsVolumeType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ebsVolumeTypeInput() {
+  public get ebsVolumeTypeInput(): ComputeoptimizerAutomationRuleCriteriaEbsVolumeType[] | cdktn.IResolvable | undefined {
     return this._ebsVolumeType.internalValue;
   }
 
   // estimated_monthly_savings - computed: true, optional: true, required: false
-  private _estimatedMonthlySavings = new ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsList(this, "estimated_monthly_savings", false);
+  private _estimatedMonthlySavings = new ComputeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibList(this, "estimated_monthly_savings", false);
   public get estimatedMonthlySavings() {
     return this._estimatedMonthlySavings;
   }
@@ -1539,12 +884,12 @@ export class ComputeoptimizerAutomationRuleCriteriaOutputReference extends cdktn
     this._estimatedMonthlySavings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get estimatedMonthlySavingsInput() {
+  public get estimatedMonthlySavingsInput(): ComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings[] | cdktn.IResolvable | undefined {
     return this._estimatedMonthlySavings.internalValue;
   }
 
   // look_back_period_in_days - computed: true, optional: true, required: false
-  private _lookBackPeriodInDays = new ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysList(this, "look_back_period_in_days", false);
+  private _lookBackPeriodInDays = new ComputeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibList(this, "look_back_period_in_days", false);
   public get lookBackPeriodInDays() {
     return this._lookBackPeriodInDays;
   }
@@ -1555,7 +900,7 @@ export class ComputeoptimizerAutomationRuleCriteriaOutputReference extends cdktn
     this._lookBackPeriodInDays.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lookBackPeriodInDaysInput() {
+  public get lookBackPeriodInDaysInput(): ComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays[] | cdktn.IResolvable | undefined {
     return this._lookBackPeriodInDays.internalValue;
   }
 
@@ -1576,7 +921,7 @@ export class ComputeoptimizerAutomationRuleCriteriaOutputReference extends cdktn
   }
 
   // resource_arn - computed: true, optional: true, required: false
-  private _resourceArn = new ComputeoptimizerAutomationRuleCriteriaResourceArnList(this, "resource_arn", false);
+  private _resourceArn = new ComputeoptimizerAutomationRuleCriteriaRegionList(this, "resource_arn", false);
   public get resourceArn() {
     return this._resourceArn;
   }
@@ -1587,7 +932,7 @@ export class ComputeoptimizerAutomationRuleCriteriaOutputReference extends cdktn
     this._resourceArn.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceArnInput() {
+  public get resourceArnInput(): ComputeoptimizerAutomationRuleCriteriaResourceArn[] | cdktn.IResolvable | undefined {
     return this._resourceArn.internalValue;
   }
 
@@ -1608,7 +953,7 @@ export class ComputeoptimizerAutomationRuleCriteriaOutputReference extends cdktn
   }
 
   // restart_needed - computed: true, optional: true, required: false
-  private _restartNeeded = new ComputeoptimizerAutomationRuleCriteriaRestartNeededList(this, "restart_needed", false);
+  private _restartNeeded = new ComputeoptimizerAutomationRuleCriteriaRegionList(this, "restart_needed", false);
   public get restartNeeded() {
     return this._restartNeeded;
   }
@@ -1619,7 +964,7 @@ export class ComputeoptimizerAutomationRuleCriteriaOutputReference extends cdktn
     this._restartNeeded.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get restartNeededInput() {
+  public get restartNeededInput(): ComputeoptimizerAutomationRuleCriteriaRestartNeeded[] | cdktn.IResolvable | undefined {
     return this._restartNeeded.internalValue;
   }
 }

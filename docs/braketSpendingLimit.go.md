@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimit.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3/braketspendinglimit"
 
 braketspendinglimit.NewBraketSpendingLimit(scope Construct, id *string, config BraketSpendingLimitConfig) BraketSpendingLimit
 ```
@@ -475,7 +475,7 @@ func ResetTimePeriod()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimit.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3/braketspendinglimit"
 
 braketspendinglimit.BraketSpendingLimit_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimit.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3/braketspendinglimit"
 
 braketspendinglimit.BraketSpendingLimit_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ braketspendinglimit.BraketSpendingLimit_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimit.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3/braketspendinglimit"
 
 braketspendinglimit.BraketSpendingLimit_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ braketspendinglimit.BraketSpendingLimit_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimit.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3/braketspendinglimit"
 
 braketspendinglimit.BraketSpendingLimit_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -918,7 +918,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3/braketspendinglimit"
 
 &braketspendinglimit.BraketSpendingLimitConfig {
 	Connection: interface{},
@@ -931,7 +931,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit
 	DeviceArn: *string,
 	SpendingLimit: *string,
 	Tags: interface{},
-	TimePeriod: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.braketSpendingLimit.BraketSpendingLimitTimePeriod,
+	TimePeriod: github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3.braketSpendingLimit.BraketSpendingLimitTimePeriod,
 }
 ```
 
@@ -1084,7 +1084,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3/braketspendinglimit"
 
 &braketspendinglimit.BraketSpendingLimitTags {
 	Key: *string,
@@ -1134,7 +1134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitTimePeriod.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3/braketspendinglimit"
 
 &braketspendinglimit.BraketSpendingLimitTimePeriod {
 	EndAt: *string,
@@ -1186,7 +1186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3/braketspendinglimit"
 
 braketspendinglimit.NewBraketSpendingLimitTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BraketSpendingLimitTagsList
 ```
@@ -1346,7 +1346,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3/braketspendinglimit"
 
 braketspendinglimit.NewBraketSpendingLimitTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BraketSpendingLimitTagsOutputReference
 ```
@@ -1671,7 +1671,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitTimePeriodOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/braketspendinglimit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/braket/v3/braketspendinglimit"
 
 braketspendinglimit.NewBraketSpendingLimitTimePeriodOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BraketSpendingLimitTimePeriodOutputReference
 ```

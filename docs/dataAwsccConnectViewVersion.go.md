@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectViewVersion.DataAwsccConnectViewVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectviewversion"
 
 dataawsccconnectviewversion.NewDataAwsccConnectViewVersion(scope Construct, id *string, config DataAwsccConnectViewVersionConfig) DataAwsccConnectViewVersion
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectViewVersion.DataAwsccConnectViewVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectviewversion"
 
 dataawsccconnectviewversion.DataAwsccConnectViewVersion_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectViewVersion.DataAwsccConnectViewVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectviewversion"
 
 dataawsccconnectviewversion.DataAwsccConnectViewVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectviewversion.DataAwsccConnectViewVersion_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectViewVersion.DataAwsccConnectViewVersion.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectviewversion"
 
 dataawsccconnectviewversion.DataAwsccConnectViewVersion_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectviewversion.DataAwsccConnectViewVersion_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectViewVersion.DataAwsccConnectViewVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectviewversion"
 
 dataawsccconnectviewversion.DataAwsccConnectViewVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectViewVersion.DataAwsccConnectViewVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectviewversion"
 
 &dataawsccconnectviewversion.DataAwsccConnectViewVersionConfig {
 	Connection: interface{},

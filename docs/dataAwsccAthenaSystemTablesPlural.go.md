@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTablesPlural.DataAwsccAthenaSystemTablesPlural.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenasystemtablesplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenasystemtablesplural"
 
 dataawsccathenasystemtablesplural.NewDataAwsccAthenaSystemTablesPlural(scope Construct, id *string, config DataAwsccAthenaSystemTablesPluralConfig) DataAwsccAthenaSystemTablesPlural
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTablesPlural.DataAwsccAthenaSystemTablesPlural.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenasystemtablesplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenasystemtablesplural"
 
 dataawsccathenasystemtablesplural.DataAwsccAthenaSystemTablesPlural_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTablesPlural.DataAwsccAthenaSystemTablesPlural.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenasystemtablesplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenasystemtablesplural"
 
 dataawsccathenasystemtablesplural.DataAwsccAthenaSystemTablesPlural_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccathenasystemtablesplural.DataAwsccAthenaSystemTablesPlural_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTablesPlural.DataAwsccAthenaSystemTablesPlural.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenasystemtablesplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenasystemtablesplural"
 
 dataawsccathenasystemtablesplural.DataAwsccAthenaSystemTablesPlural_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccathenasystemtablesplural.DataAwsccAthenaSystemTablesPlural_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTablesPlural.DataAwsccAthenaSystemTablesPlural.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenasystemtablesplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenasystemtablesplural"
 
 dataawsccathenasystemtablesplural.DataAwsccAthenaSystemTablesPlural_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTablesPlural.DataAwsccAthenaSystemTablesPluralConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenasystemtablesplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenasystemtablesplural"
 
 &dataawsccathenasystemtablesplural.DataAwsccAthenaSystemTablesPluralConfig {
 	Connection: interface{},

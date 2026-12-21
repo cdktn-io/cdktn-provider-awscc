@@ -430,149 +430,11 @@ export interface EmrserverlessApplicationInitialCapacityValueWorkerConfiguration
 }
 
 export function emrserverlessApplicationInitialCapacityValueWorkerConfigurationToTerraform(struct?: EmrserverlessApplicationInitialCapacityValueWorkerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cpu: cdktn.stringToTerraform(struct!.cpu),
-    disk: cdktn.stringToTerraform(struct!.disk),
-    memory: cdktn.stringToTerraform(struct!.memory),
-  }
+  return emrserverlessApplicationMaximumCapacityToTerraform(struct);
 }
-
 
 export function emrserverlessApplicationInitialCapacityValueWorkerConfigurationToHclTerraform(struct?: EmrserverlessApplicationInitialCapacityValueWorkerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cpu: {
-      value: cdktn.stringToHclTerraform(struct!.cpu),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    disk: {
-      value: cdktn.stringToHclTerraform(struct!.disk),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    memory: {
-      value: cdktn.stringToHclTerraform(struct!.memory),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EmrserverlessApplicationInitialCapacityValueWorkerConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EmrserverlessApplicationInitialCapacityValueWorkerConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cpu !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cpu = this._cpu;
-    }
-    if (this._disk !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disk = this._disk;
-    }
-    if (this._memory !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.memory = this._memory;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EmrserverlessApplicationInitialCapacityValueWorkerConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cpu = undefined;
-      this._disk = undefined;
-      this._memory = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cpu = value.cpu;
-      this._disk = value.disk;
-      this._memory = value.memory;
-    }
-  }
-
-  // cpu - computed: true, optional: true, required: false
-  private _cpu?: string; 
-  public get cpu() {
-    return this.getStringAttribute('cpu');
-  }
-  public set cpu(value: string) {
-    this._cpu = value;
-  }
-  public resetCpu() {
-    this._cpu = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cpuInput() {
-    return this._cpu;
-  }
-
-  // disk - computed: true, optional: true, required: false
-  private _disk?: string; 
-  public get disk() {
-    return this.getStringAttribute('disk');
-  }
-  public set disk(value: string) {
-    this._disk = value;
-  }
-  public resetDisk() {
-    this._disk = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskInput() {
-    return this._disk;
-  }
-
-  // memory - computed: true, optional: true, required: false
-  private _memory?: string; 
-  public get memory() {
-    return this.getStringAttribute('memory');
-  }
-  public set memory(value: string) {
-    this._memory = value;
-  }
-  public resetMemory() {
-    this._memory = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get memoryInput() {
-    return this._memory;
-  }
+  return emrserverlessApplicationMaximumCapacityToHclTerraform(struct);
 }
 export interface EmrserverlessApplicationInitialCapacityValue {
   /**
@@ -593,7 +455,7 @@ export function emrserverlessApplicationInitialCapacityValueToTerraform(struct?:
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    worker_configuration: emrserverlessApplicationInitialCapacityValueWorkerConfigurationToTerraform(struct!.workerConfiguration),
+    worker_configuration: emrserverlessApplicationMaximumCapacityToTerraform(struct!.workerConfiguration),
     worker_count: cdktn.numberToTerraform(struct!.workerCount),
   }
 }
@@ -606,10 +468,10 @@ export function emrserverlessApplicationInitialCapacityValueToHclTerraform(struc
   }
   const attrs = {
     worker_configuration: {
-      value: emrserverlessApplicationInitialCapacityValueWorkerConfigurationToHclTerraform(struct!.workerConfiguration),
+      value: emrserverlessApplicationMaximumCapacityToHclTerraform(struct!.workerConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "EmrserverlessApplicationInitialCapacityValueWorkerConfiguration",
+      storageClassType: "EmrserverlessApplicationMaximumCapacity",
     },
     worker_count: {
       value: cdktn.numberToHclTerraform(struct!.workerCount),
@@ -672,7 +534,7 @@ export class EmrserverlessApplicationInitialCapacityValueOutputReference extends
   }
 
   // worker_configuration - computed: true, optional: true, required: false
-  private _workerConfiguration = new EmrserverlessApplicationInitialCapacityValueWorkerConfigurationOutputReference(this, "worker_configuration");
+  private _workerConfiguration = new EmrserverlessApplicationMaximumCapacityOutputReference(this, "worker_configuration");
   public get workerConfiguration() {
     return this._workerConfiguration;
   }
@@ -683,7 +545,7 @@ export class EmrserverlessApplicationInitialCapacityValueOutputReference extends
     this._workerConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get workerConfigurationInput() {
+  public get workerConfigurationInput(): EmrserverlessApplicationInitialCapacityValueWorkerConfiguration | cdktn.IResolvable | undefined {
     return this._workerConfiguration.internalValue;
   }
 
@@ -1314,91 +1176,11 @@ export interface EmrserverlessApplicationWorkerTypeSpecificationsImageConfigurat
 }
 
 export function emrserverlessApplicationWorkerTypeSpecificationsImageConfigurationToTerraform(struct?: EmrserverlessApplicationWorkerTypeSpecificationsImageConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    image_uri: cdktn.stringToTerraform(struct!.imageUri),
-  }
+  return emrserverlessApplicationImageConfigurationToTerraform(struct);
 }
-
 
 export function emrserverlessApplicationWorkerTypeSpecificationsImageConfigurationToHclTerraform(struct?: EmrserverlessApplicationWorkerTypeSpecificationsImageConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    image_uri: {
-      value: cdktn.stringToHclTerraform(struct!.imageUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EmrserverlessApplicationWorkerTypeSpecificationsImageConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EmrserverlessApplicationWorkerTypeSpecificationsImageConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._imageUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imageUri = this._imageUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EmrserverlessApplicationWorkerTypeSpecificationsImageConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._imageUri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._imageUri = value.imageUri;
-    }
-  }
-
-  // image_uri - computed: true, optional: true, required: false
-  private _imageUri?: string; 
-  public get imageUri() {
-    return this.getStringAttribute('image_uri');
-  }
-  public set imageUri(value: string) {
-    this._imageUri = value;
-  }
-  public resetImageUri() {
-    this._imageUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageUriInput() {
-    return this._imageUri;
-  }
+  return emrserverlessApplicationImageConfigurationToHclTerraform(struct);
 }
 export interface EmrserverlessApplicationWorkerTypeSpecifications {
   /**
@@ -1415,7 +1197,7 @@ export function emrserverlessApplicationWorkerTypeSpecificationsToTerraform(stru
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    image_configuration: emrserverlessApplicationWorkerTypeSpecificationsImageConfigurationToTerraform(struct!.imageConfiguration),
+    image_configuration: emrserverlessApplicationImageConfigurationToTerraform(struct!.imageConfiguration),
   }
 }
 
@@ -1427,10 +1209,10 @@ export function emrserverlessApplicationWorkerTypeSpecificationsToHclTerraform(s
   }
   const attrs = {
     image_configuration: {
-      value: emrserverlessApplicationWorkerTypeSpecificationsImageConfigurationToHclTerraform(struct!.imageConfiguration),
+      value: emrserverlessApplicationImageConfigurationToHclTerraform(struct!.imageConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "EmrserverlessApplicationWorkerTypeSpecificationsImageConfiguration",
+      storageClassType: "EmrserverlessApplicationImageConfiguration",
     },
   };
 
@@ -1482,7 +1264,7 @@ export class EmrserverlessApplicationWorkerTypeSpecificationsOutputReference ext
   }
 
   // image_configuration - computed: true, optional: true, required: false
-  private _imageConfiguration = new EmrserverlessApplicationWorkerTypeSpecificationsImageConfigurationOutputReference(this, "image_configuration");
+  private _imageConfiguration = new EmrserverlessApplicationImageConfigurationOutputReference(this, "image_configuration");
   public get imageConfiguration() {
     return this._imageConfiguration;
   }
@@ -1493,7 +1275,7 @@ export class EmrserverlessApplicationWorkerTypeSpecificationsOutputReference ext
     this._imageConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get imageConfigurationInput() {
+  public get imageConfigurationInput(): EmrserverlessApplicationWorkerTypeSpecificationsImageConfiguration | cdktn.IResolvable | undefined {
     return this._imageConfiguration.internalValue;
   }
 }

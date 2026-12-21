@@ -442,178 +442,11 @@ export interface KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConf
 }
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValueToTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    date_value: cdktn.stringToTerraform(struct!.dateValue),
-    long_value: cdktn.numberToTerraform(struct!.longValue),
-    string_list_value: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.stringListValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionConditionOnValueToTerraform(struct);
 }
-
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValueToHclTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    date_value: {
-      value: cdktn.stringToHclTerraform(struct!.dateValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    long_value: {
-      value: cdktn.numberToHclTerraform(struct!.longValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_list_value: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.stringListValue),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dateValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateValue = this._dateValue;
-    }
-    if (this._longValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.longValue = this._longValue;
-    }
-    if (this._stringListValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dateValue = undefined;
-      this._longValue = undefined;
-      this._stringListValue = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dateValue = value.dateValue;
-      this._longValue = value.longValue;
-      this._stringListValue = value.stringListValue;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // date_value - computed: true, optional: true, required: false
-  private _dateValue?: string; 
-  public get dateValue() {
-    return this.getStringAttribute('date_value');
-  }
-  public set dateValue(value: string) {
-    this._dateValue = value;
-  }
-  public resetDateValue() {
-    this._dateValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateValueInput() {
-    return this._dateValue;
-  }
-
-  // long_value - computed: true, optional: true, required: false
-  private _longValue?: number; 
-  public get longValue() {
-    return this.getNumberAttribute('long_value');
-  }
-  public set longValue(value: number) {
-    this._longValue = value;
-  }
-  public resetLongValue() {
-    this._longValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get longValueInput() {
-    return this._longValue;
-  }
-
-  // string_list_value - computed: true, optional: true, required: false
-  private _stringListValue?: string[]; 
-  public get stringListValue() {
-    return this.getListAttribute('string_list_value');
-  }
-  public set stringListValue(value: string[]) {
-    this._stringListValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionConditionOnValueToHclTerraform(struct);
 }
 export interface KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTarget {
   /**
@@ -637,7 +470,7 @@ export function kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfi
   }
   return {
     target_document_attribute_key: cdktn.stringToTerraform(struct!.targetDocumentAttributeKey),
-    target_document_attribute_value: kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValueToTerraform(struct!.targetDocumentAttributeValue),
+    target_document_attribute_value: kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionConditionOnValueToTerraform(struct!.targetDocumentAttributeValue),
     target_document_attribute_value_deletion: cdktn.booleanToTerraform(struct!.targetDocumentAttributeValueDeletion),
   }
 }
@@ -656,10 +489,10 @@ export function kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfi
       storageClassType: "string",
     },
     target_document_attribute_value: {
-      value: kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValueToHclTerraform(struct!.targetDocumentAttributeValue),
+      value: kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionConditionOnValueToHclTerraform(struct!.targetDocumentAttributeValue),
       isBlock: true,
       type: "struct",
-      storageClassType: "KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValue",
+      storageClassType: "KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionConditionOnValue",
     },
     target_document_attribute_value_deletion: {
       value: cdktn.booleanToHclTerraform(struct!.targetDocumentAttributeValueDeletion),
@@ -744,7 +577,7 @@ export class KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigur
   }
 
   // target_document_attribute_value - computed: true, optional: true, required: false
-  private _targetDocumentAttributeValue = new KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValueOutputReference(this, "target_document_attribute_value");
+  private _targetDocumentAttributeValue = new KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionConditionOnValueOutputReference(this, "target_document_attribute_value");
   public get targetDocumentAttributeValue() {
     return this._targetDocumentAttributeValue;
   }
@@ -755,7 +588,7 @@ export class KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigur
     this._targetDocumentAttributeValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get targetDocumentAttributeValueInput() {
+  public get targetDocumentAttributeValueInput(): KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsTargetTargetDocumentAttributeValue | cdktn.IResolvable | undefined {
     return this._targetDocumentAttributeValue.internalValue;
   }
 
@@ -977,178 +810,11 @@ export interface KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtrac
 }
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValueToTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    date_value: cdktn.stringToTerraform(struct!.dateValue),
-    long_value: cdktn.numberToTerraform(struct!.longValue),
-    string_list_value: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.stringListValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionConditionOnValueToTerraform(struct);
 }
-
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValueToHclTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    date_value: {
-      value: cdktn.stringToHclTerraform(struct!.dateValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    long_value: {
-      value: cdktn.numberToHclTerraform(struct!.longValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_list_value: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.stringListValue),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dateValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateValue = this._dateValue;
-    }
-    if (this._longValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.longValue = this._longValue;
-    }
-    if (this._stringListValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dateValue = undefined;
-      this._longValue = undefined;
-      this._stringListValue = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dateValue = value.dateValue;
-      this._longValue = value.longValue;
-      this._stringListValue = value.stringListValue;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // date_value - computed: true, optional: true, required: false
-  private _dateValue?: string; 
-  public get dateValue() {
-    return this.getStringAttribute('date_value');
-  }
-  public set dateValue(value: string) {
-    this._dateValue = value;
-  }
-  public resetDateValue() {
-    this._dateValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateValueInput() {
-    return this._dateValue;
-  }
-
-  // long_value - computed: true, optional: true, required: false
-  private _longValue?: number; 
-  public get longValue() {
-    return this.getNumberAttribute('long_value');
-  }
-  public set longValue(value: number) {
-    this._longValue = value;
-  }
-  public resetLongValue() {
-    this._longValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get longValueInput() {
-    return this._longValue;
-  }
-
-  // string_list_value - computed: true, optional: true, required: false
-  private _stringListValue?: string[]; 
-  public get stringListValue() {
-    return this.getListAttribute('string_list_value');
-  }
-  public set stringListValue(value: string[]) {
-    this._stringListValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionConditionOnValueToHclTerraform(struct);
 }
 export interface KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition {
   /**
@@ -1166,149 +832,11 @@ export interface KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtrac
 }
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionToTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    condition_document_attribute_key: cdktn.stringToTerraform(struct!.conditionDocumentAttributeKey),
-    condition_on_value: kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValueToTerraform(struct!.conditionOnValue),
-    operator: cdktn.stringToTerraform(struct!.operator),
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionToTerraform(struct);
 }
-
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionToHclTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    condition_document_attribute_key: {
-      value: cdktn.stringToHclTerraform(struct!.conditionDocumentAttributeKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    condition_on_value: {
-      value: kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValueToHclTerraform(struct!.conditionOnValue),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValue",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._conditionDocumentAttributeKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditionDocumentAttributeKey = this._conditionDocumentAttributeKey;
-    }
-    if (this._conditionOnValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditionOnValue = this._conditionOnValue?.internalValue;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._conditionDocumentAttributeKey = undefined;
-      this._conditionOnValue.internalValue = undefined;
-      this._operator = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._conditionDocumentAttributeKey = value.conditionDocumentAttributeKey;
-      this._conditionOnValue.internalValue = value.conditionOnValue;
-      this._operator = value.operator;
-    }
-  }
-
-  // condition_document_attribute_key - computed: true, optional: true, required: false
-  private _conditionDocumentAttributeKey?: string; 
-  public get conditionDocumentAttributeKey() {
-    return this.getStringAttribute('condition_document_attribute_key');
-  }
-  public set conditionDocumentAttributeKey(value: string) {
-    this._conditionDocumentAttributeKey = value;
-  }
-  public resetConditionDocumentAttributeKey() {
-    this._conditionDocumentAttributeKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionDocumentAttributeKeyInput() {
-    return this._conditionDocumentAttributeKey;
-  }
-
-  // condition_on_value - computed: true, optional: true, required: false
-  private _conditionOnValue = new KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValueOutputReference(this, "condition_on_value");
-  public get conditionOnValue() {
-    return this._conditionOnValue;
-  }
-  public putConditionOnValue(value: KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionConditionOnValue) {
-    this._conditionOnValue.internalValue = value;
-  }
-  public resetConditionOnValue() {
-    this._conditionOnValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionOnValueInput() {
-    return this._conditionOnValue.internalValue;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionToHclTerraform(struct);
 }
 export interface KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfiguration {
   /**
@@ -1326,149 +854,11 @@ export interface KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtrac
 }
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationToTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    invocation_condition: kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionToTerraform(struct!.invocationCondition),
-    lambda_arn: cdktn.stringToTerraform(struct!.lambdaArn),
-    s3_bucket: cdktn.stringToTerraform(struct!.s3Bucket),
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationToTerraform(struct);
 }
-
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationToHclTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    invocation_condition: {
-      value: kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionToHclTerraform(struct!.invocationCondition),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition",
-    },
-    lambda_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lambdaArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s3_bucket: {
-      value: cdktn.stringToHclTerraform(struct!.s3Bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._invocationCondition?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invocationCondition = this._invocationCondition?.internalValue;
-    }
-    if (this._lambdaArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lambdaArn = this._lambdaArn;
-    }
-    if (this._s3Bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Bucket = this._s3Bucket;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._invocationCondition.internalValue = undefined;
-      this._lambdaArn = undefined;
-      this._s3Bucket = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._invocationCondition.internalValue = value.invocationCondition;
-      this._lambdaArn = value.lambdaArn;
-      this._s3Bucket = value.s3Bucket;
-    }
-  }
-
-  // invocation_condition - computed: true, optional: true, required: false
-  private _invocationCondition = new KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionOutputReference(this, "invocation_condition");
-  public get invocationCondition() {
-    return this._invocationCondition;
-  }
-  public putInvocationCondition(value: KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition) {
-    this._invocationCondition.internalValue = value;
-  }
-  public resetInvocationCondition() {
-    this._invocationCondition.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invocationConditionInput() {
-    return this._invocationCondition.internalValue;
-  }
-
-  // lambda_arn - computed: true, optional: true, required: false
-  private _lambdaArn?: string; 
-  public get lambdaArn() {
-    return this.getStringAttribute('lambda_arn');
-  }
-  public set lambdaArn(value: string) {
-    this._lambdaArn = value;
-  }
-  public resetLambdaArn() {
-    this._lambdaArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lambdaArnInput() {
-    return this._lambdaArn;
-  }
-
-  // s3_bucket - computed: true, optional: true, required: false
-  private _s3Bucket?: string; 
-  public get s3Bucket() {
-    return this.getStringAttribute('s3_bucket');
-  }
-  public set s3Bucket(value: string) {
-    this._s3Bucket = value;
-  }
-  public resetS3Bucket() {
-    this._s3Bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3BucketInput() {
-    return this._s3Bucket;
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationToHclTerraform(struct);
 }
 export interface KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValue {
   /**
@@ -1490,178 +880,11 @@ export interface KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtract
 }
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValueToTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    date_value: cdktn.stringToTerraform(struct!.dateValue),
-    long_value: cdktn.numberToTerraform(struct!.longValue),
-    string_list_value: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.stringListValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionConditionOnValueToTerraform(struct);
 }
-
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValueToHclTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    date_value: {
-      value: cdktn.stringToHclTerraform(struct!.dateValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    long_value: {
-      value: cdktn.numberToHclTerraform(struct!.longValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_list_value: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.stringListValue),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dateValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateValue = this._dateValue;
-    }
-    if (this._longValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.longValue = this._longValue;
-    }
-    if (this._stringListValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dateValue = undefined;
-      this._longValue = undefined;
-      this._stringListValue = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dateValue = value.dateValue;
-      this._longValue = value.longValue;
-      this._stringListValue = value.stringListValue;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // date_value - computed: true, optional: true, required: false
-  private _dateValue?: string; 
-  public get dateValue() {
-    return this.getStringAttribute('date_value');
-  }
-  public set dateValue(value: string) {
-    this._dateValue = value;
-  }
-  public resetDateValue() {
-    this._dateValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateValueInput() {
-    return this._dateValue;
-  }
-
-  // long_value - computed: true, optional: true, required: false
-  private _longValue?: number; 
-  public get longValue() {
-    return this.getNumberAttribute('long_value');
-  }
-  public set longValue(value: number) {
-    this._longValue = value;
-  }
-  public resetLongValue() {
-    this._longValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get longValueInput() {
-    return this._longValue;
-  }
-
-  // string_list_value - computed: true, optional: true, required: false
-  private _stringListValue?: string[]; 
-  public get stringListValue() {
-    return this.getListAttribute('string_list_value');
-  }
-  public set stringListValue(value: string[]) {
-    this._stringListValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionConditionOnValueToHclTerraform(struct);
 }
 export interface KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition {
   /**
@@ -1679,149 +902,11 @@ export interface KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtract
 }
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionToTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    condition_document_attribute_key: cdktn.stringToTerraform(struct!.conditionDocumentAttributeKey),
-    condition_on_value: kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValueToTerraform(struct!.conditionOnValue),
-    operator: cdktn.stringToTerraform(struct!.operator),
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionToTerraform(struct);
 }
-
 
 export function kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionToHclTerraform(struct?: KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    condition_document_attribute_key: {
-      value: cdktn.stringToHclTerraform(struct!.conditionDocumentAttributeKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    condition_on_value: {
-      value: kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValueToHclTerraform(struct!.conditionOnValue),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValue",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._conditionDocumentAttributeKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditionDocumentAttributeKey = this._conditionDocumentAttributeKey;
-    }
-    if (this._conditionOnValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditionOnValue = this._conditionOnValue?.internalValue;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._conditionDocumentAttributeKey = undefined;
-      this._conditionOnValue.internalValue = undefined;
-      this._operator = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._conditionDocumentAttributeKey = value.conditionDocumentAttributeKey;
-      this._conditionOnValue.internalValue = value.conditionOnValue;
-      this._operator = value.operator;
-    }
-  }
-
-  // condition_document_attribute_key - computed: true, optional: true, required: false
-  private _conditionDocumentAttributeKey?: string; 
-  public get conditionDocumentAttributeKey() {
-    return this.getStringAttribute('condition_document_attribute_key');
-  }
-  public set conditionDocumentAttributeKey(value: string) {
-    this._conditionDocumentAttributeKey = value;
-  }
-  public resetConditionDocumentAttributeKey() {
-    this._conditionDocumentAttributeKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionDocumentAttributeKeyInput() {
-    return this._conditionDocumentAttributeKey;
-  }
-
-  // condition_on_value - computed: true, optional: true, required: false
-  private _conditionOnValue = new KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValueOutputReference(this, "condition_on_value");
-  public get conditionOnValue() {
-    return this._conditionOnValue;
-  }
-  public putConditionOnValue(value: KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionConditionOnValue) {
-    this._conditionOnValue.internalValue = value;
-  }
-  public resetConditionOnValue() {
-    this._conditionOnValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionOnValueInput() {
-    return this._conditionOnValue.internalValue;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
+  return kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionToHclTerraform(struct);
 }
 export interface KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfiguration {
   /**
@@ -1844,7 +929,7 @@ export function kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtracti
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    invocation_condition: kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionToTerraform(struct!.invocationCondition),
+    invocation_condition: kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionToTerraform(struct!.invocationCondition),
     lambda_arn: cdktn.stringToTerraform(struct!.lambdaArn),
     s3_bucket: cdktn.stringToTerraform(struct!.s3Bucket),
   }
@@ -1858,10 +943,10 @@ export function kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtracti
   }
   const attrs = {
     invocation_condition: {
-      value: kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionToHclTerraform(struct!.invocationCondition),
+      value: kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionToHclTerraform(struct!.invocationCondition),
       isBlock: true,
       type: "struct",
-      storageClassType: "KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition",
+      storageClassType: "KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsCondition",
     },
     lambda_arn: {
       value: cdktn.stringToHclTerraform(struct!.lambdaArn),
@@ -1936,7 +1021,7 @@ export class KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionH
   }
 
   // invocation_condition - computed: true, optional: true, required: false
-  private _invocationCondition = new KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionOutputReference(this, "invocation_condition");
+  private _invocationCondition = new KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsConditionOutputReference(this, "invocation_condition");
   public get invocationCondition() {
     return this._invocationCondition;
   }
@@ -1947,7 +1032,7 @@ export class KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionH
     this._invocationCondition.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get invocationConditionInput() {
+  public get invocationConditionInput(): KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | cdktn.IResolvable | undefined {
     return this._invocationCondition.internalValue;
   }
 
@@ -2013,7 +1098,7 @@ export function kendraDataSourceCustomDocumentEnrichmentConfigurationToTerraform
   }
   return {
     inline_configurations: cdktn.listMapper(kendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsToTerraform, false)(struct!.inlineConfigurations),
-    post_extraction_hook_configuration: kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationToTerraform(struct!.postExtractionHookConfiguration),
+    post_extraction_hook_configuration: kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationToTerraform(struct!.postExtractionHookConfiguration),
     pre_extraction_hook_configuration: kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationToTerraform(struct!.preExtractionHookConfiguration),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
   }
@@ -2033,10 +1118,10 @@ export function kendraDataSourceCustomDocumentEnrichmentConfigurationToHclTerraf
       storageClassType: "KendraDataSourceCustomDocumentEnrichmentConfigurationInlineConfigurationsList",
     },
     post_extraction_hook_configuration: {
-      value: kendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationToHclTerraform(struct!.postExtractionHookConfiguration),
+      value: kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationToHclTerraform(struct!.postExtractionHookConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfiguration",
+      storageClassType: "KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfiguration",
     },
     pre_extraction_hook_configuration: {
       value: kendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationToHclTerraform(struct!.preExtractionHookConfiguration),
@@ -2133,7 +1218,7 @@ export class KendraDataSourceCustomDocumentEnrichmentConfigurationOutputReferenc
   }
 
   // post_extraction_hook_configuration - computed: true, optional: true, required: false
-  private _postExtractionHookConfiguration = new KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfigurationOutputReference(this, "post_extraction_hook_configuration");
+  private _postExtractionHookConfiguration = new KendraDataSourceCustomDocumentEnrichmentConfigurationPreExtractionHookConfigurationOutputReference(this, "post_extraction_hook_configuration");
   public get postExtractionHookConfiguration() {
     return this._postExtractionHookConfiguration;
   }
@@ -2144,7 +1229,7 @@ export class KendraDataSourceCustomDocumentEnrichmentConfigurationOutputReferenc
     this._postExtractionHookConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get postExtractionHookConfigurationInput() {
+  public get postExtractionHookConfigurationInput(): KendraDataSourceCustomDocumentEnrichmentConfigurationPostExtractionHookConfiguration | cdktn.IResolvable | undefined {
     return this._postExtractionHookConfiguration.internalValue;
   }
 
@@ -2196,171 +1281,11 @@ export interface KendraDataSourceDataSourceConfigurationConfluenceConfigurationA
 }
 
 export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfiguration {
   /**
@@ -2379,7 +1304,7 @@ export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationAt
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    attachment_field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappingsToTerraform, false)(struct!.attachmentFieldMappings),
+    attachment_field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.attachmentFieldMappings),
     crawl_attachments: cdktn.booleanToTerraform(struct!.crawlAttachments),
   }
 }
@@ -2392,10 +1317,10 @@ export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationAt
   }
   const attrs = {
     attachment_field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappingsToHclTerraform, false)(struct!.attachmentFieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.attachmentFieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
     crawl_attachments: {
       value: cdktn.booleanToHclTerraform(struct!.crawlAttachments),
@@ -2458,7 +1383,7 @@ export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttac
   }
 
   // attachment_field_mappings - computed: true, optional: true, required: false
-  private _attachmentFieldMappings = new KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappingsList(this, "attachment_field_mappings", false);
+  private _attachmentFieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "attachment_field_mappings", false);
   public get attachmentFieldMappings() {
     return this._attachmentFieldMappings;
   }
@@ -2469,7 +1394,7 @@ export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttac
     this._attachmentFieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get attachmentFieldMappingsInput() {
+  public get attachmentFieldMappingsInput(): KendraDataSourceDataSourceConfigurationConfluenceConfigurationAttachmentConfigurationAttachmentFieldMappings[] | cdktn.IResolvable | undefined {
     return this._attachmentFieldMappings.internalValue;
   }
 
@@ -2505,171 +1430,11 @@ export interface KendraDataSourceDataSourceConfigurationConfluenceConfigurationB
 }
 
 export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfiguration {
   /**
@@ -2684,7 +1449,7 @@ export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationBl
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    blog_field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappingsToTerraform, false)(struct!.blogFieldMappings),
+    blog_field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.blogFieldMappings),
   }
 }
 
@@ -2696,10 +1461,10 @@ export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationBl
   }
   const attrs = {
     blog_field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappingsToHclTerraform, false)(struct!.blogFieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.blogFieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
   };
 
@@ -2750,7 +1515,7 @@ export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogC
   }
 
   // blog_field_mappings - computed: true, optional: true, required: false
-  private _blogFieldMappings = new KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappingsList(this, "blog_field_mappings", false);
+  private _blogFieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "blog_field_mappings", false);
   public get blogFieldMappings() {
     return this._blogFieldMappings;
   }
@@ -2761,7 +1526,7 @@ export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogC
     this._blogFieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get blogFieldMappingsInput() {
+  public get blogFieldMappingsInput(): KendraDataSourceDataSourceConfigurationConfluenceConfigurationBlogConfigurationBlogFieldMappings[] | cdktn.IResolvable | undefined {
     return this._blogFieldMappings.internalValue;
   }
 }
@@ -2781,171 +1546,11 @@ export interface KendraDataSourceDataSourceConfigurationConfluenceConfigurationP
 }
 
 export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfiguration {
   /**
@@ -2960,7 +1565,7 @@ export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationPa
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    page_field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappingsToTerraform, false)(struct!.pageFieldMappings),
+    page_field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.pageFieldMappings),
   }
 }
 
@@ -2972,10 +1577,10 @@ export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationPa
   }
   const attrs = {
     page_field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappingsToHclTerraform, false)(struct!.pageFieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.pageFieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
   };
 
@@ -3026,7 +1631,7 @@ export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageC
   }
 
   // page_field_mappings - computed: true, optional: true, required: false
-  private _pageFieldMappings = new KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappingsList(this, "page_field_mappings", false);
+  private _pageFieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "page_field_mappings", false);
   public get pageFieldMappings() {
     return this._pageFieldMappings;
   }
@@ -3037,7 +1642,7 @@ export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageC
     this._pageFieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pageFieldMappingsInput() {
+  public get pageFieldMappingsInput(): KendraDataSourceDataSourceConfigurationConfluenceConfigurationPageConfigurationPageFieldMappings[] | cdktn.IResolvable | undefined {
     return this._pageFieldMappings.internalValue;
   }
 }
@@ -3057,171 +1662,11 @@ export interface KendraDataSourceDataSourceConfigurationConfluenceConfigurationS
 }
 
 export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfiguration {
   /**
@@ -3256,7 +1701,7 @@ export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationSp
     crawl_personal_spaces: cdktn.booleanToTerraform(struct!.crawlPersonalSpaces),
     exclude_spaces: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludeSpaces),
     include_spaces: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includeSpaces),
-    space_field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappingsToTerraform, false)(struct!.spaceFieldMappings),
+    space_field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.spaceFieldMappings),
   }
 }
 
@@ -3292,10 +1737,10 @@ export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationSp
       storageClassType: "stringList",
     },
     space_field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappingsToHclTerraform, false)(struct!.spaceFieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.spaceFieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
   };
 
@@ -3434,7 +1879,7 @@ export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpace
   }
 
   // space_field_mappings - computed: true, optional: true, required: false
-  private _spaceFieldMappings = new KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappingsList(this, "space_field_mappings", false);
+  private _spaceFieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "space_field_mappings", false);
   public get spaceFieldMappings() {
     return this._spaceFieldMappings;
   }
@@ -3445,7 +1890,7 @@ export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpace
     this._spaceFieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get spaceFieldMappingsInput() {
+  public get spaceFieldMappingsInput(): KendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationSpaceFieldMappings[] | cdktn.IResolvable | undefined {
     return this._spaceFieldMappings.internalValue;
   }
 }
@@ -3461,120 +1906,11 @@ export interface KendraDataSourceDataSourceConfigurationConfluenceConfigurationV
 }
 
 export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfigurationToTerraform(struct?: KendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    security_group_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroupIds),
-    subnet_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.subnetIds),
-  }
+  return kendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfigurationToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfigurationToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    security_group_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.securityGroupIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    subnet_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.subnetIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._securityGroupIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.securityGroupIds = this._securityGroupIds;
-    }
-    if (this._subnetIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subnetIds = this._subnetIds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._securityGroupIds = undefined;
-      this._subnetIds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._securityGroupIds = value.securityGroupIds;
-      this._subnetIds = value.subnetIds;
-    }
-  }
-
-  // security_group_ids - computed: true, optional: true, required: false
-  private _securityGroupIds?: string[]; 
-  public get securityGroupIds() {
-    return this.getListAttribute('security_group_ids');
-  }
-  public set securityGroupIds(value: string[]) {
-    this._securityGroupIds = value;
-  }
-  public resetSecurityGroupIds() {
-    this._securityGroupIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get securityGroupIdsInput() {
-    return this._securityGroupIds;
-  }
-
-  // subnet_ids - computed: true, optional: true, required: false
-  private _subnetIds?: string[]; 
-  public get subnetIds() {
-    return this.getListAttribute('subnet_ids');
-  }
-  public set subnetIds(value: string[]) {
-    this._subnetIds = value;
-  }
-  public resetSubnetIds() {
-    this._subnetIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subnetIdsInput() {
-    return this._subnetIds;
-  }
+  return kendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfigurationToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationConfluenceConfiguration {
   /**
@@ -3634,7 +1970,7 @@ export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationTo
     server_url: cdktn.stringToTerraform(struct!.serverUrl),
     space_configuration: kendraDataSourceDataSourceConfigurationConfluenceConfigurationSpaceConfigurationToTerraform(struct!.spaceConfiguration),
     version: cdktn.stringToTerraform(struct!.version),
-    vpc_configuration: kendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfigurationToTerraform(struct!.vpcConfiguration),
+    vpc_configuration: kendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfigurationToTerraform(struct!.vpcConfiguration),
   }
 }
 
@@ -3700,10 +2036,10 @@ export function kendraDataSourceDataSourceConfigurationConfluenceConfigurationTo
       storageClassType: "string",
     },
     vpc_configuration: {
-      value: kendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfigurationToHclTerraform(struct!.vpcConfiguration),
+      value: kendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfigurationToHclTerraform(struct!.vpcConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfiguration",
+      storageClassType: "KendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfiguration",
     },
   };
 
@@ -3952,7 +2288,7 @@ export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationOutpu
   }
 
   // vpc_configuration - computed: true, optional: true, required: false
-  private _vpcConfiguration = new KendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfigurationOutputReference(this, "vpc_configuration");
+  private _vpcConfiguration = new KendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfigurationOutputReference(this, "vpc_configuration");
   public get vpcConfiguration() {
     return this._vpcConfiguration;
   }
@@ -3963,7 +2299,7 @@ export class KendraDataSourceDataSourceConfigurationConfluenceConfigurationOutpu
     this._vpcConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vpcConfigurationInput() {
+  public get vpcConfigurationInput(): KendraDataSourceDataSourceConfigurationConfluenceConfigurationVpcConfiguration | cdktn.IResolvable | undefined {
     return this._vpcConfiguration.internalValue;
   }
 }
@@ -4077,171 +2413,11 @@ export interface KendraDataSourceDataSourceConfigurationDatabaseConfigurationCol
 }
 
 export function kendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfiguration {
   /**
@@ -4276,7 +2452,7 @@ export function kendraDataSourceDataSourceConfigurationDatabaseConfigurationColu
     document_data_column_name: cdktn.stringToTerraform(struct!.documentDataColumnName),
     document_id_column_name: cdktn.stringToTerraform(struct!.documentIdColumnName),
     document_title_column_name: cdktn.stringToTerraform(struct!.documentTitleColumnName),
-    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
+    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
   }
 }
 
@@ -4312,10 +2488,10 @@ export function kendraDataSourceDataSourceConfigurationDatabaseConfigurationColu
       storageClassType: "string",
     },
     field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
   };
 
@@ -4454,7 +2630,7 @@ export class KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnC
   }
 
   // field_mappings - computed: true, optional: true, required: false
-  private _fieldMappings = new KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappingsList(this, "field_mappings", false);
+  private _fieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "field_mappings", false);
   public get fieldMappings() {
     return this._fieldMappings;
   }
@@ -4465,7 +2641,7 @@ export class KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnC
     this._fieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fieldMappingsInput() {
+  public get fieldMappingsInput(): KendraDataSourceDataSourceConfigurationDatabaseConfigurationColumnConfigurationFieldMappings[] | cdktn.IResolvable | undefined {
     return this._fieldMappings.internalValue;
   }
 }
@@ -5191,171 +3367,11 @@ export interface KendraDataSourceDataSourceConfigurationGoogleDriveConfiguration
 }
 
 export function kendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationGoogleDriveConfiguration {
   /**
@@ -5398,7 +3414,7 @@ export function kendraDataSourceDataSourceConfigurationGoogleDriveConfigurationT
     exclude_shared_drives: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludeSharedDrives),
     exclude_user_accounts: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludeUserAccounts),
     exclusion_patterns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.exclusionPatterns),
-    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
+    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
     inclusion_patterns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.inclusionPatterns),
     secret_arn: cdktn.stringToTerraform(struct!.secretArn),
   }
@@ -5436,10 +3452,10 @@ export function kendraDataSourceDataSourceConfigurationGoogleDriveConfigurationT
       storageClassType: "stringList",
     },
     field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
     inclusion_patterns: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.inclusionPatterns),
@@ -5602,7 +3618,7 @@ export class KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationOutp
   }
 
   // field_mappings - computed: true, optional: true, required: false
-  private _fieldMappings = new KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappingsList(this, "field_mappings", false);
+  private _fieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "field_mappings", false);
   public get fieldMappings() {
     return this._fieldMappings;
   }
@@ -5613,7 +3629,7 @@ export class KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationOutp
     this._fieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fieldMappingsInput() {
+  public get fieldMappingsInput(): KendraDataSourceDataSourceConfigurationGoogleDriveConfigurationFieldMappings[] | cdktn.IResolvable | undefined {
     return this._fieldMappings.internalValue;
   }
 
@@ -5843,120 +3859,11 @@ export interface KendraDataSourceDataSourceConfigurationOneDriveConfigurationOne
 }
 
 export function kendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3PathToTerraform(struct?: KendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3Path | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    key: cdktn.stringToTerraform(struct!.key),
-  }
+  return kendraDataSourceDataSourceConfigurationSharePointConfigurationSslCertificateS3PathToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3PathToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3Path | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3PathOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3Path | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3Path | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucket = undefined;
-      this._key = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucket = value.bucket;
-      this._key = value.key;
-    }
-  }
-
-  // bucket - computed: true, optional: true, required: false
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  public resetBucket() {
-    this._bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
+  return kendraDataSourceDataSourceConfigurationSharePointConfigurationSslCertificateS3PathToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsers {
   /**
@@ -5976,7 +3883,7 @@ export function kendraDataSourceDataSourceConfigurationOneDriveConfigurationOneD
   }
   return {
     one_drive_user_list: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.oneDriveUserList),
-    one_drive_user_s3_path: kendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3PathToTerraform(struct!.oneDriveUserS3Path),
+    one_drive_user_s3_path: kendraDataSourceDataSourceConfigurationSharePointConfigurationSslCertificateS3PathToTerraform(struct!.oneDriveUserS3Path),
   }
 }
 
@@ -5994,10 +3901,10 @@ export function kendraDataSourceDataSourceConfigurationOneDriveConfigurationOneD
       storageClassType: "stringList",
     },
     one_drive_user_s3_path: {
-      value: kendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3PathToHclTerraform(struct!.oneDriveUserS3Path),
+      value: kendraDataSourceDataSourceConfigurationSharePointConfigurationSslCertificateS3PathToHclTerraform(struct!.oneDriveUserS3Path),
       isBlock: true,
       type: "struct",
-      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3Path",
+      storageClassType: "KendraDataSourceDataSourceConfigurationSharePointConfigurationSslCertificateS3Path",
     },
   };
 
@@ -6070,7 +3977,7 @@ export class KendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriv
   }
 
   // one_drive_user_s3_path - computed: true, optional: true, required: false
-  private _oneDriveUserS3Path = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3PathOutputReference(this, "one_drive_user_s3_path");
+  private _oneDriveUserS3Path = new KendraDataSourceDataSourceConfigurationSharePointConfigurationSslCertificateS3PathOutputReference(this, "one_drive_user_s3_path");
   public get oneDriveUserS3Path() {
     return this._oneDriveUserS3Path;
   }
@@ -6081,7 +3988,7 @@ export class KendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriv
     this._oneDriveUserS3Path.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oneDriveUserS3PathInput() {
+  public get oneDriveUserS3PathInput(): KendraDataSourceDataSourceConfigurationOneDriveConfigurationOneDriveUsersOneDriveUserS3Path | cdktn.IResolvable | undefined {
     return this._oneDriveUserS3Path.internalValue;
   }
 }
@@ -6840,171 +4747,11 @@ export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationC
 }
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfiguration {
   /**
@@ -7033,7 +4780,7 @@ export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationCh
   return {
     document_data_field_name: cdktn.stringToTerraform(struct!.documentDataFieldName),
     document_title_field_name: cdktn.stringToTerraform(struct!.documentTitleFieldName),
-    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
+    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
     include_filter_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includeFilterTypes),
   }
 }
@@ -7058,10 +4805,10 @@ export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationCh
       storageClassType: "string",
     },
     field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
     include_filter_types: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includeFilterTypes),
@@ -7168,7 +4915,7 @@ export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatt
   }
 
   // field_mappings - computed: true, optional: true, required: false
-  private _fieldMappings = new KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappingsList(this, "field_mappings", false);
+  private _fieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "field_mappings", false);
   public get fieldMappings() {
     return this._fieldMappings;
   }
@@ -7179,7 +4926,7 @@ export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatt
     this._fieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fieldMappingsInput() {
+  public get fieldMappingsInput(): KendraDataSourceDataSourceConfigurationSalesforceConfigurationChatterFeedConfigurationFieldMappings[] | cdktn.IResolvable | undefined {
     return this._fieldMappings.internalValue;
   }
 
@@ -7215,171 +4962,11 @@ export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationK
 }
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurations {
   /**
@@ -7401,200 +4988,11 @@ export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationK
 }
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsToTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    document_data_field_name: cdktn.stringToTerraform(struct!.documentDataFieldName),
-    document_title_field_name: cdktn.stringToTerraform(struct!.documentTitleFieldName),
-    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappingsToTerraform, false)(struct!.fieldMappings),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    document_data_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.documentDataFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    document_title_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.documentTitleFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappingsList",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._documentDataFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.documentDataFieldName = this._documentDataFieldName;
-    }
-    if (this._documentTitleFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.documentTitleFieldName = this._documentTitleFieldName;
-    }
-    if (this._fieldMappings?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fieldMappings = this._fieldMappings?.internalValue;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._documentDataFieldName = undefined;
-      this._documentTitleFieldName = undefined;
-      this._fieldMappings.internalValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._documentDataFieldName = value.documentDataFieldName;
-      this._documentTitleFieldName = value.documentTitleFieldName;
-      this._fieldMappings.internalValue = value.fieldMappings;
-      this._name = value.name;
-    }
-  }
-
-  // document_data_field_name - computed: true, optional: true, required: false
-  private _documentDataFieldName?: string; 
-  public get documentDataFieldName() {
-    return this.getStringAttribute('document_data_field_name');
-  }
-  public set documentDataFieldName(value: string) {
-    this._documentDataFieldName = value;
-  }
-  public resetDocumentDataFieldName() {
-    this._documentDataFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get documentDataFieldNameInput() {
-    return this._documentDataFieldName;
-  }
-
-  // document_title_field_name - computed: true, optional: true, required: false
-  private _documentTitleFieldName?: string; 
-  public get documentTitleFieldName() {
-    return this.getStringAttribute('document_title_field_name');
-  }
-  public set documentTitleFieldName(value: string) {
-    this._documentTitleFieldName = value;
-  }
-  public resetDocumentTitleFieldName() {
-    this._documentTitleFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get documentTitleFieldNameInput() {
-    return this._documentTitleFieldName;
-  }
-
-  // field_mappings - computed: true, optional: true, required: false
-  private _fieldMappings = new KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappingsList(this, "field_mappings", false);
-  public get fieldMappings() {
-    return this._fieldMappings;
-  }
-  public putFieldMappings(value: KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsFieldMappings[] | cdktn.IResolvable) {
-    this._fieldMappings.internalValue = value;
-  }
-  public resetFieldMappings() {
-    this._fieldMappings.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldMappingsInput() {
-    return this._fieldMappings.internalValue;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappings {
   /**
@@ -7612,171 +5010,11 @@ export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationK
 }
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfiguration {
   /**
@@ -7801,7 +5039,7 @@ export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationKn
   return {
     document_data_field_name: cdktn.stringToTerraform(struct!.documentDataFieldName),
     document_title_field_name: cdktn.stringToTerraform(struct!.documentTitleFieldName),
-    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
+    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
   }
 }
 
@@ -7825,10 +5063,10 @@ export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationKn
       storageClassType: "string",
     },
     field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
   };
 
@@ -7923,7 +5161,7 @@ export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowl
   }
 
   // field_mappings - computed: true, optional: true, required: false
-  private _fieldMappings = new KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappingsList(this, "field_mappings", false);
+  private _fieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "field_mappings", false);
   public get fieldMappings() {
     return this._fieldMappings;
   }
@@ -7934,7 +5172,7 @@ export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowl
     this._fieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fieldMappingsInput() {
+  public get fieldMappingsInput(): KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationFieldMappings[] | cdktn.IResolvable | undefined {
     return this._fieldMappings.internalValue;
   }
 }
@@ -7959,7 +5197,7 @@ export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationKn
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    custom_knowledge_article_type_configurations: cdktn.listMapper(kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsToTerraform, false)(struct!.customKnowledgeArticleTypeConfigurations),
+    custom_knowledge_article_type_configurations: cdktn.listMapper(kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsToTerraform, false)(struct!.customKnowledgeArticleTypeConfigurations),
     included_states: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includedStates),
     standard_knowledge_article_type_configuration: kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationStandardKnowledgeArticleTypeConfigurationToTerraform(struct!.standardKnowledgeArticleTypeConfiguration),
   }
@@ -7973,10 +5211,10 @@ export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationKn
   }
   const attrs = {
     custom_knowledge_article_type_configurations: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsToHclTerraform, false)(struct!.customKnowledgeArticleTypeConfigurations),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsToHclTerraform, false)(struct!.customKnowledgeArticleTypeConfigurations),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsList",
     },
     included_states: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includedStates),
@@ -8051,7 +5289,7 @@ export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowl
   }
 
   // custom_knowledge_article_type_configurations - computed: true, optional: true, required: false
-  private _customKnowledgeArticleTypeConfigurations = new KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurationsList(this, "custom_knowledge_article_type_configurations", false);
+  private _customKnowledgeArticleTypeConfigurations = new KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsList(this, "custom_knowledge_article_type_configurations", false);
   public get customKnowledgeArticleTypeConfigurations() {
     return this._customKnowledgeArticleTypeConfigurations;
   }
@@ -8062,7 +5300,7 @@ export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowl
     this._customKnowledgeArticleTypeConfigurations.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customKnowledgeArticleTypeConfigurationsInput() {
+  public get customKnowledgeArticleTypeConfigurationsInput(): KendraDataSourceDataSourceConfigurationSalesforceConfigurationKnowledgeArticleConfigurationCustomKnowledgeArticleTypeConfigurations[] | cdktn.IResolvable | undefined {
     return this._customKnowledgeArticleTypeConfigurations.internalValue;
   }
 
@@ -8114,171 +5352,11 @@ export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationS
 }
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfiguration {
   /**
@@ -8298,7 +5376,7 @@ export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationSt
   }
   return {
     document_title_field_name: cdktn.stringToTerraform(struct!.documentTitleFieldName),
-    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
+    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
   }
 }
 
@@ -8316,10 +5394,10 @@ export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationSt
       storageClassType: "string",
     },
     field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
   };
 
@@ -8392,7 +5470,7 @@ export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationStand
   }
 
   // field_mappings - computed: true, optional: true, required: false
-  private _fieldMappings = new KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappingsList(this, "field_mappings", false);
+  private _fieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "field_mappings", false);
   public get fieldMappings() {
     return this._fieldMappings;
   }
@@ -8403,7 +5481,7 @@ export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationStand
     this._fieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fieldMappingsInput() {
+  public get fieldMappingsInput(): KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectAttachmentConfigurationFieldMappings[] | cdktn.IResolvable | undefined {
     return this._fieldMappings.internalValue;
   }
 }
@@ -8423,171 +5501,11 @@ export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationS
 }
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurations {
   /**
@@ -8616,7 +5534,7 @@ export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationSt
   return {
     document_data_field_name: cdktn.stringToTerraform(struct!.documentDataFieldName),
     document_title_field_name: cdktn.stringToTerraform(struct!.documentTitleFieldName),
-    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappingsToTerraform, false)(struct!.fieldMappings),
+    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
     name: cdktn.stringToTerraform(struct!.name),
   }
 }
@@ -8641,10 +5559,10 @@ export function kendraDataSourceDataSourceConfigurationSalesforceConfigurationSt
       storageClassType: "string",
     },
     field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
     name: {
       value: cdktn.stringToHclTerraform(struct!.name),
@@ -8753,7 +5671,7 @@ export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationStand
   }
 
   // field_mappings - computed: true, optional: true, required: false
-  private _fieldMappings = new KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappingsList(this, "field_mappings", false);
+  private _fieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "field_mappings", false);
   public get fieldMappings() {
     return this._fieldMappings;
   }
@@ -8764,7 +5682,7 @@ export class KendraDataSourceDataSourceConfigurationSalesforceConfigurationStand
     this._fieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fieldMappingsInput() {
+  public get fieldMappingsInput(): KendraDataSourceDataSourceConfigurationSalesforceConfigurationStandardObjectConfigurationsFieldMappings[] | cdktn.IResolvable | undefined {
     return this._fieldMappings.internalValue;
   }
 
@@ -9178,171 +6096,11 @@ export interface KendraDataSourceDataSourceConfigurationServiceNowConfigurationK
 }
 
 export function kendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfiguration {
   /**
@@ -9385,7 +6143,7 @@ export function kendraDataSourceDataSourceConfigurationServiceNowConfigurationKn
     document_data_field_name: cdktn.stringToTerraform(struct!.documentDataFieldName),
     document_title_field_name: cdktn.stringToTerraform(struct!.documentTitleFieldName),
     exclude_attachment_file_patterns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludeAttachmentFilePatterns),
-    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
+    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
     filter_query: cdktn.stringToTerraform(struct!.filterQuery),
     include_attachment_file_patterns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includeAttachmentFilePatterns),
   }
@@ -9423,10 +6181,10 @@ export function kendraDataSourceDataSourceConfigurationServiceNowConfigurationKn
       storageClassType: "stringList",
     },
     field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
     filter_query: {
       value: cdktn.stringToHclTerraform(struct!.filterQuery),
@@ -9589,7 +6347,7 @@ export class KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowl
   }
 
   // field_mappings - computed: true, optional: true, required: false
-  private _fieldMappings = new KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappingsList(this, "field_mappings", false);
+  private _fieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "field_mappings", false);
   public get fieldMappings() {
     return this._fieldMappings;
   }
@@ -9600,7 +6358,7 @@ export class KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowl
     this._fieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fieldMappingsInput() {
+  public get fieldMappingsInput(): KendraDataSourceDataSourceConfigurationServiceNowConfigurationKnowledgeArticleConfigurationFieldMappings[] | cdktn.IResolvable | undefined {
     return this._fieldMappings.internalValue;
   }
 
@@ -9652,171 +6410,11 @@ export interface KendraDataSourceDataSourceConfigurationServiceNowConfigurationS
 }
 
 export function kendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfiguration {
   /**
@@ -9855,7 +6453,7 @@ export function kendraDataSourceDataSourceConfigurationServiceNowConfigurationSe
     document_data_field_name: cdktn.stringToTerraform(struct!.documentDataFieldName),
     document_title_field_name: cdktn.stringToTerraform(struct!.documentTitleFieldName),
     exclude_attachment_file_patterns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludeAttachmentFilePatterns),
-    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
+    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
     include_attachment_file_patterns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includeAttachmentFilePatterns),
   }
 }
@@ -9892,10 +6490,10 @@ export function kendraDataSourceDataSourceConfigurationServiceNowConfigurationSe
       storageClassType: "stringList",
     },
     field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
     include_attachment_file_patterns: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includeAttachmentFilePatterns),
@@ -10046,7 +6644,7 @@ export class KendraDataSourceDataSourceConfigurationServiceNowConfigurationServi
   }
 
   // field_mappings - computed: true, optional: true, required: false
-  private _fieldMappings = new KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappingsList(this, "field_mappings", false);
+  private _fieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "field_mappings", false);
   public get fieldMappings() {
     return this._fieldMappings;
   }
@@ -10057,7 +6655,7 @@ export class KendraDataSourceDataSourceConfigurationServiceNowConfigurationServi
     this._fieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fieldMappingsInput() {
+  public get fieldMappingsInput(): KendraDataSourceDataSourceConfigurationServiceNowConfigurationServiceCatalogConfigurationFieldMappings[] | cdktn.IResolvable | undefined {
     return this._fieldMappings.internalValue;
   }
 
@@ -10352,171 +6950,11 @@ export interface KendraDataSourceDataSourceConfigurationSharePointConfigurationF
 }
 
 export function kendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationSharePointConfigurationSslCertificateS3Path {
   /**
@@ -10657,120 +7095,11 @@ export interface KendraDataSourceDataSourceConfigurationSharePointConfigurationV
 }
 
 export function kendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfigurationToTerraform(struct?: KendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    security_group_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroupIds),
-    subnet_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.subnetIds),
-  }
+  return kendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfigurationToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfigurationToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    security_group_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.securityGroupIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    subnet_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.subnetIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._securityGroupIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.securityGroupIds = this._securityGroupIds;
-    }
-    if (this._subnetIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subnetIds = this._subnetIds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._securityGroupIds = undefined;
-      this._subnetIds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._securityGroupIds = value.securityGroupIds;
-      this._subnetIds = value.subnetIds;
-    }
-  }
-
-  // security_group_ids - computed: true, optional: true, required: false
-  private _securityGroupIds?: string[]; 
-  public get securityGroupIds() {
-    return this.getListAttribute('security_group_ids');
-  }
-  public set securityGroupIds(value: string[]) {
-    this._securityGroupIds = value;
-  }
-  public resetSecurityGroupIds() {
-    this._securityGroupIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get securityGroupIdsInput() {
-    return this._securityGroupIds;
-  }
-
-  // subnet_ids - computed: true, optional: true, required: false
-  private _subnetIds?: string[]; 
-  public get subnetIds() {
-    return this.getListAttribute('subnet_ids');
-  }
-  public set subnetIds(value: string[]) {
-    this._subnetIds = value;
-  }
-  public resetSubnetIds() {
-    this._subnetIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subnetIdsInput() {
-    return this._subnetIds;
-  }
+  return kendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfigurationToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationSharePointConfiguration {
   /**
@@ -10833,14 +7162,14 @@ export function kendraDataSourceDataSourceConfigurationSharePointConfigurationTo
     disable_local_groups: cdktn.booleanToTerraform(struct!.disableLocalGroups),
     document_title_field_name: cdktn.stringToTerraform(struct!.documentTitleFieldName),
     exclusion_patterns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.exclusionPatterns),
-    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
+    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
     inclusion_patterns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.inclusionPatterns),
     secret_arn: cdktn.stringToTerraform(struct!.secretArn),
     share_point_version: cdktn.stringToTerraform(struct!.sharePointVersion),
     ssl_certificate_s3_path: kendraDataSourceDataSourceConfigurationSharePointConfigurationSslCertificateS3PathToTerraform(struct!.sslCertificateS3Path),
     urls: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.urls),
     use_change_log: cdktn.booleanToTerraform(struct!.useChangeLog),
-    vpc_configuration: kendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfigurationToTerraform(struct!.vpcConfiguration),
+    vpc_configuration: kendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfigurationToTerraform(struct!.vpcConfiguration),
   }
 }
 
@@ -10876,10 +7205,10 @@ export function kendraDataSourceDataSourceConfigurationSharePointConfigurationTo
       storageClassType: "stringList",
     },
     field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
     inclusion_patterns: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.inclusionPatterns),
@@ -10918,10 +7247,10 @@ export function kendraDataSourceDataSourceConfigurationSharePointConfigurationTo
       storageClassType: "boolean",
     },
     vpc_configuration: {
-      value: kendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfigurationToHclTerraform(struct!.vpcConfiguration),
+      value: kendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfigurationToHclTerraform(struct!.vpcConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfiguration",
+      storageClassType: "KendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfiguration",
     },
   };
 
@@ -11102,7 +7431,7 @@ export class KendraDataSourceDataSourceConfigurationSharePointConfigurationOutpu
   }
 
   // field_mappings - computed: true, optional: true, required: false
-  private _fieldMappings = new KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappingsList(this, "field_mappings", false);
+  private _fieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "field_mappings", false);
   public get fieldMappings() {
     return this._fieldMappings;
   }
@@ -11113,7 +7442,7 @@ export class KendraDataSourceDataSourceConfigurationSharePointConfigurationOutpu
     this._fieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fieldMappingsInput() {
+  public get fieldMappingsInput(): KendraDataSourceDataSourceConfigurationSharePointConfigurationFieldMappings[] | cdktn.IResolvable | undefined {
     return this._fieldMappings.internalValue;
   }
 
@@ -11214,7 +7543,7 @@ export class KendraDataSourceDataSourceConfigurationSharePointConfigurationOutpu
   }
 
   // vpc_configuration - computed: true, optional: true, required: false
-  private _vpcConfiguration = new KendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfigurationOutputReference(this, "vpc_configuration");
+  private _vpcConfiguration = new KendraDataSourceDataSourceConfigurationDatabaseConfigurationVpcConfigurationOutputReference(this, "vpc_configuration");
   public get vpcConfiguration() {
     return this._vpcConfiguration;
   }
@@ -11225,7 +7554,7 @@ export class KendraDataSourceDataSourceConfigurationSharePointConfigurationOutpu
     this._vpcConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vpcConfigurationInput() {
+  public get vpcConfigurationInput(): KendraDataSourceDataSourceConfigurationSharePointConfigurationVpcConfiguration | cdktn.IResolvable | undefined {
     return this._vpcConfiguration.internalValue;
   }
 }
@@ -12481,171 +8810,11 @@ export interface KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFie
 }
 
 export function kendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappingsToTerraform(struct?: KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_field_name: cdktn.stringToTerraform(struct!.dataSourceFieldName),
-    date_field_format: cdktn.stringToTerraform(struct!.dateFieldFormat),
-    index_field_name: cdktn.stringToTerraform(struct!.indexFieldName),
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform(struct);
 }
-
 
 export function kendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappingsToHclTerraform(struct?: KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_field_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFieldFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_field_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexFieldName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceFieldName = this._dataSourceFieldName;
-    }
-    if (this._dateFieldFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFieldFormat = this._dateFieldFormat;
-    }
-    if (this._indexFieldName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexFieldName = this._indexFieldName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = undefined;
-      this._dateFieldFormat = undefined;
-      this._indexFieldName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceFieldName = value.dataSourceFieldName;
-      this._dateFieldFormat = value.dateFieldFormat;
-      this._indexFieldName = value.indexFieldName;
-    }
-  }
-
-  // data_source_field_name - computed: true, optional: true, required: false
-  private _dataSourceFieldName?: string; 
-  public get dataSourceFieldName() {
-    return this.getStringAttribute('data_source_field_name');
-  }
-  public set dataSourceFieldName(value: string) {
-    this._dataSourceFieldName = value;
-  }
-  public resetDataSourceFieldName() {
-    this._dataSourceFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceFieldNameInput() {
-    return this._dataSourceFieldName;
-  }
-
-  // date_field_format - computed: true, optional: true, required: false
-  private _dateFieldFormat?: string; 
-  public get dateFieldFormat() {
-    return this.getStringAttribute('date_field_format');
-  }
-  public set dateFieldFormat(value: string) {
-    this._dateFieldFormat = value;
-  }
-  public resetDateFieldFormat() {
-    this._dateFieldFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFieldFormatInput() {
-    return this._dateFieldFormat;
-  }
-
-  // index_field_name - computed: true, optional: true, required: false
-  private _indexFieldName?: string; 
-  public get indexFieldName() {
-    return this.getStringAttribute('index_field_name');
-  }
-  public set indexFieldName(value: string) {
-    this._indexFieldName = value;
-  }
-  public resetIndexFieldName() {
-    this._indexFieldName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexFieldNameInput() {
-    return this._indexFieldName;
-  }
-}
-
-export class KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappingsList extends cdktn.ComplexList {
-  public internalValue? : KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappingsOutputReference {
-    return new KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform(struct);
 }
 export interface KendraDataSourceDataSourceConfigurationWorkDocsConfiguration {
   /**
@@ -12682,7 +8851,7 @@ export function kendraDataSourceDataSourceConfigurationWorkDocsConfigurationToTe
   return {
     crawl_comments: cdktn.booleanToTerraform(struct!.crawlComments),
     exclusion_patterns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.exclusionPatterns),
-    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
+    field_mappings: cdktn.listMapper(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToTerraform, false)(struct!.fieldMappings),
     inclusion_patterns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.inclusionPatterns),
     organization_id: cdktn.stringToTerraform(struct!.organizationId),
     use_change_log: cdktn.booleanToTerraform(struct!.useChangeLog),
@@ -12709,10 +8878,10 @@ export function kendraDataSourceDataSourceConfigurationWorkDocsConfigurationToHc
       storageClassType: "stringList",
     },
     field_mappings: {
-      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
+      value: cdktn.listMapperHcl(kendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsToHclTerraform, false)(struct!.fieldMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappingsList",
+      storageClassType: "KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList",
     },
     inclusion_patterns: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.inclusionPatterns),
@@ -12843,7 +9012,7 @@ export class KendraDataSourceDataSourceConfigurationWorkDocsConfigurationOutputR
   }
 
   // field_mappings - computed: true, optional: true, required: false
-  private _fieldMappings = new KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappingsList(this, "field_mappings", false);
+  private _fieldMappings = new KendraDataSourceDataSourceConfigurationOneDriveConfigurationFieldMappingsList(this, "field_mappings", false);
   public get fieldMappings() {
     return this._fieldMappings;
   }
@@ -12854,7 +9023,7 @@ export class KendraDataSourceDataSourceConfigurationWorkDocsConfigurationOutputR
     this._fieldMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fieldMappingsInput() {
+  public get fieldMappingsInput(): KendraDataSourceDataSourceConfigurationWorkDocsConfigurationFieldMappings[] | cdktn.IResolvable | undefined {
     return this._fieldMappings.internalValue;
   }
 

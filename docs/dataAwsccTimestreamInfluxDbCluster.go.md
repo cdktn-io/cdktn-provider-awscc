@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.NewDataAwsccTimestreamInfluxDbCluster(scope Construct, id *string, config DataAwsccTimestreamInfluxDbClusterConfig) DataAwsccTimestreamInfluxDbCluster
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbCluster_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbCluster_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbCluster.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbCluster_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbCluster_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -963,7 +963,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 &dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbClusterConfig {
 	Connection: interface{},
@@ -1084,7 +1084,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterLogDeliveryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 &dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbClusterLogDeliveryConfiguration {
 
@@ -1097,7 +1097,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestream
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterLogDeliveryConfigurationS3Configuration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 &dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbClusterLogDeliveryConfigurationS3Configuration {
 
@@ -1110,7 +1110,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestream
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterMaintenanceSchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 &dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbClusterMaintenanceSchedule {
 
@@ -1123,7 +1123,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestream
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterMemberModeCounts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 &dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbClusterMemberModeCounts {
 
@@ -1136,7 +1136,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestream
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 &dataawscctimestreaminfluxdbcluster.DataAwsccTimestreamInfluxDbClusterTags {
 
@@ -1151,7 +1151,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestream
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterLogDeliveryConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.NewDataAwsccTimestreamInfluxDbClusterLogDeliveryConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccTimestreamInfluxDbClusterLogDeliveryConfigurationOutputReference
 ```
@@ -1411,7 +1411,7 @@ func InternalValue() DataAwsccTimestreamInfluxDbClusterLogDeliveryConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterLogDeliveryConfigurationS3ConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.NewDataAwsccTimestreamInfluxDbClusterLogDeliveryConfigurationS3ConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccTimestreamInfluxDbClusterLogDeliveryConfigurationS3ConfigurationOutputReference
 ```
@@ -1682,7 +1682,7 @@ func InternalValue() DataAwsccTimestreamInfluxDbClusterLogDeliveryConfigurationS
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterMaintenanceScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.NewDataAwsccTimestreamInfluxDbClusterMaintenanceScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccTimestreamInfluxDbClusterMaintenanceScheduleOutputReference
 ```
@@ -1953,7 +1953,7 @@ func InternalValue() DataAwsccTimestreamInfluxDbClusterMaintenanceSchedule
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterMemberModeCountsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.NewDataAwsccTimestreamInfluxDbClusterMemberModeCountsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccTimestreamInfluxDbClusterMemberModeCountsList
 ```
@@ -2102,7 +2102,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterMemberModeCountsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.NewDataAwsccTimestreamInfluxDbClusterMemberModeCountsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccTimestreamInfluxDbClusterMemberModeCountsOutputReference
 ```
@@ -2391,7 +2391,7 @@ func InternalValue() DataAwsccTimestreamInfluxDbClusterMemberModeCounts
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.NewDataAwsccTimestreamInfluxDbClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccTimestreamInfluxDbClusterTagsList
 ```
@@ -2540,7 +2540,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbCluster.DataAwsccTimestreamInfluxDbClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreaminfluxdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreaminfluxdbcluster"
 
 dataawscctimestreaminfluxdbcluster.NewDataAwsccTimestreamInfluxDbClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccTimestreamInfluxDbClusterTagsOutputReference
 ```

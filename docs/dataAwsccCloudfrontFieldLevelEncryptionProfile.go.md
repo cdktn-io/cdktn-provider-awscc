@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfile.DataAwsccCloudfrontFieldLevelEncryptionProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofile"
 
 dataawscccloudfrontfieldlevelencryptionprofile.NewDataAwsccCloudfrontFieldLevelEncryptionProfile(scope Construct, id *string, config DataAwsccCloudfrontFieldLevelEncryptionProfileConfig) DataAwsccCloudfrontFieldLevelEncryptionProfile
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfile.DataAwsccCloudfrontFieldLevelEncryptionProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofile"
 
 dataawscccloudfrontfieldlevelencryptionprofile.DataAwsccCloudfrontFieldLevelEncryptionProfile_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfile.DataAwsccCloudfrontFieldLevelEncryptionProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofile"
 
 dataawscccloudfrontfieldlevelencryptionprofile.DataAwsccCloudfrontFieldLevelEncryptionProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudfrontfieldlevelencryptionprofile.DataAwsccCloudfrontFieldLevelEncr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfile.DataAwsccCloudfrontFieldLevelEncryptionProfile.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofile"
 
 dataawscccloudfrontfieldlevelencryptionprofile.DataAwsccCloudfrontFieldLevelEncryptionProfile_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudfrontfieldlevelencryptionprofile.DataAwsccCloudfrontFieldLevelEncr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfile.DataAwsccCloudfrontFieldLevelEncryptionProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofile"
 
 dataawscccloudfrontfieldlevelencryptionprofile.DataAwsccCloudfrontFieldLevelEncryptionProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfile.DataAwsccCloudfrontFieldLevelEncryptionProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofile"
 
 &dataawscccloudfrontfieldlevelencryptionprofile.DataAwsccCloudfrontFieldLevelEncryptionProfileConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfile.DataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofile"
 
 &dataawscccloudfrontfieldlevelencryptionprofile.DataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfig {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfront
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfile.DataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfigEncryptionEntities.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofile"
 
 &dataawscccloudfrontfieldlevelencryptionprofile.DataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfigEncryptionEntities {
 
@@ -815,7 +815,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfront
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfile.DataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfigEncryptionEntitiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofile"
 
 dataawscccloudfrontfieldlevelencryptionprofile.NewDataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfigEncryptionEntitiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfigEncryptionEntitiesList
 ```
@@ -964,7 +964,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfile.DataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfigEncryptionEntitiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofile"
 
 dataawscccloudfrontfieldlevelencryptionprofile.NewDataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfigEncryptionEntitiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfigEncryptionEntitiesOutputReference
 ```
@@ -1264,7 +1264,7 @@ func InternalValue() DataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEnc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfile.DataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudfrontfieldlevelencryptionprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/dataawscccloudfrontfieldlevelencryptionprofile"
 
 dataawscccloudfrontfieldlevelencryptionprofile.NewDataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCloudfrontFieldLevelEncryptionProfileFieldLevelEncryptionProfileConfigOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 cloudfrontoriginrequestpolicy.NewCloudfrontOriginRequestPolicy(scope Construct, id *string, config CloudfrontOriginRequestPolicyConfig) CloudfrontOriginRequestPolicy
 ```
@@ -448,7 +448,7 @@ func PutOriginRequestPolicyConfig(value CloudfrontOriginRequestPolicyOriginReque
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 cloudfrontoriginrequestpolicy.CloudfrontOriginRequestPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 cloudfrontoriginrequestpolicy.CloudfrontOriginRequestPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ cloudfrontoriginrequestpolicy.CloudfrontOriginRequestPolicy_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 cloudfrontoriginrequestpolicy.CloudfrontOriginRequestPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ cloudfrontoriginrequestpolicy.CloudfrontOriginRequestPolicy_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 cloudfrontoriginrequestpolicy.CloudfrontOriginRequestPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -792,7 +792,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 &cloudfrontoriginrequestpolicy.CloudfrontOriginRequestPolicyConfig {
 	Connection: interface{},
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginreq
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	OriginRequestPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfig,
+	OriginRequestPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfig,
 }
 ```
 
@@ -910,13 +910,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 &cloudfrontoriginrequestpolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfig {
-	CookiesConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigCookiesConfig,
-	HeadersConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigHeadersConfig,
+	CookiesConfig: github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigCookiesConfig,
+	HeadersConfig: github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigHeadersConfig,
 	Name: *string,
-	QueryStringsConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigQueryStringsConfig,
+	QueryStringsConfig: github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigQueryStringsConfig,
 	Comment: *string,
 }
 ```
@@ -1010,7 +1010,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigCookiesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 &cloudfrontoriginrequestpolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigCookiesConfig {
 	CookieBehavior: *string,
@@ -1067,7 +1067,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigHeadersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 &cloudfrontoriginrequestpolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigHeadersConfig {
 	HeaderBehavior: *string,
@@ -1125,7 +1125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigQueryStringsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 &cloudfrontoriginrequestpolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigQueryStringsConfig {
 	QueryStringBehavior: *string,
@@ -1184,7 +1184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigCookiesConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 cloudfrontoriginrequestpolicy.NewCloudfrontOriginRequestPolicyOriginRequestPolicyConfigCookiesConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudfrontOriginRequestPolicyOriginRequestPolicyConfigCookiesConfigOutputReference
 ```
@@ -1484,7 +1484,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigHeadersConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 cloudfrontoriginrequestpolicy.NewCloudfrontOriginRequestPolicyOriginRequestPolicyConfigHeadersConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudfrontOriginRequestPolicyOriginRequestPolicyConfigHeadersConfigOutputReference
 ```
@@ -1784,7 +1784,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 cloudfrontoriginrequestpolicy.NewCloudfrontOriginRequestPolicyOriginRequestPolicyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudfrontOriginRequestPolicyOriginRequestPolicyConfigOutputReference
 ```
@@ -2189,7 +2189,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontOriginRequestPolicy.CloudfrontOriginRequestPolicyOriginRequestPolicyConfigQueryStringsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontoriginrequestpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontoriginrequestpolicy"
 
 cloudfrontoriginrequestpolicy.NewCloudfrontOriginRequestPolicyOriginRequestPolicyConfigQueryStringsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudfrontOriginRequestPolicyOriginRequestPolicyConfigQueryStringsConfigOutputReference
 ```

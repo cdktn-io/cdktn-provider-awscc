@@ -134,60 +134,11 @@ export interface DataAwsccConnectInstanceStorageConfigKinesisVideoStreamConfigEn
 }
 
 export function dataAwsccConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfigToTerraform(struct?: DataAwsccConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectInstanceStorageConfigS3ConfigEncryptionConfigToTerraform(struct);
 }
-
 
 export function dataAwsccConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfigToHclTerraform(struct?: DataAwsccConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // encryption_type - computed: true, optional: false, required: false
-  public get encryptionType() {
-    return this.getStringAttribute('encryption_type');
-  }
-
-  // key_id - computed: true, optional: false, required: false
-  public get keyId() {
-    return this.getStringAttribute('key_id');
-  }
+  return dataAwsccConnectInstanceStorageConfigS3ConfigEncryptionConfigToHclTerraform(struct);
 }
 export interface DataAwsccConnectInstanceStorageConfigKinesisVideoStreamConfig {
 }
@@ -239,7 +190,7 @@ export class DataAwsccConnectInstanceStorageConfigKinesisVideoStreamConfigOutput
   }
 
   // encryption_config - computed: true, optional: false, required: false
-  private _encryptionConfig = new DataAwsccConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfigOutputReference(this, "encryption_config");
+  private _encryptionConfig = new DataAwsccConnectInstanceStorageConfigS3ConfigEncryptionConfigOutputReference(this, "encryption_config");
   public get encryptionConfig() {
     return this._encryptionConfig;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMailManagerArchive.DataAwsccSesMailManagerArchive.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanagerarchive"
 
 dataawsccsesmailmanagerarchive.NewDataAwsccSesMailManagerArchive(scope Construct, id *string, config DataAwsccSesMailManagerArchiveConfig) DataAwsccSesMailManagerArchive
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesMailManagerArchive.DataAwsccSesMailManagerArchive.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanagerarchive"
 
 dataawsccsesmailmanagerarchive.DataAwsccSesMailManagerArchive_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesMailManagerArchive.DataAwsccSesMailManagerArchive.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanagerarchive"
 
 dataawsccsesmailmanagerarchive.DataAwsccSesMailManagerArchive_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesmailmanagerarchive.DataAwsccSesMailManagerArchive_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesMailManagerArchive.DataAwsccSesMailManagerArchive.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanagerarchive"
 
 dataawsccsesmailmanagerarchive.DataAwsccSesMailManagerArchive_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesmailmanagerarchive.DataAwsccSesMailManagerArchive_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesMailManagerArchive.DataAwsccSesMailManagerArchive.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanagerarchive"
 
 dataawsccsesmailmanagerarchive.DataAwsccSesMailManagerArchive_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesMailManagerArchive.DataAwsccSesMailManagerArchiveConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanagerarchive"
 
 &dataawsccsesmailmanagerarchive.DataAwsccSesMailManagerArchiveConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesMailManagerArchive.DataAwsccSesMailManagerArchiveRetention.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanagerarchive"
 
 &dataawsccsesmailmanagerarchive.DataAwsccSesMailManagerArchiveRetention {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailman
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesMailManagerArchive.DataAwsccSesMailManagerArchiveTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanagerarchive"
 
 &dataawsccsesmailmanagerarchive.DataAwsccSesMailManagerArchiveTags {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailman
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMailManagerArchive.DataAwsccSesMailManagerArchiveRetentionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanagerarchive"
 
 dataawsccsesmailmanagerarchive.NewDataAwsccSesMailManagerArchiveRetentionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesMailManagerArchiveRetentionOutputReference
 ```
@@ -1108,7 +1108,7 @@ func InternalValue() DataAwsccSesMailManagerArchiveRetention
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMailManagerArchive.DataAwsccSesMailManagerArchiveTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanagerarchive"
 
 dataawsccsesmailmanagerarchive.NewDataAwsccSesMailManagerArchiveTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSesMailManagerArchiveTagsList
 ```
@@ -1257,7 +1257,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMailManagerArchive.DataAwsccSesMailManagerArchiveTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanagerarchive"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanagerarchive"
 
 dataawsccsesmailmanagerarchive.NewDataAwsccSesMailManagerArchiveTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSesMailManagerArchiveTagsOutputReference
 ```

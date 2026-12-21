@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.NewDataAwsccIotsitewiseGateway(scope Construct, id *string, config DataAwsccIotsitewiseGatewayConfig) DataAwsccIotsitewiseGateway
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.DataAwsccIotsitewiseGateway_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.DataAwsccIotsitewiseGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotsitewisegateway.DataAwsccIotsitewiseGateway_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGateway.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.DataAwsccIotsitewiseGateway_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotsitewisegateway.DataAwsccIotsitewiseGateway_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.DataAwsccIotsitewiseGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 &dataawscciotsitewisegateway.DataAwsccIotsitewiseGatewayConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayGatewayCapabilitySummaries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 &dataawscciotsitewisegateway.DataAwsccIotsitewiseGatewayGatewayCapabilitySummaries {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayGatewayPlatform.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 &dataawscciotsitewisegateway.DataAwsccIotsitewiseGatewayGatewayPlatform {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayGatewayPlatformGreengrassV2.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 &dataawscciotsitewisegateway.DataAwsccIotsitewiseGatewayGatewayPlatformGreengrassV2 {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayGatewayPlatformSiemensIe.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 &dataawscciotsitewisegateway.DataAwsccIotsitewiseGatewayGatewayPlatformSiemensIe {
 
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 &dataawscciotsitewisegateway.DataAwsccIotsitewiseGatewayTags {
 
@@ -876,7 +876,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewis
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayGatewayCapabilitySummariesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.NewDataAwsccIotsitewiseGatewayGatewayCapabilitySummariesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotsitewiseGatewayGatewayCapabilitySummariesList
 ```
@@ -1025,7 +1025,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayGatewayCapabilitySummariesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.NewDataAwsccIotsitewiseGatewayGatewayCapabilitySummariesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotsitewiseGatewayGatewayCapabilitySummariesOutputReference
 ```
@@ -1314,7 +1314,7 @@ func InternalValue() DataAwsccIotsitewiseGatewayGatewayCapabilitySummaries
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayGatewayPlatformGreengrassV2OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.NewDataAwsccIotsitewiseGatewayGatewayPlatformGreengrassV2OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotsitewiseGatewayGatewayPlatformGreengrassV2OutputReference
 ```
@@ -1585,7 +1585,7 @@ func InternalValue() DataAwsccIotsitewiseGatewayGatewayPlatformGreengrassV2
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayGatewayPlatformOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.NewDataAwsccIotsitewiseGatewayGatewayPlatformOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotsitewiseGatewayGatewayPlatformOutputReference
 ```
@@ -1856,7 +1856,7 @@ func InternalValue() DataAwsccIotsitewiseGatewayGatewayPlatform
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayGatewayPlatformSiemensIeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.NewDataAwsccIotsitewiseGatewayGatewayPlatformSiemensIeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotsitewiseGatewayGatewayPlatformSiemensIeOutputReference
 ```
@@ -2116,7 +2116,7 @@ func InternalValue() DataAwsccIotsitewiseGatewayGatewayPlatformSiemensIe
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.NewDataAwsccIotsitewiseGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotsitewiseGatewayTagsList
 ```
@@ -2265,7 +2265,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateway.DataAwsccIotsitewiseGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsitewisegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsitewise/v3/dataawscciotsitewisegateway"
 
 dataawscciotsitewisegateway.NewDataAwsccIotsitewiseGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotsitewiseGatewayTagsOutputReference
 ```

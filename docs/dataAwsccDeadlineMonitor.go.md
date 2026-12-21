@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDeadlineMonitor.DataAwsccDeadlineMonitor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemonitor"
 
 dataawsccdeadlinemonitor.NewDataAwsccDeadlineMonitor(scope Construct, id *string, config DataAwsccDeadlineMonitorConfig) DataAwsccDeadlineMonitor
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDeadlineMonitor.DataAwsccDeadlineMonitor.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemonitor"
 
 dataawsccdeadlinemonitor.DataAwsccDeadlineMonitor_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDeadlineMonitor.DataAwsccDeadlineMonitor.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemonitor"
 
 dataawsccdeadlinemonitor.DataAwsccDeadlineMonitor_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdeadlinemonitor.DataAwsccDeadlineMonitor_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDeadlineMonitor.DataAwsccDeadlineMonitor.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemonitor"
 
 dataawsccdeadlinemonitor.DataAwsccDeadlineMonitor_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdeadlinemonitor.DataAwsccDeadlineMonitor_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDeadlineMonitor.DataAwsccDeadlineMonitor.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemonitor"
 
 dataawsccdeadlinemonitor.DataAwsccDeadlineMonitor_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDeadlineMonitor.DataAwsccDeadlineMonitorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemonitor"
 
 &dataawsccdeadlinemonitor.DataAwsccDeadlineMonitorConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDeadlineMonitor.DataAwsccDeadlineMonitorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemonitor"
 
 &dataawsccdeadlinemonitor.DataAwsccDeadlineMonitorTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDeadlineMonitor.DataAwsccDeadlineMonitorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemonitor"
 
 dataawsccdeadlinemonitor.NewDataAwsccDeadlineMonitorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDeadlineMonitorTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDeadlineMonitor.DataAwsccDeadlineMonitorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemonitor"
 
 dataawsccdeadlinemonitor.NewDataAwsccDeadlineMonitorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDeadlineMonitorTagsOutputReference
 ```

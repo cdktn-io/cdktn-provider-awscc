@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainNameAccessAssociation.ApigatewayDomainNameAccessAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnameaccessassociation"
 
 apigatewaydomainnameaccessassociation.NewApigatewayDomainNameAccessAssociation(scope Construct, id *string, config ApigatewayDomainNameAccessAssociationConfig) ApigatewayDomainNameAccessAssociation
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayDomainNameAccessAssociation.ApigatewayDomainNameAccessAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnameaccessassociation"
 
 apigatewaydomainnameaccessassociation.ApigatewayDomainNameAccessAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayDomainNameAccessAssociation.ApigatewayDomainNameAccessAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnameaccessassociation"
 
 apigatewaydomainnameaccessassociation.ApigatewayDomainNameAccessAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ apigatewaydomainnameaccessassociation.ApigatewayDomainNameAccessAssociation_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayDomainNameAccessAssociation.ApigatewayDomainNameAccessAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnameaccessassociation"
 
 apigatewaydomainnameaccessassociation.ApigatewayDomainNameAccessAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ apigatewaydomainnameaccessassociation.ApigatewayDomainNameAccessAssociation_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayDomainNameAccessAssociation.ApigatewayDomainNameAccessAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnameaccessassociation"
 
 apigatewaydomainnameaccessassociation.ApigatewayDomainNameAccessAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -854,7 +854,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayDomainNameAccessAssociation.ApigatewayDomainNameAccessAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnameaccessassociation"
 
 &apigatewaydomainnameaccessassociation.ApigatewayDomainNameAccessAssociationConfig {
 	Connection: interface{},
@@ -1020,7 +1020,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayDomainNameAccessAssociation.ApigatewayDomainNameAccessAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnameaccessassociation"
 
 &apigatewaydomainnameaccessassociation.ApigatewayDomainNameAccessAssociationTags {
 	Key: *string,
@@ -1068,7 +1068,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainNameAccessAssociation.ApigatewayDomainNameAccessAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnameaccessassociation"
 
 apigatewaydomainnameaccessassociation.NewApigatewayDomainNameAccessAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigatewayDomainNameAccessAssociationTagsList
 ```
@@ -1228,7 +1228,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayDomainNameAccessAssociation.ApigatewayDomainNameAccessAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaydomainnameaccessassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaydomainnameaccessassociation"
 
 apigatewaydomainnameaccessassociation.NewApigatewayDomainNameAccessAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigatewayDomainNameAccessAssociationTagsOutputReference
 ```

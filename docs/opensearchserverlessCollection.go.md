@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 opensearchserverlesscollection.NewOpensearchserverlessCollection(scope Construct, id *string, config OpensearchserverlessCollectionConfig) OpensearchserverlessCollection
 ```
@@ -530,7 +530,7 @@ func ResetVectorOptions()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 opensearchserverlesscollection.OpensearchserverlessCollection_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 opensearchserverlesscollection.OpensearchserverlessCollection_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ opensearchserverlesscollection.OpensearchserverlessCollection_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollection.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 opensearchserverlesscollection.OpensearchserverlessCollection_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ opensearchserverlesscollection.OpensearchserverlessCollection_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 opensearchserverlesscollection.OpensearchserverlessCollection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1094,7 +1094,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 &opensearchserverlesscollection.OpensearchserverlessCollectionConfig {
 	Connection: interface{},
@@ -1108,11 +1108,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverles
 	CollectionGroupName: *string,
 	DeletionProtection: *string,
 	Description: *string,
-	EncryptionConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.opensearchserverlessCollection.OpensearchserverlessCollectionEncryptionConfig,
+	EncryptionConfig: github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3.opensearchserverlessCollection.OpensearchserverlessCollectionEncryptionConfig,
 	StandbyReplicas: *string,
 	Tags: interface{},
 	Type: *string,
-	VectorOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.opensearchserverlessCollection.OpensearchserverlessCollectionVectorOptions,
+	VectorOptions: github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3.opensearchserverlessCollection.OpensearchserverlessCollectionVectorOptions,
 }
 ```
 
@@ -1348,7 +1348,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollectionEncryptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 &opensearchserverlesscollection.OpensearchserverlessCollectionEncryptionConfig {
 	AwsOwnedKey: interface{},
@@ -1398,7 +1398,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollectionFipsEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 &opensearchserverlesscollection.OpensearchserverlessCollectionFipsEndpoints {
 
@@ -1411,7 +1411,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverles
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollectionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 &opensearchserverlesscollection.OpensearchserverlessCollectionTags {
 	Key: *string,
@@ -1461,7 +1461,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollectionVectorOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 &opensearchserverlesscollection.OpensearchserverlessCollectionVectorOptions {
 	ServerlessVectorAcceleration: *string,
@@ -1497,7 +1497,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollectionEncryptionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 opensearchserverlesscollection.NewOpensearchserverlessCollectionEncryptionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OpensearchserverlessCollectionEncryptionConfigOutputReference
 ```
@@ -1804,7 +1804,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollectionFipsEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 opensearchserverlesscollection.NewOpensearchserverlessCollectionFipsEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OpensearchserverlessCollectionFipsEndpointsOutputReference
 ```
@@ -2075,7 +2075,7 @@ func InternalValue() OpensearchserverlessCollectionFipsEndpoints
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollectionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 opensearchserverlesscollection.NewOpensearchserverlessCollectionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OpensearchserverlessCollectionTagsList
 ```
@@ -2235,7 +2235,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollectionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 opensearchserverlesscollection.NewOpensearchserverlessCollectionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OpensearchserverlessCollectionTagsOutputReference
 ```
@@ -2560,7 +2560,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessCollection.OpensearchserverlessCollectionVectorOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollection"
 
 opensearchserverlesscollection.NewOpensearchserverlessCollectionVectorOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OpensearchserverlessCollectionVectorOptionsOutputReference
 ```

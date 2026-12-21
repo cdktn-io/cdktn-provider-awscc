@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShare.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 dataawsccstoragegatewaynfsfileshare.NewDataAwsccStoragegatewayNfsFileShare(scope Construct, id *string, config DataAwsccStoragegatewayNfsFileShareConfig) DataAwsccStoragegatewayNfsFileShare
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShare.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 dataawsccstoragegatewaynfsfileshare.DataAwsccStoragegatewayNfsFileShare_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShare.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 dataawsccstoragegatewaynfsfileshare.DataAwsccStoragegatewayNfsFileShare_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccstoragegatewaynfsfileshare.DataAwsccStoragegatewayNfsFileShare_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShare.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 dataawsccstoragegatewaynfsfileshare.DataAwsccStoragegatewayNfsFileShare_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccstoragegatewaynfsfileshare.DataAwsccStoragegatewayNfsFileShare_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShare.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 dataawsccstoragegatewaynfsfileshare.DataAwsccStoragegatewayNfsFileShare_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -897,7 +897,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShareCacheAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 &dataawsccstoragegatewaynfsfileshare.DataAwsccStoragegatewayNfsFileShareCacheAttributes {
 
@@ -910,7 +910,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShareConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 &dataawsccstoragegatewaynfsfileshare.DataAwsccStoragegatewayNfsFileShareConfig {
 	Connection: interface{},
@@ -1031,7 +1031,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShareNfsFileShareDefaults.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 &dataawsccstoragegatewaynfsfileshare.DataAwsccStoragegatewayNfsFileShareNfsFileShareDefaults {
 
@@ -1044,7 +1044,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShareTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 &dataawsccstoragegatewaynfsfileshare.DataAwsccStoragegatewayNfsFileShareTags {
 
@@ -1059,7 +1059,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShareCacheAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 dataawsccstoragegatewaynfsfileshare.NewDataAwsccStoragegatewayNfsFileShareCacheAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccStoragegatewayNfsFileShareCacheAttributesOutputReference
 ```
@@ -1319,7 +1319,7 @@ func InternalValue() DataAwsccStoragegatewayNfsFileShareCacheAttributes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShareNfsFileShareDefaultsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 dataawsccstoragegatewaynfsfileshare.NewDataAwsccStoragegatewayNfsFileShareNfsFileShareDefaultsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccStoragegatewayNfsFileShareNfsFileShareDefaultsOutputReference
 ```
@@ -1612,7 +1612,7 @@ func InternalValue() DataAwsccStoragegatewayNfsFileShareNfsFileShareDefaults
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShareTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 dataawsccstoragegatewaynfsfileshare.NewDataAwsccStoragegatewayNfsFileShareTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccStoragegatewayNfsFileShareTagsList
 ```
@@ -1761,7 +1761,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStoragegatewayNfsFileShare.DataAwsccStoragegatewayNfsFileShareTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaynfsfileshare"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaynfsfileshare"
 
 dataawsccstoragegatewaynfsfileshare.NewDataAwsccStoragegatewayNfsFileShareTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccStoragegatewayNfsFileShareTagsOutputReference
 ```

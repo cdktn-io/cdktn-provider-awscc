@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsintegration"
 
 rdsintegration.NewRdsIntegration(scope Construct, id *string, config RdsIntegrationConfig) RdsIntegration
 ```
@@ -490,7 +490,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsintegration"
 
 rdsintegration.RdsIntegration_IsConstruct(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsintegration"
 
 rdsintegration.RdsIntegration_IsTerraformElement(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ rdsintegration.RdsIntegration_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsintegration"
 
 rdsintegration.RdsIntegration_IsTerraformResource(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ rdsintegration.RdsIntegration_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsintegration"
 
 rdsintegration.RdsIntegration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -988,7 +988,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsintegration"
 
 &rdsintegration.RdsIntegrationConfig {
 	Connection: interface{},
@@ -1222,7 +1222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegrationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsintegration"
 
 &rdsintegration.RdsIntegrationTags {
 	Key: *string,
@@ -1278,7 +1278,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegrationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsintegration"
 
 rdsintegration.NewRdsIntegrationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsIntegrationTagsList
 ```
@@ -1438,7 +1438,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegrationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsintegration"
 
 rdsintegration.NewRdsIntegrationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsIntegrationTagsOutputReference
 ```

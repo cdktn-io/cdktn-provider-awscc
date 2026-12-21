@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2Listener.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2Listener(scope Construct, id *string, config Elasticloadbalancingv2ListenerConfig) Elasticloadbalancingv2Listener
 ```
@@ -556,7 +556,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2Listener.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.Elasticloadbalancingv2Listener_IsConstruct(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2Listener.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.Elasticloadbalancingv2Listener_IsTerraformElement(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ elasticloadbalancingv2listener.Elasticloadbalancingv2Listener_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2Listener.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.Elasticloadbalancingv2Listener_IsTerraformResource(x interface{}) *bool
 ```
@@ -616,7 +616,7 @@ elasticloadbalancingv2listener.Elasticloadbalancingv2Listener_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2Listener.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.Elasticloadbalancingv2Listener_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1087,7 +1087,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerCertificates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerCertificates {
 	CertificateArn: *string,
@@ -1121,7 +1121,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerConfig {
 	Connection: interface{},
@@ -1136,7 +1136,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancin
 	AlpnPolicy: *[]*string,
 	Certificates: interface{},
 	ListenerAttributes: interface{},
-	MutualAuthentication: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerMutualAuthentication,
+	MutualAuthentication: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerMutualAuthentication,
 	Port: *f64,
 	Protocol: *string,
 	SslPolicy: *string,
@@ -1393,17 +1393,17 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerDefaultActions {
 	Type: *string,
-	AuthenticateCognitoConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsAuthenticateCognitoConfig,
-	AuthenticateOidcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsAuthenticateOidcConfig,
-	FixedResponseConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsFixedResponseConfig,
-	ForwardConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfig,
-	JwtValidationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfig,
+	AuthenticateCognitoConfig: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsAuthenticateCognitoConfig,
+	AuthenticateOidcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsAuthenticateOidcConfig,
+	FixedResponseConfig: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsFixedResponseConfig,
+	ForwardConfig: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfig,
+	JwtValidationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfig,
 	Order: *f64,
-	RedirectConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsRedirectConfig,
+	RedirectConfig: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsRedirectConfig,
 	TargetGroupArn: *string,
 }
 ```
@@ -1566,7 +1566,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsAuthenticateCognitoConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerDefaultActionsAuthenticateCognitoConfig {
 	AuthenticationRequestExtraParams: *map[string]*string,
@@ -1721,7 +1721,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsAuthenticateOidcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerDefaultActionsAuthenticateOidcConfig {
 	AuthenticationRequestExtraParams: *map[string]*string,
@@ -1950,7 +1950,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsFixedResponseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerDefaultActionsFixedResponseConfig {
 	ContentType: *string,
@@ -2016,11 +2016,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfig {
 	TargetGroups: interface{},
-	TargetGroupStickinessConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupStickinessConfig,
+	TargetGroupStickinessConfig: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupStickinessConfig,
 }
 ```
 
@@ -2066,7 +2066,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroups {
 	TargetGroupArn: *string,
@@ -2116,7 +2116,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupStickinessConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupStickinessConfig {
 	DurationSeconds: *f64,
@@ -2168,7 +2168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfig {
 	AdditionalClaims: interface{},
@@ -2228,7 +2228,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfigAdditionalClaims.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfigAdditionalClaims {
 	Format: *string,
@@ -2296,7 +2296,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsRedirectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerDefaultActionsRedirectConfig {
 	Host: *string,
@@ -2416,7 +2416,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerListenerAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerListenerAttributes {
 	Key: *string,
@@ -2496,7 +2496,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerMutualAuthentication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerMutualAuthentication {
 	AdvertiseTrustStoreCaNames: *string,
@@ -2580,7 +2580,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 &elasticloadbalancingv2listener.Elasticloadbalancingv2ListenerTags {
 	Key: *string,
@@ -2632,7 +2632,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerCertificatesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerCertificatesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Elasticloadbalancingv2ListenerCertificatesList
 ```
@@ -2792,7 +2792,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerCertificatesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerCertificatesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Elasticloadbalancingv2ListenerCertificatesOutputReference
 ```
@@ -3088,7 +3088,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsAuthenticateCognitoConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsAuthenticateCognitoConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Elasticloadbalancingv2ListenerDefaultActionsAuthenticateCognitoConfigOutputReference
 ```
@@ -3569,7 +3569,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsAuthenticateOidcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsAuthenticateOidcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Elasticloadbalancingv2ListenerDefaultActionsAuthenticateOidcConfigOutputReference
 ```
@@ -4166,7 +4166,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsFixedResponseConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsFixedResponseConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Elasticloadbalancingv2ListenerDefaultActionsFixedResponseConfigOutputReference
 ```
@@ -4502,7 +4502,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsForwardConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Elasticloadbalancingv2ListenerDefaultActionsForwardConfigOutputReference
 ```
@@ -4835,7 +4835,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupsList
 ```
@@ -4995,7 +4995,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupsOutputReference
 ```
@@ -5320,7 +5320,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupStickinessConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupStickinessConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Elasticloadbalancingv2ListenerDefaultActionsForwardConfigTargetGroupStickinessConfigOutputReference
 ```
@@ -5627,7 +5627,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfigAdditionalClaimsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsJwtValidationConfigAdditionalClaimsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfigAdditionalClaimsList
 ```
@@ -5787,7 +5787,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfigAdditionalClaimsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsJwtValidationConfigAdditionalClaimsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfigAdditionalClaimsOutputReference
 ```
@@ -6141,7 +6141,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsJwtValidationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Elasticloadbalancingv2ListenerDefaultActionsJwtValidationConfigOutputReference
 ```
@@ -6490,7 +6490,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Elasticloadbalancingv2ListenerDefaultActionsList
 ```
@@ -6650,7 +6650,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Elasticloadbalancingv2ListenerDefaultActionsOutputReference
 ```
@@ -7249,7 +7249,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerDefaultActionsRedirectConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerDefaultActionsRedirectConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Elasticloadbalancingv2ListenerDefaultActionsRedirectConfigOutputReference
 ```
@@ -7672,7 +7672,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerListenerAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerListenerAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Elasticloadbalancingv2ListenerListenerAttributesList
 ```
@@ -7832,7 +7832,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerListenerAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerListenerAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Elasticloadbalancingv2ListenerListenerAttributesOutputReference
 ```
@@ -8157,7 +8157,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerMutualAuthenticationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerMutualAuthenticationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Elasticloadbalancingv2ListenerMutualAuthenticationOutputReference
 ```
@@ -8522,7 +8522,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Elasticloadbalancingv2ListenerTagsList
 ```
@@ -8682,7 +8682,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2Listener.Elasticloadbalancingv2ListenerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2listener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2listener"
 
 elasticloadbalancingv2listener.NewElasticloadbalancingv2ListenerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Elasticloadbalancingv2ListenerTagsOutputReference
 ```

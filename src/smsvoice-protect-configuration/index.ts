@@ -200,142 +200,11 @@ export interface SmsvoiceProtectConfigurationCountryRuleSetSms {
 }
 
 export function smsvoiceProtectConfigurationCountryRuleSetSmsToTerraform(struct?: SmsvoiceProtectConfigurationCountryRuleSetSms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    country_code: cdktn.stringToTerraform(struct!.countryCode),
-    protect_status: cdktn.stringToTerraform(struct!.protectStatus),
-  }
+  return smsvoiceProtectConfigurationCountryRuleSetMmsToTerraform(struct);
 }
-
 
 export function smsvoiceProtectConfigurationCountryRuleSetSmsToHclTerraform(struct?: SmsvoiceProtectConfigurationCountryRuleSetSms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    country_code: {
-      value: cdktn.stringToHclTerraform(struct!.countryCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    protect_status: {
-      value: cdktn.stringToHclTerraform(struct!.protectStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SmsvoiceProtectConfigurationCountryRuleSetSmsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SmsvoiceProtectConfigurationCountryRuleSetSms | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._countryCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.countryCode = this._countryCode;
-    }
-    if (this._protectStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.protectStatus = this._protectStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SmsvoiceProtectConfigurationCountryRuleSetSms | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._countryCode = undefined;
-      this._protectStatus = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._countryCode = value.countryCode;
-      this._protectStatus = value.protectStatus;
-    }
-  }
-
-  // country_code - computed: true, optional: true, required: false
-  private _countryCode?: string; 
-  public get countryCode() {
-    return this.getStringAttribute('country_code');
-  }
-  public set countryCode(value: string) {
-    this._countryCode = value;
-  }
-  public resetCountryCode() {
-    this._countryCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countryCodeInput() {
-    return this._countryCode;
-  }
-
-  // protect_status - computed: true, optional: true, required: false
-  private _protectStatus?: string; 
-  public get protectStatus() {
-    return this.getStringAttribute('protect_status');
-  }
-  public set protectStatus(value: string) {
-    this._protectStatus = value;
-  }
-  public resetProtectStatus() {
-    this._protectStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get protectStatusInput() {
-    return this._protectStatus;
-  }
-}
-
-export class SmsvoiceProtectConfigurationCountryRuleSetSmsList extends cdktn.ComplexList {
-  public internalValue? : SmsvoiceProtectConfigurationCountryRuleSetSms[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SmsvoiceProtectConfigurationCountryRuleSetSmsOutputReference {
-    return new SmsvoiceProtectConfigurationCountryRuleSetSmsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return smsvoiceProtectConfigurationCountryRuleSetMmsToHclTerraform(struct);
 }
 export interface SmsvoiceProtectConfigurationCountryRuleSetVoice {
   /**
@@ -353,142 +222,11 @@ export interface SmsvoiceProtectConfigurationCountryRuleSetVoice {
 }
 
 export function smsvoiceProtectConfigurationCountryRuleSetVoiceToTerraform(struct?: SmsvoiceProtectConfigurationCountryRuleSetVoice | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    country_code: cdktn.stringToTerraform(struct!.countryCode),
-    protect_status: cdktn.stringToTerraform(struct!.protectStatus),
-  }
+  return smsvoiceProtectConfigurationCountryRuleSetMmsToTerraform(struct);
 }
-
 
 export function smsvoiceProtectConfigurationCountryRuleSetVoiceToHclTerraform(struct?: SmsvoiceProtectConfigurationCountryRuleSetVoice | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    country_code: {
-      value: cdktn.stringToHclTerraform(struct!.countryCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    protect_status: {
-      value: cdktn.stringToHclTerraform(struct!.protectStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SmsvoiceProtectConfigurationCountryRuleSetVoiceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SmsvoiceProtectConfigurationCountryRuleSetVoice | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._countryCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.countryCode = this._countryCode;
-    }
-    if (this._protectStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.protectStatus = this._protectStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SmsvoiceProtectConfigurationCountryRuleSetVoice | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._countryCode = undefined;
-      this._protectStatus = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._countryCode = value.countryCode;
-      this._protectStatus = value.protectStatus;
-    }
-  }
-
-  // country_code - computed: true, optional: true, required: false
-  private _countryCode?: string; 
-  public get countryCode() {
-    return this.getStringAttribute('country_code');
-  }
-  public set countryCode(value: string) {
-    this._countryCode = value;
-  }
-  public resetCountryCode() {
-    this._countryCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countryCodeInput() {
-    return this._countryCode;
-  }
-
-  // protect_status - computed: true, optional: true, required: false
-  private _protectStatus?: string; 
-  public get protectStatus() {
-    return this.getStringAttribute('protect_status');
-  }
-  public set protectStatus(value: string) {
-    this._protectStatus = value;
-  }
-  public resetProtectStatus() {
-    this._protectStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get protectStatusInput() {
-    return this._protectStatus;
-  }
-}
-
-export class SmsvoiceProtectConfigurationCountryRuleSetVoiceList extends cdktn.ComplexList {
-  public internalValue? : SmsvoiceProtectConfigurationCountryRuleSetVoice[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SmsvoiceProtectConfigurationCountryRuleSetVoiceOutputReference {
-    return new SmsvoiceProtectConfigurationCountryRuleSetVoiceOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return smsvoiceProtectConfigurationCountryRuleSetMmsToHclTerraform(struct);
 }
 export interface SmsvoiceProtectConfigurationCountryRuleSet {
   /**
@@ -512,8 +250,8 @@ export function smsvoiceProtectConfigurationCountryRuleSetToTerraform(struct?: S
   }
   return {
     mms: cdktn.listMapper(smsvoiceProtectConfigurationCountryRuleSetMmsToTerraform, false)(struct!.mms),
-    sms: cdktn.listMapper(smsvoiceProtectConfigurationCountryRuleSetSmsToTerraform, false)(struct!.sms),
-    voice: cdktn.listMapper(smsvoiceProtectConfigurationCountryRuleSetVoiceToTerraform, false)(struct!.voice),
+    sms: cdktn.listMapper(smsvoiceProtectConfigurationCountryRuleSetMmsToTerraform, false)(struct!.sms),
+    voice: cdktn.listMapper(smsvoiceProtectConfigurationCountryRuleSetMmsToTerraform, false)(struct!.voice),
   }
 }
 
@@ -531,16 +269,16 @@ export function smsvoiceProtectConfigurationCountryRuleSetToHclTerraform(struct?
       storageClassType: "SmsvoiceProtectConfigurationCountryRuleSetMmsList",
     },
     sms: {
-      value: cdktn.listMapperHcl(smsvoiceProtectConfigurationCountryRuleSetSmsToHclTerraform, false)(struct!.sms),
+      value: cdktn.listMapperHcl(smsvoiceProtectConfigurationCountryRuleSetMmsToHclTerraform, false)(struct!.sms),
       isBlock: true,
       type: "set",
-      storageClassType: "SmsvoiceProtectConfigurationCountryRuleSetSmsList",
+      storageClassType: "SmsvoiceProtectConfigurationCountryRuleSetMmsList",
     },
     voice: {
-      value: cdktn.listMapperHcl(smsvoiceProtectConfigurationCountryRuleSetVoiceToHclTerraform, false)(struct!.voice),
+      value: cdktn.listMapperHcl(smsvoiceProtectConfigurationCountryRuleSetMmsToHclTerraform, false)(struct!.voice),
       isBlock: true,
       type: "set",
-      storageClassType: "SmsvoiceProtectConfigurationCountryRuleSetVoiceList",
+      storageClassType: "SmsvoiceProtectConfigurationCountryRuleSetMmsList",
     },
   };
 
@@ -619,7 +357,7 @@ export class SmsvoiceProtectConfigurationCountryRuleSetOutputReference extends c
   }
 
   // sms - computed: true, optional: true, required: false
-  private _sms = new SmsvoiceProtectConfigurationCountryRuleSetSmsList(this, "sms", true);
+  private _sms = new SmsvoiceProtectConfigurationCountryRuleSetMmsList(this, "sms", true);
   public get sms() {
     return this._sms;
   }
@@ -630,12 +368,12 @@ export class SmsvoiceProtectConfigurationCountryRuleSetOutputReference extends c
     this._sms.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get smsInput() {
+  public get smsInput(): SmsvoiceProtectConfigurationCountryRuleSetSms[] | cdktn.IResolvable | undefined {
     return this._sms.internalValue;
   }
 
   // voice - computed: true, optional: true, required: false
-  private _voice = new SmsvoiceProtectConfigurationCountryRuleSetVoiceList(this, "voice", true);
+  private _voice = new SmsvoiceProtectConfigurationCountryRuleSetMmsList(this, "voice", true);
   public get voice() {
     return this._voice;
   }
@@ -646,7 +384,7 @@ export class SmsvoiceProtectConfigurationCountryRuleSetOutputReference extends c
     this._voice.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get voiceInput() {
+  public get voiceInput(): SmsvoiceProtectConfigurationCountryRuleSetVoice[] | cdktn.IResolvable | undefined {
     return this._voice.internalValue;
   }
 }

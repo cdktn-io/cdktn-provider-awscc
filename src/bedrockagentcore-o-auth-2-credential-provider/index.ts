@@ -107,120 +107,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfig {
   /**
@@ -244,178 +135,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    client_secret_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfigToTerraform(struct!.clientSecretConfig),
-    client_secret_source: cdktn.stringToTerraform(struct!.clientSecretSource),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfigToHclTerraform(struct!.clientSecretConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfig",
-    },
-    client_secret_source: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecretSource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._clientSecretConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecretConfig = this._clientSecretConfig?.internalValue;
-    }
-    if (this._clientSecretSource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecretSource = this._clientSecretSource;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._clientSecretConfig.internalValue = undefined;
-      this._clientSecretSource = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._clientSecretConfig.internalValue = value.clientSecretConfig;
-      this._clientSecretSource = value.clientSecretSource;
-    }
-  }
-
-  // client_id - computed: true, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: true, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // client_secret_config - computed: true, optional: true, required: false
-  private _clientSecretConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfigOutputReference(this, "client_secret_config");
-  public get clientSecretConfig() {
-    return this._clientSecretConfig;
-  }
-  public putClientSecretConfig(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigClientSecretConfig) {
-    this._clientSecretConfig.internalValue = value;
-  }
-  public resetClientSecretConfig() {
-    this._clientSecretConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretConfigInput() {
-    return this._clientSecretConfig.internalValue;
-  }
-
-  // client_secret_source - computed: true, optional: true, required: false
-  private _clientSecretSource?: string; 
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
-  public set clientSecretSource(value: string) {
-    this._clientSecretSource = value;
-  }
-  public resetClientSecretSource() {
-    this._clientSecretSource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretSourceInput() {
-    return this._clientSecretSource;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigCertificateConfigurationsS3 {
   /**
@@ -813,120 +537,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigOauthDiscoveryAuthorizationServerMetadata {
   /**
@@ -2060,236 +1675,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResourceToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    endpoint_ip_address_type: cdktn.stringToTerraform(struct!.endpointIpAddressType),
-    routing_domain: cdktn.stringToTerraform(struct!.routingDomain),
-    security_group_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroupIds),
-    subnet_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.subnetIds),
-    tags: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.tags),
-    vpc_identifier: cdktn.stringToTerraform(struct!.vpcIdentifier),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointManagedVpcResourceToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResourceToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    endpoint_ip_address_type: {
-      value: cdktn.stringToHclTerraform(struct!.endpointIpAddressType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    routing_domain: {
-      value: cdktn.stringToHclTerraform(struct!.routingDomain),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    security_group_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.securityGroupIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    subnet_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.subnetIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    tags: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.tags),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    vpc_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.vpcIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endpointIpAddressType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endpointIpAddressType = this._endpointIpAddressType;
-    }
-    if (this._routingDomain !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.routingDomain = this._routingDomain;
-    }
-    if (this._securityGroupIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.securityGroupIds = this._securityGroupIds;
-    }
-    if (this._subnetIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subnetIds = this._subnetIds;
-    }
-    if (this._tags !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags;
-    }
-    if (this._vpcIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcIdentifier = this._vpcIdentifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endpointIpAddressType = undefined;
-      this._routingDomain = undefined;
-      this._securityGroupIds = undefined;
-      this._subnetIds = undefined;
-      this._tags = undefined;
-      this._vpcIdentifier = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endpointIpAddressType = value.endpointIpAddressType;
-      this._routingDomain = value.routingDomain;
-      this._securityGroupIds = value.securityGroupIds;
-      this._subnetIds = value.subnetIds;
-      this._tags = value.tags;
-      this._vpcIdentifier = value.vpcIdentifier;
-    }
-  }
-
-  // endpoint_ip_address_type - computed: true, optional: true, required: false
-  private _endpointIpAddressType?: string; 
-  public get endpointIpAddressType() {
-    return this.getStringAttribute('endpoint_ip_address_type');
-  }
-  public set endpointIpAddressType(value: string) {
-    this._endpointIpAddressType = value;
-  }
-  public resetEndpointIpAddressType() {
-    this._endpointIpAddressType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endpointIpAddressTypeInput() {
-    return this._endpointIpAddressType;
-  }
-
-  // routing_domain - computed: true, optional: true, required: false
-  private _routingDomain?: string; 
-  public get routingDomain() {
-    return this.getStringAttribute('routing_domain');
-  }
-  public set routingDomain(value: string) {
-    this._routingDomain = value;
-  }
-  public resetRoutingDomain() {
-    this._routingDomain = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get routingDomainInput() {
-    return this._routingDomain;
-  }
-
-  // security_group_ids - computed: true, optional: true, required: false
-  private _securityGroupIds?: string[]; 
-  public get securityGroupIds() {
-    return this.getListAttribute('security_group_ids');
-  }
-  public set securityGroupIds(value: string[]) {
-    this._securityGroupIds = value;
-  }
-  public resetSecurityGroupIds() {
-    this._securityGroupIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get securityGroupIdsInput() {
-    return this._securityGroupIds;
-  }
-
-  // subnet_ids - computed: true, optional: true, required: false
-  private _subnetIds?: string[]; 
-  public get subnetIds() {
-    return this.getListAttribute('subnet_ids');
-  }
-  public set subnetIds(value: string[]) {
-    this._subnetIds = value;
-  }
-  public resetSubnetIds() {
-    this._subnetIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subnetIdsInput() {
-    return this._subnetIds;
-  }
-
-  // tags - computed: true, optional: true, required: false
-  private _tags?: { [key: string]: string }; 
-  public get tags() {
-    return this.getStringMapAttribute('tags');
-  }
-  public set tags(value: { [key: string]: string }) {
-    this._tags = value;
-  }
-  public resetTags() {
-    this._tags = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags;
-  }
-
-  // vpc_identifier - computed: true, optional: true, required: false
-  private _vpcIdentifier?: string; 
-  public get vpcIdentifier() {
-    return this.getStringAttribute('vpc_identifier');
-  }
-  public set vpcIdentifier(value: string) {
-    this._vpcIdentifier = value;
-  }
-  public resetVpcIdentifier() {
-    this._vpcIdentifier = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcIdentifierInput() {
-    return this._vpcIdentifier;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointManagedVpcResourceToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource {
   /**
@@ -2301,91 +1691,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    resource_configuration_identifier: cdktn.stringToTerraform(struct!.resourceConfigurationIdentifier),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointSelfManagedLatticeResourceToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    resource_configuration_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.resourceConfigurationIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resourceConfigurationIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceConfigurationIdentifier = this._resourceConfigurationIdentifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._resourceConfigurationIdentifier = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._resourceConfigurationIdentifier = value.resourceConfigurationIdentifier;
-    }
-  }
-
-  // resource_configuration_identifier - computed: true, optional: true, required: false
-  private _resourceConfigurationIdentifier?: string; 
-  public get resourceConfigurationIdentifier() {
-    return this.getStringAttribute('resource_configuration_identifier');
-  }
-  public set resourceConfigurationIdentifier(value: string) {
-    this._resourceConfigurationIdentifier = value;
-  }
-  public resetResourceConfigurationIdentifier() {
-    this._resourceConfigurationIdentifier = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceConfigurationIdentifierInput() {
-    return this._resourceConfigurationIdentifier;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointSelfManagedLatticeResourceToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpoint {
   /**
@@ -2403,120 +1713,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    managed_vpc_resource: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResourceToTerraform(struct!.managedVpcResource),
-    self_managed_lattice_resource: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceToTerraform(struct!.selfManagedLatticeResource),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    managed_vpc_resource: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResourceToHclTerraform(struct!.managedVpcResource),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResource",
-    },
-    self_managed_lattice_resource: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceToHclTerraform(struct!.selfManagedLatticeResource),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpoint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._managedVpcResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.managedVpcResource = this._managedVpcResource?.internalValue;
-    }
-    if (this._selfManagedLatticeResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.selfManagedLatticeResource = this._selfManagedLatticeResource?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpoint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._managedVpcResource.internalValue = undefined;
-      this._selfManagedLatticeResource.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._managedVpcResource.internalValue = value.managedVpcResource;
-      this._selfManagedLatticeResource.internalValue = value.selfManagedLatticeResource;
-    }
-  }
-
-  // managed_vpc_resource - computed: true, optional: true, required: false
-  private _managedVpcResource = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResourceOutputReference(this, "managed_vpc_resource");
-  public get managedVpcResource() {
-    return this._managedVpcResource;
-  }
-  public putManagedVpcResource(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointManagedVpcResource) {
-    this._managedVpcResource.internalValue = value;
-  }
-  public resetManagedVpcResource() {
-    this._managedVpcResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get managedVpcResourceInput() {
-    return this._managedVpcResource.internalValue;
-  }
-
-  // self_managed_lattice_resource - computed: true, optional: true, required: false
-  private _selfManagedLatticeResource = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceOutputReference(this, "self_managed_lattice_resource");
-  public get selfManagedLatticeResource() {
-    return this._selfManagedLatticeResource;
-  }
-  public putSelfManagedLatticeResource(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource) {
-    this._selfManagedLatticeResource.internalValue = value;
-  }
-  public resetSelfManagedLatticeResource() {
-    this._selfManagedLatticeResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get selfManagedLatticeResourceInput() {
-    return this._selfManagedLatticeResource.internalValue;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverrides {
   /**
@@ -2540,7 +1741,7 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
   }
   return {
     domain: cdktn.stringToTerraform(struct!.domain),
-    private_endpoint: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointToTerraform(struct!.privateEndpoint),
+    private_endpoint: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointToTerraform(struct!.privateEndpoint),
   }
 }
 
@@ -2558,10 +1759,10 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
       storageClassType: "string",
     },
     private_endpoint: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointToHclTerraform(struct!.privateEndpoint),
+      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointToHclTerraform(struct!.privateEndpoint),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpoint",
+      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpoint",
     },
   };
 
@@ -2636,7 +1837,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCu
   }
 
   // private_endpoint - computed: true, optional: true, required: false
-  private _privateEndpoint = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpointOutputReference(this, "private_endpoint");
+  private _privateEndpoint = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOutputReference(this, "private_endpoint");
   public get privateEndpoint() {
     return this._privateEndpoint;
   }
@@ -2647,7 +1848,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCu
     this._privateEndpoint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get privateEndpointInput() {
+  public get privateEndpointInput(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigPrivateEndpointOverridesPrivateEndpoint | cdktn.IResolvable | undefined {
     return this._privateEndpoint.internalValue;
   }
 }
@@ -3143,7 +2344,7 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
     client_authentication_method: cdktn.stringToTerraform(struct!.clientAuthenticationMethod),
     client_id: cdktn.stringToTerraform(struct!.clientId),
     client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    client_secret_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfigToTerraform(struct!.clientSecretConfig),
+    client_secret_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToTerraform(struct!.clientSecretConfig),
     client_secret_source: cdktn.stringToTerraform(struct!.clientSecretSource),
     oauth_discovery: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigOauthDiscoveryToTerraform(struct!.oauthDiscovery),
     on_behalf_of_token_exchange_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigOnBehalfOfTokenExchangeConfigToTerraform(struct!.onBehalfOfTokenExchangeConfig),
@@ -3185,10 +2386,10 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
       storageClassType: "string",
     },
     client_secret_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfigToHclTerraform(struct!.clientSecretConfig),
+      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToHclTerraform(struct!.clientSecretConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfig",
+      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfig",
     },
     client_secret_source: {
       value: cdktn.stringToHclTerraform(struct!.clientSecretSource),
@@ -3399,7 +2600,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCu
   }
 
   // client_secret_config - computed: true, optional: true, required: false
-  private _clientSecretConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfigOutputReference(this, "client_secret_config");
+  private _clientSecretConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigOutputReference(this, "client_secret_config");
   public get clientSecretConfig() {
     return this._clientSecretConfig;
   }
@@ -3410,7 +2611,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCu
     this._clientSecretConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientSecretConfigInput() {
+  public get clientSecretConfigInput(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined {
     return this._clientSecretConfig.internalValue;
   }
 
@@ -3526,120 +2727,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfig {
   /**
@@ -3663,178 +2755,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    client_secret_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfigToTerraform(struct!.clientSecretConfig),
-    client_secret_source: cdktn.stringToTerraform(struct!.clientSecretSource),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfigToHclTerraform(struct!.clientSecretConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfig",
-    },
-    client_secret_source: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecretSource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._clientSecretConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecretConfig = this._clientSecretConfig?.internalValue;
-    }
-    if (this._clientSecretSource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecretSource = this._clientSecretSource;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._clientSecretConfig.internalValue = undefined;
-      this._clientSecretSource = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._clientSecretConfig.internalValue = value.clientSecretConfig;
-      this._clientSecretSource = value.clientSecretSource;
-    }
-  }
-
-  // client_id - computed: true, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: true, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // client_secret_config - computed: true, optional: true, required: false
-  private _clientSecretConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfigOutputReference(this, "client_secret_config");
-  public get clientSecretConfig() {
-    return this._clientSecretConfig;
-  }
-  public putClientSecretConfig(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigClientSecretConfig) {
-    this._clientSecretConfig.internalValue = value;
-  }
-  public resetClientSecretConfig() {
-    this._clientSecretConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretConfigInput() {
-    return this._clientSecretConfig.internalValue;
-  }
-
-  // client_secret_source - computed: true, optional: true, required: false
-  private _clientSecretSource?: string; 
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
-  public set clientSecretSource(value: string) {
-    this._clientSecretSource = value;
-  }
-  public resetClientSecretSource() {
-    this._clientSecretSource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretSourceInput() {
-    return this._clientSecretSource;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfig {
   /**
@@ -3852,120 +2777,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfig {
   /**
@@ -3989,178 +2805,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    client_secret_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfigToTerraform(struct!.clientSecretConfig),
-    client_secret_source: cdktn.stringToTerraform(struct!.clientSecretSource),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfigToHclTerraform(struct!.clientSecretConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfig",
-    },
-    client_secret_source: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecretSource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._clientSecretConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecretConfig = this._clientSecretConfig?.internalValue;
-    }
-    if (this._clientSecretSource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecretSource = this._clientSecretSource;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._clientSecretConfig.internalValue = undefined;
-      this._clientSecretSource = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._clientSecretConfig.internalValue = value.clientSecretConfig;
-      this._clientSecretSource = value.clientSecretSource;
-    }
-  }
-
-  // client_id - computed: true, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: true, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // client_secret_config - computed: true, optional: true, required: false
-  private _clientSecretConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfigOutputReference(this, "client_secret_config");
-  public get clientSecretConfig() {
-    return this._clientSecretConfig;
-  }
-  public putClientSecretConfig(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigClientSecretConfig) {
-    this._clientSecretConfig.internalValue = value;
-  }
-  public resetClientSecretConfig() {
-    this._clientSecretConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretConfigInput() {
-    return this._clientSecretConfig.internalValue;
-  }
-
-  // client_secret_source - computed: true, optional: true, required: false
-  private _clientSecretSource?: string; 
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
-  public set clientSecretSource(value: string) {
-    this._clientSecretSource = value;
-  }
-  public resetClientSecretSource() {
-    this._clientSecretSource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretSourceInput() {
-    return this._clientSecretSource;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfig {
   /**
@@ -4178,120 +2827,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfig {
   /**
@@ -4341,7 +2881,7 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
     authorization_endpoint: cdktn.stringToTerraform(struct!.authorizationEndpoint),
     client_id: cdktn.stringToTerraform(struct!.clientId),
     client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    client_secret_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfigToTerraform(struct!.clientSecretConfig),
+    client_secret_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToTerraform(struct!.clientSecretConfig),
     client_secret_source: cdktn.stringToTerraform(struct!.clientSecretSource),
     issuer: cdktn.stringToTerraform(struct!.issuer),
     token_endpoint: cdktn.stringToTerraform(struct!.tokenEndpoint),
@@ -4374,10 +2914,10 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
       storageClassType: "string",
     },
     client_secret_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfigToHclTerraform(struct!.clientSecretConfig),
+      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToHclTerraform(struct!.clientSecretConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfig",
+      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfig",
     },
     client_secret_source: {
       value: cdktn.stringToHclTerraform(struct!.clientSecretSource),
@@ -4530,7 +3070,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIn
   }
 
   // client_secret_config - computed: true, optional: true, required: false
-  private _clientSecretConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfigOutputReference(this, "client_secret_config");
+  private _clientSecretConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigOutputReference(this, "client_secret_config");
   public get clientSecretConfig() {
     return this._clientSecretConfig;
   }
@@ -4541,7 +3081,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIn
     this._clientSecretConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientSecretConfigInput() {
+  public get clientSecretConfigInput(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined {
     return this._clientSecretConfig.internalValue;
   }
 
@@ -4609,120 +3149,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfig {
   /**
@@ -4746,178 +3177,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    client_secret_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfigToTerraform(struct!.clientSecretConfig),
-    client_secret_source: cdktn.stringToTerraform(struct!.clientSecretSource),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfigToHclTerraform(struct!.clientSecretConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfig",
-    },
-    client_secret_source: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecretSource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._clientSecretConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecretConfig = this._clientSecretConfig?.internalValue;
-    }
-    if (this._clientSecretSource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecretSource = this._clientSecretSource;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._clientSecretConfig.internalValue = undefined;
-      this._clientSecretSource = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._clientSecretConfig.internalValue = value.clientSecretConfig;
-      this._clientSecretSource = value.clientSecretSource;
-    }
-  }
-
-  // client_id - computed: true, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: true, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // client_secret_config - computed: true, optional: true, required: false
-  private _clientSecretConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfigOutputReference(this, "client_secret_config");
-  public get clientSecretConfig() {
-    return this._clientSecretConfig;
-  }
-  public putClientSecretConfig(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigClientSecretConfig) {
-    this._clientSecretConfig.internalValue = value;
-  }
-  public resetClientSecretConfig() {
-    this._clientSecretConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretConfigInput() {
-    return this._clientSecretConfig.internalValue;
-  }
-
-  // client_secret_source - computed: true, optional: true, required: false
-  private _clientSecretSource?: string; 
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
-  public set clientSecretSource(value: string) {
-    this._clientSecretSource = value;
-  }
-  public resetClientSecretSource() {
-    this._clientSecretSource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretSourceInput() {
-    return this._clientSecretSource;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfig {
   /**
@@ -4935,120 +3199,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfig {
   /**
@@ -5085,7 +3240,7 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
   return {
     client_id: cdktn.stringToTerraform(struct!.clientId),
     client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    client_secret_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfigToTerraform(struct!.clientSecretConfig),
+    client_secret_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToTerraform(struct!.clientSecretConfig),
     client_secret_source: cdktn.stringToTerraform(struct!.clientSecretSource),
     tenant_id: cdktn.stringToTerraform(struct!.tenantId),
   }
@@ -5111,10 +3266,10 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
       storageClassType: "string",
     },
     client_secret_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfigToHclTerraform(struct!.clientSecretConfig),
+      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToHclTerraform(struct!.clientSecretConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfig",
+      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfig",
     },
     client_secret_source: {
       value: cdktn.stringToHclTerraform(struct!.clientSecretSource),
@@ -5233,7 +3388,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMi
   }
 
   // client_secret_config - computed: true, optional: true, required: false
-  private _clientSecretConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfigOutputReference(this, "client_secret_config");
+  private _clientSecretConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigOutputReference(this, "client_secret_config");
   public get clientSecretConfig() {
     return this._clientSecretConfig;
   }
@@ -5244,7 +3399,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMi
     this._clientSecretConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientSecretConfigInput() {
+  public get clientSecretConfigInput(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined {
     return this._clientSecretConfig.internalValue;
   }
 
@@ -5296,120 +3451,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfig {
   /**
@@ -5433,178 +3479,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInp
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    client_secret_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfigToTerraform(struct!.clientSecretConfig),
-    client_secret_source: cdktn.stringToTerraform(struct!.clientSecretSource),
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfigToHclTerraform(struct!.clientSecretConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfig",
-    },
-    client_secret_source: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecretSource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._clientSecretConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecretConfig = this._clientSecretConfig?.internalValue;
-    }
-    if (this._clientSecretSource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecretSource = this._clientSecretSource;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._clientSecretConfig.internalValue = undefined;
-      this._clientSecretSource = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._clientSecretConfig.internalValue = value.clientSecretConfig;
-      this._clientSecretSource = value.clientSecretSource;
-    }
-  }
-
-  // client_id - computed: true, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: true, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // client_secret_config - computed: true, optional: true, required: false
-  private _clientSecretConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfigOutputReference(this, "client_secret_config");
-  public get clientSecretConfig() {
-    return this._clientSecretConfig;
-  }
-  public putClientSecretConfig(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigClientSecretConfig) {
-    this._clientSecretConfig.internalValue = value;
-  }
-  public resetClientSecretConfig() {
-    this._clientSecretConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretConfigInput() {
-    return this._clientSecretConfig.internalValue;
-  }
-
-  // client_secret_source - computed: true, optional: true, required: false
-  private _clientSecretSource?: string; 
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
-  public set clientSecretSource(value: string) {
-    this._clientSecretSource = value;
-  }
-  public resetClientSecretSource() {
-    this._clientSecretSource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretSourceInput() {
-    return this._clientSecretSource;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigClientSecretConfig {
   /**
@@ -5995,14 +3874,14 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    atlassian_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigToTerraform(struct!.atlassianOauth2ProviderConfig),
+    atlassian_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToTerraform(struct!.atlassianOauth2ProviderConfig),
     custom_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigToTerraform(struct!.customOauth2ProviderConfig),
-    github_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigToTerraform(struct!.githubOauth2ProviderConfig),
-    google_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigToTerraform(struct!.googleOauth2ProviderConfig),
+    github_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToTerraform(struct!.githubOauth2ProviderConfig),
+    google_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToTerraform(struct!.googleOauth2ProviderConfig),
     included_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigToTerraform(struct!.includedOauth2ProviderConfig),
-    linkedin_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigToTerraform(struct!.linkedinOauth2ProviderConfig),
+    linkedin_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToTerraform(struct!.linkedinOauth2ProviderConfig),
     microsoft_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigToTerraform(struct!.microsoftOauth2ProviderConfig),
-    salesforce_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigToTerraform(struct!.salesforceOauth2ProviderConfig),
+    salesforce_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToTerraform(struct!.salesforceOauth2ProviderConfig),
     slack_oauth_2_provider_config: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToTerraform(struct!.slackOauth2ProviderConfig),
   }
 }
@@ -6015,10 +3894,10 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
   }
   const attrs = {
     atlassian_oauth_2_provider_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigToHclTerraform(struct!.atlassianOauth2ProviderConfig),
+      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToHclTerraform(struct!.atlassianOauth2ProviderConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfig",
+      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfig",
     },
     custom_oauth_2_provider_config: {
       value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfigToHclTerraform(struct!.customOauth2ProviderConfig),
@@ -6027,16 +3906,16 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
       storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputCustomOauth2ProviderConfig",
     },
     github_oauth_2_provider_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigToHclTerraform(struct!.githubOauth2ProviderConfig),
+      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToHclTerraform(struct!.githubOauth2ProviderConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfig",
+      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfig",
     },
     google_oauth_2_provider_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigToHclTerraform(struct!.googleOauth2ProviderConfig),
+      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToHclTerraform(struct!.googleOauth2ProviderConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfig",
+      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfig",
     },
     included_oauth_2_provider_config: {
       value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfigToHclTerraform(struct!.includedOauth2ProviderConfig),
@@ -6045,10 +3924,10 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
       storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputIncludedOauth2ProviderConfig",
     },
     linkedin_oauth_2_provider_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigToHclTerraform(struct!.linkedinOauth2ProviderConfig),
+      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToHclTerraform(struct!.linkedinOauth2ProviderConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfig",
+      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfig",
     },
     microsoft_oauth_2_provider_config: {
       value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfigToHclTerraform(struct!.microsoftOauth2ProviderConfig),
@@ -6057,10 +3936,10 @@ export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInpu
       storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputMicrosoftOauth2ProviderConfig",
     },
     salesforce_oauth_2_provider_config: {
-      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigToHclTerraform(struct!.salesforceOauth2ProviderConfig),
+      value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToHclTerraform(struct!.salesforceOauth2ProviderConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfig",
+      storageClassType: "BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfig",
     },
     slack_oauth_2_provider_config: {
       value: bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigToHclTerraform(struct!.slackOauth2ProviderConfig),
@@ -6165,7 +4044,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputOu
   }
 
   // atlassian_oauth_2_provider_config - computed: true, optional: true, required: false
-  private _atlassianOauth2ProviderConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfigOutputReference(this, "atlassian_oauth_2_provider_config");
+  private _atlassianOauth2ProviderConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigOutputReference(this, "atlassian_oauth_2_provider_config");
   public get atlassianOauth2ProviderConfig() {
     return this._atlassianOauth2ProviderConfig;
   }
@@ -6176,7 +4055,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputOu
     this._atlassianOauth2ProviderConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get atlassianOauth2ProviderConfigInput() {
+  public get atlassianOauth2ProviderConfigInput(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputAtlassianOauth2ProviderConfig | cdktn.IResolvable | undefined {
     return this._atlassianOauth2ProviderConfig.internalValue;
   }
 
@@ -6197,7 +4076,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputOu
   }
 
   // github_oauth_2_provider_config - computed: true, optional: true, required: false
-  private _githubOauth2ProviderConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfigOutputReference(this, "github_oauth_2_provider_config");
+  private _githubOauth2ProviderConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigOutputReference(this, "github_oauth_2_provider_config");
   public get githubOauth2ProviderConfig() {
     return this._githubOauth2ProviderConfig;
   }
@@ -6208,12 +4087,12 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputOu
     this._githubOauth2ProviderConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get githubOauth2ProviderConfigInput() {
+  public get githubOauth2ProviderConfigInput(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGithubOauth2ProviderConfig | cdktn.IResolvable | undefined {
     return this._githubOauth2ProviderConfig.internalValue;
   }
 
   // google_oauth_2_provider_config - computed: true, optional: true, required: false
-  private _googleOauth2ProviderConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfigOutputReference(this, "google_oauth_2_provider_config");
+  private _googleOauth2ProviderConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigOutputReference(this, "google_oauth_2_provider_config");
   public get googleOauth2ProviderConfig() {
     return this._googleOauth2ProviderConfig;
   }
@@ -6224,7 +4103,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputOu
     this._googleOauth2ProviderConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get googleOauth2ProviderConfigInput() {
+  public get googleOauth2ProviderConfigInput(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputGoogleOauth2ProviderConfig | cdktn.IResolvable | undefined {
     return this._googleOauth2ProviderConfig.internalValue;
   }
 
@@ -6245,7 +4124,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputOu
   }
 
   // linkedin_oauth_2_provider_config - computed: true, optional: true, required: false
-  private _linkedinOauth2ProviderConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfigOutputReference(this, "linkedin_oauth_2_provider_config");
+  private _linkedinOauth2ProviderConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigOutputReference(this, "linkedin_oauth_2_provider_config");
   public get linkedinOauth2ProviderConfig() {
     return this._linkedinOauth2ProviderConfig;
   }
@@ -6256,7 +4135,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputOu
     this._linkedinOauth2ProviderConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get linkedinOauth2ProviderConfigInput() {
+  public get linkedinOauth2ProviderConfigInput(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputLinkedinOauth2ProviderConfig | cdktn.IResolvable | undefined {
     return this._linkedinOauth2ProviderConfig.internalValue;
   }
 
@@ -6277,7 +4156,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputOu
   }
 
   // salesforce_oauth_2_provider_config - computed: true, optional: true, required: false
-  private _salesforceOauth2ProviderConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfigOutputReference(this, "salesforce_oauth_2_provider_config");
+  private _salesforceOauth2ProviderConfig = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSlackOauth2ProviderConfigOutputReference(this, "salesforce_oauth_2_provider_config");
   public get salesforceOauth2ProviderConfig() {
     return this._salesforceOauth2ProviderConfig;
   }
@@ -6288,7 +4167,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputOu
     this._salesforceOauth2ProviderConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get salesforceOauth2ProviderConfigInput() {
+  public get salesforceOauth2ProviderConfigInput(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigInputSalesforceOauth2ProviderConfig | cdktn.IResolvable | undefined {
     return this._salesforceOauth2ProviderConfig.internalValue;
   }
 
@@ -6371,55 +4250,11 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOut
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputCertificateConfigurationsSecretsManagerToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputCertificateConfigurationsSecretsManager): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return bedrockagentcoreOAuth2CredentialProviderClientSecretArnToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputCertificateConfigurationsSecretsManagerToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputCertificateConfigurationsSecretsManager): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputCertificateConfigurationsSecretsManagerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputCertificateConfigurationsSecretsManager | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputCertificateConfigurationsSecretsManager | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // secret_arn - computed: true, optional: false, required: false
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
+  return bedrockagentcoreOAuth2CredentialProviderClientSecretArnToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputCertificateConfigurations {
 }
@@ -6479,7 +4314,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputC
   }
 
   // secrets_manager - computed: true, optional: false, required: false
-  private _secretsManager = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputCertificateConfigurationsSecretsManagerOutputReference(this, "secrets_manager");
+  private _secretsManager = new BedrockagentcoreOAuth2CredentialProviderClientSecretArnOutputReference(this, "secrets_manager");
   public get secretsManager() {
     return this._secretsManager;
   }
@@ -6950,196 +4785,31 @@ export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOut
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointManagedVpcResourceToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointManagedVpcResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointManagedVpcResourceToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointManagedVpcResourceToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointManagedVpcResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointManagedVpcResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointManagedVpcResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointManagedVpcResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // endpoint_ip_address_type - computed: true, optional: false, required: false
-  public get endpointIpAddressType() {
-    return this.getStringAttribute('endpoint_ip_address_type');
-  }
-
-  // routing_domain - computed: true, optional: false, required: false
-  public get routingDomain() {
-    return this.getStringAttribute('routing_domain');
-  }
-
-  // security_group_ids - computed: true, optional: false, required: false
-  public get securityGroupIds() {
-    return this.getListAttribute('security_group_ids');
-  }
-
-  // subnet_ids - computed: true, optional: false, required: false
-  public get subnetIds() {
-    return this.getListAttribute('subnet_ids');
-  }
-
-  // tags - computed: true, optional: false, required: false
-  private _tags = new cdktn.StringMap(this, "tags");
-  public get tags() {
-    return this._tags;
-  }
-
-  // vpc_identifier - computed: true, optional: false, required: false
-  public get vpcIdentifier() {
-    return this.getStringAttribute('vpc_identifier');
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointManagedVpcResourceToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource {
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointSelfManagedLatticeResourceToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // resource_configuration_identifier - computed: true, optional: false, required: false
-  public get resourceConfigurationIdentifier() {
-    return this.getStringAttribute('resource_configuration_identifier');
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointSelfManagedLatticeResourceToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpoint {
 }
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointToTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointToTerraform(struct);
 }
-
 
 export function bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointToHclTerraform(struct?: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // managed_vpc_resource - computed: true, optional: false, required: false
-  private _managedVpcResource = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointManagedVpcResourceOutputReference(this, "managed_vpc_resource");
-  public get managedVpcResource() {
-    return this._managedVpcResource;
-  }
-
-  // self_managed_lattice_resource - computed: true, optional: false, required: false
-  private _selfManagedLatticeResource = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceOutputReference(this, "self_managed_lattice_resource");
-  public get selfManagedLatticeResource() {
-    return this._selfManagedLatticeResource;
-  }
+  return bedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointToHclTerraform(struct);
 }
 export interface BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverrides {
 }
@@ -7198,7 +4868,7 @@ export class BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputP
   }
 
   // private_endpoint - computed: true, optional: false, required: false
-  private _privateEndpoint = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOverridesPrivateEndpointOutputReference(this, "private_endpoint");
+  private _privateEndpoint = new BedrockagentcoreOAuth2CredentialProviderOauth2ProviderConfigOutputPrivateEndpointOutputReference(this, "private_endpoint");
   public get privateEndpoint() {
     return this._privateEndpoint;
   }

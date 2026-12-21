@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLicensemanagerLicenseConfigurations.DataAwsccLicensemanagerLicenseConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclicensemanagerlicenseconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/dataawscclicensemanagerlicenseconfigurations"
 
 dataawscclicensemanagerlicenseconfigurations.NewDataAwsccLicensemanagerLicenseConfigurations(scope Construct, id *string, config DataAwsccLicensemanagerLicenseConfigurationsConfig) DataAwsccLicensemanagerLicenseConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLicensemanagerLicenseConfigurations.DataAwsccLicensemanagerLicenseConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclicensemanagerlicenseconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/dataawscclicensemanagerlicenseconfigurations"
 
 dataawscclicensemanagerlicenseconfigurations.DataAwsccLicensemanagerLicenseConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLicensemanagerLicenseConfigurations.DataAwsccLicensemanagerLicenseConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclicensemanagerlicenseconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/dataawscclicensemanagerlicenseconfigurations"
 
 dataawscclicensemanagerlicenseconfigurations.DataAwsccLicensemanagerLicenseConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclicensemanagerlicenseconfigurations.DataAwsccLicensemanagerLicenseConfi
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLicensemanagerLicenseConfigurations.DataAwsccLicensemanagerLicenseConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclicensemanagerlicenseconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/dataawscclicensemanagerlicenseconfigurations"
 
 dataawscclicensemanagerlicenseconfigurations.DataAwsccLicensemanagerLicenseConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclicensemanagerlicenseconfigurations.DataAwsccLicensemanagerLicenseConfi
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLicensemanagerLicenseConfigurations.DataAwsccLicensemanagerLicenseConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclicensemanagerlicenseconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/dataawscclicensemanagerlicenseconfigurations"
 
 dataawscclicensemanagerlicenseconfigurations.DataAwsccLicensemanagerLicenseConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLicensemanagerLicenseConfigurations.DataAwsccLicensemanagerLicenseConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclicensemanagerlicenseconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/dataawscclicensemanagerlicenseconfigurations"
 
 &dataawscclicensemanagerlicenseconfigurations.DataAwsccLicensemanagerLicenseConfigurationsConfig {
 	Connection: interface{},

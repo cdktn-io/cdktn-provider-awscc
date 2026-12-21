@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResourcegroupsTagSyncTasks.DataAwsccResourcegroupsTagSyncTasks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupstagsynctasks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupstagsynctasks"
 
 dataawsccresourcegroupstagsynctasks.NewDataAwsccResourcegroupsTagSyncTasks(scope Construct, id *string, config DataAwsccResourcegroupsTagSyncTasksConfig) DataAwsccResourcegroupsTagSyncTasks
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccResourcegroupsTagSyncTasks.DataAwsccResourcegroupsTagSyncTasks.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupstagsynctasks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupstagsynctasks"
 
 dataawsccresourcegroupstagsynctasks.DataAwsccResourcegroupsTagSyncTasks_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccResourcegroupsTagSyncTasks.DataAwsccResourcegroupsTagSyncTasks.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupstagsynctasks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupstagsynctasks"
 
 dataawsccresourcegroupstagsynctasks.DataAwsccResourcegroupsTagSyncTasks_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccresourcegroupstagsynctasks.DataAwsccResourcegroupsTagSyncTasks_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccResourcegroupsTagSyncTasks.DataAwsccResourcegroupsTagSyncTasks.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupstagsynctasks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupstagsynctasks"
 
 dataawsccresourcegroupstagsynctasks.DataAwsccResourcegroupsTagSyncTasks_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccresourcegroupstagsynctasks.DataAwsccResourcegroupsTagSyncTasks_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccResourcegroupsTagSyncTasks.DataAwsccResourcegroupsTagSyncTasks.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupstagsynctasks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupstagsynctasks"
 
 dataawsccresourcegroupstagsynctasks.DataAwsccResourcegroupsTagSyncTasks_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccResourcegroupsTagSyncTasks.DataAwsccResourcegroupsTagSyncTasksConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresourcegroupstagsynctasks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/dataawsccresourcegroupstagsynctasks"
 
 &dataawsccresourcegroupstagsynctasks.DataAwsccResourcegroupsTagSyncTasksConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.controltowerLandingZone.ControltowerLandingZone.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/controltowerlandingzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/controltowerlandingzone"
 
 controltowerlandingzone.NewControltowerLandingZone(scope Construct, id *string, config ControltowerLandingZoneConfig) ControltowerLandingZone
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.controltowerLandingZone.ControltowerLandingZone.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/controltowerlandingzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/controltowerlandingzone"
 
 controltowerlandingzone.ControltowerLandingZone_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.controltowerLandingZone.ControltowerLandingZone.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/controltowerlandingzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/controltowerlandingzone"
 
 controltowerlandingzone.ControltowerLandingZone_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ controltowerlandingzone.ControltowerLandingZone_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.controltowerLandingZone.ControltowerLandingZone.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/controltowerlandingzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/controltowerlandingzone"
 
 controltowerlandingzone.ControltowerLandingZone_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ controltowerlandingzone.ControltowerLandingZone_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.controltowerLandingZone.ControltowerLandingZone.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/controltowerlandingzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/controltowerlandingzone"
 
 controltowerlandingzone.ControltowerLandingZone_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -905,7 +905,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.controltowerLandingZone.ControltowerLandingZoneConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/controltowerlandingzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/controltowerlandingzone"
 
 &controltowerlandingzone.ControltowerLandingZoneConfig {
 	Connection: interface{},
@@ -1063,7 +1063,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.controltowerLandingZone.ControltowerLandingZoneTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/controltowerlandingzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/controltowerlandingzone"
 
 &controltowerlandingzone.ControltowerLandingZoneTags {
 	Key: *string,
@@ -1111,7 +1111,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.controltowerLandingZone.ControltowerLandingZoneTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/controltowerlandingzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/controltowerlandingzone"
 
 controltowerlandingzone.NewControltowerLandingZoneTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ControltowerLandingZoneTagsList
 ```
@@ -1271,7 +1271,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.controltowerLandingZone.ControltowerLandingZoneTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/controltowerlandingzone"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/controltowerlandingzone"
 
 controltowerlandingzone.NewControltowerLandingZoneTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ControltowerLandingZoneTagsOutputReference
 ```

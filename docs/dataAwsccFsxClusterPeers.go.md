@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxClusterPeers.DataAwsccFsxClusterPeers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxclusterpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxclusterpeers"
 
 dataawsccfsxclusterpeers.NewDataAwsccFsxClusterPeers(scope Construct, id *string, config DataAwsccFsxClusterPeersConfig) DataAwsccFsxClusterPeers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccFsxClusterPeers.DataAwsccFsxClusterPeers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxclusterpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxclusterpeers"
 
 dataawsccfsxclusterpeers.DataAwsccFsxClusterPeers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccFsxClusterPeers.DataAwsccFsxClusterPeers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxclusterpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxclusterpeers"
 
 dataawsccfsxclusterpeers.DataAwsccFsxClusterPeers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccfsxclusterpeers.DataAwsccFsxClusterPeers_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccFsxClusterPeers.DataAwsccFsxClusterPeers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxclusterpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxclusterpeers"
 
 dataawsccfsxclusterpeers.DataAwsccFsxClusterPeers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccfsxclusterpeers.DataAwsccFsxClusterPeers_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccFsxClusterPeers.DataAwsccFsxClusterPeers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxclusterpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxclusterpeers"
 
 dataawsccfsxclusterpeers.DataAwsccFsxClusterPeers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFsxClusterPeers.DataAwsccFsxClusterPeersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxclusterpeers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxclusterpeers"
 
 &dataawsccfsxclusterpeers.DataAwsccFsxClusterPeersConfig {
 	Connection: interface{},

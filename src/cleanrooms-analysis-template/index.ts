@@ -443,120 +443,11 @@ export interface CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLoc
 }
 
 export function cleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocationToTerraform(struct?: CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    key: cdktn.stringToTerraform(struct!.key),
-  }
+  return cleanroomsAnalysisTemplateSourceArtifactsEntryPointLocationToTerraform(struct);
 }
-
 
 export function cleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocationToHclTerraform(struct?: CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucket = undefined;
-      this._key = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucket = value.bucket;
-      this._key = value.key;
-    }
-  }
-
-  // bucket - computed: true, optional: true, required: false
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  public resetBucket() {
-    this._bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
+  return cleanroomsAnalysisTemplateSourceArtifactsEntryPointLocationToHclTerraform(struct);
 }
 export interface CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifacts {
   /**
@@ -571,7 +462,7 @@ export function cleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsToTe
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    location: cleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocationToTerraform(struct!.location),
+    location: cleanroomsAnalysisTemplateSourceArtifactsEntryPointLocationToTerraform(struct!.location),
   }
 }
 
@@ -583,10 +474,10 @@ export function cleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsToHc
   }
   const attrs = {
     location: {
-      value: cleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocationToHclTerraform(struct!.location),
+      value: cleanroomsAnalysisTemplateSourceArtifactsEntryPointLocationToHclTerraform(struct!.location),
       isBlock: true,
       type: "struct",
-      storageClassType: "CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocation",
+      storageClassType: "CleanroomsAnalysisTemplateSourceArtifactsEntryPointLocation",
     },
   };
 
@@ -639,7 +530,7 @@ export class CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsOutputR
   }
 
   // location - computed: true, optional: true, required: false
-  private _location = new CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocationOutputReference(this, "location");
+  private _location = new CleanroomsAnalysisTemplateSourceArtifactsEntryPointLocationOutputReference(this, "location");
   public get location() {
     return this._location;
   }
@@ -650,7 +541,7 @@ export class CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsOutputR
     this._location.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get locationInput() {
+  public get locationInput(): CleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocation | cdktn.IResolvable | undefined {
     return this._location.internalValue;
   }
 }

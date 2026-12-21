@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectPredefinedAttribute.DataAwsccConnectPredefinedAttribute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectpredefinedattribute"
 
 dataawsccconnectpredefinedattribute.NewDataAwsccConnectPredefinedAttribute(scope Construct, id *string, config DataAwsccConnectPredefinedAttributeConfig) DataAwsccConnectPredefinedAttribute
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectPredefinedAttribute.DataAwsccConnectPredefinedAttribute.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectpredefinedattribute"
 
 dataawsccconnectpredefinedattribute.DataAwsccConnectPredefinedAttribute_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectPredefinedAttribute.DataAwsccConnectPredefinedAttribute.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectpredefinedattribute"
 
 dataawsccconnectpredefinedattribute.DataAwsccConnectPredefinedAttribute_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectpredefinedattribute.DataAwsccConnectPredefinedAttribute_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectPredefinedAttribute.DataAwsccConnectPredefinedAttribute.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectpredefinedattribute"
 
 dataawsccconnectpredefinedattribute.DataAwsccConnectPredefinedAttribute_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectpredefinedattribute.DataAwsccConnectPredefinedAttribute_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectPredefinedAttribute.DataAwsccConnectPredefinedAttribute.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectpredefinedattribute"
 
 dataawsccconnectpredefinedattribute.DataAwsccConnectPredefinedAttribute_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectPredefinedAttribute.DataAwsccConnectPredefinedAttributeAttributeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectpredefinedattribute"
 
 &dataawsccconnectpredefinedattribute.DataAwsccConnectPredefinedAttributeAttributeConfiguration {
 
@@ -712,7 +712,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpre
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectPredefinedAttribute.DataAwsccConnectPredefinedAttributeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectpredefinedattribute"
 
 &dataawsccconnectpredefinedattribute.DataAwsccConnectPredefinedAttributeConfig {
 	Connection: interface{},
@@ -833,7 +833,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectPredefinedAttribute.DataAwsccConnectPredefinedAttributeValues.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectpredefinedattribute"
 
 &dataawsccconnectpredefinedattribute.DataAwsccConnectPredefinedAttributeValues {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpre
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectPredefinedAttribute.DataAwsccConnectPredefinedAttributeAttributeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectpredefinedattribute"
 
 dataawsccconnectpredefinedattribute.NewDataAwsccConnectPredefinedAttributeAttributeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectPredefinedAttributeAttributeConfigurationOutputReference
 ```
@@ -1119,7 +1119,7 @@ func InternalValue() DataAwsccConnectPredefinedAttributeAttributeConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectPredefinedAttribute.DataAwsccConnectPredefinedAttributeValuesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpredefinedattribute"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectpredefinedattribute"
 
 dataawsccconnectpredefinedattribute.NewDataAwsccConnectPredefinedAttributeValuesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectPredefinedAttributeValuesOutputReference
 ```

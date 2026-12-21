@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBcmdataexportsExports.DataAwsccBcmdataexportsExports.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmdataexportsexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/dataawsccbcmdataexportsexports"
 
 dataawsccbcmdataexportsexports.NewDataAwsccBcmdataexportsExports(scope Construct, id *string, config DataAwsccBcmdataexportsExportsConfig) DataAwsccBcmdataexportsExports
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBcmdataexportsExports.DataAwsccBcmdataexportsExports.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmdataexportsexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/dataawsccbcmdataexportsexports"
 
 dataawsccbcmdataexportsexports.DataAwsccBcmdataexportsExports_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBcmdataexportsExports.DataAwsccBcmdataexportsExports.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmdataexportsexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/dataawsccbcmdataexportsexports"
 
 dataawsccbcmdataexportsexports.DataAwsccBcmdataexportsExports_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbcmdataexportsexports.DataAwsccBcmdataexportsExports_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBcmdataexportsExports.DataAwsccBcmdataexportsExports.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmdataexportsexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/dataawsccbcmdataexportsexports"
 
 dataawsccbcmdataexportsexports.DataAwsccBcmdataexportsExports_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbcmdataexportsexports.DataAwsccBcmdataexportsExports_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBcmdataexportsExports.DataAwsccBcmdataexportsExports.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmdataexportsexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/dataawsccbcmdataexportsexports"
 
 dataawsccbcmdataexportsexports.DataAwsccBcmdataexportsExports_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBcmdataexportsExports.DataAwsccBcmdataexportsExportsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbcmdataexportsexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/dataawsccbcmdataexportsexports"
 
 &dataawsccbcmdataexportsexports.DataAwsccBcmdataexportsExportsConfig {
 	Connection: interface{},

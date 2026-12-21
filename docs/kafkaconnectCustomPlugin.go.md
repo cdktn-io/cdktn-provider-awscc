@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPlugin.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 kafkaconnectcustomplugin.NewKafkaconnectCustomPlugin(scope Construct, id *string, config KafkaconnectCustomPluginConfig) KafkaconnectCustomPlugin
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPlugin.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 kafkaconnectcustomplugin.KafkaconnectCustomPlugin_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPlugin.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 kafkaconnectcustomplugin.KafkaconnectCustomPlugin_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ kafkaconnectcustomplugin.KafkaconnectCustomPlugin_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPlugin.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 kafkaconnectcustomplugin.KafkaconnectCustomPlugin_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ kafkaconnectcustomplugin.KafkaconnectCustomPlugin_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPlugin.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 kafkaconnectcustomplugin.KafkaconnectCustomPlugin_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -918,7 +918,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPluginConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 &kafkaconnectcustomplugin.KafkaconnectCustomPluginConfig {
 	Connection: interface{},
@@ -929,7 +929,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomp
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ContentType: *string,
-	Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectCustomPlugin.KafkaconnectCustomPluginLocation,
+	Location: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectCustomPlugin.KafkaconnectCustomPluginLocation,
 	Name: *string,
 	Description: *string,
 	Tags: interface{},
@@ -1100,7 +1100,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPluginFileDescription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 &kafkaconnectcustomplugin.KafkaconnectCustomPluginFileDescription {
 
@@ -1113,10 +1113,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPluginLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 &kafkaconnectcustomplugin.KafkaconnectCustomPluginLocation {
-	S3Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectCustomPlugin.KafkaconnectCustomPluginLocationS3Location,
+	S3Location: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectCustomPlugin.KafkaconnectCustomPluginLocationS3Location,
 }
 ```
 
@@ -1147,7 +1147,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPluginLocationS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 &kafkaconnectcustomplugin.KafkaconnectCustomPluginLocationS3Location {
 	BucketArn: *string,
@@ -1213,7 +1213,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPluginTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 &kafkaconnectcustomplugin.KafkaconnectCustomPluginTags {
 	Key: *string,
@@ -1269,7 +1269,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPluginFileDescriptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 kafkaconnectcustomplugin.NewKafkaconnectCustomPluginFileDescriptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectCustomPluginFileDescriptionOutputReference
 ```
@@ -1540,7 +1540,7 @@ func InternalValue() KafkaconnectCustomPluginFileDescription
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPluginLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 kafkaconnectcustomplugin.NewKafkaconnectCustomPluginLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectCustomPluginLocationOutputReference
 ```
@@ -1824,7 +1824,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPluginLocationS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 kafkaconnectcustomplugin.NewKafkaconnectCustomPluginLocationS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectCustomPluginLocationS3LocationOutputReference
 ```
@@ -2146,7 +2146,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPluginTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 kafkaconnectcustomplugin.NewKafkaconnectCustomPluginTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KafkaconnectCustomPluginTagsList
 ```
@@ -2306,7 +2306,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectCustomPlugin.KafkaconnectCustomPluginTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectcustomplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectcustomplugin"
 
 kafkaconnectcustomplugin.NewKafkaconnectCustomPluginTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KafkaconnectCustomPluginTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscovery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 ec2ipamresourcediscovery.NewEc2IpamResourceDiscovery(scope Construct, id *string, config Ec2IpamResourceDiscoveryConfig) Ec2IpamResourceDiscovery
 ```
@@ -502,7 +502,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscovery.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 ec2ipamresourcediscovery.Ec2IpamResourceDiscovery_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscovery.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 ec2ipamresourcediscovery.Ec2IpamResourceDiscovery_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ ec2ipamresourcediscovery.Ec2IpamResourceDiscovery_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscovery.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 ec2ipamresourcediscovery.Ec2IpamResourceDiscovery_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ ec2ipamresourcediscovery.Ec2IpamResourceDiscovery_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscovery.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 ec2ipamresourcediscovery.Ec2IpamResourceDiscovery_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -956,7 +956,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscoveryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 &ec2ipamresourcediscovery.Ec2IpamResourceDiscoveryConfig {
 	Connection: interface{},
@@ -1122,7 +1122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscoveryOperatingRegions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 &ec2ipamresourcediscovery.Ec2IpamResourceDiscoveryOperatingRegions {
 	RegionName: *string,
@@ -1156,7 +1156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscoveryOrganizationalUnitExclusions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 &ec2ipamresourcediscovery.Ec2IpamResourceDiscoveryOrganizationalUnitExclusions {
 	OrganizationsEntityPath: *string,
@@ -1192,7 +1192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscoveryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 &ec2ipamresourcediscovery.Ec2IpamResourceDiscoveryTags {
 	Key: *string,
@@ -1248,7 +1248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscoveryOperatingRegionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 ec2ipamresourcediscovery.NewEc2IpamResourceDiscoveryOperatingRegionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2IpamResourceDiscoveryOperatingRegionsList
 ```
@@ -1408,7 +1408,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscoveryOperatingRegionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 ec2ipamresourcediscovery.NewEc2IpamResourceDiscoveryOperatingRegionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2IpamResourceDiscoveryOperatingRegionsOutputReference
 ```
@@ -1704,7 +1704,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscoveryOrganizationalUnitExclusionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 ec2ipamresourcediscovery.NewEc2IpamResourceDiscoveryOrganizationalUnitExclusionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2IpamResourceDiscoveryOrganizationalUnitExclusionsList
 ```
@@ -1864,7 +1864,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscoveryOrganizationalUnitExclusionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 ec2ipamresourcediscovery.NewEc2IpamResourceDiscoveryOrganizationalUnitExclusionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2IpamResourceDiscoveryOrganizationalUnitExclusionsOutputReference
 ```
@@ -2160,7 +2160,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscoveryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 ec2ipamresourcediscovery.NewEc2IpamResourceDiscoveryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2IpamResourceDiscoveryTagsList
 ```
@@ -2320,7 +2320,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamResourceDiscovery.Ec2IpamResourceDiscoveryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscovery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscovery"
 
 ec2ipamresourcediscovery.NewEc2IpamResourceDiscoveryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2IpamResourceDiscoveryTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.NewDataAwsccDevopsagentAgentSpace(scope Construct, id *string, config DataAwsccDevopsagentAgentSpaceConfig) DataAwsccDevopsagentAgentSpace
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpace_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpace_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpace_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpace.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpace_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpace_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 &dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpaceConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceOperatorApp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 &dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpaceOperatorApp {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagen
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceOperatorAppIam.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 &dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpaceOperatorAppIam {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagen
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceOperatorAppIdc.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 &dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpaceOperatorAppIdc {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagen
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceOperatorAppIdp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 &dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpaceOperatorAppIdp {
 
@@ -916,7 +916,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagen
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpacePreferences.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 &dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpacePreferences {
 
@@ -929,7 +929,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagen
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 &dataawsccdevopsagentagentspace.DataAwsccDevopsagentAgentSpaceTags {
 
@@ -944,7 +944,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagen
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceOperatorAppIamOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.NewDataAwsccDevopsagentAgentSpaceOperatorAppIamOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDevopsagentAgentSpaceOperatorAppIamOutputReference
 ```
@@ -1226,7 +1226,7 @@ func InternalValue() DataAwsccDevopsagentAgentSpaceOperatorAppIam
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceOperatorAppIdcOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.NewDataAwsccDevopsagentAgentSpaceOperatorAppIdcOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDevopsagentAgentSpaceOperatorAppIdcOutputReference
 ```
@@ -1530,7 +1530,7 @@ func InternalValue() DataAwsccDevopsagentAgentSpaceOperatorAppIdc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceOperatorAppIdpOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.NewDataAwsccDevopsagentAgentSpaceOperatorAppIdpOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDevopsagentAgentSpaceOperatorAppIdpOutputReference
 ```
@@ -1867,7 +1867,7 @@ func InternalValue() DataAwsccDevopsagentAgentSpaceOperatorAppIdp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceOperatorAppOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.NewDataAwsccDevopsagentAgentSpaceOperatorAppOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDevopsagentAgentSpaceOperatorAppOutputReference
 ```
@@ -2149,7 +2149,7 @@ func InternalValue() DataAwsccDevopsagentAgentSpaceOperatorApp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpacePreferencesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.NewDataAwsccDevopsagentAgentSpacePreferencesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDevopsagentAgentSpacePreferencesOutputReference
 ```
@@ -2409,7 +2409,7 @@ func InternalValue() DataAwsccDevopsagentAgentSpacePreferences
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.NewDataAwsccDevopsagentAgentSpaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDevopsagentAgentSpaceTagsList
 ```
@@ -2558,7 +2558,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpace.DataAwsccDevopsagentAgentSpaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspace"
 
 dataawsccdevopsagentagentspace.NewDataAwsccDevopsagentAgentSpaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDevopsagentAgentSpaceTagsOutputReference
 ```

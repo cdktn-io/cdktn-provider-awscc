@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderInfrastructureConfigurations.DataAwsccImagebuilderInfrastructureConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderinfrastructureconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderinfrastructureconfigurations"
 
 dataawsccimagebuilderinfrastructureconfigurations.NewDataAwsccImagebuilderInfrastructureConfigurations(scope Construct, id *string, config DataAwsccImagebuilderInfrastructureConfigurationsConfig) DataAwsccImagebuilderInfrastructureConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccImagebuilderInfrastructureConfigurations.DataAwsccImagebuilderInfrastructureConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderinfrastructureconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderinfrastructureconfigurations"
 
 dataawsccimagebuilderinfrastructureconfigurations.DataAwsccImagebuilderInfrastructureConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccImagebuilderInfrastructureConfigurations.DataAwsccImagebuilderInfrastructureConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderinfrastructureconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderinfrastructureconfigurations"
 
 dataawsccimagebuilderinfrastructureconfigurations.DataAwsccImagebuilderInfrastructureConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccimagebuilderinfrastructureconfigurations.DataAwsccImagebuilderInfrastru
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccImagebuilderInfrastructureConfigurations.DataAwsccImagebuilderInfrastructureConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderinfrastructureconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderinfrastructureconfigurations"
 
 dataawsccimagebuilderinfrastructureconfigurations.DataAwsccImagebuilderInfrastructureConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccimagebuilderinfrastructureconfigurations.DataAwsccImagebuilderInfrastru
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccImagebuilderInfrastructureConfigurations.DataAwsccImagebuilderInfrastructureConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderinfrastructureconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderinfrastructureconfigurations"
 
 dataawsccimagebuilderinfrastructureconfigurations.DataAwsccImagebuilderInfrastructureConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderInfrastructureConfigurations.DataAwsccImagebuilderInfrastructureConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderinfrastructureconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderinfrastructureconfigurations"
 
 &dataawsccimagebuilderinfrastructureconfigurations.DataAwsccImagebuilderInfrastructureConfigurationsConfig {
 	Connection: interface{},

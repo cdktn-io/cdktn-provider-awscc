@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRobomakerFleet.DataAwsccRobomakerFleet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerfleet"
 
 dataawsccrobomakerfleet.NewDataAwsccRobomakerFleet(scope Construct, id *string, config DataAwsccRobomakerFleetConfig) DataAwsccRobomakerFleet
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRobomakerFleet.DataAwsccRobomakerFleet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerfleet"
 
 dataawsccrobomakerfleet.DataAwsccRobomakerFleet_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRobomakerFleet.DataAwsccRobomakerFleet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerfleet"
 
 dataawsccrobomakerfleet.DataAwsccRobomakerFleet_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrobomakerfleet.DataAwsccRobomakerFleet_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRobomakerFleet.DataAwsccRobomakerFleet.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerfleet"
 
 dataawsccrobomakerfleet.DataAwsccRobomakerFleet_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrobomakerfleet.DataAwsccRobomakerFleet_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRobomakerFleet.DataAwsccRobomakerFleet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerfleet"
 
 dataawsccrobomakerfleet.DataAwsccRobomakerFleet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRobomakerFleet.DataAwsccRobomakerFleetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrobomakerfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/robomaker/v3/dataawsccrobomakerfleet"
 
 &dataawsccrobomakerfleet.DataAwsccRobomakerFleetConfig {
 	Connection: interface{},

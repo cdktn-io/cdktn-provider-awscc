@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomContent.DataAwsccWisdomContent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomcontent"
 
 dataawsccwisdomcontent.NewDataAwsccWisdomContent(scope Construct, id *string, config DataAwsccWisdomContentConfig) DataAwsccWisdomContent
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWisdomContent.DataAwsccWisdomContent.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomcontent"
 
 dataawsccwisdomcontent.DataAwsccWisdomContent_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWisdomContent.DataAwsccWisdomContent.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomcontent"
 
 dataawsccwisdomcontent.DataAwsccWisdomContent_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccwisdomcontent.DataAwsccWisdomContent_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWisdomContent.DataAwsccWisdomContent.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomcontent"
 
 dataawsccwisdomcontent.DataAwsccWisdomContent_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccwisdomcontent.DataAwsccWisdomContent_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWisdomContent.DataAwsccWisdomContent.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomcontent"
 
 dataawsccwisdomcontent.DataAwsccWisdomContent_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWisdomContent.DataAwsccWisdomContentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomcontent"
 
 &dataawsccwisdomcontent.DataAwsccWisdomContentConfig {
 	Connection: interface{},
@@ -897,7 +897,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWisdomContent.DataAwsccWisdomContentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomcontent"
 
 &dataawsccwisdomcontent.DataAwsccWisdomContentTags {
 
@@ -912,7 +912,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomcont
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomContent.DataAwsccWisdomContentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomcontent"
 
 dataawsccwisdomcontent.NewDataAwsccWisdomContentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWisdomContentTagsList
 ```
@@ -1061,7 +1061,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomContent.DataAwsccWisdomContentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomcontent"
 
 dataawsccwisdomcontent.NewDataAwsccWisdomContentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWisdomContentTagsOutputReference
 ```

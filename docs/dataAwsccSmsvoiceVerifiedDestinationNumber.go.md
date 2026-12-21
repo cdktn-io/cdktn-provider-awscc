@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceVerifiedDestinationNumber.DataAwsccSmsvoiceVerifiedDestinationNumber.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceverifieddestinationnumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceverifieddestinationnumber"
 
 dataawsccsmsvoiceverifieddestinationnumber.NewDataAwsccSmsvoiceVerifiedDestinationNumber(scope Construct, id *string, config DataAwsccSmsvoiceVerifiedDestinationNumberConfig) DataAwsccSmsvoiceVerifiedDestinationNumber
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSmsvoiceVerifiedDestinationNumber.DataAwsccSmsvoiceVerifiedDestinationNumber.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceverifieddestinationnumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceverifieddestinationnumber"
 
 dataawsccsmsvoiceverifieddestinationnumber.DataAwsccSmsvoiceVerifiedDestinationNumber_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSmsvoiceVerifiedDestinationNumber.DataAwsccSmsvoiceVerifiedDestinationNumber.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceverifieddestinationnumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceverifieddestinationnumber"
 
 dataawsccsmsvoiceverifieddestinationnumber.DataAwsccSmsvoiceVerifiedDestinationNumber_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsmsvoiceverifieddestinationnumber.DataAwsccSmsvoiceVerifiedDestinationN
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSmsvoiceVerifiedDestinationNumber.DataAwsccSmsvoiceVerifiedDestinationNumber.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceverifieddestinationnumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceverifieddestinationnumber"
 
 dataawsccsmsvoiceverifieddestinationnumber.DataAwsccSmsvoiceVerifiedDestinationNumber_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsmsvoiceverifieddestinationnumber.DataAwsccSmsvoiceVerifiedDestinationN
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSmsvoiceVerifiedDestinationNumber.DataAwsccSmsvoiceVerifiedDestinationNumber.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceverifieddestinationnumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceverifieddestinationnumber"
 
 dataawsccsmsvoiceverifieddestinationnumber.DataAwsccSmsvoiceVerifiedDestinationNumber_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSmsvoiceVerifiedDestinationNumber.DataAwsccSmsvoiceVerifiedDestinationNumberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceverifieddestinationnumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceverifieddestinationnumber"
 
 &dataawsccsmsvoiceverifieddestinationnumber.DataAwsccSmsvoiceVerifiedDestinationNumberConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSmsvoiceVerifiedDestinationNumber.DataAwsccSmsvoiceVerifiedDestinationNumberTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceverifieddestinationnumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceverifieddestinationnumber"
 
 &dataawsccsmsvoiceverifieddestinationnumber.DataAwsccSmsvoiceVerifiedDestinationNumberTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceve
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceVerifiedDestinationNumber.DataAwsccSmsvoiceVerifiedDestinationNumberTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceverifieddestinationnumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceverifieddestinationnumber"
 
 dataawsccsmsvoiceverifieddestinationnumber.NewDataAwsccSmsvoiceVerifiedDestinationNumberTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSmsvoiceVerifiedDestinationNumberTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceVerifiedDestinationNumber.DataAwsccSmsvoiceVerifiedDestinationNumberTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceverifieddestinationnumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceverifieddestinationnumber"
 
 dataawsccsmsvoiceverifieddestinationnumber.NewDataAwsccSmsvoiceVerifiedDestinationNumberTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSmsvoiceVerifiedDestinationNumberTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneDbInstance.NeptuneDbInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbinstance"
 
 neptunedbinstance.NewNeptuneDbInstance(scope Construct, id *string, config NeptuneDbInstanceConfig) NeptuneDbInstance
 ```
@@ -525,7 +525,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.neptuneDbInstance.NeptuneDbInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbinstance"
 
 neptunedbinstance.NeptuneDbInstance_IsConstruct(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.neptuneDbInstance.NeptuneDbInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbinstance"
 
 neptunedbinstance.NeptuneDbInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -571,7 +571,7 @@ neptunedbinstance.NeptuneDbInstance_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.neptuneDbInstance.NeptuneDbInstance.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbinstance"
 
 neptunedbinstance.NeptuneDbInstance_IsTerraformResource(x interface{}) *bool
 ```
@@ -585,7 +585,7 @@ neptunedbinstance.NeptuneDbInstance_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.neptuneDbInstance.NeptuneDbInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbinstance"
 
 neptunedbinstance.NeptuneDbInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1111,7 +1111,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptuneDbInstance.NeptuneDbInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbinstance"
 
 &neptunedbinstance.NeptuneDbInstanceConfig {
 	Connection: interface{},
@@ -1419,7 +1419,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptuneDbInstance.NeptuneDbInstanceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbinstance"
 
 &neptunedbinstance.NeptuneDbInstanceTags {
 	Key: *string,
@@ -1475,7 +1475,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneDbInstance.NeptuneDbInstanceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbinstance"
 
 neptunedbinstance.NewNeptuneDbInstanceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NeptuneDbInstanceTagsList
 ```
@@ -1635,7 +1635,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneDbInstance.NeptuneDbInstanceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbinstance"
 
 neptunedbinstance.NewNeptuneDbInstanceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NeptuneDbInstanceTagsOutputReference
 ```

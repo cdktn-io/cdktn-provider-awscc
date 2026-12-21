@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisvideoStream.KinesisvideoStream.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/kinesisvideostream"
 
 kinesisvideostream.NewKinesisvideoStream(scope Construct, id *string, config KinesisvideoStreamConfig) KinesisvideoStream
 ```
@@ -510,7 +510,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.kinesisvideoStream.KinesisvideoStream.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/kinesisvideostream"
 
 kinesisvideostream.KinesisvideoStream_IsConstruct(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.kinesisvideoStream.KinesisvideoStream.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/kinesisvideostream"
 
 kinesisvideostream.KinesisvideoStream_IsTerraformElement(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ kinesisvideostream.KinesisvideoStream_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.kinesisvideoStream.KinesisvideoStream.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/kinesisvideostream"
 
 kinesisvideostream.KinesisvideoStream_IsTerraformResource(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ kinesisvideostream.KinesisvideoStream_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.kinesisvideoStream.KinesisvideoStream.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/kinesisvideostream"
 
 kinesisvideostream.KinesisvideoStream_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -975,7 +975,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisvideoStream.KinesisvideoStreamConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/kinesisvideostream"
 
 &kinesisvideostream.KinesisvideoStreamConfig {
 	Connection: interface{},
@@ -990,7 +990,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
 	KmsKeyId: *string,
 	MediaType: *string,
 	Name: *string,
-	StreamStorageConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kinesisvideoStream.KinesisvideoStreamStreamStorageConfiguration,
+	StreamStorageConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3.kinesisvideoStream.KinesisvideoStreamStreamStorageConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1189,7 +1189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisvideoStream.KinesisvideoStreamStreamStorageConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/kinesisvideostream"
 
 &kinesisvideostream.KinesisvideoStreamStreamStorageConfiguration {
 	DefaultStorageTier: *string,
@@ -1223,7 +1223,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisvideoStream.KinesisvideoStreamTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/kinesisvideostream"
 
 &kinesisvideostream.KinesisvideoStreamTags {
 	Key: *string,
@@ -1279,7 +1279,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisvideoStream.KinesisvideoStreamStreamStorageConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/kinesisvideostream"
 
 kinesisvideostream.NewKinesisvideoStreamStreamStorageConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KinesisvideoStreamStreamStorageConfigurationOutputReference
 ```
@@ -1557,7 +1557,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisvideoStream.KinesisvideoStreamTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/kinesisvideostream"
 
 kinesisvideostream.NewKinesisvideoStreamTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KinesisvideoStreamTagsList
 ```
@@ -1717,7 +1717,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisvideoStream.KinesisvideoStreamTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisvideostream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/kinesisvideostream"
 
 kinesisvideostream.NewKinesisvideoStreamTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KinesisvideoStreamTagsOutputReference
 ```

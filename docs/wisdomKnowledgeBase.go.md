@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBase(scope Construct, id *string, config WisdomKnowledgeBaseConfig) WisdomKnowledgeBase
 ```
@@ -542,7 +542,7 @@ func ResetVectorIngestionConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBase.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.WisdomKnowledgeBase_IsConstruct(x interface{}) *bool
 ```
@@ -574,7 +574,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBase.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.WisdomKnowledgeBase_IsTerraformElement(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ wisdomknowledgebase.WisdomKnowledgeBase_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBase.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.WisdomKnowledgeBase_IsTerraformResource(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ wisdomknowledgebase.WisdomKnowledgeBase_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBase.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.WisdomKnowledgeBase_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1040,7 +1040,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseConfig {
 	Connection: interface{},
@@ -1053,11 +1053,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase
 	KnowledgeBaseType: *string,
 	Name: *string,
 	Description: *string,
-	RenderingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseRenderingConfiguration,
-	ServerSideEncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseServerSideEncryptionConfiguration,
-	SourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfiguration,
+	RenderingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseRenderingConfiguration,
+	ServerSideEncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseServerSideEncryptionConfiguration,
+	SourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfiguration,
 	Tags: interface{},
-	VectorIngestionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfiguration,
+	VectorIngestionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfiguration,
 }
 ```
 
@@ -1254,7 +1254,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseRenderingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseRenderingConfiguration {
 	TemplateUri: *string,
@@ -1286,7 +1286,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseServerSideEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseServerSideEncryptionConfiguration {
 	KmsKeyId: *string,
@@ -1318,11 +1318,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseSourceConfiguration {
-	AppIntegrations: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationAppIntegrations,
-	ManagedSourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfiguration,
+	AppIntegrations: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationAppIntegrations,
+	ManagedSourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfiguration,
 }
 ```
 
@@ -1364,7 +1364,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationAppIntegrations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseSourceConfigurationAppIntegrations {
 	AppIntegrationArn: *string,
@@ -1410,10 +1410,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfiguration {
-	WebCrawlerConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfiguration,
+	WebCrawlerConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfiguration,
 }
 ```
 
@@ -1442,14 +1442,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfiguration {
-	CrawlerLimits: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationCrawlerLimits,
+	CrawlerLimits: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationCrawlerLimits,
 	ExclusionFilters: *[]*string,
 	InclusionFilters: *[]*string,
 	Scope: *string,
-	UrlConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfiguration,
+	UrlConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfiguration,
 }
 ```
 
@@ -1530,7 +1530,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationCrawlerLimits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationCrawlerLimits {
 	RateLimit: *f64,
@@ -1562,7 +1562,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfiguration {
 	SeedUrls: interface{},
@@ -1594,7 +1594,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfigurationSeedUrls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfigurationSeedUrls {
 	Url: *string,
@@ -1626,7 +1626,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseTags {
 	Key: *string,
@@ -1672,11 +1672,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseVectorIngestionConfiguration {
-	ChunkingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfiguration,
-	ParsingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfiguration,
+	ChunkingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfiguration,
+	ParsingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfiguration,
 }
 ```
 
@@ -1718,13 +1718,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfiguration {
 	ChunkingStrategy: *string,
-	FixedSizeChunkingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationFixedSizeChunkingConfiguration,
-	HierarchicalChunkingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfiguration,
-	SemanticChunkingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationSemanticChunkingConfiguration,
+	FixedSizeChunkingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationFixedSizeChunkingConfiguration,
+	HierarchicalChunkingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfiguration,
+	SemanticChunkingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationSemanticChunkingConfiguration,
 }
 ```
 
@@ -1792,7 +1792,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationFixedSizeChunkingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationFixedSizeChunkingConfiguration {
 	MaxTokens: *f64,
@@ -1838,7 +1838,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfiguration {
 	LevelConfigurations: interface{},
@@ -1884,7 +1884,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfigurationLevelConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfigurationLevelConfigurations {
 	MaxTokens: *f64,
@@ -1916,7 +1916,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationSemanticChunkingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationSemanticChunkingConfiguration {
 	BreakpointPercentileThreshold: *f64,
@@ -1976,10 +1976,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfiguration {
-	BedrockFoundationModelConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfiguration,
+	BedrockFoundationModelConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfiguration,
 	ParsingStrategy: *string,
 }
 ```
@@ -2022,11 +2022,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfiguration {
 	ModelArn: *string,
-	ParsingPrompt: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfigurationParsingPrompt,
+	ParsingPrompt: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfigurationParsingPrompt,
 }
 ```
 
@@ -2068,7 +2068,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfigurationParsingPrompt.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 &wisdomknowledgebase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfigurationParsingPrompt {
 	ParsingPromptText: *string,
@@ -2102,7 +2102,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseRenderingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseRenderingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseRenderingConfigurationOutputReference
 ```
@@ -2380,7 +2380,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseServerSideEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseServerSideEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseServerSideEncryptionConfigurationOutputReference
 ```
@@ -2658,7 +2658,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationAppIntegrationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseSourceConfigurationAppIntegrationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseSourceConfigurationAppIntegrationsOutputReference
 ```
@@ -2965,7 +2965,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationOutputReference
 ```
@@ -3256,7 +3256,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationCrawlerLimitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationCrawlerLimitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationCrawlerLimitsOutputReference
 ```
@@ -3534,7 +3534,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationOutputReference
 ```
@@ -3954,7 +3954,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfigurationOutputReference
 ```
@@ -4245,7 +4245,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfigurationSeedUrlsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfigurationSeedUrlsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfigurationSeedUrlsList
 ```
@@ -4405,7 +4405,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfigurationSeedUrlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfigurationSeedUrlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomKnowledgeBaseSourceConfigurationManagedSourceConfigurationWebCrawlerConfigurationUrlConfigurationSeedUrlsOutputReference
 ```
@@ -4701,7 +4701,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseSourceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseSourceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseSourceConfigurationOutputReference
 ```
@@ -5034,7 +5034,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomKnowledgeBaseTagsList
 ```
@@ -5194,7 +5194,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomKnowledgeBaseTagsOutputReference
 ```
@@ -5519,7 +5519,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationFixedSizeChunkingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationFixedSizeChunkingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationFixedSizeChunkingConfigurationOutputReference
 ```
@@ -5826,7 +5826,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfigurationLevelConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfigurationLevelConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfigurationLevelConfigurationsList
 ```
@@ -5986,7 +5986,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfigurationLevelConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfigurationLevelConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfigurationLevelConfigurationsOutputReference
 ```
@@ -6282,7 +6282,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationHierarchicalChunkingConfigurationOutputReference
 ```
@@ -6602,7 +6602,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationOutputReference
 ```
@@ -7006,7 +7006,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationSemanticChunkingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationSemanticChunkingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseVectorIngestionConfigurationChunkingConfigurationSemanticChunkingConfigurationOutputReference
 ```
@@ -7342,7 +7342,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseVectorIngestionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseVectorIngestionConfigurationOutputReference
 ```
@@ -7675,7 +7675,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfigurationOutputReference
 ```
@@ -7995,7 +7995,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfigurationParsingPromptOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfigurationParsingPromptOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationBedrockFoundationModelConfigurationParsingPromptOutputReference
 ```
@@ -8273,7 +8273,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomKnowledgeBase.WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomknowledgebase"
 
 wisdomknowledgebase.NewWisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomKnowledgeBaseVectorIngestionConfigurationParsingConfigurationOutputReference
 ```

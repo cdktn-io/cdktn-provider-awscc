@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstances.DataAwsccSesMailManagerAddonInstances.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstances"
 
 dataawsccsesmailmanageraddoninstances.NewDataAwsccSesMailManagerAddonInstances(scope Construct, id *string, config DataAwsccSesMailManagerAddonInstancesConfig) DataAwsccSesMailManagerAddonInstances
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstances.DataAwsccSesMailManagerAddonInstances.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstances"
 
 dataawsccsesmailmanageraddoninstances.DataAwsccSesMailManagerAddonInstances_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstances.DataAwsccSesMailManagerAddonInstances.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstances"
 
 dataawsccsesmailmanageraddoninstances.DataAwsccSesMailManagerAddonInstances_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesmailmanageraddoninstances.DataAwsccSesMailManagerAddonInstances_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstances.DataAwsccSesMailManagerAddonInstances.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstances"
 
 dataawsccsesmailmanageraddoninstances.DataAwsccSesMailManagerAddonInstances_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesmailmanageraddoninstances.DataAwsccSesMailManagerAddonInstances_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstances.DataAwsccSesMailManagerAddonInstances.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstances"
 
 dataawsccsesmailmanageraddoninstances.DataAwsccSesMailManagerAddonInstances_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddonInstances.DataAwsccSesMailManagerAddonInstancesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmailmanageraddoninstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmailmanageraddoninstances"
 
 &dataawsccsesmailmanageraddoninstances.DataAwsccSesMailManagerAddonInstancesConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystem.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.NewS3FilesFileSystem(scope Construct, id *string, config S3FilesFileSystemConfig) S3FilesFileSystem
 ```
@@ -503,7 +503,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystem.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.S3FilesFileSystem_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystem.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.S3FilesFileSystem_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ s3filesfilesystem.S3FilesFileSystem_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystem.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.S3FilesFileSystem_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ s3filesfilesystem.S3FilesFileSystem_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystem.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.S3FilesFileSystem_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1045,7 +1045,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 &s3filesfilesystem.S3FilesFileSystemConfig {
 	Connection: interface{},
@@ -1061,7 +1061,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
 	ClientToken: *string,
 	KmsKeyId: *string,
 	Prefix: *string,
-	SynchronizationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3FilesFileSystem.S3FilesFileSystemSynchronizationConfiguration,
+	SynchronizationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3.s3FilesFileSystem.S3FilesFileSystemSynchronizationConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1259,7 +1259,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemSynchronizationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 &s3filesfilesystem.S3FilesFileSystemSynchronizationConfiguration {
 	ExpirationDataRules: interface{},
@@ -1305,7 +1305,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemSynchronizationConfigurationExpirationDataRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 &s3filesfilesystem.S3FilesFileSystemSynchronizationConfigurationExpirationDataRules {
 	DaysAfterLastAccess: *f64,
@@ -1337,7 +1337,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemSynchronizationConfigurationImportDataRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 &s3filesfilesystem.S3FilesFileSystemSynchronizationConfigurationImportDataRules {
 	Prefix: *string,
@@ -1397,7 +1397,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 &s3filesfilesystem.S3FilesFileSystemTags {
 	Key: *string,
@@ -1445,7 +1445,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemSynchronizationConfigurationExpirationDataRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.NewS3FilesFileSystemSynchronizationConfigurationExpirationDataRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3FilesFileSystemSynchronizationConfigurationExpirationDataRulesList
 ```
@@ -1605,7 +1605,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemSynchronizationConfigurationExpirationDataRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.NewS3FilesFileSystemSynchronizationConfigurationExpirationDataRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3FilesFileSystemSynchronizationConfigurationExpirationDataRulesOutputReference
 ```
@@ -1901,7 +1901,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemSynchronizationConfigurationImportDataRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.NewS3FilesFileSystemSynchronizationConfigurationImportDataRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3FilesFileSystemSynchronizationConfigurationImportDataRulesList
 ```
@@ -2061,7 +2061,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemSynchronizationConfigurationImportDataRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.NewS3FilesFileSystemSynchronizationConfigurationImportDataRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3FilesFileSystemSynchronizationConfigurationImportDataRulesOutputReference
 ```
@@ -2415,7 +2415,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemSynchronizationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.NewS3FilesFileSystemSynchronizationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3FilesFileSystemSynchronizationConfigurationOutputReference
 ```
@@ -2759,7 +2759,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.NewS3FilesFileSystemTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3FilesFileSystemTagsList
 ```
@@ -2919,7 +2919,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesFileSystem.S3FilesFileSystemTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3filesfilesystem"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3files/v3/s3filesfilesystem"
 
 s3filesfilesystem.NewS3FilesFileSystemTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3FilesFileSystemTagsOutputReference
 ```

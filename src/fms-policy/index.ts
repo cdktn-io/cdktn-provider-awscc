@@ -220,120 +220,11 @@ export interface FmsPolicyIncludeMap {
 }
 
 export function fmsPolicyIncludeMapToTerraform(struct?: FmsPolicyIncludeMap | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    account: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.account),
-    orgunit: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.orgunit),
-  }
+  return fmsPolicyExcludeMapToTerraform(struct);
 }
-
 
 export function fmsPolicyIncludeMapToHclTerraform(struct?: FmsPolicyIncludeMap | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    account: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.account),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    orgunit: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.orgunit),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FmsPolicyIncludeMapOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): FmsPolicyIncludeMap | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._account !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.account = this._account;
-    }
-    if (this._orgunit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.orgunit = this._orgunit;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FmsPolicyIncludeMap | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._account = undefined;
-      this._orgunit = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._account = value.account;
-      this._orgunit = value.orgunit;
-    }
-  }
-
-  // account - computed: true, optional: true, required: false
-  private _account?: string[]; 
-  public get account() {
-    return this.getListAttribute('account');
-  }
-  public set account(value: string[]) {
-    this._account = value;
-  }
-  public resetAccount() {
-    this._account = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accountInput() {
-    return this._account;
-  }
-
-  // orgunit - computed: true, optional: true, required: false
-  private _orgunit?: string[]; 
-  public get orgunit() {
-    return this.getListAttribute('orgunit');
-  }
-  public set orgunit(value: string[]) {
-    this._orgunit = value;
-  }
-  public resetOrgunit() {
-    this._orgunit = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get orgunitInput() {
-    return this._orgunit;
-  }
+  return fmsPolicyExcludeMapToHclTerraform(struct);
 }
 export interface FmsPolicyResourceTags {
   /**
@@ -347,142 +238,11 @@ export interface FmsPolicyResourceTags {
 }
 
 export function fmsPolicyResourceTagsToTerraform(struct?: FmsPolicyResourceTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return fmsPolicyTagsToTerraform(struct);
 }
-
 
 export function fmsPolicyResourceTagsToHclTerraform(struct?: FmsPolicyResourceTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FmsPolicyResourceTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): FmsPolicyResourceTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FmsPolicyResourceTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class FmsPolicyResourceTagsList extends cdktn.ComplexList {
-  public internalValue? : FmsPolicyResourceTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): FmsPolicyResourceTagsOutputReference {
-    return new FmsPolicyResourceTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return fmsPolicyTagsToHclTerraform(struct);
 }
 export interface FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCode {
   /**
@@ -500,120 +260,11 @@ export interface FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonP
 }
 
 export function fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCodeToTerraform(struct?: FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    code: cdktn.numberToTerraform(struct!.code),
-    type: cdktn.numberToTerraform(struct!.type),
-  }
+  return fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesIcmpTypeCodeToTerraform(struct);
 }
-
 
 export function fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCodeToHclTerraform(struct?: FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    code: {
-      value: cdktn.numberToHclTerraform(struct!.code),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.numberToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCodeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCode | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._code !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.code = this._code;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCode | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._code = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._code = value.code;
-      this._type = value.type;
-    }
-  }
-
-  // code - computed: true, optional: true, required: false
-  private _code?: number; 
-  public get code() {
-    return this.getNumberAttribute('code');
-  }
-  public set code(value: number) {
-    this._code = value;
-  }
-  public resetCode() {
-    this._code = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get codeInput() {
-    return this._code;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: number; 
-  public get type() {
-    return this.getNumberAttribute('type');
-  }
-  public set type(value: number) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesIcmpTypeCodeToHclTerraform(struct);
 }
 export interface FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRange {
   /**
@@ -631,120 +282,11 @@ export interface FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonP
 }
 
 export function fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRangeToTerraform(struct?: FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from: cdktn.numberToTerraform(struct!.from),
-    to: cdktn.numberToTerraform(struct!.to),
-  }
+  return fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesPortRangeToTerraform(struct);
 }
-
 
 export function fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRangeToHclTerraform(struct?: FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from: {
-      value: cdktn.numberToHclTerraform(struct!.from),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    to: {
-      value: cdktn.numberToHclTerraform(struct!.to),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._from !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.from = this._from;
-    }
-    if (this._to !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.to = this._to;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._from = undefined;
-      this._to = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._from = value.from;
-      this._to = value.to;
-    }
-  }
-
-  // from - computed: true, optional: true, required: false
-  private _from?: number; 
-  public get from() {
-    return this.getNumberAttribute('from');
-  }
-  public set from(value: number) {
-    this._from = value;
-  }
-  public resetFrom() {
-    this._from = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromInput() {
-    return this._from;
-  }
-
-  // to - computed: true, optional: true, required: false
-  private _to?: number; 
-  public get to() {
-    return this.getNumberAttribute('to');
-  }
-  public set to(value: number) {
-    this._to = value;
-  }
-  public resetTo() {
-    this._to = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toInput() {
-    return this._to;
-  }
+  return fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesPortRangeToHclTerraform(struct);
 }
 export interface FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntries {
   /**
@@ -792,287 +334,11 @@ export interface FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonP
 }
 
 export function fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesToTerraform(struct?: FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntries | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr_block: cdktn.stringToTerraform(struct!.cidrBlock),
-    egress: cdktn.booleanToTerraform(struct!.egress),
-    icmp_type_code: fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCodeToTerraform(struct!.icmpTypeCode),
-    ipv_6_cidr_block: cdktn.stringToTerraform(struct!.ipv6CidrBlock),
-    port_range: fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRangeToTerraform(struct!.portRange),
-    protocol: cdktn.stringToTerraform(struct!.protocol),
-    rule_action: cdktn.stringToTerraform(struct!.ruleAction),
-  }
+  return fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesToTerraform(struct);
 }
-
 
 export function fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesToHclTerraform(struct?: FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntries | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr_block: {
-      value: cdktn.stringToHclTerraform(struct!.cidrBlock),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    egress: {
-      value: cdktn.booleanToHclTerraform(struct!.egress),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    icmp_type_code: {
-      value: fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCodeToHclTerraform(struct!.icmpTypeCode),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCode",
-    },
-    ipv_6_cidr_block: {
-      value: cdktn.stringToHclTerraform(struct!.ipv6CidrBlock),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port_range: {
-      value: fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRangeToHclTerraform(struct!.portRange),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRange",
-    },
-    protocol: {
-      value: cdktn.stringToHclTerraform(struct!.protocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rule_action: {
-      value: cdktn.stringToHclTerraform(struct!.ruleAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntries | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidrBlock !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidrBlock = this._cidrBlock;
-    }
-    if (this._egress !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.egress = this._egress;
-    }
-    if (this._icmpTypeCode?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.icmpTypeCode = this._icmpTypeCode?.internalValue;
-    }
-    if (this._ipv6CidrBlock !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipv6CidrBlock = this._ipv6CidrBlock;
-    }
-    if (this._portRange?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portRange = this._portRange?.internalValue;
-    }
-    if (this._protocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.protocol = this._protocol;
-    }
-    if (this._ruleAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ruleAction = this._ruleAction;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntries | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidrBlock = undefined;
-      this._egress = undefined;
-      this._icmpTypeCode.internalValue = undefined;
-      this._ipv6CidrBlock = undefined;
-      this._portRange.internalValue = undefined;
-      this._protocol = undefined;
-      this._ruleAction = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidrBlock = value.cidrBlock;
-      this._egress = value.egress;
-      this._icmpTypeCode.internalValue = value.icmpTypeCode;
-      this._ipv6CidrBlock = value.ipv6CidrBlock;
-      this._portRange.internalValue = value.portRange;
-      this._protocol = value.protocol;
-      this._ruleAction = value.ruleAction;
-    }
-  }
-
-  // cidr_block - computed: true, optional: true, required: false
-  private _cidrBlock?: string; 
-  public get cidrBlock() {
-    return this.getStringAttribute('cidr_block');
-  }
-  public set cidrBlock(value: string) {
-    this._cidrBlock = value;
-  }
-  public resetCidrBlock() {
-    this._cidrBlock = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrBlockInput() {
-    return this._cidrBlock;
-  }
-
-  // egress - computed: true, optional: true, required: false
-  private _egress?: boolean | cdktn.IResolvable; 
-  public get egress() {
-    return this.getBooleanAttribute('egress');
-  }
-  public set egress(value: boolean | cdktn.IResolvable) {
-    this._egress = value;
-  }
-  public resetEgress() {
-    this._egress = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get egressInput() {
-    return this._egress;
-  }
-
-  // icmp_type_code - computed: true, optional: true, required: false
-  private _icmpTypeCode = new FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCodeOutputReference(this, "icmp_type_code");
-  public get icmpTypeCode() {
-    return this._icmpTypeCode;
-  }
-  public putIcmpTypeCode(value: FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesIcmpTypeCode) {
-    this._icmpTypeCode.internalValue = value;
-  }
-  public resetIcmpTypeCode() {
-    this._icmpTypeCode.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get icmpTypeCodeInput() {
-    return this._icmpTypeCode.internalValue;
-  }
-
-  // ipv_6_cidr_block - computed: true, optional: true, required: false
-  private _ipv6CidrBlock?: string; 
-  public get ipv6CidrBlock() {
-    return this.getStringAttribute('ipv_6_cidr_block');
-  }
-  public set ipv6CidrBlock(value: string) {
-    this._ipv6CidrBlock = value;
-  }
-  public resetIpv6CidrBlock() {
-    this._ipv6CidrBlock = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipv6CidrBlockInput() {
-    return this._ipv6CidrBlock;
-  }
-
-  // port_range - computed: true, optional: true, required: false
-  private _portRange = new FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRangeOutputReference(this, "port_range");
-  public get portRange() {
-    return this._portRange;
-  }
-  public putPortRange(value: FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesPortRange) {
-    this._portRange.internalValue = value;
-  }
-  public resetPortRange() {
-    this._portRange.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portRangeInput() {
-    return this._portRange.internalValue;
-  }
-
-  // protocol - computed: true, optional: true, required: false
-  private _protocol?: string; 
-  public get protocol() {
-    return this.getStringAttribute('protocol');
-  }
-  public set protocol(value: string) {
-    this._protocol = value;
-  }
-  public resetProtocol() {
-    this._protocol = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get protocolInput() {
-    return this._protocol;
-  }
-
-  // rule_action - computed: true, optional: true, required: false
-  private _ruleAction?: string; 
-  public get ruleAction() {
-    return this.getStringAttribute('rule_action');
-  }
-  public set ruleAction(value: string) {
-    this._ruleAction = value;
-  }
-  public resetRuleAction() {
-    this._ruleAction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ruleActionInput() {
-    return this._ruleAction;
-  }
-}
-
-export class FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesList extends cdktn.ComplexList {
-  public internalValue? : FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntries[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesOutputReference {
-    return new FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesToHclTerraform(struct);
 }
 export interface FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesIcmpTypeCode {
   /**
@@ -1693,7 +959,7 @@ export function fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    first_entries: cdktn.listMapper(fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesToTerraform, false)(struct!.firstEntries),
+    first_entries: cdktn.listMapper(fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesToTerraform, false)(struct!.firstEntries),
     force_remediate_for_first_entries: cdktn.booleanToTerraform(struct!.forceRemediateForFirstEntries),
     force_remediate_for_last_entries: cdktn.booleanToTerraform(struct!.forceRemediateForLastEntries),
     last_entries: cdktn.listMapper(fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesToTerraform, false)(struct!.lastEntries),
@@ -1708,10 +974,10 @@ export function fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPo
   }
   const attrs = {
     first_entries: {
-      value: cdktn.listMapperHcl(fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesToHclTerraform, false)(struct!.firstEntries),
+      value: cdktn.listMapperHcl(fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesToHclTerraform, false)(struct!.firstEntries),
       isBlock: true,
       type: "list",
-      storageClassType: "FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesList",
+      storageClassType: "FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesList",
     },
     force_remediate_for_first_entries: {
       value: cdktn.booleanToHclTerraform(struct!.forceRemediateForFirstEntries),
@@ -1798,7 +1064,7 @@ export class FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolic
   }
 
   // first_entries - computed: true, optional: true, required: false
-  private _firstEntries = new FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntriesList(this, "first_entries", false);
+  private _firstEntries = new FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetLastEntriesList(this, "first_entries", false);
   public get firstEntries() {
     return this._firstEntries;
   }
@@ -1809,7 +1075,7 @@ export class FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolic
     this._firstEntries.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get firstEntriesInput() {
+  public get firstEntriesInput(): FmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyNetworkAclEntrySetFirstEntries[] | cdktn.IResolvable | undefined {
     return this._firstEntries.internalValue;
   }
 
@@ -2063,91 +1329,11 @@ export interface FmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewal
 }
 
 export function fmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicyToTerraform(struct?: FmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    firewall_deployment_model: cdktn.stringToTerraform(struct!.firewallDeploymentModel),
-  }
+  return fmsPolicySecurityServicePolicyDataPolicyOptionNetworkFirewallPolicyToTerraform(struct);
 }
-
 
 export function fmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicyToHclTerraform(struct?: FmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    firewall_deployment_model: {
-      value: cdktn.stringToHclTerraform(struct!.firewallDeploymentModel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): FmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._firewallDeploymentModel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.firewallDeploymentModel = this._firewallDeploymentModel;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._firewallDeploymentModel = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._firewallDeploymentModel = value.firewallDeploymentModel;
-    }
-  }
-
-  // firewall_deployment_model - computed: true, optional: true, required: false
-  private _firewallDeploymentModel?: string; 
-  public get firewallDeploymentModel() {
-    return this.getStringAttribute('firewall_deployment_model');
-  }
-  public set firewallDeploymentModel(value: string) {
-    this._firewallDeploymentModel = value;
-  }
-  public resetFirewallDeploymentModel() {
-    this._firewallDeploymentModel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firewallDeploymentModelInput() {
-    return this._firewallDeploymentModel;
-  }
+  return fmsPolicySecurityServicePolicyDataPolicyOptionNetworkFirewallPolicyToHclTerraform(struct);
 }
 export interface FmsPolicySecurityServicePolicyDataPolicyOption {
   /**
@@ -2178,7 +1364,7 @@ export function fmsPolicySecurityServicePolicyDataPolicyOptionToTerraform(struct
   return {
     network_acl_common_policy: fmsPolicySecurityServicePolicyDataPolicyOptionNetworkAclCommonPolicyToTerraform(struct!.networkAclCommonPolicy),
     network_firewall_policy: fmsPolicySecurityServicePolicyDataPolicyOptionNetworkFirewallPolicyToTerraform(struct!.networkFirewallPolicy),
-    third_party_firewall_policy: fmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicyToTerraform(struct!.thirdPartyFirewallPolicy),
+    third_party_firewall_policy: fmsPolicySecurityServicePolicyDataPolicyOptionNetworkFirewallPolicyToTerraform(struct!.thirdPartyFirewallPolicy),
   }
 }
 
@@ -2202,10 +1388,10 @@ export function fmsPolicySecurityServicePolicyDataPolicyOptionToHclTerraform(str
       storageClassType: "FmsPolicySecurityServicePolicyDataPolicyOptionNetworkFirewallPolicy",
     },
     third_party_firewall_policy: {
-      value: fmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicyToHclTerraform(struct!.thirdPartyFirewallPolicy),
+      value: fmsPolicySecurityServicePolicyDataPolicyOptionNetworkFirewallPolicyToHclTerraform(struct!.thirdPartyFirewallPolicy),
       isBlock: true,
       type: "struct",
-      storageClassType: "FmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicy",
+      storageClassType: "FmsPolicySecurityServicePolicyDataPolicyOptionNetworkFirewallPolicy",
     },
   };
 
@@ -2300,7 +1486,7 @@ export class FmsPolicySecurityServicePolicyDataPolicyOptionOutputReference exten
   }
 
   // third_party_firewall_policy - computed: true, optional: true, required: false
-  private _thirdPartyFirewallPolicy = new FmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicyOutputReference(this, "third_party_firewall_policy");
+  private _thirdPartyFirewallPolicy = new FmsPolicySecurityServicePolicyDataPolicyOptionNetworkFirewallPolicyOutputReference(this, "third_party_firewall_policy");
   public get thirdPartyFirewallPolicy() {
     return this._thirdPartyFirewallPolicy;
   }
@@ -2311,7 +1497,7 @@ export class FmsPolicySecurityServicePolicyDataPolicyOptionOutputReference exten
     this._thirdPartyFirewallPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get thirdPartyFirewallPolicyInput() {
+  public get thirdPartyFirewallPolicyInput(): FmsPolicySecurityServicePolicyDataPolicyOptionThirdPartyFirewallPolicy | cdktn.IResolvable | undefined {
     return this._thirdPartyFirewallPolicy.internalValue;
   }
 }
@@ -2756,7 +1942,7 @@ export class FmsPolicy extends cdktn.TerraformResource {
   }
 
   // include_map - computed: true, optional: true, required: false
-  private _includeMap = new FmsPolicyIncludeMapOutputReference(this, "include_map");
+  private _includeMap = new FmsPolicyExcludeMapOutputReference(this, "include_map");
   public get includeMap() {
     return this._includeMap;
   }
@@ -2767,7 +1953,7 @@ export class FmsPolicy extends cdktn.TerraformResource {
     this._includeMap.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get includeMapInput() {
+  public get includeMapInput(): FmsPolicyIncludeMap | cdktn.IResolvable | undefined {
     return this._includeMap.internalValue;
   }
 
@@ -2851,7 +2037,7 @@ export class FmsPolicy extends cdktn.TerraformResource {
   }
 
   // resource_tags - computed: true, optional: true, required: false
-  private _resourceTags = new FmsPolicyResourceTagsList(this, "resource_tags", false);
+  private _resourceTags = new FmsPolicyTagsList(this, "resource_tags", false);
   public get resourceTags() {
     return this._resourceTags;
   }
@@ -2862,7 +2048,7 @@ export class FmsPolicy extends cdktn.TerraformResource {
     this._resourceTags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceTagsInput() {
+  public get resourceTagsInput(): FmsPolicyResourceTags[] | cdktn.IResolvable | undefined {
     return this._resourceTags.internalValue;
   }
 
@@ -2952,13 +2138,13 @@ export class FmsPolicy extends cdktn.TerraformResource {
       delete_all_policy_resources: cdktn.booleanToTerraform(this._deleteAllPolicyResources),
       exclude_map: fmsPolicyExcludeMapToTerraform(this._excludeMap.internalValue),
       exclude_resource_tags: cdktn.booleanToTerraform(this._excludeResourceTags),
-      include_map: fmsPolicyIncludeMapToTerraform(this._includeMap.internalValue),
+      include_map: fmsPolicyExcludeMapToTerraform(this._includeMap.internalValue),
       policy_description: cdktn.stringToTerraform(this._policyDescription),
       policy_name: cdktn.stringToTerraform(this._policyName),
       remediation_enabled: cdktn.booleanToTerraform(this._remediationEnabled),
       resource_set_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(this._resourceSetIds),
       resource_tag_logical_operator: cdktn.stringToTerraform(this._resourceTagLogicalOperator),
-      resource_tags: cdktn.listMapper(fmsPolicyResourceTagsToTerraform, false)(this._resourceTags.internalValue),
+      resource_tags: cdktn.listMapper(fmsPolicyTagsToTerraform, false)(this._resourceTags.internalValue),
       resource_type: cdktn.stringToTerraform(this._resourceType),
       resource_type_list: cdktn.listMapper(cdktn.stringToTerraform, false)(this._resourceTypeList),
       resources_clean_up: cdktn.booleanToTerraform(this._resourcesCleanUp),
@@ -2988,10 +2174,10 @@ export class FmsPolicy extends cdktn.TerraformResource {
         storageClassType: "boolean",
       },
       include_map: {
-        value: fmsPolicyIncludeMapToHclTerraform(this._includeMap.internalValue),
+        value: fmsPolicyExcludeMapToHclTerraform(this._includeMap.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "FmsPolicyIncludeMap",
+        storageClassType: "FmsPolicyExcludeMap",
       },
       policy_description: {
         value: cdktn.stringToHclTerraform(this._policyDescription),
@@ -3024,10 +2210,10 @@ export class FmsPolicy extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       resource_tags: {
-        value: cdktn.listMapperHcl(fmsPolicyResourceTagsToHclTerraform, false)(this._resourceTags.internalValue),
+        value: cdktn.listMapperHcl(fmsPolicyTagsToHclTerraform, false)(this._resourceTags.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "FmsPolicyResourceTagsList",
+        storageClassType: "FmsPolicyTagsList",
       },
       resource_type: {
         value: cdktn.stringToHclTerraform(this._resourceType),

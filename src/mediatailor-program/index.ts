@@ -1314,142 +1314,11 @@ export interface MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMet
 }
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadataToTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadata | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return mediatailorProgramAdBreaksAdBreakMetadataToTerraform(struct);
 }
-
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadataToHclTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadata | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadata | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadata | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadataList extends cdktn.ComplexList {
-  public internalValue? : MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadata[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadataOutputReference {
-    return new MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadataOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mediatailorProgramAdBreaksAdBreakMetadataToHclTerraform(struct);
 }
 export interface MediatailorProgramAudienceMediaAlternateMediaAdBreaksSlate {
   /**
@@ -1467,120 +1336,11 @@ export interface MediatailorProgramAudienceMediaAlternateMediaAdBreaksSlate {
 }
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksSlateToTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaksSlate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    source_location_name: cdktn.stringToTerraform(struct!.sourceLocationName),
-    vod_source_name: cdktn.stringToTerraform(struct!.vodSourceName),
-  }
+  return mediatailorProgramAdBreaksSlateToTerraform(struct);
 }
-
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksSlateToHclTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaksSlate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    source_location_name: {
-      value: cdktn.stringToHclTerraform(struct!.sourceLocationName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    vod_source_name: {
-      value: cdktn.stringToHclTerraform(struct!.vodSourceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorProgramAudienceMediaAlternateMediaAdBreaksSlateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediatailorProgramAudienceMediaAlternateMediaAdBreaksSlate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sourceLocationName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourceLocationName = this._sourceLocationName;
-    }
-    if (this._vodSourceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vodSourceName = this._vodSourceName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorProgramAudienceMediaAlternateMediaAdBreaksSlate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._sourceLocationName = undefined;
-      this._vodSourceName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._sourceLocationName = value.sourceLocationName;
-      this._vodSourceName = value.vodSourceName;
-    }
-  }
-
-  // source_location_name - computed: true, optional: true, required: false
-  private _sourceLocationName?: string; 
-  public get sourceLocationName() {
-    return this.getStringAttribute('source_location_name');
-  }
-  public set sourceLocationName(value: string) {
-    this._sourceLocationName = value;
-  }
-  public resetSourceLocationName() {
-    this._sourceLocationName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceLocationNameInput() {
-    return this._sourceLocationName;
-  }
-
-  // vod_source_name - computed: true, optional: true, required: false
-  private _vodSourceName?: string; 
-  public get vodSourceName() {
-    return this.getStringAttribute('vod_source_name');
-  }
-  public set vodSourceName(value: string) {
-    this._vodSourceName = value;
-  }
-  public resetVodSourceName() {
-    this._vodSourceName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vodSourceNameInput() {
-    return this._vodSourceName;
-  }
+  return mediatailorProgramAdBreaksSlateToHclTerraform(struct);
 }
 export interface MediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessage {
   /**
@@ -1610,178 +1370,11 @@ export interface MediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInse
 }
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessageToTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    avail_num: cdktn.numberToTerraform(struct!.availNum),
-    avails_expected: cdktn.numberToTerraform(struct!.availsExpected),
-    splice_event_id: cdktn.numberToTerraform(struct!.spliceEventId),
-    unique_program_id: cdktn.numberToTerraform(struct!.uniqueProgramId),
-  }
+  return mediatailorProgramAdBreaksSpliceInsertMessageToTerraform(struct);
 }
-
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessageToHclTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    avail_num: {
-      value: cdktn.numberToHclTerraform(struct!.availNum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    avails_expected: {
-      value: cdktn.numberToHclTerraform(struct!.availsExpected),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    splice_event_id: {
-      value: cdktn.numberToHclTerraform(struct!.spliceEventId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    unique_program_id: {
-      value: cdktn.numberToHclTerraform(struct!.uniqueProgramId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessage | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._availNum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availNum = this._availNum;
-    }
-    if (this._availsExpected !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availsExpected = this._availsExpected;
-    }
-    if (this._spliceEventId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.spliceEventId = this._spliceEventId;
-    }
-    if (this._uniqueProgramId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uniqueProgramId = this._uniqueProgramId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessage | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._availNum = undefined;
-      this._availsExpected = undefined;
-      this._spliceEventId = undefined;
-      this._uniqueProgramId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._availNum = value.availNum;
-      this._availsExpected = value.availsExpected;
-      this._spliceEventId = value.spliceEventId;
-      this._uniqueProgramId = value.uniqueProgramId;
-    }
-  }
-
-  // avail_num - computed: true, optional: true, required: false
-  private _availNum?: number; 
-  public get availNum() {
-    return this.getNumberAttribute('avail_num');
-  }
-  public set availNum(value: number) {
-    this._availNum = value;
-  }
-  public resetAvailNum() {
-    this._availNum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availNumInput() {
-    return this._availNum;
-  }
-
-  // avails_expected - computed: true, optional: true, required: false
-  private _availsExpected?: number; 
-  public get availsExpected() {
-    return this.getNumberAttribute('avails_expected');
-  }
-  public set availsExpected(value: number) {
-    this._availsExpected = value;
-  }
-  public resetAvailsExpected() {
-    this._availsExpected = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availsExpectedInput() {
-    return this._availsExpected;
-  }
-
-  // splice_event_id - computed: true, optional: true, required: false
-  private _spliceEventId?: number; 
-  public get spliceEventId() {
-    return this.getNumberAttribute('splice_event_id');
-  }
-  public set spliceEventId(value: number) {
-    this._spliceEventId = value;
-  }
-  public resetSpliceEventId() {
-    this._spliceEventId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get spliceEventIdInput() {
-    return this._spliceEventId;
-  }
-
-  // unique_program_id - computed: true, optional: true, required: false
-  private _uniqueProgramId?: number; 
-  public get uniqueProgramId() {
-    return this.getNumberAttribute('unique_program_id');
-  }
-  public set uniqueProgramId(value: number) {
-    this._uniqueProgramId = value;
-  }
-  public resetUniqueProgramId() {
-    this._uniqueProgramId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uniqueProgramIdInput() {
-    return this._uniqueProgramId;
-  }
+  return mediatailorProgramAdBreaksSpliceInsertMessageToHclTerraform(struct);
 }
 export interface MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptors {
   /**
@@ -1835,316 +1428,11 @@ export interface MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignal
 }
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptorsToTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    segment_num: cdktn.numberToTerraform(struct!.segmentNum),
-    segmentation_event_id: cdktn.numberToTerraform(struct!.segmentationEventId),
-    segmentation_type_id: cdktn.numberToTerraform(struct!.segmentationTypeId),
-    segmentation_upid: cdktn.stringToTerraform(struct!.segmentationUpid),
-    segmentation_upid_type: cdktn.numberToTerraform(struct!.segmentationUpidType),
-    segments_expected: cdktn.numberToTerraform(struct!.segmentsExpected),
-    sub_segment_num: cdktn.numberToTerraform(struct!.subSegmentNum),
-    sub_segments_expected: cdktn.numberToTerraform(struct!.subSegmentsExpected),
-  }
+  return mediatailorProgramAdBreaksTimeSignalMessageSegmentationDescriptorsToTerraform(struct);
 }
-
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptorsToHclTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    segment_num: {
-      value: cdktn.numberToHclTerraform(struct!.segmentNum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    segmentation_event_id: {
-      value: cdktn.numberToHclTerraform(struct!.segmentationEventId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    segmentation_type_id: {
-      value: cdktn.numberToHclTerraform(struct!.segmentationTypeId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    segmentation_upid: {
-      value: cdktn.stringToHclTerraform(struct!.segmentationUpid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    segmentation_upid_type: {
-      value: cdktn.numberToHclTerraform(struct!.segmentationUpidType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    segments_expected: {
-      value: cdktn.numberToHclTerraform(struct!.segmentsExpected),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    sub_segment_num: {
-      value: cdktn.numberToHclTerraform(struct!.subSegmentNum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    sub_segments_expected: {
-      value: cdktn.numberToHclTerraform(struct!.subSegmentsExpected),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._segmentNum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.segmentNum = this._segmentNum;
-    }
-    if (this._segmentationEventId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.segmentationEventId = this._segmentationEventId;
-    }
-    if (this._segmentationTypeId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.segmentationTypeId = this._segmentationTypeId;
-    }
-    if (this._segmentationUpid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.segmentationUpid = this._segmentationUpid;
-    }
-    if (this._segmentationUpidType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.segmentationUpidType = this._segmentationUpidType;
-    }
-    if (this._segmentsExpected !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.segmentsExpected = this._segmentsExpected;
-    }
-    if (this._subSegmentNum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subSegmentNum = this._subSegmentNum;
-    }
-    if (this._subSegmentsExpected !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subSegmentsExpected = this._subSegmentsExpected;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._segmentNum = undefined;
-      this._segmentationEventId = undefined;
-      this._segmentationTypeId = undefined;
-      this._segmentationUpid = undefined;
-      this._segmentationUpidType = undefined;
-      this._segmentsExpected = undefined;
-      this._subSegmentNum = undefined;
-      this._subSegmentsExpected = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._segmentNum = value.segmentNum;
-      this._segmentationEventId = value.segmentationEventId;
-      this._segmentationTypeId = value.segmentationTypeId;
-      this._segmentationUpid = value.segmentationUpid;
-      this._segmentationUpidType = value.segmentationUpidType;
-      this._segmentsExpected = value.segmentsExpected;
-      this._subSegmentNum = value.subSegmentNum;
-      this._subSegmentsExpected = value.subSegmentsExpected;
-    }
-  }
-
-  // segment_num - computed: true, optional: true, required: false
-  private _segmentNum?: number; 
-  public get segmentNum() {
-    return this.getNumberAttribute('segment_num');
-  }
-  public set segmentNum(value: number) {
-    this._segmentNum = value;
-  }
-  public resetSegmentNum() {
-    this._segmentNum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get segmentNumInput() {
-    return this._segmentNum;
-  }
-
-  // segmentation_event_id - computed: true, optional: true, required: false
-  private _segmentationEventId?: number; 
-  public get segmentationEventId() {
-    return this.getNumberAttribute('segmentation_event_id');
-  }
-  public set segmentationEventId(value: number) {
-    this._segmentationEventId = value;
-  }
-  public resetSegmentationEventId() {
-    this._segmentationEventId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get segmentationEventIdInput() {
-    return this._segmentationEventId;
-  }
-
-  // segmentation_type_id - computed: true, optional: true, required: false
-  private _segmentationTypeId?: number; 
-  public get segmentationTypeId() {
-    return this.getNumberAttribute('segmentation_type_id');
-  }
-  public set segmentationTypeId(value: number) {
-    this._segmentationTypeId = value;
-  }
-  public resetSegmentationTypeId() {
-    this._segmentationTypeId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get segmentationTypeIdInput() {
-    return this._segmentationTypeId;
-  }
-
-  // segmentation_upid - computed: true, optional: true, required: false
-  private _segmentationUpid?: string; 
-  public get segmentationUpid() {
-    return this.getStringAttribute('segmentation_upid');
-  }
-  public set segmentationUpid(value: string) {
-    this._segmentationUpid = value;
-  }
-  public resetSegmentationUpid() {
-    this._segmentationUpid = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get segmentationUpidInput() {
-    return this._segmentationUpid;
-  }
-
-  // segmentation_upid_type - computed: true, optional: true, required: false
-  private _segmentationUpidType?: number; 
-  public get segmentationUpidType() {
-    return this.getNumberAttribute('segmentation_upid_type');
-  }
-  public set segmentationUpidType(value: number) {
-    this._segmentationUpidType = value;
-  }
-  public resetSegmentationUpidType() {
-    this._segmentationUpidType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get segmentationUpidTypeInput() {
-    return this._segmentationUpidType;
-  }
-
-  // segments_expected - computed: true, optional: true, required: false
-  private _segmentsExpected?: number; 
-  public get segmentsExpected() {
-    return this.getNumberAttribute('segments_expected');
-  }
-  public set segmentsExpected(value: number) {
-    this._segmentsExpected = value;
-  }
-  public resetSegmentsExpected() {
-    this._segmentsExpected = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get segmentsExpectedInput() {
-    return this._segmentsExpected;
-  }
-
-  // sub_segment_num - computed: true, optional: true, required: false
-  private _subSegmentNum?: number; 
-  public get subSegmentNum() {
-    return this.getNumberAttribute('sub_segment_num');
-  }
-  public set subSegmentNum(value: number) {
-    this._subSegmentNum = value;
-  }
-  public resetSubSegmentNum() {
-    this._subSegmentNum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subSegmentNumInput() {
-    return this._subSegmentNum;
-  }
-
-  // sub_segments_expected - computed: true, optional: true, required: false
-  private _subSegmentsExpected?: number; 
-  public get subSegmentsExpected() {
-    return this.getNumberAttribute('sub_segments_expected');
-  }
-  public set subSegmentsExpected(value: number) {
-    this._subSegmentsExpected = value;
-  }
-  public resetSubSegmentsExpected() {
-    this._subSegmentsExpected = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subSegmentsExpectedInput() {
-    return this._subSegmentsExpected;
-  }
-}
-
-export class MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptorsList extends cdktn.ComplexList {
-  public internalValue? : MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptorsOutputReference {
-    return new MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mediatailorProgramAdBreaksTimeSignalMessageSegmentationDescriptorsToHclTerraform(struct);
 }
 export interface MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessage {
   /**
@@ -2156,91 +1444,11 @@ export interface MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignal
 }
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageToTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    segmentation_descriptors: cdktn.listMapper(mediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptorsToTerraform, false)(struct!.segmentationDescriptors),
-  }
+  return mediatailorProgramAdBreaksTimeSignalMessageToTerraform(struct);
 }
-
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageToHclTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    segmentation_descriptors: {
-      value: cdktn.listMapperHcl(mediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptorsToHclTerraform, false)(struct!.segmentationDescriptors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessage | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._segmentationDescriptors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.segmentationDescriptors = this._segmentationDescriptors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessage | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._segmentationDescriptors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._segmentationDescriptors.internalValue = value.segmentationDescriptors;
-    }
-  }
-
-  // segmentation_descriptors - computed: true, optional: true, required: false
-  private _segmentationDescriptors = new MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptorsList(this, "segmentation_descriptors", false);
-  public get segmentationDescriptors() {
-    return this._segmentationDescriptors;
-  }
-  public putSegmentationDescriptors(value: MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageSegmentationDescriptors[] | cdktn.IResolvable) {
-    this._segmentationDescriptors.internalValue = value;
-  }
-  public resetSegmentationDescriptors() {
-    this._segmentationDescriptors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get segmentationDescriptorsInput() {
-    return this._segmentationDescriptors.internalValue;
-  }
+  return mediatailorProgramAdBreaksTimeSignalMessageToHclTerraform(struct);
 }
 export interface MediatailorProgramAudienceMediaAlternateMediaAdBreaks {
   /**
@@ -2282,258 +1490,11 @@ export interface MediatailorProgramAudienceMediaAlternateMediaAdBreaks {
 }
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksToTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ad_break_metadata: cdktn.listMapper(mediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadataToTerraform, false)(struct!.adBreakMetadata),
-    message_type: cdktn.stringToTerraform(struct!.messageType),
-    offset_millis: cdktn.numberToTerraform(struct!.offsetMillis),
-    slate: mediatailorProgramAudienceMediaAlternateMediaAdBreaksSlateToTerraform(struct!.slate),
-    splice_insert_message: mediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessageToTerraform(struct!.spliceInsertMessage),
-    time_signal_message: mediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageToTerraform(struct!.timeSignalMessage),
-  }
+  return mediatailorProgramAdBreaksToTerraform(struct);
 }
-
 
 export function mediatailorProgramAudienceMediaAlternateMediaAdBreaksToHclTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaAdBreaks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ad_break_metadata: {
-      value: cdktn.listMapperHcl(mediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadataToHclTerraform, false)(struct!.adBreakMetadata),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadataList",
-    },
-    message_type: {
-      value: cdktn.stringToHclTerraform(struct!.messageType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    offset_millis: {
-      value: cdktn.numberToHclTerraform(struct!.offsetMillis),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    slate: {
-      value: mediatailorProgramAudienceMediaAlternateMediaAdBreaksSlateToHclTerraform(struct!.slate),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediatailorProgramAudienceMediaAlternateMediaAdBreaksSlate",
-    },
-    splice_insert_message: {
-      value: mediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessageToHclTerraform(struct!.spliceInsertMessage),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessage",
-    },
-    time_signal_message: {
-      value: mediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageToHclTerraform(struct!.timeSignalMessage),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessage",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorProgramAudienceMediaAlternateMediaAdBreaksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MediatailorProgramAudienceMediaAlternateMediaAdBreaks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._adBreakMetadata?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.adBreakMetadata = this._adBreakMetadata?.internalValue;
-    }
-    if (this._messageType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messageType = this._messageType;
-    }
-    if (this._offsetMillis !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.offsetMillis = this._offsetMillis;
-    }
-    if (this._slate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.slate = this._slate?.internalValue;
-    }
-    if (this._spliceInsertMessage?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.spliceInsertMessage = this._spliceInsertMessage?.internalValue;
-    }
-    if (this._timeSignalMessage?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeSignalMessage = this._timeSignalMessage?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorProgramAudienceMediaAlternateMediaAdBreaks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._adBreakMetadata.internalValue = undefined;
-      this._messageType = undefined;
-      this._offsetMillis = undefined;
-      this._slate.internalValue = undefined;
-      this._spliceInsertMessage.internalValue = undefined;
-      this._timeSignalMessage.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._adBreakMetadata.internalValue = value.adBreakMetadata;
-      this._messageType = value.messageType;
-      this._offsetMillis = value.offsetMillis;
-      this._slate.internalValue = value.slate;
-      this._spliceInsertMessage.internalValue = value.spliceInsertMessage;
-      this._timeSignalMessage.internalValue = value.timeSignalMessage;
-    }
-  }
-
-  // ad_break_metadata - computed: true, optional: true, required: false
-  private _adBreakMetadata = new MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadataList(this, "ad_break_metadata", false);
-  public get adBreakMetadata() {
-    return this._adBreakMetadata;
-  }
-  public putAdBreakMetadata(value: MediatailorProgramAudienceMediaAlternateMediaAdBreaksAdBreakMetadata[] | cdktn.IResolvable) {
-    this._adBreakMetadata.internalValue = value;
-  }
-  public resetAdBreakMetadata() {
-    this._adBreakMetadata.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get adBreakMetadataInput() {
-    return this._adBreakMetadata.internalValue;
-  }
-
-  // message_type - computed: true, optional: true, required: false
-  private _messageType?: string; 
-  public get messageType() {
-    return this.getStringAttribute('message_type');
-  }
-  public set messageType(value: string) {
-    this._messageType = value;
-  }
-  public resetMessageType() {
-    this._messageType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageTypeInput() {
-    return this._messageType;
-  }
-
-  // offset_millis - computed: true, optional: true, required: false
-  private _offsetMillis?: number; 
-  public get offsetMillis() {
-    return this.getNumberAttribute('offset_millis');
-  }
-  public set offsetMillis(value: number) {
-    this._offsetMillis = value;
-  }
-  public resetOffsetMillis() {
-    this._offsetMillis = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get offsetMillisInput() {
-    return this._offsetMillis;
-  }
-
-  // slate - computed: true, optional: true, required: false
-  private _slate = new MediatailorProgramAudienceMediaAlternateMediaAdBreaksSlateOutputReference(this, "slate");
-  public get slate() {
-    return this._slate;
-  }
-  public putSlate(value: MediatailorProgramAudienceMediaAlternateMediaAdBreaksSlate) {
-    this._slate.internalValue = value;
-  }
-  public resetSlate() {
-    this._slate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get slateInput() {
-    return this._slate.internalValue;
-  }
-
-  // splice_insert_message - computed: true, optional: true, required: false
-  private _spliceInsertMessage = new MediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessageOutputReference(this, "splice_insert_message");
-  public get spliceInsertMessage() {
-    return this._spliceInsertMessage;
-  }
-  public putSpliceInsertMessage(value: MediatailorProgramAudienceMediaAlternateMediaAdBreaksSpliceInsertMessage) {
-    this._spliceInsertMessage.internalValue = value;
-  }
-  public resetSpliceInsertMessage() {
-    this._spliceInsertMessage.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get spliceInsertMessageInput() {
-    return this._spliceInsertMessage.internalValue;
-  }
-
-  // time_signal_message - computed: true, optional: true, required: false
-  private _timeSignalMessage = new MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessageOutputReference(this, "time_signal_message");
-  public get timeSignalMessage() {
-    return this._timeSignalMessage;
-  }
-  public putTimeSignalMessage(value: MediatailorProgramAudienceMediaAlternateMediaAdBreaksTimeSignalMessage) {
-    this._timeSignalMessage.internalValue = value;
-  }
-  public resetTimeSignalMessage() {
-    this._timeSignalMessage.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeSignalMessageInput() {
-    return this._timeSignalMessage.internalValue;
-  }
-}
-
-export class MediatailorProgramAudienceMediaAlternateMediaAdBreaksList extends cdktn.ComplexList {
-  public internalValue? : MediatailorProgramAudienceMediaAlternateMediaAdBreaks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MediatailorProgramAudienceMediaAlternateMediaAdBreaksOutputReference {
-    return new MediatailorProgramAudienceMediaAlternateMediaAdBreaksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mediatailorProgramAdBreaksToHclTerraform(struct);
 }
 export interface MediatailorProgramAudienceMediaAlternateMediaClipRange {
   /**
@@ -2551,120 +1512,11 @@ export interface MediatailorProgramAudienceMediaAlternateMediaClipRange {
 }
 
 export function mediatailorProgramAudienceMediaAlternateMediaClipRangeToTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaClipRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_offset_millis: cdktn.numberToTerraform(struct!.endOffsetMillis),
-    start_offset_millis: cdktn.numberToTerraform(struct!.startOffsetMillis),
-  }
+  return mediatailorProgramScheduleConfigurationClipRangeToTerraform(struct);
 }
-
 
 export function mediatailorProgramAudienceMediaAlternateMediaClipRangeToHclTerraform(struct?: MediatailorProgramAudienceMediaAlternateMediaClipRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_offset_millis: {
-      value: cdktn.numberToHclTerraform(struct!.endOffsetMillis),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    start_offset_millis: {
-      value: cdktn.numberToHclTerraform(struct!.startOffsetMillis),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorProgramAudienceMediaAlternateMediaClipRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediatailorProgramAudienceMediaAlternateMediaClipRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endOffsetMillis !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endOffsetMillis = this._endOffsetMillis;
-    }
-    if (this._startOffsetMillis !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startOffsetMillis = this._startOffsetMillis;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorProgramAudienceMediaAlternateMediaClipRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endOffsetMillis = undefined;
-      this._startOffsetMillis = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endOffsetMillis = value.endOffsetMillis;
-      this._startOffsetMillis = value.startOffsetMillis;
-    }
-  }
-
-  // end_offset_millis - computed: true, optional: true, required: false
-  private _endOffsetMillis?: number; 
-  public get endOffsetMillis() {
-    return this.getNumberAttribute('end_offset_millis');
-  }
-  public set endOffsetMillis(value: number) {
-    this._endOffsetMillis = value;
-  }
-  public resetEndOffsetMillis() {
-    this._endOffsetMillis = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endOffsetMillisInput() {
-    return this._endOffsetMillis;
-  }
-
-  // start_offset_millis - computed: true, optional: true, required: false
-  private _startOffsetMillis?: number; 
-  public get startOffsetMillis() {
-    return this.getNumberAttribute('start_offset_millis');
-  }
-  public set startOffsetMillis(value: number) {
-    this._startOffsetMillis = value;
-  }
-  public resetStartOffsetMillis() {
-    this._startOffsetMillis = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startOffsetMillisInput() {
-    return this._startOffsetMillis;
-  }
+  return mediatailorProgramScheduleConfigurationClipRangeToHclTerraform(struct);
 }
 export interface MediatailorProgramAudienceMediaAlternateMedia {
   /**
@@ -2717,8 +1569,8 @@ export function mediatailorProgramAudienceMediaAlternateMediaToTerraform(struct?
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    ad_breaks: cdktn.listMapper(mediatailorProgramAudienceMediaAlternateMediaAdBreaksToTerraform, false)(struct!.adBreaks),
-    clip_range: mediatailorProgramAudienceMediaAlternateMediaClipRangeToTerraform(struct!.clipRange),
+    ad_breaks: cdktn.listMapper(mediatailorProgramAdBreaksToTerraform, false)(struct!.adBreaks),
+    clip_range: mediatailorProgramScheduleConfigurationClipRangeToTerraform(struct!.clipRange),
     duration_millis: cdktn.numberToTerraform(struct!.durationMillis),
     live_source_name: cdktn.stringToTerraform(struct!.liveSourceName),
     scheduled_start_time_millis: cdktn.numberToTerraform(struct!.scheduledStartTimeMillis),
@@ -2735,16 +1587,16 @@ export function mediatailorProgramAudienceMediaAlternateMediaToHclTerraform(stru
   }
   const attrs = {
     ad_breaks: {
-      value: cdktn.listMapperHcl(mediatailorProgramAudienceMediaAlternateMediaAdBreaksToHclTerraform, false)(struct!.adBreaks),
+      value: cdktn.listMapperHcl(mediatailorProgramAdBreaksToHclTerraform, false)(struct!.adBreaks),
       isBlock: true,
       type: "list",
-      storageClassType: "MediatailorProgramAudienceMediaAlternateMediaAdBreaksList",
+      storageClassType: "MediatailorProgramAdBreaksList",
     },
     clip_range: {
-      value: mediatailorProgramAudienceMediaAlternateMediaClipRangeToHclTerraform(struct!.clipRange),
+      value: mediatailorProgramScheduleConfigurationClipRangeToHclTerraform(struct!.clipRange),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediatailorProgramAudienceMediaAlternateMediaClipRange",
+      storageClassType: "MediatailorProgramScheduleConfigurationClipRange",
     },
     duration_millis: {
       value: cdktn.numberToHclTerraform(struct!.durationMillis),
@@ -2863,7 +1715,7 @@ export class MediatailorProgramAudienceMediaAlternateMediaOutputReference extend
   }
 
   // ad_breaks - computed: true, optional: true, required: false
-  private _adBreaks = new MediatailorProgramAudienceMediaAlternateMediaAdBreaksList(this, "ad_breaks", false);
+  private _adBreaks = new MediatailorProgramAdBreaksList(this, "ad_breaks", false);
   public get adBreaks() {
     return this._adBreaks;
   }
@@ -2874,12 +1726,12 @@ export class MediatailorProgramAudienceMediaAlternateMediaOutputReference extend
     this._adBreaks.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get adBreaksInput() {
+  public get adBreaksInput(): MediatailorProgramAudienceMediaAlternateMediaAdBreaks[] | cdktn.IResolvable | undefined {
     return this._adBreaks.internalValue;
   }
 
   // clip_range - computed: true, optional: true, required: false
-  private _clipRange = new MediatailorProgramAudienceMediaAlternateMediaClipRangeOutputReference(this, "clip_range");
+  private _clipRange = new MediatailorProgramScheduleConfigurationClipRangeOutputReference(this, "clip_range");
   public get clipRange() {
     return this._clipRange;
   }
@@ -2890,7 +1742,7 @@ export class MediatailorProgramAudienceMediaAlternateMediaOutputReference extend
     this._clipRange.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clipRangeInput() {
+  public get clipRangeInput(): MediatailorProgramAudienceMediaAlternateMediaClipRange | cdktn.IResolvable | undefined {
     return this._clipRange.internalValue;
   }
 

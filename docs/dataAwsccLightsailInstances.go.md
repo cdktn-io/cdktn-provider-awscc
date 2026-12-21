@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailInstances.DataAwsccLightsailInstances.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailinstances"
 
 dataawscclightsailinstances.NewDataAwsccLightsailInstances(scope Construct, id *string, config DataAwsccLightsailInstancesConfig) DataAwsccLightsailInstances
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLightsailInstances.DataAwsccLightsailInstances.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailinstances"
 
 dataawscclightsailinstances.DataAwsccLightsailInstances_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLightsailInstances.DataAwsccLightsailInstances.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailinstances"
 
 dataawscclightsailinstances.DataAwsccLightsailInstances_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclightsailinstances.DataAwsccLightsailInstances_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLightsailInstances.DataAwsccLightsailInstances.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailinstances"
 
 dataawscclightsailinstances.DataAwsccLightsailInstances_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclightsailinstances.DataAwsccLightsailInstances_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLightsailInstances.DataAwsccLightsailInstances.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailinstances"
 
 dataawscclightsailinstances.DataAwsccLightsailInstances_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailInstances.DataAwsccLightsailInstancesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsailinstances"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsailinstances"
 
 &dataawscclightsailinstances.DataAwsccLightsailInstancesConfig {
 	Connection: interface{},

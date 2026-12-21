@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewayTapePool.StoragegatewayTapePool.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/storagegatewaytapepool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/storagegatewaytapepool"
 
 storagegatewaytapepool.NewStoragegatewayTapePool(scope Construct, id *string, config StoragegatewayTapePoolConfig) StoragegatewayTapePool
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.storagegatewayTapePool.StoragegatewayTapePool.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/storagegatewaytapepool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/storagegatewaytapepool"
 
 storagegatewaytapepool.StoragegatewayTapePool_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.storagegatewayTapePool.StoragegatewayTapePool.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/storagegatewaytapepool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/storagegatewaytapepool"
 
 storagegatewaytapepool.StoragegatewayTapePool_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ storagegatewaytapepool.StoragegatewayTapePool_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.storagegatewayTapePool.StoragegatewayTapePool.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/storagegatewaytapepool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/storagegatewaytapepool"
 
 storagegatewaytapepool.StoragegatewayTapePool_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ storagegatewaytapepool.StoragegatewayTapePool_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.storagegatewayTapePool.StoragegatewayTapePool.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/storagegatewaytapepool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/storagegatewaytapepool"
 
 storagegatewaytapepool.StoragegatewayTapePool_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.storagegatewayTapePool.StoragegatewayTapePoolConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/storagegatewaytapepool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/storagegatewaytapepool"
 
 &storagegatewaytapepool.StoragegatewayTapePoolConfig {
 	Connection: interface{},
@@ -1083,7 +1083,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.storagegatewayTapePool.StoragegatewayTapePoolTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/storagegatewaytapepool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/storagegatewaytapepool"
 
 &storagegatewaytapepool.StoragegatewayTapePoolTags {
 	Key: *string,
@@ -1135,7 +1135,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewayTapePool.StoragegatewayTapePoolTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/storagegatewaytapepool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/storagegatewaytapepool"
 
 storagegatewaytapepool.NewStoragegatewayTapePoolTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) StoragegatewayTapePoolTagsList
 ```
@@ -1295,7 +1295,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewayTapePool.StoragegatewayTapePoolTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/storagegatewaytapepool"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/storagegatewaytapepool"
 
 storagegatewaytapepool.NewStoragegatewayTapePoolTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) StoragegatewayTapePoolTagsOutputReference
 ```

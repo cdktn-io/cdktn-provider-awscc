@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfigurations.DataAwsccIvschatLoggingConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfigurations"
 
 dataawsccivschatloggingconfigurations.NewDataAwsccIvschatLoggingConfigurations(scope Construct, id *string, config DataAwsccIvschatLoggingConfigurationsConfig) DataAwsccIvschatLoggingConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfigurations.DataAwsccIvschatLoggingConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfigurations"
 
 dataawsccivschatloggingconfigurations.DataAwsccIvschatLoggingConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfigurations.DataAwsccIvschatLoggingConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfigurations"
 
 dataawsccivschatloggingconfigurations.DataAwsccIvschatLoggingConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccivschatloggingconfigurations.DataAwsccIvschatLoggingConfigurations_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfigurations.DataAwsccIvschatLoggingConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfigurations"
 
 dataawsccivschatloggingconfigurations.DataAwsccIvschatLoggingConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccivschatloggingconfigurations.DataAwsccIvschatLoggingConfigurations_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfigurations.DataAwsccIvschatLoggingConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfigurations"
 
 dataawsccivschatloggingconfigurations.DataAwsccIvschatLoggingConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfigurations.DataAwsccIvschatLoggingConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatloggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatloggingconfigurations"
 
 &dataawsccivschatloggingconfigurations.DataAwsccIvschatLoggingConfigurationsConfig {
 	Connection: interface{},

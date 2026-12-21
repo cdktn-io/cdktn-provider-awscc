@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLag.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectlag"
 
 directconnectlag.NewDirectconnectLag(scope Construct, id *string, config DirectconnectLagConfig) DirectconnectLag
 ```
@@ -476,7 +476,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLag.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectlag"
 
 directconnectlag.DirectconnectLag_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLag.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectlag"
 
 directconnectlag.DirectconnectLag_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ directconnectlag.DirectconnectLag_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLag.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectlag"
 
 directconnectlag.DirectconnectLag_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ directconnectlag.DirectconnectLag_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLag.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectlag"
 
 directconnectlag.DirectconnectLag_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -963,7 +963,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLagConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectlag"
 
 &directconnectlag.DirectconnectLagConfig {
 	Connection: interface{},
@@ -1177,7 +1177,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLagTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectlag"
 
 &directconnectlag.DirectconnectLagTags {
 	Key: *string,
@@ -1233,7 +1233,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLagTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectlag"
 
 directconnectlag.NewDirectconnectLagTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DirectconnectLagTagsList
 ```
@@ -1393,7 +1393,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLagTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectlag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectlag"
 
 directconnectlag.NewDirectconnectLagTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DirectconnectLagTagsOutputReference
 ```

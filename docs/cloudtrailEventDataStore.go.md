@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.NewCloudtrailEventDataStore(scope Construct, id *string, config CloudtrailEventDataStoreConfig) CloudtrailEventDataStore
 ```
@@ -599,7 +599,7 @@ func ResetTerminationProtectionEnabled()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStore.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.CloudtrailEventDataStore_IsConstruct(x interface{}) *bool
 ```
@@ -631,7 +631,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStore.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.CloudtrailEventDataStore_IsTerraformElement(x interface{}) *bool
 ```
@@ -645,7 +645,7 @@ cloudtraileventdatastore.CloudtrailEventDataStore_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStore.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.CloudtrailEventDataStore_IsTerraformResource(x interface{}) *bool
 ```
@@ -659,7 +659,7 @@ cloudtraileventdatastore.CloudtrailEventDataStore_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStore.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.CloudtrailEventDataStore_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1295,7 +1295,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreAdvancedEventSelectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 &cloudtraileventdatastore.CloudtrailEventDataStoreAdvancedEventSelectors {
 	FieldSelectors: interface{},
@@ -1345,7 +1345,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreAdvancedEventSelectorsFieldSelectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 &cloudtraileventdatastore.CloudtrailEventDataStoreAdvancedEventSelectorsFieldSelectors {
 	EndsWith: *[]*string,
@@ -1479,7 +1479,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 &cloudtraileventdatastore.CloudtrailEventDataStoreConfig {
 	Connection: interface{},
@@ -1845,7 +1845,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreContextKeySelectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 &cloudtraileventdatastore.CloudtrailEventDataStoreContextKeySelectors {
 	EqualTo: *[]*string,
@@ -1895,7 +1895,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreInsightSelectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 &cloudtraileventdatastore.CloudtrailEventDataStoreInsightSelectors {
 	InsightType: *string,
@@ -1929,7 +1929,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 &cloudtraileventdatastore.CloudtrailEventDataStoreTags {
 	Key: *string,
@@ -1985,7 +1985,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreAdvancedEventSelectorsFieldSelectorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.NewCloudtrailEventDataStoreAdvancedEventSelectorsFieldSelectorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudtrailEventDataStoreAdvancedEventSelectorsFieldSelectorsList
 ```
@@ -2145,7 +2145,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreAdvancedEventSelectorsFieldSelectorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.NewCloudtrailEventDataStoreAdvancedEventSelectorsFieldSelectorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudtrailEventDataStoreAdvancedEventSelectorsFieldSelectorsOutputReference
 ```
@@ -2615,7 +2615,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreAdvancedEventSelectorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.NewCloudtrailEventDataStoreAdvancedEventSelectorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudtrailEventDataStoreAdvancedEventSelectorsList
 ```
@@ -2775,7 +2775,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreAdvancedEventSelectorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.NewCloudtrailEventDataStoreAdvancedEventSelectorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudtrailEventDataStoreAdvancedEventSelectorsOutputReference
 ```
@@ -3113,7 +3113,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreContextKeySelectorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.NewCloudtrailEventDataStoreContextKeySelectorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudtrailEventDataStoreContextKeySelectorsList
 ```
@@ -3273,7 +3273,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreContextKeySelectorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.NewCloudtrailEventDataStoreContextKeySelectorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudtrailEventDataStoreContextKeySelectorsOutputReference
 ```
@@ -3598,7 +3598,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreInsightSelectorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.NewCloudtrailEventDataStoreInsightSelectorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudtrailEventDataStoreInsightSelectorsList
 ```
@@ -3758,7 +3758,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreInsightSelectorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.NewCloudtrailEventDataStoreInsightSelectorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudtrailEventDataStoreInsightSelectorsOutputReference
 ```
@@ -4054,7 +4054,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.NewCloudtrailEventDataStoreTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudtrailEventDataStoreTagsList
 ```
@@ -4214,7 +4214,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailEventDataStore.CloudtrailEventDataStoreTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudtraileventdatastore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/cloudtraileventdatastore"
 
 cloudtraileventdatastore.NewCloudtrailEventDataStoreTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudtrailEventDataStoreTagsOutputReference
 ```

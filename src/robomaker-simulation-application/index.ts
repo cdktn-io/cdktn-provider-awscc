@@ -336,117 +336,11 @@ export interface RobomakerSimulationApplicationSimulationSoftwareSuite {
 }
 
 export function robomakerSimulationApplicationSimulationSoftwareSuiteToTerraform(struct?: RobomakerSimulationApplicationSimulationSoftwareSuite | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+  return robomakerSimulationApplicationRobotSoftwareSuiteToTerraform(struct);
 }
-
 
 export function robomakerSimulationApplicationSimulationSoftwareSuiteToHclTerraform(struct?: RobomakerSimulationApplicationSimulationSoftwareSuite | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class RobomakerSimulationApplicationSimulationSoftwareSuiteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): RobomakerSimulationApplicationSimulationSoftwareSuite | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: RobomakerSimulationApplicationSimulationSoftwareSuite | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._version = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._version = value.version;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // version - computed: true, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+  return robomakerSimulationApplicationRobotSoftwareSuiteToHclTerraform(struct);
 }
 export interface RobomakerSimulationApplicationSources {
   /**
@@ -790,7 +684,7 @@ export class RobomakerSimulationApplication extends cdktn.TerraformResource {
   }
 
   // simulation_software_suite - computed: false, optional: false, required: true
-  private _simulationSoftwareSuite = new RobomakerSimulationApplicationSimulationSoftwareSuiteOutputReference(this, "simulation_software_suite");
+  private _simulationSoftwareSuite = new RobomakerSimulationApplicationRobotSoftwareSuiteOutputReference(this, "simulation_software_suite");
   public get simulationSoftwareSuite() {
     return this._simulationSoftwareSuite;
   }
@@ -798,7 +692,7 @@ export class RobomakerSimulationApplication extends cdktn.TerraformResource {
     this._simulationSoftwareSuite.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get simulationSoftwareSuiteInput() {
+  public get simulationSoftwareSuiteInput(): RobomakerSimulationApplicationSimulationSoftwareSuite | cdktn.IResolvable | undefined {
     return this._simulationSoftwareSuite.internalValue;
   }
 
@@ -845,7 +739,7 @@ export class RobomakerSimulationApplication extends cdktn.TerraformResource {
       name: cdktn.stringToTerraform(this._name),
       rendering_engine: robomakerSimulationApplicationRenderingEngineToTerraform(this._renderingEngine.internalValue),
       robot_software_suite: robomakerSimulationApplicationRobotSoftwareSuiteToTerraform(this._robotSoftwareSuite.internalValue),
-      simulation_software_suite: robomakerSimulationApplicationSimulationSoftwareSuiteToTerraform(this._simulationSoftwareSuite.internalValue),
+      simulation_software_suite: robomakerSimulationApplicationRobotSoftwareSuiteToTerraform(this._simulationSoftwareSuite.internalValue),
       sources: cdktn.listMapper(robomakerSimulationApplicationSourcesToTerraform, false)(this._sources.internalValue),
       tags: cdktn.hashMapper(cdktn.stringToTerraform)(this._tags),
     };
@@ -884,10 +778,10 @@ export class RobomakerSimulationApplication extends cdktn.TerraformResource {
         storageClassType: "RobomakerSimulationApplicationRobotSoftwareSuite",
       },
       simulation_software_suite: {
-        value: robomakerSimulationApplicationSimulationSoftwareSuiteToHclTerraform(this._simulationSoftwareSuite.internalValue),
+        value: robomakerSimulationApplicationRobotSoftwareSuiteToHclTerraform(this._simulationSoftwareSuite.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "RobomakerSimulationApplicationSimulationSoftwareSuite",
+        storageClassType: "RobomakerSimulationApplicationRobotSoftwareSuite",
       },
       sources: {
         value: cdktn.listMapperHcl(robomakerSimulationApplicationSourcesToHclTerraform, false)(this._sources.internalValue),

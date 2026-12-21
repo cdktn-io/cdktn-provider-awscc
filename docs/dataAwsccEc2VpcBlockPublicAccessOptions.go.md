@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VpcBlockPublicAccessOptions.DataAwsccEc2VpcBlockPublicAccessOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcblockpublicaccessoptions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcblockpublicaccessoptions"
 
 dataawsccec2vpcblockpublicaccessoptions.NewDataAwsccEc2VpcBlockPublicAccessOptions(scope Construct, id *string, config DataAwsccEc2VpcBlockPublicAccessOptionsConfig) DataAwsccEc2VpcBlockPublicAccessOptions
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2VpcBlockPublicAccessOptions.DataAwsccEc2VpcBlockPublicAccessOptions.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcblockpublicaccessoptions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcblockpublicaccessoptions"
 
 dataawsccec2vpcblockpublicaccessoptions.DataAwsccEc2VpcBlockPublicAccessOptions_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2VpcBlockPublicAccessOptions.DataAwsccEc2VpcBlockPublicAccessOptions.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcblockpublicaccessoptions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcblockpublicaccessoptions"
 
 dataawsccec2vpcblockpublicaccessoptions.DataAwsccEc2VpcBlockPublicAccessOptions_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2vpcblockpublicaccessoptions.DataAwsccEc2VpcBlockPublicAccessOptions_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2VpcBlockPublicAccessOptions.DataAwsccEc2VpcBlockPublicAccessOptions.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcblockpublicaccessoptions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcblockpublicaccessoptions"
 
 dataawsccec2vpcblockpublicaccessoptions.DataAwsccEc2VpcBlockPublicAccessOptions_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2vpcblockpublicaccessoptions.DataAwsccEc2VpcBlockPublicAccessOptions_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2VpcBlockPublicAccessOptions.DataAwsccEc2VpcBlockPublicAccessOptions.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcblockpublicaccessoptions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcblockpublicaccessoptions"
 
 dataawsccec2vpcblockpublicaccessoptions.DataAwsccEc2VpcBlockPublicAccessOptions_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2VpcBlockPublicAccessOptions.DataAwsccEc2VpcBlockPublicAccessOptionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcblockpublicaccessoptions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcblockpublicaccessoptions"
 
 &dataawsccec2vpcblockpublicaccessoptions.DataAwsccEc2VpcBlockPublicAccessOptionsConfig {
 	Connection: interface{},

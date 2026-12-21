@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaAlias.LambdaAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 lambdaalias.NewLambdaAlias(scope Construct, id *string, config LambdaAliasConfig) LambdaAlias
 ```
@@ -482,7 +482,7 @@ func ResetRoutingConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lambdaAlias.LambdaAlias.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 lambdaalias.LambdaAlias_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lambdaAlias.LambdaAlias.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 lambdaalias.LambdaAlias_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ lambdaalias.LambdaAlias_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lambdaAlias.LambdaAlias.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 lambdaalias.LambdaAlias_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ lambdaalias.LambdaAlias_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lambdaAlias.LambdaAlias.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 lambdaalias.LambdaAlias_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -925,7 +925,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaAlias.LambdaAliasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 &lambdaalias.LambdaAliasConfig {
 	Connection: interface{},
@@ -939,8 +939,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
 	FunctionVersion: *string,
 	Name: *string,
 	Description: *string,
-	ProvisionedConcurrencyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaAlias.LambdaAliasProvisionedConcurrencyConfig,
-	RoutingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaAlias.LambdaAliasRoutingConfig,
+	ProvisionedConcurrencyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaAlias.LambdaAliasProvisionedConcurrencyConfig,
+	RoutingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaAlias.LambdaAliasRoutingConfig,
 }
 ```
 
@@ -1123,7 +1123,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaAlias.LambdaAliasProvisionedConcurrencyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 &lambdaalias.LambdaAliasProvisionedConcurrencyConfig {
 	ProvisionedConcurrentExecutions: *f64,
@@ -1157,7 +1157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaAlias.LambdaAliasRoutingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 &lambdaalias.LambdaAliasRoutingConfig {
 	AdditionalVersionWeights: interface{},
@@ -1191,7 +1191,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaAlias.LambdaAliasRoutingConfigAdditionalVersionWeights.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 &lambdaalias.LambdaAliasRoutingConfigAdditionalVersionWeights {
 	FunctionVersion: *string,
@@ -1243,7 +1243,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaAlias.LambdaAliasProvisionedConcurrencyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 lambdaalias.NewLambdaAliasProvisionedConcurrencyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaAliasProvisionedConcurrencyConfigOutputReference
 ```
@@ -1521,7 +1521,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaAlias.LambdaAliasRoutingConfigAdditionalVersionWeightsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 lambdaalias.NewLambdaAliasRoutingConfigAdditionalVersionWeightsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaAliasRoutingConfigAdditionalVersionWeightsList
 ```
@@ -1681,7 +1681,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaAlias.LambdaAliasRoutingConfigAdditionalVersionWeightsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 lambdaalias.NewLambdaAliasRoutingConfigAdditionalVersionWeightsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaAliasRoutingConfigAdditionalVersionWeightsOutputReference
 ```
@@ -2006,7 +2006,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaAlias.LambdaAliasRoutingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdaalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdaalias"
 
 lambdaalias.NewLambdaAliasRoutingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaAliasRoutingConfigOutputReference
 ```

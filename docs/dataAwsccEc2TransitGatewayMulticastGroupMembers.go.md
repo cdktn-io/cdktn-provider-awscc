@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastGroupMembers.DataAwsccEc2TransitGatewayMulticastGroupMembers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastgroupmembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastgroupmembers"
 
 dataawsccec2transitgatewaymulticastgroupmembers.NewDataAwsccEc2TransitGatewayMulticastGroupMembers(scope Construct, id *string, config DataAwsccEc2TransitGatewayMulticastGroupMembersConfig) DataAwsccEc2TransitGatewayMulticastGroupMembers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastGroupMembers.DataAwsccEc2TransitGatewayMulticastGroupMembers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastgroupmembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastgroupmembers"
 
 dataawsccec2transitgatewaymulticastgroupmembers.DataAwsccEc2TransitGatewayMulticastGroupMembers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastGroupMembers.DataAwsccEc2TransitGatewayMulticastGroupMembers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastgroupmembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastgroupmembers"
 
 dataawsccec2transitgatewaymulticastgroupmembers.DataAwsccEc2TransitGatewayMulticastGroupMembers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2transitgatewaymulticastgroupmembers.DataAwsccEc2TransitGatewayMultic
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastGroupMembers.DataAwsccEc2TransitGatewayMulticastGroupMembers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastgroupmembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastgroupmembers"
 
 dataawsccec2transitgatewaymulticastgroupmembers.DataAwsccEc2TransitGatewayMulticastGroupMembers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2transitgatewaymulticastgroupmembers.DataAwsccEc2TransitGatewayMultic
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastGroupMembers.DataAwsccEc2TransitGatewayMulticastGroupMembers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastgroupmembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastgroupmembers"
 
 dataawsccec2transitgatewaymulticastgroupmembers.DataAwsccEc2TransitGatewayMulticastGroupMembers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastGroupMembers.DataAwsccEc2TransitGatewayMulticastGroupMembersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastgroupmembers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastgroupmembers"
 
 &dataawsccec2transitgatewaymulticastgroupmembers.DataAwsccEc2TransitGatewayMulticastGroupMembersConfig {
 	Connection: interface{},

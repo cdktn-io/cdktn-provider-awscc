@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 dataawsccdatasynclocationfsxopenzfs.NewDataAwsccDatasyncLocationFsxOpenZfs(scope Construct, id *string, config DataAwsccDatasyncLocationFsxOpenZfsConfig) DataAwsccDatasyncLocationFsxOpenZfs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 dataawsccdatasynclocationfsxopenzfs.DataAwsccDatasyncLocationFsxOpenZfs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 dataawsccdatasynclocationfsxopenzfs.DataAwsccDatasyncLocationFsxOpenZfs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdatasynclocationfsxopenzfs.DataAwsccDatasyncLocationFsxOpenZfs_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 dataawsccdatasynclocationfsxopenzfs.DataAwsccDatasyncLocationFsxOpenZfs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdatasynclocationfsxopenzfs.DataAwsccDatasyncLocationFsxOpenZfs_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 dataawsccdatasynclocationfsxopenzfs.DataAwsccDatasyncLocationFsxOpenZfs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 &dataawsccdatasynclocationfsxopenzfs.DataAwsccDatasyncLocationFsxOpenZfsConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfsProtocol.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 &dataawsccdatasynclocationfsxopenzfs.DataAwsccDatasyncLocationFsxOpenZfsProtocol {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfsProtocolNfs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 &dataawsccdatasynclocationfsxopenzfs.DataAwsccDatasyncLocationFsxOpenZfsProtocolNfs {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfsProtocolNfsMountOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 &dataawsccdatasynclocationfsxopenzfs.DataAwsccDatasyncLocationFsxOpenZfsProtocolNfsMountOptions {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 &dataawsccdatasynclocationfsxopenzfs.DataAwsccDatasyncLocationFsxOpenZfsTags {
 
@@ -874,7 +874,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfsProtocolNfsMountOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 dataawsccdatasynclocationfsxopenzfs.NewDataAwsccDatasyncLocationFsxOpenZfsProtocolNfsMountOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDatasyncLocationFsxOpenZfsProtocolNfsMountOptionsOutputReference
 ```
@@ -1134,7 +1134,7 @@ func InternalValue() DataAwsccDatasyncLocationFsxOpenZfsProtocolNfsMountOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfsProtocolNfsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 dataawsccdatasynclocationfsxopenzfs.NewDataAwsccDatasyncLocationFsxOpenZfsProtocolNfsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDatasyncLocationFsxOpenZfsProtocolNfsOutputReference
 ```
@@ -1394,7 +1394,7 @@ func InternalValue() DataAwsccDatasyncLocationFsxOpenZfsProtocolNfs
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfsProtocolOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 dataawsccdatasynclocationfsxopenzfs.NewDataAwsccDatasyncLocationFsxOpenZfsProtocolOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDatasyncLocationFsxOpenZfsProtocolOutputReference
 ```
@@ -1654,7 +1654,7 @@ func InternalValue() DataAwsccDatasyncLocationFsxOpenZfsProtocol
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 dataawsccdatasynclocationfsxopenzfs.NewDataAwsccDatasyncLocationFsxOpenZfsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDatasyncLocationFsxOpenZfsTagsList
 ```
@@ -1803,7 +1803,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationFsxOpenZfs.DataAwsccDatasyncLocationFsxOpenZfsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatasynclocationfsxopenzfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/dataawsccdatasynclocationfsxopenzfs"
 
 dataawsccdatasynclocationfsxopenzfs.NewDataAwsccDatasyncLocationFsxOpenZfsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDatasyncLocationFsxOpenZfsTagsOutputReference
 ```

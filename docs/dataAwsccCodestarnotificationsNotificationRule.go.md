@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodestarnotificationsNotificationRule.DataAwsccCodestarnotificationsNotificationRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarnotificationsnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarnotifications/v3/dataawscccodestarnotificationsnotificationrule"
 
 dataawscccodestarnotificationsnotificationrule.NewDataAwsccCodestarnotificationsNotificationRule(scope Construct, id *string, config DataAwsccCodestarnotificationsNotificationRuleConfig) DataAwsccCodestarnotificationsNotificationRule
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodestarnotificationsNotificationRule.DataAwsccCodestarnotificationsNotificationRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarnotificationsnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarnotifications/v3/dataawscccodestarnotificationsnotificationrule"
 
 dataawscccodestarnotificationsnotificationrule.DataAwsccCodestarnotificationsNotificationRule_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodestarnotificationsNotificationRule.DataAwsccCodestarnotificationsNotificationRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarnotificationsnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarnotifications/v3/dataawscccodestarnotificationsnotificationrule"
 
 dataawscccodestarnotificationsnotificationrule.DataAwsccCodestarnotificationsNotificationRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodestarnotificationsnotificationrule.DataAwsccCodestarnotificationsNot
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodestarnotificationsNotificationRule.DataAwsccCodestarnotificationsNotificationRule.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarnotificationsnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarnotifications/v3/dataawscccodestarnotificationsnotificationrule"
 
 dataawscccodestarnotificationsnotificationrule.DataAwsccCodestarnotificationsNotificationRule_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodestarnotificationsnotificationrule.DataAwsccCodestarnotificationsNot
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodestarnotificationsNotificationRule.DataAwsccCodestarnotificationsNotificationRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarnotificationsnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarnotifications/v3/dataawscccodestarnotificationsnotificationrule"
 
 dataawscccodestarnotificationsnotificationrule.DataAwsccCodestarnotificationsNotificationRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodestarnotificationsNotificationRule.DataAwsccCodestarnotificationsNotificationRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarnotificationsnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarnotifications/v3/dataawscccodestarnotificationsnotificationrule"
 
 &dataawscccodestarnotificationsnotificationrule.DataAwsccCodestarnotificationsNotificationRuleConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodestarnotificationsNotificationRule.DataAwsccCodestarnotificationsNotificationRuleTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarnotificationsnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarnotifications/v3/dataawscccodestarnotificationsnotificationrule"
 
 &dataawscccodestarnotificationsnotificationrule.DataAwsccCodestarnotificationsNotificationRuleTargets {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarno
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodestarnotificationsNotificationRule.DataAwsccCodestarnotificationsNotificationRuleTargetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarnotificationsnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarnotifications/v3/dataawscccodestarnotificationsnotificationrule"
 
 dataawscccodestarnotificationsnotificationrule.NewDataAwsccCodestarnotificationsNotificationRuleTargetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodestarnotificationsNotificationRuleTargetsList
 ```
@@ -1028,7 +1028,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodestarnotificationsNotificationRule.DataAwsccCodestarnotificationsNotificationRuleTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarnotificationsnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarnotifications/v3/dataawscccodestarnotificationsnotificationrule"
 
 dataawscccodestarnotificationsnotificationrule.NewDataAwsccCodestarnotificationsNotificationRuleTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodestarnotificationsNotificationRuleTargetsOutputReference
 ```

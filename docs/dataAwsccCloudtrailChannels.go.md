@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudtrailChannels.DataAwsccCloudtrailChannels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtrailchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtrailchannels"
 
 dataawscccloudtrailchannels.NewDataAwsccCloudtrailChannels(scope Construct, id *string, config DataAwsccCloudtrailChannelsConfig) DataAwsccCloudtrailChannels
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudtrailChannels.DataAwsccCloudtrailChannels.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtrailchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtrailchannels"
 
 dataawscccloudtrailchannels.DataAwsccCloudtrailChannels_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudtrailChannels.DataAwsccCloudtrailChannels.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtrailchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtrailchannels"
 
 dataawscccloudtrailchannels.DataAwsccCloudtrailChannels_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudtrailchannels.DataAwsccCloudtrailChannels_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudtrailChannels.DataAwsccCloudtrailChannels.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtrailchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtrailchannels"
 
 dataawscccloudtrailchannels.DataAwsccCloudtrailChannels_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudtrailchannels.DataAwsccCloudtrailChannels_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudtrailChannels.DataAwsccCloudtrailChannels.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtrailchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtrailchannels"
 
 dataawscccloudtrailchannels.DataAwsccCloudtrailChannels_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudtrailChannels.DataAwsccCloudtrailChannelsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudtrailchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudtrail/v3/dataawscccloudtrailchannels"
 
 &dataawscccloudtrailchannels.DataAwsccCloudtrailChannelsConfig {
 	Connection: interface{},

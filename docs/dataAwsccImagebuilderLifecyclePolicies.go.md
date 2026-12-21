@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicies.DataAwsccImagebuilderLifecyclePolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicies"
 
 dataawsccimagebuilderlifecyclepolicies.NewDataAwsccImagebuilderLifecyclePolicies(scope Construct, id *string, config DataAwsccImagebuilderLifecyclePoliciesConfig) DataAwsccImagebuilderLifecyclePolicies
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicies.DataAwsccImagebuilderLifecyclePolicies.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicies"
 
 dataawsccimagebuilderlifecyclepolicies.DataAwsccImagebuilderLifecyclePolicies_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicies.DataAwsccImagebuilderLifecyclePolicies.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicies"
 
 dataawsccimagebuilderlifecyclepolicies.DataAwsccImagebuilderLifecyclePolicies_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccimagebuilderlifecyclepolicies.DataAwsccImagebuilderLifecyclePolicies_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicies.DataAwsccImagebuilderLifecyclePolicies.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicies"
 
 dataawsccimagebuilderlifecyclepolicies.DataAwsccImagebuilderLifecyclePolicies_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccimagebuilderlifecyclepolicies.DataAwsccImagebuilderLifecyclePolicies_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicies.DataAwsccImagebuilderLifecyclePolicies.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicies"
 
 dataawsccimagebuilderlifecyclepolicies.DataAwsccImagebuilderLifecyclePolicies_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderLifecyclePolicies.DataAwsccImagebuilderLifecyclePoliciesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderlifecyclepolicies"
 
 &dataawsccimagebuilderlifecyclepolicies.DataAwsccImagebuilderLifecyclePoliciesConfig {
 	Connection: interface{},

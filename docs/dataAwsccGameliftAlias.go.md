@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGameliftAlias.DataAwsccGameliftAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftalias"
 
 dataawsccgameliftalias.NewDataAwsccGameliftAlias(scope Construct, id *string, config DataAwsccGameliftAliasConfig) DataAwsccGameliftAlias
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGameliftAlias.DataAwsccGameliftAlias.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftalias"
 
 dataawsccgameliftalias.DataAwsccGameliftAlias_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGameliftAlias.DataAwsccGameliftAlias.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftalias"
 
 dataawsccgameliftalias.DataAwsccGameliftAlias_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgameliftalias.DataAwsccGameliftAlias_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGameliftAlias.DataAwsccGameliftAlias.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftalias"
 
 dataawsccgameliftalias.DataAwsccGameliftAlias_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgameliftalias.DataAwsccGameliftAlias_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGameliftAlias.DataAwsccGameliftAlias.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftalias"
 
 dataawsccgameliftalias.DataAwsccGameliftAlias_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGameliftAlias.DataAwsccGameliftAliasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftalias"
 
 &dataawsccgameliftalias.DataAwsccGameliftAliasConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGameliftAlias.DataAwsccGameliftAliasRoutingStrategy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftalias"
 
 &dataawsccgameliftalias.DataAwsccGameliftAliasRoutingStrategy {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftal
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGameliftAlias.DataAwsccGameliftAliasTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftalias"
 
 &dataawsccgameliftalias.DataAwsccGameliftAliasTags {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftal
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGameliftAlias.DataAwsccGameliftAliasRoutingStrategyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftalias"
 
 dataawsccgameliftalias.NewDataAwsccGameliftAliasRoutingStrategyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGameliftAliasRoutingStrategyOutputReference
 ```
@@ -1119,7 +1119,7 @@ func InternalValue() DataAwsccGameliftAliasRoutingStrategy
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGameliftAlias.DataAwsccGameliftAliasTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftalias"
 
 dataawsccgameliftalias.NewDataAwsccGameliftAliasTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccGameliftAliasTagsList
 ```
@@ -1268,7 +1268,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGameliftAlias.DataAwsccGameliftAliasTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgameliftalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/dataawsccgameliftalias"
 
 dataawsccgameliftalias.NewDataAwsccGameliftAliasTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccGameliftAliasTagsOutputReference
 ```

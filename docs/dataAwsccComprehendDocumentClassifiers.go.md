@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifiers.DataAwsccComprehendDocumentClassifiers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifiers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifiers"
 
 dataawscccomprehenddocumentclassifiers.NewDataAwsccComprehendDocumentClassifiers(scope Construct, id *string, config DataAwsccComprehendDocumentClassifiersConfig) DataAwsccComprehendDocumentClassifiers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifiers.DataAwsccComprehendDocumentClassifiers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifiers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifiers"
 
 dataawscccomprehenddocumentclassifiers.DataAwsccComprehendDocumentClassifiers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifiers.DataAwsccComprehendDocumentClassifiers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifiers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifiers"
 
 dataawscccomprehenddocumentclassifiers.DataAwsccComprehendDocumentClassifiers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccomprehenddocumentclassifiers.DataAwsccComprehendDocumentClassifiers_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifiers.DataAwsccComprehendDocumentClassifiers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifiers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifiers"
 
 dataawscccomprehenddocumentclassifiers.DataAwsccComprehendDocumentClassifiers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccomprehenddocumentclassifiers.DataAwsccComprehendDocumentClassifiers_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifiers.DataAwsccComprehendDocumentClassifiers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifiers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifiers"
 
 dataawscccomprehenddocumentclassifiers.DataAwsccComprehendDocumentClassifiers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifiers.DataAwsccComprehendDocumentClassifiersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehenddocumentclassifiers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehenddocumentclassifiers"
 
 &dataawscccomprehenddocumentclassifiers.DataAwsccComprehendDocumentClassifiersConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2DhcpOptionsPlural.DataAwsccEc2DhcpOptionsPlural.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2dhcpoptionsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2dhcpoptionsplural"
 
 dataawsccec2dhcpoptionsplural.NewDataAwsccEc2DhcpOptionsPlural(scope Construct, id *string, config DataAwsccEc2DhcpOptionsPluralConfig) DataAwsccEc2DhcpOptionsPlural
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2DhcpOptionsPlural.DataAwsccEc2DhcpOptionsPlural.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2dhcpoptionsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2dhcpoptionsplural"
 
 dataawsccec2dhcpoptionsplural.DataAwsccEc2DhcpOptionsPlural_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2DhcpOptionsPlural.DataAwsccEc2DhcpOptionsPlural.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2dhcpoptionsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2dhcpoptionsplural"
 
 dataawsccec2dhcpoptionsplural.DataAwsccEc2DhcpOptionsPlural_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2dhcpoptionsplural.DataAwsccEc2DhcpOptionsPlural_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2DhcpOptionsPlural.DataAwsccEc2DhcpOptionsPlural.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2dhcpoptionsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2dhcpoptionsplural"
 
 dataawsccec2dhcpoptionsplural.DataAwsccEc2DhcpOptionsPlural_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2dhcpoptionsplural.DataAwsccEc2DhcpOptionsPlural_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2DhcpOptionsPlural.DataAwsccEc2DhcpOptionsPlural.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2dhcpoptionsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2dhcpoptionsplural"
 
 dataawsccec2dhcpoptionsplural.DataAwsccEc2DhcpOptionsPlural_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2DhcpOptionsPlural.DataAwsccEc2DhcpOptionsPluralConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2dhcpoptionsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2dhcpoptionsplural"
 
 &dataawsccec2dhcpoptionsplural.DataAwsccEc2DhcpOptionsPluralConfig {
 	Connection: interface{},

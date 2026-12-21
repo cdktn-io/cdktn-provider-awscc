@@ -80,81 +80,11 @@ export interface DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOp
 }
 
 export function dataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperatorTagsToTerraform(struct?: DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperatorTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3OutpostsBucketTagsToTerraform(struct);
 }
-
 
 export function dataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperatorTagsToHclTerraform(struct?: DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperatorTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperatorTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperatorTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperatorTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperatorTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperatorTagsOutputReference {
-    return new DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperatorTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccS3OutpostsBucketTagsToHclTerraform(struct);
 }
 export interface DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperator {
 }
@@ -211,7 +141,7 @@ export class DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperat
   }
 
   // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccS3OutpostsBucketLifecycleConfigurationRulesFilterAndOperatorTagsList(this, "tags", true);
+  private _tags = new DataAwsccS3OutpostsBucketTagsList(this, "tags", true);
   public get tags() {
     return this._tags;
   }

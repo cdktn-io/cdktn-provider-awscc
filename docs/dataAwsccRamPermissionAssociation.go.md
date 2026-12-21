@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRamPermissionAssociation.DataAwsccRamPermissionAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermissionassociation"
 
 dataawsccrampermissionassociation.NewDataAwsccRamPermissionAssociation(scope Construct, id *string, config DataAwsccRamPermissionAssociationConfig) DataAwsccRamPermissionAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRamPermissionAssociation.DataAwsccRamPermissionAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermissionassociation"
 
 dataawsccrampermissionassociation.DataAwsccRamPermissionAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRamPermissionAssociation.DataAwsccRamPermissionAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermissionassociation"
 
 dataawsccrampermissionassociation.DataAwsccRamPermissionAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrampermissionassociation.DataAwsccRamPermissionAssociation_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRamPermissionAssociation.DataAwsccRamPermissionAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermissionassociation"
 
 dataawsccrampermissionassociation.DataAwsccRamPermissionAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrampermissionassociation.DataAwsccRamPermissionAssociation_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRamPermissionAssociation.DataAwsccRamPermissionAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermissionassociation"
 
 dataawsccrampermissionassociation.DataAwsccRamPermissionAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRamPermissionAssociation.DataAwsccRamPermissionAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccrampermissionassociation"
 
 &dataawsccrampermissionassociation.DataAwsccRamPermissionAssociationConfig {
 	Connection: interface{},

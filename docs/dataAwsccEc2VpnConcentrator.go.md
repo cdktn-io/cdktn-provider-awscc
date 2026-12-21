@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VpnConcentrator.DataAwsccEc2VpnConcentrator.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpnconcentrator"
 
 dataawsccec2vpnconcentrator.NewDataAwsccEc2VpnConcentrator(scope Construct, id *string, config DataAwsccEc2VpnConcentratorConfig) DataAwsccEc2VpnConcentrator
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2VpnConcentrator.DataAwsccEc2VpnConcentrator.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpnconcentrator"
 
 dataawsccec2vpnconcentrator.DataAwsccEc2VpnConcentrator_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2VpnConcentrator.DataAwsccEc2VpnConcentrator.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpnconcentrator"
 
 dataawsccec2vpnconcentrator.DataAwsccEc2VpnConcentrator_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2vpnconcentrator.DataAwsccEc2VpnConcentrator_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2VpnConcentrator.DataAwsccEc2VpnConcentrator.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpnconcentrator"
 
 dataawsccec2vpnconcentrator.DataAwsccEc2VpnConcentrator_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2vpnconcentrator.DataAwsccEc2VpnConcentrator_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2VpnConcentrator.DataAwsccEc2VpnConcentrator.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpnconcentrator"
 
 dataawsccec2vpnconcentrator.DataAwsccEc2VpnConcentrator_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2VpnConcentrator.DataAwsccEc2VpnConcentratorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpnconcentrator"
 
 &dataawsccec2vpnconcentrator.DataAwsccEc2VpnConcentratorConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2VpnConcentrator.DataAwsccEc2VpnConcentratorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpnconcentrator"
 
 &dataawsccec2vpnconcentrator.DataAwsccEc2VpnConcentratorTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpnconc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VpnConcentrator.DataAwsccEc2VpnConcentratorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpnconcentrator"
 
 dataawsccec2vpnconcentrator.NewDataAwsccEc2VpnConcentratorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2VpnConcentratorTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VpnConcentrator.DataAwsccEc2VpnConcentratorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpnconcentrator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpnconcentrator"
 
 dataawsccec2vpnconcentrator.NewDataAwsccEc2VpnConcentratorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2VpnConcentratorTagsOutputReference
 ```

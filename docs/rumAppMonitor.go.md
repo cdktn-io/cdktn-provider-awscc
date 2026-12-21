@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitor(scope Construct, id *string, config RumAppMonitorConfig) RumAppMonitor
 ```
@@ -563,7 +563,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.RumAppMonitor_IsConstruct(x interface{}) *bool
 ```
@@ -595,7 +595,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.RumAppMonitor_IsTerraformElement(x interface{}) *bool
 ```
@@ -609,7 +609,7 @@ rumappmonitor.RumAppMonitor_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.RumAppMonitor_IsTerraformResource(x interface{}) *bool
 ```
@@ -623,7 +623,7 @@ rumappmonitor.RumAppMonitor_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.RumAppMonitor_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1094,7 +1094,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 &rumappmonitor.RumAppMonitorAppMonitorConfiguration {
 	AllowCookies: interface{},
@@ -1282,7 +1282,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 &rumappmonitor.RumAppMonitorAppMonitorConfigurationMetricDestinations {
 	Destination: *string,
@@ -1374,7 +1374,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 &rumappmonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitions {
 	DimensionKeys: *map[string]*string,
@@ -1592,7 +1592,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 &rumappmonitor.RumAppMonitorConfig {
 	Connection: interface{},
@@ -1603,14 +1603,14 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	AppMonitorConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rumAppMonitor.RumAppMonitorAppMonitorConfiguration,
-	CustomEvents: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rumAppMonitor.RumAppMonitorCustomEvents,
+	AppMonitorConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3.rumAppMonitor.RumAppMonitorAppMonitorConfiguration,
+	CustomEvents: github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3.rumAppMonitor.RumAppMonitorCustomEvents,
 	CwLogEnabled: interface{},
-	DeobfuscationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rumAppMonitor.RumAppMonitorDeobfuscationConfiguration,
+	DeobfuscationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3.rumAppMonitor.RumAppMonitorDeobfuscationConfiguration,
 	Domain: *string,
 	DomainList: *[]*string,
 	Platform: *string,
-	ResourcePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rumAppMonitor.RumAppMonitorResourcePolicy,
+	ResourcePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3.rumAppMonitor.RumAppMonitorResourcePolicy,
 	Tags: interface{},
 }
 ```
@@ -1860,7 +1860,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorCustomEvents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 &rumappmonitor.RumAppMonitorCustomEvents {
 	Status: *string,
@@ -1894,10 +1894,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorDeobfuscationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 &rumappmonitor.RumAppMonitorDeobfuscationConfiguration {
-	JavaScriptSourceMaps: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rumAppMonitor.RumAppMonitorDeobfuscationConfigurationJavaScriptSourceMaps,
+	JavaScriptSourceMaps: github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3.rumAppMonitor.RumAppMonitorDeobfuscationConfigurationJavaScriptSourceMaps,
 }
 ```
 
@@ -1928,7 +1928,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorDeobfuscationConfigurationJavaScriptSourceMaps.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 &rumappmonitor.RumAppMonitorDeobfuscationConfigurationJavaScriptSourceMaps {
 	S3Uri: *string,
@@ -1982,7 +1982,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorResourcePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 &rumappmonitor.RumAppMonitorResourcePolicy {
 	PolicyDocument: *string,
@@ -2036,7 +2036,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 &rumappmonitor.RumAppMonitorTags {
 	Key: *string,
@@ -2092,7 +2092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitorAppMonitorConfigurationMetricDestinationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RumAppMonitorAppMonitorConfigurationMetricDestinationsList
 ```
@@ -2252,7 +2252,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsList
 ```
@@ -2412,7 +2412,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsOutputReference
 ```
@@ -2853,7 +2853,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitorAppMonitorConfigurationMetricDestinationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RumAppMonitorAppMonitorConfigurationMetricDestinationsOutputReference
 ```
@@ -3249,7 +3249,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitorAppMonitorConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RumAppMonitorAppMonitorConfigurationOutputReference
 ```
@@ -3801,7 +3801,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorCustomEventsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitorCustomEventsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RumAppMonitorCustomEventsOutputReference
 ```
@@ -4079,7 +4079,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorDeobfuscationConfigurationJavaScriptSourceMapsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitorDeobfuscationConfigurationJavaScriptSourceMapsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RumAppMonitorDeobfuscationConfigurationJavaScriptSourceMapsOutputReference
 ```
@@ -4386,7 +4386,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorDeobfuscationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitorDeobfuscationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RumAppMonitorDeobfuscationConfigurationOutputReference
 ```
@@ -4677,7 +4677,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorResourcePolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitorResourcePolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RumAppMonitorResourcePolicyOutputReference
 ```
@@ -4984,7 +4984,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RumAppMonitorTagsList
 ```
@@ -5144,7 +5144,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rumappmonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rum/v3/rumappmonitor"
 
 rumappmonitor.NewRumAppMonitorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RumAppMonitorTagsOutputReference
 ```

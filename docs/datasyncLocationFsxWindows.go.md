@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindows.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 datasynclocationfsxwindows.NewDatasyncLocationFsxWindows(scope Construct, id *string, config DatasyncLocationFsxWindowsConfig) DatasyncLocationFsxWindows
 ```
@@ -523,7 +523,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindows.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 datasynclocationfsxwindows.DatasyncLocationFsxWindows_IsConstruct(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindows.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 datasynclocationfsxwindows.DatasyncLocationFsxWindows_IsTerraformElement(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ datasynclocationfsxwindows.DatasyncLocationFsxWindows_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindows.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 datasynclocationfsxwindows.DatasyncLocationFsxWindows_IsTerraformResource(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ datasynclocationfsxwindows.DatasyncLocationFsxWindows_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindows.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 datasynclocationfsxwindows.DatasyncLocationFsxWindows_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1054,7 +1054,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsCmkSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 &datasynclocationfsxwindows.DatasyncLocationFsxWindowsCmkSecretConfig {
 	KmsKeyArn: *string,
@@ -1090,7 +1090,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 &datasynclocationfsxwindows.DatasyncLocationFsxWindowsConfig {
 	Connection: interface{},
@@ -1102,8 +1102,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsx
 	Provisioners: *[]interface{},
 	SecurityGroupArns: *[]*string,
 	User: *string,
-	CmkSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsCmkSecretConfig,
-	CustomSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsCustomSecretConfig,
+	CmkSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsCmkSecretConfig,
+	CustomSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsCustomSecretConfig,
 	Domain: *string,
 	FsxFilesystemArn: *string,
 	Password: *string,
@@ -1336,7 +1336,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsCustomSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 &datasynclocationfsxwindows.DatasyncLocationFsxWindowsCustomSecretConfig {
 	SecretAccessRoleArn: *string,
@@ -1386,7 +1386,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsManagedSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 &datasynclocationfsxwindows.DatasyncLocationFsxWindowsManagedSecretConfig {
 
@@ -1399,7 +1399,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsx
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 &datasynclocationfsxwindows.DatasyncLocationFsxWindowsTags {
 	Key: *string,
@@ -1451,7 +1451,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsCmkSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 datasynclocationfsxwindows.NewDatasyncLocationFsxWindowsCmkSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationFsxWindowsCmkSecretConfigOutputReference
 ```
@@ -1740,7 +1740,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsCustomSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 datasynclocationfsxwindows.NewDatasyncLocationFsxWindowsCustomSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationFsxWindowsCustomSecretConfigOutputReference
 ```
@@ -2047,7 +2047,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsManagedSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 datasynclocationfsxwindows.NewDatasyncLocationFsxWindowsManagedSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationFsxWindowsManagedSecretConfigOutputReference
 ```
@@ -2307,7 +2307,7 @@ func InternalValue() DatasyncLocationFsxWindowsManagedSecretConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 datasynclocationfsxwindows.NewDatasyncLocationFsxWindowsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatasyncLocationFsxWindowsTagsList
 ```
@@ -2467,7 +2467,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationFsxWindows.DatasyncLocationFsxWindowsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationfsxwindows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationfsxwindows"
 
 datasynclocationfsxwindows.NewDatasyncLocationFsxWindowsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatasyncLocationFsxWindowsTagsOutputReference
 ```

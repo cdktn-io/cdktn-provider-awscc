@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentAgentSpaces.DataAwsccSecurityagentAgentSpaces.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentagentspaces"
 
 dataawsccsecurityagentagentspaces.NewDataAwsccSecurityagentAgentSpaces(scope Construct, id *string, config DataAwsccSecurityagentAgentSpacesConfig) DataAwsccSecurityagentAgentSpaces
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecurityagentAgentSpaces.DataAwsccSecurityagentAgentSpaces.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentagentspaces"
 
 dataawsccsecurityagentagentspaces.DataAwsccSecurityagentAgentSpaces_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecurityagentAgentSpaces.DataAwsccSecurityagentAgentSpaces.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentagentspaces"
 
 dataawsccsecurityagentagentspaces.DataAwsccSecurityagentAgentSpaces_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecurityagentagentspaces.DataAwsccSecurityagentAgentSpaces_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecurityagentAgentSpaces.DataAwsccSecurityagentAgentSpaces.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentagentspaces"
 
 dataawsccsecurityagentagentspaces.DataAwsccSecurityagentAgentSpaces_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecurityagentagentspaces.DataAwsccSecurityagentAgentSpaces_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecurityagentAgentSpaces.DataAwsccSecurityagentAgentSpaces.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentagentspaces"
 
 dataawsccsecurityagentagentspaces.DataAwsccSecurityagentAgentSpaces_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentAgentSpaces.DataAwsccSecurityagentAgentSpacesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentagentspaces"
 
 &dataawsccsecurityagentagentspaces.DataAwsccSecurityagentAgentSpacesConfig {
 	Connection: interface{},

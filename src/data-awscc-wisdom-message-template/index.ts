@@ -80,55 +80,11 @@ export interface DataAwsccWisdomMessageTemplateContentEmailMessageTemplateConten
 }
 
 export function dataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainTextToTerraform(struct?: DataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToTerraform(struct);
 }
-
 
 export function dataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainTextToHclTerraform(struct?: DataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content - computed: true, optional: false, required: false
-  public get content() {
-    return this.getStringAttribute('content');
-  }
+  return dataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToHclTerraform(struct);
 }
 export interface DataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBody {
 }
@@ -186,7 +142,7 @@ export class DataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBod
   }
 
   // plain_text - computed: true, optional: false, required: false
-  private _plainText = new DataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainTextOutputReference(this, "plain_text");
+  private _plainText = new DataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlOutputReference(this, "plain_text");
   public get plainText() {
     return this._plainText;
   }
@@ -341,55 +297,11 @@ export interface DataAwsccWisdomMessageTemplateContentSmsMessageTemplateContentB
 }
 
 export function dataAwsccWisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainTextToTerraform(struct?: DataAwsccWisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToTerraform(struct);
 }
-
 
 export function dataAwsccWisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainTextToHclTerraform(struct?: DataAwsccWisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccWisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccWisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccWisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content - computed: true, optional: false, required: false
-  public get content() {
-    return this.getStringAttribute('content');
-  }
+  return dataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToHclTerraform(struct);
 }
 export interface DataAwsccWisdomMessageTemplateContentSmsMessageTemplateContentBody {
 }
@@ -441,7 +353,7 @@ export class DataAwsccWisdomMessageTemplateContentSmsMessageTemplateContentBodyO
   }
 
   // plain_text - computed: true, optional: false, required: false
-  private _plainText = new DataAwsccWisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainTextOutputReference(this, "plain_text");
+  private _plainText = new DataAwsccWisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlOutputReference(this, "plain_text");
   public get plainText() {
     return this._plainText;
   }
@@ -965,55 +877,11 @@ export interface DataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributes
 }
 
 export function dataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpointToTerraform(struct?: DataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpointToTerraform(struct);
 }
-
 
 export function dataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpointToHclTerraform(struct?: DataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // address - computed: true, optional: false, required: false
-  public get address() {
-    return this.getStringAttribute('address');
-  }
+  return dataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpointToHclTerraform(struct);
 }
 export interface DataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpoint {
 }
@@ -1119,7 +987,7 @@ export class DataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesOutp
   }
 
   // customer_endpoint - computed: true, optional: false, required: false
-  private _customerEndpoint = new DataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpointOutputReference(this, "customer_endpoint");
+  private _customerEndpoint = new DataAwsccWisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpointOutputReference(this, "customer_endpoint");
   public get customerEndpoint() {
     return this._customerEndpoint;
   }

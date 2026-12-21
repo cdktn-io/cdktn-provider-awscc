@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProject.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 evidentlyproject.NewEvidentlyProject(scope Construct, id *string, config EvidentlyProjectConfig) EvidentlyProject
 ```
@@ -502,7 +502,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProject.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 evidentlyproject.EvidentlyProject_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProject.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 evidentlyproject.EvidentlyProject_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ evidentlyproject.EvidentlyProject_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProject.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 evidentlyproject.EvidentlyProject_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ evidentlyproject.EvidentlyProject_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProject.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 evidentlyproject.EvidentlyProject_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -923,7 +923,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProjectAppConfigResource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 &evidentlyproject.EvidentlyProjectAppConfigResource {
 	ApplicationId: *string,
@@ -969,7 +969,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProjectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 &evidentlyproject.EvidentlyProjectConfig {
 	Connection: interface{},
@@ -980,8 +980,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	AppConfigResource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.evidentlyProject.EvidentlyProjectAppConfigResource,
-	DataDelivery: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.evidentlyProject.EvidentlyProjectDataDelivery,
+	AppConfigResource: github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3.evidentlyProject.EvidentlyProjectAppConfigResource,
+	DataDelivery: github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3.evidentlyProject.EvidentlyProjectDataDelivery,
 	Description: *string,
 	Tags: interface{},
 }
@@ -1145,11 +1145,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProjectDataDelivery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 &evidentlyproject.EvidentlyProjectDataDelivery {
 	LogGroup: *string,
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.evidentlyProject.EvidentlyProjectDataDeliveryS3,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3.evidentlyProject.EvidentlyProjectDataDeliveryS3,
 }
 ```
 
@@ -1191,7 +1191,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProjectDataDeliveryS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 &evidentlyproject.EvidentlyProjectDataDeliveryS3 {
 	BucketName: *string,
@@ -1237,7 +1237,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProjectTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 &evidentlyproject.EvidentlyProjectTags {
 	Key: *string,
@@ -1293,7 +1293,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProjectAppConfigResourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 evidentlyproject.NewEvidentlyProjectAppConfigResourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EvidentlyProjectAppConfigResourceOutputReference
 ```
@@ -1600,7 +1600,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProjectDataDeliveryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 evidentlyproject.NewEvidentlyProjectDataDeliveryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EvidentlyProjectDataDeliveryOutputReference
 ```
@@ -1920,7 +1920,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProjectDataDeliveryS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 evidentlyproject.NewEvidentlyProjectDataDeliveryS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EvidentlyProjectDataDeliveryS3OutputReference
 ```
@@ -2227,7 +2227,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProjectTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 evidentlyproject.NewEvidentlyProjectTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EvidentlyProjectTagsList
 ```
@@ -2387,7 +2387,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.evidentlyProject.EvidentlyProjectTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/evidentlyproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/evidentlyproject"
 
 evidentlyproject.NewEvidentlyProjectTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EvidentlyProjectTagsOutputReference
 ```

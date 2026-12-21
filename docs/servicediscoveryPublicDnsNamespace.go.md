@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 servicediscoverypublicdnsnamespace.NewServicediscoveryPublicDnsNamespace(scope Construct, id *string, config ServicediscoveryPublicDnsNamespaceConfig) ServicediscoveryPublicDnsNamespace
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 servicediscoverypublicdnsnamespace.ServicediscoveryPublicDnsNamespace_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 servicediscoverypublicdnsnamespace.ServicediscoveryPublicDnsNamespace_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ servicediscoverypublicdnsnamespace.ServicediscoveryPublicDnsNamespace_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 servicediscoverypublicdnsnamespace.ServicediscoveryPublicDnsNamespace_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ servicediscoverypublicdnsnamespace.ServicediscoveryPublicDnsNamespace_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 servicediscoverypublicdnsnamespace.ServicediscoveryPublicDnsNamespace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -903,7 +903,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 &servicediscoverypublicdnsnamespace.ServicediscoveryPublicDnsNamespaceConfig {
 	Connection: interface{},
@@ -915,7 +915,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypub
 	Provisioners: *[]interface{},
 	Name: *string,
 	Description: *string,
-	Properties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespaceProperties,
+	Properties: github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespaceProperties,
 	Tags: interface{},
 }
 ```
@@ -1071,10 +1071,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespaceProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 &servicediscoverypublicdnsnamespace.ServicediscoveryPublicDnsNamespaceProperties {
-	DnsProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespacePropertiesDnsProperties,
+	DnsProperties: github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespacePropertiesDnsProperties,
 }
 ```
 
@@ -1103,10 +1103,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespacePropertiesDnsProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 &servicediscoverypublicdnsnamespace.ServicediscoveryPublicDnsNamespacePropertiesDnsProperties {
-	Soa: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoa,
+	Soa: github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoa,
 }
 ```
 
@@ -1135,7 +1135,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoa.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 &servicediscoverypublicdnsnamespace.ServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoa {
 	Ttl: *f64,
@@ -1167,7 +1167,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 &servicediscoverypublicdnsnamespace.ServicediscoveryPublicDnsNamespaceTags {
 	Key: *string,
@@ -1215,7 +1215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 servicediscoverypublicdnsnamespace.NewServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesOutputReference
 ```
@@ -1506,7 +1506,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 servicediscoverypublicdnsnamespace.NewServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoaOutputReference
 ```
@@ -1784,7 +1784,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespacePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 servicediscoverypublicdnsnamespace.NewServicediscoveryPublicDnsNamespacePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ServicediscoveryPublicDnsNamespacePropertiesOutputReference
 ```
@@ -2075,7 +2075,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 servicediscoverypublicdnsnamespace.NewServicediscoveryPublicDnsNamespaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ServicediscoveryPublicDnsNamespaceTagsList
 ```
@@ -2235,7 +2235,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryPublicDnsNamespace.ServicediscoveryPublicDnsNamespaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/servicediscoverypublicdnsnamespace"
 
 servicediscoverypublicdnsnamespace.NewServicediscoveryPublicDnsNamespaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ServicediscoveryPublicDnsNamespaceTagsOutputReference
 ```

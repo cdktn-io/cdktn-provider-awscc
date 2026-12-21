@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchSpace.CloudwatchSpace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchspace"
 
 cloudwatchspace.NewCloudwatchSpace(scope Construct, id *string, config CloudwatchSpaceConfig) CloudwatchSpace
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudwatchSpace.CloudwatchSpace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchspace"
 
 cloudwatchspace.CloudwatchSpace_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudwatchSpace.CloudwatchSpace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchspace"
 
 cloudwatchspace.CloudwatchSpace_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ cloudwatchspace.CloudwatchSpace_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudwatchSpace.CloudwatchSpace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchspace"
 
 cloudwatchspace.CloudwatchSpace_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ cloudwatchspace.CloudwatchSpace_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudwatchSpace.CloudwatchSpace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchspace"
 
 cloudwatchspace.CloudwatchSpace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -991,7 +991,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchSpace.CloudwatchSpaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchspace"
 
 &cloudwatchspace.CloudwatchSpaceConfig {
 	Connection: interface{},
@@ -1005,7 +1005,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
 	DomainId: *string,
 	Name: *string,
 	AgentCoreEvaluationRoleArn: *string,
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudwatchSpace.CloudwatchSpaceEncryptionConfiguration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3.cloudwatchSpace.CloudwatchSpaceEncryptionConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1189,7 +1189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchSpace.CloudwatchSpaceEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchspace"
 
 &cloudwatchspace.CloudwatchSpaceEncryptionConfiguration {
 	EncryptionStrategy: *string,
@@ -1241,7 +1241,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchSpace.CloudwatchSpaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchspace"
 
 &cloudwatchspace.CloudwatchSpaceTags {
 	Key: *string,
@@ -1293,7 +1293,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchSpace.CloudwatchSpaceEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchspace"
 
 cloudwatchspace.NewCloudwatchSpaceEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudwatchSpaceEncryptionConfigurationOutputReference
 ```
@@ -1600,7 +1600,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchSpace.CloudwatchSpaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchspace"
 
 cloudwatchspace.NewCloudwatchSpaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudwatchSpaceTagsList
 ```
@@ -1760,7 +1760,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchSpace.CloudwatchSpaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchspace"
 
 cloudwatchspace.NewCloudwatchSpaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudwatchSpaceTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 dataawscccloudwatchalarmmuterule.NewDataAwsccCloudwatchAlarmMuteRule(scope Construct, id *string, config DataAwsccCloudwatchAlarmMuteRuleConfig) DataAwsccCloudwatchAlarmMuteRule
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 dataawscccloudwatchalarmmuterule.DataAwsccCloudwatchAlarmMuteRule_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 dataawscccloudwatchalarmmuterule.DataAwsccCloudwatchAlarmMuteRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudwatchalarmmuterule.DataAwsccCloudwatchAlarmMuteRule_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRule.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 dataawscccloudwatchalarmmuterule.DataAwsccCloudwatchAlarmMuteRule_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudwatchalarmmuterule.DataAwsccCloudwatchAlarmMuteRule_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 dataawscccloudwatchalarmmuterule.DataAwsccCloudwatchAlarmMuteRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 &dataawscccloudwatchalarmmuterule.DataAwsccCloudwatchAlarmMuteRuleConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRuleMuteTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 &dataawscccloudwatchalarmmuterule.DataAwsccCloudwatchAlarmMuteRuleMuteTargets {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatch
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRuleRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 &dataawscccloudwatchalarmmuterule.DataAwsccCloudwatchAlarmMuteRuleRule {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatch
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRuleRuleSchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 &dataawscccloudwatchalarmmuterule.DataAwsccCloudwatchAlarmMuteRuleRuleSchedule {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatch
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRuleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 &dataawscccloudwatchalarmmuterule.DataAwsccCloudwatchAlarmMuteRuleTags {
 
@@ -918,7 +918,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatch
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRuleMuteTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 dataawscccloudwatchalarmmuterule.NewDataAwsccCloudwatchAlarmMuteRuleMuteTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCloudwatchAlarmMuteRuleMuteTargetsOutputReference
 ```
@@ -1178,7 +1178,7 @@ func InternalValue() DataAwsccCloudwatchAlarmMuteRuleMuteTargets
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRuleRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 dataawscccloudwatchalarmmuterule.NewDataAwsccCloudwatchAlarmMuteRuleRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCloudwatchAlarmMuteRuleRuleOutputReference
 ```
@@ -1438,7 +1438,7 @@ func InternalValue() DataAwsccCloudwatchAlarmMuteRuleRule
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRuleRuleScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 dataawscccloudwatchalarmmuterule.NewDataAwsccCloudwatchAlarmMuteRuleRuleScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCloudwatchAlarmMuteRuleRuleScheduleOutputReference
 ```
@@ -1720,7 +1720,7 @@ func InternalValue() DataAwsccCloudwatchAlarmMuteRuleRuleSchedule
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRuleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 dataawscccloudwatchalarmmuterule.NewDataAwsccCloudwatchAlarmMuteRuleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCloudwatchAlarmMuteRuleTagsList
 ```
@@ -1869,7 +1869,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchAlarmMuteRule.DataAwsccCloudwatchAlarmMuteRuleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchalarmmuterule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchalarmmuterule"
 
 dataawscccloudwatchalarmmuterule.NewDataAwsccCloudwatchAlarmMuteRuleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCloudwatchAlarmMuteRuleTagsOutputReference
 ```

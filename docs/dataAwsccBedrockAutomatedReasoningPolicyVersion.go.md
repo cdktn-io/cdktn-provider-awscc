@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicyVersion.DataAwsccBedrockAutomatedReasoningPolicyVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicyversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicyversion"
 
 dataawsccbedrockautomatedreasoningpolicyversion.NewDataAwsccBedrockAutomatedReasoningPolicyVersion(scope Construct, id *string, config DataAwsccBedrockAutomatedReasoningPolicyVersionConfig) DataAwsccBedrockAutomatedReasoningPolicyVersion
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicyVersion.DataAwsccBedrockAutomatedReasoningPolicyVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicyversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicyversion"
 
 dataawsccbedrockautomatedreasoningpolicyversion.DataAwsccBedrockAutomatedReasoningPolicyVersion_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicyVersion.DataAwsccBedrockAutomatedReasoningPolicyVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicyversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicyversion"
 
 dataawsccbedrockautomatedreasoningpolicyversion.DataAwsccBedrockAutomatedReasoningPolicyVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbedrockautomatedreasoningpolicyversion.DataAwsccBedrockAutomatedReasoni
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicyVersion.DataAwsccBedrockAutomatedReasoningPolicyVersion.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicyversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicyversion"
 
 dataawsccbedrockautomatedreasoningpolicyversion.DataAwsccBedrockAutomatedReasoningPolicyVersion_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbedrockautomatedreasoningpolicyversion.DataAwsccBedrockAutomatedReasoni
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicyVersion.DataAwsccBedrockAutomatedReasoningPolicyVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicyversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicyversion"
 
 dataawsccbedrockautomatedreasoningpolicyversion.DataAwsccBedrockAutomatedReasoningPolicyVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicyVersion.DataAwsccBedrockAutomatedReasoningPolicyVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicyversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicyversion"
 
 &dataawsccbedrockautomatedreasoningpolicyversion.DataAwsccBedrockAutomatedReasoningPolicyVersionConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicyVersion.DataAwsccBedrockAutomatedReasoningPolicyVersionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicyversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicyversion"
 
 &dataawsccbedrockautomatedreasoningpolicyversion.DataAwsccBedrockAutomatedReasoningPolicyVersionTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockaut
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicyVersion.DataAwsccBedrockAutomatedReasoningPolicyVersionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicyversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicyversion"
 
 dataawsccbedrockautomatedreasoningpolicyversion.NewDataAwsccBedrockAutomatedReasoningPolicyVersionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBedrockAutomatedReasoningPolicyVersionTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicyVersion.DataAwsccBedrockAutomatedReasoningPolicyVersionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicyversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicyversion"
 
 dataawsccbedrockautomatedreasoningpolicyversion.NewDataAwsccBedrockAutomatedReasoningPolicyVersionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBedrockAutomatedReasoningPolicyVersionTagsOutputReference
 ```

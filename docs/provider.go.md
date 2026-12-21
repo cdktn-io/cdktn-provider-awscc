@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.provider.AwsccProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/provider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3/provider"
 
 provider.NewAwsccProvider(scope Construct, id *string, config AwsccProviderConfig) AwsccProvider
 ```
@@ -306,7 +306,7 @@ func ResetUserAgent()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.provider.AwsccProvider.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/provider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3/provider"
 
 provider.AwsccProvider_IsConstruct(x interface{}) *bool
 ```
@@ -338,7 +338,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.provider.AwsccProvider.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/provider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3/provider"
 
 provider.AwsccProvider_IsTerraformElement(x interface{}) *bool
 ```
@@ -352,7 +352,7 @@ provider.AwsccProvider_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformProvider` <a name="IsTerraformProvider" id="@cdktn/provider-awscc.provider.AwsccProvider.isTerraformProvider"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/provider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3/provider"
 
 provider.AwsccProvider_IsTerraformProvider(x interface{}) *bool
 ```
@@ -366,7 +366,7 @@ provider.AwsccProvider_IsTerraformProvider(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.provider.AwsccProvider.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/provider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3/provider"
 
 provider.AwsccProvider_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -969,7 +969,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.provider.AwsccProviderAssumeRole.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/provider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3/provider"
 
 &provider.AwsccProviderAssumeRole {
 	RoleArn: *string,
@@ -1121,7 +1121,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.provider.AwsccProviderAssumeRoleWithWebIdentity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/provider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3/provider"
 
 &provider.AwsccProviderAssumeRoleWithWebIdentity {
 	RoleArn: *string,
@@ -1261,14 +1261,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.provider.AwsccProviderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/provider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3/provider"
 
 &provider.AwsccProviderConfig {
 	AccessKey: *string,
 	Alias: *string,
-	AssumeRole: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.provider.AwsccProviderAssumeRole,
-	AssumeRoleWithWebIdentity: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.provider.AwsccProviderAssumeRoleWithWebIdentity,
-	Endpoints: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.provider.AwsccProviderEndpoints,
+	AssumeRole: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3.provider.AwsccProviderAssumeRole,
+	AssumeRoleWithWebIdentity: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3.provider.AwsccProviderAssumeRoleWithWebIdentity,
+	Endpoints: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3.provider.AwsccProviderEndpoints,
 	HttpProxy: *string,
 	HttpsProxy: *string,
 	Insecure: interface{},
@@ -1617,7 +1617,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.provider.AwsccProviderEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/provider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3/provider"
 
 &provider.AwsccProviderEndpoints {
 	Cloudcontrolapi: *string,
@@ -1699,7 +1699,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.provider.AwsccProviderUserAgent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/provider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v3/provider"
 
 &provider.AwsccProviderUserAgent {
 	ProductName: *string,

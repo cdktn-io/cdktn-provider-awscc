@@ -598,55 +598,11 @@ export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataEnclaveOptions {
 }
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataEnclaveOptionsToTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataEnclaveOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataMonitoringToTerraform(struct);
 }
-
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataEnclaveOptionsToHclTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataEnclaveOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataEnclaveOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2LaunchTemplateLaunchTemplateDataEnclaveOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2LaunchTemplateLaunchTemplateDataEnclaveOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataMonitoringToHclTerraform(struct);
 }
 export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataHibernationOptions {
 }
@@ -899,178 +855,31 @@ export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirement
 }
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorCountToTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorCount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorCountToHclTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorCount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorCount | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorCount | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max - computed: true, optional: false, required: false
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-
-  // min - computed: true, optional: false, required: false
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorTotalMemoryMiB {
 }
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorTotalMemoryMiBToTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorTotalMemoryMiB): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorTotalMemoryMiBToHclTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorTotalMemoryMiB): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorTotalMemoryMiBOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorTotalMemoryMiB | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorTotalMemoryMiB | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max - computed: true, optional: false, required: false
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-
-  // min - computed: true, optional: false, required: false
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsBaselineEbsBandwidthMbps {
 }
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsBaselineEbsBandwidthMbpsToTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsBaselineEbsBandwidthMbps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsBaselineEbsBandwidthMbpsToHclTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsBaselineEbsBandwidthMbps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsBaselineEbsBandwidthMbpsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsBaselineEbsBandwidthMbps | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsBaselineEbsBandwidthMbps | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max - computed: true, optional: false, required: false
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-
-  // min - computed: true, optional: false, required: false
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsBaselinePerformanceFactorsCpuReferences {
 }
@@ -1261,60 +1070,11 @@ export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirement
 }
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryGiBPerVCpuToTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryGiBPerVCpu): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryGiBPerVCpuToHclTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryGiBPerVCpu): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryGiBPerVCpuOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryGiBPerVCpu | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryGiBPerVCpu | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max - computed: true, optional: false, required: false
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-
-  // min - computed: true, optional: false, required: false
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiB {
 }
@@ -1379,237 +1139,41 @@ export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirement
 }
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkBandwidthGbpsToTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkBandwidthGbps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkBandwidthGbpsToHclTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkBandwidthGbps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkBandwidthGbpsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkBandwidthGbps | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkBandwidthGbps | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max - computed: true, optional: false, required: false
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-
-  // min - computed: true, optional: false, required: false
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkInterfaceCount {
 }
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkInterfaceCountToTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkInterfaceCount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkInterfaceCountToHclTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkInterfaceCount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkInterfaceCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkInterfaceCount | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkInterfaceCount | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max - computed: true, optional: false, required: false
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-
-  // min - computed: true, optional: false, required: false
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsTotalLocalStorageGb {
 }
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsTotalLocalStorageGbToTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsTotalLocalStorageGb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsTotalLocalStorageGbToHclTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsTotalLocalStorageGb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsTotalLocalStorageGbOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsTotalLocalStorageGb | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsTotalLocalStorageGb | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max - computed: true, optional: false, required: false
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-
-  // min - computed: true, optional: false, required: false
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsVCpuCount {
 }
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsVCpuCountToTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsVCpuCount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsVCpuCountToHclTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsVCpuCount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsVCpuCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsVCpuCount | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsVCpuCount | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max - computed: true, optional: false, required: false
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-
-  // min - computed: true, optional: false, required: false
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
+  return dataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirements {
 }
@@ -1661,7 +1225,7 @@ export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsOut
   }
 
   // accelerator_count - computed: true, optional: false, required: false
-  private _acceleratorCount = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorCountOutputReference(this, "accelerator_count");
+  private _acceleratorCount = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBOutputReference(this, "accelerator_count");
   public get acceleratorCount() {
     return this._acceleratorCount;
   }
@@ -1677,7 +1241,7 @@ export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsOut
   }
 
   // accelerator_total_memory_mi_b - computed: true, optional: false, required: false
-  private _acceleratorTotalMemoryMiB = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsAcceleratorTotalMemoryMiBOutputReference(this, "accelerator_total_memory_mi_b");
+  private _acceleratorTotalMemoryMiB = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBOutputReference(this, "accelerator_total_memory_mi_b");
   public get acceleratorTotalMemoryMiB() {
     return this._acceleratorTotalMemoryMiB;
   }
@@ -1698,7 +1262,7 @@ export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsOut
   }
 
   // baseline_ebs_bandwidth_mbps - computed: true, optional: false, required: false
-  private _baselineEbsBandwidthMbps = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsBaselineEbsBandwidthMbpsOutputReference(this, "baseline_ebs_bandwidth_mbps");
+  private _baselineEbsBandwidthMbps = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBOutputReference(this, "baseline_ebs_bandwidth_mbps");
   public get baselineEbsBandwidthMbps() {
     return this._baselineEbsBandwidthMbps;
   }
@@ -1745,7 +1309,7 @@ export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsOut
   }
 
   // memory_gi_b_per_v_cpu - computed: true, optional: false, required: false
-  private _memoryGiBPerVCpu = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryGiBPerVCpuOutputReference(this, "memory_gi_b_per_v_cpu");
+  private _memoryGiBPerVCpu = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBOutputReference(this, "memory_gi_b_per_v_cpu");
   public get memoryGiBPerVCpu() {
     return this._memoryGiBPerVCpu;
   }
@@ -1757,13 +1321,13 @@ export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsOut
   }
 
   // network_bandwidth_gbps - computed: true, optional: false, required: false
-  private _networkBandwidthGbps = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkBandwidthGbpsOutputReference(this, "network_bandwidth_gbps");
+  private _networkBandwidthGbps = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBOutputReference(this, "network_bandwidth_gbps");
   public get networkBandwidthGbps() {
     return this._networkBandwidthGbps;
   }
 
   // network_interface_count - computed: true, optional: false, required: false
-  private _networkInterfaceCount = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsNetworkInterfaceCountOutputReference(this, "network_interface_count");
+  private _networkInterfaceCount = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBOutputReference(this, "network_interface_count");
   public get networkInterfaceCount() {
     return this._networkInterfaceCount;
   }
@@ -1784,13 +1348,13 @@ export class DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsOut
   }
 
   // total_local_storage_gb - computed: true, optional: false, required: false
-  private _totalLocalStorageGb = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsTotalLocalStorageGbOutputReference(this, "total_local_storage_gb");
+  private _totalLocalStorageGb = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBOutputReference(this, "total_local_storage_gb");
   public get totalLocalStorageGb() {
     return this._totalLocalStorageGb;
   }
 
   // v_cpu_count - computed: true, optional: false, required: false
-  private _vCpuCount = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsVCpuCountOutputReference(this, "v_cpu_count");
+  private _vCpuCount = new DataAwsccEc2LaunchTemplateLaunchTemplateDataInstanceRequirementsMemoryMiBOutputReference(this, "v_cpu_count");
   public get vCpuCount() {
     return this._vCpuCount;
   }
@@ -2883,162 +2447,21 @@ export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTa
 }
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTagsToTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2LaunchTemplateTagSpecificationsTagsToTerraform(struct);
 }
-
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTagsToHclTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTagsOutputReference {
-    return new DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEc2LaunchTemplateTagSpecificationsTagsToHclTerraform(struct);
 }
 export interface DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecifications {
 }
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsToTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecifications): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2LaunchTemplateTagSpecificationsToTerraform(struct);
 }
-
 
 export function dataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsToHclTerraform(struct?: DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecifications): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecifications | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecifications | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // resource_type - computed: true, optional: false, required: false
-  public get resourceType() {
-    return this.getStringAttribute('resource_type');
-  }
-
-  // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsTagsList(this, "tags", false);
-  public get tags() {
-    return this._tags;
-  }
-}
-
-export class DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsOutputReference {
-    return new DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEc2LaunchTemplateTagSpecificationsToHclTerraform(struct);
 }
 export interface DataAwsccEc2LaunchTemplateLaunchTemplateData {
 }
@@ -3141,7 +2564,7 @@ export class DataAwsccEc2LaunchTemplateLaunchTemplateDataOutputReference extends
   }
 
   // enclave_options - computed: true, optional: false, required: false
-  private _enclaveOptions = new DataAwsccEc2LaunchTemplateLaunchTemplateDataEnclaveOptionsOutputReference(this, "enclave_options");
+  private _enclaveOptions = new DataAwsccEc2LaunchTemplateLaunchTemplateDataMonitoringOutputReference(this, "enclave_options");
   public get enclaveOptions() {
     return this._enclaveOptions;
   }
@@ -3253,7 +2676,7 @@ export class DataAwsccEc2LaunchTemplateLaunchTemplateDataOutputReference extends
   }
 
   // tag_specifications - computed: true, optional: false, required: false
-  private _tagSpecifications = new DataAwsccEc2LaunchTemplateLaunchTemplateDataTagSpecificationsList(this, "tag_specifications", false);
+  private _tagSpecifications = new DataAwsccEc2LaunchTemplateTagSpecificationsList(this, "tag_specifications", false);
   public get tagSpecifications() {
     return this._tagSpecifications;
   }

@@ -77,142 +77,11 @@ export interface RbinRuleExcludeResourceTags {
 }
 
 export function rbinRuleExcludeResourceTagsToTerraform(struct?: RbinRuleExcludeResourceTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    resource_tag_key: cdktn.stringToTerraform(struct!.resourceTagKey),
-    resource_tag_value: cdktn.stringToTerraform(struct!.resourceTagValue),
-  }
+  return rbinRuleResourceTagsToTerraform(struct);
 }
-
 
 export function rbinRuleExcludeResourceTagsToHclTerraform(struct?: RbinRuleExcludeResourceTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    resource_tag_key: {
-      value: cdktn.stringToHclTerraform(struct!.resourceTagKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    resource_tag_value: {
-      value: cdktn.stringToHclTerraform(struct!.resourceTagValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class RbinRuleExcludeResourceTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): RbinRuleExcludeResourceTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resourceTagKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceTagKey = this._resourceTagKey;
-    }
-    if (this._resourceTagValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceTagValue = this._resourceTagValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: RbinRuleExcludeResourceTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._resourceTagKey = undefined;
-      this._resourceTagValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._resourceTagKey = value.resourceTagKey;
-      this._resourceTagValue = value.resourceTagValue;
-    }
-  }
-
-  // resource_tag_key - computed: true, optional: true, required: false
-  private _resourceTagKey?: string; 
-  public get resourceTagKey() {
-    return this.getStringAttribute('resource_tag_key');
-  }
-  public set resourceTagKey(value: string) {
-    this._resourceTagKey = value;
-  }
-  public resetResourceTagKey() {
-    this._resourceTagKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceTagKeyInput() {
-    return this._resourceTagKey;
-  }
-
-  // resource_tag_value - computed: true, optional: true, required: false
-  private _resourceTagValue?: string; 
-  public get resourceTagValue() {
-    return this.getStringAttribute('resource_tag_value');
-  }
-  public set resourceTagValue(value: string) {
-    this._resourceTagValue = value;
-  }
-  public resetResourceTagValue() {
-    this._resourceTagValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceTagValueInput() {
-    return this._resourceTagValue;
-  }
-}
-
-export class RbinRuleExcludeResourceTagsList extends cdktn.ComplexList {
-  public internalValue? : RbinRuleExcludeResourceTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): RbinRuleExcludeResourceTagsOutputReference {
-    return new RbinRuleExcludeResourceTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return rbinRuleResourceTagsToHclTerraform(struct);
 }
 export interface RbinRuleLockConfiguration {
   /**
@@ -864,7 +733,7 @@ export class RbinRule extends cdktn.TerraformResource {
   }
 
   // exclude_resource_tags - computed: true, optional: true, required: false
-  private _excludeResourceTags = new RbinRuleExcludeResourceTagsList(this, "exclude_resource_tags", true);
+  private _excludeResourceTags = new RbinRuleResourceTagsList(this, "exclude_resource_tags", true);
   public get excludeResourceTags() {
     return this._excludeResourceTags;
   }
@@ -875,7 +744,7 @@ export class RbinRule extends cdktn.TerraformResource {
     this._excludeResourceTags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get excludeResourceTagsInput() {
+  public get excludeResourceTagsInput(): RbinRuleExcludeResourceTags[] | cdktn.IResolvable | undefined {
     return this._excludeResourceTags.internalValue;
   }
 
@@ -991,7 +860,7 @@ export class RbinRule extends cdktn.TerraformResource {
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
       description: cdktn.stringToTerraform(this._description),
-      exclude_resource_tags: cdktn.listMapper(rbinRuleExcludeResourceTagsToTerraform, false)(this._excludeResourceTags.internalValue),
+      exclude_resource_tags: cdktn.listMapper(rbinRuleResourceTagsToTerraform, false)(this._excludeResourceTags.internalValue),
       lock_configuration: rbinRuleLockConfigurationToTerraform(this._lockConfiguration.internalValue),
       resource_tags: cdktn.listMapper(rbinRuleResourceTagsToTerraform, false)(this._resourceTags.internalValue),
       resource_type: cdktn.stringToTerraform(this._resourceType),
@@ -1010,10 +879,10 @@ export class RbinRule extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       exclude_resource_tags: {
-        value: cdktn.listMapperHcl(rbinRuleExcludeResourceTagsToHclTerraform, false)(this._excludeResourceTags.internalValue),
+        value: cdktn.listMapperHcl(rbinRuleResourceTagsToHclTerraform, false)(this._excludeResourceTags.internalValue),
         isBlock: true,
         type: "set",
-        storageClassType: "RbinRuleExcludeResourceTagsList",
+        storageClassType: "RbinRuleResourceTagsList",
       },
       lock_configuration: {
         value: rbinRuleLockConfigurationToHclTerraform(this._lockConfiguration.internalValue),

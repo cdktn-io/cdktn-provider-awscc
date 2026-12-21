@@ -1100,142 +1100,11 @@ export interface NetworkfirewallFirewallVpcEndpointSubnetMappings {
 }
 
 export function networkfirewallFirewallVpcEndpointSubnetMappingsToTerraform(struct?: NetworkfirewallFirewallVpcEndpointSubnetMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ip_address_type: cdktn.stringToTerraform(struct!.ipAddressType),
-    subnet_id: cdktn.stringToTerraform(struct!.subnetId),
-  }
+  return networkfirewallFirewallSubnetMappingsToTerraform(struct);
 }
-
 
 export function networkfirewallFirewallVpcEndpointSubnetMappingsToHclTerraform(struct?: NetworkfirewallFirewallVpcEndpointSubnetMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ip_address_type: {
-      value: cdktn.stringToHclTerraform(struct!.ipAddressType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subnet_id: {
-      value: cdktn.stringToHclTerraform(struct!.subnetId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkfirewallFirewallVpcEndpointSubnetMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): NetworkfirewallFirewallVpcEndpointSubnetMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ipAddressType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipAddressType = this._ipAddressType;
-    }
-    if (this._subnetId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subnetId = this._subnetId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkfirewallFirewallVpcEndpointSubnetMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ipAddressType = undefined;
-      this._subnetId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ipAddressType = value.ipAddressType;
-      this._subnetId = value.subnetId;
-    }
-  }
-
-  // ip_address_type - computed: true, optional: true, required: false
-  private _ipAddressType?: string; 
-  public get ipAddressType() {
-    return this.getStringAttribute('ip_address_type');
-  }
-  public set ipAddressType(value: string) {
-    this._ipAddressType = value;
-  }
-  public resetIpAddressType() {
-    this._ipAddressType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipAddressTypeInput() {
-    return this._ipAddressType;
-  }
-
-  // subnet_id - computed: true, optional: true, required: false
-  private _subnetId?: string; 
-  public get subnetId() {
-    return this.getStringAttribute('subnet_id');
-  }
-  public set subnetId(value: string) {
-    this._subnetId = value;
-  }
-  public resetSubnetId() {
-    this._subnetId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subnetIdInput() {
-    return this._subnetId;
-  }
-}
-
-export class NetworkfirewallFirewallVpcEndpointSubnetMappingsList extends cdktn.ComplexList {
-  public internalValue? : NetworkfirewallFirewallVpcEndpointSubnetMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): NetworkfirewallFirewallVpcEndpointSubnetMappingsOutputReference {
-    return new NetworkfirewallFirewallVpcEndpointSubnetMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return networkfirewallFirewallSubnetMappingsToHclTerraform(struct);
 }
 export interface NetworkfirewallFirewallVpcEndpoint {
   /**
@@ -1256,7 +1125,7 @@ export function networkfirewallFirewallVpcEndpointToTerraform(struct?: Networkfi
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    subnet_mappings: cdktn.listMapper(networkfirewallFirewallVpcEndpointSubnetMappingsToTerraform, false)(struct!.subnetMappings),
+    subnet_mappings: cdktn.listMapper(networkfirewallFirewallSubnetMappingsToTerraform, false)(struct!.subnetMappings),
     vpc_id: cdktn.stringToTerraform(struct!.vpcId),
   }
 }
@@ -1269,10 +1138,10 @@ export function networkfirewallFirewallVpcEndpointToHclTerraform(struct?: Networ
   }
   const attrs = {
     subnet_mappings: {
-      value: cdktn.listMapperHcl(networkfirewallFirewallVpcEndpointSubnetMappingsToHclTerraform, false)(struct!.subnetMappings),
+      value: cdktn.listMapperHcl(networkfirewallFirewallSubnetMappingsToHclTerraform, false)(struct!.subnetMappings),
       isBlock: true,
       type: "set",
-      storageClassType: "NetworkfirewallFirewallVpcEndpointSubnetMappingsList",
+      storageClassType: "NetworkfirewallFirewallSubnetMappingsList",
     },
     vpc_id: {
       value: cdktn.stringToHclTerraform(struct!.vpcId),
@@ -1335,7 +1204,7 @@ export class NetworkfirewallFirewallVpcEndpointOutputReference extends cdktn.Com
   }
 
   // subnet_mappings - computed: true, optional: true, required: false
-  private _subnetMappings = new NetworkfirewallFirewallVpcEndpointSubnetMappingsList(this, "subnet_mappings", true);
+  private _subnetMappings = new NetworkfirewallFirewallSubnetMappingsList(this, "subnet_mappings", true);
   public get subnetMappings() {
     return this._subnetMappings;
   }
@@ -1346,7 +1215,7 @@ export class NetworkfirewallFirewallVpcEndpointOutputReference extends cdktn.Com
     this._subnetMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get subnetMappingsInput() {
+  public get subnetMappingsInput(): NetworkfirewallFirewallVpcEndpointSubnetMappings[] | cdktn.IResolvable | undefined {
     return this._subnetMappings.internalValue;
   }
 

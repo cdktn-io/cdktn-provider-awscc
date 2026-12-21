@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVoiceidDomains.DataAwsccVoiceidDomains.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomains"
 
 dataawsccvoiceiddomains.NewDataAwsccVoiceidDomains(scope Construct, id *string, config DataAwsccVoiceidDomainsConfig) DataAwsccVoiceidDomains
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccVoiceidDomains.DataAwsccVoiceidDomains.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomains"
 
 dataawsccvoiceiddomains.DataAwsccVoiceidDomains_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccVoiceidDomains.DataAwsccVoiceidDomains.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomains"
 
 dataawsccvoiceiddomains.DataAwsccVoiceidDomains_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccvoiceiddomains.DataAwsccVoiceidDomains_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccVoiceidDomains.DataAwsccVoiceidDomains.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomains"
 
 dataawsccvoiceiddomains.DataAwsccVoiceidDomains_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccvoiceiddomains.DataAwsccVoiceidDomains_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccVoiceidDomains.DataAwsccVoiceidDomains.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomains"
 
 dataawsccvoiceiddomains.DataAwsccVoiceidDomains_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVoiceidDomains.DataAwsccVoiceidDomainsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomains"
 
 &dataawsccvoiceiddomains.DataAwsccVoiceidDomainsConfig {
 	Connection: interface{},

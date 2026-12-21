@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomains.DataAwsccEc2TransitGatewayMulticastDomains.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomains"
 
 dataawsccec2transitgatewaymulticastdomains.NewDataAwsccEc2TransitGatewayMulticastDomains(scope Construct, id *string, config DataAwsccEc2TransitGatewayMulticastDomainsConfig) DataAwsccEc2TransitGatewayMulticastDomains
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomains.DataAwsccEc2TransitGatewayMulticastDomains.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomains"
 
 dataawsccec2transitgatewaymulticastdomains.DataAwsccEc2TransitGatewayMulticastDomains_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomains.DataAwsccEc2TransitGatewayMulticastDomains.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomains"
 
 dataawsccec2transitgatewaymulticastdomains.DataAwsccEc2TransitGatewayMulticastDomains_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2transitgatewaymulticastdomains.DataAwsccEc2TransitGatewayMulticastDo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomains.DataAwsccEc2TransitGatewayMulticastDomains.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomains"
 
 dataawsccec2transitgatewaymulticastdomains.DataAwsccEc2TransitGatewayMulticastDomains_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2transitgatewaymulticastdomains.DataAwsccEc2TransitGatewayMulticastDo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomains.DataAwsccEc2TransitGatewayMulticastDomains.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomains"
 
 dataawsccec2transitgatewaymulticastdomains.DataAwsccEc2TransitGatewayMulticastDomains_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomains.DataAwsccEc2TransitGatewayMulticastDomainsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomains"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomains"
 
 &dataawsccec2transitgatewaymulticastdomains.DataAwsccEc2TransitGatewayMulticastDomainsConfig {
 	Connection: interface{},

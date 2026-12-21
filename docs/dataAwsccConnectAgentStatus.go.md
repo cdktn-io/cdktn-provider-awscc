@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectAgentStatus.DataAwsccConnectAgentStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectagentstatus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectagentstatus"
 
 dataawsccconnectagentstatus.NewDataAwsccConnectAgentStatus(scope Construct, id *string, config DataAwsccConnectAgentStatusConfig) DataAwsccConnectAgentStatus
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectAgentStatus.DataAwsccConnectAgentStatus.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectagentstatus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectagentstatus"
 
 dataawsccconnectagentstatus.DataAwsccConnectAgentStatus_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectAgentStatus.DataAwsccConnectAgentStatus.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectagentstatus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectagentstatus"
 
 dataawsccconnectagentstatus.DataAwsccConnectAgentStatus_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectagentstatus.DataAwsccConnectAgentStatus_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectAgentStatus.DataAwsccConnectAgentStatus.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectagentstatus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectagentstatus"
 
 dataawsccconnectagentstatus.DataAwsccConnectAgentStatus_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectagentstatus.DataAwsccConnectAgentStatus_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectAgentStatus.DataAwsccConnectAgentStatus.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectagentstatus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectagentstatus"
 
 dataawsccconnectagentstatus.DataAwsccConnectAgentStatus_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectAgentStatus.DataAwsccConnectAgentStatusConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectagentstatus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectagentstatus"
 
 &dataawsccconnectagentstatus.DataAwsccConnectAgentStatusConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectAgentStatus.DataAwsccConnectAgentStatusTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectagentstatus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectagentstatus"
 
 &dataawsccconnectagentstatus.DataAwsccConnectAgentStatusTags {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectage
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectAgentStatus.DataAwsccConnectAgentStatusTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectagentstatus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectagentstatus"
 
 dataawsccconnectagentstatus.NewDataAwsccConnectAgentStatusTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConnectAgentStatusTagsList
 ```
@@ -1028,7 +1028,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectAgentStatus.DataAwsccConnectAgentStatusTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectagentstatus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectagentstatus"
 
 dataawsccconnectagentstatus.NewDataAwsccConnectAgentStatusTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConnectAgentStatusTagsOutputReference
 ```

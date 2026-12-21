@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationConfigurations.DataAwsccNotificationsNotificationConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationconfigurations"
 
 dataawsccnotificationsnotificationconfigurations.NewDataAwsccNotificationsNotificationConfigurations(scope Construct, id *string, config DataAwsccNotificationsNotificationConfigurationsConfig) DataAwsccNotificationsNotificationConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationConfigurations.DataAwsccNotificationsNotificationConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationconfigurations"
 
 dataawsccnotificationsnotificationconfigurations.DataAwsccNotificationsNotificationConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationConfigurations.DataAwsccNotificationsNotificationConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationconfigurations"
 
 dataawsccnotificationsnotificationconfigurations.DataAwsccNotificationsNotificationConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnotificationsnotificationconfigurations.DataAwsccNotificationsNotificat
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationConfigurations.DataAwsccNotificationsNotificationConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationconfigurations"
 
 dataawsccnotificationsnotificationconfigurations.DataAwsccNotificationsNotificationConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnotificationsnotificationconfigurations.DataAwsccNotificationsNotificat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationConfigurations.DataAwsccNotificationsNotificationConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationconfigurations"
 
 dataawsccnotificationsnotificationconfigurations.DataAwsccNotificationsNotificationConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationConfigurations.DataAwsccNotificationsNotificationConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationconfigurations"
 
 &dataawsccnotificationsnotificationconfigurations.DataAwsccNotificationsNotificationConfigurationsConfig {
 	Connection: interface{},

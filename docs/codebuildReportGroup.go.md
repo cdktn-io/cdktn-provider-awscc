@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 codebuildreportgroup.NewCodebuildReportGroup(scope Construct, id *string, config CodebuildReportGroupConfig) CodebuildReportGroup
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 codebuildreportgroup.CodebuildReportGroup_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 codebuildreportgroup.CodebuildReportGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ codebuildreportgroup.CodebuildReportGroup_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 codebuildreportgroup.CodebuildReportGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ codebuildreportgroup.CodebuildReportGroup_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 codebuildreportgroup.CodebuildReportGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -903,7 +903,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 &codebuildreportgroup.CodebuildReportGroupConfig {
 	Connection: interface{},
@@ -913,7 +913,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgrou
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ExportConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.codebuildReportGroup.CodebuildReportGroupExportConfig,
+	ExportConfig: github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3.codebuildReportGroup.CodebuildReportGroupExportConfig,
 	Type: *string,
 	DeleteReports: interface{},
 	Name: *string,
@@ -1075,11 +1075,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroupExportConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 &codebuildreportgroup.CodebuildReportGroupExportConfig {
 	ExportConfigType: *string,
-	S3Destination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.codebuildReportGroup.CodebuildReportGroupExportConfigS3Destination,
+	S3Destination: github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3.codebuildReportGroup.CodebuildReportGroupExportConfigS3Destination,
 }
 ```
 
@@ -1121,7 +1121,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroupExportConfigS3Destination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 &codebuildreportgroup.CodebuildReportGroupExportConfigS3Destination {
 	Bucket: *string,
@@ -1223,7 +1223,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 &codebuildreportgroup.CodebuildReportGroupTags {
 	Key: *string,
@@ -1271,7 +1271,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroupExportConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 codebuildreportgroup.NewCodebuildReportGroupExportConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CodebuildReportGroupExportConfigOutputReference
 ```
@@ -1584,7 +1584,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroupExportConfigS3DestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 codebuildreportgroup.NewCodebuildReportGroupExportConfigS3DestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CodebuildReportGroupExportConfigS3DestinationOutputReference
 ```
@@ -2007,7 +2007,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 codebuildreportgroup.NewCodebuildReportGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CodebuildReportGroupTagsList
 ```
@@ -2167,7 +2167,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codebuildReportGroup.CodebuildReportGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codebuildreportgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codebuild/v3/codebuildreportgroup"
 
 codebuildreportgroup.NewCodebuildReportGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CodebuildReportGroupTagsOutputReference
 ```

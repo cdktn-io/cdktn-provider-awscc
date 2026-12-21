@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2EipAssociation.Ec2EipAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2eipassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2eipassociation"
 
 ec2eipassociation.NewEc2EipAssociation(scope Construct, id *string, config Ec2EipAssociationConfig) Ec2EipAssociation
 ```
@@ -470,7 +470,7 @@ func ResetPrivateIpAddress()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2EipAssociation.Ec2EipAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2eipassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2eipassociation"
 
 ec2eipassociation.Ec2EipAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2EipAssociation.Ec2EipAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2eipassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2eipassociation"
 
 ec2eipassociation.Ec2EipAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ ec2eipassociation.Ec2EipAssociation_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2EipAssociation.Ec2EipAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2eipassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2eipassociation"
 
 ec2eipassociation.Ec2EipAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -530,7 +530,7 @@ ec2eipassociation.Ec2EipAssociation_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2EipAssociation.Ec2EipAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2eipassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2eipassociation"
 
 ec2eipassociation.Ec2EipAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -891,7 +891,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2EipAssociation.Ec2EipAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2eipassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2eipassociation"
 
 &ec2eipassociation.Ec2EipAssociationConfig {
 	Connection: interface{},

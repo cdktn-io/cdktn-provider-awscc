@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2LoadBalancers.DataAwsccElasticloadbalancingv2LoadBalancers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2loadbalancers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2loadbalancers"
 
 dataawsccelasticloadbalancingv2loadbalancers.NewDataAwsccElasticloadbalancingv2LoadBalancers(scope Construct, id *string, config DataAwsccElasticloadbalancingv2LoadBalancersConfig) DataAwsccElasticloadbalancingv2LoadBalancers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2LoadBalancers.DataAwsccElasticloadbalancingv2LoadBalancers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2loadbalancers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2loadbalancers"
 
 dataawsccelasticloadbalancingv2loadbalancers.DataAwsccElasticloadbalancingv2LoadBalancers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2LoadBalancers.DataAwsccElasticloadbalancingv2LoadBalancers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2loadbalancers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2loadbalancers"
 
 dataawsccelasticloadbalancingv2loadbalancers.DataAwsccElasticloadbalancingv2LoadBalancers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccelasticloadbalancingv2loadbalancers.DataAwsccElasticloadbalancingv2Load
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2LoadBalancers.DataAwsccElasticloadbalancingv2LoadBalancers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2loadbalancers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2loadbalancers"
 
 dataawsccelasticloadbalancingv2loadbalancers.DataAwsccElasticloadbalancingv2LoadBalancers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccelasticloadbalancingv2loadbalancers.DataAwsccElasticloadbalancingv2Load
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2LoadBalancers.DataAwsccElasticloadbalancingv2LoadBalancers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2loadbalancers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2loadbalancers"
 
 dataawsccelasticloadbalancingv2loadbalancers.DataAwsccElasticloadbalancingv2LoadBalancers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingv2LoadBalancers.DataAwsccElasticloadbalancingv2LoadBalancersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingv2loadbalancers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/dataawsccelasticloadbalancingv2loadbalancers"
 
 &dataawsccelasticloadbalancingv2loadbalancers.DataAwsccElasticloadbalancingv2LoadBalancersConfig {
 	Connection: interface{},

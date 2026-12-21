@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configStoredQuery.ConfigStoredQuery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configstoredquery"
 
 configstoredquery.NewConfigStoredQuery(scope Construct, id *string, config ConfigStoredQueryConfig) ConfigStoredQuery
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.configStoredQuery.ConfigStoredQuery.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configstoredquery"
 
 configstoredquery.ConfigStoredQuery_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.configStoredQuery.ConfigStoredQuery.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configstoredquery"
 
 configstoredquery.ConfigStoredQuery_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ configstoredquery.ConfigStoredQuery_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.configStoredQuery.ConfigStoredQuery.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configstoredquery"
 
 configstoredquery.ConfigStoredQuery_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ configstoredquery.ConfigStoredQuery_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.configStoredQuery.ConfigStoredQuery.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configstoredquery"
 
 configstoredquery.ConfigStoredQuery_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configStoredQuery.ConfigStoredQueryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configstoredquery"
 
 &configstoredquery.ConfigStoredQueryConfig {
 	Connection: interface{},
@@ -1032,7 +1032,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configStoredQuery.ConfigStoredQueryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configstoredquery"
 
 &configstoredquery.ConfigStoredQueryTags {
 	Key: *string,
@@ -1088,7 +1088,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configStoredQuery.ConfigStoredQueryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configstoredquery"
 
 configstoredquery.NewConfigStoredQueryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConfigStoredQueryTagsList
 ```
@@ -1248,7 +1248,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configStoredQuery.ConfigStoredQueryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configstoredquery"
 
 configstoredquery.NewConfigStoredQueryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConfigStoredQueryTagsOutputReference
 ```

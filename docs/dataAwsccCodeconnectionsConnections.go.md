@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeconnectionsConnections.DataAwsccCodeconnectionsConnections.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeconnectionsconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/dataawscccodeconnectionsconnections"
 
 dataawscccodeconnectionsconnections.NewDataAwsccCodeconnectionsConnections(scope Construct, id *string, config DataAwsccCodeconnectionsConnectionsConfig) DataAwsccCodeconnectionsConnections
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodeconnectionsConnections.DataAwsccCodeconnectionsConnections.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeconnectionsconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/dataawscccodeconnectionsconnections"
 
 dataawscccodeconnectionsconnections.DataAwsccCodeconnectionsConnections_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodeconnectionsConnections.DataAwsccCodeconnectionsConnections.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeconnectionsconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/dataawscccodeconnectionsconnections"
 
 dataawscccodeconnectionsconnections.DataAwsccCodeconnectionsConnections_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodeconnectionsconnections.DataAwsccCodeconnectionsConnections_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodeconnectionsConnections.DataAwsccCodeconnectionsConnections.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeconnectionsconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/dataawscccodeconnectionsconnections"
 
 dataawscccodeconnectionsconnections.DataAwsccCodeconnectionsConnections_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodeconnectionsconnections.DataAwsccCodeconnectionsConnections_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodeconnectionsConnections.DataAwsccCodeconnectionsConnections.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeconnectionsconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/dataawscccodeconnectionsconnections"
 
 dataawscccodeconnectionsconnections.DataAwsccCodeconnectionsConnections_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodeconnectionsConnections.DataAwsccCodeconnectionsConnectionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeconnectionsconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/dataawscccodeconnectionsconnections"
 
 &dataawscccodeconnectionsconnections.DataAwsccCodeconnectionsConnectionsConfig {
 	Connection: interface{},

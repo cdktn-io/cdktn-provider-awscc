@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDeadlineMeteredProduct.DataAwsccDeadlineMeteredProduct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemeteredproduct"
 
 dataawsccdeadlinemeteredproduct.NewDataAwsccDeadlineMeteredProduct(scope Construct, id *string, config DataAwsccDeadlineMeteredProductConfig) DataAwsccDeadlineMeteredProduct
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDeadlineMeteredProduct.DataAwsccDeadlineMeteredProduct.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemeteredproduct"
 
 dataawsccdeadlinemeteredproduct.DataAwsccDeadlineMeteredProduct_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDeadlineMeteredProduct.DataAwsccDeadlineMeteredProduct.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemeteredproduct"
 
 dataawsccdeadlinemeteredproduct.DataAwsccDeadlineMeteredProduct_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdeadlinemeteredproduct.DataAwsccDeadlineMeteredProduct_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDeadlineMeteredProduct.DataAwsccDeadlineMeteredProduct.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemeteredproduct"
 
 dataawsccdeadlinemeteredproduct.DataAwsccDeadlineMeteredProduct_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdeadlinemeteredproduct.DataAwsccDeadlineMeteredProduct_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDeadlineMeteredProduct.DataAwsccDeadlineMeteredProduct.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemeteredproduct"
 
 dataawsccdeadlinemeteredproduct.DataAwsccDeadlineMeteredProduct_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDeadlineMeteredProduct.DataAwsccDeadlineMeteredProductConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinemeteredproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinemeteredproduct"
 
 &dataawsccdeadlinemeteredproduct.DataAwsccDeadlineMeteredProductConfig {
 	Connection: interface{},

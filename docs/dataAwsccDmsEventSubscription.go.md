@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsEventSubscription.DataAwsccDmsEventSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmseventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmseventsubscription"
 
 dataawsccdmseventsubscription.NewDataAwsccDmsEventSubscription(scope Construct, id *string, config DataAwsccDmsEventSubscriptionConfig) DataAwsccDmsEventSubscription
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDmsEventSubscription.DataAwsccDmsEventSubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmseventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmseventsubscription"
 
 dataawsccdmseventsubscription.DataAwsccDmsEventSubscription_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDmsEventSubscription.DataAwsccDmsEventSubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmseventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmseventsubscription"
 
 dataawsccdmseventsubscription.DataAwsccDmsEventSubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdmseventsubscription.DataAwsccDmsEventSubscription_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDmsEventSubscription.DataAwsccDmsEventSubscription.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmseventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmseventsubscription"
 
 dataawsccdmseventsubscription.DataAwsccDmsEventSubscription_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdmseventsubscription.DataAwsccDmsEventSubscription_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDmsEventSubscription.DataAwsccDmsEventSubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmseventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmseventsubscription"
 
 dataawsccdmseventsubscription.DataAwsccDmsEventSubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDmsEventSubscription.DataAwsccDmsEventSubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmseventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmseventsubscription"
 
 &dataawsccdmseventsubscription.DataAwsccDmsEventSubscriptionConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDmsEventSubscription.DataAwsccDmsEventSubscriptionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmseventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmseventsubscription"
 
 &dataawsccdmseventsubscription.DataAwsccDmsEventSubscriptionTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmseventsu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsEventSubscription.DataAwsccDmsEventSubscriptionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmseventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmseventsubscription"
 
 dataawsccdmseventsubscription.NewDataAwsccDmsEventSubscriptionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDmsEventSubscriptionTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsEventSubscription.DataAwsccDmsEventSubscriptionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmseventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmseventsubscription"
 
 dataawsccdmseventsubscription.NewDataAwsccDmsEventSubscriptionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDmsEventSubscriptionTagsOutputReference
 ```

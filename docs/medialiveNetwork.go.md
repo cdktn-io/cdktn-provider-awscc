@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 medialivenetwork.NewMedialiveNetwork(scope Construct, id *string, config MedialiveNetworkConfig) MedialiveNetwork
 ```
@@ -488,7 +488,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetwork.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 medialivenetwork.MedialiveNetwork_IsConstruct(x interface{}) *bool
 ```
@@ -520,7 +520,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetwork.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 medialivenetwork.MedialiveNetwork_IsTerraformElement(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ medialivenetwork.MedialiveNetwork_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetwork.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 medialivenetwork.MedialiveNetwork_IsTerraformResource(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ medialivenetwork.MedialiveNetwork_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetwork.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 medialivenetwork.MedialiveNetwork_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -920,7 +920,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 &medialivenetwork.MedialiveNetworkConfig {
 	Connection: interface{},
@@ -1086,7 +1086,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetworkIpPools.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 &medialivenetwork.MedialiveNetworkIpPools {
 	Cidr: *string,
@@ -1120,7 +1120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetworkRoutes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 &medialivenetwork.MedialiveNetworkRoutes {
 	Cidr: *string,
@@ -1170,7 +1170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetworkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 &medialivenetwork.MedialiveNetworkTags {
 	Key: *string,
@@ -1218,7 +1218,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetworkIpPoolsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 medialivenetwork.NewMedialiveNetworkIpPoolsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MedialiveNetworkIpPoolsList
 ```
@@ -1378,7 +1378,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetworkIpPoolsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 medialivenetwork.NewMedialiveNetworkIpPoolsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MedialiveNetworkIpPoolsOutputReference
 ```
@@ -1674,7 +1674,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetworkRoutesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 medialivenetwork.NewMedialiveNetworkRoutesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MedialiveNetworkRoutesList
 ```
@@ -1834,7 +1834,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetworkRoutesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 medialivenetwork.NewMedialiveNetworkRoutesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MedialiveNetworkRoutesOutputReference
 ```
@@ -2159,7 +2159,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetworkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 medialivenetwork.NewMedialiveNetworkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MedialiveNetworkTagsList
 ```
@@ -2319,7 +2319,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNetwork.MedialiveNetworkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivenetwork"
 
 medialivenetwork.NewMedialiveNetworkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MedialiveNetworkTagsOutputReference
 ```

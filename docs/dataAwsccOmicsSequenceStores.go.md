@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsSequenceStores.DataAwsccOmicsSequenceStores.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicssequencestores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicssequencestores"
 
 dataawsccomicssequencestores.NewDataAwsccOmicsSequenceStores(scope Construct, id *string, config DataAwsccOmicsSequenceStoresConfig) DataAwsccOmicsSequenceStores
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOmicsSequenceStores.DataAwsccOmicsSequenceStores.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicssequencestores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicssequencestores"
 
 dataawsccomicssequencestores.DataAwsccOmicsSequenceStores_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOmicsSequenceStores.DataAwsccOmicsSequenceStores.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicssequencestores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicssequencestores"
 
 dataawsccomicssequencestores.DataAwsccOmicsSequenceStores_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccomicssequencestores.DataAwsccOmicsSequenceStores_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOmicsSequenceStores.DataAwsccOmicsSequenceStores.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicssequencestores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicssequencestores"
 
 dataawsccomicssequencestores.DataAwsccOmicsSequenceStores_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccomicssequencestores.DataAwsccOmicsSequenceStores_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOmicsSequenceStores.DataAwsccOmicsSequenceStores.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicssequencestores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicssequencestores"
 
 dataawsccomicssequencestores.DataAwsccOmicsSequenceStores_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsSequenceStores.DataAwsccOmicsSequenceStoresConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicssequencestores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicssequencestores"
 
 &dataawsccomicssequencestores.DataAwsccOmicsSequenceStoresConfig {
 	Connection: interface{},

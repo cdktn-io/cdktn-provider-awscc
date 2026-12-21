@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ceAnomalyMonitor.CeAnomalyMonitor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalymonitor"
 
 ceanomalymonitor.NewCeAnomalyMonitor(scope Construct, id *string, config CeAnomalyMonitorConfig) CeAnomalyMonitor
 ```
@@ -469,7 +469,7 @@ func ResetResourceTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ceAnomalyMonitor.CeAnomalyMonitor.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalymonitor"
 
 ceanomalymonitor.CeAnomalyMonitor_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ceAnomalyMonitor.CeAnomalyMonitor.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalymonitor"
 
 ceanomalymonitor.CeAnomalyMonitor_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ceanomalymonitor.CeAnomalyMonitor_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ceAnomalyMonitor.CeAnomalyMonitor.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalymonitor"
 
 ceanomalymonitor.CeAnomalyMonitor_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ ceanomalymonitor.CeAnomalyMonitor_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ceAnomalyMonitor.CeAnomalyMonitor.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalymonitor"
 
 ceanomalymonitor.CeAnomalyMonitor_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -934,7 +934,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ceAnomalyMonitor.CeAnomalyMonitorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalymonitor"
 
 &ceanomalymonitor.CeAnomalyMonitorConfig {
 	Connection: interface{},
@@ -1112,7 +1112,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ceAnomalyMonitor.CeAnomalyMonitorResourceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalymonitor"
 
 &ceanomalymonitor.CeAnomalyMonitorResourceTags {
 	Key: *string,
@@ -1164,7 +1164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ceAnomalyMonitor.CeAnomalyMonitorResourceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalymonitor"
 
 ceanomalymonitor.NewCeAnomalyMonitorResourceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CeAnomalyMonitorResourceTagsList
 ```
@@ -1324,7 +1324,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ceAnomalyMonitor.CeAnomalyMonitorResourceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ceanomalymonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/ceanomalymonitor"
 
 ceanomalymonitor.NewCeAnomalyMonitorResourceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CeAnomalyMonitorResourceTagsOutputReference
 ```

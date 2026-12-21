@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediaconnectFlowOutputs.DataAwsccMediaconnectFlowOutputs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectflowoutputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectflowoutputs"
 
 dataawsccmediaconnectflowoutputs.NewDataAwsccMediaconnectFlowOutputs(scope Construct, id *string, config DataAwsccMediaconnectFlowOutputsConfig) DataAwsccMediaconnectFlowOutputs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediaconnectFlowOutputs.DataAwsccMediaconnectFlowOutputs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectflowoutputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectflowoutputs"
 
 dataawsccmediaconnectflowoutputs.DataAwsccMediaconnectFlowOutputs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediaconnectFlowOutputs.DataAwsccMediaconnectFlowOutputs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectflowoutputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectflowoutputs"
 
 dataawsccmediaconnectflowoutputs.DataAwsccMediaconnectFlowOutputs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediaconnectflowoutputs.DataAwsccMediaconnectFlowOutputs_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediaconnectFlowOutputs.DataAwsccMediaconnectFlowOutputs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectflowoutputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectflowoutputs"
 
 dataawsccmediaconnectflowoutputs.DataAwsccMediaconnectFlowOutputs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediaconnectflowoutputs.DataAwsccMediaconnectFlowOutputs_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediaconnectFlowOutputs.DataAwsccMediaconnectFlowOutputs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectflowoutputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectflowoutputs"
 
 dataawsccmediaconnectflowoutputs.DataAwsccMediaconnectFlowOutputs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediaconnectFlowOutputs.DataAwsccMediaconnectFlowOutputsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectflowoutputs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectflowoutputs"
 
 &dataawsccmediaconnectflowoutputs.DataAwsccMediaconnectFlowOutputsConfig {
 	Connection: interface{},

@@ -2214,171 +2214,11 @@ export interface CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroup {
 }
 
 export function codedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroupToTerraform(struct?: CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return codedeployDeploymentGroupEc2TagFiltersToTerraform(struct);
 }
-
 
 export function codedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroupToHclTerraform(struct?: CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroupOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroup | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroup | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroupList extends cdktn.ComplexList {
-  public internalValue? : CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroup[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroupOutputReference {
-    return new CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroupOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codedeployDeploymentGroupEc2TagFiltersToHclTerraform(struct);
 }
 export interface CodedeployDeploymentGroupEc2TagSetEc2TagSetListStruct {
   /**
@@ -2395,7 +2235,7 @@ export function codedeployDeploymentGroupEc2TagSetEc2TagSetListStructToTerraform
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    ec_2_tag_group: cdktn.listMapper(codedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroupToTerraform, false)(struct!.ec2TagGroup),
+    ec_2_tag_group: cdktn.listMapper(codedeployDeploymentGroupEc2TagFiltersToTerraform, false)(struct!.ec2TagGroup),
   }
 }
 
@@ -2407,10 +2247,10 @@ export function codedeployDeploymentGroupEc2TagSetEc2TagSetListStructToHclTerraf
   }
   const attrs = {
     ec_2_tag_group: {
-      value: cdktn.listMapperHcl(codedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroupToHclTerraform, false)(struct!.ec2TagGroup),
+      value: cdktn.listMapperHcl(codedeployDeploymentGroupEc2TagFiltersToHclTerraform, false)(struct!.ec2TagGroup),
       isBlock: true,
       type: "list",
-      storageClassType: "CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroupList",
+      storageClassType: "CodedeployDeploymentGroupEc2TagFiltersList",
     },
   };
 
@@ -2463,7 +2303,7 @@ export class CodedeployDeploymentGroupEc2TagSetEc2TagSetListStructOutputReferenc
   }
 
   // ec_2_tag_group - computed: true, optional: true, required: false
-  private _ec2TagGroup = new CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroupList(this, "ec_2_tag_group", false);
+  private _ec2TagGroup = new CodedeployDeploymentGroupEc2TagFiltersList(this, "ec_2_tag_group", false);
   public get ec2TagGroup() {
     return this._ec2TagGroup;
   }
@@ -2474,7 +2314,7 @@ export class CodedeployDeploymentGroupEc2TagSetEc2TagSetListStructOutputReferenc
     this._ec2TagGroup.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ec2TagGroupInput() {
+  public get ec2TagGroupInput(): CodedeployDeploymentGroupEc2TagSetEc2TagSetListEc2TagGroup[] | cdktn.IResolvable | undefined {
     return this._ec2TagGroup.internalValue;
   }
 }
@@ -2757,113 +2597,11 @@ export interface CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStruct {
 }
 
 export function codedeployDeploymentGroupLoadBalancerInfoElbInfoListStructToTerraform(struct?: CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return codedeployDeploymentGroupAlarmConfigurationAlarmsToTerraform(struct);
 }
-
 
 export function codedeployDeploymentGroupLoadBalancerInfoElbInfoListStructToHclTerraform(struct?: CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStructList extends cdktn.ComplexList {
-  public internalValue? : CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStructOutputReference {
-    return new CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codedeployDeploymentGroupAlarmConfigurationAlarmsToHclTerraform(struct);
 }
 export interface CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStruct {
   /**
@@ -2875,113 +2613,11 @@ export interface CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStr
 }
 
 export function codedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStructToTerraform(struct?: CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return codedeployDeploymentGroupAlarmConfigurationAlarmsToTerraform(struct);
 }
-
 
 export function codedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStructToHclTerraform(struct?: CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStructList extends cdktn.ComplexList {
-  public internalValue? : CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStructOutputReference {
-    return new CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codedeployDeploymentGroupAlarmConfigurationAlarmsToHclTerraform(struct);
 }
 export interface CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListProdTrafficRoute {
   /**
@@ -3089,113 +2725,11 @@ export interface CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoLis
 }
 
 export function codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroupsToTerraform(struct?: CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroups | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return codedeployDeploymentGroupAlarmConfigurationAlarmsToTerraform(struct);
 }
-
 
 export function codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroupsToHclTerraform(struct?: CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroups | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroupsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroups | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroups | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroupsList extends cdktn.ComplexList {
-  public internalValue? : CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroups[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroupsOutputReference {
-    return new CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroupsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codedeployDeploymentGroupAlarmConfigurationAlarmsToHclTerraform(struct);
 }
 export interface CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRoute {
   /**
@@ -3207,91 +2741,11 @@ export interface CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoLis
 }
 
 export function codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRouteToTerraform(struct?: CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRoute | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    listener_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.listenerArns),
-  }
+  return codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListProdTrafficRouteToTerraform(struct);
 }
-
 
 export function codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRouteToHclTerraform(struct?: CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRoute | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    listener_arns: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.listenerArns),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRouteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRoute | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._listenerArns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.listenerArns = this._listenerArns;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRoute | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._listenerArns = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._listenerArns = value.listenerArns;
-    }
-  }
-
-  // listener_arns - computed: true, optional: true, required: false
-  private _listenerArns?: string[]; 
-  public get listenerArns() {
-    return this.getListAttribute('listener_arns');
-  }
-  public set listenerArns(value: string[]) {
-    this._listenerArns = value;
-  }
-  public resetListenerArns() {
-    this._listenerArns = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get listenerArnsInput() {
-    return this._listenerArns;
-  }
+  return codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListProdTrafficRouteToHclTerraform(struct);
 }
 export interface CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListStruct {
   /**
@@ -3321,8 +2775,8 @@ export function codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoList
   }
   return {
     prod_traffic_route: codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListProdTrafficRouteToTerraform(struct!.prodTrafficRoute),
-    target_groups: cdktn.listMapper(codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroupsToTerraform, false)(struct!.targetGroups),
-    test_traffic_route: codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRouteToTerraform(struct!.testTrafficRoute),
+    target_groups: cdktn.listMapper(codedeployDeploymentGroupAlarmConfigurationAlarmsToTerraform, false)(struct!.targetGroups),
+    test_traffic_route: codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListProdTrafficRouteToTerraform(struct!.testTrafficRoute),
   }
 }
 
@@ -3340,16 +2794,16 @@ export function codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoList
       storageClassType: "CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListProdTrafficRoute",
     },
     target_groups: {
-      value: cdktn.listMapperHcl(codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroupsToHclTerraform, false)(struct!.targetGroups),
+      value: cdktn.listMapperHcl(codedeployDeploymentGroupAlarmConfigurationAlarmsToHclTerraform, false)(struct!.targetGroups),
       isBlock: true,
       type: "list",
-      storageClassType: "CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroupsList",
+      storageClassType: "CodedeployDeploymentGroupAlarmConfigurationAlarmsList",
     },
     test_traffic_route: {
-      value: codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRouteToHclTerraform(struct!.testTrafficRoute),
+      value: codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListProdTrafficRouteToHclTerraform(struct!.testTrafficRoute),
       isBlock: true,
       type: "struct",
-      storageClassType: "CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRoute",
+      storageClassType: "CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListProdTrafficRoute",
     },
   };
 
@@ -3430,7 +2884,7 @@ export class CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListStr
   }
 
   // target_groups - computed: true, optional: true, required: false
-  private _targetGroups = new CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroupsList(this, "target_groups", false);
+  private _targetGroups = new CodedeployDeploymentGroupAlarmConfigurationAlarmsList(this, "target_groups", false);
   public get targetGroups() {
     return this._targetGroups;
   }
@@ -3441,12 +2895,12 @@ export class CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListStr
     this._targetGroups.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get targetGroupsInput() {
+  public get targetGroupsInput(): CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTargetGroups[] | cdktn.IResolvable | undefined {
     return this._targetGroups.internalValue;
   }
 
   // test_traffic_route - computed: true, optional: true, required: false
-  private _testTrafficRoute = new CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRouteOutputReference(this, "test_traffic_route");
+  private _testTrafficRoute = new CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListProdTrafficRouteOutputReference(this, "test_traffic_route");
   public get testTrafficRoute() {
     return this._testTrafficRoute;
   }
@@ -3457,7 +2911,7 @@ export class CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListStr
     this._testTrafficRoute.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get testTrafficRouteInput() {
+  public get testTrafficRouteInput(): CodedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListTestTrafficRoute | cdktn.IResolvable | undefined {
     return this._testTrafficRoute.internalValue;
   }
 }
@@ -3508,8 +2962,8 @@ export function codedeployDeploymentGroupLoadBalancerInfoToTerraform(struct?: Co
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    elb_info_list: cdktn.listMapper(codedeployDeploymentGroupLoadBalancerInfoElbInfoListStructToTerraform, false)(struct!.elbInfoList),
-    target_group_info_list: cdktn.listMapper(codedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStructToTerraform, false)(struct!.targetGroupInfoList),
+    elb_info_list: cdktn.listMapper(codedeployDeploymentGroupAlarmConfigurationAlarmsToTerraform, false)(struct!.elbInfoList),
+    target_group_info_list: cdktn.listMapper(codedeployDeploymentGroupAlarmConfigurationAlarmsToTerraform, false)(struct!.targetGroupInfoList),
     target_group_pair_info_list: cdktn.listMapper(codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListStructToTerraform, false)(struct!.targetGroupPairInfoList),
   }
 }
@@ -3522,16 +2976,16 @@ export function codedeployDeploymentGroupLoadBalancerInfoToHclTerraform(struct?:
   }
   const attrs = {
     elb_info_list: {
-      value: cdktn.listMapperHcl(codedeployDeploymentGroupLoadBalancerInfoElbInfoListStructToHclTerraform, false)(struct!.elbInfoList),
+      value: cdktn.listMapperHcl(codedeployDeploymentGroupAlarmConfigurationAlarmsToHclTerraform, false)(struct!.elbInfoList),
       isBlock: true,
       type: "list",
-      storageClassType: "CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStructList",
+      storageClassType: "CodedeployDeploymentGroupAlarmConfigurationAlarmsList",
     },
     target_group_info_list: {
-      value: cdktn.listMapperHcl(codedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStructToHclTerraform, false)(struct!.targetGroupInfoList),
+      value: cdktn.listMapperHcl(codedeployDeploymentGroupAlarmConfigurationAlarmsToHclTerraform, false)(struct!.targetGroupInfoList),
       isBlock: true,
       type: "list",
-      storageClassType: "CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStructList",
+      storageClassType: "CodedeployDeploymentGroupAlarmConfigurationAlarmsList",
     },
     target_group_pair_info_list: {
       value: cdktn.listMapperHcl(codedeployDeploymentGroupLoadBalancerInfoTargetGroupPairInfoListStructToHclTerraform, false)(struct!.targetGroupPairInfoList),
@@ -3600,7 +3054,7 @@ export class CodedeployDeploymentGroupLoadBalancerInfoOutputReference extends cd
   }
 
   // elb_info_list - computed: true, optional: true, required: false
-  private _elbInfoList = new CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStructList(this, "elb_info_list", false);
+  private _elbInfoList = new CodedeployDeploymentGroupAlarmConfigurationAlarmsList(this, "elb_info_list", false);
   public get elbInfoList() {
     return this._elbInfoList;
   }
@@ -3611,12 +3065,12 @@ export class CodedeployDeploymentGroupLoadBalancerInfoOutputReference extends cd
     this._elbInfoList.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get elbInfoListInput() {
+  public get elbInfoListInput(): CodedeployDeploymentGroupLoadBalancerInfoElbInfoListStruct[] | cdktn.IResolvable | undefined {
     return this._elbInfoList.internalValue;
   }
 
   // target_group_info_list - computed: true, optional: true, required: false
-  private _targetGroupInfoList = new CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStructList(this, "target_group_info_list", false);
+  private _targetGroupInfoList = new CodedeployDeploymentGroupAlarmConfigurationAlarmsList(this, "target_group_info_list", false);
   public get targetGroupInfoList() {
     return this._targetGroupInfoList;
   }
@@ -3627,7 +3081,7 @@ export class CodedeployDeploymentGroupLoadBalancerInfoOutputReference extends cd
     this._targetGroupInfoList.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get targetGroupInfoListInput() {
+  public get targetGroupInfoListInput(): CodedeployDeploymentGroupLoadBalancerInfoTargetGroupInfoListStruct[] | cdktn.IResolvable | undefined {
     return this._targetGroupInfoList.internalValue;
   }
 
@@ -3669,171 +3123,11 @@ export interface CodedeployDeploymentGroupOnPremisesInstanceTagFilters {
 }
 
 export function codedeployDeploymentGroupOnPremisesInstanceTagFiltersToTerraform(struct?: CodedeployDeploymentGroupOnPremisesInstanceTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return codedeployDeploymentGroupEc2TagFiltersToTerraform(struct);
 }
-
 
 export function codedeployDeploymentGroupOnPremisesInstanceTagFiltersToHclTerraform(struct?: CodedeployDeploymentGroupOnPremisesInstanceTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodedeployDeploymentGroupOnPremisesInstanceTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodedeployDeploymentGroupOnPremisesInstanceTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodedeployDeploymentGroupOnPremisesInstanceTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class CodedeployDeploymentGroupOnPremisesInstanceTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : CodedeployDeploymentGroupOnPremisesInstanceTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodedeployDeploymentGroupOnPremisesInstanceTagFiltersOutputReference {
-    return new CodedeployDeploymentGroupOnPremisesInstanceTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codedeployDeploymentGroupEc2TagFiltersToHclTerraform(struct);
 }
 export interface CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroup {
   /**
@@ -3857,171 +3151,11 @@ export interface CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOn
 }
 
 export function codedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroupToTerraform(struct?: CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return codedeployDeploymentGroupEc2TagFiltersToTerraform(struct);
 }
-
 
 export function codedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroupToHclTerraform(struct?: CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroupOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroup | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroup | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroupList extends cdktn.ComplexList {
-  public internalValue? : CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroup[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroupOutputReference {
-    return new CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroupOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codedeployDeploymentGroupEc2TagFiltersToHclTerraform(struct);
 }
 export interface CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListStruct {
   /**
@@ -4038,7 +3172,7 @@ export function codedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListStr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    on_premises_tag_group: cdktn.listMapper(codedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroupToTerraform, false)(struct!.onPremisesTagGroup),
+    on_premises_tag_group: cdktn.listMapper(codedeployDeploymentGroupEc2TagFiltersToTerraform, false)(struct!.onPremisesTagGroup),
   }
 }
 
@@ -4050,10 +3184,10 @@ export function codedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListStr
   }
   const attrs = {
     on_premises_tag_group: {
-      value: cdktn.listMapperHcl(codedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroupToHclTerraform, false)(struct!.onPremisesTagGroup),
+      value: cdktn.listMapperHcl(codedeployDeploymentGroupEc2TagFiltersToHclTerraform, false)(struct!.onPremisesTagGroup),
       isBlock: true,
       type: "list",
-      storageClassType: "CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroupList",
+      storageClassType: "CodedeployDeploymentGroupEc2TagFiltersList",
     },
   };
 
@@ -4106,7 +3240,7 @@ export class CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListStruct
   }
 
   // on_premises_tag_group - computed: true, optional: true, required: false
-  private _onPremisesTagGroup = new CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroupList(this, "on_premises_tag_group", false);
+  private _onPremisesTagGroup = new CodedeployDeploymentGroupEc2TagFiltersList(this, "on_premises_tag_group", false);
   public get onPremisesTagGroup() {
     return this._onPremisesTagGroup;
   }
@@ -4117,7 +3251,7 @@ export class CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListStruct
     this._onPremisesTagGroup.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get onPremisesTagGroupInput() {
+  public get onPremisesTagGroupInput(): CodedeployDeploymentGroupOnPremisesTagSetOnPremisesTagSetListOnPremisesTagGroup[] | cdktn.IResolvable | undefined {
     return this._onPremisesTagGroup.internalValue;
   }
 }
@@ -4884,7 +4018,7 @@ export class CodedeployDeploymentGroup extends cdktn.TerraformResource {
   }
 
   // on_premises_instance_tag_filters - computed: true, optional: true, required: false
-  private _onPremisesInstanceTagFilters = new CodedeployDeploymentGroupOnPremisesInstanceTagFiltersList(this, "on_premises_instance_tag_filters", false);
+  private _onPremisesInstanceTagFilters = new CodedeployDeploymentGroupEc2TagFiltersList(this, "on_premises_instance_tag_filters", false);
   public get onPremisesInstanceTagFilters() {
     return this._onPremisesInstanceTagFilters;
   }
@@ -4895,7 +4029,7 @@ export class CodedeployDeploymentGroup extends cdktn.TerraformResource {
     this._onPremisesInstanceTagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get onPremisesInstanceTagFiltersInput() {
+  public get onPremisesInstanceTagFiltersInput(): CodedeployDeploymentGroupOnPremisesInstanceTagFilters[] | cdktn.IResolvable | undefined {
     return this._onPremisesInstanceTagFilters.internalValue;
   }
 
@@ -5012,7 +4146,7 @@ export class CodedeployDeploymentGroup extends cdktn.TerraformResource {
       ec_2_tag_set: codedeployDeploymentGroupEc2TagSetToTerraform(this._ec2TagSet.internalValue),
       ecs_services: cdktn.listMapper(codedeployDeploymentGroupEcsServicesToTerraform, false)(this._ecsServices.internalValue),
       load_balancer_info: codedeployDeploymentGroupLoadBalancerInfoToTerraform(this._loadBalancerInfo.internalValue),
-      on_premises_instance_tag_filters: cdktn.listMapper(codedeployDeploymentGroupOnPremisesInstanceTagFiltersToTerraform, false)(this._onPremisesInstanceTagFilters.internalValue),
+      on_premises_instance_tag_filters: cdktn.listMapper(codedeployDeploymentGroupEc2TagFiltersToTerraform, false)(this._onPremisesInstanceTagFilters.internalValue),
       on_premises_tag_set: codedeployDeploymentGroupOnPremisesTagSetToTerraform(this._onPremisesTagSet.internalValue),
       outdated_instances_strategy: cdktn.stringToTerraform(this._outdatedInstancesStrategy),
       service_role_arn: cdktn.stringToTerraform(this._serviceRoleArn),
@@ -5109,10 +4243,10 @@ export class CodedeployDeploymentGroup extends cdktn.TerraformResource {
         storageClassType: "CodedeployDeploymentGroupLoadBalancerInfo",
       },
       on_premises_instance_tag_filters: {
-        value: cdktn.listMapperHcl(codedeployDeploymentGroupOnPremisesInstanceTagFiltersToHclTerraform, false)(this._onPremisesInstanceTagFilters.internalValue),
+        value: cdktn.listMapperHcl(codedeployDeploymentGroupEc2TagFiltersToHclTerraform, false)(this._onPremisesInstanceTagFilters.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "CodedeployDeploymentGroupOnPremisesInstanceTagFiltersList",
+        storageClassType: "CodedeployDeploymentGroupEc2TagFiltersList",
       },
       on_premises_tag_set: {
         value: codedeployDeploymentGroupOnPremisesTagSetToHclTerraform(this._onPremisesTagSet.internalValue),

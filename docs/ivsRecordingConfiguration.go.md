@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 ivsrecordingconfiguration.NewIvsRecordingConfiguration(scope Construct, id *string, config IvsRecordingConfigurationConfig) IvsRecordingConfiguration
 ```
@@ -522,7 +522,7 @@ func ResetThumbnailConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 ivsrecordingconfiguration.IvsRecordingConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -554,7 +554,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 ivsrecordingconfiguration.IvsRecordingConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -568,7 +568,7 @@ ivsrecordingconfiguration.IvsRecordingConfiguration_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 ivsrecordingconfiguration.IvsRecordingConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ ivsrecordingconfiguration.IvsRecordingConfiguration_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 ivsrecordingconfiguration.IvsRecordingConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -976,7 +976,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 &ivsrecordingconfiguration.IvsRecordingConfigurationConfig {
 	Connection: interface{},
@@ -986,12 +986,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfigu
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	DestinationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsRecordingConfiguration.IvsRecordingConfigurationDestinationConfiguration,
+	DestinationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsRecordingConfiguration.IvsRecordingConfigurationDestinationConfiguration,
 	Name: *string,
 	RecordingReconnectWindowSeconds: *f64,
-	RenditionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsRecordingConfiguration.IvsRecordingConfigurationRenditionConfiguration,
+	RenditionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsRecordingConfiguration.IvsRecordingConfigurationRenditionConfiguration,
 	Tags: interface{},
-	ThumbnailConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsRecordingConfiguration.IvsRecordingConfigurationThumbnailConfiguration,
+	ThumbnailConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsRecordingConfiguration.IvsRecordingConfigurationThumbnailConfiguration,
 }
 ```
 
@@ -1174,10 +1174,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationDestinationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 &ivsrecordingconfiguration.IvsRecordingConfigurationDestinationConfiguration {
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ivsRecordingConfiguration.IvsRecordingConfigurationDestinationConfigurationS3,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3.ivsRecordingConfiguration.IvsRecordingConfigurationDestinationConfigurationS3,
 }
 ```
 
@@ -1208,7 +1208,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationDestinationConfigurationS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 &ivsrecordingconfiguration.IvsRecordingConfigurationDestinationConfigurationS3 {
 	BucketName: *string,
@@ -1240,7 +1240,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationRenditionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 &ivsrecordingconfiguration.IvsRecordingConfigurationRenditionConfiguration {
 	Renditions: *[]*string,
@@ -1290,7 +1290,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 &ivsrecordingconfiguration.IvsRecordingConfigurationTags {
 	Key: *string,
@@ -1344,7 +1344,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationThumbnailConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 &ivsrecordingconfiguration.IvsRecordingConfigurationThumbnailConfiguration {
 	RecordingMode: *string,
@@ -1428,7 +1428,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationDestinationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 ivsrecordingconfiguration.NewIvsRecordingConfigurationDestinationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsRecordingConfigurationDestinationConfigurationOutputReference
 ```
@@ -1719,7 +1719,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationDestinationConfigurationS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 ivsrecordingconfiguration.NewIvsRecordingConfigurationDestinationConfigurationS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsRecordingConfigurationDestinationConfigurationS3OutputReference
 ```
@@ -1997,7 +1997,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationRenditionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 ivsrecordingconfiguration.NewIvsRecordingConfigurationRenditionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsRecordingConfigurationRenditionConfigurationOutputReference
 ```
@@ -2304,7 +2304,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 ivsrecordingconfiguration.NewIvsRecordingConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IvsRecordingConfigurationTagsList
 ```
@@ -2464,7 +2464,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 ivsrecordingconfiguration.NewIvsRecordingConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IvsRecordingConfigurationTagsOutputReference
 ```
@@ -2789,7 +2789,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsRecordingConfiguration.IvsRecordingConfigurationThumbnailConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsrecordingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsrecordingconfiguration"
 
 ivsrecordingconfiguration.NewIvsRecordingConfigurationThumbnailConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IvsRecordingConfigurationThumbnailConfigurationOutputReference
 ```

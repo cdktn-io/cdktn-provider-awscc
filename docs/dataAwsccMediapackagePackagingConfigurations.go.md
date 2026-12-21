@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingConfigurations.DataAwsccMediapackagePackagingConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackagingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackagingconfigurations"
 
 dataawsccmediapackagepackagingconfigurations.NewDataAwsccMediapackagePackagingConfigurations(scope Construct, id *string, config DataAwsccMediapackagePackagingConfigurationsConfig) DataAwsccMediapackagePackagingConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingConfigurations.DataAwsccMediapackagePackagingConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackagingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackagingconfigurations"
 
 dataawsccmediapackagepackagingconfigurations.DataAwsccMediapackagePackagingConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingConfigurations.DataAwsccMediapackagePackagingConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackagingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackagingconfigurations"
 
 dataawsccmediapackagepackagingconfigurations.DataAwsccMediapackagePackagingConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediapackagepackagingconfigurations.DataAwsccMediapackagePackagingConfi
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingConfigurations.DataAwsccMediapackagePackagingConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackagingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackagingconfigurations"
 
 dataawsccmediapackagepackagingconfigurations.DataAwsccMediapackagePackagingConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediapackagepackagingconfigurations.DataAwsccMediapackagePackagingConfi
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingConfigurations.DataAwsccMediapackagePackagingConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackagingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackagingconfigurations"
 
 dataawsccmediapackagepackagingconfigurations.DataAwsccMediapackagePackagingConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackagePackagingConfigurations.DataAwsccMediapackagePackagingConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackagepackagingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackagepackagingconfigurations"
 
 &dataawsccmediapackagepackagingconfigurations.DataAwsccMediapackagePackagingConfigurationsConfig {
 	Connection: interface{},

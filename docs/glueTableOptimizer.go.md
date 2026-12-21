@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.NewGlueTableOptimizer(scope Construct, id *string, config GlueTableOptimizerConfig) GlueTableOptimizer
 ```
@@ -448,7 +448,7 @@ func PutTableOptimizerConfiguration(value GlueTableOptimizerTableOptimizerConfig
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.GlueTableOptimizer_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.GlueTableOptimizer_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ gluetableoptimizer.GlueTableOptimizer_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizer.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.GlueTableOptimizer_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ gluetableoptimizer.GlueTableOptimizer_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.GlueTableOptimizer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -858,7 +858,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 &gluetableoptimizer.GlueTableOptimizerConfig {
 	Connection: interface{},
@@ -871,7 +871,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
 	CatalogId: *string,
 	DatabaseName: *string,
 	TableName: *string,
-	TableOptimizerConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfiguration,
+	TableOptimizerConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfiguration,
 	Type: *string,
 }
 ```
@@ -1040,15 +1040,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 &gluetableoptimizer.GlueTableOptimizerTableOptimizerConfiguration {
 	Enabled: interface{},
 	RoleArn: *string,
-	CompactionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationCompactionConfiguration,
-	OrphanFileDeletionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfiguration,
-	RetentionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationRetentionConfiguration,
-	VpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationVpcConfiguration,
+	CompactionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationCompactionConfiguration,
+	OrphanFileDeletionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfiguration,
+	RetentionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationRetentionConfiguration,
+	VpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationVpcConfiguration,
 }
 ```
 
@@ -1160,10 +1160,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationCompactionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 &gluetableoptimizer.GlueTableOptimizerTableOptimizerConfigurationCompactionConfiguration {
-	IcebergConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationCompactionConfigurationIcebergConfiguration,
+	IcebergConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationCompactionConfigurationIcebergConfiguration,
 }
 ```
 
@@ -1194,7 +1194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationCompactionConfigurationIcebergConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 &gluetableoptimizer.GlueTableOptimizerTableOptimizerConfigurationCompactionConfigurationIcebergConfiguration {
 	DeleteFileThreshold: *f64,
@@ -1260,10 +1260,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 &gluetableoptimizer.GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfiguration {
-	IcebergConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfigurationIcebergConfiguration,
+	IcebergConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfigurationIcebergConfiguration,
 }
 ```
 
@@ -1294,7 +1294,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfigurationIcebergConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 &gluetableoptimizer.GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfigurationIcebergConfiguration {
 	Location: *string,
@@ -1346,10 +1346,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationRetentionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 &gluetableoptimizer.GlueTableOptimizerTableOptimizerConfigurationRetentionConfiguration {
-	IcebergConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationRetentionConfigurationIcebergConfiguration,
+	IcebergConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationRetentionConfigurationIcebergConfiguration,
 }
 ```
 
@@ -1380,7 +1380,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationRetentionConfigurationIcebergConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 &gluetableoptimizer.GlueTableOptimizerTableOptimizerConfigurationRetentionConfigurationIcebergConfiguration {
 	CleanExpiredFiles: interface{},
@@ -1440,7 +1440,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationVpcConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 &gluetableoptimizer.GlueTableOptimizerTableOptimizerConfigurationVpcConfiguration {
 	GlueConnectionName: *string,
@@ -1476,7 +1476,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationCompactionConfigurationIcebergConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.NewGlueTableOptimizerTableOptimizerConfigurationCompactionConfigurationIcebergConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueTableOptimizerTableOptimizerConfigurationCompactionConfigurationIcebergConfigurationOutputReference
 ```
@@ -1812,7 +1812,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationCompactionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.NewGlueTableOptimizerTableOptimizerConfigurationCompactionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueTableOptimizerTableOptimizerConfigurationCompactionConfigurationOutputReference
 ```
@@ -2103,7 +2103,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfigurationIcebergConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.NewGlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfigurationIcebergConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfigurationIcebergConfigurationOutputReference
 ```
@@ -2410,7 +2410,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.NewGlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueTableOptimizerTableOptimizerConfigurationOrphanFileDeletionConfigurationOutputReference
 ```
@@ -2701,7 +2701,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.NewGlueTableOptimizerTableOptimizerConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueTableOptimizerTableOptimizerConfigurationOutputReference
 ```
@@ -3162,7 +3162,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationRetentionConfigurationIcebergConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.NewGlueTableOptimizerTableOptimizerConfigurationRetentionConfigurationIcebergConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueTableOptimizerTableOptimizerConfigurationRetentionConfigurationIcebergConfigurationOutputReference
 ```
@@ -3498,7 +3498,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationRetentionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.NewGlueTableOptimizerTableOptimizerConfigurationRetentionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueTableOptimizerTableOptimizerConfigurationRetentionConfigurationOutputReference
 ```
@@ -3789,7 +3789,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTableOptimizer.GlueTableOptimizerTableOptimizerConfigurationVpcConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluetableoptimizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluetableoptimizer"
 
 gluetableoptimizer.NewGlueTableOptimizerTableOptimizerConfigurationVpcConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueTableOptimizerTableOptimizerConfigurationVpcConfigurationOutputReference
 ```

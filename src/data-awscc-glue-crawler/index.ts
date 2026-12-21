@@ -612,91 +612,11 @@ export interface DataAwsccGlueCrawlerTargetsIcebergTargets {
 }
 
 export function dataAwsccGlueCrawlerTargetsIcebergTargetsToTerraform(struct?: DataAwsccGlueCrawlerTargetsIcebergTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGlueCrawlerTargetsHudiTargetsToTerraform(struct);
 }
-
 
 export function dataAwsccGlueCrawlerTargetsIcebergTargetsToHclTerraform(struct?: DataAwsccGlueCrawlerTargetsIcebergTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGlueCrawlerTargetsIcebergTargetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccGlueCrawlerTargetsIcebergTargets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGlueCrawlerTargetsIcebergTargets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // connection_name - computed: true, optional: false, required: false
-  public get connectionName() {
-    return this.getStringAttribute('connection_name');
-  }
-
-  // exclusions - computed: true, optional: false, required: false
-  public get exclusions() {
-    return this.getListAttribute('exclusions');
-  }
-
-  // maximum_traversal_depth - computed: true, optional: false, required: false
-  public get maximumTraversalDepth() {
-    return this.getNumberAttribute('maximum_traversal_depth');
-  }
-
-  // paths - computed: true, optional: false, required: false
-  public get paths() {
-    return this.getListAttribute('paths');
-  }
-}
-
-export class DataAwsccGlueCrawlerTargetsIcebergTargetsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccGlueCrawlerTargetsIcebergTargetsOutputReference {
-    return new DataAwsccGlueCrawlerTargetsIcebergTargetsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccGlueCrawlerTargetsHudiTargetsToHclTerraform(struct);
 }
 export interface DataAwsccGlueCrawlerTargetsJdbcTargets {
 }
@@ -1042,7 +962,7 @@ export class DataAwsccGlueCrawlerTargetsOutputReference extends cdktn.ComplexObj
   }
 
   // iceberg_targets - computed: true, optional: false, required: false
-  private _icebergTargets = new DataAwsccGlueCrawlerTargetsIcebergTargetsList(this, "iceberg_targets", false);
+  private _icebergTargets = new DataAwsccGlueCrawlerTargetsHudiTargetsList(this, "iceberg_targets", false);
   public get icebergTargets() {
     return this._icebergTargets;
   }

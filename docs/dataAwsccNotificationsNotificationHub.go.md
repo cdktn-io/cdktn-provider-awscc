@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationHub.DataAwsccNotificationsNotificationHub.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationhub"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationhub"
 
 dataawsccnotificationsnotificationhub.NewDataAwsccNotificationsNotificationHub(scope Construct, id *string, config DataAwsccNotificationsNotificationHubConfig) DataAwsccNotificationsNotificationHub
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationHub.DataAwsccNotificationsNotificationHub.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationhub"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationhub"
 
 dataawsccnotificationsnotificationhub.DataAwsccNotificationsNotificationHub_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationHub.DataAwsccNotificationsNotificationHub.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationhub"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationhub"
 
 dataawsccnotificationsnotificationhub.DataAwsccNotificationsNotificationHub_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnotificationsnotificationhub.DataAwsccNotificationsNotificationHub_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationHub.DataAwsccNotificationsNotificationHub.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationhub"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationhub"
 
 dataawsccnotificationsnotificationhub.DataAwsccNotificationsNotificationHub_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnotificationsnotificationhub.DataAwsccNotificationsNotificationHub_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationHub.DataAwsccNotificationsNotificationHub.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationhub"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationhub"
 
 dataawsccnotificationsnotificationhub.DataAwsccNotificationsNotificationHub_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationHub.DataAwsccNotificationsNotificationHubConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationhub"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationhub"
 
 &dataawsccnotificationsnotificationhub.DataAwsccNotificationsNotificationHubConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationHub.DataAwsccNotificationsNotificationHubNotificationHubStatusSummary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationhub"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationhub"
 
 &dataawsccnotificationsnotificationhub.DataAwsccNotificationsNotificationHubNotificationHubStatusSummary {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNotificationsNotificationHub.DataAwsccNotificationsNotificationHubNotificationHubStatusSummaryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationsnotificationhub"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/dataawsccnotificationsnotificationhub"
 
 dataawsccnotificationsnotificationhub.NewDataAwsccNotificationsNotificationHubNotificationHubStatusSummaryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNotificationsNotificationHubNotificationHubStatusSummaryOutputReference
 ```

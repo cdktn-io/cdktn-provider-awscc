@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLogsDelivery.DataAwsccLogsDelivery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsdelivery"
 
 dataawscclogsdelivery.NewDataAwsccLogsDelivery(scope Construct, id *string, config DataAwsccLogsDeliveryConfig) DataAwsccLogsDelivery
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLogsDelivery.DataAwsccLogsDelivery.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsdelivery"
 
 dataawscclogsdelivery.DataAwsccLogsDelivery_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLogsDelivery.DataAwsccLogsDelivery.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsdelivery"
 
 dataawscclogsdelivery.DataAwsccLogsDelivery_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclogsdelivery.DataAwsccLogsDelivery_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLogsDelivery.DataAwsccLogsDelivery.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsdelivery"
 
 dataawscclogsdelivery.DataAwsccLogsDelivery_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclogsdelivery.DataAwsccLogsDelivery_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLogsDelivery.DataAwsccLogsDelivery.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsdelivery"
 
 dataawscclogsdelivery.DataAwsccLogsDelivery_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLogsDelivery.DataAwsccLogsDeliveryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsdelivery"
 
 &dataawscclogsdelivery.DataAwsccLogsDeliveryConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLogsDelivery.DataAwsccLogsDeliveryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsdelivery"
 
 &dataawscclogsdelivery.DataAwsccLogsDeliveryTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsdelive
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLogsDelivery.DataAwsccLogsDeliveryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsdelivery"
 
 dataawscclogsdelivery.NewDataAwsccLogsDeliveryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLogsDeliveryTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLogsDelivery.DataAwsccLogsDeliveryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsdelivery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsdelivery"
 
 dataawscclogsdelivery.NewDataAwsccLogsDeliveryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLogsDeliveryTagsOutputReference
 ```

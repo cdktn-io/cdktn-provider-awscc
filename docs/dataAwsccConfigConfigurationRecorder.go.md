@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorder.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 dataawsccconfigconfigurationrecorder.NewDataAwsccConfigConfigurationRecorder(scope Construct, id *string, config DataAwsccConfigConfigurationRecorderConfig) DataAwsccConfigConfigurationRecorder
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorder.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorder_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorder.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorder_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorder_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorder.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorder_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorder_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorder.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorder_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 &dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorderConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderRecordingGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 &dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorderRecordingGroup {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderRecordingGroupExclusionByResourceTypes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 &dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorderRecordingGroupExclusionByResourceTypes {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderRecordingGroupRecordingStrategy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 &dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorderRecordingGroupRecordingStrategy {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderRecordingMode.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 &dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorderRecordingMode {
 
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderRecordingModeRecordingModeOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 &dataawsccconfigconfigurationrecorder.DataAwsccConfigConfigurationRecorderRecordingModeRecordingModeOverrides {
 
@@ -876,7 +876,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderRecordingGroupExclusionByResourceTypesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 dataawsccconfigconfigurationrecorder.NewDataAwsccConfigConfigurationRecorderRecordingGroupExclusionByResourceTypesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConfigConfigurationRecorderRecordingGroupExclusionByResourceTypesOutputReference
 ```
@@ -1136,7 +1136,7 @@ func InternalValue() DataAwsccConfigConfigurationRecorderRecordingGroupExclusion
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderRecordingGroupOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 dataawsccconfigconfigurationrecorder.NewDataAwsccConfigConfigurationRecorderRecordingGroupOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConfigConfigurationRecorderRecordingGroupOutputReference
 ```
@@ -1440,7 +1440,7 @@ func InternalValue() DataAwsccConfigConfigurationRecorderRecordingGroup
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderRecordingGroupRecordingStrategyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 dataawsccconfigconfigurationrecorder.NewDataAwsccConfigConfigurationRecorderRecordingGroupRecordingStrategyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConfigConfigurationRecorderRecordingGroupRecordingStrategyOutputReference
 ```
@@ -1700,7 +1700,7 @@ func InternalValue() DataAwsccConfigConfigurationRecorderRecordingGroupRecording
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderRecordingModeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 dataawsccconfigconfigurationrecorder.NewDataAwsccConfigConfigurationRecorderRecordingModeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConfigConfigurationRecorderRecordingModeOutputReference
 ```
@@ -1971,7 +1971,7 @@ func InternalValue() DataAwsccConfigConfigurationRecorderRecordingMode
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderRecordingModeRecordingModeOverridesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 dataawsccconfigconfigurationrecorder.NewDataAwsccConfigConfigurationRecorderRecordingModeRecordingModeOverridesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConfigConfigurationRecorderRecordingModeRecordingModeOverridesList
 ```
@@ -2120,7 +2120,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorder.DataAwsccConfigConfigurationRecorderRecordingModeRecordingModeOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigconfigurationrecorder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigconfigurationrecorder"
 
 dataawsccconfigconfigurationrecorder.NewDataAwsccConfigConfigurationRecorderRecordingModeRecordingModeOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConfigConfigurationRecorderRecordingModeRecordingModeOverridesOutputReference
 ```

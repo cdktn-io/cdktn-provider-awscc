@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleet(scope Construct, id *string, config GameliftFleetConfig) GameliftFleet
 ```
@@ -755,7 +755,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.GameliftFleet_IsConstruct(x interface{}) *bool
 ```
@@ -787,7 +787,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.GameliftFleet_IsTerraformElement(x interface{}) *bool
 ```
@@ -801,7 +801,7 @@ gameliftfleet.GameliftFleet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.GameliftFleet_IsTerraformResource(x interface{}) *bool
 ```
@@ -815,7 +815,7 @@ gameliftfleet.GameliftFleet_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.GameliftFleet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1737,7 +1737,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetAnywhereConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetAnywhereConfiguration {
 	Cost: *string,
@@ -1771,7 +1771,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetCertificateConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetCertificateConfiguration {
 	CertificateType: *string,
@@ -1803,7 +1803,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetConfig {
 	Connection: interface{},
@@ -1814,10 +1814,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	AnywhereConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftFleet.GameliftFleetAnywhereConfiguration,
+	AnywhereConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftFleet.GameliftFleetAnywhereConfiguration,
 	ApplyCapacity: *string,
 	BuildId: *string,
-	CertificateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftFleet.GameliftFleetCertificateConfiguration,
+	CertificateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftFleet.GameliftFleetCertificateConfiguration,
 	ComputeType: *string,
 	Description: *string,
 	DesiredEc2Instances: *f64,
@@ -1834,10 +1834,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
 	NewGameSessionProtectionPolicy: *string,
 	PeerVpcAwsAccountId: *string,
 	PeerVpcId: *string,
-	PlayerGatewayConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftFleet.GameliftFleetPlayerGatewayConfiguration,
+	PlayerGatewayConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftFleet.GameliftFleetPlayerGatewayConfiguration,
 	PlayerGatewayMode: *string,
-	ResourceCreationLimitPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftFleet.GameliftFleetResourceCreationLimitPolicy,
-	RuntimeConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftFleet.GameliftFleetRuntimeConfiguration,
+	ResourceCreationLimitPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftFleet.GameliftFleetResourceCreationLimitPolicy,
+	RuntimeConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftFleet.GameliftFleetRuntimeConfiguration,
 	ScalingPolicies: interface{},
 	ScriptId: *string,
 	ServerLaunchParameters: *string,
@@ -2423,7 +2423,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetEc2InboundPermissions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetEc2InboundPermissions {
 	FromPort: *f64,
@@ -2509,11 +2509,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetLocations {
 	Location: *string,
-	LocationCapacity: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftFleet.GameliftFleetLocationsLocationCapacity,
+	LocationCapacity: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftFleet.GameliftFleetLocationsLocationCapacity,
 	PlayerGatewayStatus: *string,
 }
 ```
@@ -2575,11 +2575,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsLocationCapacity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetLocationsLocationCapacity {
 	DesiredEc2Instances: *f64,
-	ManagedCapacityConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftFleet.GameliftFleetLocationsLocationCapacityManagedCapacityConfiguration,
+	ManagedCapacityConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftFleet.GameliftFleetLocationsLocationCapacityManagedCapacityConfiguration,
 	MaxSize: *f64,
 	MinSize: *f64,
 }
@@ -2663,7 +2663,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsLocationCapacityManagedCapacityConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetLocationsLocationCapacityManagedCapacityConfiguration {
 	ScaleInAfterInactivityMinutes: *f64,
@@ -2715,7 +2715,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetPlayerGatewayConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetPlayerGatewayConfiguration {
 	GameServerIpProtocolSupported: *string,
@@ -2749,7 +2749,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetResourceCreationLimitPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetResourceCreationLimitPolicy {
 	NewGameSessionsPerCreator: *f64,
@@ -2799,7 +2799,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetRuntimeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetRuntimeConfiguration {
 	GameSessionActivationTimeoutSeconds: *f64,
@@ -2869,7 +2869,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetRuntimeConfigurationServerProcesses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetRuntimeConfigurationServerProcesses {
 	ConcurrentExecutions: *f64,
@@ -2941,7 +2941,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetScalingPolicies {
 	ComparisonOperator: *string,
@@ -2953,7 +2953,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
 	ScalingAdjustment: *f64,
 	ScalingAdjustmentType: *string,
 	Status: *string,
-	TargetConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftFleet.GameliftFleetScalingPoliciesTargetConfiguration,
+	TargetConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftFleet.GameliftFleetScalingPoliciesTargetConfiguration,
 	Threshold: *f64,
 	UpdateStatus: *string,
 }
@@ -3157,7 +3157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPoliciesTargetConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetScalingPoliciesTargetConfiguration {
 	TargetValue: *f64,
@@ -3193,7 +3193,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 &gameliftfleet.GameliftFleetTags {
 	Key: *string,
@@ -3247,7 +3247,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetAnywhereConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetAnywhereConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftFleetAnywhereConfigurationOutputReference
 ```
@@ -3525,7 +3525,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetCertificateConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetCertificateConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftFleetCertificateConfigurationOutputReference
 ```
@@ -3803,7 +3803,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetEc2InboundPermissionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetEc2InboundPermissionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftFleetEc2InboundPermissionsList
 ```
@@ -3963,7 +3963,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetEc2InboundPermissionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetEc2InboundPermissionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftFleetEc2InboundPermissionsOutputReference
 ```
@@ -4346,7 +4346,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetLocationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftFleetLocationsList
 ```
@@ -4506,7 +4506,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsLocationCapacityManagedCapacityConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetLocationsLocationCapacityManagedCapacityConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftFleetLocationsLocationCapacityManagedCapacityConfigurationOutputReference
 ```
@@ -4813,7 +4813,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsLocationCapacityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetLocationsLocationCapacityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftFleetLocationsLocationCapacityOutputReference
 ```
@@ -5191,7 +5191,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetLocationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftFleetLocationsOutputReference
 ```
@@ -5558,7 +5558,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetPlayerGatewayConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetPlayerGatewayConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftFleetPlayerGatewayConfigurationOutputReference
 ```
@@ -5836,7 +5836,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetResourceCreationLimitPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetResourceCreationLimitPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftFleetResourceCreationLimitPolicyOutputReference
 ```
@@ -6143,7 +6143,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetRuntimeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetRuntimeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftFleetRuntimeConfigurationOutputReference
 ```
@@ -6492,7 +6492,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetRuntimeConfigurationServerProcessesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetRuntimeConfigurationServerProcessesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftFleetRuntimeConfigurationServerProcessesList
 ```
@@ -6652,7 +6652,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetRuntimeConfigurationServerProcessesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetRuntimeConfigurationServerProcessesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftFleetRuntimeConfigurationServerProcessesOutputReference
 ```
@@ -7006,7 +7006,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetScalingPoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftFleetScalingPoliciesList
 ```
@@ -7166,7 +7166,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetScalingPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftFleetScalingPoliciesOutputReference
 ```
@@ -7794,7 +7794,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPoliciesTargetConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetScalingPoliciesTargetConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftFleetScalingPoliciesTargetConfigurationOutputReference
 ```
@@ -8072,7 +8072,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftFleetTagsList
 ```
@@ -8232,7 +8232,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftfleet"
 
 gameliftfleet.NewGameliftFleetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftFleetTagsOutputReference
 ```

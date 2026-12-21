@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Host.DataAwsccEc2Host.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2host"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2host"
 
 dataawsccec2host.NewDataAwsccEc2Host(scope Construct, id *string, config DataAwsccEc2HostConfig) DataAwsccEc2Host
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2Host.DataAwsccEc2Host.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2host"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2host"
 
 dataawsccec2host.DataAwsccEc2Host_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2Host.DataAwsccEc2Host.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2host"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2host"
 
 dataawsccec2host.DataAwsccEc2Host_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2host.DataAwsccEc2Host_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2Host.DataAwsccEc2Host.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2host"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2host"
 
 dataawsccec2host.DataAwsccEc2Host_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2host.DataAwsccEc2Host_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2Host.DataAwsccEc2Host.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2host"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2host"
 
 dataawsccec2host.DataAwsccEc2Host_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2Host.DataAwsccEc2HostConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2host"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2host"
 
 &dataawsccec2host.DataAwsccEc2HostConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2Host.DataAwsccEc2HostTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2host"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2host"
 
 &dataawsccec2host.DataAwsccEc2HostTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2host"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Host.DataAwsccEc2HostTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2host"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2host"
 
 dataawsccec2host.NewDataAwsccEc2HostTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2HostTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Host.DataAwsccEc2HostTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2host"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2host"
 
 dataawsccec2host.NewDataAwsccEc2HostTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2HostTagsOutputReference
 ```

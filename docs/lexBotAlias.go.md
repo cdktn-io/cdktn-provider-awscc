@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAlias(scope Construct, id *string, config LexBotAliasConfig) LexBotAlias
 ```
@@ -529,7 +529,7 @@ func ResetSentimentAnalysisSettings()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lexBotAlias.LexBotAlias.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.LexBotAlias_IsConstruct(x interface{}) *bool
 ```
@@ -561,7 +561,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lexBotAlias.LexBotAlias.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.LexBotAlias_IsTerraformElement(x interface{}) *bool
 ```
@@ -575,7 +575,7 @@ lexbotalias.LexBotAlias_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lexBotAlias.LexBotAlias.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.LexBotAlias_IsTerraformResource(x interface{}) *bool
 ```
@@ -589,7 +589,7 @@ lexbotalias.LexBotAlias_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lexBotAlias.LexBotAlias.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.LexBotAlias_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1038,10 +1038,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasLocaleSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasBotAliasLocaleSettings {
-	BotAliasLocaleSetting: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSetting,
+	BotAliasLocaleSetting: github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSetting,
 	LocaleId: *string,
 }
 ```
@@ -1088,10 +1088,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSetting.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSetting {
-	CodeHookSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecification,
+	CodeHookSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecification,
 	Enabled: interface{},
 }
 ```
@@ -1138,10 +1138,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecification {
-	LambdaCodeHook: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationLambdaCodeHook,
+	LambdaCodeHook: github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationLambdaCodeHook,
 }
 ```
 
@@ -1172,7 +1172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationLambdaCodeHook.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationLambdaCodeHook {
 	CodeHookInterfaceVersion: *string,
@@ -1222,7 +1222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasBotAliasTags {
 	Key: *string,
@@ -1272,7 +1272,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasConfig {
 	Connection: interface{},
@@ -1287,9 +1287,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
 	BotAliasLocaleSettings: interface{},
 	BotAliasTags: interface{},
 	BotVersion: *string,
-	ConversationLogSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lexBotAlias.LexBotAliasConversationLogSettings,
+	ConversationLogSettings: github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3.lexBotAlias.LexBotAliasConversationLogSettings,
 	Description: *string,
-	SentimentAnalysisSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lexBotAlias.LexBotAliasSentimentAnalysisSettings,
+	SentimentAnalysisSettings: github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3.lexBotAlias.LexBotAliasSentimentAnalysisSettings,
 }
 ```
 
@@ -1502,7 +1502,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasConversationLogSettings {
 	AudioLogSettings: interface{},
@@ -1552,10 +1552,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsAudioLogSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasConversationLogSettingsAudioLogSettings {
-	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lexBotAlias.LexBotAliasConversationLogSettingsAudioLogSettingsDestination,
+	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3.lexBotAlias.LexBotAliasConversationLogSettingsAudioLogSettingsDestination,
 	Enabled: interface{},
 }
 ```
@@ -1600,10 +1600,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsAudioLogSettingsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasConversationLogSettingsAudioLogSettingsDestination {
-	S3Bucket: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lexBotAlias.LexBotAliasConversationLogSettingsAudioLogSettingsDestinationS3Bucket,
+	S3Bucket: github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3.lexBotAlias.LexBotAliasConversationLogSettingsAudioLogSettingsDestinationS3Bucket,
 }
 ```
 
@@ -1634,7 +1634,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsAudioLogSettingsDestinationS3Bucket.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasConversationLogSettingsAudioLogSettingsDestinationS3Bucket {
 	KmsKeyArn: *string,
@@ -1700,10 +1700,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsTextLogSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasConversationLogSettingsTextLogSettings {
-	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lexBotAlias.LexBotAliasConversationLogSettingsTextLogSettingsDestination,
+	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3.lexBotAlias.LexBotAliasConversationLogSettingsTextLogSettingsDestination,
 	Enabled: interface{},
 }
 ```
@@ -1748,10 +1748,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsTextLogSettingsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasConversationLogSettingsTextLogSettingsDestination {
-	Cloudwatch: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lexBotAlias.LexBotAliasConversationLogSettingsTextLogSettingsDestinationCloudwatch,
+	Cloudwatch: github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3.lexBotAlias.LexBotAliasConversationLogSettingsTextLogSettingsDestinationCloudwatch,
 }
 ```
 
@@ -1780,7 +1780,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsTextLogSettingsDestinationCloudwatch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasConversationLogSettingsTextLogSettingsDestinationCloudwatch {
 	CloudwatchLogGroupArn: *string,
@@ -1830,7 +1830,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasSentimentAnalysisSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 &lexbotalias.LexBotAliasSentimentAnalysisSettings {
 	DetectSentiment: interface{},
@@ -1866,7 +1866,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationLambdaCodeHookOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationLambdaCodeHookOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationLambdaCodeHookOutputReference
 ```
@@ -2173,7 +2173,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationOutputReference
 ```
@@ -2464,7 +2464,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LexBotAliasBotAliasLocaleSettingsBotAliasLocaleSettingOutputReference
 ```
@@ -2784,7 +2784,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasLocaleSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasBotAliasLocaleSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LexBotAliasBotAliasLocaleSettingsList
 ```
@@ -2944,7 +2944,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasLocaleSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasBotAliasLocaleSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LexBotAliasBotAliasLocaleSettingsOutputReference
 ```
@@ -3282,7 +3282,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasBotAliasTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LexBotAliasBotAliasTagsList
 ```
@@ -3442,7 +3442,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasBotAliasTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasBotAliasTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LexBotAliasBotAliasTagsOutputReference
 ```
@@ -3767,7 +3767,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsAudioLogSettingsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasConversationLogSettingsAudioLogSettingsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LexBotAliasConversationLogSettingsAudioLogSettingsDestinationOutputReference
 ```
@@ -4058,7 +4058,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsAudioLogSettingsDestinationS3BucketOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasConversationLogSettingsAudioLogSettingsDestinationS3BucketOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LexBotAliasConversationLogSettingsAudioLogSettingsDestinationS3BucketOutputReference
 ```
@@ -4394,7 +4394,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsAudioLogSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasConversationLogSettingsAudioLogSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LexBotAliasConversationLogSettingsAudioLogSettingsList
 ```
@@ -4554,7 +4554,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsAudioLogSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasConversationLogSettingsAudioLogSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LexBotAliasConversationLogSettingsAudioLogSettingsOutputReference
 ```
@@ -4892,7 +4892,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasConversationLogSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LexBotAliasConversationLogSettingsOutputReference
 ```
@@ -5225,7 +5225,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsTextLogSettingsDestinationCloudwatchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasConversationLogSettingsTextLogSettingsDestinationCloudwatchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LexBotAliasConversationLogSettingsTextLogSettingsDestinationCloudwatchOutputReference
 ```
@@ -5532,7 +5532,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsTextLogSettingsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasConversationLogSettingsTextLogSettingsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LexBotAliasConversationLogSettingsTextLogSettingsDestinationOutputReference
 ```
@@ -5823,7 +5823,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsTextLogSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasConversationLogSettingsTextLogSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LexBotAliasConversationLogSettingsTextLogSettingsList
 ```
@@ -5983,7 +5983,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasConversationLogSettingsTextLogSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasConversationLogSettingsTextLogSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LexBotAliasConversationLogSettingsTextLogSettingsOutputReference
 ```
@@ -6321,7 +6321,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotAlias.LexBotAliasSentimentAnalysisSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lexbotalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lex/v3/lexbotalias"
 
 lexbotalias.NewLexBotAliasSentimentAnalysisSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LexBotAliasSentimentAnalysisSettingsOutputReference
 ```

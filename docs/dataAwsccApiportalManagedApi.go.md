@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalManagedApi.DataAwsccApiportalManagedApi.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalmanagedapi"
 
 dataawsccapiportalmanagedapi.NewDataAwsccApiportalManagedApi(scope Construct, id *string, config DataAwsccApiportalManagedApiConfig) DataAwsccApiportalManagedApi
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApiportalManagedApi.DataAwsccApiportalManagedApi.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalmanagedapi"
 
 dataawsccapiportalmanagedapi.DataAwsccApiportalManagedApi_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApiportalManagedApi.DataAwsccApiportalManagedApi.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalmanagedapi"
 
 dataawsccapiportalmanagedapi.DataAwsccApiportalManagedApi_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapiportalmanagedapi.DataAwsccApiportalManagedApi_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApiportalManagedApi.DataAwsccApiportalManagedApi.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalmanagedapi"
 
 dataawsccapiportalmanagedapi.DataAwsccApiportalManagedApi_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapiportalmanagedapi.DataAwsccApiportalManagedApi_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApiportalManagedApi.DataAwsccApiportalManagedApi.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalmanagedapi"
 
 dataawsccapiportalmanagedapi.DataAwsccApiportalManagedApi_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalManagedApi.DataAwsccApiportalManagedApiApiSignature.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalmanagedapi"
 
 &dataawsccapiportalmanagedapi.DataAwsccApiportalManagedApiApiSignature {
 
@@ -701,7 +701,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalm
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalManagedApi.DataAwsccApiportalManagedApiConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalmanagedapi"
 
 &dataawsccapiportalmanagedapi.DataAwsccApiportalManagedApiConfig {
 	Connection: interface{},
@@ -822,7 +822,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalManagedApi.DataAwsccApiportalManagedApiTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalmanagedapi"
 
 &dataawsccapiportalmanagedapi.DataAwsccApiportalManagedApiTags {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalm
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalManagedApi.DataAwsccApiportalManagedApiApiSignatureOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalmanagedapi"
 
 dataawsccapiportalmanagedapi.NewDataAwsccApiportalManagedApiApiSignatureOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalManagedApiApiSignatureOutputReference
 ```
@@ -1141,7 +1141,7 @@ func InternalValue() DataAwsccApiportalManagedApiApiSignature
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalManagedApi.DataAwsccApiportalManagedApiTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalmanagedapi"
 
 dataawsccapiportalmanagedapi.NewDataAwsccApiportalManagedApiTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApiportalManagedApiTagsList
 ```
@@ -1290,7 +1290,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalManagedApi.DataAwsccApiportalManagedApiTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalmanagedapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalmanagedapi"
 
 dataawsccapiportalmanagedapi.NewDataAwsccApiportalManagedApiTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApiportalManagedApiTagsOutputReference
 ```

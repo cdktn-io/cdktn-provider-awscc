@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortalPublication.DataAwsccApiportalPortalPublication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportalpublication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportalpublication"
 
 dataawsccapiportalportalpublication.NewDataAwsccApiportalPortalPublication(scope Construct, id *string, config DataAwsccApiportalPortalPublicationConfig) DataAwsccApiportalPortalPublication
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApiportalPortalPublication.DataAwsccApiportalPortalPublication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportalpublication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportalpublication"
 
 dataawsccapiportalportalpublication.DataAwsccApiportalPortalPublication_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApiportalPortalPublication.DataAwsccApiportalPortalPublication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportalpublication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportalpublication"
 
 dataawsccapiportalportalpublication.DataAwsccApiportalPortalPublication_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapiportalportalpublication.DataAwsccApiportalPortalPublication_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApiportalPortalPublication.DataAwsccApiportalPortalPublication.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportalpublication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportalpublication"
 
 dataawsccapiportalportalpublication.DataAwsccApiportalPortalPublication_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapiportalportalpublication.DataAwsccApiportalPortalPublication_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApiportalPortalPublication.DataAwsccApiportalPortalPublication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportalpublication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportalpublication"
 
 dataawsccapiportalportalpublication.DataAwsccApiportalPortalPublication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortalPublication.DataAwsccApiportalPortalPublicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportalpublication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportalpublication"
 
 &dataawsccapiportalportalpublication.DataAwsccApiportalPortalPublicationConfig {
 	Connection: interface{},

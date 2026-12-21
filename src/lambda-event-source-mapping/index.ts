@@ -232,142 +232,11 @@ export interface LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSche
 }
 
 export function lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsToTerraform(struct?: LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+  return lambdaEventSourceMappingSourceAccessConfigurationsToTerraform(struct);
 }
-
 
 export function lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsToHclTerraform(struct?: LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._uri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._uri = value.uri;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // uri - computed: true, optional: true, required: false
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  public resetUri() {
-    this._uri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
-}
-
-export class LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsList extends cdktn.ComplexList {
-  public internalValue? : LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsOutputReference {
-    return new LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return lambdaEventSourceMappingSourceAccessConfigurationsToHclTerraform(struct);
 }
 export interface LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigs {
   /**
@@ -379,113 +248,11 @@ export interface LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSche
 }
 
 export function lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsToTerraform(struct?: LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsToTerraform(struct);
 }
-
 
 export function lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsToHclTerraform(struct?: LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: true, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
-}
-
-export class LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsList extends cdktn.ComplexList {
-  public internalValue? : LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsOutputReference {
-    return new LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsToHclTerraform(struct);
 }
 export interface LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfig {
   /**
@@ -519,178 +286,11 @@ export interface LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSche
 }
 
 export function lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigToTerraform(struct?: LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_configs: cdktn.listMapper(lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsToTerraform, false)(struct!.accessConfigs),
-    event_record_format: cdktn.stringToTerraform(struct!.eventRecordFormat),
-    schema_registry_uri: cdktn.stringToTerraform(struct!.schemaRegistryUri),
-    schema_validation_configs: cdktn.listMapper(lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsToTerraform, false)(struct!.schemaValidationConfigs),
-  }
+  return lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigToTerraform(struct);
 }
-
 
 export function lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigToHclTerraform(struct?: LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_configs: {
-      value: cdktn.listMapperHcl(lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsToHclTerraform, false)(struct!.accessConfigs),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsList",
-    },
-    event_record_format: {
-      value: cdktn.stringToHclTerraform(struct!.eventRecordFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    schema_registry_uri: {
-      value: cdktn.stringToHclTerraform(struct!.schemaRegistryUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    schema_validation_configs: {
-      value: cdktn.listMapperHcl(lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsToHclTerraform, false)(struct!.schemaValidationConfigs),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessConfigs?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessConfigs = this._accessConfigs?.internalValue;
-    }
-    if (this._eventRecordFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.eventRecordFormat = this._eventRecordFormat;
-    }
-    if (this._schemaRegistryUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schemaRegistryUri = this._schemaRegistryUri;
-    }
-    if (this._schemaValidationConfigs?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schemaValidationConfigs = this._schemaValidationConfigs?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._accessConfigs.internalValue = undefined;
-      this._eventRecordFormat = undefined;
-      this._schemaRegistryUri = undefined;
-      this._schemaValidationConfigs.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._accessConfigs.internalValue = value.accessConfigs;
-      this._eventRecordFormat = value.eventRecordFormat;
-      this._schemaRegistryUri = value.schemaRegistryUri;
-      this._schemaValidationConfigs.internalValue = value.schemaValidationConfigs;
-    }
-  }
-
-  // access_configs - computed: true, optional: true, required: false
-  private _accessConfigs = new LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsList(this, "access_configs", false);
-  public get accessConfigs() {
-    return this._accessConfigs;
-  }
-  public putAccessConfigs(value: LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs[] | cdktn.IResolvable) {
-    this._accessConfigs.internalValue = value;
-  }
-  public resetAccessConfigs() {
-    this._accessConfigs.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessConfigsInput() {
-    return this._accessConfigs.internalValue;
-  }
-
-  // event_record_format - computed: true, optional: true, required: false
-  private _eventRecordFormat?: string; 
-  public get eventRecordFormat() {
-    return this.getStringAttribute('event_record_format');
-  }
-  public set eventRecordFormat(value: string) {
-    this._eventRecordFormat = value;
-  }
-  public resetEventRecordFormat() {
-    this._eventRecordFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get eventRecordFormatInput() {
-    return this._eventRecordFormat;
-  }
-
-  // schema_registry_uri - computed: true, optional: true, required: false
-  private _schemaRegistryUri?: string; 
-  public get schemaRegistryUri() {
-    return this.getStringAttribute('schema_registry_uri');
-  }
-  public set schemaRegistryUri(value: string) {
-    this._schemaRegistryUri = value;
-  }
-  public resetSchemaRegistryUri() {
-    this._schemaRegistryUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get schemaRegistryUriInput() {
-    return this._schemaRegistryUri;
-  }
-
-  // schema_validation_configs - computed: true, optional: true, required: false
-  private _schemaValidationConfigs = new LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsList(this, "schema_validation_configs", false);
-  public get schemaValidationConfigs() {
-    return this._schemaValidationConfigs;
-  }
-  public putSchemaValidationConfigs(value: LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigs[] | cdktn.IResolvable) {
-    this._schemaValidationConfigs.internalValue = value;
-  }
-  public resetSchemaValidationConfigs() {
-    this._schemaValidationConfigs.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get schemaValidationConfigsInput() {
-    return this._schemaValidationConfigs.internalValue;
-  }
+  return lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigToHclTerraform(struct);
 }
 export interface LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfig {
   /**
@@ -714,7 +314,7 @@ export function lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigToTer
   }
   return {
     consumer_group_id: cdktn.stringToTerraform(struct!.consumerGroupId),
-    schema_registry_config: lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigToTerraform(struct!.schemaRegistryConfig),
+    schema_registry_config: lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigToTerraform(struct!.schemaRegistryConfig),
   }
 }
 
@@ -732,10 +332,10 @@ export function lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigToHcl
       storageClassType: "string",
     },
     schema_registry_config: {
-      value: lambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigToHclTerraform(struct!.schemaRegistryConfig),
+      value: lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigToHclTerraform(struct!.schemaRegistryConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfig",
+      storageClassType: "LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfig",
     },
   };
 
@@ -808,7 +408,7 @@ export class LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigOutputRe
   }
 
   // schema_registry_config - computed: true, optional: true, required: false
-  private _schemaRegistryConfig = new LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfigOutputReference(this, "schema_registry_config");
+  private _schemaRegistryConfig = new LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigOutputReference(this, "schema_registry_config");
   public get schemaRegistryConfig() {
     return this._schemaRegistryConfig;
   }
@@ -819,7 +419,7 @@ export class LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigOutputRe
     this._schemaRegistryConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get schemaRegistryConfigInput() {
+  public get schemaRegistryConfigInput(): LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistryConfig | cdktn.IResolvable | undefined {
     return this._schemaRegistryConfig.internalValue;
   }
 }
@@ -2069,142 +1669,11 @@ export interface LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchema
 }
 
 export function lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsToTerraform(struct?: LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+  return lambdaEventSourceMappingSourceAccessConfigurationsToTerraform(struct);
 }
-
 
 export function lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsToHclTerraform(struct?: LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._uri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._uri = value.uri;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // uri - computed: true, optional: true, required: false
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  public resetUri() {
-    this._uri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
-}
-
-export class LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsList extends cdktn.ComplexList {
-  public internalValue? : LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsOutputReference {
-    return new LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return lambdaEventSourceMappingSourceAccessConfigurationsToHclTerraform(struct);
 }
 export interface LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigs {
   /**
@@ -2361,7 +1830,7 @@ export function lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaR
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    access_configs: cdktn.listMapper(lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsToTerraform, false)(struct!.accessConfigs),
+    access_configs: cdktn.listMapper(lambdaEventSourceMappingSourceAccessConfigurationsToTerraform, false)(struct!.accessConfigs),
     event_record_format: cdktn.stringToTerraform(struct!.eventRecordFormat),
     schema_registry_uri: cdktn.stringToTerraform(struct!.schemaRegistryUri),
     schema_validation_configs: cdktn.listMapper(lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsToTerraform, false)(struct!.schemaValidationConfigs),
@@ -2376,10 +1845,10 @@ export function lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaR
   }
   const attrs = {
     access_configs: {
-      value: cdktn.listMapperHcl(lambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsToHclTerraform, false)(struct!.accessConfigs),
+      value: cdktn.listMapperHcl(lambdaEventSourceMappingSourceAccessConfigurationsToHclTerraform, false)(struct!.accessConfigs),
       isBlock: true,
       type: "list",
-      storageClassType: "LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsList",
+      storageClassType: "LambdaEventSourceMappingSourceAccessConfigurationsList",
     },
     event_record_format: {
       value: cdktn.stringToHclTerraform(struct!.eventRecordFormat),
@@ -2466,7 +1935,7 @@ export class LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegi
   }
 
   // access_configs - computed: true, optional: true, required: false
-  private _accessConfigs = new LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigsList(this, "access_configs", false);
+  private _accessConfigs = new LambdaEventSourceMappingSourceAccessConfigurationsList(this, "access_configs", false);
   public get accessConfigs() {
     return this._accessConfigs;
   }
@@ -2477,7 +1946,7 @@ export class LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegi
     this._accessConfigs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get accessConfigsInput() {
+  public get accessConfigsInput(): LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigAccessConfigs[] | cdktn.IResolvable | undefined {
     return this._accessConfigs.internalValue;
   }
 

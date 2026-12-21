@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.omicsConfiguration.OmicsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsconfiguration"
 
 omicsconfiguration.NewOmicsConfiguration(scope Construct, id *string, config OmicsConfigurationConfig) OmicsConfiguration
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.omicsConfiguration.OmicsConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsconfiguration"
 
 omicsconfiguration.OmicsConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.omicsConfiguration.OmicsConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsconfiguration"
 
 omicsconfiguration.OmicsConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ omicsconfiguration.OmicsConfiguration_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.omicsConfiguration.OmicsConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsconfiguration"
 
 omicsconfiguration.OmicsConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ omicsconfiguration.OmicsConfiguration_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.omicsConfiguration.OmicsConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsconfiguration"
 
 omicsconfiguration.OmicsConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -894,7 +894,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.omicsConfiguration.OmicsConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsconfiguration"
 
 &omicsconfiguration.OmicsConfigurationConfig {
 	Connection: interface{},
@@ -905,7 +905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsconfiguration"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	RunConfigurations: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.omicsConfiguration.OmicsConfigurationRunConfigurations,
+	RunConfigurations: github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3.omicsConfiguration.OmicsConfigurationRunConfigurations,
 	Description: *string,
 	Tags: *map[string]*string,
 }
@@ -1060,10 +1060,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.omicsConfiguration.OmicsConfigurationRunConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsconfiguration"
 
 &omicsconfiguration.OmicsConfigurationRunConfigurations {
-	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.omicsConfiguration.OmicsConfigurationRunConfigurationsVpcConfig,
+	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3.omicsConfiguration.OmicsConfigurationRunConfigurationsVpcConfig,
 }
 ```
 
@@ -1092,7 +1092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.omicsConfiguration.OmicsConfigurationRunConfigurationsVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsconfiguration"
 
 &omicsconfiguration.OmicsConfigurationRunConfigurationsVpcConfig {
 	SecurityGroupIds: *[]*string,
@@ -1156,7 +1156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.omicsConfiguration.OmicsConfigurationRunConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsconfiguration"
 
 omicsconfiguration.NewOmicsConfigurationRunConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OmicsConfigurationRunConfigurationsOutputReference
 ```
@@ -1447,7 +1447,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.omicsConfiguration.OmicsConfigurationRunConfigurationsVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsconfiguration"
 
 omicsconfiguration.NewOmicsConfigurationRunConfigurationsVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OmicsConfigurationRunConfigurationsVpcConfigOutputReference
 ```

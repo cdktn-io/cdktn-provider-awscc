@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortal.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortal(scope Construct, id *string, config DataAwsccApiportalPortalConfig) DataAwsccApiportalPortal
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortal.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.DataAwsccApiportalPortal_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortal.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.DataAwsccApiportalPortal_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapiportalportal.DataAwsccApiportalPortal_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortal.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.DataAwsccApiportalPortal_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapiportalportal.DataAwsccApiportalPortal_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortal.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.DataAwsccApiportalPortal_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalAuthorization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 &dataawsccapiportalportal.DataAwsccApiportalPortalAuthorization {
 
@@ -789,7 +789,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalAuthorizationAuthorizationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 &dataawsccapiportalportal.DataAwsccApiportalPortalAuthorizationAuthorizationConfig {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalAuthorizationAuthorizationConfigCognitoConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 &dataawsccapiportalportal.DataAwsccApiportalPortalAuthorizationAuthorizationConfigCognitoConfig {
 
@@ -815,7 +815,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 &dataawsccapiportalportal.DataAwsccApiportalPortalConfig {
 	Connection: interface{},
@@ -936,7 +936,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalEndpointConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 &dataawsccapiportalportal.DataAwsccApiportalPortalEndpointConfiguration {
 
@@ -949,7 +949,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalEndpointConfigurationAcmManaged.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 &dataawsccapiportalportal.DataAwsccApiportalPortalEndpointConfigurationAcmManaged {
 
@@ -962,7 +962,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalPortalContent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 &dataawsccapiportalportal.DataAwsccApiportalPortalPortalContent {
 
@@ -975,7 +975,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalPortalContentTheme.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 &dataawsccapiportalportal.DataAwsccApiportalPortalPortalContentTheme {
 
@@ -988,7 +988,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalPortalContentThemeCustomColors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 &dataawsccapiportalportal.DataAwsccApiportalPortalPortalContentThemeCustomColors {
 
@@ -1001,7 +1001,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalStatusException.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 &dataawsccapiportalportal.DataAwsccApiportalPortalStatusException {
 
@@ -1014,7 +1014,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 &dataawsccapiportalportal.DataAwsccApiportalPortalTags {
 
@@ -1029,7 +1029,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalAuthorizationAuthorizationConfigCognitoConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortalAuthorizationAuthorizationConfigCognitoConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalPortalAuthorizationAuthorizationConfigCognitoConfigOutputReference
 ```
@@ -1311,7 +1311,7 @@ func InternalValue() DataAwsccApiportalPortalAuthorizationAuthorizationConfigCog
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalAuthorizationAuthorizationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortalAuthorizationAuthorizationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalPortalAuthorizationAuthorizationConfigOutputReference
 ```
@@ -1582,7 +1582,7 @@ func InternalValue() DataAwsccApiportalPortalAuthorizationAuthorizationConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalAuthorizationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortalAuthorizationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalPortalAuthorizationOutputReference
 ```
@@ -1853,7 +1853,7 @@ func InternalValue() DataAwsccApiportalPortalAuthorization
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalEndpointConfigurationAcmManagedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortalEndpointConfigurationAcmManagedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalPortalEndpointConfigurationAcmManagedOutputReference
 ```
@@ -2124,7 +2124,7 @@ func InternalValue() DataAwsccApiportalPortalEndpointConfigurationAcmManaged
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalEndpointConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortalEndpointConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalPortalEndpointConfigurationOutputReference
 ```
@@ -2439,7 +2439,7 @@ func InternalValue() DataAwsccApiportalPortalEndpointConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalPortalContentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortalPortalContentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalPortalPortalContentOutputReference
 ```
@@ -2721,7 +2721,7 @@ func InternalValue() DataAwsccApiportalPortalPortalContent
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalPortalContentThemeCustomColorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortalPortalContentThemeCustomColorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalPortalPortalContentThemeCustomColorsOutputReference
 ```
@@ -3036,7 +3036,7 @@ func InternalValue() DataAwsccApiportalPortalPortalContentThemeCustomColors
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalPortalContentThemeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortalPortalContentThemeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalPortalPortalContentThemeOutputReference
 ```
@@ -3307,7 +3307,7 @@ func InternalValue() DataAwsccApiportalPortalPortalContentTheme
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalStatusExceptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortalStatusExceptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalPortalStatusExceptionOutputReference
 ```
@@ -3578,7 +3578,7 @@ func InternalValue() DataAwsccApiportalPortalStatusException
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortalTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApiportalPortalTagsList
 ```
@@ -3727,7 +3727,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalPortal.DataAwsccApiportalPortalTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalportal"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalportal"
 
 dataawsccapiportalportal.NewDataAwsccApiportalPortalTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApiportalPortalTagsOutputReference
 ```

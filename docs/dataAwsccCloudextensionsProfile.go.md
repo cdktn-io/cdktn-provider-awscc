@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.NewDataAwsccCloudextensionsProfile(scope Construct, id *string, config DataAwsccCloudextensionsProfileConfig) DataAwsccCloudextensionsProfile
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfile_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfile_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfile.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfile_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfile_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 &dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfileConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaults.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 &dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfileExtensionDefaults {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudexten
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaults.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 &dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaults {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudexten
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 &dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttp {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudexten
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthentication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 &dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthentication {
 
@@ -872,7 +872,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudexten
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationExtensionKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 &dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationExtensionKey {
 
@@ -885,7 +885,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudexten
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationExtensionKeySecretKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 &dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationExtensionKeySecretKey {
 
@@ -898,7 +898,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudexten
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 &dataawscccloudextensionsprofile.DataAwsccCloudextensionsProfileTags {
 
@@ -913,7 +913,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudexten
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationExtensionKeyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.NewDataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationExtensionKeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationExtensionKeyOutputReference
 ```
@@ -1184,7 +1184,7 @@ func InternalValue() DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDe
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationExtensionKeySecretKeyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.NewDataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationExtensionKeySecretKeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationExtensionKeySecretKeyOutputReference
 ```
@@ -1455,7 +1455,7 @@ func InternalValue() DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDe
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.NewDataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpAuthenticationOutputReference
 ```
@@ -1737,7 +1737,7 @@ func InternalValue() DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDe
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.NewDataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsHttpOutputReference
 ```
@@ -1997,7 +1997,7 @@ func InternalValue() DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDe
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.NewDataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDefaultsOutputReference
 ```
@@ -2257,7 +2257,7 @@ func InternalValue() DataAwsccCloudextensionsProfileExtensionDefaultsInterfaceDe
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileExtensionDefaultsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.NewDataAwsccCloudextensionsProfileExtensionDefaultsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCloudextensionsProfileExtensionDefaultsOutputReference
 ```
@@ -2528,7 +2528,7 @@ func InternalValue() DataAwsccCloudextensionsProfileExtensionDefaults
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.NewDataAwsccCloudextensionsProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCloudextensionsProfileTagsList
 ```
@@ -2677,7 +2677,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfile.DataAwsccCloudextensionsProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofile"
 
 dataawscccloudextensionsprofile.NewDataAwsccCloudextensionsProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCloudextensionsProfileTagsOutputReference
 ```

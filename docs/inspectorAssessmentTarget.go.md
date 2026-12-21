@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.inspectorAssessmentTarget.InspectorAssessmentTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/inspectorassessmenttarget"
 
 inspectorassessmenttarget.NewInspectorAssessmentTarget(scope Construct, id *string, config InspectorAssessmentTargetConfig) InspectorAssessmentTarget
 ```
@@ -449,7 +449,7 @@ func ResetResourceGroupArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.inspectorAssessmentTarget.InspectorAssessmentTarget.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/inspectorassessmenttarget"
 
 inspectorassessmenttarget.InspectorAssessmentTarget_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.inspectorAssessmentTarget.InspectorAssessmentTarget.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/inspectorassessmenttarget"
 
 inspectorassessmenttarget.InspectorAssessmentTarget_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ inspectorassessmenttarget.InspectorAssessmentTarget_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.inspectorAssessmentTarget.InspectorAssessmentTarget.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/inspectorassessmenttarget"
 
 inspectorassessmenttarget.InspectorAssessmentTarget_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ inspectorassessmenttarget.InspectorAssessmentTarget_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.inspectorAssessmentTarget.InspectorAssessmentTarget.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/inspectorassessmenttarget"
 
 inspectorassessmenttarget.InspectorAssessmentTarget_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -804,7 +804,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.inspectorAssessmentTarget.InspectorAssessmentTargetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/inspectorassessmenttarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspector/v3/inspectorassessmenttarget"
 
 &inspectorassessmenttarget.InspectorAssessmentTargetConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeAppInstance.DataAwsccChimeAppInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimeappinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimeappinstance"
 
 dataawsccchimeappinstance.NewDataAwsccChimeAppInstance(scope Construct, id *string, config DataAwsccChimeAppInstanceConfig) DataAwsccChimeAppInstance
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccChimeAppInstance.DataAwsccChimeAppInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimeappinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimeappinstance"
 
 dataawsccchimeappinstance.DataAwsccChimeAppInstance_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccChimeAppInstance.DataAwsccChimeAppInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimeappinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimeappinstance"
 
 dataawsccchimeappinstance.DataAwsccChimeAppInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccchimeappinstance.DataAwsccChimeAppInstance_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccChimeAppInstance.DataAwsccChimeAppInstance.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimeappinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimeappinstance"
 
 dataawsccchimeappinstance.DataAwsccChimeAppInstance_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccchimeappinstance.DataAwsccChimeAppInstance_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccChimeAppInstance.DataAwsccChimeAppInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimeappinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimeappinstance"
 
 dataawsccchimeappinstance.DataAwsccChimeAppInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeAppInstance.DataAwsccChimeAppInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimeappinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimeappinstance"
 
 &dataawsccchimeappinstance.DataAwsccChimeAppInstanceConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeAppInstance.DataAwsccChimeAppInstanceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimeappinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimeappinstance"
 
 &dataawsccchimeappinstance.DataAwsccChimeAppInstanceTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimeappin
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeAppInstance.DataAwsccChimeAppInstanceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimeappinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimeappinstance"
 
 dataawsccchimeappinstance.NewDataAwsccChimeAppInstanceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccChimeAppInstanceTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeAppInstance.DataAwsccChimeAppInstanceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimeappinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimeappinstance"
 
 dataawsccchimeappinstance.NewDataAwsccChimeAppInstanceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccChimeAppInstanceTagsOutputReference
 ```

@@ -136,86 +136,11 @@ export interface DataAwsccIdentitystoreUserEmails {
 }
 
 export function dataAwsccIdentitystoreUserEmailsToTerraform(struct?: DataAwsccIdentitystoreUserEmails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIdentitystoreUserRolesToTerraform(struct);
 }
-
 
 export function dataAwsccIdentitystoreUserEmailsToHclTerraform(struct?: DataAwsccIdentitystoreUserEmails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIdentitystoreUserEmailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccIdentitystoreUserEmails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIdentitystoreUserEmails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // primary - computed: true, optional: false, required: false
-  public get primary() {
-    return this.getBooleanAttribute('primary');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccIdentitystoreUserEmailsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccIdentitystoreUserEmailsOutputReference {
-    return new DataAwsccIdentitystoreUserEmailsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccIdentitystoreUserRolesToHclTerraform(struct);
 }
 export interface DataAwsccIdentitystoreUserName {
 }
@@ -300,86 +225,11 @@ export interface DataAwsccIdentitystoreUserPhoneNumbers {
 }
 
 export function dataAwsccIdentitystoreUserPhoneNumbersToTerraform(struct?: DataAwsccIdentitystoreUserPhoneNumbers): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIdentitystoreUserRolesToTerraform(struct);
 }
-
 
 export function dataAwsccIdentitystoreUserPhoneNumbersToHclTerraform(struct?: DataAwsccIdentitystoreUserPhoneNumbers): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIdentitystoreUserPhoneNumbersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccIdentitystoreUserPhoneNumbers | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIdentitystoreUserPhoneNumbers | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // primary - computed: true, optional: false, required: false
-  public get primary() {
-    return this.getBooleanAttribute('primary');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccIdentitystoreUserPhoneNumbersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccIdentitystoreUserPhoneNumbersOutputReference {
-    return new DataAwsccIdentitystoreUserPhoneNumbersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccIdentitystoreUserRolesToHclTerraform(struct);
 }
 export interface DataAwsccIdentitystoreUserPhotos {
 }
@@ -647,7 +497,7 @@ export class DataAwsccIdentitystoreUser extends cdktn.TerraformDataSource {
   }
 
   // emails - computed: true, optional: false, required: false
-  private _emails = new DataAwsccIdentitystoreUserEmailsList(this, "emails", false);
+  private _emails = new DataAwsccIdentitystoreUserRolesList(this, "emails", false);
   public get emails() {
     return this._emails;
   }
@@ -687,7 +537,7 @@ export class DataAwsccIdentitystoreUser extends cdktn.TerraformDataSource {
   }
 
   // phone_numbers - computed: true, optional: false, required: false
-  private _phoneNumbers = new DataAwsccIdentitystoreUserPhoneNumbersList(this, "phone_numbers", false);
+  private _phoneNumbers = new DataAwsccIdentitystoreUserRolesList(this, "phone_numbers", false);
   public get phoneNumbers() {
     return this._phoneNumbers;
   }

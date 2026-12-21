@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 dataawsccmacieallowlist.NewDataAwsccMacieAllowList(scope Construct, id *string, config DataAwsccMacieAllowListConfig) DataAwsccMacieAllowList
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowList.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 dataawsccmacieallowlist.DataAwsccMacieAllowList_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowList.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 dataawsccmacieallowlist.DataAwsccMacieAllowList_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmacieallowlist.DataAwsccMacieAllowList_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowList.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 dataawsccmacieallowlist.DataAwsccMacieAllowList_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmacieallowlist.DataAwsccMacieAllowList_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowList.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 dataawsccmacieallowlist.DataAwsccMacieAllowList_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowListConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 &dataawsccmacieallowlist.DataAwsccMacieAllowListConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowListCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 &dataawsccmacieallowlist.DataAwsccMacieAllowListCriteria {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallow
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowListCriteriaS3WordsListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 &dataawsccmacieallowlist.DataAwsccMacieAllowListCriteriaS3WordsListStruct {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallow
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowListTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 &dataawsccmacieallowlist.DataAwsccMacieAllowListTags {
 
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallow
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowListCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 dataawsccmacieallowlist.NewDataAwsccMacieAllowListCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMacieAllowListCriteriaOutputReference
 ```
@@ -1132,7 +1132,7 @@ func InternalValue() DataAwsccMacieAllowListCriteria
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowListCriteriaS3WordsListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 dataawsccmacieallowlist.NewDataAwsccMacieAllowListCriteriaS3WordsListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMacieAllowListCriteriaS3WordsListStructOutputReference
 ```
@@ -1403,7 +1403,7 @@ func InternalValue() DataAwsccMacieAllowListCriteriaS3WordsListStruct
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowListTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 dataawsccmacieallowlist.NewDataAwsccMacieAllowListTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMacieAllowListTagsList
 ```
@@ -1552,7 +1552,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieAllowList.DataAwsccMacieAllowListTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmacieallowlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmacieallowlist"
 
 dataawsccmacieallowlist.NewDataAwsccMacieAllowListTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMacieAllowListTagsOutputReference
 ```

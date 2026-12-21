@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotfleethubApplication.DataAwsccIotfleethubApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleethubapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleethub/v3/dataawscciotfleethubapplication"
 
 dataawscciotfleethubapplication.NewDataAwsccIotfleethubApplication(scope Construct, id *string, config DataAwsccIotfleethubApplicationConfig) DataAwsccIotfleethubApplication
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotfleethubApplication.DataAwsccIotfleethubApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleethubapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleethub/v3/dataawscciotfleethubapplication"
 
 dataawscciotfleethubapplication.DataAwsccIotfleethubApplication_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotfleethubApplication.DataAwsccIotfleethubApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleethubapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleethub/v3/dataawscciotfleethubapplication"
 
 dataawscciotfleethubapplication.DataAwsccIotfleethubApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotfleethubapplication.DataAwsccIotfleethubApplication_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotfleethubApplication.DataAwsccIotfleethubApplication.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleethubapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleethub/v3/dataawscciotfleethubapplication"
 
 dataawscciotfleethubapplication.DataAwsccIotfleethubApplication_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotfleethubapplication.DataAwsccIotfleethubApplication_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotfleethubApplication.DataAwsccIotfleethubApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleethubapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleethub/v3/dataawscciotfleethubapplication"
 
 dataawscciotfleethubapplication.DataAwsccIotfleethubApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotfleethubApplication.DataAwsccIotfleethubApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleethubapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleethub/v3/dataawscciotfleethubapplication"
 
 &dataawscciotfleethubapplication.DataAwsccIotfleethubApplicationConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotfleethubApplication.DataAwsccIotfleethubApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleethubapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleethub/v3/dataawscciotfleethubapplication"
 
 &dataawscciotfleethubapplication.DataAwsccIotfleethubApplicationTags {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleethu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotfleethubApplication.DataAwsccIotfleethubApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleethubapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleethub/v3/dataawscciotfleethubapplication"
 
 dataawscciotfleethubapplication.NewDataAwsccIotfleethubApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotfleethubApplicationTagsList
 ```
@@ -1039,7 +1039,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotfleethubApplication.DataAwsccIotfleethubApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleethubapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotfleethub/v3/dataawscciotfleethubapplication"
 
 dataawscciotfleethubapplication.NewDataAwsccIotfleethubApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotfleethubApplicationTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStoreAliases.DataAwsccVerifiedpermissionsPolicyStoreAliases.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystorealiases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystorealiases"
 
 dataawsccverifiedpermissionspolicystorealiases.NewDataAwsccVerifiedpermissionsPolicyStoreAliases(scope Construct, id *string, config DataAwsccVerifiedpermissionsPolicyStoreAliasesConfig) DataAwsccVerifiedpermissionsPolicyStoreAliases
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStoreAliases.DataAwsccVerifiedpermissionsPolicyStoreAliases.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystorealiases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystorealiases"
 
 dataawsccverifiedpermissionspolicystorealiases.DataAwsccVerifiedpermissionsPolicyStoreAliases_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStoreAliases.DataAwsccVerifiedpermissionsPolicyStoreAliases.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystorealiases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystorealiases"
 
 dataawsccverifiedpermissionspolicystorealiases.DataAwsccVerifiedpermissionsPolicyStoreAliases_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccverifiedpermissionspolicystorealiases.DataAwsccVerifiedpermissionsPolic
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStoreAliases.DataAwsccVerifiedpermissionsPolicyStoreAliases.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystorealiases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystorealiases"
 
 dataawsccverifiedpermissionspolicystorealiases.DataAwsccVerifiedpermissionsPolicyStoreAliases_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccverifiedpermissionspolicystorealiases.DataAwsccVerifiedpermissionsPolic
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStoreAliases.DataAwsccVerifiedpermissionsPolicyStoreAliases.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystorealiases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystorealiases"
 
 dataawsccverifiedpermissionspolicystorealiases.DataAwsccVerifiedpermissionsPolicyStoreAliases_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStoreAliases.DataAwsccVerifiedpermissionsPolicyStoreAliasesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystorealiases"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystorealiases"
 
 &dataawsccverifiedpermissionspolicystorealiases.DataAwsccVerifiedpermissionsPolicyStoreAliasesConfig {
 	Connection: interface{},

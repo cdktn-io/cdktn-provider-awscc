@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesubnetgroup"
 
 elasticachesubnetgroup.NewElasticacheSubnetGroup(scope Construct, id *string, config ElasticacheSubnetGroupConfig) ElasticacheSubnetGroup
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesubnetgroup"
 
 elasticachesubnetgroup.ElasticacheSubnetGroup_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesubnetgroup"
 
 elasticachesubnetgroup.ElasticacheSubnetGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ elasticachesubnetgroup.ElasticacheSubnetGroup_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesubnetgroup"
 
 elasticachesubnetgroup.ElasticacheSubnetGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ elasticachesubnetgroup.ElasticacheSubnetGroup_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesubnetgroup"
 
 elasticachesubnetgroup.ElasticacheSubnetGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -850,7 +850,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesubnetgroup"
 
 &elasticachesubnetgroup.ElasticacheSubnetGroupConfig {
 	Connection: interface{},
@@ -1014,7 +1014,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesubnetgroup"
 
 &elasticachesubnetgroup.ElasticacheSubnetGroupTags {
 	Key: *string,
@@ -1062,7 +1062,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesubnetgroup"
 
 elasticachesubnetgroup.NewElasticacheSubnetGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticacheSubnetGroupTagsList
 ```
@@ -1222,7 +1222,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesubnetgroup"
 
 elasticachesubnetgroup.NewElasticacheSubnetGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticacheSubnetGroupTagsOutputReference
 ```

@@ -77,149 +77,11 @@ export interface InternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealth
 }
 
 export function internetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfigToTerraform(struct?: InternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    health_score_threshold: cdktn.numberToTerraform(struct!.healthScoreThreshold),
-    min_traffic_impact: cdktn.numberToTerraform(struct!.minTrafficImpact),
-    status: cdktn.stringToTerraform(struct!.status),
-  }
+  return internetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfigToTerraform(struct);
 }
-
 
 export function internetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfigToHclTerraform(struct?: InternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    health_score_threshold: {
-      value: cdktn.numberToHclTerraform(struct!.healthScoreThreshold),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_traffic_impact: {
-      value: cdktn.numberToHclTerraform(struct!.minTrafficImpact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    status: {
-      value: cdktn.stringToHclTerraform(struct!.status),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class InternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): InternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._healthScoreThreshold !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.healthScoreThreshold = this._healthScoreThreshold;
-    }
-    if (this._minTrafficImpact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minTrafficImpact = this._minTrafficImpact;
-    }
-    if (this._status !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.status = this._status;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: InternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._healthScoreThreshold = undefined;
-      this._minTrafficImpact = undefined;
-      this._status = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._healthScoreThreshold = value.healthScoreThreshold;
-      this._minTrafficImpact = value.minTrafficImpact;
-      this._status = value.status;
-    }
-  }
-
-  // health_score_threshold - computed: true, optional: true, required: false
-  private _healthScoreThreshold?: number; 
-  public get healthScoreThreshold() {
-    return this.getNumberAttribute('health_score_threshold');
-  }
-  public set healthScoreThreshold(value: number) {
-    this._healthScoreThreshold = value;
-  }
-  public resetHealthScoreThreshold() {
-    this._healthScoreThreshold = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get healthScoreThresholdInput() {
-    return this._healthScoreThreshold;
-  }
-
-  // min_traffic_impact - computed: true, optional: true, required: false
-  private _minTrafficImpact?: number; 
-  public get minTrafficImpact() {
-    return this.getNumberAttribute('min_traffic_impact');
-  }
-  public set minTrafficImpact(value: number) {
-    this._minTrafficImpact = value;
-  }
-  public resetMinTrafficImpact() {
-    this._minTrafficImpact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minTrafficImpactInput() {
-    return this._minTrafficImpact;
-  }
-
-  // status - computed: true, optional: true, required: false
-  private _status?: string; 
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-  public set status(value: string) {
-    this._status = value;
-  }
-  public resetStatus() {
-    this._status = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusInput() {
-    return this._status;
-  }
+  return internetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfigToHclTerraform(struct);
 }
 export interface InternetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfig {
   /**
@@ -406,7 +268,7 @@ export function internetmonitorMonitorHealthEventsConfigToTerraform(struct?: Int
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    availability_local_health_events_config: internetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfigToTerraform(struct!.availabilityLocalHealthEventsConfig),
+    availability_local_health_events_config: internetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfigToTerraform(struct!.availabilityLocalHealthEventsConfig),
     availability_score_threshold: cdktn.numberToTerraform(struct!.availabilityScoreThreshold),
     performance_local_health_events_config: internetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfigToTerraform(struct!.performanceLocalHealthEventsConfig),
     performance_score_threshold: cdktn.numberToTerraform(struct!.performanceScoreThreshold),
@@ -421,10 +283,10 @@ export function internetmonitorMonitorHealthEventsConfigToHclTerraform(struct?: 
   }
   const attrs = {
     availability_local_health_events_config: {
-      value: internetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfigToHclTerraform(struct!.availabilityLocalHealthEventsConfig),
+      value: internetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfigToHclTerraform(struct!.availabilityLocalHealthEventsConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "InternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfig",
+      storageClassType: "InternetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfig",
     },
     availability_score_threshold: {
       value: cdktn.numberToHclTerraform(struct!.availabilityScoreThreshold),
@@ -511,7 +373,7 @@ export class InternetmonitorMonitorHealthEventsConfigOutputReference extends cdk
   }
 
   // availability_local_health_events_config - computed: true, optional: true, required: false
-  private _availabilityLocalHealthEventsConfig = new InternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfigOutputReference(this, "availability_local_health_events_config");
+  private _availabilityLocalHealthEventsConfig = new InternetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfigOutputReference(this, "availability_local_health_events_config");
   public get availabilityLocalHealthEventsConfig() {
     return this._availabilityLocalHealthEventsConfig;
   }
@@ -522,7 +384,7 @@ export class InternetmonitorMonitorHealthEventsConfigOutputReference extends cdk
     this._availabilityLocalHealthEventsConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get availabilityLocalHealthEventsConfigInput() {
+  public get availabilityLocalHealthEventsConfigInput(): InternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfig | cdktn.IResolvable | undefined {
     return this._availabilityLocalHealthEventsConfig.internalValue;
   }
 

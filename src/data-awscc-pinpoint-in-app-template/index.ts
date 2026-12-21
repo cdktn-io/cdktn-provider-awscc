@@ -154,60 +154,11 @@ export interface DataAwsccPinpointInAppTemplateContentPrimaryBtnAndroid {
 }
 
 export function dataAwsccPinpointInAppTemplateContentPrimaryBtnAndroidToTerraform(struct?: DataAwsccPinpointInAppTemplateContentPrimaryBtnAndroid): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct);
 }
-
 
 export function dataAwsccPinpointInAppTemplateContentPrimaryBtnAndroidToHclTerraform(struct?: DataAwsccPinpointInAppTemplateContentPrimaryBtnAndroid): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPinpointInAppTemplateContentPrimaryBtnAndroidOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPinpointInAppTemplateContentPrimaryBtnAndroid | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPinpointInAppTemplateContentPrimaryBtnAndroid | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // button_action - computed: true, optional: false, required: false
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-
-  // link - computed: true, optional: false, required: false
-  public get link() {
-    return this.getStringAttribute('link');
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct);
 }
 export interface DataAwsccPinpointInAppTemplateContentPrimaryBtnDefaultConfig {
 }
@@ -351,60 +302,11 @@ export interface DataAwsccPinpointInAppTemplateContentPrimaryBtnWeb {
 }
 
 export function dataAwsccPinpointInAppTemplateContentPrimaryBtnWebToTerraform(struct?: DataAwsccPinpointInAppTemplateContentPrimaryBtnWeb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct);
 }
-
 
 export function dataAwsccPinpointInAppTemplateContentPrimaryBtnWebToHclTerraform(struct?: DataAwsccPinpointInAppTemplateContentPrimaryBtnWeb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPinpointInAppTemplateContentPrimaryBtnWebOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPinpointInAppTemplateContentPrimaryBtnWeb | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPinpointInAppTemplateContentPrimaryBtnWeb | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // button_action - computed: true, optional: false, required: false
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-
-  // link - computed: true, optional: false, required: false
-  public get link() {
-    return this.getStringAttribute('link');
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct);
 }
 export interface DataAwsccPinpointInAppTemplateContentPrimaryBtn {
 }
@@ -456,7 +358,7 @@ export class DataAwsccPinpointInAppTemplateContentPrimaryBtnOutputReference exte
   }
 
   // android - computed: true, optional: false, required: false
-  private _android = new DataAwsccPinpointInAppTemplateContentPrimaryBtnAndroidOutputReference(this, "android");
+  private _android = new DataAwsccPinpointInAppTemplateContentPrimaryBtnIosOutputReference(this, "android");
   public get android() {
     return this._android;
   }
@@ -474,7 +376,7 @@ export class DataAwsccPinpointInAppTemplateContentPrimaryBtnOutputReference exte
   }
 
   // web - computed: true, optional: false, required: false
-  private _web = new DataAwsccPinpointInAppTemplateContentPrimaryBtnWebOutputReference(this, "web");
+  private _web = new DataAwsccPinpointInAppTemplateContentPrimaryBtnIosOutputReference(this, "web");
   public get web() {
     return this._web;
   }
@@ -483,330 +385,51 @@ export interface DataAwsccPinpointInAppTemplateContentSecondaryBtnAndroid {
 }
 
 export function dataAwsccPinpointInAppTemplateContentSecondaryBtnAndroidToTerraform(struct?: DataAwsccPinpointInAppTemplateContentSecondaryBtnAndroid): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct);
 }
-
 
 export function dataAwsccPinpointInAppTemplateContentSecondaryBtnAndroidToHclTerraform(struct?: DataAwsccPinpointInAppTemplateContentSecondaryBtnAndroid): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPinpointInAppTemplateContentSecondaryBtnAndroidOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPinpointInAppTemplateContentSecondaryBtnAndroid | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPinpointInAppTemplateContentSecondaryBtnAndroid | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // button_action - computed: true, optional: false, required: false
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-
-  // link - computed: true, optional: false, required: false
-  public get link() {
-    return this.getStringAttribute('link');
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct);
 }
 export interface DataAwsccPinpointInAppTemplateContentSecondaryBtnDefaultConfig {
 }
 
 export function dataAwsccPinpointInAppTemplateContentSecondaryBtnDefaultConfigToTerraform(struct?: DataAwsccPinpointInAppTemplateContentSecondaryBtnDefaultConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnDefaultConfigToTerraform(struct);
 }
-
 
 export function dataAwsccPinpointInAppTemplateContentSecondaryBtnDefaultConfigToHclTerraform(struct?: DataAwsccPinpointInAppTemplateContentSecondaryBtnDefaultConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPinpointInAppTemplateContentSecondaryBtnDefaultConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPinpointInAppTemplateContentSecondaryBtnDefaultConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPinpointInAppTemplateContentSecondaryBtnDefaultConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background_color - computed: true, optional: false, required: false
-  public get backgroundColor() {
-    return this.getStringAttribute('background_color');
-  }
-
-  // border_radius - computed: true, optional: false, required: false
-  public get borderRadius() {
-    return this.getNumberAttribute('border_radius');
-  }
-
-  // button_action - computed: true, optional: false, required: false
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-
-  // link - computed: true, optional: false, required: false
-  public get link() {
-    return this.getStringAttribute('link');
-  }
-
-  // text - computed: true, optional: false, required: false
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-
-  // text_color - computed: true, optional: false, required: false
-  public get textColor() {
-    return this.getStringAttribute('text_color');
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnDefaultConfigToHclTerraform(struct);
 }
 export interface DataAwsccPinpointInAppTemplateContentSecondaryBtnIos {
 }
 
 export function dataAwsccPinpointInAppTemplateContentSecondaryBtnIosToTerraform(struct?: DataAwsccPinpointInAppTemplateContentSecondaryBtnIos): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct);
 }
-
 
 export function dataAwsccPinpointInAppTemplateContentSecondaryBtnIosToHclTerraform(struct?: DataAwsccPinpointInAppTemplateContentSecondaryBtnIos): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPinpointInAppTemplateContentSecondaryBtnIosOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPinpointInAppTemplateContentSecondaryBtnIos | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPinpointInAppTemplateContentSecondaryBtnIos | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // button_action - computed: true, optional: false, required: false
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-
-  // link - computed: true, optional: false, required: false
-  public get link() {
-    return this.getStringAttribute('link');
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct);
 }
 export interface DataAwsccPinpointInAppTemplateContentSecondaryBtnWeb {
 }
 
 export function dataAwsccPinpointInAppTemplateContentSecondaryBtnWebToTerraform(struct?: DataAwsccPinpointInAppTemplateContentSecondaryBtnWeb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct);
 }
-
 
 export function dataAwsccPinpointInAppTemplateContentSecondaryBtnWebToHclTerraform(struct?: DataAwsccPinpointInAppTemplateContentSecondaryBtnWeb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPinpointInAppTemplateContentSecondaryBtnWebOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPinpointInAppTemplateContentSecondaryBtnWeb | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPinpointInAppTemplateContentSecondaryBtnWeb | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // button_action - computed: true, optional: false, required: false
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-
-  // link - computed: true, optional: false, required: false
-  public get link() {
-    return this.getStringAttribute('link');
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct);
 }
 export interface DataAwsccPinpointInAppTemplateContentSecondaryBtn {
 }
 
 export function dataAwsccPinpointInAppTemplateContentSecondaryBtnToTerraform(struct?: DataAwsccPinpointInAppTemplateContentSecondaryBtn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnToTerraform(struct);
 }
-
 
 export function dataAwsccPinpointInAppTemplateContentSecondaryBtnToHclTerraform(struct?: DataAwsccPinpointInAppTemplateContentSecondaryBtn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPinpointInAppTemplateContentSecondaryBtnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPinpointInAppTemplateContentSecondaryBtn | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPinpointInAppTemplateContentSecondaryBtn | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // android - computed: true, optional: false, required: false
-  private _android = new DataAwsccPinpointInAppTemplateContentSecondaryBtnAndroidOutputReference(this, "android");
-  public get android() {
-    return this._android;
-  }
-
-  // default_config - computed: true, optional: false, required: false
-  private _defaultConfig = new DataAwsccPinpointInAppTemplateContentSecondaryBtnDefaultConfigOutputReference(this, "default_config");
-  public get defaultConfig() {
-    return this._defaultConfig;
-  }
-
-  // ios - computed: true, optional: false, required: false
-  private _ios = new DataAwsccPinpointInAppTemplateContentSecondaryBtnIosOutputReference(this, "ios");
-  public get ios() {
-    return this._ios;
-  }
-
-  // web - computed: true, optional: false, required: false
-  private _web = new DataAwsccPinpointInAppTemplateContentSecondaryBtnWebOutputReference(this, "web");
-  public get web() {
-    return this._web;
-  }
+  return dataAwsccPinpointInAppTemplateContentPrimaryBtnToHclTerraform(struct);
 }
 export interface DataAwsccPinpointInAppTemplateContent {
 }
@@ -888,7 +511,7 @@ export class DataAwsccPinpointInAppTemplateContentOutputReference extends cdktn.
   }
 
   // secondary_btn - computed: true, optional: false, required: false
-  private _secondaryBtn = new DataAwsccPinpointInAppTemplateContentSecondaryBtnOutputReference(this, "secondary_btn");
+  private _secondaryBtn = new DataAwsccPinpointInAppTemplateContentPrimaryBtnOutputReference(this, "secondary_btn");
   public get secondaryBtn() {
     return this._secondaryBtn;
   }

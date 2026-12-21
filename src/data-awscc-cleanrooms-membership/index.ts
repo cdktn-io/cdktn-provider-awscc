@@ -443,163 +443,31 @@ export interface DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearnin
 }
 
 export function dataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelInferenceToTerraform(struct?: DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelInference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct);
 }
-
 
 export function dataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelInferenceToHclTerraform(struct?: DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelInference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelInferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelInference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelInference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_responsible - computed: true, optional: false, required: false
-  public get isResponsible() {
-    return this.getBooleanAttribute('is_responsible');
-  }
+  return dataAwsccCleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct);
 }
 export interface DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelTraining {
 }
 
 export function dataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelTrainingToTerraform(struct?: DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelTraining): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct);
 }
-
 
 export function dataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelTrainingToHclTerraform(struct?: DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelTraining): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelTrainingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelTraining | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelTraining | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_responsible - computed: true, optional: false, required: false
-  public get isResponsible() {
-    return this.getBooleanAttribute('is_responsible');
-  }
+  return dataAwsccCleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct);
 }
 export interface DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration {
 }
 
 export function dataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGenerationToTerraform(struct?: DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct);
 }
-
 
 export function dataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGenerationToHclTerraform(struct?: DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGenerationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_responsible - computed: true, optional: false, required: false
-  public get isResponsible() {
-    return this.getBooleanAttribute('is_responsible');
-  }
+  return dataAwsccCleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct);
 }
 export interface DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearning {
 }
@@ -651,19 +519,19 @@ export class DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningOut
   }
 
   // model_inference - computed: true, optional: false, required: false
-  private _modelInference = new DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelInferenceOutputReference(this, "model_inference");
+  private _modelInference = new DataAwsccCleanroomsMembershipPaymentConfigurationJobComputeOutputReference(this, "model_inference");
   public get modelInference() {
     return this._modelInference;
   }
 
   // model_training - computed: true, optional: false, required: false
-  private _modelTraining = new DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningModelTrainingOutputReference(this, "model_training");
+  private _modelTraining = new DataAwsccCleanroomsMembershipPaymentConfigurationJobComputeOutputReference(this, "model_training");
   public get modelTraining() {
     return this._modelTraining;
   }
 
   // synthetic_data_generation - computed: true, optional: false, required: false
-  private _syntheticDataGeneration = new DataAwsccCleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGenerationOutputReference(this, "synthetic_data_generation");
+  private _syntheticDataGeneration = new DataAwsccCleanroomsMembershipPaymentConfigurationJobComputeOutputReference(this, "synthetic_data_generation");
   public get syntheticDataGeneration() {
     return this._syntheticDataGeneration;
   }
@@ -672,55 +540,11 @@ export interface DataAwsccCleanroomsMembershipPaymentConfigurationQueryCompute {
 }
 
 export function dataAwsccCleanroomsMembershipPaymentConfigurationQueryComputeToTerraform(struct?: DataAwsccCleanroomsMembershipPaymentConfigurationQueryCompute): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct);
 }
-
 
 export function dataAwsccCleanroomsMembershipPaymentConfigurationQueryComputeToHclTerraform(struct?: DataAwsccCleanroomsMembershipPaymentConfigurationQueryCompute): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCleanroomsMembershipPaymentConfigurationQueryComputeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCleanroomsMembershipPaymentConfigurationQueryCompute | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCleanroomsMembershipPaymentConfigurationQueryCompute | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_responsible - computed: true, optional: false, required: false
-  public get isResponsible() {
-    return this.getBooleanAttribute('is_responsible');
-  }
+  return dataAwsccCleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct);
 }
 export interface DataAwsccCleanroomsMembershipPaymentConfiguration {
 }
@@ -784,7 +608,7 @@ export class DataAwsccCleanroomsMembershipPaymentConfigurationOutputReference ex
   }
 
   // query_compute - computed: true, optional: false, required: false
-  private _queryCompute = new DataAwsccCleanroomsMembershipPaymentConfigurationQueryComputeOutputReference(this, "query_compute");
+  private _queryCompute = new DataAwsccCleanroomsMembershipPaymentConfigurationJobComputeOutputReference(this, "query_compute");
   public get queryCompute() {
     return this._queryCompute;
   }

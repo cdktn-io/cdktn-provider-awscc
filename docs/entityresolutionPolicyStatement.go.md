@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionPolicyStatement.EntityresolutionPolicyStatement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionpolicystatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionpolicystatement"
 
 entityresolutionpolicystatement.NewEntityresolutionPolicyStatement(scope Construct, id *string, config EntityresolutionPolicyStatementConfig) EntityresolutionPolicyStatement
 ```
@@ -463,7 +463,7 @@ func ResetPrincipal()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.entityresolutionPolicyStatement.EntityresolutionPolicyStatement.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionpolicystatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionpolicystatement"
 
 entityresolutionpolicystatement.EntityresolutionPolicyStatement_IsConstruct(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.entityresolutionPolicyStatement.EntityresolutionPolicyStatement.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionpolicystatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionpolicystatement"
 
 entityresolutionpolicystatement.EntityresolutionPolicyStatement_IsTerraformElement(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ entityresolutionpolicystatement.EntityresolutionPolicyStatement_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.entityresolutionPolicyStatement.EntityresolutionPolicyStatement.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionpolicystatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionpolicystatement"
 
 entityresolutionpolicystatement.EntityresolutionPolicyStatement_IsTerraformResource(x interface{}) *bool
 ```
@@ -523,7 +523,7 @@ entityresolutionpolicystatement.EntityresolutionPolicyStatement_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.entityresolutionPolicyStatement.EntityresolutionPolicyStatement.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionpolicystatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionpolicystatement"
 
 entityresolutionpolicystatement.EntityresolutionPolicyStatement_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -895,7 +895,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionPolicyStatement.EntityresolutionPolicyStatementConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionpolicystatement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionpolicystatement"
 
 &entityresolutionpolicystatement.EntityresolutionPolicyStatementConfig {
 	Connection: interface{},

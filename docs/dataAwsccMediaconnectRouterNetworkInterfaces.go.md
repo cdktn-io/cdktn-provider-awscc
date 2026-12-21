@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediaconnectRouterNetworkInterfaces.DataAwsccMediaconnectRouterNetworkInterfaces.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectrouternetworkinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectrouternetworkinterfaces"
 
 dataawsccmediaconnectrouternetworkinterfaces.NewDataAwsccMediaconnectRouterNetworkInterfaces(scope Construct, id *string, config DataAwsccMediaconnectRouterNetworkInterfacesConfig) DataAwsccMediaconnectRouterNetworkInterfaces
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediaconnectRouterNetworkInterfaces.DataAwsccMediaconnectRouterNetworkInterfaces.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectrouternetworkinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectrouternetworkinterfaces"
 
 dataawsccmediaconnectrouternetworkinterfaces.DataAwsccMediaconnectRouterNetworkInterfaces_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediaconnectRouterNetworkInterfaces.DataAwsccMediaconnectRouterNetworkInterfaces.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectrouternetworkinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectrouternetworkinterfaces"
 
 dataawsccmediaconnectrouternetworkinterfaces.DataAwsccMediaconnectRouterNetworkInterfaces_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediaconnectrouternetworkinterfaces.DataAwsccMediaconnectRouterNetworkI
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediaconnectRouterNetworkInterfaces.DataAwsccMediaconnectRouterNetworkInterfaces.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectrouternetworkinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectrouternetworkinterfaces"
 
 dataawsccmediaconnectrouternetworkinterfaces.DataAwsccMediaconnectRouterNetworkInterfaces_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediaconnectrouternetworkinterfaces.DataAwsccMediaconnectRouterNetworkI
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediaconnectRouterNetworkInterfaces.DataAwsccMediaconnectRouterNetworkInterfaces.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectrouternetworkinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectrouternetworkinterfaces"
 
 dataawsccmediaconnectrouternetworkinterfaces.DataAwsccMediaconnectRouterNetworkInterfaces_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediaconnectRouterNetworkInterfaces.DataAwsccMediaconnectRouterNetworkInterfacesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectrouternetworkinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectrouternetworkinterfaces"
 
 &dataawsccmediaconnectrouternetworkinterfaces.DataAwsccMediaconnectRouterNetworkInterfacesConfig {
 	Connection: interface{},

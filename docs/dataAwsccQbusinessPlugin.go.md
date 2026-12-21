@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPlugin.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.NewDataAwsccQbusinessPlugin(scope Construct, id *string, config DataAwsccQbusinessPluginConfig) DataAwsccQbusinessPlugin
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPlugin.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.DataAwsccQbusinessPlugin_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPlugin.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.DataAwsccQbusinessPlugin_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccqbusinessplugin.DataAwsccQbusinessPlugin_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPlugin.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.DataAwsccQbusinessPlugin_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccqbusinessplugin.DataAwsccQbusinessPlugin_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPlugin.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.DataAwsccQbusinessPlugin_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginAuthConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 &dataawsccqbusinessplugin.DataAwsccQbusinessPluginAuthConfiguration {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginAuthConfigurationBasicAuthConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 &dataawsccqbusinessplugin.DataAwsccQbusinessPluginAuthConfigurationBasicAuthConfiguration {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginAuthConfigurationOAuth2ClientCredentialConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 &dataawsccqbusinessplugin.DataAwsccQbusinessPluginAuthConfigurationOAuth2ClientCredentialConfiguration {
 
@@ -804,7 +804,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 &dataawsccqbusinessplugin.DataAwsccQbusinessPluginConfig {
 	Connection: interface{},
@@ -925,7 +925,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginCustomPluginConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 &dataawsccqbusinessplugin.DataAwsccQbusinessPluginCustomPluginConfiguration {
 
@@ -938,7 +938,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginCustomPluginConfigurationApiSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 &dataawsccqbusinessplugin.DataAwsccQbusinessPluginCustomPluginConfigurationApiSchema {
 
@@ -951,7 +951,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginCustomPluginConfigurationApiSchemaS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 &dataawsccqbusinessplugin.DataAwsccQbusinessPluginCustomPluginConfigurationApiSchemaS3 {
 
@@ -964,7 +964,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 &dataawsccqbusinessplugin.DataAwsccQbusinessPluginTags {
 
@@ -979,7 +979,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginAuthConfigurationBasicAuthConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.NewDataAwsccQbusinessPluginAuthConfigurationBasicAuthConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessPluginAuthConfigurationBasicAuthConfigurationOutputReference
 ```
@@ -1250,7 +1250,7 @@ func InternalValue() DataAwsccQbusinessPluginAuthConfigurationBasicAuthConfigura
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginAuthConfigurationOAuth2ClientCredentialConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.NewDataAwsccQbusinessPluginAuthConfigurationOAuth2ClientCredentialConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessPluginAuthConfigurationOAuth2ClientCredentialConfigurationOutputReference
 ```
@@ -1543,7 +1543,7 @@ func InternalValue() DataAwsccQbusinessPluginAuthConfigurationOAuth2ClientCreden
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginAuthConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.NewDataAwsccQbusinessPluginAuthConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessPluginAuthConfigurationOutputReference
 ```
@@ -1825,7 +1825,7 @@ func InternalValue() DataAwsccQbusinessPluginAuthConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginCustomPluginConfigurationApiSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.NewDataAwsccQbusinessPluginCustomPluginConfigurationApiSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessPluginCustomPluginConfigurationApiSchemaOutputReference
 ```
@@ -2096,7 +2096,7 @@ func InternalValue() DataAwsccQbusinessPluginCustomPluginConfigurationApiSchema
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginCustomPluginConfigurationApiSchemaS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.NewDataAwsccQbusinessPluginCustomPluginConfigurationApiSchemaS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessPluginCustomPluginConfigurationApiSchemaS3OutputReference
 ```
@@ -2367,7 +2367,7 @@ func InternalValue() DataAwsccQbusinessPluginCustomPluginConfigurationApiSchemaS
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginCustomPluginConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.NewDataAwsccQbusinessPluginCustomPluginConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessPluginCustomPluginConfigurationOutputReference
 ```
@@ -2649,7 +2649,7 @@ func InternalValue() DataAwsccQbusinessPluginCustomPluginConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.NewDataAwsccQbusinessPluginTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccQbusinessPluginTagsList
 ```
@@ -2798,7 +2798,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPlugin.DataAwsccQbusinessPluginTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessplugin"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessplugin"
 
 dataawsccqbusinessplugin.NewDataAwsccQbusinessPluginTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccQbusinessPluginTagsOutputReference
 ```

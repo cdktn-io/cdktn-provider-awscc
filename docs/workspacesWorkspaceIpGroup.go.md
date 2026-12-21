@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 workspacesworkspaceipgroup.NewWorkspacesWorkspaceIpGroup(scope Construct, id *string, config WorkspacesWorkspaceIpGroupConfig) WorkspacesWorkspaceIpGroup
 ```
@@ -482,7 +482,7 @@ func ResetUserRules()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 workspacesworkspaceipgroup.WorkspacesWorkspaceIpGroup_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 workspacesworkspaceipgroup.WorkspacesWorkspaceIpGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ workspacesworkspaceipgroup.WorkspacesWorkspaceIpGroup_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 workspacesworkspaceipgroup.WorkspacesWorkspaceIpGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ workspacesworkspaceipgroup.WorkspacesWorkspaceIpGroup_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 workspacesworkspaceipgroup.WorkspacesWorkspaceIpGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -892,7 +892,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 &workspacesworkspaceipgroup.WorkspacesWorkspaceIpGroupConfig {
 	Connection: interface{},
@@ -1058,7 +1058,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 &workspacesworkspaceipgroup.WorkspacesWorkspaceIpGroupTags {
 	Key: *string,
@@ -1108,7 +1108,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupUserRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 &workspacesworkspaceipgroup.WorkspacesWorkspaceIpGroupUserRules {
 	IpRule: *string,
@@ -1160,7 +1160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 workspacesworkspaceipgroup.NewWorkspacesWorkspaceIpGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WorkspacesWorkspaceIpGroupTagsList
 ```
@@ -1320,7 +1320,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 workspacesworkspaceipgroup.NewWorkspacesWorkspaceIpGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WorkspacesWorkspaceIpGroupTagsOutputReference
 ```
@@ -1645,7 +1645,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupUserRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 workspacesworkspaceipgroup.NewWorkspacesWorkspaceIpGroupUserRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WorkspacesWorkspaceIpGroupUserRulesList
 ```
@@ -1805,7 +1805,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupUserRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesworkspaceipgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesworkspaceipgroup"
 
 workspacesworkspaceipgroup.NewWorkspacesWorkspaceIpGroupUserRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WorkspacesWorkspaceIpGroupUserRulesOutputReference
 ```

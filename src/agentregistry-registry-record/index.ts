@@ -143,149 +143,11 @@ export interface AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl
 }
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    region: cdktn.stringToTerraform(struct!.region),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    service: cdktn.stringToTerraform(struct!.service),
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    service: {
-      value: cdktn.stringToHclTerraform(struct!.service),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._service !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.service = this._service;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._region = undefined;
-      this._roleArn = undefined;
-      this._service = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._region = value.region;
-      this._roleArn = value.roleArn;
-      this._service = value.service;
-    }
-  }
-
-  // region - computed: true, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // service - computed: true, optional: true, required: false
-  private _service?: string; 
-  public get service() {
-    return this.getStringAttribute('service');
-  }
-  public set service(value: string) {
-    this._service = value;
-  }
-  public resetService() {
-    this._service = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceInput() {
-    return this._service;
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProvider {
   /**
@@ -313,178 +175,11 @@ export interface AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl
 }
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProviderToTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    custom_parameters: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.customParameters),
-    grant_type: cdktn.stringToTerraform(struct!.grantType),
-    provider_arn: cdktn.stringToTerraform(struct!.providerArn),
-    scopes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.scopes),
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProviderToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProviderToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    custom_parameters: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.customParameters),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    grant_type: {
-      value: cdktn.stringToHclTerraform(struct!.grantType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provider_arn: {
-      value: cdktn.stringToHclTerraform(struct!.providerArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scopes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.scopes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProvider | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._customParameters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customParameters = this._customParameters;
-    }
-    if (this._grantType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.grantType = this._grantType;
-    }
-    if (this._providerArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.providerArn = this._providerArn;
-    }
-    if (this._scopes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopes = this._scopes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProvider | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._customParameters = undefined;
-      this._grantType = undefined;
-      this._providerArn = undefined;
-      this._scopes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._customParameters = value.customParameters;
-      this._grantType = value.grantType;
-      this._providerArn = value.providerArn;
-      this._scopes = value.scopes;
-    }
-  }
-
-  // custom_parameters - computed: true, optional: true, required: false
-  private _customParameters?: { [key: string]: string }; 
-  public get customParameters() {
-    return this.getStringMapAttribute('custom_parameters');
-  }
-  public set customParameters(value: { [key: string]: string }) {
-    this._customParameters = value;
-  }
-  public resetCustomParameters() {
-    this._customParameters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customParametersInput() {
-    return this._customParameters;
-  }
-
-  // grant_type - computed: true, optional: true, required: false
-  private _grantType?: string; 
-  public get grantType() {
-    return this.getStringAttribute('grant_type');
-  }
-  public set grantType(value: string) {
-    this._grantType = value;
-  }
-  public resetGrantType() {
-    this._grantType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get grantTypeInput() {
-    return this._grantType;
-  }
-
-  // provider_arn - computed: true, optional: true, required: false
-  private _providerArn?: string; 
-  public get providerArn() {
-    return this.getStringAttribute('provider_arn');
-  }
-  public set providerArn(value: string) {
-    this._providerArn = value;
-  }
-  public resetProviderArn() {
-    this._providerArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get providerArnInput() {
-    return this._providerArn;
-  }
-
-  // scopes - computed: true, optional: true, required: false
-  private _scopes?: string[]; 
-  public get scopes() {
-    return this.getListAttribute('scopes');
-  }
-  public set scopes(value: string[]) {
-    this._scopes = value;
-  }
-  public resetScopes() {
-    this._scopes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopesInput() {
-    return this._scopes;
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProviderToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProvider {
   /**
@@ -502,120 +197,11 @@ export interface AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl
 }
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderToTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    iam_credential_provider: agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToTerraform(struct!.iamCredentialProvider),
-    oauth_credential_provider: agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProviderToTerraform(struct!.oauthCredentialProvider),
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    iam_credential_provider: {
-      value: agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToHclTerraform(struct!.iamCredentialProvider),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider",
-    },
-    oauth_credential_provider: {
-      value: agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProviderToHclTerraform(struct!.oauthCredentialProvider),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProvider",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProvider | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._iamCredentialProvider?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iamCredentialProvider = this._iamCredentialProvider?.internalValue;
-    }
-    if (this._oauthCredentialProvider?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oauthCredentialProvider = this._oauthCredentialProvider?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProvider | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._iamCredentialProvider.internalValue = undefined;
-      this._oauthCredentialProvider.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._iamCredentialProvider.internalValue = value.iamCredentialProvider;
-      this._oauthCredentialProvider.internalValue = value.oauthCredentialProvider;
-    }
-  }
-
-  // iam_credential_provider - computed: true, optional: true, required: false
-  private _iamCredentialProvider = new AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderOutputReference(this, "iam_credential_provider");
-  public get iamCredentialProvider() {
-    return this._iamCredentialProvider;
-  }
-  public putIamCredentialProvider(value: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider) {
-    this._iamCredentialProvider.internalValue = value;
-  }
-  public resetIamCredentialProvider() {
-    this._iamCredentialProvider.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iamCredentialProviderInput() {
-    return this._iamCredentialProvider.internalValue;
-  }
-
-  // oauth_credential_provider - computed: true, optional: true, required: false
-  private _oauthCredentialProvider = new AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProviderOutputReference(this, "oauth_credential_provider");
-  public get oauthCredentialProvider() {
-    return this._oauthCredentialProvider;
-  }
-  public putOauthCredentialProvider(value: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOauthCredentialProvider) {
-    this._oauthCredentialProvider.internalValue = value;
-  }
-  public resetOauthCredentialProvider() {
-    this._oauthCredentialProvider.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oauthCredentialProviderInput() {
-    return this._oauthCredentialProvider.internalValue;
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurations {
   /**
@@ -631,142 +217,11 @@ export interface AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl
 }
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsToTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    credential_provider: agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderToTerraform(struct!.credentialProvider),
-    credential_provider_type: cdktn.stringToTerraform(struct!.credentialProviderType),
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    credential_provider: {
-      value: agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderToHclTerraform(struct!.credentialProvider),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProvider",
-    },
-    credential_provider_type: {
-      value: cdktn.stringToHclTerraform(struct!.credentialProviderType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._credentialProvider?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.credentialProvider = this._credentialProvider?.internalValue;
-    }
-    if (this._credentialProviderType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.credentialProviderType = this._credentialProviderType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._credentialProvider.internalValue = undefined;
-      this._credentialProviderType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._credentialProvider.internalValue = value.credentialProvider;
-      this._credentialProviderType = value.credentialProviderType;
-    }
-  }
-
-  // credential_provider - computed: true, optional: true, required: false
-  private _credentialProvider = new AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProviderOutputReference(this, "credential_provider");
-  public get credentialProvider() {
-    return this._credentialProvider;
-  }
-  public putCredentialProvider(value: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsCredentialProvider) {
-    this._credentialProvider.internalValue = value;
-  }
-  public resetCredentialProvider() {
-    this._credentialProvider.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get credentialProviderInput() {
-    return this._credentialProvider.internalValue;
-  }
-
-  // credential_provider_type - computed: true, optional: true, required: false
-  private _credentialProviderType?: string; 
-  public get credentialProviderType() {
-    return this.getStringAttribute('credential_provider_type');
-  }
-  public set credentialProviderType(value: string) {
-    this._credentialProviderType = value;
-  }
-  public resetCredentialProviderType() {
-    this._credentialProviderType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get credentialProviderTypeInput() {
-    return this._credentialProviderType;
-  }
-}
-
-export class AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsList extends cdktn.ComplexList {
-  public internalValue? : AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsOutputReference {
-    return new AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl {
   /**
@@ -784,120 +239,11 @@ export interface AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl
 }
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlToTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    credential_provider_configurations: cdktn.listMapper(agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsToTerraform, false)(struct!.credentialProviderConfigurations),
-    url: cdktn.stringToTerraform(struct!.url),
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    credential_provider_configurations: {
-      value: cdktn.listMapperHcl(agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsToHclTerraform, false)(struct!.credentialProviderConfigurations),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsList",
-    },
-    url: {
-      value: cdktn.stringToHclTerraform(struct!.url),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._credentialProviderConfigurations?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.credentialProviderConfigurations = this._credentialProviderConfigurations?.internalValue;
-    }
-    if (this._url !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.url = this._url;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._credentialProviderConfigurations.internalValue = undefined;
-      this._url = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._credentialProviderConfigurations.internalValue = value.credentialProviderConfigurations;
-      this._url = value.url;
-    }
-  }
-
-  // credential_provider_configurations - computed: true, optional: true, required: false
-  private _credentialProviderConfigurations = new AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurationsList(this, "credential_provider_configurations", false);
-  public get credentialProviderConfigurations() {
-    return this._credentialProviderConfigurations;
-  }
-  public putCredentialProviderConfigurations(value: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlCredentialProviderConfigurations[] | cdktn.IResolvable) {
-    this._credentialProviderConfigurations.internalValue = value;
-  }
-  public resetCredentialProviderConfigurations() {
-    this._credentialProviderConfigurations.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get credentialProviderConfigurationsInput() {
-    return this._credentialProviderConfigurations.internalValue;
-  }
-
-  // url - computed: true, optional: true, required: false
-  private _url?: string; 
-  public get url() {
-    return this.getStringAttribute('url');
-  }
-  public set url(value: string) {
-    this._url = value;
-  }
-  public resetUrl() {
-    this._url = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlInput() {
-    return this._url;
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsA2AAgentCardSource {
   /**
@@ -909,91 +255,11 @@ export interface AgentregistryRegistryRecordDescriptorsA2AAgentCardSource {
 }
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceToTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from_url: agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlToTerraform(struct!.fromUrl),
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsA2AAgentCardSourceToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsA2AAgentCardSource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from_url: {
-      value: agentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlToHclTerraform(struct!.fromUrl),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsA2AAgentCardSource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fromUrl?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromUrl = this._fromUrl?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsA2AAgentCardSource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fromUrl.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fromUrl.internalValue = value.fromUrl;
-    }
-  }
-
-  // from_url - computed: true, optional: true, required: false
-  private _fromUrl = new AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrlOutputReference(this, "from_url");
-  public get fromUrl() {
-    return this._fromUrl;
-  }
-  public putFromUrl(value: AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceFromUrl) {
-    this._fromUrl.internalValue = value;
-  }
-  public resetFromUrl() {
-    this._fromUrl.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromUrlInput() {
-    return this._fromUrl.internalValue;
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsA2AAgentCard {
   /**
@@ -1024,7 +290,7 @@ export function agentregistryRegistryRecordDescriptorsA2AAgentCardToTerraform(st
   return {
     data: cdktn.stringToTerraform(struct!.data),
     data_schema_version: cdktn.stringToTerraform(struct!.dataSchemaVersion),
-    source: agentregistryRegistryRecordDescriptorsA2AAgentCardSourceToTerraform(struct!.source),
+    source: agentregistryRegistryRecordDescriptorsMcpServerSourceToTerraform(struct!.source),
   }
 }
 
@@ -1048,10 +314,10 @@ export function agentregistryRegistryRecordDescriptorsA2AAgentCardToHclTerraform
       storageClassType: "string",
     },
     source: {
-      value: agentregistryRegistryRecordDescriptorsA2AAgentCardSourceToHclTerraform(struct!.source),
+      value: agentregistryRegistryRecordDescriptorsMcpServerSourceToHclTerraform(struct!.source),
       isBlock: true,
       type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsA2AAgentCardSource",
+      storageClassType: "AgentregistryRegistryRecordDescriptorsMcpServerSource",
     },
   };
 
@@ -1146,7 +412,7 @@ export class AgentregistryRegistryRecordDescriptorsA2AAgentCardOutputReference e
   }
 
   // source - computed: true, optional: true, required: false
-  private _source = new AgentregistryRegistryRecordDescriptorsA2AAgentCardSourceOutputReference(this, "source");
+  private _source = new AgentregistryRegistryRecordDescriptorsMcpServerSourceOutputReference(this, "source");
   public get source() {
     return this._source;
   }
@@ -1157,7 +423,7 @@ export class AgentregistryRegistryRecordDescriptorsA2AAgentCardOutputReference e
     this._source.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
+  public get sourceInput(): AgentregistryRegistryRecordDescriptorsA2AAgentCardSource | cdktn.IResolvable | undefined {
     return this._source.internalValue;
   }
 }
@@ -1183,149 +449,11 @@ export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddi
 }
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    region: cdktn.stringToTerraform(struct!.region),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    service: cdktn.stringToTerraform(struct!.service),
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    service: {
-      value: cdktn.stringToHclTerraform(struct!.service),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._service !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.service = this._service;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._region = undefined;
-      this._roleArn = undefined;
-      this._service = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._region = value.region;
-      this._roleArn = value.roleArn;
-      this._service = value.service;
-    }
-  }
-
-  // region - computed: true, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // service - computed: true, optional: true, required: false
-  private _service?: string; 
-  public get service() {
-    return this.getStringAttribute('service');
-  }
-  public set service(value: string) {
-    this._service = value;
-  }
-  public resetService() {
-    this._service = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceInput() {
-    return this._service;
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProvider {
   /**
@@ -1342,7 +470,7 @@ export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddit
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    iam_credential_provider: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToTerraform(struct!.iamCredentialProvider),
+    iam_credential_provider: agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToTerraform(struct!.iamCredentialProvider),
   }
 }
 
@@ -1354,10 +482,10 @@ export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddit
   }
   const attrs = {
     iam_credential_provider: {
-      value: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToHclTerraform(struct!.iamCredentialProvider),
+      value: agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToHclTerraform(struct!.iamCredentialProvider),
       isBlock: true,
       type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider",
+      storageClassType: "AgentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider",
     },
   };
 
@@ -1408,7 +536,7 @@ export class AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddition
   }
 
   // iam_credential_provider - computed: true, optional: true, required: false
-  private _iamCredentialProvider = new AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderOutputReference(this, "iam_credential_provider");
+  private _iamCredentialProvider = new AgentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderOutputReference(this, "iam_credential_provider");
   public get iamCredentialProvider() {
     return this._iamCredentialProvider;
   }
@@ -1419,7 +547,7 @@ export class AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddition
     this._iamCredentialProvider.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get iamCredentialProviderInput() {
+  public get iamCredentialProviderInput(): AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable | undefined {
     return this._iamCredentialProvider.internalValue;
   }
 }
@@ -1991,149 +1119,11 @@ export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddi
 }
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    region: cdktn.stringToTerraform(struct!.region),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    service: cdktn.stringToTerraform(struct!.service),
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    service: {
-      value: cdktn.stringToHclTerraform(struct!.service),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._service !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.service = this._service;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._region = undefined;
-      this._roleArn = undefined;
-      this._service = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._region = value.region;
-      this._roleArn = value.roleArn;
-      this._service = value.service;
-    }
-  }
-
-  // region - computed: true, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // service - computed: true, optional: true, required: false
-  private _service?: string; 
-  public get service() {
-    return this.getStringAttribute('service');
-  }
-  public set service(value: string) {
-    this._service = value;
-  }
-  public resetService() {
-    this._service = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceInput() {
-    return this._service;
-  }
+  return agentregistryRegistryRecordDescriptorsMcpServerSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProvider {
   /**
@@ -2145,91 +1135,11 @@ export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddi
 }
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderToTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    iam_credential_provider: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToTerraform(struct!.iamCredentialProvider),
-  }
+  return agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    iam_credential_provider: {
-      value: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderToHclTerraform(struct!.iamCredentialProvider),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProvider | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._iamCredentialProvider?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iamCredentialProvider = this._iamCredentialProvider?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProvider | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._iamCredentialProvider.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._iamCredentialProvider.internalValue = value.iamCredentialProvider;
-    }
-  }
-
-  // iam_credential_provider - computed: true, optional: true, required: false
-  private _iamCredentialProvider = new AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProviderOutputReference(this, "iam_credential_provider");
-  public get iamCredentialProvider() {
-    return this._iamCredentialProvider;
-  }
-  public putIamCredentialProvider(value: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderIamCredentialProvider) {
-    this._iamCredentialProvider.internalValue = value;
-  }
-  public resetIamCredentialProvider() {
-    this._iamCredentialProvider.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iamCredentialProviderInput() {
-    return this._iamCredentialProvider.internalValue;
-  }
+  return agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsCredentialProviderToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurations {
   /**
@@ -2247,142 +1157,11 @@ export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddi
 }
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsToTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    credential_provider: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderToTerraform(struct!.credentialProvider),
-    credential_provider_type: cdktn.stringToTerraform(struct!.credentialProviderType),
-  }
+  return agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    credential_provider: {
-      value: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderToHclTerraform(struct!.credentialProvider),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProvider",
-    },
-    credential_provider_type: {
-      value: cdktn.stringToHclTerraform(struct!.credentialProviderType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._credentialProvider?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.credentialProvider = this._credentialProvider?.internalValue;
-    }
-    if (this._credentialProviderType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.credentialProviderType = this._credentialProviderType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._credentialProvider.internalValue = undefined;
-      this._credentialProviderType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._credentialProvider.internalValue = value.credentialProvider;
-      this._credentialProviderType = value.credentialProviderType;
-    }
-  }
-
-  // credential_provider - computed: true, optional: true, required: false
-  private _credentialProvider = new AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProviderOutputReference(this, "credential_provider");
-  public get credentialProvider() {
-    return this._credentialProvider;
-  }
-  public putCredentialProvider(value: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsCredentialProvider) {
-    this._credentialProvider.internalValue = value;
-  }
-  public resetCredentialProvider() {
-    this._credentialProvider.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get credentialProviderInput() {
-    return this._credentialProvider.internalValue;
-  }
-
-  // credential_provider_type - computed: true, optional: true, required: false
-  private _credentialProviderType?: string; 
-  public get credentialProviderType() {
-    return this.getStringAttribute('credential_provider_type');
-  }
-  public set credentialProviderType(value: string) {
-    this._credentialProviderType = value;
-  }
-  public resetCredentialProviderType() {
-    this._credentialProviderType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get credentialProviderTypeInput() {
-    return this._credentialProviderType;
-  }
-}
-
-export class AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsList extends cdktn.ComplexList {
-  public internalValue? : AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsOutputReference {
-    return new AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlCredentialProviderConfigurationsToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrl {
   /**
@@ -2400,120 +1179,11 @@ export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddi
 }
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlToTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    credential_provider_configurations: cdktn.listMapper(agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsToTerraform, false)(struct!.credentialProviderConfigurations),
-    url: cdktn.stringToTerraform(struct!.url),
-  }
+  return agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    credential_provider_configurations: {
-      value: cdktn.listMapperHcl(agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsToHclTerraform, false)(struct!.credentialProviderConfigurations),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsList",
-    },
-    url: {
-      value: cdktn.stringToHclTerraform(struct!.url),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrl | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._credentialProviderConfigurations?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.credentialProviderConfigurations = this._credentialProviderConfigurations?.internalValue;
-    }
-    if (this._url !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.url = this._url;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrl | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._credentialProviderConfigurations.internalValue = undefined;
-      this._url = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._credentialProviderConfigurations.internalValue = value.credentialProviderConfigurations;
-      this._url = value.url;
-    }
-  }
-
-  // credential_provider_configurations - computed: true, optional: true, required: false
-  private _credentialProviderConfigurations = new AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurationsList(this, "credential_provider_configurations", false);
-  public get credentialProviderConfigurations() {
-    return this._credentialProviderConfigurations;
-  }
-  public putCredentialProviderConfigurations(value: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlCredentialProviderConfigurations[] | cdktn.IResolvable) {
-    this._credentialProviderConfigurations.internalValue = value;
-  }
-  public resetCredentialProviderConfigurations() {
-    this._credentialProviderConfigurations.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get credentialProviderConfigurationsInput() {
-    return this._credentialProviderConfigurations.internalValue;
-  }
-
-  // url - computed: true, optional: true, required: false
-  private _url?: string; 
-  public get url() {
-    return this.getStringAttribute('url');
-  }
-  public set url(value: string) {
-    this._url = value;
-  }
-  public resetUrl() {
-    this._url = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlInput() {
-    return this._url;
-  }
+  return agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceFromUrlToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSource {
   /**
@@ -2525,91 +1195,11 @@ export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddi
 }
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceToTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from_url: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlToTerraform(struct!.fromUrl),
-  }
+  return agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from_url: {
-      value: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlToHclTerraform(struct!.fromUrl),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrl",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fromUrl?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromUrl = this._fromUrl?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fromUrl.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fromUrl.internalValue = value.fromUrl;
-    }
-  }
-
-  // from_url - computed: true, optional: true, required: false
-  private _fromUrl = new AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrlOutputReference(this, "from_url");
-  public get fromUrl() {
-    return this._fromUrl;
-  }
-  public putFromUrl(value: AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceFromUrl) {
-    this._fromUrl.internalValue = value;
-  }
-  public resetFromUrl() {
-    this._fromUrl.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromUrlInput() {
-    return this._fromUrl.internalValue;
-  }
+  return agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackage {
   /**
@@ -2626,7 +1216,7 @@ export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddit
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    source: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceToTerraform(struct!.source),
+    source: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceToTerraform(struct!.source),
   }
 }
 
@@ -2638,10 +1228,10 @@ export function agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddit
   }
   const attrs = {
     source: {
-      value: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceToHclTerraform(struct!.source),
+      value: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceToHclTerraform(struct!.source),
       isBlock: true,
       type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSource",
+      storageClassType: "AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSource",
     },
   };
 
@@ -2692,7 +1282,7 @@ export class AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddition
   }
 
   // source - computed: true, optional: true, required: false
-  private _source = new AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSourceOutputReference(this, "source");
+  private _source = new AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillMdSourceOutputReference(this, "source");
   public get source() {
     return this._source;
   }
@@ -2703,7 +1293,7 @@ export class AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAddition
     this._source.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
+  public get sourceInput(): AgentregistryRegistryRecordDescriptorsAgentSkillsDefinitionAdditionalDataSkillPackageSource | cdktn.IResolvable | undefined {
     return this._source.internalValue;
   }
 }
@@ -3625,91 +2215,11 @@ export interface AgentregistryRegistryRecordDescriptorsHttpSourceFromUrl {
 }
 
 export function agentregistryRegistryRecordDescriptorsHttpSourceFromUrlToTerraform(struct?: AgentregistryRegistryRecordDescriptorsHttpSourceFromUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    url: cdktn.stringToTerraform(struct!.url),
-  }
+  return agentregistryRegistryRecordDescriptorsAguiSourceFromUrlToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsHttpSourceFromUrlToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsHttpSourceFromUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    url: {
-      value: cdktn.stringToHclTerraform(struct!.url),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsHttpSourceFromUrlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsHttpSourceFromUrl | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._url !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.url = this._url;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsHttpSourceFromUrl | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._url = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._url = value.url;
-    }
-  }
-
-  // url - computed: true, optional: true, required: false
-  private _url?: string; 
-  public get url() {
-    return this.getStringAttribute('url');
-  }
-  public set url(value: string) {
-    this._url = value;
-  }
-  public resetUrl() {
-    this._url = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlInput() {
-    return this._url;
-  }
+  return agentregistryRegistryRecordDescriptorsAguiSourceFromUrlToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsHttpSource {
   /**
@@ -3721,91 +2231,11 @@ export interface AgentregistryRegistryRecordDescriptorsHttpSource {
 }
 
 export function agentregistryRegistryRecordDescriptorsHttpSourceToTerraform(struct?: AgentregistryRegistryRecordDescriptorsHttpSource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from_url: agentregistryRegistryRecordDescriptorsHttpSourceFromUrlToTerraform(struct!.fromUrl),
-  }
+  return agentregistryRegistryRecordDescriptorsAguiSourceToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsHttpSourceToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsHttpSource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from_url: {
-      value: agentregistryRegistryRecordDescriptorsHttpSourceFromUrlToHclTerraform(struct!.fromUrl),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsHttpSourceFromUrl",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsHttpSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsHttpSource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fromUrl?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromUrl = this._fromUrl?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsHttpSource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fromUrl.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fromUrl.internalValue = value.fromUrl;
-    }
-  }
-
-  // from_url - computed: true, optional: true, required: false
-  private _fromUrl = new AgentregistryRegistryRecordDescriptorsHttpSourceFromUrlOutputReference(this, "from_url");
-  public get fromUrl() {
-    return this._fromUrl;
-  }
-  public putFromUrl(value: AgentregistryRegistryRecordDescriptorsHttpSourceFromUrl) {
-    this._fromUrl.internalValue = value;
-  }
-  public resetFromUrl() {
-    this._fromUrl.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromUrlInput() {
-    return this._fromUrl.internalValue;
-  }
+  return agentregistryRegistryRecordDescriptorsAguiSourceToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsHttp {
   /**
@@ -3817,91 +2247,11 @@ export interface AgentregistryRegistryRecordDescriptorsHttp {
 }
 
 export function agentregistryRegistryRecordDescriptorsHttpToTerraform(struct?: AgentregistryRegistryRecordDescriptorsHttp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    source: agentregistryRegistryRecordDescriptorsHttpSourceToTerraform(struct!.source),
-  }
+  return agentregistryRegistryRecordDescriptorsAguiToTerraform(struct);
 }
-
 
 export function agentregistryRegistryRecordDescriptorsHttpToHclTerraform(struct?: AgentregistryRegistryRecordDescriptorsHttp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    source: {
-      value: agentregistryRegistryRecordDescriptorsHttpSourceToHclTerraform(struct!.source),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsHttpSource",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AgentregistryRegistryRecordDescriptorsHttpOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AgentregistryRegistryRecordDescriptorsHttp | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._source?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AgentregistryRegistryRecordDescriptorsHttp | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._source.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._source.internalValue = value.source;
-    }
-  }
-
-  // source - computed: true, optional: true, required: false
-  private _source = new AgentregistryRegistryRecordDescriptorsHttpSourceOutputReference(this, "source");
-  public get source() {
-    return this._source;
-  }
-  public putSource(value: AgentregistryRegistryRecordDescriptorsHttpSource) {
-    this._source.internalValue = value;
-  }
-  public resetSource() {
-    this._source.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source.internalValue;
-  }
+  return agentregistryRegistryRecordDescriptorsAguiToHclTerraform(struct);
 }
 export interface AgentregistryRegistryRecordDescriptorsMcpServerAdditionalDataTools {
   /**
@@ -5254,7 +3604,7 @@ export function agentregistryRegistryRecordDescriptorsToTerraform(struct?: Agent
     agent_skills_definition: agentregistryRegistryRecordDescriptorsAgentSkillsDefinitionToTerraform(struct!.agentSkillsDefinition),
     agui: agentregistryRegistryRecordDescriptorsAguiToTerraform(struct!.agui),
     custom: agentregistryRegistryRecordDescriptorsCustomToTerraform(struct!.custom),
-    http: agentregistryRegistryRecordDescriptorsHttpToTerraform(struct!.http),
+    http: agentregistryRegistryRecordDescriptorsAguiToTerraform(struct!.http),
     mcp_server: agentregistryRegistryRecordDescriptorsMcpServerToTerraform(struct!.mcpServer),
   }
 }
@@ -5291,10 +3641,10 @@ export function agentregistryRegistryRecordDescriptorsToHclTerraform(struct?: Ag
       storageClassType: "AgentregistryRegistryRecordDescriptorsCustom",
     },
     http: {
-      value: agentregistryRegistryRecordDescriptorsHttpToHclTerraform(struct!.http),
+      value: agentregistryRegistryRecordDescriptorsAguiToHclTerraform(struct!.http),
       isBlock: true,
       type: "struct",
-      storageClassType: "AgentregistryRegistryRecordDescriptorsHttp",
+      storageClassType: "AgentregistryRegistryRecordDescriptorsAgui",
     },
     mcp_server: {
       value: agentregistryRegistryRecordDescriptorsMcpServerToHclTerraform(struct!.mcpServer),
@@ -5445,7 +3795,7 @@ export class AgentregistryRegistryRecordDescriptorsOutputReference extends cdktn
   }
 
   // http - computed: true, optional: true, required: false
-  private _http = new AgentregistryRegistryRecordDescriptorsHttpOutputReference(this, "http");
+  private _http = new AgentregistryRegistryRecordDescriptorsAguiOutputReference(this, "http");
   public get http() {
     return this._http;
   }
@@ -5456,7 +3806,7 @@ export class AgentregistryRegistryRecordDescriptorsOutputReference extends cdktn
     this._http.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get httpInput() {
+  public get httpInput(): AgentregistryRegistryRecordDescriptorsHttp | cdktn.IResolvable | undefined {
     return this._http.internalValue;
   }
 

@@ -496,207 +496,11 @@ export interface IotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrich {
 }
 
 export function iotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrichToTerraform(struct?: IotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrich | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-    name: cdktn.stringToTerraform(struct!.name),
-    next: cdktn.stringToTerraform(struct!.next),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    thing_name: cdktn.stringToTerraform(struct!.thingName),
-  }
+  return iotanalyticsPipelinePipelineActivitiesDeviceShadowEnrichToTerraform(struct);
 }
-
 
 export function iotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrichToHclTerraform(struct?: IotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrich | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    next: {
-      value: cdktn.stringToHclTerraform(struct!.next),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    thing_name: {
-      value: cdktn.stringToHclTerraform(struct!.thingName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrichOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrich | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._next !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.next = this._next;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._thingName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.thingName = this._thingName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrich | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-      this._name = undefined;
-      this._next = undefined;
-      this._roleArn = undefined;
-      this._thingName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-      this._name = value.name;
-      this._next = value.next;
-      this._roleArn = value.roleArn;
-      this._thingName = value.thingName;
-    }
-  }
-
-  // attribute - computed: true, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // next - computed: true, optional: true, required: false
-  private _next?: string; 
-  public get next() {
-    return this.getStringAttribute('next');
-  }
-  public set next(value: string) {
-    this._next = value;
-  }
-  public resetNext() {
-    this._next = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nextInput() {
-    return this._next;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // thing_name - computed: true, optional: true, required: false
-  private _thingName?: string; 
-  public get thingName() {
-    return this.getStringAttribute('thing_name');
-  }
-  public set thingName(value: string) {
-    this._thingName = value;
-  }
-  public resetThingName() {
-    this._thingName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get thingNameInput() {
-    return this._thingName;
-  }
+  return iotanalyticsPipelinePipelineActivitiesDeviceShadowEnrichToHclTerraform(struct);
 }
 export interface IotanalyticsPipelinePipelineActivitiesDeviceShadowEnrich {
   /**
@@ -1646,149 +1450,11 @@ export interface IotanalyticsPipelinePipelineActivitiesSelectAttributes {
 }
 
 export function iotanalyticsPipelinePipelineActivitiesSelectAttributesToTerraform(struct?: IotanalyticsPipelinePipelineActivitiesSelectAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attributes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.attributes),
-    name: cdktn.stringToTerraform(struct!.name),
-    next: cdktn.stringToTerraform(struct!.next),
-  }
+  return iotanalyticsPipelinePipelineActivitiesRemoveAttributesToTerraform(struct);
 }
-
 
 export function iotanalyticsPipelinePipelineActivitiesSelectAttributesToHclTerraform(struct?: IotanalyticsPipelinePipelineActivitiesSelectAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attributes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.attributes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    next: {
-      value: cdktn.stringToHclTerraform(struct!.next),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotanalyticsPipelinePipelineActivitiesSelectAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotanalyticsPipelinePipelineActivitiesSelectAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attributes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attributes = this._attributes;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._next !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.next = this._next;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotanalyticsPipelinePipelineActivitiesSelectAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attributes = undefined;
-      this._name = undefined;
-      this._next = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attributes = value.attributes;
-      this._name = value.name;
-      this._next = value.next;
-    }
-  }
-
-  // attributes - computed: true, optional: true, required: false
-  private _attributes?: string[]; 
-  public get attributes() {
-    return this.getListAttribute('attributes');
-  }
-  public set attributes(value: string[]) {
-    this._attributes = value;
-  }
-  public resetAttributes() {
-    this._attributes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributesInput() {
-    return this._attributes;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // next - computed: true, optional: true, required: false
-  private _next?: string; 
-  public get next() {
-    return this.getStringAttribute('next');
-  }
-  public set next(value: string) {
-    this._next = value;
-  }
-  public resetNext() {
-    this._next = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nextInput() {
-    return this._next;
-  }
+  return iotanalyticsPipelinePipelineActivitiesRemoveAttributesToHclTerraform(struct);
 }
 export interface IotanalyticsPipelinePipelineActivities {
   /**
@@ -1842,13 +1508,13 @@ export function iotanalyticsPipelinePipelineActivitiesToTerraform(struct?: Iotan
     add_attributes: iotanalyticsPipelinePipelineActivitiesAddAttributesToTerraform(struct!.addAttributes),
     channel: iotanalyticsPipelinePipelineActivitiesChannelToTerraform(struct!.channel),
     datastore: iotanalyticsPipelinePipelineActivitiesDatastoreToTerraform(struct!.datastore),
-    device_registry_enrich: iotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrichToTerraform(struct!.deviceRegistryEnrich),
+    device_registry_enrich: iotanalyticsPipelinePipelineActivitiesDeviceShadowEnrichToTerraform(struct!.deviceRegistryEnrich),
     device_shadow_enrich: iotanalyticsPipelinePipelineActivitiesDeviceShadowEnrichToTerraform(struct!.deviceShadowEnrich),
     filter: iotanalyticsPipelinePipelineActivitiesFilterToTerraform(struct!.filter),
     lambda: iotanalyticsPipelinePipelineActivitiesLambdaToTerraform(struct!.lambda),
     math: iotanalyticsPipelinePipelineActivitiesMathToTerraform(struct!.math),
     remove_attributes: iotanalyticsPipelinePipelineActivitiesRemoveAttributesToTerraform(struct!.removeAttributes),
-    select_attributes: iotanalyticsPipelinePipelineActivitiesSelectAttributesToTerraform(struct!.selectAttributes),
+    select_attributes: iotanalyticsPipelinePipelineActivitiesRemoveAttributesToTerraform(struct!.selectAttributes),
   }
 }
 
@@ -1878,10 +1544,10 @@ export function iotanalyticsPipelinePipelineActivitiesToHclTerraform(struct?: Io
       storageClassType: "IotanalyticsPipelinePipelineActivitiesDatastore",
     },
     device_registry_enrich: {
-      value: iotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrichToHclTerraform(struct!.deviceRegistryEnrich),
+      value: iotanalyticsPipelinePipelineActivitiesDeviceShadowEnrichToHclTerraform(struct!.deviceRegistryEnrich),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrich",
+      storageClassType: "IotanalyticsPipelinePipelineActivitiesDeviceShadowEnrich",
     },
     device_shadow_enrich: {
       value: iotanalyticsPipelinePipelineActivitiesDeviceShadowEnrichToHclTerraform(struct!.deviceShadowEnrich),
@@ -1914,10 +1580,10 @@ export function iotanalyticsPipelinePipelineActivitiesToHclTerraform(struct?: Io
       storageClassType: "IotanalyticsPipelinePipelineActivitiesRemoveAttributes",
     },
     select_attributes: {
-      value: iotanalyticsPipelinePipelineActivitiesSelectAttributesToHclTerraform(struct!.selectAttributes),
+      value: iotanalyticsPipelinePipelineActivitiesRemoveAttributesToHclTerraform(struct!.selectAttributes),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotanalyticsPipelinePipelineActivitiesSelectAttributes",
+      storageClassType: "IotanalyticsPipelinePipelineActivitiesRemoveAttributes",
     },
   };
 
@@ -2072,7 +1738,7 @@ export class IotanalyticsPipelinePipelineActivitiesOutputReference extends cdktn
   }
 
   // device_registry_enrich - computed: true, optional: true, required: false
-  private _deviceRegistryEnrich = new IotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrichOutputReference(this, "device_registry_enrich");
+  private _deviceRegistryEnrich = new IotanalyticsPipelinePipelineActivitiesDeviceShadowEnrichOutputReference(this, "device_registry_enrich");
   public get deviceRegistryEnrich() {
     return this._deviceRegistryEnrich;
   }
@@ -2083,7 +1749,7 @@ export class IotanalyticsPipelinePipelineActivitiesOutputReference extends cdktn
     this._deviceRegistryEnrich.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deviceRegistryEnrichInput() {
+  public get deviceRegistryEnrichInput(): IotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrich | cdktn.IResolvable | undefined {
     return this._deviceRegistryEnrich.internalValue;
   }
 
@@ -2168,7 +1834,7 @@ export class IotanalyticsPipelinePipelineActivitiesOutputReference extends cdktn
   }
 
   // select_attributes - computed: true, optional: true, required: false
-  private _selectAttributes = new IotanalyticsPipelinePipelineActivitiesSelectAttributesOutputReference(this, "select_attributes");
+  private _selectAttributes = new IotanalyticsPipelinePipelineActivitiesRemoveAttributesOutputReference(this, "select_attributes");
   public get selectAttributes() {
     return this._selectAttributes;
   }
@@ -2179,7 +1845,7 @@ export class IotanalyticsPipelinePipelineActivitiesOutputReference extends cdktn
     this._selectAttributes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get selectAttributesInput() {
+  public get selectAttributesInput(): IotanalyticsPipelinePipelineActivitiesSelectAttributes | cdktn.IResolvable | undefined {
     return this._selectAttributes.internalValue;
   }
 }

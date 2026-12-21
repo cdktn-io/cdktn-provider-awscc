@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplateGroup.MedialiveEventBridgeRuleTemplateGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveeventbridgeruletemplategroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveeventbridgeruletemplategroup"
 
 medialiveeventbridgeruletemplategroup.NewMedialiveEventBridgeRuleTemplateGroup(scope Construct, id *string, config MedialiveEventBridgeRuleTemplateGroupConfig) MedialiveEventBridgeRuleTemplateGroup
 ```
@@ -449,7 +449,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplateGroup.MedialiveEventBridgeRuleTemplateGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveeventbridgeruletemplategroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveeventbridgeruletemplategroup"
 
 medialiveeventbridgeruletemplategroup.MedialiveEventBridgeRuleTemplateGroup_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplateGroup.MedialiveEventBridgeRuleTemplateGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveeventbridgeruletemplategroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveeventbridgeruletemplategroup"
 
 medialiveeventbridgeruletemplategroup.MedialiveEventBridgeRuleTemplateGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ medialiveeventbridgeruletemplategroup.MedialiveEventBridgeRuleTemplateGroup_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplateGroup.MedialiveEventBridgeRuleTemplateGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveeventbridgeruletemplategroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveeventbridgeruletemplategroup"
 
 medialiveeventbridgeruletemplategroup.MedialiveEventBridgeRuleTemplateGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ medialiveeventbridgeruletemplategroup.MedialiveEventBridgeRuleTemplateGroup_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplateGroup.MedialiveEventBridgeRuleTemplateGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveeventbridgeruletemplategroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveeventbridgeruletemplategroup"
 
 medialiveeventbridgeruletemplategroup.MedialiveEventBridgeRuleTemplateGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -870,7 +870,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplateGroup.MedialiveEventBridgeRuleTemplateGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialiveeventbridgeruletemplategroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialiveeventbridgeruletemplategroup"
 
 &medialiveeventbridgeruletemplategroup.MedialiveEventBridgeRuleTemplateGroupConfig {
 	Connection: interface{},

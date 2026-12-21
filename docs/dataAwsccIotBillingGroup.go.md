@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotBillingGroup.DataAwsccIotBillingGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbillinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotbillinggroup"
 
 dataawscciotbillinggroup.NewDataAwsccIotBillingGroup(scope Construct, id *string, config DataAwsccIotBillingGroupConfig) DataAwsccIotBillingGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotBillingGroup.DataAwsccIotBillingGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbillinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotbillinggroup"
 
 dataawscciotbillinggroup.DataAwsccIotBillingGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotBillingGroup.DataAwsccIotBillingGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbillinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotbillinggroup"
 
 dataawscciotbillinggroup.DataAwsccIotBillingGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotbillinggroup.DataAwsccIotBillingGroup_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotBillingGroup.DataAwsccIotBillingGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbillinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotbillinggroup"
 
 dataawscciotbillinggroup.DataAwsccIotBillingGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotbillinggroup.DataAwsccIotBillingGroup_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotBillingGroup.DataAwsccIotBillingGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbillinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotbillinggroup"
 
 dataawscciotbillinggroup.DataAwsccIotBillingGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotBillingGroup.DataAwsccIotBillingGroupBillingGroupProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbillinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotbillinggroup"
 
 &dataawscciotbillinggroup.DataAwsccIotBillingGroupBillingGroupProperties {
 
@@ -690,7 +690,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbilling
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotBillingGroup.DataAwsccIotBillingGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbillinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotbillinggroup"
 
 &dataawscciotbillinggroup.DataAwsccIotBillingGroupConfig {
 	Connection: interface{},
@@ -811,7 +811,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotBillingGroup.DataAwsccIotBillingGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbillinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotbillinggroup"
 
 &dataawscciotbillinggroup.DataAwsccIotBillingGroupTags {
 
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbilling
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotBillingGroup.DataAwsccIotBillingGroupBillingGroupPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbillinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotbillinggroup"
 
 dataawscciotbillinggroup.NewDataAwsccIotBillingGroupBillingGroupPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotBillingGroupBillingGroupPropertiesOutputReference
 ```
@@ -1086,7 +1086,7 @@ func InternalValue() DataAwsccIotBillingGroupBillingGroupProperties
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotBillingGroup.DataAwsccIotBillingGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbillinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotbillinggroup"
 
 dataawscciotbillinggroup.NewDataAwsccIotBillingGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotBillingGroupTagsList
 ```
@@ -1235,7 +1235,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotBillingGroup.DataAwsccIotBillingGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotbillinggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotbillinggroup"
 
 dataawscciotbillinggroup.NewDataAwsccIotBillingGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotBillingGroupTagsOutputReference
 ```

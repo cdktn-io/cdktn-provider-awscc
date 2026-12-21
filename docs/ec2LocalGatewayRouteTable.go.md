@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2LocalGatewayRouteTable.Ec2LocalGatewayRouteTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2localgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2localgatewayroutetable"
 
 ec2localgatewayroutetable.NewEc2LocalGatewayRouteTable(scope Construct, id *string, config Ec2LocalGatewayRouteTableConfig) Ec2LocalGatewayRouteTable
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2LocalGatewayRouteTable.Ec2LocalGatewayRouteTable.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2localgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2localgatewayroutetable"
 
 ec2localgatewayroutetable.Ec2LocalGatewayRouteTable_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2LocalGatewayRouteTable.Ec2LocalGatewayRouteTable.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2localgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2localgatewayroutetable"
 
 ec2localgatewayroutetable.Ec2LocalGatewayRouteTable_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ ec2localgatewayroutetable.Ec2LocalGatewayRouteTable_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2LocalGatewayRouteTable.Ec2LocalGatewayRouteTable.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2localgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2localgatewayroutetable"
 
 ec2localgatewayroutetable.Ec2LocalGatewayRouteTable_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ ec2localgatewayroutetable.Ec2LocalGatewayRouteTable_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2LocalGatewayRouteTable.Ec2LocalGatewayRouteTable.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2localgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2localgatewayroutetable"
 
 ec2localgatewayroutetable.Ec2LocalGatewayRouteTable_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -883,7 +883,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2LocalGatewayRouteTable.Ec2LocalGatewayRouteTableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2localgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2localgatewayroutetable"
 
 &ec2localgatewayroutetable.Ec2LocalGatewayRouteTableConfig {
 	Connection: interface{},
@@ -1033,7 +1033,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2LocalGatewayRouteTable.Ec2LocalGatewayRouteTableTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2localgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2localgatewayroutetable"
 
 &ec2localgatewayroutetable.Ec2LocalGatewayRouteTableTags {
 	Key: *string,
@@ -1081,7 +1081,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2LocalGatewayRouteTable.Ec2LocalGatewayRouteTableTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2localgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2localgatewayroutetable"
 
 ec2localgatewayroutetable.NewEc2LocalGatewayRouteTableTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2LocalGatewayRouteTableTagsList
 ```
@@ -1241,7 +1241,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2LocalGatewayRouteTable.Ec2LocalGatewayRouteTableTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2localgatewayroutetable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2localgatewayroutetable"
 
 ec2localgatewayroutetable.NewEc2LocalGatewayRouteTableTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2LocalGatewayRouteTableTagsOutputReference
 ```

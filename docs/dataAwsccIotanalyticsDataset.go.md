@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDataset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDataset(scope Construct, id *string, config DataAwsccIotanalyticsDatasetConfig) DataAwsccIotanalyticsDataset
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDataset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.DataAwsccIotanalyticsDataset_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDataset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.DataAwsccIotanalyticsDataset_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotanalyticsdataset.DataAwsccIotanalyticsDataset_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDataset.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.DataAwsccIotanalyticsDataset_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotanalyticsdataset.DataAwsccIotanalyticsDataset_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDataset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.DataAwsccIotanalyticsDataset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetActions {
 
@@ -734,7 +734,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetActionsContainerAction {
 
@@ -747,7 +747,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionResourceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetActionsContainerActionResourceConfiguration {
 
@@ -760,7 +760,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariables.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariables {
 
@@ -773,7 +773,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue {
 
@@ -786,7 +786,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputFileUriValue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputFileUriValue {
 
@@ -799,7 +799,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsQueryAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetActionsQueryAction {
 
@@ -812,7 +812,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsQueryActionFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetActionsQueryActionFilters {
 
@@ -825,7 +825,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsQueryActionFiltersDeltaTime.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetActionsQueryActionFiltersDeltaTime {
 
@@ -838,7 +838,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetConfig {
 	Connection: interface{},
@@ -959,7 +959,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetContentDeliveryRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetContentDeliveryRules {
 
@@ -972,7 +972,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestination {
 
@@ -985,7 +985,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationIotEventsDestinationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationIotEventsDestinationConfiguration {
 
@@ -998,7 +998,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationS3DestinationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationS3DestinationConfiguration {
 
@@ -1011,7 +1011,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationS3DestinationConfigurationGlueConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationS3DestinationConfigurationGlueConfiguration {
 
@@ -1024,7 +1024,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetLateDataRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetLateDataRules {
 
@@ -1037,7 +1037,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetLateDataRulesRuleConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetLateDataRulesRuleConfiguration {
 
@@ -1050,7 +1050,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetLateDataRulesRuleConfigurationDeltaTimeSessionWindowConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetLateDataRulesRuleConfigurationDeltaTimeSessionWindowConfiguration {
 
@@ -1063,7 +1063,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetRetentionPeriod.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetRetentionPeriod {
 
@@ -1076,7 +1076,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetTags {
 
@@ -1089,7 +1089,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTriggers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetTriggers {
 
@@ -1102,7 +1102,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTriggersSchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetTriggersSchedule {
 
@@ -1115,7 +1115,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTriggersTriggeringDataset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetTriggersTriggeringDataset {
 
@@ -1128,7 +1128,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetVersioningConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 &dataawscciotanalyticsdataset.DataAwsccIotanalyticsDatasetVersioningConfiguration {
 
@@ -1143,7 +1143,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyti
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsContainerActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetActionsContainerActionOutputReference
 ```
@@ -1436,7 +1436,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetActionsContainerAction
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionResourceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsContainerActionResourceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetActionsContainerActionResourceConfigurationOutputReference
 ```
@@ -1702,272 +1702,12 @@ func InternalValue() DataAwsccIotanalyticsDatasetActionsContainerActionResourceC
 ---
 
 
-### DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference <a name="DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
-
-dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.property.datasetName">DatasetName</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue">DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `DatasetName`<sup>Required</sup> <a name="DatasetName" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.property.datasetName"></a>
-
-```go
-func DatasetName() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue
-```
-
-- *Type:* <a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue">DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue</a>
-
----
-
-
 ### DataAwsccIotanalyticsDatasetActionsContainerActionVariablesList <a name="DataAwsccIotanalyticsDatasetActionsContainerActionVariablesList" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesList"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsContainerActionVariablesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotanalyticsDatasetActionsContainerActionVariablesList
 ```
@@ -2116,7 +1856,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputFileUriValueOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputFileUriValueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputFileUriValueOutputReference
 ```
@@ -2376,7 +2116,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetActionsContainerActionVariables
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputReference
 ```
@@ -2599,7 +2339,7 @@ Returns a reversible string representation.
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputReference.property.datasetContentVersionValue">DatasetContentVersionValue</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference">DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputReference.property.datasetContentVersionValue">DatasetContentVersionValue</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTriggersTriggeringDatasetOutputReference">DataAwsccIotanalyticsDatasetTriggersTriggeringDatasetOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputReference.property.doubleValue">DoubleValue</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputReference.property.outputFileUriValue">OutputFileUriValue</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputFileUriValueOutputReference">DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputFileUriValueOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputReference.property.stringValue">StringValue</a></code> | <code>*string</code> | *No description.* |
@@ -2635,10 +2375,10 @@ func Fqn() *string
 ##### `DatasetContentVersionValue`<sup>Required</sup> <a name="DatasetContentVersionValue" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputReference.property.datasetContentVersionValue"></a>
 
 ```go
-func DatasetContentVersionValue() DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference
+func DatasetContentVersionValue() DataAwsccIotanalyticsDatasetTriggersTriggeringDatasetOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference">DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTriggersTriggeringDatasetOutputReference">DataAwsccIotanalyticsDatasetTriggersTriggeringDatasetOutputReference</a>
 
 ---
 
@@ -2698,7 +2438,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetActionsContainerActionVariables
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotanalyticsDatasetActionsList
 ```
@@ -2847,7 +2587,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotanalyticsDatasetActionsOutputReference
 ```
@@ -3147,7 +2887,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetActions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsQueryActionFiltersDeltaTimeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsQueryActionFiltersDeltaTimeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetActionsQueryActionFiltersDeltaTimeOutputReference
 ```
@@ -3418,7 +3158,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetActionsQueryActionFiltersDeltaT
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsQueryActionFiltersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsQueryActionFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotanalyticsDatasetActionsQueryActionFiltersList
 ```
@@ -3567,7 +3307,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsQueryActionFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsQueryActionFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotanalyticsDatasetActionsQueryActionFiltersOutputReference
 ```
@@ -3845,7 +3585,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetActionsQueryActionFilters
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetActionsQueryActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetActionsQueryActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetActionsQueryActionOutputReference
 ```
@@ -4116,7 +3856,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetActionsQueryAction
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationIotEventsDestinationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationIotEventsDestinationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationIotEventsDestinationConfigurationOutputReference
 ```
@@ -4387,7 +4127,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetContentDeliveryRulesDestination
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationOutputReference
 ```
@@ -4658,7 +4398,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetContentDeliveryRulesDestination
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationS3DestinationConfigurationGlueConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationS3DestinationConfigurationGlueConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationS3DestinationConfigurationGlueConfigurationOutputReference
 ```
@@ -4929,7 +4669,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetContentDeliveryRulesDestination
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationS3DestinationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationS3DestinationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetContentDeliveryRulesDestinationS3DestinationConfigurationOutputReference
 ```
@@ -5222,7 +4962,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetContentDeliveryRulesDestination
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetContentDeliveryRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotanalyticsDatasetContentDeliveryRulesList
 ```
@@ -5371,7 +5111,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetContentDeliveryRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetContentDeliveryRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotanalyticsDatasetContentDeliveryRulesOutputReference
 ```
@@ -5660,7 +5400,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetContentDeliveryRules
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetLateDataRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetLateDataRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotanalyticsDatasetLateDataRulesList
 ```
@@ -5809,7 +5549,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetLateDataRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetLateDataRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotanalyticsDatasetLateDataRulesOutputReference
 ```
@@ -6098,7 +5838,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetLateDataRules
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetLateDataRulesRuleConfigurationDeltaTimeSessionWindowConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetLateDataRulesRuleConfigurationDeltaTimeSessionWindowConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetLateDataRulesRuleConfigurationDeltaTimeSessionWindowConfigurationOutputReference
 ```
@@ -6358,7 +6098,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetLateDataRulesRuleConfigurationD
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetLateDataRulesRuleConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetLateDataRulesRuleConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetLateDataRulesRuleConfigurationOutputReference
 ```
@@ -6618,7 +6358,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetLateDataRulesRuleConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetRetentionPeriodOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetRetentionPeriodOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetRetentionPeriodOutputReference
 ```
@@ -6889,7 +6629,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetRetentionPeriod
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotanalyticsDatasetTagsList
 ```
@@ -7038,7 +6778,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotanalyticsDatasetTagsOutputReference
 ```
@@ -7327,7 +7067,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTriggersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetTriggersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotanalyticsDatasetTriggersList
 ```
@@ -7476,7 +7216,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTriggersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetTriggersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotanalyticsDatasetTriggersOutputReference
 ```
@@ -7765,7 +7505,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetTriggers
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTriggersScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetTriggersScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetTriggersScheduleOutputReference
 ```
@@ -8025,7 +7765,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetTriggersSchedule
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetTriggersTriggeringDatasetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetTriggersTriggeringDatasetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetTriggersTriggeringDatasetOutputReference
 ```
@@ -8285,7 +8025,7 @@ func InternalValue() DataAwsccIotanalyticsDatasetTriggersTriggeringDataset
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotanalyticsDataset.DataAwsccIotanalyticsDatasetVersioningConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotanalyticsdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotanalytics/v3/dataawscciotanalyticsdataset"
 
 dataawscciotanalyticsdataset.NewDataAwsccIotanalyticsDatasetVersioningConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotanalyticsDatasetVersioningConfigurationOutputReference
 ```

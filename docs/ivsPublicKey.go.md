@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivspublickey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivspublickey"
 
 ivspublickey.NewIvsPublicKey(scope Construct, id *string, config IvsPublicKeyConfig) IvsPublicKey
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivspublickey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivspublickey"
 
 ivspublickey.IvsPublicKey_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivspublickey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivspublickey"
 
 ivspublickey.IvsPublicKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ivspublickey.IvsPublicKey_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKey.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivspublickey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivspublickey"
 
 ivspublickey.IvsPublicKey_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ ivspublickey.IvsPublicKey_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivspublickey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivspublickey"
 
 ivspublickey.IvsPublicKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -857,7 +857,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivspublickey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivspublickey"
 
 &ivspublickey.IvsPublicKeyConfig {
 	Connection: interface{},
@@ -1007,7 +1007,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivspublickey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivspublickey"
 
 &ivspublickey.IvsPublicKeyTags {
 	Key: *string,
@@ -1055,7 +1055,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivspublickey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivspublickey"
 
 ivspublickey.NewIvsPublicKeyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IvsPublicKeyTagsList
 ```
@@ -1215,7 +1215,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivspublickey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivspublickey"
 
 ivspublickey.NewIvsPublicKeyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IvsPublicKeyTagsOutputReference
 ```

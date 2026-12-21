@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflows.DataAwsccOmicsWorkflows.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflows"
 
 dataawsccomicsworkflows.NewDataAwsccOmicsWorkflows(scope Construct, id *string, config DataAwsccOmicsWorkflowsConfig) DataAwsccOmicsWorkflows
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflows.DataAwsccOmicsWorkflows.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflows"
 
 dataawsccomicsworkflows.DataAwsccOmicsWorkflows_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflows.DataAwsccOmicsWorkflows.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflows"
 
 dataawsccomicsworkflows.DataAwsccOmicsWorkflows_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccomicsworkflows.DataAwsccOmicsWorkflows_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflows.DataAwsccOmicsWorkflows.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflows"
 
 dataawsccomicsworkflows.DataAwsccOmicsWorkflows_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccomicsworkflows.DataAwsccOmicsWorkflows_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflows.DataAwsccOmicsWorkflows.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflows"
 
 dataawsccomicsworkflows.DataAwsccOmicsWorkflows_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflows.DataAwsccOmicsWorkflowsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflows"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflows"
 
 &dataawsccomicsworkflows.DataAwsccOmicsWorkflowsConfig {
 	Connection: interface{},

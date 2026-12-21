@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchResourceMetricsConfiguration.CloudwatchResourceMetricsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchresourcemetricsconfiguration"
 
 cloudwatchresourcemetricsconfiguration.NewCloudwatchResourceMetricsConfiguration(scope Construct, id *string, config CloudwatchResourceMetricsConfigurationConfig) CloudwatchResourceMetricsConfiguration
 ```
@@ -455,7 +455,7 @@ func ResetMetricSelections()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudwatchResourceMetricsConfiguration.CloudwatchResourceMetricsConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchresourcemetricsconfiguration"
 
 cloudwatchresourcemetricsconfiguration.CloudwatchResourceMetricsConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudwatchResourceMetricsConfiguration.CloudwatchResourceMetricsConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchresourcemetricsconfiguration"
 
 cloudwatchresourcemetricsconfiguration.CloudwatchResourceMetricsConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ cloudwatchresourcemetricsconfiguration.CloudwatchResourceMetricsConfiguration_Is
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudwatchResourceMetricsConfiguration.CloudwatchResourceMetricsConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchresourcemetricsconfiguration"
 
 cloudwatchresourcemetricsconfiguration.CloudwatchResourceMetricsConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ cloudwatchresourcemetricsconfiguration.CloudwatchResourceMetricsConfiguration_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudwatchResourceMetricsConfiguration.CloudwatchResourceMetricsConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchresourcemetricsconfiguration"
 
 cloudwatchresourcemetricsconfiguration.CloudwatchResourceMetricsConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -821,7 +821,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchResourceMetricsConfiguration.CloudwatchResourceMetricsConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchresourcemetricsconfiguration"
 
 &cloudwatchresourcemetricsconfiguration.CloudwatchResourceMetricsConfigurationConfig {
 	Connection: interface{},
@@ -955,7 +955,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchResourceMetricsConfiguration.CloudwatchResourceMetricsConfigurationMetricSelections.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchresourcemetricsconfiguration"
 
 &cloudwatchresourcemetricsconfiguration.CloudwatchResourceMetricsConfigurationMetricSelections {
 	IncludeMetrics: *[]*string,
@@ -991,7 +991,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchResourceMetricsConfiguration.CloudwatchResourceMetricsConfigurationMetricSelectionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchresourcemetricsconfiguration"
 
 cloudwatchresourcemetricsconfiguration.NewCloudwatchResourceMetricsConfigurationMetricSelectionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudwatchResourceMetricsConfigurationMetricSelectionsList
 ```
@@ -1151,7 +1151,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchResourceMetricsConfiguration.CloudwatchResourceMetricsConfigurationMetricSelectionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/cloudwatchresourcemetricsconfiguration"
 
 cloudwatchresourcemetricsconfiguration.NewCloudwatchResourceMetricsConfigurationMetricSelectionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudwatchResourceMetricsConfigurationMetricSelectionsOutputReference
 ```

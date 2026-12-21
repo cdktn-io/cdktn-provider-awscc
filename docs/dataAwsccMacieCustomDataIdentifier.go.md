@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieCustomDataIdentifier.DataAwsccMacieCustomDataIdentifier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciecustomdataidentifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciecustomdataidentifier"
 
 dataawsccmaciecustomdataidentifier.NewDataAwsccMacieCustomDataIdentifier(scope Construct, id *string, config DataAwsccMacieCustomDataIdentifierConfig) DataAwsccMacieCustomDataIdentifier
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMacieCustomDataIdentifier.DataAwsccMacieCustomDataIdentifier.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciecustomdataidentifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciecustomdataidentifier"
 
 dataawsccmaciecustomdataidentifier.DataAwsccMacieCustomDataIdentifier_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMacieCustomDataIdentifier.DataAwsccMacieCustomDataIdentifier.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciecustomdataidentifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciecustomdataidentifier"
 
 dataawsccmaciecustomdataidentifier.DataAwsccMacieCustomDataIdentifier_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmaciecustomdataidentifier.DataAwsccMacieCustomDataIdentifier_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMacieCustomDataIdentifier.DataAwsccMacieCustomDataIdentifier.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciecustomdataidentifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciecustomdataidentifier"
 
 dataawsccmaciecustomdataidentifier.DataAwsccMacieCustomDataIdentifier_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmaciecustomdataidentifier.DataAwsccMacieCustomDataIdentifier_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMacieCustomDataIdentifier.DataAwsccMacieCustomDataIdentifier.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciecustomdataidentifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciecustomdataidentifier"
 
 dataawsccmaciecustomdataidentifier.DataAwsccMacieCustomDataIdentifier_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMacieCustomDataIdentifier.DataAwsccMacieCustomDataIdentifierConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciecustomdataidentifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciecustomdataidentifier"
 
 &dataawsccmaciecustomdataidentifier.DataAwsccMacieCustomDataIdentifierConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMacieCustomDataIdentifier.DataAwsccMacieCustomDataIdentifierTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciecustomdataidentifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciecustomdataidentifier"
 
 &dataawsccmaciecustomdataidentifier.DataAwsccMacieCustomDataIdentifierTags {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciecusto
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieCustomDataIdentifier.DataAwsccMacieCustomDataIdentifierTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciecustomdataidentifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciecustomdataidentifier"
 
 dataawsccmaciecustomdataidentifier.NewDataAwsccMacieCustomDataIdentifierTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMacieCustomDataIdentifierTagsList
 ```
@@ -1006,7 +1006,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieCustomDataIdentifier.DataAwsccMacieCustomDataIdentifierTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciecustomdataidentifier"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciecustomdataidentifier"
 
 dataawsccmaciecustomdataidentifier.NewDataAwsccMacieCustomDataIdentifierTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMacieCustomDataIdentifierTagsOutputReference
 ```

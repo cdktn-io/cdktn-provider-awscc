@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlan.DataAwsccKendrarankingExecutionPlan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplan"
 
 dataawscckendrarankingexecutionplan.NewDataAwsccKendrarankingExecutionPlan(scope Construct, id *string, config DataAwsccKendrarankingExecutionPlanConfig) DataAwsccKendrarankingExecutionPlan
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlan.DataAwsccKendrarankingExecutionPlan.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplan"
 
 dataawscckendrarankingexecutionplan.DataAwsccKendrarankingExecutionPlan_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlan.DataAwsccKendrarankingExecutionPlan.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplan"
 
 dataawscckendrarankingexecutionplan.DataAwsccKendrarankingExecutionPlan_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckendrarankingexecutionplan.DataAwsccKendrarankingExecutionPlan_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlan.DataAwsccKendrarankingExecutionPlan.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplan"
 
 dataawscckendrarankingexecutionplan.DataAwsccKendrarankingExecutionPlan_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckendrarankingexecutionplan.DataAwsccKendrarankingExecutionPlan_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlan.DataAwsccKendrarankingExecutionPlan.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplan"
 
 dataawscckendrarankingexecutionplan.DataAwsccKendrarankingExecutionPlan_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlan.DataAwsccKendrarankingExecutionPlanCapacityUnits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplan"
 
 &dataawscckendrarankingexecutionplan.DataAwsccKendrarankingExecutionPlanCapacityUnits {
 
@@ -701,7 +701,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarank
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlan.DataAwsccKendrarankingExecutionPlanConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplan"
 
 &dataawscckendrarankingexecutionplan.DataAwsccKendrarankingExecutionPlanConfig {
 	Connection: interface{},
@@ -822,7 +822,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlan.DataAwsccKendrarankingExecutionPlanTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplan"
 
 &dataawscckendrarankingexecutionplan.DataAwsccKendrarankingExecutionPlanTags {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarank
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlan.DataAwsccKendrarankingExecutionPlanCapacityUnitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplan"
 
 dataawscckendrarankingexecutionplan.NewDataAwsccKendrarankingExecutionPlanCapacityUnitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccKendrarankingExecutionPlanCapacityUnitsOutputReference
 ```
@@ -1097,7 +1097,7 @@ func InternalValue() DataAwsccKendrarankingExecutionPlanCapacityUnits
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlan.DataAwsccKendrarankingExecutionPlanTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplan"
 
 dataawscckendrarankingexecutionplan.NewDataAwsccKendrarankingExecutionPlanTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccKendrarankingExecutionPlanTagsList
 ```
@@ -1246,7 +1246,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlan.DataAwsccKendrarankingExecutionPlanTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplan"
 
 dataawscckendrarankingexecutionplan.NewDataAwsccKendrarankingExecutionPlanTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccKendrarankingExecutionPlanTagsOutputReference
 ```

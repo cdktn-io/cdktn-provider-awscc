@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Subnet.Ec2Subnet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 ec2subnet.NewEc2Subnet(scope Construct, id *string, config Ec2SubnetConfig) Ec2Subnet
 ```
@@ -573,7 +573,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2Subnet.Ec2Subnet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 ec2subnet.Ec2Subnet_IsConstruct(x interface{}) *bool
 ```
@@ -605,7 +605,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2Subnet.Ec2Subnet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 ec2subnet.Ec2Subnet_IsTerraformElement(x interface{}) *bool
 ```
@@ -619,7 +619,7 @@ ec2subnet.Ec2Subnet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2Subnet.Ec2Subnet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 ec2subnet.Ec2Subnet_IsTerraformResource(x interface{}) *bool
 ```
@@ -633,7 +633,7 @@ ec2subnet.Ec2Subnet_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2Subnet.Ec2Subnet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 ec2subnet.Ec2Subnet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1291,7 +1291,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Subnet.Ec2SubnetBlockPublicAccessStates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 &ec2subnet.Ec2SubnetBlockPublicAccessStates {
 
@@ -1304,7 +1304,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Subnet.Ec2SubnetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 &ec2subnet.Ec2SubnetConfig {
 	Connection: interface{},
@@ -1329,7 +1329,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
 	Ipv6NetmaskLength: *f64,
 	MapPublicIpOnLaunch: interface{},
 	OutpostArn: *string,
-	PrivateDnsNameOptionsOnLaunch: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2Subnet.Ec2SubnetPrivateDnsNameOptionsOnLaunch,
+	PrivateDnsNameOptionsOnLaunch: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2Subnet.Ec2SubnetPrivateDnsNameOptionsOnLaunch,
 	Tags: interface{},
 }
 ```
@@ -1699,7 +1699,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Subnet.Ec2SubnetPrivateDnsNameOptionsOnLaunch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 &ec2subnet.Ec2SubnetPrivateDnsNameOptionsOnLaunch {
 	EnableResourceNameDnsAaaaRecord: interface{},
@@ -1759,7 +1759,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Subnet.Ec2SubnetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 &ec2subnet.Ec2SubnetTags {
 	Key: *string,
@@ -1811,7 +1811,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Subnet.Ec2SubnetBlockPublicAccessStatesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 ec2subnet.NewEc2SubnetBlockPublicAccessStatesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2SubnetBlockPublicAccessStatesOutputReference
 ```
@@ -2071,7 +2071,7 @@ func InternalValue() Ec2SubnetBlockPublicAccessStates
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Subnet.Ec2SubnetPrivateDnsNameOptionsOnLaunchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 ec2subnet.NewEc2SubnetPrivateDnsNameOptionsOnLaunchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2SubnetPrivateDnsNameOptionsOnLaunchOutputReference
 ```
@@ -2407,7 +2407,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Subnet.Ec2SubnetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 ec2subnet.NewEc2SubnetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2SubnetTagsList
 ```
@@ -2567,7 +2567,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Subnet.Ec2SubnetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2subnet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2subnet"
 
 ec2subnet.NewEc2SubnetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2SubnetTagsOutputReference
 ```

@@ -172,88 +172,11 @@ export interface SmsvoicePhoneNumberMandatoryKeywordsStop {
 }
 
 export function smsvoicePhoneNumberMandatoryKeywordsStopToTerraform(struct?: SmsvoicePhoneNumberMandatoryKeywordsStop | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    message: cdktn.stringToTerraform(struct!.message),
-  }
+  return smsvoicePhoneNumberMandatoryKeywordsHelpToTerraform(struct);
 }
-
 
 export function smsvoicePhoneNumberMandatoryKeywordsStopToHclTerraform(struct?: SmsvoicePhoneNumberMandatoryKeywordsStop | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    message: {
-      value: cdktn.stringToHclTerraform(struct!.message),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SmsvoicePhoneNumberMandatoryKeywordsStopOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SmsvoicePhoneNumberMandatoryKeywordsStop | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._message !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.message = this._message;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SmsvoicePhoneNumberMandatoryKeywordsStop | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._message = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._message = value.message;
-    }
-  }
-
-  // message - computed: false, optional: false, required: true
-  private _message?: string; 
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-  public set message(value: string) {
-    this._message = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageInput() {
-    return this._message;
-  }
+  return smsvoicePhoneNumberMandatoryKeywordsHelpToHclTerraform(struct);
 }
 export interface SmsvoicePhoneNumberMandatoryKeywords {
   /**
@@ -277,7 +200,7 @@ export function smsvoicePhoneNumberMandatoryKeywordsToTerraform(struct?: Smsvoic
   }
   return {
     help: smsvoicePhoneNumberMandatoryKeywordsHelpToTerraform(struct!.help),
-    stop: smsvoicePhoneNumberMandatoryKeywordsStopToTerraform(struct!.stop),
+    stop: smsvoicePhoneNumberMandatoryKeywordsHelpToTerraform(struct!.stop),
   }
 }
 
@@ -295,10 +218,10 @@ export function smsvoicePhoneNumberMandatoryKeywordsToHclTerraform(struct?: Smsv
       storageClassType: "SmsvoicePhoneNumberMandatoryKeywordsHelp",
     },
     stop: {
-      value: smsvoicePhoneNumberMandatoryKeywordsStopToHclTerraform(struct!.stop),
+      value: smsvoicePhoneNumberMandatoryKeywordsHelpToHclTerraform(struct!.stop),
       isBlock: true,
       type: "struct",
-      storageClassType: "SmsvoicePhoneNumberMandatoryKeywordsStop",
+      storageClassType: "SmsvoicePhoneNumberMandatoryKeywordsHelp",
     },
   };
 
@@ -368,7 +291,7 @@ export class SmsvoicePhoneNumberMandatoryKeywordsOutputReference extends cdktn.C
   }
 
   // stop - computed: false, optional: false, required: true
-  private _stop = new SmsvoicePhoneNumberMandatoryKeywordsStopOutputReference(this, "stop");
+  private _stop = new SmsvoicePhoneNumberMandatoryKeywordsHelpOutputReference(this, "stop");
   public get stop() {
     return this._stop;
   }
@@ -376,7 +299,7 @@ export class SmsvoicePhoneNumberMandatoryKeywordsOutputReference extends cdktn.C
     this._stop.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get stopInput() {
+  public get stopInput(): SmsvoicePhoneNumberMandatoryKeywordsStop | cdktn.IResolvable | undefined {
     return this._stop.internalValue;
   }
 }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftUsageLimits.DataAwsccRedshiftUsageLimits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftusagelimits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftusagelimits"
 
 dataawsccredshiftusagelimits.NewDataAwsccRedshiftUsageLimits(scope Construct, id *string, config DataAwsccRedshiftUsageLimitsConfig) DataAwsccRedshiftUsageLimits
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRedshiftUsageLimits.DataAwsccRedshiftUsageLimits.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftusagelimits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftusagelimits"
 
 dataawsccredshiftusagelimits.DataAwsccRedshiftUsageLimits_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRedshiftUsageLimits.DataAwsccRedshiftUsageLimits.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftusagelimits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftusagelimits"
 
 dataawsccredshiftusagelimits.DataAwsccRedshiftUsageLimits_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccredshiftusagelimits.DataAwsccRedshiftUsageLimits_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRedshiftUsageLimits.DataAwsccRedshiftUsageLimits.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftusagelimits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftusagelimits"
 
 dataawsccredshiftusagelimits.DataAwsccRedshiftUsageLimits_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccredshiftusagelimits.DataAwsccRedshiftUsageLimits_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRedshiftUsageLimits.DataAwsccRedshiftUsageLimits.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftusagelimits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftusagelimits"
 
 dataawsccredshiftusagelimits.DataAwsccRedshiftUsageLimits_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRedshiftUsageLimits.DataAwsccRedshiftUsageLimitsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccredshiftusagelimits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/dataawsccredshiftusagelimits"
 
 &dataawsccredshiftusagelimits.DataAwsccRedshiftUsageLimitsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccXrayTransactionSearchConfigs.DataAwsccXrayTransactionSearchConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraytransactionsearchconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraytransactionsearchconfigs"
 
 dataawsccxraytransactionsearchconfigs.NewDataAwsccXrayTransactionSearchConfigs(scope Construct, id *string, config DataAwsccXrayTransactionSearchConfigsConfig) DataAwsccXrayTransactionSearchConfigs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccXrayTransactionSearchConfigs.DataAwsccXrayTransactionSearchConfigs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraytransactionsearchconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraytransactionsearchconfigs"
 
 dataawsccxraytransactionsearchconfigs.DataAwsccXrayTransactionSearchConfigs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccXrayTransactionSearchConfigs.DataAwsccXrayTransactionSearchConfigs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraytransactionsearchconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraytransactionsearchconfigs"
 
 dataawsccxraytransactionsearchconfigs.DataAwsccXrayTransactionSearchConfigs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccxraytransactionsearchconfigs.DataAwsccXrayTransactionSearchConfigs_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccXrayTransactionSearchConfigs.DataAwsccXrayTransactionSearchConfigs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraytransactionsearchconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraytransactionsearchconfigs"
 
 dataawsccxraytransactionsearchconfigs.DataAwsccXrayTransactionSearchConfigs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccxraytransactionsearchconfigs.DataAwsccXrayTransactionSearchConfigs_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccXrayTransactionSearchConfigs.DataAwsccXrayTransactionSearchConfigs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraytransactionsearchconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraytransactionsearchconfigs"
 
 dataawsccxraytransactionsearchconfigs.DataAwsccXrayTransactionSearchConfigs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccXrayTransactionSearchConfigs.DataAwsccXrayTransactionSearchConfigsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxraytransactionsearchconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxraytransactionsearchconfigs"
 
 &dataawsccxraytransactionsearchconfigs.DataAwsccXrayTransactionSearchConfigsConfig {
 	Connection: interface{},

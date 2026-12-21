@@ -165,60 +165,11 @@ export interface DataAwsccConnectHoursOfOperationConfigStartTime {
 }
 
 export function dataAwsccConnectHoursOfOperationConfigStartTimeToTerraform(struct?: DataAwsccConnectHoursOfOperationConfigStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectHoursOfOperationConfigEndTimeToTerraform(struct);
 }
-
 
 export function dataAwsccConnectHoursOfOperationConfigStartTimeToHclTerraform(struct?: DataAwsccConnectHoursOfOperationConfigStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectHoursOfOperationConfigStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectHoursOfOperationConfigStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectHoursOfOperationConfigStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // hours - computed: true, optional: false, required: false
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-
-  // minutes - computed: true, optional: false, required: false
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
+  return dataAwsccConnectHoursOfOperationConfigEndTimeToHclTerraform(struct);
 }
 export interface DataAwsccConnectHoursOfOperationConfigA {
 }
@@ -283,7 +234,7 @@ export class DataAwsccConnectHoursOfOperationConfigAOutputReference extends cdkt
   }
 
   // start_time - computed: true, optional: false, required: false
-  private _startTime = new DataAwsccConnectHoursOfOperationConfigStartTimeOutputReference(this, "start_time");
+  private _startTime = new DataAwsccConnectHoursOfOperationConfigEndTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -311,206 +262,31 @@ export interface DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverri
 }
 
 export function dataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeToTerraform(struct?: DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectHoursOfOperationConfigEndTimeToTerraform(struct);
 }
-
 
 export function dataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeToHclTerraform(struct?: DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // hours - computed: true, optional: false, required: false
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-
-  // minutes - computed: true, optional: false, required: false
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
+  return dataAwsccConnectHoursOfOperationConfigEndTimeToHclTerraform(struct);
 }
 export interface DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTime {
 }
 
 export function dataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTimeToTerraform(struct?: DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectHoursOfOperationConfigEndTimeToTerraform(struct);
 }
-
 
 export function dataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTimeToHclTerraform(struct?: DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // hours - computed: true, optional: false, required: false
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-
-  // minutes - computed: true, optional: false, required: false
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
+  return dataAwsccConnectHoursOfOperationConfigEndTimeToHclTerraform(struct);
 }
 export interface DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfig {
 }
 
 export function dataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigToTerraform(struct?: DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectHoursOfOperationConfigAToTerraform(struct);
 }
-
 
 export function dataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigToHclTerraform(struct?: DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // day - computed: true, optional: false, required: false
-  public get day() {
-    return this.getStringAttribute('day');
-  }
-
-  // end_time - computed: true, optional: false, required: false
-  private _endTime = new DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeOutputReference(this, "end_time");
-  public get endTime() {
-    return this._endTime;
-  }
-
-  // start_time - computed: true, optional: false, required: false
-  private _startTime = new DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTimeOutputReference(this, "start_time");
-  public get startTime() {
-    return this._startTime;
-  }
-}
-
-export class DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigOutputReference {
-    return new DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccConnectHoursOfOperationConfigAToHclTerraform(struct);
 }
 export interface DataAwsccConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePattern {
 }
@@ -708,7 +484,7 @@ export class DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOutputRefe
   }
 
   // override_config - computed: true, optional: false, required: false
-  private _overrideConfig = new DataAwsccConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigList(this, "override_config", true);
+  private _overrideConfig = new DataAwsccConnectHoursOfOperationConfigAList(this, "override_config", true);
   public get overrideConfig() {
     return this._overrideConfig;
   }
@@ -757,81 +533,11 @@ export interface DataAwsccConnectHoursOfOperationParentHoursOfOperations {
 }
 
 export function dataAwsccConnectHoursOfOperationParentHoursOfOperationsToTerraform(struct?: DataAwsccConnectHoursOfOperationParentHoursOfOperations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectHoursOfOperationChildHoursOfOperationsToTerraform(struct);
 }
-
 
 export function dataAwsccConnectHoursOfOperationParentHoursOfOperationsToHclTerraform(struct?: DataAwsccConnectHoursOfOperationParentHoursOfOperations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectHoursOfOperationParentHoursOfOperationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccConnectHoursOfOperationParentHoursOfOperations | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectHoursOfOperationParentHoursOfOperations | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsccConnectHoursOfOperationParentHoursOfOperationsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccConnectHoursOfOperationParentHoursOfOperationsOutputReference {
-    return new DataAwsccConnectHoursOfOperationParentHoursOfOperationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccConnectHoursOfOperationChildHoursOfOperationsToHclTerraform(struct);
 }
 export interface DataAwsccConnectHoursOfOperationTags {
 }
@@ -1024,7 +730,7 @@ export class DataAwsccConnectHoursOfOperation extends cdktn.TerraformDataSource 
   }
 
   // parent_hours_of_operations - computed: true, optional: false, required: false
-  private _parentHoursOfOperations = new DataAwsccConnectHoursOfOperationParentHoursOfOperationsList(this, "parent_hours_of_operations", false);
+  private _parentHoursOfOperations = new DataAwsccConnectHoursOfOperationChildHoursOfOperationsList(this, "parent_hours_of_operations", false);
   public get parentHoursOfOperations() {
     return this._parentHoursOfOperations;
   }

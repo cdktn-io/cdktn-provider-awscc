@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2RouteServerPropagation.Ec2RouteServerPropagation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserverpropagation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserverpropagation"
 
 ec2routeserverpropagation.NewEc2RouteServerPropagation(scope Construct, id *string, config Ec2RouteServerPropagationConfig) Ec2RouteServerPropagation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2RouteServerPropagation.Ec2RouteServerPropagation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserverpropagation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserverpropagation"
 
 ec2routeserverpropagation.Ec2RouteServerPropagation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2RouteServerPropagation.Ec2RouteServerPropagation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserverpropagation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserverpropagation"
 
 ec2routeserverpropagation.Ec2RouteServerPropagation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ ec2routeserverpropagation.Ec2RouteServerPropagation_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2RouteServerPropagation.Ec2RouteServerPropagation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserverpropagation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserverpropagation"
 
 ec2routeserverpropagation.Ec2RouteServerPropagation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ec2routeserverpropagation.Ec2RouteServerPropagation_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2RouteServerPropagation.Ec2RouteServerPropagation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserverpropagation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserverpropagation"
 
 ec2routeserverpropagation.Ec2RouteServerPropagation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -779,7 +779,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2RouteServerPropagation.Ec2RouteServerPropagationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2routeserverpropagation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2routeserverpropagation"
 
 &ec2routeserverpropagation.Ec2RouteServerPropagationConfig {
 	Connection: interface{},

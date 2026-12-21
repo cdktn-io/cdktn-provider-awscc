@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2ResourcePolicy.Eventsv2ResourcePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsv2resourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventsv2/v3/eventsv2resourcepolicy"
 
 eventsv2resourcepolicy.NewEventsv2ResourcePolicy(scope Construct, id *string, config Eventsv2ResourcePolicyConfig) Eventsv2ResourcePolicy
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.eventsv2ResourcePolicy.Eventsv2ResourcePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsv2resourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventsv2/v3/eventsv2resourcepolicy"
 
 eventsv2resourcepolicy.Eventsv2ResourcePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.eventsv2ResourcePolicy.Eventsv2ResourcePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsv2resourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventsv2/v3/eventsv2resourcepolicy"
 
 eventsv2resourcepolicy.Eventsv2ResourcePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ eventsv2resourcepolicy.Eventsv2ResourcePolicy_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.eventsv2ResourcePolicy.Eventsv2ResourcePolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsv2resourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventsv2/v3/eventsv2resourcepolicy"
 
 eventsv2resourcepolicy.Eventsv2ResourcePolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ eventsv2resourcepolicy.Eventsv2ResourcePolicy_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.eventsv2ResourcePolicy.Eventsv2ResourcePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsv2resourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventsv2/v3/eventsv2resourcepolicy"
 
 eventsv2resourcepolicy.Eventsv2ResourcePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -790,7 +790,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eventsv2ResourcePolicy.Eventsv2ResourcePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/eventsv2resourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventsv2/v3/eventsv2resourcepolicy"
 
 &eventsv2resourcepolicy.Eventsv2ResourcePolicyConfig {
 	Connection: interface{},

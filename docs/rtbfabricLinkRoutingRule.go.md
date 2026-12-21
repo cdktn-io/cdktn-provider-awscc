@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 rtbfabriclinkroutingrule.NewRtbfabricLinkRoutingRule(scope Construct, id *string, config RtbfabricLinkRoutingRuleConfig) RtbfabricLinkRoutingRule
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 rtbfabriclinkroutingrule.RtbfabricLinkRoutingRule_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 rtbfabriclinkroutingrule.RtbfabricLinkRoutingRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ rtbfabriclinkroutingrule.RtbfabricLinkRoutingRule_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 rtbfabriclinkroutingrule.RtbfabricLinkRoutingRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ rtbfabriclinkroutingrule.RtbfabricLinkRoutingRule_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 rtbfabriclinkroutingrule.RtbfabricLinkRoutingRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -933,14 +933,14 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 &rtbfabriclinkroutingrule.RtbfabricLinkRoutingRuleConditions {
 	HostHeader: *string,
 	HostHeaderWildcard: *string,
 	PathExact: *string,
 	PathPrefix: *string,
-	QueryStringEquals: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleConditionsQueryStringEquals,
+	QueryStringEquals: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleConditionsQueryStringEquals,
 	QueryStringExists: *string,
 }
 ```
@@ -1047,7 +1047,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleConditionsQueryStringEquals.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 &rtbfabriclinkroutingrule.RtbfabricLinkRoutingRuleConditionsQueryStringEquals {
 	Key: *string,
@@ -1097,7 +1097,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 &rtbfabriclinkroutingrule.RtbfabricLinkRoutingRuleConfig {
 	Connection: interface{},
@@ -1107,7 +1107,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutin
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Conditions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleConditions,
+	Conditions: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleConditions,
 	GatewayId: *string,
 	LinkId: *string,
 	Priority: *f64,
@@ -1275,7 +1275,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 &rtbfabriclinkroutingrule.RtbfabricLinkRoutingRuleTags {
 	Key: *string,
@@ -1331,7 +1331,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 rtbfabriclinkroutingrule.NewRtbfabricLinkRoutingRuleConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkRoutingRuleConditionsOutputReference
 ```
@@ -1767,7 +1767,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleConditionsQueryStringEqualsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 rtbfabriclinkroutingrule.NewRtbfabricLinkRoutingRuleConditionsQueryStringEqualsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkRoutingRuleConditionsQueryStringEqualsOutputReference
 ```
@@ -2074,7 +2074,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 rtbfabriclinkroutingrule.NewRtbfabricLinkRoutingRuleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RtbfabricLinkRoutingRuleTagsList
 ```
@@ -2234,7 +2234,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLinkRoutingRule.RtbfabricLinkRoutingRuleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclinkroutingrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclinkroutingrule"
 
 rtbfabriclinkroutingrule.NewRtbfabricLinkRoutingRuleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RtbfabricLinkRoutingRuleTagsOutputReference
 ```

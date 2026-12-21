@@ -157,91 +157,11 @@ export interface FsxDataRepositoryAssociationS3AutoImportPolicy {
 }
 
 export function fsxDataRepositoryAssociationS3AutoImportPolicyToTerraform(struct?: FsxDataRepositoryAssociationS3AutoImportPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    events: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.events),
-  }
+  return fsxDataRepositoryAssociationS3AutoExportPolicyToTerraform(struct);
 }
-
 
 export function fsxDataRepositoryAssociationS3AutoImportPolicyToHclTerraform(struct?: FsxDataRepositoryAssociationS3AutoImportPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    events: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.events),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FsxDataRepositoryAssociationS3AutoImportPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): FsxDataRepositoryAssociationS3AutoImportPolicy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._events !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.events = this._events;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FsxDataRepositoryAssociationS3AutoImportPolicy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._events = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._events = value.events;
-    }
-  }
-
-  // events - computed: true, optional: true, required: false
-  private _events?: string[]; 
-  public get events() {
-    return cdktn.Fn.tolist(this.getListAttribute('events'));
-  }
-  public set events(value: string[]) {
-    this._events = value;
-  }
-  public resetEvents() {
-    this._events = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get eventsInput() {
-    return this._events;
-  }
+  return fsxDataRepositoryAssociationS3AutoExportPolicyToHclTerraform(struct);
 }
 export interface FsxDataRepositoryAssociationS3 {
   /**
@@ -265,7 +185,7 @@ export function fsxDataRepositoryAssociationS3ToTerraform(struct?: FsxDataReposi
   }
   return {
     auto_export_policy: fsxDataRepositoryAssociationS3AutoExportPolicyToTerraform(struct!.autoExportPolicy),
-    auto_import_policy: fsxDataRepositoryAssociationS3AutoImportPolicyToTerraform(struct!.autoImportPolicy),
+    auto_import_policy: fsxDataRepositoryAssociationS3AutoExportPolicyToTerraform(struct!.autoImportPolicy),
   }
 }
 
@@ -283,10 +203,10 @@ export function fsxDataRepositoryAssociationS3ToHclTerraform(struct?: FsxDataRep
       storageClassType: "FsxDataRepositoryAssociationS3AutoExportPolicy",
     },
     auto_import_policy: {
-      value: fsxDataRepositoryAssociationS3AutoImportPolicyToHclTerraform(struct!.autoImportPolicy),
+      value: fsxDataRepositoryAssociationS3AutoExportPolicyToHclTerraform(struct!.autoImportPolicy),
       isBlock: true,
       type: "struct",
-      storageClassType: "FsxDataRepositoryAssociationS3AutoImportPolicy",
+      storageClassType: "FsxDataRepositoryAssociationS3AutoExportPolicy",
     },
   };
 
@@ -359,7 +279,7 @@ export class FsxDataRepositoryAssociationS3OutputReference extends cdktn.Complex
   }
 
   // auto_import_policy - computed: true, optional: true, required: false
-  private _autoImportPolicy = new FsxDataRepositoryAssociationS3AutoImportPolicyOutputReference(this, "auto_import_policy");
+  private _autoImportPolicy = new FsxDataRepositoryAssociationS3AutoExportPolicyOutputReference(this, "auto_import_policy");
   public get autoImportPolicy() {
     return this._autoImportPolicy;
   }
@@ -370,7 +290,7 @@ export class FsxDataRepositoryAssociationS3OutputReference extends cdktn.Complex
     this._autoImportPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get autoImportPolicyInput() {
+  public get autoImportPolicyInput(): FsxDataRepositoryAssociationS3AutoImportPolicy | cdktn.IResolvable | undefined {
     return this._autoImportPolicy.internalValue;
   }
 }

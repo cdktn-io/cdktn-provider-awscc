@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccInspectorv2CisScanConfigurations.DataAwsccInspectorv2CisScanConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2cisscanconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2cisscanconfigurations"
 
 dataawsccinspectorv2cisscanconfigurations.NewDataAwsccInspectorv2CisScanConfigurations(scope Construct, id *string, config DataAwsccInspectorv2CisScanConfigurationsConfig) DataAwsccInspectorv2CisScanConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccInspectorv2CisScanConfigurations.DataAwsccInspectorv2CisScanConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2cisscanconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2cisscanconfigurations"
 
 dataawsccinspectorv2cisscanconfigurations.DataAwsccInspectorv2CisScanConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccInspectorv2CisScanConfigurations.DataAwsccInspectorv2CisScanConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2cisscanconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2cisscanconfigurations"
 
 dataawsccinspectorv2cisscanconfigurations.DataAwsccInspectorv2CisScanConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccinspectorv2cisscanconfigurations.DataAwsccInspectorv2CisScanConfigurati
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccInspectorv2CisScanConfigurations.DataAwsccInspectorv2CisScanConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2cisscanconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2cisscanconfigurations"
 
 dataawsccinspectorv2cisscanconfigurations.DataAwsccInspectorv2CisScanConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccinspectorv2cisscanconfigurations.DataAwsccInspectorv2CisScanConfigurati
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccInspectorv2CisScanConfigurations.DataAwsccInspectorv2CisScanConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2cisscanconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2cisscanconfigurations"
 
 dataawsccinspectorv2cisscanconfigurations.DataAwsccInspectorv2CisScanConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccInspectorv2CisScanConfigurations.DataAwsccInspectorv2CisScanConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2cisscanconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2cisscanconfigurations"
 
 &dataawsccinspectorv2cisscanconfigurations.DataAwsccInspectorv2CisScanConfigurationsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 dataawscccognitologdeliveryconfiguration.NewDataAwsccCognitoLogDeliveryConfiguration(scope Construct, id *string, config DataAwsccCognitoLogDeliveryConfigurationConfig) DataAwsccCognitoLogDeliveryConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 dataawscccognitologdeliveryconfiguration.DataAwsccCognitoLogDeliveryConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 dataawscccognitologdeliveryconfiguration.DataAwsccCognitoLogDeliveryConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccognitologdeliveryconfiguration.DataAwsccCognitoLogDeliveryConfiguratio
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 dataawscccognitologdeliveryconfiguration.DataAwsccCognitoLogDeliveryConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccognitologdeliveryconfiguration.DataAwsccCognitoLogDeliveryConfiguratio
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 dataawscccognitologdeliveryconfiguration.DataAwsccCognitoLogDeliveryConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 &dataawscccognitologdeliveryconfiguration.DataAwsccCognitoLogDeliveryConfigurationConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 &dataawscccognitologdeliveryconfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurations {
 
@@ -789,7 +789,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitolog
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsCloudwatchLogsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 &dataawscccognitologdeliveryconfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsCloudwatchLogsConfiguration {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitolog
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsFirehoseConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 &dataawscccognitologdeliveryconfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsFirehoseConfiguration {
 
@@ -815,7 +815,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitolog
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsS3Configuration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 &dataawscccognitologdeliveryconfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsS3Configuration {
 
@@ -830,7 +830,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitolog
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsCloudwatchLogsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 dataawscccognitologdeliveryconfiguration.NewDataAwsccCognitoLogDeliveryConfigurationLogConfigurationsCloudwatchLogsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsCloudwatchLogsConfigurationOutputReference
 ```
@@ -1090,7 +1090,7 @@ func InternalValue() DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsCl
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsFirehoseConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 dataawscccognitologdeliveryconfiguration.NewDataAwsccCognitoLogDeliveryConfigurationLogConfigurationsFirehoseConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsFirehoseConfigurationOutputReference
 ```
@@ -1350,7 +1350,7 @@ func InternalValue() DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsFi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 dataawscccognitologdeliveryconfiguration.NewDataAwsccCognitoLogDeliveryConfigurationLogConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsList
 ```
@@ -1499,7 +1499,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 dataawscccognitologdeliveryconfiguration.NewDataAwsccCognitoLogDeliveryConfigurationLogConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsOutputReference
 ```
@@ -1821,7 +1821,7 @@ func InternalValue() DataAwsccCognitoLogDeliveryConfigurationLogConfigurations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoLogDeliveryConfiguration.DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsS3ConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitologdeliveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitologdeliveryconfiguration"
 
 dataawscccognitologdeliveryconfiguration.NewDataAwsccCognitoLogDeliveryConfigurationLogConfigurationsS3ConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCognitoLogDeliveryConfigurationLogConfigurationsS3ConfigurationOutputReference
 ```

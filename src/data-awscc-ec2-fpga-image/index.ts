@@ -26,60 +26,11 @@ export interface DataAwsccEc2FpgaImageInputStorageLocation {
 }
 
 export function dataAwsccEc2FpgaImageInputStorageLocationToTerraform(struct?: DataAwsccEc2FpgaImageInputStorageLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2FpgaImageLogsStorageLocationToTerraform(struct);
 }
-
 
 export function dataAwsccEc2FpgaImageInputStorageLocationToHclTerraform(struct?: DataAwsccEc2FpgaImageInputStorageLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2FpgaImageInputStorageLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2FpgaImageInputStorageLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2FpgaImageInputStorageLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccEc2FpgaImageLogsStorageLocationToHclTerraform(struct);
 }
 export interface DataAwsccEc2FpgaImageLogsStorageLocation {
 }
@@ -323,7 +274,7 @@ export class DataAwsccEc2FpgaImage extends cdktn.TerraformDataSource {
   }
 
   // input_storage_location - computed: true, optional: false, required: false
-  private _inputStorageLocation = new DataAwsccEc2FpgaImageInputStorageLocationOutputReference(this, "input_storage_location");
+  private _inputStorageLocation = new DataAwsccEc2FpgaImageLogsStorageLocationOutputReference(this, "input_storage_location");
   public get inputStorageLocation() {
     return this._inputStorageLocation;
   }

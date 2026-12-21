@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuotaPlural.DataAwsccSagemakerComputeQuotaPlural.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakercomputequotaplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakercomputequotaplural"
 
 dataawsccsagemakercomputequotaplural.NewDataAwsccSagemakerComputeQuotaPlural(scope Construct, id *string, config DataAwsccSagemakerComputeQuotaPluralConfig) DataAwsccSagemakerComputeQuotaPlural
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuotaPlural.DataAwsccSagemakerComputeQuotaPlural.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakercomputequotaplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakercomputequotaplural"
 
 dataawsccsagemakercomputequotaplural.DataAwsccSagemakerComputeQuotaPlural_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuotaPlural.DataAwsccSagemakerComputeQuotaPlural.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakercomputequotaplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakercomputequotaplural"
 
 dataawsccsagemakercomputequotaplural.DataAwsccSagemakerComputeQuotaPlural_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsagemakercomputequotaplural.DataAwsccSagemakerComputeQuotaPlural_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuotaPlural.DataAwsccSagemakerComputeQuotaPlural.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakercomputequotaplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakercomputequotaplural"
 
 dataawsccsagemakercomputequotaplural.DataAwsccSagemakerComputeQuotaPlural_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsagemakercomputequotaplural.DataAwsccSagemakerComputeQuotaPlural_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuotaPlural.DataAwsccSagemakerComputeQuotaPlural.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakercomputequotaplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakercomputequotaplural"
 
 dataawsccsagemakercomputequotaplural.DataAwsccSagemakerComputeQuotaPlural_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuotaPlural.DataAwsccSagemakerComputeQuotaPluralConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakercomputequotaplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakercomputequotaplural"
 
 &dataawsccsagemakercomputequotaplural.DataAwsccSagemakerComputeQuotaPluralConfig {
 	Connection: interface{},

@@ -26,65 +26,11 @@ export interface DataAwsccWorkspaceswebUserSettingsBrandingConfigurationFaviconM
 }
 
 export function dataAwsccWorkspaceswebUserSettingsBrandingConfigurationFaviconMetadataToTerraform(struct?: DataAwsccWorkspaceswebUserSettingsBrandingConfigurationFaviconMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccWorkspaceswebUserSettingsBrandingConfigurationLogoMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccWorkspaceswebUserSettingsBrandingConfigurationFaviconMetadataToHclTerraform(struct?: DataAwsccWorkspaceswebUserSettingsBrandingConfigurationFaviconMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccWorkspaceswebUserSettingsBrandingConfigurationFaviconMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccWorkspaceswebUserSettingsBrandingConfigurationFaviconMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccWorkspaceswebUserSettingsBrandingConfigurationFaviconMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // file_extension - computed: true, optional: false, required: false
-  public get fileExtension() {
-    return this.getStringAttribute('file_extension');
-  }
-
-  // last_upload_timestamp - computed: true, optional: false, required: false
-  public get lastUploadTimestamp() {
-    return this.getStringAttribute('last_upload_timestamp');
-  }
-
-  // mime_type - computed: true, optional: false, required: false
-  public get mimeType() {
-    return this.getStringAttribute('mime_type');
-  }
+  return dataAwsccWorkspaceswebUserSettingsBrandingConfigurationLogoMetadataToHclTerraform(struct);
 }
 export interface DataAwsccWorkspaceswebUserSettingsBrandingConfigurationLocalizedStrings {
 }
@@ -262,65 +208,11 @@ export interface DataAwsccWorkspaceswebUserSettingsBrandingConfigurationWallpape
 }
 
 export function dataAwsccWorkspaceswebUserSettingsBrandingConfigurationWallpaperMetadataToTerraform(struct?: DataAwsccWorkspaceswebUserSettingsBrandingConfigurationWallpaperMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccWorkspaceswebUserSettingsBrandingConfigurationLogoMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccWorkspaceswebUserSettingsBrandingConfigurationWallpaperMetadataToHclTerraform(struct?: DataAwsccWorkspaceswebUserSettingsBrandingConfigurationWallpaperMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccWorkspaceswebUserSettingsBrandingConfigurationWallpaperMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccWorkspaceswebUserSettingsBrandingConfigurationWallpaperMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccWorkspaceswebUserSettingsBrandingConfigurationWallpaperMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // file_extension - computed: true, optional: false, required: false
-  public get fileExtension() {
-    return this.getStringAttribute('file_extension');
-  }
-
-  // last_upload_timestamp - computed: true, optional: false, required: false
-  public get lastUploadTimestamp() {
-    return this.getStringAttribute('last_upload_timestamp');
-  }
-
-  // mime_type - computed: true, optional: false, required: false
-  public get mimeType() {
-    return this.getStringAttribute('mime_type');
-  }
+  return dataAwsccWorkspaceswebUserSettingsBrandingConfigurationLogoMetadataToHclTerraform(struct);
 }
 export interface DataAwsccWorkspaceswebUserSettingsBrandingConfiguration {
 }
@@ -382,7 +274,7 @@ export class DataAwsccWorkspaceswebUserSettingsBrandingConfigurationOutputRefere
   }
 
   // favicon_metadata - computed: true, optional: false, required: false
-  private _faviconMetadata = new DataAwsccWorkspaceswebUserSettingsBrandingConfigurationFaviconMetadataOutputReference(this, "favicon_metadata");
+  private _faviconMetadata = new DataAwsccWorkspaceswebUserSettingsBrandingConfigurationLogoMetadataOutputReference(this, "favicon_metadata");
   public get faviconMetadata() {
     return this._faviconMetadata;
   }
@@ -415,7 +307,7 @@ export class DataAwsccWorkspaceswebUserSettingsBrandingConfigurationOutputRefere
   }
 
   // wallpaper_metadata - computed: true, optional: false, required: false
-  private _wallpaperMetadata = new DataAwsccWorkspaceswebUserSettingsBrandingConfigurationWallpaperMetadataOutputReference(this, "wallpaper_metadata");
+  private _wallpaperMetadata = new DataAwsccWorkspaceswebUserSettingsBrandingConfigurationLogoMetadataOutputReference(this, "wallpaper_metadata");
   public get wallpaperMetadata() {
     return this._wallpaperMetadata;
   }
@@ -509,86 +401,11 @@ export interface DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigur
 }
 
 export function dataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationBlocklistStructToTerraform(struct?: DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationBlocklistStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationAllowlistStructToTerraform(struct);
 }
-
 
 export function dataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationBlocklistStructToHclTerraform(struct?: DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationBlocklistStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationBlocklistStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationBlocklistStruct | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationBlocklistStruct | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // domain - computed: true, optional: false, required: false
-  public get domain() {
-    return this.getStringAttribute('domain');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // path - computed: true, optional: false, required: false
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-}
-
-export class DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationBlocklistStructList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationBlocklistStructOutputReference {
-    return new DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationBlocklistStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationAllowlistStructToHclTerraform(struct);
 }
 export interface DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfiguration {
 }
@@ -646,7 +463,7 @@ export class DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfiguratio
   }
 
   // blocklist - computed: true, optional: false, required: false
-  private _blocklist = new DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationBlocklistStructList(this, "blocklist", false);
+  private _blocklist = new DataAwsccWorkspaceswebUserSettingsCookieSynchronizationConfigurationAllowlistStructList(this, "blocklist", false);
   public get blocklist() {
     return this._blocklist;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeEventTracker.PersonalizeEventTracker.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeeventtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeeventtracker"
 
 personalizeeventtracker.NewPersonalizeEventTracker(scope Construct, id *string, config PersonalizeEventTrackerConfig) PersonalizeEventTracker
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.personalizeEventTracker.PersonalizeEventTracker.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeeventtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeeventtracker"
 
 personalizeeventtracker.PersonalizeEventTracker_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.personalizeEventTracker.PersonalizeEventTracker.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeeventtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeeventtracker"
 
 personalizeeventtracker.PersonalizeEventTracker_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ personalizeeventtracker.PersonalizeEventTracker_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.personalizeEventTracker.PersonalizeEventTracker.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeeventtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeeventtracker"
 
 personalizeeventtracker.PersonalizeEventTracker_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ personalizeeventtracker.PersonalizeEventTracker_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.personalizeEventTracker.PersonalizeEventTracker.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeeventtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeeventtracker"
 
 personalizeeventtracker.PersonalizeEventTracker_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -843,7 +843,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeEventTracker.PersonalizeEventTrackerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeeventtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeeventtracker"
 
 &personalizeeventtracker.PersonalizeEventTrackerConfig {
 	Connection: interface{},
@@ -993,7 +993,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeEventTracker.PersonalizeEventTrackerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeeventtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeeventtracker"
 
 &personalizeeventtracker.PersonalizeEventTrackerTags {
 	Key: *string,
@@ -1045,7 +1045,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeEventTracker.PersonalizeEventTrackerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeeventtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeeventtracker"
 
 personalizeeventtracker.NewPersonalizeEventTrackerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PersonalizeEventTrackerTagsList
 ```
@@ -1205,7 +1205,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeEventTracker.PersonalizeEventTrackerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizeeventtracker"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizeeventtracker"
 
 personalizeeventtracker.NewPersonalizeEventTrackerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PersonalizeEventTrackerTagsOutputReference
 ```

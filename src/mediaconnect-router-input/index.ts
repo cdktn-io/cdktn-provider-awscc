@@ -609,120 +609,11 @@ export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRistToTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRist | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    port: cdktn.numberToTerraform(struct!.port),
-    recovery_latency_milliseconds: cdktn.numberToTerraform(struct!.recoveryLatencyMilliseconds),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRistToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRistToHclTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRist | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    recovery_latency_milliseconds: {
-      value: cdktn.numberToHclTerraform(struct!.recoveryLatencyMilliseconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRistOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRist | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._recoveryLatencyMilliseconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recoveryLatencyMilliseconds = this._recoveryLatencyMilliseconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRist | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._port = undefined;
-      this._recoveryLatencyMilliseconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._port = value.port;
-      this._recoveryLatencyMilliseconds = value.recoveryLatencyMilliseconds;
-    }
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // recovery_latency_milliseconds - computed: true, optional: true, required: false
-  private _recoveryLatencyMilliseconds?: number; 
-  public get recoveryLatencyMilliseconds() {
-    return this.getNumberAttribute('recovery_latency_milliseconds');
-  }
-  public set recoveryLatencyMilliseconds(value: number) {
-    this._recoveryLatencyMilliseconds = value;
-  }
-  public resetRecoveryLatencyMilliseconds() {
-    this._recoveryLatencyMilliseconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recoveryLatencyMillisecondsInput() {
-    return this._recoveryLatencyMilliseconds;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRistToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManual {
   /**
@@ -740,120 +631,11 @@ export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManualToTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManual | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    application_name: cdktn.stringToTerraform(struct!.applicationName),
-    stream_name: cdktn.stringToTerraform(struct!.streamName),
-  }
+  return mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushNamingConfigurationManualToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManualToHclTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManual | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    application_name: {
-      value: cdktn.stringToHclTerraform(struct!.applicationName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.streamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManualOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManual | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._applicationName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.applicationName = this._applicationName;
-    }
-    if (this._streamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.streamName = this._streamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManual | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._applicationName = undefined;
-      this._streamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._applicationName = value.applicationName;
-      this._streamName = value.streamName;
-    }
-  }
-
-  // application_name - computed: true, optional: true, required: false
-  private _applicationName?: string; 
-  public get applicationName() {
-    return this.getStringAttribute('application_name');
-  }
-  public set applicationName(value: string) {
-    this._applicationName = value;
-  }
-  public resetApplicationName() {
-    this._applicationName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get applicationNameInput() {
-    return this._applicationName;
-  }
-
-  // stream_name - computed: true, optional: true, required: false
-  private _streamName?: string; 
-  public get streamName() {
-    return this.getStringAttribute('stream_name');
-  }
-  public set streamName(value: string) {
-    this._streamName = value;
-  }
-  public resetStreamName() {
-    this._streamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get streamNameInput() {
-    return this._streamName;
-  }
+  return mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushNamingConfigurationManualToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfiguration {
   /**
@@ -871,120 +653,11 @@ export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationToTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    automatic: cdktn.stringToTerraform(struct!.automatic),
-    manual: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManualToTerraform(struct!.manual),
-  }
+  return mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushNamingConfigurationToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationToHclTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    automatic: {
-      value: cdktn.stringToHclTerraform(struct!.automatic),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    manual: {
-      value: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManualToHclTerraform(struct!.manual),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManual",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._automatic !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.automatic = this._automatic;
-    }
-    if (this._manual?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.manual = this._manual?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._automatic = undefined;
-      this._manual.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._automatic = value.automatic;
-      this._manual.internalValue = value.manual;
-    }
-  }
-
-  // automatic - computed: true, optional: true, required: false
-  private _automatic?: string; 
-  public get automatic() {
-    return this.getStringAttribute('automatic');
-  }
-  public set automatic(value: string) {
-    this._automatic = value;
-  }
-  public resetAutomatic() {
-    this._automatic = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get automaticInput() {
-    return this._automatic;
-  }
-
-  // manual - computed: true, optional: true, required: false
-  private _manual = new MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManualOutputReference(this, "manual");
-  public get manual() {
-    return this._manual;
-  }
-  public putManual(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationManual) {
-    this._manual.internalValue = value;
-  }
-  public resetManual() {
-    this._manual.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get manualInput() {
-    return this._manual.internalValue;
-  }
+  return mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushNamingConfigurationToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPush {
   /**
@@ -1006,149 +679,11 @@ export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushToTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPush | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    naming_configuration: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationToTerraform(struct!.namingConfiguration),
-    naming_type: cdktn.stringToTerraform(struct!.namingType),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushToHclTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPush | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    naming_configuration: {
-      value: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationToHclTerraform(struct!.namingConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfiguration",
-    },
-    naming_type: {
-      value: cdktn.stringToHclTerraform(struct!.namingType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPush | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._namingConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namingConfiguration = this._namingConfiguration?.internalValue;
-    }
-    if (this._namingType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namingType = this._namingType;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPush | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._namingConfiguration.internalValue = undefined;
-      this._namingType = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._namingConfiguration.internalValue = value.namingConfiguration;
-      this._namingType = value.namingType;
-      this._port = value.port;
-    }
-  }
-
-  // naming_configuration - computed: true, optional: true, required: false
-  private _namingConfiguration = new MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfigurationOutputReference(this, "naming_configuration");
-  public get namingConfiguration() {
-    return this._namingConfiguration;
-  }
-  public putNamingConfiguration(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushNamingConfiguration) {
-    this._namingConfiguration.internalValue = value;
-  }
-  public resetNamingConfiguration() {
-    this._namingConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namingConfigurationInput() {
-    return this._namingConfiguration.internalValue;
-  }
-
-  // naming_type - computed: true, optional: true, required: false
-  private _namingType?: string; 
-  public get namingType() {
-    return this.getStringAttribute('naming_type');
-  }
-  public set namingType(value: string) {
-    this._namingType = value;
-  }
-  public resetNamingType() {
-    this._namingType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namingTypeInput() {
-    return this._namingType;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtp {
   /**
@@ -1164,120 +699,11 @@ export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtpToTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    forward_error_correction: cdktn.stringToTerraform(struct!.forwardErrorCorrection),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtpToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtpToHclTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    forward_error_correction: {
-      value: cdktn.stringToHclTerraform(struct!.forwardErrorCorrection),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtpOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtp | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._forwardErrorCorrection !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.forwardErrorCorrection = this._forwardErrorCorrection;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtp | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._forwardErrorCorrection = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._forwardErrorCorrection = value.forwardErrorCorrection;
-      this._port = value.port;
-    }
-  }
-
-  // forward_error_correction - computed: true, optional: true, required: false
-  private _forwardErrorCorrection?: string; 
-  public get forwardErrorCorrection() {
-    return this.getStringAttribute('forward_error_correction');
-  }
-  public set forwardErrorCorrection(value: string) {
-    this._forwardErrorCorrection = value;
-  }
-  public resetForwardErrorCorrection() {
-    this._forwardErrorCorrection = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get forwardErrorCorrectionInput() {
-    return this._forwardErrorCorrection;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtpToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey {
   /**
@@ -1295,120 +721,11 @@ export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyToTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyToHclTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfiguration {
   /**
@@ -1420,91 +737,11 @@ export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationToTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_key: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyToTerraform(struct!.encryptionKey),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationToHclTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_key: {
-      value: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyToHclTerraform(struct!.encryptionKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKey = this._encryptionKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = value.encryptionKey;
-    }
-  }
-
-  // encryption_key - computed: true, optional: true, required: false
-  private _encryptionKey = new MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyOutputReference(this, "encryption_key");
-  public get encryptionKey() {
-    return this._encryptionKey;
-  }
-  public putEncryptionKey(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey) {
-    this._encryptionKey.internalValue = value;
-  }
-  public resetEncryptionKey() {
-    this._encryptionKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyInput() {
-    return this._encryptionKey.internalValue;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCaller {
   /**
@@ -1540,207 +777,11 @@ export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerToTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCaller | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    decryption_configuration: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationToTerraform(struct!.decryptionConfiguration),
-    minimum_latency_milliseconds: cdktn.numberToTerraform(struct!.minimumLatencyMilliseconds),
-    source_address: cdktn.stringToTerraform(struct!.sourceAddress),
-    source_port: cdktn.numberToTerraform(struct!.sourcePort),
-    stream_id: cdktn.stringToTerraform(struct!.streamId),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerToHclTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCaller | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    decryption_configuration: {
-      value: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationToHclTerraform(struct!.decryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfiguration",
-    },
-    minimum_latency_milliseconds: {
-      value: cdktn.numberToHclTerraform(struct!.minimumLatencyMilliseconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    source_address: {
-      value: cdktn.stringToHclTerraform(struct!.sourceAddress),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source_port: {
-      value: cdktn.numberToHclTerraform(struct!.sourcePort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    stream_id: {
-      value: cdktn.stringToHclTerraform(struct!.streamId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCaller | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._decryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.decryptionConfiguration = this._decryptionConfiguration?.internalValue;
-    }
-    if (this._minimumLatencyMilliseconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumLatencyMilliseconds = this._minimumLatencyMilliseconds;
-    }
-    if (this._sourceAddress !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourceAddress = this._sourceAddress;
-    }
-    if (this._sourcePort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourcePort = this._sourcePort;
-    }
-    if (this._streamId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.streamId = this._streamId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCaller | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._decryptionConfiguration.internalValue = undefined;
-      this._minimumLatencyMilliseconds = undefined;
-      this._sourceAddress = undefined;
-      this._sourcePort = undefined;
-      this._streamId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._decryptionConfiguration.internalValue = value.decryptionConfiguration;
-      this._minimumLatencyMilliseconds = value.minimumLatencyMilliseconds;
-      this._sourceAddress = value.sourceAddress;
-      this._sourcePort = value.sourcePort;
-      this._streamId = value.streamId;
-    }
-  }
-
-  // decryption_configuration - computed: true, optional: true, required: false
-  private _decryptionConfiguration = new MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfigurationOutputReference(this, "decryption_configuration");
-  public get decryptionConfiguration() {
-    return this._decryptionConfiguration;
-  }
-  public putDecryptionConfiguration(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerDecryptionConfiguration) {
-    this._decryptionConfiguration.internalValue = value;
-  }
-  public resetDecryptionConfiguration() {
-    this._decryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get decryptionConfigurationInput() {
-    return this._decryptionConfiguration.internalValue;
-  }
-
-  // minimum_latency_milliseconds - computed: true, optional: true, required: false
-  private _minimumLatencyMilliseconds?: number; 
-  public get minimumLatencyMilliseconds() {
-    return this.getNumberAttribute('minimum_latency_milliseconds');
-  }
-  public set minimumLatencyMilliseconds(value: number) {
-    this._minimumLatencyMilliseconds = value;
-  }
-  public resetMinimumLatencyMilliseconds() {
-    this._minimumLatencyMilliseconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumLatencyMillisecondsInput() {
-    return this._minimumLatencyMilliseconds;
-  }
-
-  // source_address - computed: true, optional: true, required: false
-  private _sourceAddress?: string; 
-  public get sourceAddress() {
-    return this.getStringAttribute('source_address');
-  }
-  public set sourceAddress(value: string) {
-    this._sourceAddress = value;
-  }
-  public resetSourceAddress() {
-    this._sourceAddress = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceAddressInput() {
-    return this._sourceAddress;
-  }
-
-  // source_port - computed: true, optional: true, required: false
-  private _sourcePort?: number; 
-  public get sourcePort() {
-    return this.getNumberAttribute('source_port');
-  }
-  public set sourcePort(value: number) {
-    this._sourcePort = value;
-  }
-  public resetSourcePort() {
-    this._sourcePort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcePortInput() {
-    return this._sourcePort;
-  }
-
-  // stream_id - computed: true, optional: true, required: false
-  private _streamId?: string; 
-  public get streamId() {
-    return this.getStringAttribute('stream_id');
-  }
-  public set streamId(value: string) {
-    this._streamId = value;
-  }
-  public resetStreamId() {
-    this._streamId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get streamIdInput() {
-    return this._streamId;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey {
   /**
@@ -1758,120 +799,11 @@ export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyToTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyToHclTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfiguration {
   /**
@@ -1883,91 +815,11 @@ export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationToTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_key: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyToTerraform(struct!.encryptionKey),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationToHclTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_key: {
-      value: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyToHclTerraform(struct!.encryptionKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKey = this._encryptionKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = value.encryptionKey;
-    }
-  }
-
-  // encryption_key - computed: true, optional: true, required: false
-  private _encryptionKey = new MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyOutputReference(this, "encryption_key");
-  public get encryptionKey() {
-    return this._encryptionKey;
-  }
-  public putEncryptionKey(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey) {
-    this._encryptionKey.internalValue = value;
-  }
-  public resetEncryptionKey() {
-    this._encryptionKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyInput() {
-    return this._encryptionKey.internalValue;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListener {
   /**
@@ -1991,149 +843,11 @@ export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerToTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListener | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    decryption_configuration: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationToTerraform(struct!.decryptionConfiguration),
-    minimum_latency_milliseconds: cdktn.numberToTerraform(struct!.minimumLatencyMilliseconds),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerToHclTerraform(struct?: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListener | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    decryption_configuration: {
-      value: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationToHclTerraform(struct!.decryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfiguration",
-    },
-    minimum_latency_milliseconds: {
-      value: cdktn.numberToHclTerraform(struct!.minimumLatencyMilliseconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListener | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._decryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.decryptionConfiguration = this._decryptionConfiguration?.internalValue;
-    }
-    if (this._minimumLatencyMilliseconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumLatencyMilliseconds = this._minimumLatencyMilliseconds;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListener | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._decryptionConfiguration.internalValue = undefined;
-      this._minimumLatencyMilliseconds = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._decryptionConfiguration.internalValue = value.decryptionConfiguration;
-      this._minimumLatencyMilliseconds = value.minimumLatencyMilliseconds;
-      this._port = value.port;
-    }
-  }
-
-  // decryption_configuration - computed: true, optional: true, required: false
-  private _decryptionConfiguration = new MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfigurationOutputReference(this, "decryption_configuration");
-  public get decryptionConfiguration() {
-    return this._decryptionConfiguration;
-  }
-  public putDecryptionConfiguration(value: MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerDecryptionConfiguration) {
-    this._decryptionConfiguration.internalValue = value;
-  }
-  public resetDecryptionConfiguration() {
-    this._decryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get decryptionConfigurationInput() {
-    return this._decryptionConfiguration.internalValue;
-  }
-
-  // minimum_latency_milliseconds - computed: true, optional: true, required: false
-  private _minimumLatencyMilliseconds?: number; 
-  public get minimumLatencyMilliseconds() {
-    return this.getNumberAttribute('minimum_latency_milliseconds');
-  }
-  public set minimumLatencyMilliseconds(value: number) {
-    this._minimumLatencyMilliseconds = value;
-  }
-  public resetMinimumLatencyMilliseconds() {
-    this._minimumLatencyMilliseconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumLatencyMillisecondsInput() {
-    return this._minimumLatencyMilliseconds;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationFailoverProtocolConfigurations {
   /**
@@ -2174,11 +888,11 @@ export function mediaconnectRouterInputConfigurationFailoverProtocolConfiguratio
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    rist: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRistToTerraform(struct!.rist),
-    rtmp_push: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushToTerraform(struct!.rtmpPush),
-    rtp: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtpToTerraform(struct!.rtp),
-    srt_caller: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerToTerraform(struct!.srtCaller),
-    srt_listener: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerToTerraform(struct!.srtListener),
+    rist: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRistToTerraform(struct!.rist),
+    rtmp_push: mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushToTerraform(struct!.rtmpPush),
+    rtp: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtpToTerraform(struct!.rtp),
+    srt_caller: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerToTerraform(struct!.srtCaller),
+    srt_listener: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerToTerraform(struct!.srtListener),
   }
 }
 
@@ -2190,34 +904,34 @@ export function mediaconnectRouterInputConfigurationFailoverProtocolConfiguratio
   }
   const attrs = {
     rist: {
-      value: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRistToHclTerraform(struct!.rist),
+      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRistToHclTerraform(struct!.rist),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRist",
+      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsRist",
     },
     rtmp_push: {
-      value: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushToHclTerraform(struct!.rtmpPush),
+      value: mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushToHclTerraform(struct!.rtmpPush),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPush",
+      storageClassType: "MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPush",
     },
     rtp: {
-      value: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtpToHclTerraform(struct!.rtp),
+      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtpToHclTerraform(struct!.rtp),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtp",
+      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtp",
     },
     srt_caller: {
-      value: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerToHclTerraform(struct!.srtCaller),
+      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerToHclTerraform(struct!.srtCaller),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCaller",
+      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCaller",
     },
     srt_listener: {
-      value: mediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerToHclTerraform(struct!.srtListener),
+      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerToHclTerraform(struct!.srtListener),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListener",
+      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListener",
     },
   };
 
@@ -2294,7 +1008,7 @@ export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsO
   }
 
   // rist - computed: true, optional: true, required: false
-  private _rist = new MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRistOutputReference(this, "rist");
+  private _rist = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsRistOutputReference(this, "rist");
   public get rist() {
     return this._rist;
   }
@@ -2305,12 +1019,12 @@ export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsO
     this._rist.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ristInput() {
+  public get ristInput(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRist | cdktn.IResolvable | undefined {
     return this._rist.internalValue;
   }
 
   // rtmp_push - computed: true, optional: true, required: false
-  private _rtmpPush = new MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPushOutputReference(this, "rtmp_push");
+  private _rtmpPush = new MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushOutputReference(this, "rtmp_push");
   public get rtmpPush() {
     return this._rtmpPush;
   }
@@ -2321,12 +1035,12 @@ export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsO
     this._rtmpPush.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rtmpPushInput() {
+  public get rtmpPushInput(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtmpPush | cdktn.IResolvable | undefined {
     return this._rtmpPush.internalValue;
   }
 
   // rtp - computed: true, optional: true, required: false
-  private _rtp = new MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtpOutputReference(this, "rtp");
+  private _rtp = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtpOutputReference(this, "rtp");
   public get rtp() {
     return this._rtp;
   }
@@ -2337,12 +1051,12 @@ export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsO
     this._rtp.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rtpInput() {
+  public get rtpInput(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsRtp | cdktn.IResolvable | undefined {
     return this._rtp.internalValue;
   }
 
   // srt_caller - computed: true, optional: true, required: false
-  private _srtCaller = new MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCallerOutputReference(this, "srt_caller");
+  private _srtCaller = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerOutputReference(this, "srt_caller");
   public get srtCaller() {
     return this._srtCaller;
   }
@@ -2353,12 +1067,12 @@ export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsO
     this._srtCaller.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get srtCallerInput() {
+  public get srtCallerInput(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtCaller | cdktn.IResolvable | undefined {
     return this._srtCaller.internalValue;
   }
 
   // srt_listener - computed: true, optional: true, required: false
-  private _srtListener = new MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListenerOutputReference(this, "srt_listener");
+  private _srtListener = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerOutputReference(this, "srt_listener");
   public get srtListener() {
     return this._srtListener;
   }
@@ -2369,7 +1083,7 @@ export class MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsO
     this._srtListener.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get srtListenerInput() {
+  public get srtListenerInput(): MediaconnectRouterInputConfigurationFailoverProtocolConfigurationsSrtListener | cdktn.IResolvable | undefined {
     return this._srtListener.internalValue;
   }
 }
@@ -2608,120 +1322,11 @@ export interface MediaconnectRouterInputConfigurationMediaConnectFlowSourceTrans
 }
 
 export function mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct?: MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct?: MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfiguration {
   /**
@@ -2739,120 +1344,11 @@ export interface MediaconnectRouterInputConfigurationMediaConnectFlowSourceTrans
 }
 
 export function mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationToTerraform(struct?: MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    automatic: cdktn.stringToTerraform(struct!.automatic),
-    secrets_manager: mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct!.secretsManager),
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationToHclTerraform(struct?: MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    automatic: {
-      value: cdktn.stringToHclTerraform(struct!.automatic),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secrets_manager: {
-      value: mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct!.secretsManager),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._automatic !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.automatic = this._automatic;
-    }
-    if (this._secretsManager?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretsManager = this._secretsManager?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._automatic = undefined;
-      this._secretsManager.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._automatic = value.automatic;
-      this._secretsManager.internalValue = value.secretsManager;
-    }
-  }
-
-  // automatic - computed: true, optional: true, required: false
-  private _automatic?: string; 
-  public get automatic() {
-    return this.getStringAttribute('automatic');
-  }
-  public set automatic(value: string) {
-    this._automatic = value;
-  }
-  public resetAutomatic() {
-    this._automatic = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get automaticInput() {
-    return this._automatic;
-  }
-
-  // secrets_manager - computed: true, optional: true, required: false
-  private _secretsManager = new MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerOutputReference(this, "secrets_manager");
-  public get secretsManager() {
-    return this._secretsManager;
-  }
-  public putSecretsManager(value: MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager) {
-    this._secretsManager.internalValue = value;
-  }
-  public resetSecretsManager() {
-    this._secretsManager.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretsManagerInput() {
-    return this._secretsManager.internalValue;
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryption {
   /**
@@ -2868,120 +1364,11 @@ export interface MediaconnectRouterInputConfigurationMediaConnectFlowSourceTrans
 }
 
 export function mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionToTerraform(struct?: MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_key_configuration: mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationToTerraform(struct!.encryptionKeyConfiguration),
-    encryption_key_type: cdktn.stringToTerraform(struct!.encryptionKeyType),
-  }
+  return mediaconnectRouterInputTransitEncryptionToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionToHclTerraform(struct?: MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_key_configuration: {
-      value: mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationToHclTerraform(struct!.encryptionKeyConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfiguration",
-    },
-    encryption_key_type: {
-      value: cdktn.stringToHclTerraform(struct!.encryptionKeyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryption | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionKeyConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKeyConfiguration = this._encryptionKeyConfiguration?.internalValue;
-    }
-    if (this._encryptionKeyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKeyType = this._encryptionKeyType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryption | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionKeyConfiguration.internalValue = undefined;
-      this._encryptionKeyType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionKeyConfiguration.internalValue = value.encryptionKeyConfiguration;
-      this._encryptionKeyType = value.encryptionKeyType;
-    }
-  }
-
-  // encryption_key_configuration - computed: true, optional: true, required: false
-  private _encryptionKeyConfiguration = new MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfigurationOutputReference(this, "encryption_key_configuration");
-  public get encryptionKeyConfiguration() {
-    return this._encryptionKeyConfiguration;
-  }
-  public putEncryptionKeyConfiguration(value: MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionEncryptionKeyConfiguration) {
-    this._encryptionKeyConfiguration.internalValue = value;
-  }
-  public resetEncryptionKeyConfiguration() {
-    this._encryptionKeyConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyConfigurationInput() {
-    return this._encryptionKeyConfiguration.internalValue;
-  }
-
-  // encryption_key_type - computed: true, optional: true, required: false
-  private _encryptionKeyType?: string; 
-  public get encryptionKeyType() {
-    return this.getStringAttribute('encryption_key_type');
-  }
-  public set encryptionKeyType(value: string) {
-    this._encryptionKeyType = value;
-  }
-  public resetEncryptionKeyType() {
-    this._encryptionKeyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyTypeInput() {
-    return this._encryptionKeyType;
-  }
+  return mediaconnectRouterInputTransitEncryptionToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationMediaConnectFlow {
   /**
@@ -3012,7 +1399,7 @@ export function mediaconnectRouterInputConfigurationMediaConnectFlowToTerraform(
   return {
     flow_arn: cdktn.stringToTerraform(struct!.flowArn),
     flow_output_arn: cdktn.stringToTerraform(struct!.flowOutputArn),
-    source_transit_decryption: mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionToTerraform(struct!.sourceTransitDecryption),
+    source_transit_decryption: mediaconnectRouterInputTransitEncryptionToTerraform(struct!.sourceTransitDecryption),
   }
 }
 
@@ -3036,10 +1423,10 @@ export function mediaconnectRouterInputConfigurationMediaConnectFlowToHclTerrafo
       storageClassType: "string",
     },
     source_transit_decryption: {
-      value: mediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionToHclTerraform(struct!.sourceTransitDecryption),
+      value: mediaconnectRouterInputTransitEncryptionToHclTerraform(struct!.sourceTransitDecryption),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryption",
+      storageClassType: "MediaconnectRouterInputTransitEncryption",
     },
   };
 
@@ -3134,7 +1521,7 @@ export class MediaconnectRouterInputConfigurationMediaConnectFlowOutputReference
   }
 
   // source_transit_decryption - computed: true, optional: true, required: false
-  private _sourceTransitDecryption = new MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryptionOutputReference(this, "source_transit_decryption");
+  private _sourceTransitDecryption = new MediaconnectRouterInputTransitEncryptionOutputReference(this, "source_transit_decryption");
   public get sourceTransitDecryption() {
     return this._sourceTransitDecryption;
   }
@@ -3145,7 +1532,7 @@ export class MediaconnectRouterInputConfigurationMediaConnectFlowOutputReference
     this._sourceTransitDecryption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceTransitDecryptionInput() {
+  public get sourceTransitDecryptionInput(): MediaconnectRouterInputConfigurationMediaConnectFlowSourceTransitDecryption | cdktn.IResolvable | undefined {
     return this._sourceTransitDecryption.internalValue;
   }
 }
@@ -3165,120 +1552,11 @@ export interface MediaconnectRouterInputConfigurationMediaLiveChannelSourceTrans
 }
 
 export function mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct?: MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct?: MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfiguration {
   /**
@@ -3296,120 +1574,11 @@ export interface MediaconnectRouterInputConfigurationMediaLiveChannelSourceTrans
 }
 
 export function mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationToTerraform(struct?: MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    automatic: cdktn.stringToTerraform(struct!.automatic),
-    secrets_manager: mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct!.secretsManager),
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationToHclTerraform(struct?: MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    automatic: {
-      value: cdktn.stringToHclTerraform(struct!.automatic),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secrets_manager: {
-      value: mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct!.secretsManager),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._automatic !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.automatic = this._automatic;
-    }
-    if (this._secretsManager?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretsManager = this._secretsManager?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._automatic = undefined;
-      this._secretsManager.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._automatic = value.automatic;
-      this._secretsManager.internalValue = value.secretsManager;
-    }
-  }
-
-  // automatic - computed: true, optional: true, required: false
-  private _automatic?: string; 
-  public get automatic() {
-    return this.getStringAttribute('automatic');
-  }
-  public set automatic(value: string) {
-    this._automatic = value;
-  }
-  public resetAutomatic() {
-    this._automatic = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get automaticInput() {
-    return this._automatic;
-  }
-
-  // secrets_manager - computed: true, optional: true, required: false
-  private _secretsManager = new MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManagerOutputReference(this, "secrets_manager");
-  public get secretsManager() {
-    return this._secretsManager;
-  }
-  public putSecretsManager(value: MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationSecretsManager) {
-    this._secretsManager.internalValue = value;
-  }
-  public resetSecretsManager() {
-    this._secretsManager.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretsManagerInput() {
-    return this._secretsManager.internalValue;
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryption {
   /**
@@ -3425,120 +1594,11 @@ export interface MediaconnectRouterInputConfigurationMediaLiveChannelSourceTrans
 }
 
 export function mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionToTerraform(struct?: MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_key_configuration: mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationToTerraform(struct!.encryptionKeyConfiguration),
-    encryption_key_type: cdktn.stringToTerraform(struct!.encryptionKeyType),
-  }
+  return mediaconnectRouterInputTransitEncryptionToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionToHclTerraform(struct?: MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_key_configuration: {
-      value: mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationToHclTerraform(struct!.encryptionKeyConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfiguration",
-    },
-    encryption_key_type: {
-      value: cdktn.stringToHclTerraform(struct!.encryptionKeyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryption | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionKeyConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKeyConfiguration = this._encryptionKeyConfiguration?.internalValue;
-    }
-    if (this._encryptionKeyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKeyType = this._encryptionKeyType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryption | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionKeyConfiguration.internalValue = undefined;
-      this._encryptionKeyType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionKeyConfiguration.internalValue = value.encryptionKeyConfiguration;
-      this._encryptionKeyType = value.encryptionKeyType;
-    }
-  }
-
-  // encryption_key_configuration - computed: true, optional: true, required: false
-  private _encryptionKeyConfiguration = new MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfigurationOutputReference(this, "encryption_key_configuration");
-  public get encryptionKeyConfiguration() {
-    return this._encryptionKeyConfiguration;
-  }
-  public putEncryptionKeyConfiguration(value: MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionEncryptionKeyConfiguration) {
-    this._encryptionKeyConfiguration.internalValue = value;
-  }
-  public resetEncryptionKeyConfiguration() {
-    this._encryptionKeyConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyConfigurationInput() {
-    return this._encryptionKeyConfiguration.internalValue;
-  }
-
-  // encryption_key_type - computed: true, optional: true, required: false
-  private _encryptionKeyType?: string; 
-  public get encryptionKeyType() {
-    return this.getStringAttribute('encryption_key_type');
-  }
-  public set encryptionKeyType(value: string) {
-    this._encryptionKeyType = value;
-  }
-  public resetEncryptionKeyType() {
-    this._encryptionKeyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyTypeInput() {
-    return this._encryptionKeyType;
-  }
+  return mediaconnectRouterInputTransitEncryptionToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationMediaLiveChannel {
   /**
@@ -3574,7 +1634,7 @@ export function mediaconnectRouterInputConfigurationMediaLiveChannelToTerraform(
     media_live_channel_arn: cdktn.stringToTerraform(struct!.mediaLiveChannelArn),
     media_live_channel_output_name: cdktn.stringToTerraform(struct!.mediaLiveChannelOutputName),
     media_live_pipeline_id: cdktn.stringToTerraform(struct!.mediaLivePipelineId),
-    source_transit_decryption: mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionToTerraform(struct!.sourceTransitDecryption),
+    source_transit_decryption: mediaconnectRouterInputTransitEncryptionToTerraform(struct!.sourceTransitDecryption),
   }
 }
 
@@ -3604,10 +1664,10 @@ export function mediaconnectRouterInputConfigurationMediaLiveChannelToHclTerrafo
       storageClassType: "string",
     },
     source_transit_decryption: {
-      value: mediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionToHclTerraform(struct!.sourceTransitDecryption),
+      value: mediaconnectRouterInputTransitEncryptionToHclTerraform(struct!.sourceTransitDecryption),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryption",
+      storageClassType: "MediaconnectRouterInputTransitEncryption",
     },
   };
 
@@ -3724,7 +1784,7 @@ export class MediaconnectRouterInputConfigurationMediaLiveChannelOutputReference
   }
 
   // source_transit_decryption - computed: true, optional: true, required: false
-  private _sourceTransitDecryption = new MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryptionOutputReference(this, "source_transit_decryption");
+  private _sourceTransitDecryption = new MediaconnectRouterInputTransitEncryptionOutputReference(this, "source_transit_decryption");
   public get sourceTransitDecryption() {
     return this._sourceTransitDecryption;
   }
@@ -3735,7 +1795,7 @@ export class MediaconnectRouterInputConfigurationMediaLiveChannelOutputReference
     this._sourceTransitDecryption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceTransitDecryptionInput() {
+  public get sourceTransitDecryptionInput(): MediaconnectRouterInputConfigurationMediaLiveChannelSourceTransitDecryption | cdktn.IResolvable | undefined {
     return this._sourceTransitDecryption.internalValue;
   }
 }
@@ -4015,120 +2075,11 @@ export interface MediaconnectRouterInputConfigurationMergeProtocolConfigurations
 }
 
 export function mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyToTerraform(struct?: MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyToHclTerraform(struct?: MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfiguration {
   /**
@@ -4145,7 +2096,7 @@ export function mediaconnectRouterInputConfigurationMergeProtocolConfigurationsS
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    encryption_key: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyToTerraform(struct!.encryptionKey),
+    encryption_key: mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct!.encryptionKey),
   }
 }
 
@@ -4157,10 +2108,10 @@ export function mediaconnectRouterInputConfigurationMergeProtocolConfigurationsS
   }
   const attrs = {
     encryption_key: {
-      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyToHclTerraform(struct!.encryptionKey),
+      value: mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct!.encryptionKey),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey",
+      storageClassType: "MediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManager",
     },
   };
 
@@ -4211,7 +2162,7 @@ export class MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtC
   }
 
   // encryption_key - computed: true, optional: true, required: false
-  private _encryptionKey = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKeyOutputReference(this, "encryption_key");
+  private _encryptionKey = new MediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerOutputReference(this, "encryption_key");
   public get encryptionKey() {
     return this._encryptionKey;
   }
@@ -4222,7 +2173,7 @@ export class MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtC
     this._encryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionKeyInput() {
+  public get encryptionKeyInput(): MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined {
     return this._encryptionKey.internalValue;
   }
 }
@@ -4478,120 +2429,11 @@ export interface MediaconnectRouterInputConfigurationMergeProtocolConfigurations
 }
 
 export function mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyToTerraform(struct?: MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyToHclTerraform(struct?: MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfiguration {
   /**
@@ -4603,91 +2445,11 @@ export interface MediaconnectRouterInputConfigurationMergeProtocolConfigurations
 }
 
 export function mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationToTerraform(struct?: MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_key: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyToTerraform(struct!.encryptionKey),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationToHclTerraform(struct?: MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_key: {
-      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyToHclTerraform(struct!.encryptionKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKey = this._encryptionKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = value.encryptionKey;
-    }
-  }
-
-  // encryption_key - computed: true, optional: true, required: false
-  private _encryptionKey = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKeyOutputReference(this, "encryption_key");
-  public get encryptionKey() {
-    return this._encryptionKey;
-  }
-  public putEncryptionKey(value: MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationEncryptionKey) {
-    this._encryptionKey.internalValue = value;
-  }
-  public resetEncryptionKey() {
-    this._encryptionKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyInput() {
-    return this._encryptionKey.internalValue;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListener {
   /**
@@ -4716,7 +2478,7 @@ export function mediaconnectRouterInputConfigurationMergeProtocolConfigurationsS
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    decryption_configuration: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationToTerraform(struct!.decryptionConfiguration),
+    decryption_configuration: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToTerraform(struct!.decryptionConfiguration),
     minimum_latency_milliseconds: cdktn.numberToTerraform(struct!.minimumLatencyMilliseconds),
     port: cdktn.numberToTerraform(struct!.port),
   }
@@ -4730,10 +2492,10 @@ export function mediaconnectRouterInputConfigurationMergeProtocolConfigurationsS
   }
   const attrs = {
     decryption_configuration: {
-      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationToHclTerraform(struct!.decryptionConfiguration),
+      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToHclTerraform(struct!.decryptionConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfiguration",
+      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfiguration",
     },
     minimum_latency_milliseconds: {
       value: cdktn.numberToHclTerraform(struct!.minimumLatencyMilliseconds),
@@ -4808,7 +2570,7 @@ export class MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtL
   }
 
   // decryption_configuration - computed: true, optional: true, required: false
-  private _decryptionConfiguration = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfigurationOutputReference(this, "decryption_configuration");
+  private _decryptionConfiguration = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationOutputReference(this, "decryption_configuration");
   public get decryptionConfiguration() {
     return this._decryptionConfiguration;
   }
@@ -4819,7 +2581,7 @@ export class MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtL
     this._decryptionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get decryptionConfigurationInput() {
+  public get decryptionConfigurationInput(): MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerDecryptionConfiguration | cdktn.IResolvable | undefined {
     return this._decryptionConfiguration.internalValue;
   }
 
@@ -5260,120 +3022,11 @@ export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationRistToTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationRist | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    port: cdktn.numberToTerraform(struct!.port),
-    recovery_latency_milliseconds: cdktn.numberToTerraform(struct!.recoveryLatencyMilliseconds),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRistToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationRistToHclTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationRist | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    recovery_latency_milliseconds: {
-      value: cdktn.numberToHclTerraform(struct!.recoveryLatencyMilliseconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationRistOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationRist | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._recoveryLatencyMilliseconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recoveryLatencyMilliseconds = this._recoveryLatencyMilliseconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationRist | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._port = undefined;
-      this._recoveryLatencyMilliseconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._port = value.port;
-      this._recoveryLatencyMilliseconds = value.recoveryLatencyMilliseconds;
-    }
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // recovery_latency_milliseconds - computed: true, optional: true, required: false
-  private _recoveryLatencyMilliseconds?: number; 
-  public get recoveryLatencyMilliseconds() {
-    return this.getNumberAttribute('recovery_latency_milliseconds');
-  }
-  public set recoveryLatencyMilliseconds(value: number) {
-    this._recoveryLatencyMilliseconds = value;
-  }
-  public resetRecoveryLatencyMilliseconds() {
-    this._recoveryLatencyMilliseconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recoveryLatencyMillisecondsInput() {
-    return this._recoveryLatencyMilliseconds;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRistToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushNamingConfigurationManual {
   /**
@@ -5815,120 +3468,11 @@ export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtpToTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    forward_error_correction: cdktn.stringToTerraform(struct!.forwardErrorCorrection),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtpToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtpToHclTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    forward_error_correction: {
-      value: cdktn.stringToHclTerraform(struct!.forwardErrorCorrection),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtpOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtp | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._forwardErrorCorrection !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.forwardErrorCorrection = this._forwardErrorCorrection;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtp | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._forwardErrorCorrection = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._forwardErrorCorrection = value.forwardErrorCorrection;
-      this._port = value.port;
-    }
-  }
-
-  // forward_error_correction - computed: true, optional: true, required: false
-  private _forwardErrorCorrection?: string; 
-  public get forwardErrorCorrection() {
-    return this.getStringAttribute('forward_error_correction');
-  }
-  public set forwardErrorCorrection(value: string) {
-    this._forwardErrorCorrection = value;
-  }
-  public resetForwardErrorCorrection() {
-    this._forwardErrorCorrection = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get forwardErrorCorrectionInput() {
-    return this._forwardErrorCorrection;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtpToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKey {
   /**
@@ -5946,120 +3490,11 @@ export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKeyToTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKeyToHclTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfiguration {
   /**
@@ -6071,91 +3506,11 @@ export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationToTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_key: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKeyToTerraform(struct!.encryptionKey),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationToHclTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_key: {
-      value: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKeyToHclTerraform(struct!.encryptionKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKey = this._encryptionKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = value.encryptionKey;
-    }
-  }
-
-  // encryption_key - computed: true, optional: true, required: false
-  private _encryptionKey = new MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKeyOutputReference(this, "encryption_key");
-  public get encryptionKey() {
-    return this._encryptionKey;
-  }
-  public putEncryptionKey(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationEncryptionKey) {
-    this._encryptionKey.internalValue = value;
-  }
-  public resetEncryptionKey() {
-    this._encryptionKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyInput() {
-    return this._encryptionKey.internalValue;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCaller {
   /**
@@ -6191,207 +3546,11 @@ export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerToTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCaller | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    decryption_configuration: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationToTerraform(struct!.decryptionConfiguration),
-    minimum_latency_milliseconds: cdktn.numberToTerraform(struct!.minimumLatencyMilliseconds),
-    source_address: cdktn.stringToTerraform(struct!.sourceAddress),
-    source_port: cdktn.numberToTerraform(struct!.sourcePort),
-    stream_id: cdktn.stringToTerraform(struct!.streamId),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerToHclTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCaller | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    decryption_configuration: {
-      value: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationToHclTerraform(struct!.decryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfiguration",
-    },
-    minimum_latency_milliseconds: {
-      value: cdktn.numberToHclTerraform(struct!.minimumLatencyMilliseconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    source_address: {
-      value: cdktn.stringToHclTerraform(struct!.sourceAddress),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source_port: {
-      value: cdktn.numberToHclTerraform(struct!.sourcePort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    stream_id: {
-      value: cdktn.stringToHclTerraform(struct!.streamId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCaller | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._decryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.decryptionConfiguration = this._decryptionConfiguration?.internalValue;
-    }
-    if (this._minimumLatencyMilliseconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumLatencyMilliseconds = this._minimumLatencyMilliseconds;
-    }
-    if (this._sourceAddress !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourceAddress = this._sourceAddress;
-    }
-    if (this._sourcePort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourcePort = this._sourcePort;
-    }
-    if (this._streamId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.streamId = this._streamId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCaller | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._decryptionConfiguration.internalValue = undefined;
-      this._minimumLatencyMilliseconds = undefined;
-      this._sourceAddress = undefined;
-      this._sourcePort = undefined;
-      this._streamId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._decryptionConfiguration.internalValue = value.decryptionConfiguration;
-      this._minimumLatencyMilliseconds = value.minimumLatencyMilliseconds;
-      this._sourceAddress = value.sourceAddress;
-      this._sourcePort = value.sourcePort;
-      this._streamId = value.streamId;
-    }
-  }
-
-  // decryption_configuration - computed: true, optional: true, required: false
-  private _decryptionConfiguration = new MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfigurationOutputReference(this, "decryption_configuration");
-  public get decryptionConfiguration() {
-    return this._decryptionConfiguration;
-  }
-  public putDecryptionConfiguration(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerDecryptionConfiguration) {
-    this._decryptionConfiguration.internalValue = value;
-  }
-  public resetDecryptionConfiguration() {
-    this._decryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get decryptionConfigurationInput() {
-    return this._decryptionConfiguration.internalValue;
-  }
-
-  // minimum_latency_milliseconds - computed: true, optional: true, required: false
-  private _minimumLatencyMilliseconds?: number; 
-  public get minimumLatencyMilliseconds() {
-    return this.getNumberAttribute('minimum_latency_milliseconds');
-  }
-  public set minimumLatencyMilliseconds(value: number) {
-    this._minimumLatencyMilliseconds = value;
-  }
-  public resetMinimumLatencyMilliseconds() {
-    this._minimumLatencyMilliseconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumLatencyMillisecondsInput() {
-    return this._minimumLatencyMilliseconds;
-  }
-
-  // source_address - computed: true, optional: true, required: false
-  private _sourceAddress?: string; 
-  public get sourceAddress() {
-    return this.getStringAttribute('source_address');
-  }
-  public set sourceAddress(value: string) {
-    this._sourceAddress = value;
-  }
-  public resetSourceAddress() {
-    this._sourceAddress = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceAddressInput() {
-    return this._sourceAddress;
-  }
-
-  // source_port - computed: true, optional: true, required: false
-  private _sourcePort?: number; 
-  public get sourcePort() {
-    return this.getNumberAttribute('source_port');
-  }
-  public set sourcePort(value: number) {
-    this._sourcePort = value;
-  }
-  public resetSourcePort() {
-    this._sourcePort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcePortInput() {
-    return this._sourcePort;
-  }
-
-  // stream_id - computed: true, optional: true, required: false
-  private _streamId?: string; 
-  public get streamId() {
-    return this.getStringAttribute('stream_id');
-  }
-  public set streamId(value: string) {
-    this._streamId = value;
-  }
-  public resetStreamId() {
-    this._streamId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get streamIdInput() {
-    return this._streamId;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKey {
   /**
@@ -6409,120 +3568,11 @@ export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKeyToTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKeyToHclTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return mediaconnectRouterInputTransitEncryptionEncryptionKeyConfigurationSecretsManagerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfiguration {
   /**
@@ -6534,91 +3584,11 @@ export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationToTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_key: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKeyToTerraform(struct!.encryptionKey),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationToHclTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_key: {
-      value: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKeyToHclTerraform(struct!.encryptionKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKey = this._encryptionKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = value.encryptionKey;
-    }
-  }
-
-  // encryption_key - computed: true, optional: true, required: false
-  private _encryptionKey = new MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKeyOutputReference(this, "encryption_key");
-  public get encryptionKey() {
-    return this._encryptionKey;
-  }
-  public putEncryptionKey(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationEncryptionKey) {
-    this._encryptionKey.internalValue = value;
-  }
-  public resetEncryptionKey() {
-    this._encryptionKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyInput() {
-    return this._encryptionKey.internalValue;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerDecryptionConfigurationToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListener {
   /**
@@ -6642,149 +3612,11 @@ export interface MediaconnectRouterInputConfigurationStandardProtocolConfigurati
 }
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerToTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListener | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    decryption_configuration: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationToTerraform(struct!.decryptionConfiguration),
-    minimum_latency_milliseconds: cdktn.numberToTerraform(struct!.minimumLatencyMilliseconds),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerToHclTerraform(struct?: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListener | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    decryption_configuration: {
-      value: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationToHclTerraform(struct!.decryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfiguration",
-    },
-    minimum_latency_milliseconds: {
-      value: cdktn.numberToHclTerraform(struct!.minimumLatencyMilliseconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListener | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._decryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.decryptionConfiguration = this._decryptionConfiguration?.internalValue;
-    }
-    if (this._minimumLatencyMilliseconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumLatencyMilliseconds = this._minimumLatencyMilliseconds;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListener | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._decryptionConfiguration.internalValue = undefined;
-      this._minimumLatencyMilliseconds = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._decryptionConfiguration.internalValue = value.decryptionConfiguration;
-      this._minimumLatencyMilliseconds = value.minimumLatencyMilliseconds;
-      this._port = value.port;
-    }
-  }
-
-  // decryption_configuration - computed: true, optional: true, required: false
-  private _decryptionConfiguration = new MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfigurationOutputReference(this, "decryption_configuration");
-  public get decryptionConfiguration() {
-    return this._decryptionConfiguration;
-  }
-  public putDecryptionConfiguration(value: MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerDecryptionConfiguration) {
-    this._decryptionConfiguration.internalValue = value;
-  }
-  public resetDecryptionConfiguration() {
-    this._decryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get decryptionConfigurationInput() {
-    return this._decryptionConfiguration.internalValue;
-  }
-
-  // minimum_latency_milliseconds - computed: true, optional: true, required: false
-  private _minimumLatencyMilliseconds?: number; 
-  public get minimumLatencyMilliseconds() {
-    return this.getNumberAttribute('minimum_latency_milliseconds');
-  }
-  public set minimumLatencyMilliseconds(value: number) {
-    this._minimumLatencyMilliseconds = value;
-  }
-  public resetMinimumLatencyMilliseconds() {
-    this._minimumLatencyMilliseconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumLatencyMillisecondsInput() {
-    return this._minimumLatencyMilliseconds;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputConfigurationStandardProtocolConfiguration {
   /**
@@ -6825,11 +3657,11 @@ export function mediaconnectRouterInputConfigurationStandardProtocolConfiguratio
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    rist: mediaconnectRouterInputConfigurationStandardProtocolConfigurationRistToTerraform(struct!.rist),
+    rist: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRistToTerraform(struct!.rist),
     rtmp_push: mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushToTerraform(struct!.rtmpPush),
-    rtp: mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtpToTerraform(struct!.rtp),
-    srt_caller: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerToTerraform(struct!.srtCaller),
-    srt_listener: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerToTerraform(struct!.srtListener),
+    rtp: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtpToTerraform(struct!.rtp),
+    srt_caller: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerToTerraform(struct!.srtCaller),
+    srt_listener: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerToTerraform(struct!.srtListener),
   }
 }
 
@@ -6841,10 +3673,10 @@ export function mediaconnectRouterInputConfigurationStandardProtocolConfiguratio
   }
   const attrs = {
     rist: {
-      value: mediaconnectRouterInputConfigurationStandardProtocolConfigurationRistToHclTerraform(struct!.rist),
+      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRistToHclTerraform(struct!.rist),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationStandardProtocolConfigurationRist",
+      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsRist",
     },
     rtmp_push: {
       value: mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPushToHclTerraform(struct!.rtmpPush),
@@ -6853,22 +3685,22 @@ export function mediaconnectRouterInputConfigurationStandardProtocolConfiguratio
       storageClassType: "MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtmpPush",
     },
     rtp: {
-      value: mediaconnectRouterInputConfigurationStandardProtocolConfigurationRtpToHclTerraform(struct!.rtp),
+      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtpToHclTerraform(struct!.rtp),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtp",
+      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtp",
     },
     srt_caller: {
-      value: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerToHclTerraform(struct!.srtCaller),
+      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerToHclTerraform(struct!.srtCaller),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCaller",
+      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCaller",
     },
     srt_listener: {
-      value: mediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerToHclTerraform(struct!.srtListener),
+      value: mediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerToHclTerraform(struct!.srtListener),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListener",
+      storageClassType: "MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListener",
     },
   };
 
@@ -6943,7 +3775,7 @@ export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationOu
   }
 
   // rist - computed: true, optional: true, required: false
-  private _rist = new MediaconnectRouterInputConfigurationStandardProtocolConfigurationRistOutputReference(this, "rist");
+  private _rist = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsRistOutputReference(this, "rist");
   public get rist() {
     return this._rist;
   }
@@ -6954,7 +3786,7 @@ export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationOu
     this._rist.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ristInput() {
+  public get ristInput(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationRist | cdktn.IResolvable | undefined {
     return this._rist.internalValue;
   }
 
@@ -6975,7 +3807,7 @@ export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationOu
   }
 
   // rtp - computed: true, optional: true, required: false
-  private _rtp = new MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtpOutputReference(this, "rtp");
+  private _rtp = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsRtpOutputReference(this, "rtp");
   public get rtp() {
     return this._rtp;
   }
@@ -6986,12 +3818,12 @@ export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationOu
     this._rtp.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rtpInput() {
+  public get rtpInput(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationRtp | cdktn.IResolvable | undefined {
     return this._rtp.internalValue;
   }
 
   // srt_caller - computed: true, optional: true, required: false
-  private _srtCaller = new MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCallerOutputReference(this, "srt_caller");
+  private _srtCaller = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtCallerOutputReference(this, "srt_caller");
   public get srtCaller() {
     return this._srtCaller;
   }
@@ -7002,12 +3834,12 @@ export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationOu
     this._srtCaller.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get srtCallerInput() {
+  public get srtCallerInput(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtCaller | cdktn.IResolvable | undefined {
     return this._srtCaller.internalValue;
   }
 
   // srt_listener - computed: true, optional: true, required: false
-  private _srtListener = new MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListenerOutputReference(this, "srt_listener");
+  private _srtListener = new MediaconnectRouterInputConfigurationMergeProtocolConfigurationsSrtListenerOutputReference(this, "srt_listener");
   public get srtListener() {
     return this._srtListener;
   }
@@ -7018,7 +3850,7 @@ export class MediaconnectRouterInputConfigurationStandardProtocolConfigurationOu
     this._srtListener.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get srtListenerInput() {
+  public get srtListenerInput(): MediaconnectRouterInputConfigurationStandardProtocolConfigurationSrtListener | cdktn.IResolvable | undefined {
     return this._srtListener.internalValue;
   }
 }
@@ -7600,120 +4432,11 @@ export interface MediaconnectRouterInputContentQualityAnalysisConfigurationConte
 }
 
 export function mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFramesToTerraform(struct?: MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFrames | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    threshold_seconds: cdktn.numberToTerraform(struct!.thresholdSeconds),
-  }
+  return mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFramesToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFramesToHclTerraform(struct?: MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFrames | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    threshold_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.thresholdSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFramesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFrames | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._thresholdSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.thresholdSeconds = this._thresholdSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFrames | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._thresholdSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._thresholdSeconds = value.thresholdSeconds;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // threshold_seconds - computed: true, optional: true, required: false
-  private _thresholdSeconds?: number; 
-  public get thresholdSeconds() {
-    return this.getNumberAttribute('threshold_seconds');
-  }
-  public set thresholdSeconds(value: number) {
-    this._thresholdSeconds = value;
-  }
-  public resetThresholdSeconds() {
-    this._thresholdSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get thresholdSecondsInput() {
-    return this._thresholdSeconds;
-  }
+  return mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFramesToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudio {
   /**
@@ -7729,120 +4452,11 @@ export interface MediaconnectRouterInputContentQualityAnalysisConfigurationConte
 }
 
 export function mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudioToTerraform(struct?: MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudio | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    threshold_seconds: cdktn.numberToTerraform(struct!.thresholdSeconds),
-  }
+  return mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFramesToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudioToHclTerraform(struct?: MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudio | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    threshold_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.thresholdSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudioOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudio | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._thresholdSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.thresholdSeconds = this._thresholdSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudio | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._thresholdSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._thresholdSeconds = value.thresholdSeconds;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // threshold_seconds - computed: true, optional: true, required: false
-  private _thresholdSeconds?: number; 
-  public get thresholdSeconds() {
-    return this.getNumberAttribute('threshold_seconds');
-  }
-  public set thresholdSeconds(value: number) {
-    this._thresholdSeconds = value;
-  }
-  public resetThresholdSeconds() {
-    this._thresholdSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get thresholdSecondsInput() {
-    return this._thresholdSeconds;
-  }
+  return mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFramesToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevel {
   /**
@@ -7872,8 +4486,8 @@ export function mediaconnectRouterInputContentQualityAnalysisConfigurationConten
   }
   return {
     black_frames: mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFramesToTerraform(struct!.blackFrames),
-    frozen_frames: mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFramesToTerraform(struct!.frozenFrames),
-    silent_audio: mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudioToTerraform(struct!.silentAudio),
+    frozen_frames: mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFramesToTerraform(struct!.frozenFrames),
+    silent_audio: mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFramesToTerraform(struct!.silentAudio),
   }
 }
 
@@ -7891,16 +4505,16 @@ export function mediaconnectRouterInputContentQualityAnalysisConfigurationConten
       storageClassType: "MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFrames",
     },
     frozen_frames: {
-      value: mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFramesToHclTerraform(struct!.frozenFrames),
+      value: mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFramesToHclTerraform(struct!.frozenFrames),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFrames",
+      storageClassType: "MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFrames",
     },
     silent_audio: {
-      value: mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudioToHclTerraform(struct!.silentAudio),
+      value: mediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFramesToHclTerraform(struct!.silentAudio),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudio",
+      storageClassType: "MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFrames",
     },
   };
 
@@ -7979,7 +4593,7 @@ export class MediaconnectRouterInputContentQualityAnalysisConfigurationContentLe
   }
 
   // frozen_frames - computed: true, optional: true, required: false
-  private _frozenFrames = new MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFramesOutputReference(this, "frozen_frames");
+  private _frozenFrames = new MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFramesOutputReference(this, "frozen_frames");
   public get frozenFrames() {
     return this._frozenFrames;
   }
@@ -7990,12 +4604,12 @@ export class MediaconnectRouterInputContentQualityAnalysisConfigurationContentLe
     this._frozenFrames.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get frozenFramesInput() {
+  public get frozenFramesInput(): MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelFrozenFrames | cdktn.IResolvable | undefined {
     return this._frozenFrames.internalValue;
   }
 
   // silent_audio - computed: true, optional: true, required: false
-  private _silentAudio = new MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudioOutputReference(this, "silent_audio");
+  private _silentAudio = new MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelBlackFramesOutputReference(this, "silent_audio");
   public get silentAudio() {
     return this._silentAudio;
   }
@@ -8006,7 +4620,7 @@ export class MediaconnectRouterInputContentQualityAnalysisConfigurationContentLe
     this._silentAudio.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get silentAudioInput() {
+  public get silentAudioInput(): MediaconnectRouterInputContentQualityAnalysisConfigurationContentLevelSilentAudio | cdktn.IResolvable | undefined {
     return this._silentAudio.internalValue;
   }
 }
@@ -8370,60 +4984,11 @@ export interface MediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStrea
 }
 
 export function mediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetailsRtmpPushToTerraform(struct?: MediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetailsRtmpPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return mediaconnectRouterInputStreamDetailsStandardRtmpPushToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetailsRtmpPushToHclTerraform(struct?: MediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetailsRtmpPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetailsRtmpPushOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetailsRtmpPush | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetailsRtmpPush | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // application_name - computed: true, optional: false, required: false
-  public get applicationName() {
-    return this.getStringAttribute('application_name');
-  }
-
-  // stream_name - computed: true, optional: false, required: false
-  public get streamName() {
-    return this.getStringAttribute('stream_name');
-  }
+  return mediaconnectRouterInputStreamDetailsStandardRtmpPushToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetails {
 }
@@ -8475,7 +5040,7 @@ export class MediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDet
   }
 
   // rtmp_push - computed: true, optional: false, required: false
-  private _rtmpPush = new MediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetailsRtmpPushOutputReference(this, "rtmp_push");
+  private _rtmpPush = new MediaconnectRouterInputStreamDetailsStandardRtmpPushOutputReference(this, "rtmp_push");
   public get rtmpPush() {
     return this._rtmpPush;
   }
@@ -8489,120 +5054,21 @@ export interface MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStre
 }
 
 export function mediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsRtmpPushToTerraform(struct?: MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsRtmpPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return mediaconnectRouterInputStreamDetailsStandardRtmpPushToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsRtmpPushToHclTerraform(struct?: MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsRtmpPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsRtmpPushOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsRtmpPush | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsRtmpPush | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // application_name - computed: true, optional: false, required: false
-  public get applicationName() {
-    return this.getStringAttribute('application_name');
-  }
-
-  // stream_name - computed: true, optional: false, required: false
-  public get streamName() {
-    return this.getStringAttribute('stream_name');
-  }
+  return mediaconnectRouterInputStreamDetailsStandardRtmpPushToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetails {
 }
 
 export function mediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsToTerraform(struct?: MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return mediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetailsToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsToHclTerraform(struct?: MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // rtmp_push - computed: true, optional: false, required: false
-  private _rtmpPush = new MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsRtmpPushOutputReference(this, "rtmp_push");
-  public get rtmpPush() {
-    return this._rtmpPush;
-  }
-
-  // source_index - computed: true, optional: false, required: false
-  public get sourceIndex() {
-    return this.getNumberAttribute('source_index');
-  }
+  return mediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetailsToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputStreamDetailsFailover {
 }
@@ -8660,7 +5126,7 @@ export class MediaconnectRouterInputStreamDetailsFailoverOutputReference extends
   }
 
   // source_index_zero_stream_details - computed: true, optional: false, required: false
-  private _sourceIndexZeroStreamDetails = new MediaconnectRouterInputStreamDetailsFailoverSourceIndexZeroStreamDetailsOutputReference(this, "source_index_zero_stream_details");
+  private _sourceIndexZeroStreamDetails = new MediaconnectRouterInputStreamDetailsFailoverSourceIndexOneStreamDetailsOutputReference(this, "source_index_zero_stream_details");
   public get sourceIndexZeroStreamDetails() {
     return this._sourceIndexZeroStreamDetails;
   }
@@ -8723,55 +5189,11 @@ export interface MediaconnectRouterInputStreamDetailsMergeSourceIndexZeroStreamD
 }
 
 export function mediaconnectRouterInputStreamDetailsMergeSourceIndexZeroStreamDetailsToTerraform(struct?: MediaconnectRouterInputStreamDetailsMergeSourceIndexZeroStreamDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return mediaconnectRouterInputStreamDetailsMergeSourceIndexOneStreamDetailsToTerraform(struct);
 }
-
 
 export function mediaconnectRouterInputStreamDetailsMergeSourceIndexZeroStreamDetailsToHclTerraform(struct?: MediaconnectRouterInputStreamDetailsMergeSourceIndexZeroStreamDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class MediaconnectRouterInputStreamDetailsMergeSourceIndexZeroStreamDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectRouterInputStreamDetailsMergeSourceIndexZeroStreamDetails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectRouterInputStreamDetailsMergeSourceIndexZeroStreamDetails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // source_index - computed: true, optional: false, required: false
-  public get sourceIndex() {
-    return this.getNumberAttribute('source_index');
-  }
+  return mediaconnectRouterInputStreamDetailsMergeSourceIndexOneStreamDetailsToHclTerraform(struct);
 }
 export interface MediaconnectRouterInputStreamDetailsMerge {
 }
@@ -8829,7 +5251,7 @@ export class MediaconnectRouterInputStreamDetailsMergeOutputReference extends cd
   }
 
   // source_index_zero_stream_details - computed: true, optional: false, required: false
-  private _sourceIndexZeroStreamDetails = new MediaconnectRouterInputStreamDetailsMergeSourceIndexZeroStreamDetailsOutputReference(this, "source_index_zero_stream_details");
+  private _sourceIndexZeroStreamDetails = new MediaconnectRouterInputStreamDetailsMergeSourceIndexOneStreamDetailsOutputReference(this, "source_index_zero_stream_details");
   public get sourceIndexZeroStreamDetails() {
     return this._sourceIndexZeroStreamDetails;
   }

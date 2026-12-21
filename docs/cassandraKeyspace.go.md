@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cassandraKeyspace.CassandraKeyspace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandrakeyspace"
 
 cassandrakeyspace.NewCassandraKeyspace(scope Construct, id *string, config CassandraKeyspaceConfig) CassandraKeyspace
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cassandraKeyspace.CassandraKeyspace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandrakeyspace"
 
 cassandrakeyspace.CassandraKeyspace_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cassandraKeyspace.CassandraKeyspace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandrakeyspace"
 
 cassandrakeyspace.CassandraKeyspace_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ cassandrakeyspace.CassandraKeyspace_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cassandraKeyspace.CassandraKeyspace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandrakeyspace"
 
 cassandrakeyspace.CassandraKeyspace_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ cassandrakeyspace.CassandraKeyspace_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cassandraKeyspace.CassandraKeyspace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandrakeyspace"
 
 cassandrakeyspace.CassandraKeyspace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -877,7 +877,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cassandraKeyspace.CassandraKeyspaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandrakeyspace"
 
 &cassandrakeyspace.CassandraKeyspaceConfig {
 	Connection: interface{},
@@ -889,7 +889,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
 	Provisioners: *[]interface{},
 	ClientSideTimestampsEnabled: interface{},
 	KeyspaceName: *string,
-	ReplicationSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cassandraKeyspace.CassandraKeyspaceReplicationSpecification,
+	ReplicationSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3.cassandraKeyspace.CassandraKeyspaceReplicationSpecification,
 	Tags: interface{},
 }
 ```
@@ -1041,7 +1041,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cassandraKeyspace.CassandraKeyspaceReplicationSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandrakeyspace"
 
 &cassandrakeyspace.CassandraKeyspaceReplicationSpecification {
 	RegionList: *[]*string,
@@ -1087,7 +1087,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cassandraKeyspace.CassandraKeyspaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandrakeyspace"
 
 &cassandrakeyspace.CassandraKeyspaceTags {
 	Key: *string,
@@ -1135,7 +1135,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cassandraKeyspace.CassandraKeyspaceReplicationSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandrakeyspace"
 
 cassandrakeyspace.NewCassandraKeyspaceReplicationSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CassandraKeyspaceReplicationSpecificationOutputReference
 ```
@@ -1442,7 +1442,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cassandraKeyspace.CassandraKeyspaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandrakeyspace"
 
 cassandrakeyspace.NewCassandraKeyspaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CassandraKeyspaceTagsList
 ```
@@ -1602,7 +1602,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cassandraKeyspace.CassandraKeyspaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandrakeyspace"
 
 cassandrakeyspace.NewCassandraKeyspaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CassandraKeyspaceTagsOutputReference
 ```

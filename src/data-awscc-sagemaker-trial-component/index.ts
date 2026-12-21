@@ -173,79 +173,11 @@ export interface DataAwsccSagemakerTrialComponentOutputArtifacts {
 }
 
 export function dataAwsccSagemakerTrialComponentOutputArtifactsToTerraform(struct?: DataAwsccSagemakerTrialComponentOutputArtifacts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerTrialComponentInputArtifactsToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerTrialComponentOutputArtifactsToHclTerraform(struct?: DataAwsccSagemakerTrialComponentOutputArtifacts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerTrialComponentOutputArtifactsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectKey the key of this item in the map
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
-    super(terraformResource, terraformAttribute, false, complexObjectKey);
-  }
-
-  public get internalValue(): DataAwsccSagemakerTrialComponentOutputArtifacts | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerTrialComponentOutputArtifacts | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // media_type - computed: true, optional: false, required: false
-  public get mediaType() {
-    return this.getStringAttribute('media_type');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccSagemakerTrialComponentOutputArtifactsMap extends cdktn.ComplexMap {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute);
-  }
-
-  /**
-  * @param key the key of the item to return
-  */
-  public get(key: string): DataAwsccSagemakerTrialComponentOutputArtifactsOutputReference {
-    return new DataAwsccSagemakerTrialComponentOutputArtifactsOutputReference(this.terraformResource, this.terraformAttribute, key);
-  }
+  return dataAwsccSagemakerTrialComponentInputArtifactsToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerTrialComponentParameters {
 }
@@ -569,7 +501,7 @@ export class DataAwsccSagemakerTrialComponent extends cdktn.TerraformDataSource 
   }
 
   // output_artifacts - computed: true, optional: false, required: false
-  private _outputArtifacts = new DataAwsccSagemakerTrialComponentOutputArtifactsMap(this, "output_artifacts");
+  private _outputArtifacts = new DataAwsccSagemakerTrialComponentInputArtifactsMap(this, "output_artifacts");
   public get outputArtifacts() {
     return this._outputArtifacts;
   }

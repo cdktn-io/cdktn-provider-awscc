@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerInferenceExperiments.DataAwsccSagemakerInferenceExperiments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerinferenceexperiments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerinferenceexperiments"
 
 dataawsccsagemakerinferenceexperiments.NewDataAwsccSagemakerInferenceExperiments(scope Construct, id *string, config DataAwsccSagemakerInferenceExperimentsConfig) DataAwsccSagemakerInferenceExperiments
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSagemakerInferenceExperiments.DataAwsccSagemakerInferenceExperiments.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerinferenceexperiments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerinferenceexperiments"
 
 dataawsccsagemakerinferenceexperiments.DataAwsccSagemakerInferenceExperiments_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSagemakerInferenceExperiments.DataAwsccSagemakerInferenceExperiments.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerinferenceexperiments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerinferenceexperiments"
 
 dataawsccsagemakerinferenceexperiments.DataAwsccSagemakerInferenceExperiments_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsagemakerinferenceexperiments.DataAwsccSagemakerInferenceExperiments_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSagemakerInferenceExperiments.DataAwsccSagemakerInferenceExperiments.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerinferenceexperiments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerinferenceexperiments"
 
 dataawsccsagemakerinferenceexperiments.DataAwsccSagemakerInferenceExperiments_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsagemakerinferenceexperiments.DataAwsccSagemakerInferenceExperiments_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSagemakerInferenceExperiments.DataAwsccSagemakerInferenceExperiments.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerinferenceexperiments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerinferenceexperiments"
 
 dataawsccsagemakerinferenceexperiments.DataAwsccSagemakerInferenceExperiments_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSagemakerInferenceExperiments.DataAwsccSagemakerInferenceExperimentsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerinferenceexperiments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerinferenceexperiments"
 
 &dataawsccsagemakerinferenceexperiments.DataAwsccSagemakerInferenceExperimentsConfig {
 	Connection: interface{},

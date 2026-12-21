@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfiguration(scope Construct, id *string, config ChimeMediaInsightsPipelineConfigurationConfig) ChimeMediaInsightsPipelineConfiguration
 ```
@@ -488,7 +488,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -520,7 +520,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfiguration_
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfiguration_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -942,7 +942,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationConfig {
 	Connection: interface{},
@@ -955,7 +955,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightsp
 	Elements: interface{},
 	MediaInsightsPipelineConfigurationName: *string,
 	ResourceAccessRoleArn: *string,
-	RealTimeAlertConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfiguration,
+	RealTimeAlertConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1122,14 +1122,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElements.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationElements {
 	Type: *string,
-	AmazonTranscribeCallAnalyticsProcessorConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfiguration,
-	AmazonTranscribeProcessorConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeProcessorConfiguration,
-	KinesisDataStreamSinkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsKinesisDataStreamSinkConfiguration,
-	S3RecordingSinkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsS3RecordingSinkConfiguration,
+	AmazonTranscribeCallAnalyticsProcessorConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfiguration,
+	AmazonTranscribeProcessorConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeProcessorConfiguration,
+	KinesisDataStreamSinkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsKinesisDataStreamSinkConfiguration,
+	S3RecordingSinkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsS3RecordingSinkConfiguration,
 }
 ```
 
@@ -1212,7 +1212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfiguration {
 	CallAnalyticsStreamCategories: *[]*string,
@@ -1224,7 +1224,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightsp
 	LanguageModelName: *string,
 	PartialResultsStability: *string,
 	PiiEntityTypes: *string,
-	PostCallAnalyticsSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfigurationPostCallAnalyticsSettings,
+	PostCallAnalyticsSettings: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfigurationPostCallAnalyticsSettings,
 	VocabularyFilterMethod: *string,
 	VocabularyFilterName: *string,
 	VocabularyName: *string,
@@ -1436,7 +1436,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfigurationPostCallAnalyticsSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfigurationPostCallAnalyticsSettings {
 	ContentRedactionOutput: *string,
@@ -1518,7 +1518,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeProcessorConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeProcessorConfiguration {
 	ContentIdentificationType: *string,
@@ -1824,7 +1824,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsKinesisDataStreamSinkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationElementsKinesisDataStreamSinkConfiguration {
 	InsightsTarget: *string,
@@ -1858,7 +1858,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsS3RecordingSinkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationElementsS3RecordingSinkConfiguration {
 	Destination: *string,
@@ -1908,7 +1908,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfiguration {
 	Disabled: interface{},
@@ -1958,12 +1958,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRules {
-	IssueDetectionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesIssueDetectionConfiguration,
-	KeywordMatchConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesKeywordMatchConfiguration,
-	SentimentConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesSentimentConfiguration,
+	IssueDetectionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesIssueDetectionConfiguration,
+	KeywordMatchConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesKeywordMatchConfiguration,
+	SentimentConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesSentimentConfiguration,
 	Type: *string,
 }
 ```
@@ -2034,7 +2034,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesIssueDetectionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesIssueDetectionConfiguration {
 	RuleName: *string,
@@ -2068,7 +2068,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesKeywordMatchConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesKeywordMatchConfiguration {
 	Keywords: *[]*string,
@@ -2134,7 +2134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesSentimentConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesSentimentConfiguration {
 	RuleName: *string,
@@ -2200,7 +2200,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 &chimemediainsightspipelineconfiguration.ChimeMediaInsightsPipelineConfigurationTags {
 	Key: *string,
@@ -2248,7 +2248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfigurationOutputReference
 ```
@@ -2887,7 +2887,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfigurationPostCallAnalyticsSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfigurationPostCallAnalyticsSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeCallAnalyticsProcessorConfigurationPostCallAnalyticsSettingsOutputReference
 ```
@@ -3252,7 +3252,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeProcessorConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeProcessorConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeMediaInsightsPipelineConfigurationElementsAmazonTranscribeProcessorConfigurationOutputReference
 ```
@@ -4023,7 +4023,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsKinesisDataStreamSinkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationElementsKinesisDataStreamSinkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeMediaInsightsPipelineConfigurationElementsKinesisDataStreamSinkConfigurationOutputReference
 ```
@@ -4301,7 +4301,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationElementsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChimeMediaInsightsPipelineConfigurationElementsList
 ```
@@ -4461,7 +4461,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationElementsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChimeMediaInsightsPipelineConfigurationElementsOutputReference
 ```
@@ -4918,7 +4918,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationElementsS3RecordingSinkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationElementsS3RecordingSinkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeMediaInsightsPipelineConfigurationElementsS3RecordingSinkConfigurationOutputReference
 ```
@@ -5225,7 +5225,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationOutputReference
 ```
@@ -5545,7 +5545,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesIssueDetectionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesIssueDetectionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesIssueDetectionConfigurationOutputReference
 ```
@@ -5823,7 +5823,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesKeywordMatchConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesKeywordMatchConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesKeywordMatchConfigurationOutputReference
 ```
@@ -6159,7 +6159,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesList
 ```
@@ -6319,7 +6319,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesOutputReference
 ```
@@ -6741,7 +6741,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesSentimentConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesSentimentConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ChimeMediaInsightsPipelineConfigurationRealTimeAlertConfigurationRulesSentimentConfigurationOutputReference
 ```
@@ -7077,7 +7077,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChimeMediaInsightsPipelineConfigurationTagsList
 ```
@@ -7237,7 +7237,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeMediaInsightsPipelineConfiguration.ChimeMediaInsightsPipelineConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimemediainsightspipelineconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimemediainsightspipelineconfiguration"
 
 chimemediainsightspipelineconfiguration.NewChimeMediaInsightsPipelineConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChimeMediaInsightsPipelineConfigurationTagsOutputReference
 ```

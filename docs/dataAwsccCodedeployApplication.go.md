@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodedeployApplication.DataAwsccCodedeployApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodedeployapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codedeploy/v3/dataawscccodedeployapplication"
 
 dataawscccodedeployapplication.NewDataAwsccCodedeployApplication(scope Construct, id *string, config DataAwsccCodedeployApplicationConfig) DataAwsccCodedeployApplication
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodedeployApplication.DataAwsccCodedeployApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodedeployapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codedeploy/v3/dataawscccodedeployapplication"
 
 dataawscccodedeployapplication.DataAwsccCodedeployApplication_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodedeployApplication.DataAwsccCodedeployApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodedeployapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codedeploy/v3/dataawscccodedeployapplication"
 
 dataawscccodedeployapplication.DataAwsccCodedeployApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodedeployapplication.DataAwsccCodedeployApplication_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodedeployApplication.DataAwsccCodedeployApplication.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodedeployapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codedeploy/v3/dataawscccodedeployapplication"
 
 dataawscccodedeployapplication.DataAwsccCodedeployApplication_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodedeployapplication.DataAwsccCodedeployApplication_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodedeployApplication.DataAwsccCodedeployApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodedeployapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codedeploy/v3/dataawscccodedeployapplication"
 
 dataawscccodedeployapplication.DataAwsccCodedeployApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodedeployApplication.DataAwsccCodedeployApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodedeployapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codedeploy/v3/dataawscccodedeployapplication"
 
 &dataawscccodedeployapplication.DataAwsccCodedeployApplicationConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodedeployApplication.DataAwsccCodedeployApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodedeployapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codedeploy/v3/dataawscccodedeployapplication"
 
 &dataawscccodedeployapplication.DataAwsccCodedeployApplicationTags {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodedeploy
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodedeployApplication.DataAwsccCodedeployApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodedeployapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codedeploy/v3/dataawscccodedeployapplication"
 
 dataawscccodedeployapplication.NewDataAwsccCodedeployApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodedeployApplicationTagsList
 ```
@@ -940,7 +940,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodedeployApplication.DataAwsccCodedeployApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodedeployapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codedeploy/v3/dataawscccodedeployapplication"
 
 dataawscccodedeployapplication.NewDataAwsccCodedeployApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodedeployApplicationTagsOutputReference
 ```

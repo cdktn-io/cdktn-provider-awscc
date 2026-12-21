@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRule(scope Construct, id *string, config ObservabilityadminOrganizationTelemetryRuleConfig) ObservabilityadminOrganizationTelemetryRule
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRule_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTeleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTeleme
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -856,7 +856,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleConfig {
 	Connection: interface{},
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmino
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Rule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRule,
+	Rule: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRule,
 	RuleName: *string,
 	Tags: interface{},
 }
@@ -1006,7 +1006,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRegionStatuses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRegionStatuses {
 
@@ -1019,14 +1019,14 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadmino
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRule {
 	ResourceType: *string,
 	TelemetryType: *string,
 	AllowFieldUpdates: interface{},
 	AllRegions: interface{},
-	DestinationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfiguration,
+	DestinationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfiguration,
 	Regions: *[]*string,
 	Scope: *string,
 	SelectionCriteria: *string,
@@ -1181,19 +1181,19 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfiguration {
-	CloudtrailParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParameters,
+	CloudtrailParameters: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParameters,
 	DestinationPattern: *string,
 	DestinationType: *string,
-	ElbLoadBalancerLoggingParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationElbLoadBalancerLoggingParameters,
+	ElbLoadBalancerLoggingParameters: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationElbLoadBalancerLoggingParameters,
 	KmsKeyArn: *string,
-	LogDeliveryParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationLogDeliveryParameters,
-	MskMonitoringParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationMskMonitoringParameters,
+	LogDeliveryParameters: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationLogDeliveryParameters,
+	MskMonitoringParameters: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationMskMonitoringParameters,
 	RetentionInDays: *f64,
-	VpcFlowLogParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationVpcFlowLogParameters,
-	WafLoggingParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParameters,
+	VpcFlowLogParameters: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationVpcFlowLogParameters,
+	WafLoggingParameters: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParameters,
 }
 ```
 
@@ -1359,7 +1359,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParameters {
 	AdvancedEventSelectors: interface{},
@@ -1393,7 +1393,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectors {
 	FieldSelectors: interface{},
@@ -1443,7 +1443,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsFieldSelectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsFieldSelectors {
 	EndsWith: *[]*string,
@@ -1573,7 +1573,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationElbLoadBalancerLoggingParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationElbLoadBalancerLoggingParameters {
 	FieldDelimiter: *string,
@@ -1621,7 +1621,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationLogDeliveryParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationLogDeliveryParameters {
 	LogTypes: *[]*string,
@@ -1655,7 +1655,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationMskMonitoringParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationMskMonitoringParameters {
 	EnhancedMonitoring: *string,
@@ -1689,7 +1689,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationVpcFlowLogParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationVpcFlowLogParameters {
 	LogFormat: *string,
@@ -1759,10 +1759,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParameters {
-	LoggingFilter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilter,
+	LoggingFilter: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilter,
 	LogType: *string,
 	RedactedFields: interface{},
 }
@@ -1825,7 +1825,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilter {
 	DefaultBehavior: *string,
@@ -1875,7 +1875,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFilters {
 	Behavior: *string,
@@ -1941,11 +1941,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditions {
-	ActionCondition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsActionCondition,
-	LabelNameCondition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsLabelNameCondition,
+	ActionCondition: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsActionCondition,
+	LabelNameCondition: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsLabelNameCondition,
 }
 ```
 
@@ -1991,7 +1991,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsActionCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsActionCondition {
 	Action: *string,
@@ -2025,7 +2025,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsLabelNameCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsLabelNameCondition {
 	LabelName: *string,
@@ -2059,12 +2059,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFields {
 	Method: *string,
 	QueryString: *string,
-	SingleHeader: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsSingleHeader,
+	SingleHeader: github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsSingleHeader,
 	UriPath: *string,
 }
 ```
@@ -2141,7 +2141,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsSingleHeader.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsSingleHeader {
 	Name: *string,
@@ -2175,7 +2175,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 &observabilityadminorganizationtelemetryrule.ObservabilityadminOrganizationTelemetryRuleTags {
 	Key: *string,
@@ -2231,7 +2231,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRegionStatusesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRegionStatusesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ObservabilityadminOrganizationTelemetryRuleRegionStatusesList
 ```
@@ -2380,7 +2380,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRegionStatusesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRegionStatusesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ObservabilityadminOrganizationTelemetryRuleRegionStatusesOutputReference
 ```
@@ -2680,7 +2680,7 @@ func InternalValue() ObservabilityadminOrganizationTelemetryRuleRegionStatuses
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsFieldSelectorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsFieldSelectorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsFieldSelectorsList
 ```
@@ -2840,7 +2840,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsFieldSelectorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsFieldSelectorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsFieldSelectorsOutputReference
 ```
@@ -3310,7 +3310,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsList
 ```
@@ -3470,7 +3470,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersAdvancedEventSelectorsOutputReference
 ```
@@ -3808,7 +3808,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationCloudtrailParametersOutputReference
 ```
@@ -4099,7 +4099,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationElbLoadBalancerLoggingParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationElbLoadBalancerLoggingParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationElbLoadBalancerLoggingParametersOutputReference
 ```
@@ -4406,7 +4406,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationLogDeliveryParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationLogDeliveryParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationLogDeliveryParametersOutputReference
 ```
@@ -4684,7 +4684,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationMskMonitoringParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationMskMonitoringParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationMskMonitoringParametersOutputReference
 ```
@@ -4962,7 +4962,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationOutputReference
 ```
@@ -5579,7 +5579,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationVpcFlowLogParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationVpcFlowLogParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationVpcFlowLogParametersOutputReference
 ```
@@ -5915,7 +5915,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsActionConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsActionConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsActionConditionOutputReference
 ```
@@ -6193,7 +6193,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsLabelNameConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsLabelNameConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsLabelNameConditionOutputReference
 ```
@@ -6471,7 +6471,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsList
 ```
@@ -6631,7 +6631,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersConditionsOutputReference
 ```
@@ -6982,7 +6982,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersList
 ```
@@ -7142,7 +7142,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterFiltersOutputReference
 ```
@@ -7509,7 +7509,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersLoggingFilterOutputReference
 ```
@@ -7829,7 +7829,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersOutputReference
 ```
@@ -8191,7 +8191,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsList
 ```
@@ -8351,7 +8351,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsOutputReference
 ```
@@ -8747,7 +8747,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsSingleHeaderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsSingleHeaderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleDestinationConfigurationWafLoggingParametersRedactedFieldsSingleHeaderOutputReference
 ```
@@ -9025,7 +9025,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ObservabilityadminOrganizationTelemetryRuleRuleOutputReference
 ```
@@ -9534,7 +9534,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ObservabilityadminOrganizationTelemetryRuleTagsList
 ```
@@ -9694,7 +9694,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.observabilityadminOrganizationTelemetryRule.ObservabilityadminOrganizationTelemetryRuleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/observabilityadminorganizationtelemetryrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/observabilityadminorganizationtelemetryrule"
 
 observabilityadminorganizationtelemetryrule.NewObservabilityadminOrganizationTelemetryRuleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ObservabilityadminOrganizationTelemetryRuleTagsOutputReference
 ```

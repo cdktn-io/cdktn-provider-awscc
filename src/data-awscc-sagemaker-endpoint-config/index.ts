@@ -1718,682 +1718,91 @@ export interface DataAwsccSagemakerEndpointConfigShadowProductionVariantsCapacit
 }
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsCapacityReservationConfigToTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsCapacityReservationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsCapacityReservationConfigToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsCapacityReservationConfigToHclTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsCapacityReservationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerEndpointConfigShadowProductionVariantsCapacityReservationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerEndpointConfigShadowProductionVariantsCapacityReservationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerEndpointConfigShadowProductionVariantsCapacityReservationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // capacity_reservation_preference - computed: true, optional: false, required: false
-  public get capacityReservationPreference() {
-    return this.getStringAttribute('capacity_reservation_preference');
-  }
-
-  // ml_reservation_arn - computed: true, optional: false, required: false
-  public get mlReservationArn() {
-    return this.getStringAttribute('ml_reservation_arn');
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsCapacityReservationConfigToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerEndpointConfigShadowProductionVariantsCoreDumpConfig {
 }
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsCoreDumpConfigToTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsCoreDumpConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsCoreDumpConfigToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsCoreDumpConfigToHclTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsCoreDumpConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerEndpointConfigShadowProductionVariantsCoreDumpConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerEndpointConfigShadowProductionVariantsCoreDumpConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerEndpointConfigShadowProductionVariantsCoreDumpConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // destination_s3_uri - computed: true, optional: false, required: false
-  public get destinationS3Uri() {
-    return this.getStringAttribute('destination_s3_uri');
-  }
-
-  // kms_key_id - computed: true, optional: false, required: false
-  public get kmsKeyId() {
-    return this.getStringAttribute('kms_key_id');
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsCoreDumpConfigToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePools {
 }
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePoolsToTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePools): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsInstancePoolsToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePoolsToHclTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePools): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePoolsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePools | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePools | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // instance_type - computed: true, optional: false, required: false
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-
-  // model_name_override - computed: true, optional: false, required: false
-  public get modelNameOverride() {
-    return this.getStringAttribute('model_name_override');
-  }
-
-  // priority - computed: true, optional: false, required: false
-  public get priority() {
-    return this.getNumberAttribute('priority');
-  }
-}
-
-export class DataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePoolsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePoolsOutputReference {
-    return new DataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePoolsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsInstancePoolsToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingScaleInPolicy {
 }
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingScaleInPolicyToTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingScaleInPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsManagedInstanceScalingScaleInPolicyToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingScaleInPolicyToHclTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingScaleInPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingScaleInPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingScaleInPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingScaleInPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cooldown_in_minutes - computed: true, optional: false, required: false
-  public get cooldownInMinutes() {
-    return this.getNumberAttribute('cooldown_in_minutes');
-  }
-
-  // maximum_step_size - computed: true, optional: false, required: false
-  public get maximumStepSize() {
-    return this.getNumberAttribute('maximum_step_size');
-  }
-
-  // strategy - computed: true, optional: false, required: false
-  public get strategy() {
-    return this.getStringAttribute('strategy');
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsManagedInstanceScalingScaleInPolicyToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScaling {
 }
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingToTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScaling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsManagedInstanceScalingToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingToHclTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScaling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScaling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScaling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max_instance_count - computed: true, optional: false, required: false
-  public get maxInstanceCount() {
-    return this.getNumberAttribute('max_instance_count');
-  }
-
-  // min_instance_count - computed: true, optional: false, required: false
-  public get minInstanceCount() {
-    return this.getNumberAttribute('min_instance_count');
-  }
-
-  // scale_in_policy - computed: true, optional: false, required: false
-  private _scaleInPolicy = new DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingScaleInPolicyOutputReference(this, "scale_in_policy");
-  public get scaleInPolicy() {
-    return this._scaleInPolicy;
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsManagedInstanceScalingToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigPrefixAwareRoutingConfig {
 }
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigPrefixAwareRoutingConfigToTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigPrefixAwareRoutingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsRoutingConfigPrefixAwareRoutingConfigToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigPrefixAwareRoutingConfigToHclTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigPrefixAwareRoutingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigPrefixAwareRoutingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigPrefixAwareRoutingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigPrefixAwareRoutingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // concurrency_threshold - computed: true, optional: false, required: false
-  public get concurrencyThreshold() {
-    return this.getNumberAttribute('concurrency_threshold');
-  }
-
-  // prefix_length - computed: true, optional: false, required: false
-  public get prefixLength() {
-    return this.getNumberAttribute('prefix_length');
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsRoutingConfigPrefixAwareRoutingConfigToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfig {
 }
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigToTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsRoutingConfigToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigToHclTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // prefix_aware_routing_config - computed: true, optional: false, required: false
-  private _prefixAwareRoutingConfig = new DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigPrefixAwareRoutingConfigOutputReference(this, "prefix_aware_routing_config");
-  public get prefixAwareRoutingConfig() {
-    return this._prefixAwareRoutingConfig;
-  }
-
-  // routing_strategy - computed: true, optional: false, required: false
-  public get routingStrategy() {
-    return this.getStringAttribute('routing_strategy');
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsRoutingConfigToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerEndpointConfigShadowProductionVariantsServerlessConfig {
 }
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsServerlessConfigToTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsServerlessConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsServerlessConfigToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsServerlessConfigToHclTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariantsServerlessConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerEndpointConfigShadowProductionVariantsServerlessConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerEndpointConfigShadowProductionVariantsServerlessConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerEndpointConfigShadowProductionVariantsServerlessConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max_concurrency - computed: true, optional: false, required: false
-  public get maxConcurrency() {
-    return this.getNumberAttribute('max_concurrency');
-  }
-
-  // memory_size_in_mb - computed: true, optional: false, required: false
-  public get memorySizeInMb() {
-    return this.getNumberAttribute('memory_size_in_mb');
-  }
-
-  // provisioned_concurrency - computed: true, optional: false, required: false
-  public get provisionedConcurrency() {
-    return this.getNumberAttribute('provisioned_concurrency');
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsServerlessConfigToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerEndpointConfigShadowProductionVariants {
 }
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsToTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariants): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerEndpointConfigShadowProductionVariantsToHclTerraform(struct?: DataAwsccSagemakerEndpointConfigShadowProductionVariants): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerEndpointConfigShadowProductionVariantsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccSagemakerEndpointConfigShadowProductionVariants | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerEndpointConfigShadowProductionVariants | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // capacity_reservation_config - computed: true, optional: false, required: false
-  private _capacityReservationConfig = new DataAwsccSagemakerEndpointConfigShadowProductionVariantsCapacityReservationConfigOutputReference(this, "capacity_reservation_config");
-  public get capacityReservationConfig() {
-    return this._capacityReservationConfig;
-  }
-
-  // container_startup_health_check_timeout_in_seconds - computed: true, optional: false, required: false
-  public get containerStartupHealthCheckTimeoutInSeconds() {
-    return this.getNumberAttribute('container_startup_health_check_timeout_in_seconds');
-  }
-
-  // core_dump_config - computed: true, optional: false, required: false
-  private _coreDumpConfig = new DataAwsccSagemakerEndpointConfigShadowProductionVariantsCoreDumpConfigOutputReference(this, "core_dump_config");
-  public get coreDumpConfig() {
-    return this._coreDumpConfig;
-  }
-
-  // enable_ssm_access - computed: true, optional: false, required: false
-  public get enableSsmAccess() {
-    return this.getBooleanAttribute('enable_ssm_access');
-  }
-
-  // inference_ami_version - computed: true, optional: false, required: false
-  public get inferenceAmiVersion() {
-    return this.getStringAttribute('inference_ami_version');
-  }
-
-  // initial_instance_count - computed: true, optional: false, required: false
-  public get initialInstanceCount() {
-    return this.getNumberAttribute('initial_instance_count');
-  }
-
-  // initial_variant_weight - computed: true, optional: false, required: false
-  public get initialVariantWeight() {
-    return this.getNumberAttribute('initial_variant_weight');
-  }
-
-  // instance_pools - computed: true, optional: false, required: false
-  private _instancePools = new DataAwsccSagemakerEndpointConfigShadowProductionVariantsInstancePoolsList(this, "instance_pools", false);
-  public get instancePools() {
-    return this._instancePools;
-  }
-
-  // instance_type - computed: true, optional: false, required: false
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-
-  // managed_instance_scaling - computed: true, optional: false, required: false
-  private _managedInstanceScaling = new DataAwsccSagemakerEndpointConfigShadowProductionVariantsManagedInstanceScalingOutputReference(this, "managed_instance_scaling");
-  public get managedInstanceScaling() {
-    return this._managedInstanceScaling;
-  }
-
-  // model_data_download_timeout_in_seconds - computed: true, optional: false, required: false
-  public get modelDataDownloadTimeoutInSeconds() {
-    return this.getNumberAttribute('model_data_download_timeout_in_seconds');
-  }
-
-  // model_name - computed: true, optional: false, required: false
-  public get modelName() {
-    return this.getStringAttribute('model_name');
-  }
-
-  // routing_config - computed: true, optional: false, required: false
-  private _routingConfig = new DataAwsccSagemakerEndpointConfigShadowProductionVariantsRoutingConfigOutputReference(this, "routing_config");
-  public get routingConfig() {
-    return this._routingConfig;
-  }
-
-  // serverless_config - computed: true, optional: false, required: false
-  private _serverlessConfig = new DataAwsccSagemakerEndpointConfigShadowProductionVariantsServerlessConfigOutputReference(this, "serverless_config");
-  public get serverlessConfig() {
-    return this._serverlessConfig;
-  }
-
-  // variant_instance_provision_timeout_in_seconds - computed: true, optional: false, required: false
-  public get variantInstanceProvisionTimeoutInSeconds() {
-    return this.getNumberAttribute('variant_instance_provision_timeout_in_seconds');
-  }
-
-  // variant_name - computed: true, optional: false, required: false
-  public get variantName() {
-    return this.getStringAttribute('variant_name');
-  }
-
-  // volume_size_in_gb - computed: true, optional: false, required: false
-  public get volumeSizeInGb() {
-    return this.getNumberAttribute('volume_size_in_gb');
-  }
-}
-
-export class DataAwsccSagemakerEndpointConfigShadowProductionVariantsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccSagemakerEndpointConfigShadowProductionVariantsOutputReference {
-    return new DataAwsccSagemakerEndpointConfigShadowProductionVariantsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccSagemakerEndpointConfigProductionVariantsToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerEndpointConfigTags {
 }
@@ -2668,7 +2077,7 @@ export class DataAwsccSagemakerEndpointConfigA extends cdktn.TerraformDataSource
   }
 
   // shadow_production_variants - computed: true, optional: false, required: false
-  private _shadowProductionVariants = new DataAwsccSagemakerEndpointConfigShadowProductionVariantsList(this, "shadow_production_variants", false);
+  private _shadowProductionVariants = new DataAwsccSagemakerEndpointConfigProductionVariantsList(this, "shadow_production_variants", false);
   public get shadowProductionVariants() {
     return this._shadowProductionVariants;
   }

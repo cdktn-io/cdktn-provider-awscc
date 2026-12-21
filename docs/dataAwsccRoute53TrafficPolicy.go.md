@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53TrafficPolicy.DataAwsccRoute53TrafficPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53trafficpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53trafficpolicy"
 
 dataawsccroute53trafficpolicy.NewDataAwsccRoute53TrafficPolicy(scope Construct, id *string, config DataAwsccRoute53TrafficPolicyConfig) DataAwsccRoute53TrafficPolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53TrafficPolicy.DataAwsccRoute53TrafficPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53trafficpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53trafficpolicy"
 
 dataawsccroute53trafficpolicy.DataAwsccRoute53TrafficPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53TrafficPolicy.DataAwsccRoute53TrafficPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53trafficpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53trafficpolicy"
 
 dataawsccroute53trafficpolicy.DataAwsccRoute53TrafficPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53trafficpolicy.DataAwsccRoute53TrafficPolicy_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53TrafficPolicy.DataAwsccRoute53TrafficPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53trafficpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53trafficpolicy"
 
 dataawsccroute53trafficpolicy.DataAwsccRoute53TrafficPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53trafficpolicy.DataAwsccRoute53TrafficPolicy_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53TrafficPolicy.DataAwsccRoute53TrafficPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53trafficpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53trafficpolicy"
 
 dataawsccroute53trafficpolicy.DataAwsccRoute53TrafficPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53TrafficPolicy.DataAwsccRoute53TrafficPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53trafficpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53trafficpolicy"
 
 &dataawsccroute53trafficpolicy.DataAwsccRoute53TrafficPolicyConfig {
 	Connection: interface{},

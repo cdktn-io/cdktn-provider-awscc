@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.NewKinesisQueue(scope Construct, id *string, config KinesisQueueConfig) KinesisQueue
 ```
@@ -488,7 +488,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueue.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.KinesisQueue_IsConstruct(x interface{}) *bool
 ```
@@ -520,7 +520,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueue.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.KinesisQueue_IsTerraformElement(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ kinesisqueue.KinesisQueue_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueue.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.KinesisQueue_IsTerraformResource(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ kinesisqueue.KinesisQueue_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueue.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.KinesisQueue_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -909,7 +909,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 &kinesisqueue.KinesisQueueConfig {
 	Connection: interface{},
@@ -921,7 +921,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
 	Provisioners: *[]interface{},
 	QueueName: *string,
 	StreamConfigurationList: interface{},
-	QueueAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kinesisQueue.KinesisQueueQueueAttributes,
+	QueueAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3.kinesisQueue.KinesisQueueQueueAttributes,
 	Tags: interface{},
 }
 ```
@@ -1077,10 +1077,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueQueueAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 &kinesisqueue.KinesisQueueQueueAttributes {
-	DeadLetterConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kinesisQueue.KinesisQueueQueueAttributesDeadLetterConfiguration,
+	DeadLetterConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3.kinesisQueue.KinesisQueueQueueAttributesDeadLetterConfiguration,
 	VisibilityTimeoutSeconds: *f64,
 }
 ```
@@ -1129,7 +1129,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueQueueAttributesDeadLetterConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 &kinesisqueue.KinesisQueueQueueAttributesDeadLetterConfiguration {
 	MaxReceiveCount: *f64,
@@ -1181,7 +1181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueStreamConfigurationListStartingPosition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 &kinesisqueue.KinesisQueueStreamConfigurationListStartingPosition {
 	Timestamp: *string,
@@ -1231,11 +1231,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueStreamConfigurationListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 &kinesisqueue.KinesisQueueStreamConfigurationListStruct {
 	StreamArn: *string,
-	StartingPosition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kinesisQueue.KinesisQueueStreamConfigurationListStartingPosition,
+	StartingPosition: github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3.kinesisQueue.KinesisQueueStreamConfigurationListStartingPosition,
 }
 ```
 
@@ -1281,7 +1281,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 &kinesisqueue.KinesisQueueTags {
 	Key: *string,
@@ -1337,7 +1337,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueQueueAttributesDeadLetterConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.NewKinesisQueueQueueAttributesDeadLetterConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KinesisQueueQueueAttributesDeadLetterConfigurationOutputReference
 ```
@@ -1644,7 +1644,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueQueueAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.NewKinesisQueueQueueAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KinesisQueueQueueAttributesOutputReference
 ```
@@ -1964,7 +1964,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueStreamConfigurationListStartingPositionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.NewKinesisQueueStreamConfigurationListStartingPositionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KinesisQueueStreamConfigurationListStartingPositionOutputReference
 ```
@@ -2271,7 +2271,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueStreamConfigurationListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.NewKinesisQueueStreamConfigurationListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KinesisQueueStreamConfigurationListStructList
 ```
@@ -2431,7 +2431,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueStreamConfigurationListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.NewKinesisQueueStreamConfigurationListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KinesisQueueStreamConfigurationListStructOutputReference
 ```
@@ -2762,7 +2762,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.NewKinesisQueueTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KinesisQueueTagsList
 ```
@@ -2922,7 +2922,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisqueue"
 
 kinesisqueue.NewKinesisQueueTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KinesisQueueTagsOutputReference
 ```

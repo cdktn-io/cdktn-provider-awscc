@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.NewIotDomainConfiguration(scope Construct, id *string, config IotDomainConfigurationConfig) IotDomainConfiguration
 ```
@@ -591,7 +591,7 @@ func ResetValidationCertificateArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.IotDomainConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -623,7 +623,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.IotDomainConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -637,7 +637,7 @@ iotdomainconfiguration.IotDomainConfiguration_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.IotDomainConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -651,7 +651,7 @@ iotdomainconfiguration.IotDomainConfiguration_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.IotDomainConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1210,7 +1210,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationAuthorizerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 &iotdomainconfiguration.IotDomainConfigurationAuthorizerConfig {
 	AllowAuthorizerOverride: interface{},
@@ -1256,7 +1256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationClientCertificateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 &iotdomainconfiguration.IotDomainConfigurationClientCertificateConfig {
 	ClientCertificateCallbackArn: *string,
@@ -1288,7 +1288,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 &iotdomainconfiguration.IotDomainConfigurationConfig {
 	Connection: interface{},
@@ -1300,16 +1300,16 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfigurat
 	Provisioners: *[]interface{},
 	ApplicationProtocol: *string,
 	AuthenticationType: *string,
-	AuthorizerConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotDomainConfiguration.IotDomainConfigurationAuthorizerConfig,
-	ClientCertificateConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotDomainConfiguration.IotDomainConfigurationClientCertificateConfig,
+	AuthorizerConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotDomainConfiguration.IotDomainConfigurationAuthorizerConfig,
+	ClientCertificateConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotDomainConfiguration.IotDomainConfigurationClientCertificateConfig,
 	DomainConfigurationName: *string,
 	DomainConfigurationStatus: *string,
 	DomainName: *string,
 	ServerCertificateArns: *[]*string,
-	ServerCertificateConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotDomainConfiguration.IotDomainConfigurationServerCertificateConfig,
+	ServerCertificateConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotDomainConfiguration.IotDomainConfigurationServerCertificateConfig,
 	ServiceType: *string,
 	Tags: interface{},
-	TlsConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotDomainConfiguration.IotDomainConfigurationTlsConfig,
+	TlsConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotDomainConfiguration.IotDomainConfigurationTlsConfig,
 	ValidationCertificateArn: *string,
 }
 ```
@@ -1572,7 +1572,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationServerCertificateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 &iotdomainconfiguration.IotDomainConfigurationServerCertificateConfig {
 	EnableOcspCheck: interface{},
@@ -1632,7 +1632,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationServerCertificates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 &iotdomainconfiguration.IotDomainConfigurationServerCertificates {
 
@@ -1645,7 +1645,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfigurat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 &iotdomainconfiguration.IotDomainConfigurationTags {
 	Key: *string,
@@ -1691,7 +1691,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationTlsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 &iotdomainconfiguration.IotDomainConfigurationTlsConfig {
 	SecurityPolicy: *string,
@@ -1725,7 +1725,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationAuthorizerConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.NewIotDomainConfigurationAuthorizerConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotDomainConfigurationAuthorizerConfigOutputReference
 ```
@@ -2032,7 +2032,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationClientCertificateConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.NewIotDomainConfigurationClientCertificateConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotDomainConfigurationClientCertificateConfigOutputReference
 ```
@@ -2310,7 +2310,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationServerCertificateConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.NewIotDomainConfigurationServerCertificateConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotDomainConfigurationServerCertificateConfigOutputReference
 ```
@@ -2646,7 +2646,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationServerCertificatesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.NewIotDomainConfigurationServerCertificatesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotDomainConfigurationServerCertificatesList
 ```
@@ -2795,7 +2795,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationServerCertificatesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.NewIotDomainConfigurationServerCertificatesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotDomainConfigurationServerCertificatesOutputReference
 ```
@@ -3095,7 +3095,7 @@ func InternalValue() IotDomainConfigurationServerCertificates
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.NewIotDomainConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotDomainConfigurationTagsList
 ```
@@ -3255,7 +3255,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.NewIotDomainConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotDomainConfigurationTagsOutputReference
 ```
@@ -3580,7 +3580,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDomainConfiguration.IotDomainConfigurationTlsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotdomainconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotdomainconfiguration"
 
 iotdomainconfiguration.NewIotDomainConfigurationTlsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotDomainConfigurationTlsConfigOutputReference
 ```

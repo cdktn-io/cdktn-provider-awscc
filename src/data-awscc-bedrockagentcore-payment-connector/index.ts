@@ -26,109 +26,21 @@ export interface DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConf
 }
 
 export function dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsAmazonPayToTerraform(struct?: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsAmazonPay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsAmazonPayToHclTerraform(struct?: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsAmazonPay): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsAmazonPayOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsAmazonPay | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsAmazonPay | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider_arn - computed: true, optional: false, required: false
-  public get credentialProviderArn() {
-    return this.getStringAttribute('credential_provider_arn');
-  }
+  return dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalToHclTerraform(struct);
 }
 export interface DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsCoinbaseCdp {
 }
 
 export function dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsCoinbaseCdpToTerraform(struct?: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsCoinbaseCdp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsCoinbaseCdpToHclTerraform(struct?: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsCoinbaseCdp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsCoinbaseCdpOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsCoinbaseCdp | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsCoinbaseCdp | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider_arn - computed: true, optional: false, required: false
-  public get credentialProviderArn() {
-    return this.getStringAttribute('credential_provider_arn');
-  }
+  return dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalToHclTerraform(struct);
 }
 export interface DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPal {
 }
@@ -188,109 +100,21 @@ export interface DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConf
 }
 
 export function dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripeToTerraform(struct?: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripe): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripeToHclTerraform(struct?: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripe): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripe | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripe | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider_arn - computed: true, optional: false, required: false
-  public get credentialProviderArn() {
-    return this.getStringAttribute('credential_provider_arn');
-  }
+  return dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalToHclTerraform(struct);
 }
 export interface DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripePrivy {
 }
 
 export function dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripePrivyToTerraform(struct?: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripePrivy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripePrivyToHclTerraform(struct?: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripePrivy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripePrivyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripePrivy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripePrivy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider_arn - computed: true, optional: false, required: false
-  public get credentialProviderArn() {
-    return this.getStringAttribute('credential_provider_arn');
-  }
+  return dataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalToHclTerraform(struct);
 }
 export interface DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurations {
 }
@@ -344,13 +168,13 @@ export class DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigur
   }
 
   // amazon_pay - computed: true, optional: false, required: false
-  private _amazonPay = new DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsAmazonPayOutputReference(this, "amazon_pay");
+  private _amazonPay = new DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalOutputReference(this, "amazon_pay");
   public get amazonPay() {
     return this._amazonPay;
   }
 
   // coinbase_cdp - computed: true, optional: false, required: false
-  private _coinbaseCdp = new DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsCoinbaseCdpOutputReference(this, "coinbase_cdp");
+  private _coinbaseCdp = new DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalOutputReference(this, "coinbase_cdp");
   public get coinbaseCdp() {
     return this._coinbaseCdp;
   }
@@ -362,13 +186,13 @@ export class DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigur
   }
 
   // stripe - computed: true, optional: false, required: false
-  private _stripe = new DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripeOutputReference(this, "stripe");
+  private _stripe = new DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalOutputReference(this, "stripe");
   public get stripe() {
     return this._stripe;
   }
 
   // stripe_privy - computed: true, optional: false, required: false
-  private _stripePrivy = new DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsStripePrivyOutputReference(this, "stripe_privy");
+  private _stripePrivy = new DataAwsccBedrockagentcorePaymentConnectorCredentialProviderConfigurationsPayPalOutputReference(this, "stripe_privy");
   public get stripePrivy() {
     return this._stripePrivy;
   }

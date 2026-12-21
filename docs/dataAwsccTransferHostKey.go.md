@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferHostKey.DataAwsccTransferHostKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferhostkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferhostkey"
 
 dataawscctransferhostkey.NewDataAwsccTransferHostKey(scope Construct, id *string, config DataAwsccTransferHostKeyConfig) DataAwsccTransferHostKey
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccTransferHostKey.DataAwsccTransferHostKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferhostkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferhostkey"
 
 dataawscctransferhostkey.DataAwsccTransferHostKey_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccTransferHostKey.DataAwsccTransferHostKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferhostkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferhostkey"
 
 dataawscctransferhostkey.DataAwsccTransferHostKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscctransferhostkey.DataAwsccTransferHostKey_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccTransferHostKey.DataAwsccTransferHostKey.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferhostkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferhostkey"
 
 dataawscctransferhostkey.DataAwsccTransferHostKey_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscctransferhostkey.DataAwsccTransferHostKey_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccTransferHostKey.DataAwsccTransferHostKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferhostkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferhostkey"
 
 dataawscctransferhostkey.DataAwsccTransferHostKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferHostKey.DataAwsccTransferHostKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferhostkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferhostkey"
 
 &dataawscctransferhostkey.DataAwsccTransferHostKeyConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferHostKey.DataAwsccTransferHostKeyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferhostkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferhostkey"
 
 &dataawscctransferhostkey.DataAwsccTransferHostKeyTags {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferho
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferHostKey.DataAwsccTransferHostKeyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferhostkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferhostkey"
 
 dataawscctransferhostkey.NewDataAwsccTransferHostKeyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccTransferHostKeyTagsList
 ```
@@ -1039,7 +1039,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferHostKey.DataAwsccTransferHostKeyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferhostkey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferhostkey"
 
 dataawscctransferhostkey.NewDataAwsccTransferHostKeyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccTransferHostKeyTagsOutputReference
 ```

@@ -155,91 +155,11 @@ export interface BedrockagentcorePolicyDefinitionPolicy {
 }
 
 export function bedrockagentcorePolicyDefinitionPolicyToTerraform(struct?: BedrockagentcorePolicyDefinitionPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    statement: cdktn.stringToTerraform(struct!.statement),
-  }
+  return bedrockagentcorePolicyDefinitionCedarToTerraform(struct);
 }
-
 
 export function bedrockagentcorePolicyDefinitionPolicyToHclTerraform(struct?: BedrockagentcorePolicyDefinitionPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    statement: {
-      value: cdktn.stringToHclTerraform(struct!.statement),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcorePolicyDefinitionPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePolicyDefinitionPolicy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._statement !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.statement = this._statement;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePolicyDefinitionPolicy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._statement = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._statement = value.statement;
-    }
-  }
-
-  // statement - computed: true, optional: true, required: false
-  private _statement?: string; 
-  public get statement() {
-    return this.getStringAttribute('statement');
-  }
-  public set statement(value: string) {
-    this._statement = value;
-  }
-  public resetStatement() {
-    this._statement = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statementInput() {
-    return this._statement;
-  }
+  return bedrockagentcorePolicyDefinitionCedarToHclTerraform(struct);
 }
 export interface BedrockagentcorePolicyDefinition {
   /**
@@ -263,7 +183,7 @@ export function bedrockagentcorePolicyDefinitionToTerraform(struct?: Bedrockagen
   }
   return {
     cedar: bedrockagentcorePolicyDefinitionCedarToTerraform(struct!.cedar),
-    policy: bedrockagentcorePolicyDefinitionPolicyToTerraform(struct!.policy),
+    policy: bedrockagentcorePolicyDefinitionCedarToTerraform(struct!.policy),
   }
 }
 
@@ -281,10 +201,10 @@ export function bedrockagentcorePolicyDefinitionToHclTerraform(struct?: Bedrocka
       storageClassType: "BedrockagentcorePolicyDefinitionCedar",
     },
     policy: {
-      value: bedrockagentcorePolicyDefinitionPolicyToHclTerraform(struct!.policy),
+      value: bedrockagentcorePolicyDefinitionCedarToHclTerraform(struct!.policy),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcorePolicyDefinitionPolicy",
+      storageClassType: "BedrockagentcorePolicyDefinitionCedar",
     },
   };
 
@@ -357,7 +277,7 @@ export class BedrockagentcorePolicyDefinitionOutputReference extends cdktn.Compl
   }
 
   // policy - computed: true, optional: true, required: false
-  private _policy = new BedrockagentcorePolicyDefinitionPolicyOutputReference(this, "policy");
+  private _policy = new BedrockagentcorePolicyDefinitionCedarOutputReference(this, "policy");
   public get policy() {
     return this._policy;
   }
@@ -368,7 +288,7 @@ export class BedrockagentcorePolicyDefinitionOutputReference extends cdktn.Compl
     this._policy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get policyInput() {
+  public get policyInput(): BedrockagentcorePolicyDefinitionPolicy | cdktn.IResolvable | undefined {
     return this._policy.internalValue;
   }
 }

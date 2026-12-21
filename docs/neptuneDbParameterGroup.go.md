@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneDbParameterGroup.NeptuneDbParameterGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbparametergroup"
 
 neptunedbparametergroup.NewNeptuneDbParameterGroup(scope Construct, id *string, config NeptuneDbParameterGroupConfig) NeptuneDbParameterGroup
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.neptuneDbParameterGroup.NeptuneDbParameterGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbparametergroup"
 
 neptunedbparametergroup.NeptuneDbParameterGroup_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.neptuneDbParameterGroup.NeptuneDbParameterGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbparametergroup"
 
 neptunedbparametergroup.NeptuneDbParameterGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ neptunedbparametergroup.NeptuneDbParameterGroup_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.neptuneDbParameterGroup.NeptuneDbParameterGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbparametergroup"
 
 neptunedbparametergroup.NeptuneDbParameterGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ neptunedbparametergroup.NeptuneDbParameterGroup_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.neptuneDbParameterGroup.NeptuneDbParameterGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbparametergroup"
 
 neptunedbparametergroup.NeptuneDbParameterGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptuneDbParameterGroup.NeptuneDbParameterGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbparametergroup"
 
 &neptunedbparametergroup.NeptuneDbParameterGroupConfig {
 	Connection: interface{},
@@ -1058,7 +1058,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptuneDbParameterGroup.NeptuneDbParameterGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbparametergroup"
 
 &neptunedbparametergroup.NeptuneDbParameterGroupTags {
 	Key: *string,
@@ -1114,7 +1114,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneDbParameterGroup.NeptuneDbParameterGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbparametergroup"
 
 neptunedbparametergroup.NewNeptuneDbParameterGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NeptuneDbParameterGroupTagsList
 ```
@@ -1274,7 +1274,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneDbParameterGroup.NeptuneDbParameterGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbparametergroup"
 
 neptunedbparametergroup.NewNeptuneDbParameterGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NeptuneDbParameterGroupTagsOutputReference
 ```

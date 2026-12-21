@@ -26,189 +26,31 @@ export interface DataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeig
 }
 
 export function dataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsToTerraform(struct?: DataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeights): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccLambdaWebFunctionEndpointRevisionWeightsToTerraform(struct);
 }
-
 
 export function dataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsToHclTerraform(struct?: DataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeights): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeights | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeights | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // revision_id - computed: true, optional: false, required: false
-  public get revisionId() {
-    return this.getStringAttribute('revision_id');
-  }
-
-  // weight - computed: true, optional: false, required: false
-  public get weight() {
-    return this.getNumberAttribute('weight');
-  }
-}
-
-export class DataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsOutputReference {
-    return new DataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccLambdaWebFunctionEndpointRevisionWeightsToHclTerraform(struct);
 }
 export interface DataAwsccLambdaWebFunctionEndpointRegionalEndpointsScalingConfig {
 }
 
 export function dataAwsccLambdaWebFunctionEndpointRegionalEndpointsScalingConfigToTerraform(struct?: DataAwsccLambdaWebFunctionEndpointRegionalEndpointsScalingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccLambdaWebFunctionEndpointScalingConfigToTerraform(struct);
 }
-
 
 export function dataAwsccLambdaWebFunctionEndpointRegionalEndpointsScalingConfigToHclTerraform(struct?: DataAwsccLambdaWebFunctionEndpointRegionalEndpointsScalingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccLambdaWebFunctionEndpointRegionalEndpointsScalingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccLambdaWebFunctionEndpointRegionalEndpointsScalingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccLambdaWebFunctionEndpointRegionalEndpointsScalingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max_environments - computed: true, optional: false, required: false
-  public get maxEnvironments() {
-    return this.getNumberAttribute('max_environments');
-  }
+  return dataAwsccLambdaWebFunctionEndpointScalingConfigToHclTerraform(struct);
 }
 export interface DataAwsccLambdaWebFunctionEndpointRegionalEndpointsThrottleConfig {
 }
 
 export function dataAwsccLambdaWebFunctionEndpointRegionalEndpointsThrottleConfigToTerraform(struct?: DataAwsccLambdaWebFunctionEndpointRegionalEndpointsThrottleConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccLambdaWebFunctionEndpointThrottleConfigToTerraform(struct);
 }
-
 
 export function dataAwsccLambdaWebFunctionEndpointRegionalEndpointsThrottleConfigToHclTerraform(struct?: DataAwsccLambdaWebFunctionEndpointRegionalEndpointsThrottleConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccLambdaWebFunctionEndpointRegionalEndpointsThrottleConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccLambdaWebFunctionEndpointRegionalEndpointsThrottleConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccLambdaWebFunctionEndpointRegionalEndpointsThrottleConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // rate_limit - computed: true, optional: false, required: false
-  public get rateLimit() {
-    return this.getNumberAttribute('rate_limit');
-  }
+  return dataAwsccLambdaWebFunctionEndpointThrottleConfigToHclTerraform(struct);
 }
 export interface DataAwsccLambdaWebFunctionEndpointRegionalEndpoints {
 }
@@ -271,13 +113,13 @@ export class DataAwsccLambdaWebFunctionEndpointRegionalEndpointsOutputReference 
   }
 
   // revision_weights - computed: true, optional: false, required: false
-  private _revisionWeights = new DataAwsccLambdaWebFunctionEndpointRegionalEndpointsRevisionWeightsList(this, "revision_weights", false);
+  private _revisionWeights = new DataAwsccLambdaWebFunctionEndpointRevisionWeightsList(this, "revision_weights", false);
   public get revisionWeights() {
     return this._revisionWeights;
   }
 
   // scaling_config - computed: true, optional: false, required: false
-  private _scalingConfig = new DataAwsccLambdaWebFunctionEndpointRegionalEndpointsScalingConfigOutputReference(this, "scaling_config");
+  private _scalingConfig = new DataAwsccLambdaWebFunctionEndpointScalingConfigOutputReference(this, "scaling_config");
   public get scalingConfig() {
     return this._scalingConfig;
   }
@@ -293,7 +135,7 @@ export class DataAwsccLambdaWebFunctionEndpointRegionalEndpointsOutputReference 
   }
 
   // throttle_config - computed: true, optional: false, required: false
-  private _throttleConfig = new DataAwsccLambdaWebFunctionEndpointRegionalEndpointsThrottleConfigOutputReference(this, "throttle_config");
+  private _throttleConfig = new DataAwsccLambdaWebFunctionEndpointThrottleConfigOutputReference(this, "throttle_config");
   public get throttleConfig() {
     return this._throttleConfig;
   }

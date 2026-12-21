@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPrompt.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 wisdomaiprompt.NewWisdomAiPrompt(scope Construct, id *string, config WisdomAiPromptConfig) WisdomAiPrompt
 ```
@@ -496,7 +496,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPrompt.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 wisdomaiprompt.WisdomAiPrompt_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPrompt.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 wisdomaiprompt.WisdomAiPrompt_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ wisdomaiprompt.WisdomAiPrompt_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPrompt.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 wisdomaiprompt.WisdomAiPrompt_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ wisdomaiprompt.WisdomAiPrompt_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPrompt.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 wisdomaiprompt.WisdomAiPrompt_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1060,7 +1060,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPromptConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 &wisdomaiprompt.WisdomAiPromptConfig {
 	Connection: interface{},
@@ -1072,12 +1072,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
 	Provisioners: *[]interface{},
 	ApiFormat: *string,
 	ModelId: *string,
-	TemplateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomAiPrompt.WisdomAiPromptTemplateConfiguration,
+	TemplateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomAiPrompt.WisdomAiPromptTemplateConfiguration,
 	TemplateType: *string,
 	Type: *string,
 	AssistantId: *string,
 	Description: *string,
-	InferenceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomAiPrompt.WisdomAiPromptInferenceConfiguration,
+	InferenceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomAiPrompt.WisdomAiPromptInferenceConfiguration,
 	Name: *string,
 	Tags: *map[string]*string,
 }
@@ -1302,7 +1302,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPromptInferenceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 &wisdomaiprompt.WisdomAiPromptInferenceConfiguration {
 	MaxTokensToSample: *f64,
@@ -1376,10 +1376,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPromptTemplateConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 &wisdomaiprompt.WisdomAiPromptTemplateConfiguration {
-	TextFullAiPromptEditTemplateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomAiPrompt.WisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfiguration,
+	TextFullAiPromptEditTemplateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomAiPrompt.WisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfiguration,
 }
 ```
 
@@ -1408,7 +1408,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 &wisdomaiprompt.WisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfiguration {
 	Text: *string,
@@ -1442,7 +1442,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPromptInferenceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 wisdomaiprompt.NewWisdomAiPromptInferenceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomAiPromptInferenceConfigurationOutputReference
 ```
@@ -1807,7 +1807,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPromptTemplateConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 wisdomaiprompt.NewWisdomAiPromptTemplateConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomAiPromptTemplateConfigurationOutputReference
 ```
@@ -2098,7 +2098,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiPrompt.WisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiprompt"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiprompt"
 
 wisdomaiprompt.NewWisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomAiPromptTemplateConfigurationTextFullAiPromptEditTemplateConfigurationOutputReference
 ```

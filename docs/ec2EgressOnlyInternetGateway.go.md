@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2EgressOnlyInternetGateway.Ec2EgressOnlyInternetGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2egressonlyinternetgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2egressonlyinternetgateway"
 
 ec2egressonlyinternetgateway.NewEc2EgressOnlyInternetGateway(scope Construct, id *string, config Ec2EgressOnlyInternetGatewayConfig) Ec2EgressOnlyInternetGateway
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2EgressOnlyInternetGateway.Ec2EgressOnlyInternetGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2egressonlyinternetgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2egressonlyinternetgateway"
 
 ec2egressonlyinternetgateway.Ec2EgressOnlyInternetGateway_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2EgressOnlyInternetGateway.Ec2EgressOnlyInternetGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2egressonlyinternetgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2egressonlyinternetgateway"
 
 ec2egressonlyinternetgateway.Ec2EgressOnlyInternetGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ ec2egressonlyinternetgateway.Ec2EgressOnlyInternetGateway_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2EgressOnlyInternetGateway.Ec2EgressOnlyInternetGateway.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2egressonlyinternetgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2egressonlyinternetgateway"
 
 ec2egressonlyinternetgateway.Ec2EgressOnlyInternetGateway_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ec2egressonlyinternetgateway.Ec2EgressOnlyInternetGateway_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2EgressOnlyInternetGateway.Ec2EgressOnlyInternetGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2egressonlyinternetgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2egressonlyinternetgateway"
 
 ec2egressonlyinternetgateway.Ec2EgressOnlyInternetGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -810,7 +810,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2EgressOnlyInternetGateway.Ec2EgressOnlyInternetGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2egressonlyinternetgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2egressonlyinternetgateway"
 
 &ec2egressonlyinternetgateway.Ec2EgressOnlyInternetGatewayConfig {
 	Connection: interface{},
@@ -944,7 +944,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2EgressOnlyInternetGateway.Ec2EgressOnlyInternetGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2egressonlyinternetgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2egressonlyinternetgateway"
 
 &ec2egressonlyinternetgateway.Ec2EgressOnlyInternetGatewayTags {
 	Key: *string,
@@ -992,7 +992,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2EgressOnlyInternetGateway.Ec2EgressOnlyInternetGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2egressonlyinternetgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2egressonlyinternetgateway"
 
 ec2egressonlyinternetgateway.NewEc2EgressOnlyInternetGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2EgressOnlyInternetGatewayTagsList
 ```
@@ -1152,7 +1152,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2EgressOnlyInternetGateway.Ec2EgressOnlyInternetGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2egressonlyinternetgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2egressonlyinternetgateway"
 
 ec2egressonlyinternetgateway.NewEc2EgressOnlyInternetGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2EgressOnlyInternetGatewayTagsOutputReference
 ```

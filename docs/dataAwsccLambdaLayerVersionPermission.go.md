@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersionPermission.DataAwsccLambdaLayerVersionPermission.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversionpermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversionpermission"
 
 dataawscclambdalayerversionpermission.NewDataAwsccLambdaLayerVersionPermission(scope Construct, id *string, config DataAwsccLambdaLayerVersionPermissionConfig) DataAwsccLambdaLayerVersionPermission
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersionPermission.DataAwsccLambdaLayerVersionPermission.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversionpermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversionpermission"
 
 dataawscclambdalayerversionpermission.DataAwsccLambdaLayerVersionPermission_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersionPermission.DataAwsccLambdaLayerVersionPermission.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversionpermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversionpermission"
 
 dataawscclambdalayerversionpermission.DataAwsccLambdaLayerVersionPermission_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclambdalayerversionpermission.DataAwsccLambdaLayerVersionPermission_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersionPermission.DataAwsccLambdaLayerVersionPermission.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversionpermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversionpermission"
 
 dataawscclambdalayerversionpermission.DataAwsccLambdaLayerVersionPermission_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclambdalayerversionpermission.DataAwsccLambdaLayerVersionPermission_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersionPermission.DataAwsccLambdaLayerVersionPermission.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversionpermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversionpermission"
 
 dataawscclambdalayerversionpermission.DataAwsccLambdaLayerVersionPermission_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaLayerVersionPermission.DataAwsccLambdaLayerVersionPermissionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdalayerversionpermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdalayerversionpermission"
 
 &dataawscclambdalayerversionpermission.DataAwsccLambdaLayerVersionPermissionConfig {
 	Connection: interface{},

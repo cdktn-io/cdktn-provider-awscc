@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftEventSubscription.RedshiftEventSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshifteventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshifteventsubscription"
 
 redshifteventsubscription.NewRedshiftEventSubscription(scope Construct, id *string, config RedshiftEventSubscriptionConfig) RedshiftEventSubscription
 ```
@@ -497,7 +497,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.redshiftEventSubscription.RedshiftEventSubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshifteventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshifteventsubscription"
 
 redshifteventsubscription.RedshiftEventSubscription_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.redshiftEventSubscription.RedshiftEventSubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshifteventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshifteventsubscription"
 
 redshifteventsubscription.RedshiftEventSubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ redshifteventsubscription.RedshiftEventSubscription_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.redshiftEventSubscription.RedshiftEventSubscription.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshifteventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshifteventsubscription"
 
 redshifteventsubscription.RedshiftEventSubscription_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ redshifteventsubscription.RedshiftEventSubscription_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.redshiftEventSubscription.RedshiftEventSubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshifteventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshifteventsubscription"
 
 redshifteventsubscription.RedshiftEventSubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1039,7 +1039,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftEventSubscription.RedshiftEventSubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshifteventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshifteventsubscription"
 
 &redshifteventsubscription.RedshiftEventSubscriptionConfig {
 	Connection: interface{},
@@ -1271,7 +1271,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftEventSubscription.RedshiftEventSubscriptionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshifteventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshifteventsubscription"
 
 &redshifteventsubscription.RedshiftEventSubscriptionTags {
 	Key: *string,
@@ -1327,7 +1327,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftEventSubscription.RedshiftEventSubscriptionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshifteventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshifteventsubscription"
 
 redshifteventsubscription.NewRedshiftEventSubscriptionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedshiftEventSubscriptionTagsList
 ```
@@ -1487,7 +1487,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftEventSubscription.RedshiftEventSubscriptionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshifteventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshifteventsubscription"
 
 redshifteventsubscription.NewRedshiftEventSubscriptionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedshiftEventSubscriptionTagsOutputReference
 ```

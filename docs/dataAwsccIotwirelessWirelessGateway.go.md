@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotwirelessWirelessGateway.DataAwsccIotwirelessWirelessGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelesswirelessgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelesswirelessgateway"
 
 dataawscciotwirelesswirelessgateway.NewDataAwsccIotwirelessWirelessGateway(scope Construct, id *string, config DataAwsccIotwirelessWirelessGatewayConfig) DataAwsccIotwirelessWirelessGateway
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotwirelessWirelessGateway.DataAwsccIotwirelessWirelessGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelesswirelessgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelesswirelessgateway"
 
 dataawscciotwirelesswirelessgateway.DataAwsccIotwirelessWirelessGateway_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotwirelessWirelessGateway.DataAwsccIotwirelessWirelessGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelesswirelessgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelesswirelessgateway"
 
 dataawscciotwirelesswirelessgateway.DataAwsccIotwirelessWirelessGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotwirelesswirelessgateway.DataAwsccIotwirelessWirelessGateway_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotwirelessWirelessGateway.DataAwsccIotwirelessWirelessGateway.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelesswirelessgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelesswirelessgateway"
 
 dataawscciotwirelesswirelessgateway.DataAwsccIotwirelessWirelessGateway_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotwirelesswirelessgateway.DataAwsccIotwirelessWirelessGateway_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotwirelessWirelessGateway.DataAwsccIotwirelessWirelessGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelesswirelessgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelesswirelessgateway"
 
 dataawscciotwirelesswirelessgateway.DataAwsccIotwirelessWirelessGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotwirelessWirelessGateway.DataAwsccIotwirelessWirelessGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelesswirelessgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelesswirelessgateway"
 
 &dataawscciotwirelesswirelessgateway.DataAwsccIotwirelessWirelessGatewayConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotwirelessWirelessGateway.DataAwsccIotwirelessWirelessGatewayLoRaWan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelesswirelessgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelesswirelessgateway"
 
 &dataawscciotwirelesswirelessgateway.DataAwsccIotwirelessWirelessGatewayLoRaWan {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwireles
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotwirelessWirelessGateway.DataAwsccIotwirelessWirelessGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelesswirelessgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelesswirelessgateway"
 
 &dataawscciotwirelesswirelessgateway.DataAwsccIotwirelessWirelessGatewayTags {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwireles
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotwirelessWirelessGateway.DataAwsccIotwirelessWirelessGatewayLoRaWanOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelesswirelessgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelesswirelessgateway"
 
 dataawscciotwirelesswirelessgateway.NewDataAwsccIotwirelessWirelessGatewayLoRaWanOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotwirelessWirelessGatewayLoRaWanOutputReference
 ```
@@ -1141,7 +1141,7 @@ func InternalValue() DataAwsccIotwirelessWirelessGatewayLoRaWan
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotwirelessWirelessGateway.DataAwsccIotwirelessWirelessGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelesswirelessgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelesswirelessgateway"
 
 dataawscciotwirelesswirelessgateway.NewDataAwsccIotwirelessWirelessGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotwirelessWirelessGatewayTagsList
 ```
@@ -1290,7 +1290,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotwirelessWirelessGateway.DataAwsccIotwirelessWirelessGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotwirelesswirelessgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/dataawscciotwirelesswirelessgateway"
 
 dataawscciotwirelesswirelessgateway.NewDataAwsccIotwirelessWirelessGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotwirelessWirelessGatewayTagsOutputReference
 ```

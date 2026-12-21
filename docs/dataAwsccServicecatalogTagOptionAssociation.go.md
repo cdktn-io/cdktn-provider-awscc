@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogTagOptionAssociation.DataAwsccServicecatalogTagOptionAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogtagoptionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogtagoptionassociation"
 
 dataawsccservicecatalogtagoptionassociation.NewDataAwsccServicecatalogTagOptionAssociation(scope Construct, id *string, config DataAwsccServicecatalogTagOptionAssociationConfig) DataAwsccServicecatalogTagOptionAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicecatalogTagOptionAssociation.DataAwsccServicecatalogTagOptionAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogtagoptionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogtagoptionassociation"
 
 dataawsccservicecatalogtagoptionassociation.DataAwsccServicecatalogTagOptionAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicecatalogTagOptionAssociation.DataAwsccServicecatalogTagOptionAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogtagoptionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogtagoptionassociation"
 
 dataawsccservicecatalogtagoptionassociation.DataAwsccServicecatalogTagOptionAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicecatalogtagoptionassociation.DataAwsccServicecatalogTagOptionAsso
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicecatalogTagOptionAssociation.DataAwsccServicecatalogTagOptionAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogtagoptionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogtagoptionassociation"
 
 dataawsccservicecatalogtagoptionassociation.DataAwsccServicecatalogTagOptionAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicecatalogtagoptionassociation.DataAwsccServicecatalogTagOptionAsso
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicecatalogTagOptionAssociation.DataAwsccServicecatalogTagOptionAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogtagoptionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogtagoptionassociation"
 
 dataawsccservicecatalogtagoptionassociation.DataAwsccServicecatalogTagOptionAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicecatalogTagOptionAssociation.DataAwsccServicecatalogTagOptionAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogtagoptionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogtagoptionassociation"
 
 &dataawsccservicecatalogtagoptionassociation.DataAwsccServicecatalogTagOptionAssociationConfig {
 	Connection: interface{},

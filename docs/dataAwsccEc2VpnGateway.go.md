@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VpnGateway.DataAwsccEc2VpnGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpngateway"
 
 dataawsccec2vpngateway.NewDataAwsccEc2VpnGateway(scope Construct, id *string, config DataAwsccEc2VpnGatewayConfig) DataAwsccEc2VpnGateway
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2VpnGateway.DataAwsccEc2VpnGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpngateway"
 
 dataawsccec2vpngateway.DataAwsccEc2VpnGateway_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2VpnGateway.DataAwsccEc2VpnGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpngateway"
 
 dataawsccec2vpngateway.DataAwsccEc2VpnGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2vpngateway.DataAwsccEc2VpnGateway_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2VpnGateway.DataAwsccEc2VpnGateway.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpngateway"
 
 dataawsccec2vpngateway.DataAwsccEc2VpnGateway_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2vpngateway.DataAwsccEc2VpnGateway_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2VpnGateway.DataAwsccEc2VpnGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpngateway"
 
 dataawsccec2vpngateway.DataAwsccEc2VpnGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2VpnGateway.DataAwsccEc2VpnGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpngateway"
 
 &dataawsccec2vpngateway.DataAwsccEc2VpnGatewayConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2VpnGateway.DataAwsccEc2VpnGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpngateway"
 
 &dataawsccec2vpngateway.DataAwsccEc2VpnGatewayTags {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpngate
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VpnGateway.DataAwsccEc2VpnGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpngateway"
 
 dataawsccec2vpngateway.NewDataAwsccEc2VpnGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2VpnGatewayTagsList
 ```
@@ -951,7 +951,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VpnGateway.DataAwsccEc2VpnGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpngateway"
 
 dataawsccec2vpngateway.NewDataAwsccEc2VpnGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2VpnGatewayTagsOutputReference
 ```

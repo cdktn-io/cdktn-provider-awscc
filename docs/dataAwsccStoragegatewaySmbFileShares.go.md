@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStoragegatewaySmbFileShares.DataAwsccStoragegatewaySmbFileShares.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaysmbfileshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaysmbfileshares"
 
 dataawsccstoragegatewaysmbfileshares.NewDataAwsccStoragegatewaySmbFileShares(scope Construct, id *string, config DataAwsccStoragegatewaySmbFileSharesConfig) DataAwsccStoragegatewaySmbFileShares
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccStoragegatewaySmbFileShares.DataAwsccStoragegatewaySmbFileShares.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaysmbfileshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaysmbfileshares"
 
 dataawsccstoragegatewaysmbfileshares.DataAwsccStoragegatewaySmbFileShares_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccStoragegatewaySmbFileShares.DataAwsccStoragegatewaySmbFileShares.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaysmbfileshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaysmbfileshares"
 
 dataawsccstoragegatewaysmbfileshares.DataAwsccStoragegatewaySmbFileShares_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccstoragegatewaysmbfileshares.DataAwsccStoragegatewaySmbFileShares_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccStoragegatewaySmbFileShares.DataAwsccStoragegatewaySmbFileShares.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaysmbfileshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaysmbfileshares"
 
 dataawsccstoragegatewaysmbfileshares.DataAwsccStoragegatewaySmbFileShares_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccstoragegatewaysmbfileshares.DataAwsccStoragegatewaySmbFileShares_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccStoragegatewaySmbFileShares.DataAwsccStoragegatewaySmbFileShares.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaysmbfileshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaysmbfileshares"
 
 dataawsccstoragegatewaysmbfileshares.DataAwsccStoragegatewaySmbFileShares_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccStoragegatewaySmbFileShares.DataAwsccStoragegatewaySmbFileSharesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstoragegatewaysmbfileshares"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/storagegateway/v3/dataawsccstoragegatewaysmbfileshares"
 
 &dataawsccstoragegatewaysmbfileshares.DataAwsccStoragegatewaySmbFileSharesConfig {
 	Connection: interface{},

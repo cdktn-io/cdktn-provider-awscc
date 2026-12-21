@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Snapshots.DataAwsccEc2Snapshots.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshots"
 
 dataawsccec2snapshots.NewDataAwsccEc2Snapshots(scope Construct, id *string, config DataAwsccEc2SnapshotsConfig) DataAwsccEc2Snapshots
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2Snapshots.DataAwsccEc2Snapshots.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshots"
 
 dataawsccec2snapshots.DataAwsccEc2Snapshots_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2Snapshots.DataAwsccEc2Snapshots.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshots"
 
 dataawsccec2snapshots.DataAwsccEc2Snapshots_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2snapshots.DataAwsccEc2Snapshots_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2Snapshots.DataAwsccEc2Snapshots.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshots"
 
 dataawsccec2snapshots.DataAwsccEc2Snapshots_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2snapshots.DataAwsccEc2Snapshots_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2Snapshots.DataAwsccEc2Snapshots.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshots"
 
 dataawsccec2snapshots.DataAwsccEc2Snapshots_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2Snapshots.DataAwsccEc2SnapshotsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2snapshots"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2snapshots"
 
 &dataawsccec2snapshots.DataAwsccEc2SnapshotsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncSourceApiAssociation.AppsyncSourceApiAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncsourceapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncsourceapiassociation"
 
 appsyncsourceapiassociation.NewAppsyncSourceApiAssociation(scope Construct, id *string, config AppsyncSourceApiAssociationConfig) AppsyncSourceApiAssociation
 ```
@@ -476,7 +476,7 @@ func ResetSourceApiIdentifier()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appsyncSourceApiAssociation.AppsyncSourceApiAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncsourceapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncsourceapiassociation"
 
 appsyncsourceapiassociation.AppsyncSourceApiAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appsyncSourceApiAssociation.AppsyncSourceApiAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncsourceapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncsourceapiassociation"
 
 appsyncsourceapiassociation.AppsyncSourceApiAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ appsyncsourceapiassociation.AppsyncSourceApiAssociation_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appsyncSourceApiAssociation.AppsyncSourceApiAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncsourceapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncsourceapiassociation"
 
 appsyncsourceapiassociation.AppsyncSourceApiAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ appsyncsourceapiassociation.AppsyncSourceApiAssociation_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appsyncSourceApiAssociation.AppsyncSourceApiAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncsourceapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncsourceapiassociation"
 
 appsyncsourceapiassociation.AppsyncSourceApiAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -963,7 +963,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appsyncSourceApiAssociation.AppsyncSourceApiAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncsourceapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncsourceapiassociation"
 
 &appsyncsourceapiassociation.AppsyncSourceApiAssociationConfig {
 	Connection: interface{},
@@ -975,7 +975,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncsourceapiass
 	Provisioners: *[]interface{},
 	Description: *string,
 	MergedApiIdentifier: *string,
-	SourceApiAssociationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appsyncSourceApiAssociation.AppsyncSourceApiAssociationSourceApiAssociationConfig,
+	SourceApiAssociationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3.appsyncSourceApiAssociation.AppsyncSourceApiAssociationSourceApiAssociationConfig,
 	SourceApiIdentifier: *string,
 }
 ```
@@ -1129,7 +1129,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appsyncSourceApiAssociation.AppsyncSourceApiAssociationSourceApiAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncsourceapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncsourceapiassociation"
 
 &appsyncsourceapiassociation.AppsyncSourceApiAssociationSourceApiAssociationConfig {
 	MergeType: *string,
@@ -1167,7 +1167,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncSourceApiAssociation.AppsyncSourceApiAssociationSourceApiAssociationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsyncsourceapiassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsyncsourceapiassociation"
 
 appsyncsourceapiassociation.NewAppsyncSourceApiAssociationSourceApiAssociationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppsyncSourceApiAssociationSourceApiAssociationConfigOutputReference
 ```

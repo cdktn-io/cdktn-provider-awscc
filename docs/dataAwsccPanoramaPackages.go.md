@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPanoramaPackages.DataAwsccPanoramaPackages.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpanoramapackages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/panorama/v3/dataawsccpanoramapackages"
 
 dataawsccpanoramapackages.NewDataAwsccPanoramaPackages(scope Construct, id *string, config DataAwsccPanoramaPackagesConfig) DataAwsccPanoramaPackages
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccPanoramaPackages.DataAwsccPanoramaPackages.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpanoramapackages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/panorama/v3/dataawsccpanoramapackages"
 
 dataawsccpanoramapackages.DataAwsccPanoramaPackages_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccPanoramaPackages.DataAwsccPanoramaPackages.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpanoramapackages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/panorama/v3/dataawsccpanoramapackages"
 
 dataawsccpanoramapackages.DataAwsccPanoramaPackages_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccpanoramapackages.DataAwsccPanoramaPackages_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccPanoramaPackages.DataAwsccPanoramaPackages.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpanoramapackages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/panorama/v3/dataawsccpanoramapackages"
 
 dataawsccpanoramapackages.DataAwsccPanoramaPackages_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccpanoramapackages.DataAwsccPanoramaPackages_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccPanoramaPackages.DataAwsccPanoramaPackages.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpanoramapackages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/panorama/v3/dataawsccpanoramapackages"
 
 dataawsccpanoramapackages.DataAwsccPanoramaPackages_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPanoramaPackages.DataAwsccPanoramaPackagesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpanoramapackages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/panorama/v3/dataawsccpanoramapackages"
 
 &dataawsccpanoramapackages.DataAwsccPanoramaPackagesConfig {
 	Connection: interface{},

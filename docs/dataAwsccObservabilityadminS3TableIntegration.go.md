@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 dataawsccobservabilityadmins3tableintegration.NewDataAwsccObservabilityadminS3TableIntegration(scope Construct, id *string, config DataAwsccObservabilityadminS3TableIntegrationConfig) DataAwsccObservabilityadminS3TableIntegration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 dataawsccobservabilityadmins3tableintegration.DataAwsccObservabilityadminS3TableIntegration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 dataawsccobservabilityadmins3tableintegration.DataAwsccObservabilityadminS3TableIntegration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccobservabilityadmins3tableintegration.DataAwsccObservabilityadminS3Table
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 dataawsccobservabilityadmins3tableintegration.DataAwsccObservabilityadminS3TableIntegration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccobservabilityadmins3tableintegration.DataAwsccObservabilityadminS3Table
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 dataawsccobservabilityadmins3tableintegration.DataAwsccObservabilityadminS3TableIntegration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 &dataawsccobservabilityadmins3tableintegration.DataAwsccObservabilityadminS3TableIntegrationConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegrationEncryption.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 &dataawsccobservabilityadmins3tableintegration.DataAwsccObservabilityadminS3TableIntegrationEncryption {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabil
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegrationLogSources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 &dataawsccobservabilityadmins3tableintegration.DataAwsccObservabilityadminS3TableIntegrationLogSources {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabil
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegrationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 &dataawsccobservabilityadmins3tableintegration.DataAwsccObservabilityadminS3TableIntegrationTags {
 
@@ -839,7 +839,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabil
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegrationEncryptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 dataawsccobservabilityadmins3tableintegration.NewDataAwsccObservabilityadminS3TableIntegrationEncryptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccObservabilityadminS3TableIntegrationEncryptionOutputReference
 ```
@@ -1110,7 +1110,7 @@ func InternalValue() DataAwsccObservabilityadminS3TableIntegrationEncryption
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegrationLogSourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 dataawsccobservabilityadmins3tableintegration.NewDataAwsccObservabilityadminS3TableIntegrationLogSourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccObservabilityadminS3TableIntegrationLogSourcesList
 ```
@@ -1259,7 +1259,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegrationLogSourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 dataawsccobservabilityadmins3tableintegration.NewDataAwsccObservabilityadminS3TableIntegrationLogSourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccObservabilityadminS3TableIntegrationLogSourcesOutputReference
 ```
@@ -1559,7 +1559,7 @@ func InternalValue() DataAwsccObservabilityadminS3TableIntegrationLogSources
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegrationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 dataawsccobservabilityadmins3tableintegration.NewDataAwsccObservabilityadminS3TableIntegrationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccObservabilityadminS3TableIntegrationTagsList
 ```
@@ -1708,7 +1708,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccObservabilityadminS3TableIntegration.DataAwsccObservabilityadminS3TableIntegrationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmins3tableintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmins3tableintegration"
 
 dataawsccobservabilityadmins3tableintegration.NewDataAwsccObservabilityadminS3TableIntegrationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccObservabilityadminS3TableIntegrationTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configdeliverychannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configdeliverychannel"
 
 configdeliverychannel.NewConfigDeliveryChannel(scope Construct, id *string, config ConfigDeliveryChannelConfig) ConfigDeliveryChannel
 ```
@@ -483,7 +483,7 @@ func ResetSnsTopicArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configdeliverychannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configdeliverychannel"
 
 configdeliverychannel.ConfigDeliveryChannel_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configdeliverychannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configdeliverychannel"
 
 configdeliverychannel.ConfigDeliveryChannel_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ configdeliverychannel.ConfigDeliveryChannel_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannel.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configdeliverychannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configdeliverychannel"
 
 configdeliverychannel.ConfigDeliveryChannel_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ configdeliverychannel.ConfigDeliveryChannel_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configdeliverychannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configdeliverychannel"
 
 configdeliverychannel.ConfigDeliveryChannel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -915,7 +915,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configdeliverychannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configdeliverychannel"
 
 &configdeliverychannel.ConfigDeliveryChannelConfig {
 	Connection: interface{},
@@ -926,7 +926,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configdeliverychann
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	S3BucketName: *string,
-	ConfigSnapshotDeliveryProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configDeliveryChannel.ConfigDeliveryChannelConfigSnapshotDeliveryProperties,
+	ConfigSnapshotDeliveryProperties: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configDeliveryChannel.ConfigDeliveryChannelConfigSnapshotDeliveryProperties,
 	Name: *string,
 	S3KeyPrefix: *string,
 	S3KmsKeyArn: *string,
@@ -1117,7 +1117,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannelConfigSnapshotDeliveryProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configdeliverychannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configdeliverychannel"
 
 &configdeliverychannel.ConfigDeliveryChannelConfigSnapshotDeliveryProperties {
 	DeliveryFrequency: *string,
@@ -1153,7 +1153,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannelConfigSnapshotDeliveryPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configdeliverychannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configdeliverychannel"
 
 configdeliverychannel.NewConfigDeliveryChannelConfigSnapshotDeliveryPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigDeliveryChannelConfigSnapshotDeliveryPropertiesOutputReference
 ```

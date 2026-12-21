@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.NewDataAwsccElasticloadbalancingproxyProxy(scope Construct, id *string, config DataAwsccElasticloadbalancingproxyProxyConfig) DataAwsccElasticloadbalancingproxyProxy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxy_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxy_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -451,9 +451,9 @@ Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.arn">Arn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.attributes">Attributes</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList">DataAwsccElasticloadbalancingproxyProxyAttributesList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.attributes">Attributes</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyTagsList">DataAwsccElasticloadbalancingproxyProxyTagsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.availabilityZones">AvailabilityZones</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAvailabilityZonesList">DataAwsccElasticloadbalancingproxyProxyAvailabilityZonesList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.configurationArchive">ConfigurationArchive</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference">DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.configurationArchive">ConfigurationArchive</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference">DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.configurationFile">ConfigurationFile</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference">DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.configurationMetadata">ConfigurationMetadata</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationMetadataOutputReference">DataAwsccElasticloadbalancingproxyProxyConfigurationMetadataOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.createdAt">CreatedAt</a></code> | <code>*string</code> | *No description.* |
@@ -609,10 +609,10 @@ func Arn() *string
 ##### `Attributes`<sup>Required</sup> <a name="Attributes" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.attributes"></a>
 
 ```go
-func Attributes() DataAwsccElasticloadbalancingproxyProxyAttributesList
+func Attributes() DataAwsccElasticloadbalancingproxyProxyTagsList
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList">DataAwsccElasticloadbalancingproxyProxyAttributesList</a>
+- *Type:* <a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyTagsList">DataAwsccElasticloadbalancingproxyProxyTagsList</a>
 
 ---
 
@@ -629,10 +629,10 @@ func AvailabilityZones() DataAwsccElasticloadbalancingproxyProxyAvailabilityZone
 ##### `ConfigurationArchive`<sup>Required</sup> <a name="ConfigurationArchive" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxy.property.configurationArchive"></a>
 
 ```go
-func ConfigurationArchive() DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference
+func ConfigurationArchive() DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference">DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference">DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference</a>
 
 ---
 
@@ -831,7 +831,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 &dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxyAttributes {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAvailabilityZones.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 &dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxyAvailabilityZones {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 &dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxyConfig {
 	Connection: interface{},
@@ -978,7 +978,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchive.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 &dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchive {
 
@@ -991,7 +991,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationFile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 &dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxyConfigurationFile {
 
@@ -1004,7 +1004,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 &dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxyConfigurationMetadata {
 
@@ -1017,7 +1017,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyIpAddressingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 &dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxyIpAddressingConfiguration {
 
@@ -1030,7 +1030,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 &dataawsccelasticloadbalancingproxyproxy.DataAwsccElasticloadbalancingproxyProxyTags {
 
@@ -1040,450 +1040,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloa
 
 ## Classes <a name="Classes" id="Classes"></a>
 
-### DataAwsccElasticloadbalancingproxyProxyAttributesList <a name="DataAwsccElasticloadbalancingproxyProxyAttributesList" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
-
-dataawsccelasticloadbalancingproxyproxy.NewDataAwsccElasticloadbalancingproxyProxyAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccElasticloadbalancingproxyProxyAttributesList
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.allWithMapKey"></a>
-
-```go
-func AllWithMapKey(mapKeyAttributeName *string) DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* *string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.get"></a>
-
-```go
-func Get(index *f64) DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.get.parameter.index"></a>
-
-- *Type:* *f64
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesList.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-
-### DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference <a name="DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
-
-dataawsccelasticloadbalancingproxyproxy.NewDataAwsccElasticloadbalancingproxyProxyAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>*f64</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* *f64
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* *bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.property.key">Key</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.property.value">Value</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributes">DataAwsccElasticloadbalancingproxyProxyAttributes</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.property.key"></a>
-
-```go
-func Key() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.property.value"></a>
-
-```go
-func Value() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() DataAwsccElasticloadbalancingproxyProxyAttributes
-```
-
-- *Type:* <a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAttributes">DataAwsccElasticloadbalancingproxyProxyAttributes</a>
-
----
-
-
 ### DataAwsccElasticloadbalancingproxyProxyAvailabilityZonesList <a name="DataAwsccElasticloadbalancingproxyProxyAvailabilityZonesList" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAvailabilityZonesList"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAvailabilityZonesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.NewDataAwsccElasticloadbalancingproxyProxyAvailabilityZonesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccElasticloadbalancingproxyProxyAvailabilityZonesList
 ```
@@ -1632,7 +1194,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyAvailabilityZonesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.NewDataAwsccElasticloadbalancingproxyProxyAvailabilityZonesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccElasticloadbalancingproxyProxyAvailabilityZonesOutputReference
 ```
@@ -1927,272 +1489,12 @@ func InternalValue() DataAwsccElasticloadbalancingproxyProxyAvailabilityZones
 ---
 
 
-### DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference <a name="DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
-
-dataawsccelasticloadbalancingproxyproxy.NewDataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.property.configurationBytes">ConfigurationBytes</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchive">DataAwsccElasticloadbalancingproxyProxyConfigurationArchive</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `ConfigurationBytes`<sup>Required</sup> <a name="ConfigurationBytes" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.property.configurationBytes"></a>
-
-```go
-func ConfigurationBytes() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() DataAwsccElasticloadbalancingproxyProxyConfigurationArchive
-```
-
-- *Type:* <a href="#@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationArchive">DataAwsccElasticloadbalancingproxyProxyConfigurationArchive</a>
-
----
-
-
 ### DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference <a name="DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.NewDataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference
 ```
@@ -2452,7 +1754,7 @@ func InternalValue() DataAwsccElasticloadbalancingproxyProxyConfigurationFile
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyConfigurationMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.NewDataAwsccElasticloadbalancingproxyProxyConfigurationMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElasticloadbalancingproxyProxyConfigurationMetadataOutputReference
 ```
@@ -2745,7 +2047,7 @@ func InternalValue() DataAwsccElasticloadbalancingproxyProxyConfigurationMetadat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyIpAddressingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.NewDataAwsccElasticloadbalancingproxyProxyIpAddressingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElasticloadbalancingproxyProxyIpAddressingConfigurationOutputReference
 ```
@@ -3016,7 +2318,7 @@ func InternalValue() DataAwsccElasticloadbalancingproxyProxyIpAddressingConfigur
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.NewDataAwsccElasticloadbalancingproxyProxyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccElasticloadbalancingproxyProxyTagsList
 ```
@@ -3165,7 +2467,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxy.DataAwsccElasticloadbalancingproxyProxyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticloadbalancingproxyproxy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingproxy/v3/dataawsccelasticloadbalancingproxyproxy"
 
 dataawsccelasticloadbalancingproxyproxy.NewDataAwsccElasticloadbalancingproxyProxyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccElasticloadbalancingproxyProxyTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpngateway"
 
 ec2vpngateway.NewEc2VpnGateway(scope Construct, id *string, config Ec2VpnGatewayConfig) Ec2VpnGateway
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpngateway"
 
 ec2vpngateway.Ec2VpnGateway_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpngateway"
 
 ec2vpngateway.Ec2VpnGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ ec2vpngateway.Ec2VpnGateway_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGateway.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpngateway"
 
 ec2vpngateway.Ec2VpnGateway_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ ec2vpngateway.Ec2VpnGateway_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpngateway"
 
 ec2vpngateway.Ec2VpnGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -839,7 +839,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpngateway"
 
 &ec2vpngateway.Ec2VpnGatewayConfig {
 	Connection: interface{},
@@ -989,7 +989,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpngateway"
 
 &ec2vpngateway.Ec2VpnGatewayTags {
 	Key: *string,
@@ -1041,7 +1041,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpngateway"
 
 ec2vpngateway.NewEc2VpnGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2VpnGatewayTagsList
 ```
@@ -1201,7 +1201,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpngateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpngateway"
 
 ec2vpngateway.NewEc2VpnGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2VpnGatewayTagsOutputReference
 ```

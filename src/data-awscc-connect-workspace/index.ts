@@ -800,525 +800,81 @@ export interface DataAwsccConnectWorkspaceThemeLightPaletteCanvas {
 }
 
 export function dataAwsccConnectWorkspaceThemeLightPaletteCanvasToTerraform(struct?: DataAwsccConnectWorkspaceThemeLightPaletteCanvas): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectWorkspaceThemeDarkPaletteCanvasToTerraform(struct);
 }
-
 
 export function dataAwsccConnectWorkspaceThemeLightPaletteCanvasToHclTerraform(struct?: DataAwsccConnectWorkspaceThemeLightPaletteCanvas): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectWorkspaceThemeLightPaletteCanvasOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectWorkspaceThemeLightPaletteCanvas | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectWorkspaceThemeLightPaletteCanvas | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // active_background - computed: true, optional: false, required: false
-  public get activeBackground() {
-    return this.getStringAttribute('active_background');
-  }
-
-  // container_background - computed: true, optional: false, required: false
-  public get containerBackground() {
-    return this.getStringAttribute('container_background');
-  }
-
-  // page_background - computed: true, optional: false, required: false
-  public get pageBackground() {
-    return this.getStringAttribute('page_background');
-  }
+  return dataAwsccConnectWorkspaceThemeDarkPaletteCanvasToHclTerraform(struct);
 }
 export interface DataAwsccConnectWorkspaceThemeLightPaletteHeader {
 }
 
 export function dataAwsccConnectWorkspaceThemeLightPaletteHeaderToTerraform(struct?: DataAwsccConnectWorkspaceThemeLightPaletteHeader): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectWorkspaceThemeDarkPaletteHeaderToTerraform(struct);
 }
-
 
 export function dataAwsccConnectWorkspaceThemeLightPaletteHeaderToHclTerraform(struct?: DataAwsccConnectWorkspaceThemeLightPaletteHeader): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectWorkspaceThemeLightPaletteHeaderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectWorkspaceThemeLightPaletteHeader | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectWorkspaceThemeLightPaletteHeader | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // invert_actions_colors - computed: true, optional: false, required: false
-  public get invertActionsColors() {
-    return this.getBooleanAttribute('invert_actions_colors');
-  }
-
-  // text - computed: true, optional: false, required: false
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-
-  // text_hover - computed: true, optional: false, required: false
-  public get textHover() {
-    return this.getStringAttribute('text_hover');
-  }
+  return dataAwsccConnectWorkspaceThemeDarkPaletteHeaderToHclTerraform(struct);
 }
 export interface DataAwsccConnectWorkspaceThemeLightPaletteNavigation {
 }
 
 export function dataAwsccConnectWorkspaceThemeLightPaletteNavigationToTerraform(struct?: DataAwsccConnectWorkspaceThemeLightPaletteNavigation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectWorkspaceThemeDarkPaletteNavigationToTerraform(struct);
 }
-
 
 export function dataAwsccConnectWorkspaceThemeLightPaletteNavigationToHclTerraform(struct?: DataAwsccConnectWorkspaceThemeLightPaletteNavigation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectWorkspaceThemeLightPaletteNavigationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectWorkspaceThemeLightPaletteNavigation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectWorkspaceThemeLightPaletteNavigation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // invert_actions_colors - computed: true, optional: false, required: false
-  public get invertActionsColors() {
-    return this.getBooleanAttribute('invert_actions_colors');
-  }
-
-  // text - computed: true, optional: false, required: false
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-
-  // text_active - computed: true, optional: false, required: false
-  public get textActive() {
-    return this.getStringAttribute('text_active');
-  }
-
-  // text_background_active - computed: true, optional: false, required: false
-  public get textBackgroundActive() {
-    return this.getStringAttribute('text_background_active');
-  }
-
-  // text_background_hover - computed: true, optional: false, required: false
-  public get textBackgroundHover() {
-    return this.getStringAttribute('text_background_hover');
-  }
-
-  // text_hover - computed: true, optional: false, required: false
-  public get textHover() {
-    return this.getStringAttribute('text_hover');
-  }
+  return dataAwsccConnectWorkspaceThemeDarkPaletteNavigationToHclTerraform(struct);
 }
 export interface DataAwsccConnectWorkspaceThemeLightPalettePrimary {
 }
 
 export function dataAwsccConnectWorkspaceThemeLightPalettePrimaryToTerraform(struct?: DataAwsccConnectWorkspaceThemeLightPalettePrimary): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectWorkspaceThemeDarkPalettePrimaryToTerraform(struct);
 }
-
 
 export function dataAwsccConnectWorkspaceThemeLightPalettePrimaryToHclTerraform(struct?: DataAwsccConnectWorkspaceThemeLightPalettePrimary): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectWorkspaceThemeLightPalettePrimaryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectWorkspaceThemeLightPalettePrimary | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectWorkspaceThemeLightPalettePrimary | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // active - computed: true, optional: false, required: false
-  public get active() {
-    return this.getStringAttribute('active');
-  }
-
-  // contrast_text - computed: true, optional: false, required: false
-  public get contrastText() {
-    return this.getStringAttribute('contrast_text');
-  }
-
-  // default - computed: true, optional: false, required: false
-  public get default() {
-    return this.getStringAttribute('default');
-  }
+  return dataAwsccConnectWorkspaceThemeDarkPalettePrimaryToHclTerraform(struct);
 }
 export interface DataAwsccConnectWorkspaceThemeLightPalette {
 }
 
 export function dataAwsccConnectWorkspaceThemeLightPaletteToTerraform(struct?: DataAwsccConnectWorkspaceThemeLightPalette): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectWorkspaceThemeDarkPaletteToTerraform(struct);
 }
-
 
 export function dataAwsccConnectWorkspaceThemeLightPaletteToHclTerraform(struct?: DataAwsccConnectWorkspaceThemeLightPalette): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectWorkspaceThemeLightPaletteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectWorkspaceThemeLightPalette | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectWorkspaceThemeLightPalette | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // canvas - computed: true, optional: false, required: false
-  private _canvas = new DataAwsccConnectWorkspaceThemeLightPaletteCanvasOutputReference(this, "canvas");
-  public get canvas() {
-    return this._canvas;
-  }
-
-  // header - computed: true, optional: false, required: false
-  private _header = new DataAwsccConnectWorkspaceThemeLightPaletteHeaderOutputReference(this, "header");
-  public get header() {
-    return this._header;
-  }
-
-  // navigation - computed: true, optional: false, required: false
-  private _navigation = new DataAwsccConnectWorkspaceThemeLightPaletteNavigationOutputReference(this, "navigation");
-  public get navigation() {
-    return this._navigation;
-  }
-
-  // primary - computed: true, optional: false, required: false
-  private _primary = new DataAwsccConnectWorkspaceThemeLightPalettePrimaryOutputReference(this, "primary");
-  public get primary() {
-    return this._primary;
-  }
+  return dataAwsccConnectWorkspaceThemeDarkPaletteToHclTerraform(struct);
 }
 export interface DataAwsccConnectWorkspaceThemeLightTypographyFontFamily {
 }
 
 export function dataAwsccConnectWorkspaceThemeLightTypographyFontFamilyToTerraform(struct?: DataAwsccConnectWorkspaceThemeLightTypographyFontFamily): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectWorkspaceThemeDarkTypographyFontFamilyToTerraform(struct);
 }
-
 
 export function dataAwsccConnectWorkspaceThemeLightTypographyFontFamilyToHclTerraform(struct?: DataAwsccConnectWorkspaceThemeLightTypographyFontFamily): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectWorkspaceThemeLightTypographyFontFamilyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectWorkspaceThemeLightTypographyFontFamily | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectWorkspaceThemeLightTypographyFontFamily | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // default - computed: true, optional: false, required: false
-  public get default() {
-    return this.getStringAttribute('default');
-  }
+  return dataAwsccConnectWorkspaceThemeDarkTypographyFontFamilyToHclTerraform(struct);
 }
 export interface DataAwsccConnectWorkspaceThemeLightTypography {
 }
 
 export function dataAwsccConnectWorkspaceThemeLightTypographyToTerraform(struct?: DataAwsccConnectWorkspaceThemeLightTypography): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectWorkspaceThemeDarkTypographyToTerraform(struct);
 }
-
 
 export function dataAwsccConnectWorkspaceThemeLightTypographyToHclTerraform(struct?: DataAwsccConnectWorkspaceThemeLightTypography): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectWorkspaceThemeLightTypographyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectWorkspaceThemeLightTypography | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectWorkspaceThemeLightTypography | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  private _fontFamily = new DataAwsccConnectWorkspaceThemeLightTypographyFontFamilyOutputReference(this, "font_family");
-  public get fontFamily() {
-    return this._fontFamily;
-  }
+  return dataAwsccConnectWorkspaceThemeDarkTypographyToHclTerraform(struct);
 }
 export interface DataAwsccConnectWorkspaceThemeLight {
 }
 
 export function dataAwsccConnectWorkspaceThemeLightToTerraform(struct?: DataAwsccConnectWorkspaceThemeLight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectWorkspaceThemeDarkToTerraform(struct);
 }
-
 
 export function dataAwsccConnectWorkspaceThemeLightToHclTerraform(struct?: DataAwsccConnectWorkspaceThemeLight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectWorkspaceThemeLightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectWorkspaceThemeLight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectWorkspaceThemeLight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // palette - computed: true, optional: false, required: false
-  private _palette = new DataAwsccConnectWorkspaceThemeLightPaletteOutputReference(this, "palette");
-  public get palette() {
-    return this._palette;
-  }
-
-  // typography - computed: true, optional: false, required: false
-  private _typography = new DataAwsccConnectWorkspaceThemeLightTypographyOutputReference(this, "typography");
-  public get typography() {
-    return this._typography;
-  }
+  return dataAwsccConnectWorkspaceThemeDarkToHclTerraform(struct);
 }
 export interface DataAwsccConnectWorkspaceTheme {
 }
@@ -1376,7 +932,7 @@ export class DataAwsccConnectWorkspaceThemeOutputReference extends cdktn.Complex
   }
 
   // light - computed: true, optional: false, required: false
-  private _light = new DataAwsccConnectWorkspaceThemeLightOutputReference(this, "light");
+  private _light = new DataAwsccConnectWorkspaceThemeDarkOutputReference(this, "light");
   public get light() {
     return this._light;
   }

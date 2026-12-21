@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2SecurityGroupVpcAssociation.Ec2SecurityGroupVpcAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroupvpcassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroupvpcassociation"
 
 ec2securitygroupvpcassociation.NewEc2SecurityGroupVpcAssociation(scope Construct, id *string, config Ec2SecurityGroupVpcAssociationConfig) Ec2SecurityGroupVpcAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2SecurityGroupVpcAssociation.Ec2SecurityGroupVpcAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroupvpcassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroupvpcassociation"
 
 ec2securitygroupvpcassociation.Ec2SecurityGroupVpcAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2SecurityGroupVpcAssociation.Ec2SecurityGroupVpcAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroupvpcassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroupvpcassociation"
 
 ec2securitygroupvpcassociation.Ec2SecurityGroupVpcAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ ec2securitygroupvpcassociation.Ec2SecurityGroupVpcAssociation_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2SecurityGroupVpcAssociation.Ec2SecurityGroupVpcAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroupvpcassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroupvpcassociation"
 
 ec2securitygroupvpcassociation.Ec2SecurityGroupVpcAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ec2securitygroupvpcassociation.Ec2SecurityGroupVpcAssociation_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2SecurityGroupVpcAssociation.Ec2SecurityGroupVpcAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroupvpcassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroupvpcassociation"
 
 ec2securitygroupvpcassociation.Ec2SecurityGroupVpcAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -812,7 +812,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2SecurityGroupVpcAssociation.Ec2SecurityGroupVpcAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroupvpcassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroupvpcassociation"
 
 &ec2securitygroupvpcassociation.Ec2SecurityGroupVpcAssociationConfig {
 	Connection: interface{},

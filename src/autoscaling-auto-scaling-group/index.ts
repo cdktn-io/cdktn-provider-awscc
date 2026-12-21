@@ -2232,149 +2232,11 @@ export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLa
 }
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecificationToTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    launch_template_id: cdktn.stringToTerraform(struct!.launchTemplateId),
-    launch_template_name: cdktn.stringToTerraform(struct!.launchTemplateName),
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+  return autoscalingAutoScalingGroupLaunchTemplateToTerraform(struct);
 }
-
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecificationToHclTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    launch_template_id: {
-      value: cdktn.stringToHclTerraform(struct!.launchTemplateId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    launch_template_name: {
-      value: cdktn.stringToHclTerraform(struct!.launchTemplateName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecificationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecification | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._launchTemplateId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.launchTemplateId = this._launchTemplateId;
-    }
-    if (this._launchTemplateName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.launchTemplateName = this._launchTemplateName;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecification | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._launchTemplateId = undefined;
-      this._launchTemplateName = undefined;
-      this._version = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._launchTemplateId = value.launchTemplateId;
-      this._launchTemplateName = value.launchTemplateName;
-      this._version = value.version;
-    }
-  }
-
-  // launch_template_id - computed: true, optional: true, required: false
-  private _launchTemplateId?: string; 
-  public get launchTemplateId() {
-    return this.getStringAttribute('launch_template_id');
-  }
-  public set launchTemplateId(value: string) {
-    this._launchTemplateId = value;
-  }
-  public resetLaunchTemplateId() {
-    this._launchTemplateId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get launchTemplateIdInput() {
-    return this._launchTemplateId;
-  }
-
-  // launch_template_name - computed: true, optional: true, required: false
-  private _launchTemplateName?: string; 
-  public get launchTemplateName() {
-    return this.getStringAttribute('launch_template_name');
-  }
-  public set launchTemplateName(value: string) {
-    this._launchTemplateName = value;
-  }
-  public resetLaunchTemplateName() {
-    this._launchTemplateName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get launchTemplateNameInput() {
-    return this._launchTemplateName;
-  }
-
-  // version - computed: true, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+  return autoscalingAutoScalingGroupLaunchTemplateToHclTerraform(struct);
 }
 export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCount {
   /**
@@ -2392,120 +2254,11 @@ export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOv
 }
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCountToTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCountToHclTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCount | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCount | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiB {
   /**
@@ -2523,120 +2276,11 @@ export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOv
 }
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiBToTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiB | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiBToHclTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiB | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiBOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiB | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiB | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbps {
   /**
@@ -2654,120 +2298,11 @@ export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOv
 }
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbpsToTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbpsToHclTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbpsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbps | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbps | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselinePerformanceFactorsCpuReferences {
   /**
@@ -3109,120 +2644,11 @@ export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOv
 }
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpuToTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpu | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpuToHclTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpu | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpuOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpu | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpu | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiB {
   /**
@@ -3371,120 +2797,11 @@ export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOv
 }
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbpsToTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbpsToHclTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbpsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbps | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbps | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCount {
   /**
@@ -3502,120 +2819,11 @@ export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOv
 }
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCountToTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCountToHclTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCount | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCount | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGb {
   /**
@@ -3633,120 +2841,11 @@ export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOv
 }
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGbToTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGb | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGbToHclTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGb | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGbOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGb | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGb | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCount {
   /**
@@ -3764,120 +2863,11 @@ export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOv
 }
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCountToTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCountToHclTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCount | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCount | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirements {
   /**
@@ -4102,14 +3092,14 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOve
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    accelerator_count: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCountToTerraform(struct!.acceleratorCount),
+    accelerator_count: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.acceleratorCount),
     accelerator_manufacturers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.acceleratorManufacturers),
     accelerator_names: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.acceleratorNames),
-    accelerator_total_memory_mi_b: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiBToTerraform(struct!.acceleratorTotalMemoryMiB),
+    accelerator_total_memory_mi_b: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.acceleratorTotalMemoryMiB),
     accelerator_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.acceleratorTypes),
     allowed_instance_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedInstanceTypes),
     bare_metal: cdktn.stringToTerraform(struct!.bareMetal),
-    baseline_ebs_bandwidth_mbps: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbpsToTerraform(struct!.baselineEbsBandwidthMbps),
+    baseline_ebs_bandwidth_mbps: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.baselineEbsBandwidthMbps),
     baseline_performance_factors: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselinePerformanceFactorsToTerraform(struct!.baselinePerformanceFactors),
     burstable_performance: cdktn.stringToTerraform(struct!.burstablePerformance),
     cpu_manufacturers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.cpuManufacturers),
@@ -4118,15 +3108,15 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOve
     local_storage: cdktn.stringToTerraform(struct!.localStorage),
     local_storage_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.localStorageTypes),
     max_spot_price_as_percentage_of_optimal_on_demand_price: cdktn.numberToTerraform(struct!.maxSpotPriceAsPercentageOfOptimalOnDemandPrice),
-    memory_gi_b_per_v_cpu: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpuToTerraform(struct!.memoryGiBPerVCpu),
+    memory_gi_b_per_v_cpu: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.memoryGiBPerVCpu),
     memory_mi_b: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.memoryMiB),
-    network_bandwidth_gbps: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbpsToTerraform(struct!.networkBandwidthGbps),
-    network_interface_count: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCountToTerraform(struct!.networkInterfaceCount),
+    network_bandwidth_gbps: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.networkBandwidthGbps),
+    network_interface_count: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.networkInterfaceCount),
     on_demand_max_price_percentage_over_lowest_price: cdktn.numberToTerraform(struct!.onDemandMaxPricePercentageOverLowestPrice),
     require_hibernate_support: cdktn.booleanToTerraform(struct!.requireHibernateSupport),
     spot_max_price_percentage_over_lowest_price: cdktn.numberToTerraform(struct!.spotMaxPricePercentageOverLowestPrice),
-    total_local_storage_gb: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGbToTerraform(struct!.totalLocalStorageGb),
-    v_cpu_count: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCountToTerraform(struct!.vCpuCount),
+    total_local_storage_gb: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.totalLocalStorageGb),
+    v_cpu_count: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.vCpuCount),
   }
 }
 
@@ -4138,10 +3128,10 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOve
   }
   const attrs = {
     accelerator_count: {
-      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCountToHclTerraform(struct!.acceleratorCount),
+      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.acceleratorCount),
       isBlock: true,
       type: "struct",
-      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCount",
+      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiB",
     },
     accelerator_manufacturers: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.acceleratorManufacturers),
@@ -4156,10 +3146,10 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOve
       storageClassType: "stringList",
     },
     accelerator_total_memory_mi_b: {
-      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiBToHclTerraform(struct!.acceleratorTotalMemoryMiB),
+      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.acceleratorTotalMemoryMiB),
       isBlock: true,
       type: "struct",
-      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiB",
+      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiB",
     },
     accelerator_types: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.acceleratorTypes),
@@ -4180,10 +3170,10 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOve
       storageClassType: "string",
     },
     baseline_ebs_bandwidth_mbps: {
-      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbpsToHclTerraform(struct!.baselineEbsBandwidthMbps),
+      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.baselineEbsBandwidthMbps),
       isBlock: true,
       type: "struct",
-      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbps",
+      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiB",
     },
     baseline_performance_factors: {
       value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselinePerformanceFactorsToHclTerraform(struct!.baselinePerformanceFactors),
@@ -4234,10 +3224,10 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOve
       storageClassType: "number",
     },
     memory_gi_b_per_v_cpu: {
-      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpuToHclTerraform(struct!.memoryGiBPerVCpu),
+      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.memoryGiBPerVCpu),
       isBlock: true,
       type: "struct",
-      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpu",
+      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiB",
     },
     memory_mi_b: {
       value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.memoryMiB),
@@ -4246,16 +3236,16 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOve
       storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiB",
     },
     network_bandwidth_gbps: {
-      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbpsToHclTerraform(struct!.networkBandwidthGbps),
+      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.networkBandwidthGbps),
       isBlock: true,
       type: "struct",
-      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbps",
+      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiB",
     },
     network_interface_count: {
-      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCountToHclTerraform(struct!.networkInterfaceCount),
+      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.networkInterfaceCount),
       isBlock: true,
       type: "struct",
-      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCount",
+      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiB",
     },
     on_demand_max_price_percentage_over_lowest_price: {
       value: cdktn.numberToHclTerraform(struct!.onDemandMaxPricePercentageOverLowestPrice),
@@ -4276,16 +3266,16 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOve
       storageClassType: "number",
     },
     total_local_storage_gb: {
-      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGbToHclTerraform(struct!.totalLocalStorageGb),
+      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.totalLocalStorageGb),
       isBlock: true,
       type: "struct",
-      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGb",
+      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiB",
     },
     v_cpu_count: {
-      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCountToHclTerraform(struct!.vCpuCount),
+      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.vCpuCount),
       isBlock: true,
       type: "struct",
-      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCount",
+      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiB",
     },
   };
 
@@ -4480,7 +3470,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
   }
 
   // accelerator_count - computed: true, optional: true, required: false
-  private _acceleratorCount = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCountOutputReference(this, "accelerator_count");
+  private _acceleratorCount = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBOutputReference(this, "accelerator_count");
   public get acceleratorCount() {
     return this._acceleratorCount;
   }
@@ -4491,7 +3481,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
     this._acceleratorCount.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get acceleratorCountInput() {
+  public get acceleratorCountInput(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorCount | cdktn.IResolvable | undefined {
     return this._acceleratorCount.internalValue;
   }
 
@@ -4528,7 +3518,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
   }
 
   // accelerator_total_memory_mi_b - computed: true, optional: true, required: false
-  private _acceleratorTotalMemoryMiB = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiBOutputReference(this, "accelerator_total_memory_mi_b");
+  private _acceleratorTotalMemoryMiB = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBOutputReference(this, "accelerator_total_memory_mi_b");
   public get acceleratorTotalMemoryMiB() {
     return this._acceleratorTotalMemoryMiB;
   }
@@ -4539,7 +3529,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
     this._acceleratorTotalMemoryMiB.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get acceleratorTotalMemoryMiBInput() {
+  public get acceleratorTotalMemoryMiBInput(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsAcceleratorTotalMemoryMiB | cdktn.IResolvable | undefined {
     return this._acceleratorTotalMemoryMiB.internalValue;
   }
 
@@ -4592,7 +3582,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
   }
 
   // baseline_ebs_bandwidth_mbps - computed: true, optional: true, required: false
-  private _baselineEbsBandwidthMbps = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbpsOutputReference(this, "baseline_ebs_bandwidth_mbps");
+  private _baselineEbsBandwidthMbps = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBOutputReference(this, "baseline_ebs_bandwidth_mbps");
   public get baselineEbsBandwidthMbps() {
     return this._baselineEbsBandwidthMbps;
   }
@@ -4603,7 +3593,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
     this._baselineEbsBandwidthMbps.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get baselineEbsBandwidthMbpsInput() {
+  public get baselineEbsBandwidthMbpsInput(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsBaselineEbsBandwidthMbps | cdktn.IResolvable | undefined {
     return this._baselineEbsBandwidthMbps.internalValue;
   }
 
@@ -4736,7 +3726,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
   }
 
   // memory_gi_b_per_v_cpu - computed: true, optional: true, required: false
-  private _memoryGiBPerVCpu = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpuOutputReference(this, "memory_gi_b_per_v_cpu");
+  private _memoryGiBPerVCpu = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBOutputReference(this, "memory_gi_b_per_v_cpu");
   public get memoryGiBPerVCpu() {
     return this._memoryGiBPerVCpu;
   }
@@ -4747,7 +3737,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
     this._memoryGiBPerVCpu.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get memoryGiBPerVCpuInput() {
+  public get memoryGiBPerVCpuInput(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryGiBPerVCpu | cdktn.IResolvable | undefined {
     return this._memoryGiBPerVCpu.internalValue;
   }
 
@@ -4768,7 +3758,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
   }
 
   // network_bandwidth_gbps - computed: true, optional: true, required: false
-  private _networkBandwidthGbps = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbpsOutputReference(this, "network_bandwidth_gbps");
+  private _networkBandwidthGbps = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBOutputReference(this, "network_bandwidth_gbps");
   public get networkBandwidthGbps() {
     return this._networkBandwidthGbps;
   }
@@ -4779,12 +3769,12 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
     this._networkBandwidthGbps.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get networkBandwidthGbpsInput() {
+  public get networkBandwidthGbpsInput(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkBandwidthGbps | cdktn.IResolvable | undefined {
     return this._networkBandwidthGbps.internalValue;
   }
 
   // network_interface_count - computed: true, optional: true, required: false
-  private _networkInterfaceCount = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCountOutputReference(this, "network_interface_count");
+  private _networkInterfaceCount = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBOutputReference(this, "network_interface_count");
   public get networkInterfaceCount() {
     return this._networkInterfaceCount;
   }
@@ -4795,7 +3785,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
     this._networkInterfaceCount.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get networkInterfaceCountInput() {
+  public get networkInterfaceCountInput(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsNetworkInterfaceCount | cdktn.IResolvable | undefined {
     return this._networkInterfaceCount.internalValue;
   }
 
@@ -4848,7 +3838,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
   }
 
   // total_local_storage_gb - computed: true, optional: true, required: false
-  private _totalLocalStorageGb = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGbOutputReference(this, "total_local_storage_gb");
+  private _totalLocalStorageGb = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBOutputReference(this, "total_local_storage_gb");
   public get totalLocalStorageGb() {
     return this._totalLocalStorageGb;
   }
@@ -4859,12 +3849,12 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
     this._totalLocalStorageGb.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get totalLocalStorageGbInput() {
+  public get totalLocalStorageGbInput(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsTotalLocalStorageGb | cdktn.IResolvable | undefined {
     return this._totalLocalStorageGb.internalValue;
   }
 
   // v_cpu_count - computed: true, optional: true, required: false
-  private _vCpuCount = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCountOutputReference(this, "v_cpu_count");
+  private _vCpuCount = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsMemoryMiBOutputReference(this, "v_cpu_count");
   public get vCpuCount() {
     return this._vCpuCount;
   }
@@ -4875,7 +3865,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
     this._vCpuCount.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vCpuCountInput() {
+  public get vCpuCountInput(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsVCpuCount | cdktn.IResolvable | undefined {
     return this._vCpuCount.internalValue;
   }
 }
@@ -4905,149 +3895,11 @@ export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOv
 }
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecificationToTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    launch_template_id: cdktn.stringToTerraform(struct!.launchTemplateId),
-    launch_template_name: cdktn.stringToTerraform(struct!.launchTemplateName),
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+  return autoscalingAutoScalingGroupLaunchTemplateToTerraform(struct);
 }
-
 
 export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecificationToHclTerraform(struct?: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    launch_template_id: {
-      value: cdktn.stringToHclTerraform(struct!.launchTemplateId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    launch_template_name: {
-      value: cdktn.stringToHclTerraform(struct!.launchTemplateName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecificationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecification | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._launchTemplateId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.launchTemplateId = this._launchTemplateId;
-    }
-    if (this._launchTemplateName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.launchTemplateName = this._launchTemplateName;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecification | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._launchTemplateId = undefined;
-      this._launchTemplateName = undefined;
-      this._version = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._launchTemplateId = value.launchTemplateId;
-      this._launchTemplateName = value.launchTemplateName;
-      this._version = value.version;
-    }
-  }
-
-  // launch_template_id - computed: true, optional: true, required: false
-  private _launchTemplateId?: string; 
-  public get launchTemplateId() {
-    return this.getStringAttribute('launch_template_id');
-  }
-  public set launchTemplateId(value: string) {
-    this._launchTemplateId = value;
-  }
-  public resetLaunchTemplateId() {
-    this._launchTemplateId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get launchTemplateIdInput() {
-    return this._launchTemplateId;
-  }
-
-  // launch_template_name - computed: true, optional: true, required: false
-  private _launchTemplateName?: string; 
-  public get launchTemplateName() {
-    return this.getStringAttribute('launch_template_name');
-  }
-  public set launchTemplateName(value: string) {
-    this._launchTemplateName = value;
-  }
-  public resetLaunchTemplateName() {
-    this._launchTemplateName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get launchTemplateNameInput() {
-    return this._launchTemplateName;
-  }
-
-  // version - computed: true, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+  return autoscalingAutoScalingGroupLaunchTemplateToHclTerraform(struct);
 }
 export interface AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverrides {
   /**
@@ -5101,7 +3953,7 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOve
     image_id: cdktn.stringToTerraform(struct!.imageId),
     instance_requirements: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesInstanceRequirementsToTerraform(struct!.instanceRequirements),
     instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    launch_template_specification: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecificationToTerraform(struct!.launchTemplateSpecification),
+    launch_template_specification: autoscalingAutoScalingGroupLaunchTemplateToTerraform(struct!.launchTemplateSpecification),
     weighted_capacity: cdktn.stringToTerraform(struct!.weightedCapacity),
   }
 }
@@ -5132,10 +3984,10 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOve
       storageClassType: "string",
     },
     launch_template_specification: {
-      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecificationToHclTerraform(struct!.launchTemplateSpecification),
+      value: autoscalingAutoScalingGroupLaunchTemplateToHclTerraform(struct!.launchTemplateSpecification),
       isBlock: true,
       type: "struct",
-      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecification",
+      storageClassType: "AutoscalingAutoScalingGroupLaunchTemplate",
     },
     weighted_capacity: {
       value: cdktn.stringToHclTerraform(struct!.weightedCapacity),
@@ -5266,7 +4118,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
   }
 
   // launch_template_specification - computed: true, optional: true, required: false
-  private _launchTemplateSpecification = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecificationOutputReference(this, "launch_template_specification");
+  private _launchTemplateSpecification = new AutoscalingAutoScalingGroupLaunchTemplateOutputReference(this, "launch_template_specification");
   public get launchTemplateSpecification() {
     return this._launchTemplateSpecification;
   }
@@ -5277,7 +4129,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverri
     this._launchTemplateSpecification.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get launchTemplateSpecificationInput() {
+  public get launchTemplateSpecificationInput(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesLaunchTemplateSpecification | cdktn.IResolvable | undefined {
     return this._launchTemplateSpecification.internalValue;
   }
 
@@ -5338,7 +4190,7 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateToT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    launch_template_specification: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecificationToTerraform(struct!.launchTemplateSpecification),
+    launch_template_specification: autoscalingAutoScalingGroupLaunchTemplateToTerraform(struct!.launchTemplateSpecification),
     overrides: cdktn.listMapper(autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesToTerraform, false)(struct!.overrides),
   }
 }
@@ -5351,10 +4203,10 @@ export function autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateToH
   }
   const attrs = {
     launch_template_specification: {
-      value: autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecificationToHclTerraform(struct!.launchTemplateSpecification),
+      value: autoscalingAutoScalingGroupLaunchTemplateToHclTerraform(struct!.launchTemplateSpecification),
       isBlock: true,
       type: "struct",
-      storageClassType: "AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecification",
+      storageClassType: "AutoscalingAutoScalingGroupLaunchTemplate",
     },
     overrides: {
       value: cdktn.listMapperHcl(autoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOverridesToHclTerraform, false)(struct!.overrides),
@@ -5417,7 +4269,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOutput
   }
 
   // launch_template_specification - computed: true, optional: true, required: false
-  private _launchTemplateSpecification = new AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecificationOutputReference(this, "launch_template_specification");
+  private _launchTemplateSpecification = new AutoscalingAutoScalingGroupLaunchTemplateOutputReference(this, "launch_template_specification");
   public get launchTemplateSpecification() {
     return this._launchTemplateSpecification;
   }
@@ -5428,7 +4280,7 @@ export class AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateOutput
     this._launchTemplateSpecification.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get launchTemplateSpecificationInput() {
+  public get launchTemplateSpecificationInput(): AutoscalingAutoScalingGroupMixedInstancesPolicyLaunchTemplateLaunchTemplateSpecification | cdktn.IResolvable | undefined {
     return this._launchTemplateSpecification.internalValue;
   }
 

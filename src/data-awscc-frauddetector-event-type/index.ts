@@ -26,267 +26,31 @@ export interface DataAwsccFrauddetectorEventTypeEntityTypesTags {
 }
 
 export function dataAwsccFrauddetectorEventTypeEntityTypesTagsToTerraform(struct?: DataAwsccFrauddetectorEventTypeEntityTypesTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccFrauddetectorEventTypeTagsToTerraform(struct);
 }
-
 
 export function dataAwsccFrauddetectorEventTypeEntityTypesTagsToHclTerraform(struct?: DataAwsccFrauddetectorEventTypeEntityTypesTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccFrauddetectorEventTypeEntityTypesTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccFrauddetectorEventTypeEntityTypesTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccFrauddetectorEventTypeEntityTypesTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccFrauddetectorEventTypeEntityTypesTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccFrauddetectorEventTypeEntityTypesTagsOutputReference {
-    return new DataAwsccFrauddetectorEventTypeEntityTypesTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccFrauddetectorEventTypeTagsToHclTerraform(struct);
 }
 export interface DataAwsccFrauddetectorEventTypeEntityTypes {
 }
 
 export function dataAwsccFrauddetectorEventTypeEntityTypesToTerraform(struct?: DataAwsccFrauddetectorEventTypeEntityTypes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccFrauddetectorEventTypeLabelsToTerraform(struct);
 }
-
 
 export function dataAwsccFrauddetectorEventTypeEntityTypesToHclTerraform(struct?: DataAwsccFrauddetectorEventTypeEntityTypes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccFrauddetectorEventTypeEntityTypesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccFrauddetectorEventTypeEntityTypes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccFrauddetectorEventTypeEntityTypes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // arn - computed: true, optional: false, required: false
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-
-  // created_time - computed: true, optional: false, required: false
-  public get createdTime() {
-    return this.getStringAttribute('created_time');
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // inline - computed: true, optional: false, required: false
-  public get inline() {
-    return this.getBooleanAttribute('inline');
-  }
-
-  // last_updated_time - computed: true, optional: false, required: false
-  public get lastUpdatedTime() {
-    return this.getStringAttribute('last_updated_time');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccFrauddetectorEventTypeEntityTypesTagsList(this, "tags", false);
-  public get tags() {
-    return this._tags;
-  }
-}
-
-export class DataAwsccFrauddetectorEventTypeEntityTypesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccFrauddetectorEventTypeEntityTypesOutputReference {
-    return new DataAwsccFrauddetectorEventTypeEntityTypesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccFrauddetectorEventTypeLabelsToHclTerraform(struct);
 }
 export interface DataAwsccFrauddetectorEventTypeEventVariablesTags {
 }
 
 export function dataAwsccFrauddetectorEventTypeEventVariablesTagsToTerraform(struct?: DataAwsccFrauddetectorEventTypeEventVariablesTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccFrauddetectorEventTypeTagsToTerraform(struct);
 }
-
 
 export function dataAwsccFrauddetectorEventTypeEventVariablesTagsToHclTerraform(struct?: DataAwsccFrauddetectorEventTypeEventVariablesTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccFrauddetectorEventTypeEventVariablesTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccFrauddetectorEventTypeEventVariablesTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccFrauddetectorEventTypeEventVariablesTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccFrauddetectorEventTypeEventVariablesTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccFrauddetectorEventTypeEventVariablesTagsOutputReference {
-    return new DataAwsccFrauddetectorEventTypeEventVariablesTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccFrauddetectorEventTypeTagsToHclTerraform(struct);
 }
 export interface DataAwsccFrauddetectorEventTypeEventVariables {
 }
@@ -385,7 +149,7 @@ export class DataAwsccFrauddetectorEventTypeEventVariablesOutputReference extend
   }
 
   // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccFrauddetectorEventTypeEventVariablesTagsList(this, "tags", false);
+  private _tags = new DataAwsccFrauddetectorEventTypeTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -418,81 +182,11 @@ export interface DataAwsccFrauddetectorEventTypeLabelsTags {
 }
 
 export function dataAwsccFrauddetectorEventTypeLabelsTagsToTerraform(struct?: DataAwsccFrauddetectorEventTypeLabelsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccFrauddetectorEventTypeTagsToTerraform(struct);
 }
-
 
 export function dataAwsccFrauddetectorEventTypeLabelsTagsToHclTerraform(struct?: DataAwsccFrauddetectorEventTypeLabelsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccFrauddetectorEventTypeLabelsTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccFrauddetectorEventTypeLabelsTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccFrauddetectorEventTypeLabelsTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccFrauddetectorEventTypeLabelsTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccFrauddetectorEventTypeLabelsTagsOutputReference {
-    return new DataAwsccFrauddetectorEventTypeLabelsTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccFrauddetectorEventTypeTagsToHclTerraform(struct);
 }
 export interface DataAwsccFrauddetectorEventTypeLabels {
 }
@@ -576,7 +270,7 @@ export class DataAwsccFrauddetectorEventTypeLabelsOutputReference extends cdktn.
   }
 
   // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccFrauddetectorEventTypeLabelsTagsList(this, "tags", false);
+  private _tags = new DataAwsccFrauddetectorEventTypeTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -755,7 +449,7 @@ export class DataAwsccFrauddetectorEventType extends cdktn.TerraformDataSource {
   }
 
   // entity_types - computed: true, optional: false, required: false
-  private _entityTypes = new DataAwsccFrauddetectorEventTypeEntityTypesList(this, "entity_types", false);
+  private _entityTypes = new DataAwsccFrauddetectorEventTypeLabelsList(this, "entity_types", false);
   public get entityTypes() {
     return this._entityTypes;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesVdmAttributes.DataAwsccSesVdmAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesvdmattributes"
 
 dataawsccsesvdmattributes.NewDataAwsccSesVdmAttributes(scope Construct, id *string, config DataAwsccSesVdmAttributesConfig) DataAwsccSesVdmAttributes
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesVdmAttributes.DataAwsccSesVdmAttributes.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesvdmattributes"
 
 dataawsccsesvdmattributes.DataAwsccSesVdmAttributes_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesVdmAttributes.DataAwsccSesVdmAttributes.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesvdmattributes"
 
 dataawsccsesvdmattributes.DataAwsccSesVdmAttributes_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesvdmattributes.DataAwsccSesVdmAttributes_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesVdmAttributes.DataAwsccSesVdmAttributes.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesvdmattributes"
 
 dataawsccsesvdmattributes.DataAwsccSesVdmAttributes_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesvdmattributes.DataAwsccSesVdmAttributes_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesVdmAttributes.DataAwsccSesVdmAttributes.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesvdmattributes"
 
 dataawsccsesvdmattributes.DataAwsccSesVdmAttributes_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesVdmAttributes.DataAwsccSesVdmAttributesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesvdmattributes"
 
 &dataawsccsesvdmattributes.DataAwsccSesVdmAttributesConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesVdmAttributes.DataAwsccSesVdmAttributesDashboardAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesvdmattributes"
 
 &dataawsccsesvdmattributes.DataAwsccSesVdmAttributesDashboardAttributes {
 
@@ -789,7 +789,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesVdmAttributes.DataAwsccSesVdmAttributesGuardianAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesvdmattributes"
 
 &dataawsccsesvdmattributes.DataAwsccSesVdmAttributesGuardianAttributes {
 
@@ -804,7 +804,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesVdmAttributes.DataAwsccSesVdmAttributesDashboardAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesvdmattributes"
 
 dataawsccsesvdmattributes.NewDataAwsccSesVdmAttributesDashboardAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesVdmAttributesDashboardAttributesOutputReference
 ```
@@ -1064,7 +1064,7 @@ func InternalValue() DataAwsccSesVdmAttributesDashboardAttributes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesVdmAttributes.DataAwsccSesVdmAttributesGuardianAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesvdmattributes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesvdmattributes"
 
 dataawsccsesvdmattributes.NewDataAwsccSesVdmAttributesGuardianAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesVdmAttributesGuardianAttributesOutputReference
 ```

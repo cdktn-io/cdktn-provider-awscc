@@ -129,265 +129,11 @@ export interface IotCommandMandatoryParametersDefaultValue {
 }
 
 export function iotCommandMandatoryParametersDefaultValueToTerraform(struct?: IotCommandMandatoryParametersDefaultValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    b: cdktn.booleanToTerraform(struct!.b),
-    bin: cdktn.stringToTerraform(struct!.bin),
-    d: cdktn.numberToTerraform(struct!.d),
-    i: cdktn.numberToTerraform(struct!.i),
-    l: cdktn.stringToTerraform(struct!.l),
-    s: cdktn.stringToTerraform(struct!.s),
-    ul: cdktn.stringToTerraform(struct!.ul),
-  }
+  return iotCommandMandatoryParametersValueToTerraform(struct);
 }
-
 
 export function iotCommandMandatoryParametersDefaultValueToHclTerraform(struct?: IotCommandMandatoryParametersDefaultValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    b: {
-      value: cdktn.booleanToHclTerraform(struct!.b),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    bin: {
-      value: cdktn.stringToHclTerraform(struct!.bin),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    d: {
-      value: cdktn.numberToHclTerraform(struct!.d),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    i: {
-      value: cdktn.numberToHclTerraform(struct!.i),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    l: {
-      value: cdktn.stringToHclTerraform(struct!.l),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s: {
-      value: cdktn.stringToHclTerraform(struct!.s),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ul: {
-      value: cdktn.stringToHclTerraform(struct!.ul),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotCommandMandatoryParametersDefaultValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotCommandMandatoryParametersDefaultValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._b !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.b = this._b;
-    }
-    if (this._bin !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bin = this._bin;
-    }
-    if (this._d !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.d = this._d;
-    }
-    if (this._i !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.i = this._i;
-    }
-    if (this._l !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.l = this._l;
-    }
-    if (this._s !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s = this._s;
-    }
-    if (this._ul !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ul = this._ul;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotCommandMandatoryParametersDefaultValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._b = undefined;
-      this._bin = undefined;
-      this._d = undefined;
-      this._i = undefined;
-      this._l = undefined;
-      this._s = undefined;
-      this._ul = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._b = value.b;
-      this._bin = value.bin;
-      this._d = value.d;
-      this._i = value.i;
-      this._l = value.l;
-      this._s = value.s;
-      this._ul = value.ul;
-    }
-  }
-
-  // b - computed: true, optional: true, required: false
-  private _b?: boolean | cdktn.IResolvable; 
-  public get b() {
-    return this.getBooleanAttribute('b');
-  }
-  public set b(value: boolean | cdktn.IResolvable) {
-    this._b = value;
-  }
-  public resetB() {
-    this._b = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bInput() {
-    return this._b;
-  }
-
-  // bin - computed: true, optional: true, required: false
-  private _bin?: string; 
-  public get bin() {
-    return this.getStringAttribute('bin');
-  }
-  public set bin(value: string) {
-    this._bin = value;
-  }
-  public resetBin() {
-    this._bin = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get binInput() {
-    return this._bin;
-  }
-
-  // d - computed: true, optional: true, required: false
-  private _d?: number; 
-  public get d() {
-    return this.getNumberAttribute('d');
-  }
-  public set d(value: number) {
-    this._d = value;
-  }
-  public resetD() {
-    this._d = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dInput() {
-    return this._d;
-  }
-
-  // i - computed: true, optional: true, required: false
-  private _i?: number; 
-  public get i() {
-    return this.getNumberAttribute('i');
-  }
-  public set i(value: number) {
-    this._i = value;
-  }
-  public resetI() {
-    this._i = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iInput() {
-    return this._i;
-  }
-
-  // l - computed: true, optional: true, required: false
-  private _l?: string; 
-  public get l() {
-    return this.getStringAttribute('l');
-  }
-  public set l(value: string) {
-    this._l = value;
-  }
-  public resetL() {
-    this._l = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lInput() {
-    return this._l;
-  }
-
-  // s - computed: true, optional: true, required: false
-  private _s?: string; 
-  public get s() {
-    return this.getStringAttribute('s');
-  }
-  public set s(value: string) {
-    this._s = value;
-  }
-  public resetS() {
-    this._s = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sInput() {
-    return this._s;
-  }
-
-  // ul - computed: true, optional: true, required: false
-  private _ul?: string; 
-  public get ul() {
-    return this.getStringAttribute('ul');
-  }
-  public set ul(value: string) {
-    this._ul = value;
-  }
-  public resetUl() {
-    this._ul = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ulInput() {
-    return this._ul;
-  }
+  return iotCommandMandatoryParametersValueToHclTerraform(struct);
 }
 export interface IotCommandMandatoryParametersValue {
   /**
@@ -1216,7 +962,7 @@ export function iotCommandMandatoryParametersToTerraform(struct?: IotCommandMand
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    default_value: iotCommandMandatoryParametersDefaultValueToTerraform(struct!.defaultValue),
+    default_value: iotCommandMandatoryParametersValueToTerraform(struct!.defaultValue),
     description: cdktn.stringToTerraform(struct!.description),
     name: cdktn.stringToTerraform(struct!.name),
     type: cdktn.stringToTerraform(struct!.type),
@@ -1233,10 +979,10 @@ export function iotCommandMandatoryParametersToHclTerraform(struct?: IotCommandM
   }
   const attrs = {
     default_value: {
-      value: iotCommandMandatoryParametersDefaultValueToHclTerraform(struct!.defaultValue),
+      value: iotCommandMandatoryParametersValueToHclTerraform(struct!.defaultValue),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotCommandMandatoryParametersDefaultValue",
+      storageClassType: "IotCommandMandatoryParametersValue",
     },
     description: {
       value: cdktn.stringToHclTerraform(struct!.description),
@@ -1349,7 +1095,7 @@ export class IotCommandMandatoryParametersOutputReference extends cdktn.ComplexO
   }
 
   // default_value - computed: true, optional: true, required: false
-  private _defaultValue = new IotCommandMandatoryParametersDefaultValueOutputReference(this, "default_value");
+  private _defaultValue = new IotCommandMandatoryParametersValueOutputReference(this, "default_value");
   public get defaultValue() {
     return this._defaultValue;
   }
@@ -1360,7 +1106,7 @@ export class IotCommandMandatoryParametersOutputReference extends cdktn.ComplexO
     this._defaultValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
+  public get defaultValueInput(): IotCommandMandatoryParametersDefaultValue | cdktn.IResolvable | undefined {
     return this._defaultValue.internalValue;
   }
 

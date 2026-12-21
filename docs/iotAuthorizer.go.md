@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAuthorizer.IotAuthorizer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotauthorizer"
 
 iotauthorizer.NewIotAuthorizer(scope Construct, id *string, config IotAuthorizerConfig) IotAuthorizer
 ```
@@ -497,7 +497,7 @@ func ResetTokenSigningPublicKeys()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotAuthorizer.IotAuthorizer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotauthorizer"
 
 iotauthorizer.IotAuthorizer_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotAuthorizer.IotAuthorizer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotauthorizer"
 
 iotauthorizer.IotAuthorizer_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ iotauthorizer.IotAuthorizer_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotAuthorizer.IotAuthorizer.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotauthorizer"
 
 iotauthorizer.IotAuthorizer_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ iotauthorizer.IotAuthorizer_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotAuthorizer.IotAuthorizer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotauthorizer"
 
 iotauthorizer.IotAuthorizer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -984,7 +984,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotAuthorizer.IotAuthorizerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotauthorizer"
 
 &iotauthorizer.IotAuthorizerConfig {
 	Connection: interface{},
@@ -1198,7 +1198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotAuthorizer.IotAuthorizerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotauthorizer"
 
 &iotauthorizer.IotAuthorizerTags {
 	Key: *string,
@@ -1246,7 +1246,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAuthorizer.IotAuthorizerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotauthorizer"
 
 iotauthorizer.NewIotAuthorizerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotAuthorizerTagsList
 ```
@@ -1406,7 +1406,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAuthorizer.IotAuthorizerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotauthorizer"
 
 iotauthorizer.NewIotAuthorizerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotAuthorizerTagsOutputReference
 ```

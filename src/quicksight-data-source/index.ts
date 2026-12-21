@@ -99,91 +99,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersAmazonElastics
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    domain: cdktn.stringToTerraform(struct!.domain),
-  }
+  return quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    domain: {
-      value: cdktn.stringToHclTerraform(struct!.domain),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._domain !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.domain = this._domain;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._domain = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._domain = value.domain;
-    }
-  }
-
-  // domain - computed: true, optional: true, required: false
-  private _domain?: string; 
-  public get domain() {
-    return this.getStringAttribute('domain');
-  }
-  public set domain(value: string) {
-    this._domain = value;
-  }
-  public resetDomain() {
-    this._domain = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get domainInput() {
-    return this._domain;
-  }
+  return quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParameters {
   /**
@@ -195,91 +115,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersAmazonOpenSear
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    domain: cdktn.stringToTerraform(struct!.domain),
-  }
+  return quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    domain: {
-      value: cdktn.stringToHclTerraform(struct!.domain),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._domain !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.domain = this._domain;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._domain = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._domain = value.domain;
-    }
-  }
-
-  // domain - computed: true, optional: true, required: false
-  private _domain?: string; 
-  public get domain() {
-    return this.getStringAttribute('domain');
-  }
-  public set domain(value: string) {
-    this._domain = value;
-  }
-  public resetDomain() {
-    this._domain = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get domainInput() {
-    return this._domain;
-  }
+  return quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration {
   /**
@@ -291,91 +131,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersAthenaParamete
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable_identity_propagation: cdktn.booleanToTerraform(struct!.enableIdentityPropagation),
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable_identity_propagation: {
-      value: cdktn.booleanToHclTerraform(struct!.enableIdentityPropagation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enableIdentityPropagation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableIdentityPropagation = this._enableIdentityPropagation;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enableIdentityPropagation = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enableIdentityPropagation = value.enableIdentityPropagation;
-    }
-  }
-
-  // enable_identity_propagation - computed: true, optional: true, required: false
-  private _enableIdentityPropagation?: boolean | cdktn.IResolvable; 
-  public get enableIdentityPropagation() {
-    return this.getBooleanAttribute('enable_identity_propagation');
-  }
-  public set enableIdentityPropagation(value: boolean | cdktn.IResolvable) {
-    this._enableIdentityPropagation = value;
-  }
-  public resetEnableIdentityPropagation() {
-    this._enableIdentityPropagation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableIdentityPropagationInput() {
-    return this._enableIdentityPropagation;
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersAthenaParameters {
   /**
@@ -403,178 +163,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersAthenaParamete
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersAthenaParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAthenaParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    consumer_account_role_arn: cdktn.stringToTerraform(struct!.consumerAccountRoleArn),
-    identity_center_configuration: quicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationToTerraform(struct!.identityCenterConfiguration),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    work_group: cdktn.stringToTerraform(struct!.workGroup),
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersAthenaParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAthenaParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    consumer_account_role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.consumerAccountRoleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identity_center_configuration: {
-      value: quicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationToHclTerraform(struct!.identityCenterConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    work_group: {
-      value: cdktn.stringToHclTerraform(struct!.workGroup),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersAthenaParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersAthenaParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._consumerAccountRoleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.consumerAccountRoleArn = this._consumerAccountRoleArn;
-    }
-    if (this._identityCenterConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityCenterConfiguration = this._identityCenterConfiguration?.internalValue;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._workGroup !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.workGroup = this._workGroup;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersAthenaParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._consumerAccountRoleArn = undefined;
-      this._identityCenterConfiguration.internalValue = undefined;
-      this._roleArn = undefined;
-      this._workGroup = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._consumerAccountRoleArn = value.consumerAccountRoleArn;
-      this._identityCenterConfiguration.internalValue = value.identityCenterConfiguration;
-      this._roleArn = value.roleArn;
-      this._workGroup = value.workGroup;
-    }
-  }
-
-  // consumer_account_role_arn - computed: true, optional: true, required: false
-  private _consumerAccountRoleArn?: string; 
-  public get consumerAccountRoleArn() {
-    return this.getStringAttribute('consumer_account_role_arn');
-  }
-  public set consumerAccountRoleArn(value: string) {
-    this._consumerAccountRoleArn = value;
-  }
-  public resetConsumerAccountRoleArn() {
-    this._consumerAccountRoleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get consumerAccountRoleArnInput() {
-    return this._consumerAccountRoleArn;
-  }
-
-  // identity_center_configuration - computed: true, optional: true, required: false
-  private _identityCenterConfiguration = new QuicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationOutputReference(this, "identity_center_configuration");
-  public get identityCenterConfiguration() {
-    return this._identityCenterConfiguration;
-  }
-  public putIdentityCenterConfiguration(value: QuicksightDataSourceAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration) {
-    this._identityCenterConfiguration.internalValue = value;
-  }
-  public resetIdentityCenterConfiguration() {
-    this._identityCenterConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityCenterConfigurationInput() {
-    return this._identityCenterConfiguration.internalValue;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // work_group - computed: true, optional: true, required: false
-  private _workGroup?: string; 
-  public get workGroup() {
-    return this.getStringAttribute('work_group');
-  }
-  public set workGroup(value: string) {
-    this._workGroup = value;
-  }
-  public resetWorkGroup() {
-    this._workGroup = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get workGroupInput() {
-    return this._workGroup;
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersAuroraParameters {
   /**
@@ -598,149 +191,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersAuroraParamete
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersAuroraParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAuroraParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersAuroraParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAuroraParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersAuroraParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersAuroraParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersAuroraParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParameters {
   /**
@@ -764,149 +219,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersAuroraPostgreS
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties {
   /**
@@ -918,91 +235,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersDatabricksPara
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    vpc_connection_arn: cdktn.stringToTerraform(struct!.vpcConnectionArn),
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    vpc_connection_arn: {
-      value: cdktn.stringToHclTerraform(struct!.vpcConnectionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._vpcConnectionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcConnectionArn = this._vpcConnectionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = value.vpcConnectionArn;
-    }
-  }
-
-  // vpc_connection_arn - computed: true, optional: true, required: false
-  private _vpcConnectionArn?: string; 
-  public get vpcConnectionArn() {
-    return this.getStringAttribute('vpc_connection_arn');
-  }
-  public set vpcConnectionArn(value: string) {
-    this._vpcConnectionArn = value;
-  }
-  public resetVpcConnectionArn() {
-    this._vpcConnectionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcConnectionArnInput() {
-    return this._vpcConnectionArn;
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParameters {
   /**
@@ -1026,178 +263,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersDatabricksPara
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    identity_provider_resource_uri: cdktn.stringToTerraform(struct!.identityProviderResourceUri),
-    identity_provider_vpc_connection_properties: quicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct!.identityProviderVpcConnectionProperties),
-    o_auth_scope: cdktn.stringToTerraform(struct!.oAuthScope),
-    token_provider_url: cdktn.stringToTerraform(struct!.tokenProviderUrl),
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    identity_provider_resource_uri: {
-      value: cdktn.stringToHclTerraform(struct!.identityProviderResourceUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identity_provider_vpc_connection_properties: {
-      value: quicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct!.identityProviderVpcConnectionProperties),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties",
-    },
-    o_auth_scope: {
-      value: cdktn.stringToHclTerraform(struct!.oAuthScope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_provider_url: {
-      value: cdktn.stringToHclTerraform(struct!.tokenProviderUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._identityProviderResourceUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderResourceUri = this._identityProviderResourceUri;
-    }
-    if (this._identityProviderVpcConnectionProperties?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderVpcConnectionProperties = this._identityProviderVpcConnectionProperties?.internalValue;
-    }
-    if (this._oAuthScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthScope = this._oAuthScope;
-    }
-    if (this._tokenProviderUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenProviderUrl = this._tokenProviderUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = undefined;
-      this._identityProviderVpcConnectionProperties.internalValue = undefined;
-      this._oAuthScope = undefined;
-      this._tokenProviderUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = value.identityProviderResourceUri;
-      this._identityProviderVpcConnectionProperties.internalValue = value.identityProviderVpcConnectionProperties;
-      this._oAuthScope = value.oAuthScope;
-      this._tokenProviderUrl = value.tokenProviderUrl;
-    }
-  }
-
-  // identity_provider_resource_uri - computed: true, optional: true, required: false
-  private _identityProviderResourceUri?: string; 
-  public get identityProviderResourceUri() {
-    return this.getStringAttribute('identity_provider_resource_uri');
-  }
-  public set identityProviderResourceUri(value: string) {
-    this._identityProviderResourceUri = value;
-  }
-  public resetIdentityProviderResourceUri() {
-    this._identityProviderResourceUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderResourceUriInput() {
-    return this._identityProviderResourceUri;
-  }
-
-  // identity_provider_vpc_connection_properties - computed: true, optional: true, required: false
-  private _identityProviderVpcConnectionProperties = new QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference(this, "identity_provider_vpc_connection_properties");
-  public get identityProviderVpcConnectionProperties() {
-    return this._identityProviderVpcConnectionProperties;
-  }
-  public putIdentityProviderVpcConnectionProperties(value: QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties) {
-    this._identityProviderVpcConnectionProperties.internalValue = value;
-  }
-  public resetIdentityProviderVpcConnectionProperties() {
-    this._identityProviderVpcConnectionProperties.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderVpcConnectionPropertiesInput() {
-    return this._identityProviderVpcConnectionProperties.internalValue;
-  }
-
-  // o_auth_scope - computed: true, optional: true, required: false
-  private _oAuthScope?: string; 
-  public get oAuthScope() {
-    return this.getStringAttribute('o_auth_scope');
-  }
-  public set oAuthScope(value: string) {
-    this._oAuthScope = value;
-  }
-  public resetOAuthScope() {
-    this._oAuthScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthScopeInput() {
-    return this._oAuthScope;
-  }
-
-  // token_provider_url - computed: true, optional: true, required: false
-  private _tokenProviderUrl?: string; 
-  public get tokenProviderUrl() {
-    return this.getStringAttribute('token_provider_url');
-  }
-  public set tokenProviderUrl(value: string) {
-    this._tokenProviderUrl = value;
-  }
-  public resetTokenProviderUrl() {
-    this._tokenProviderUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenProviderUrlInput() {
-    return this._tokenProviderUrl;
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersDatabricksParameters {
   /**
@@ -1229,207 +299,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersDatabricksPara
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersDatabricksParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersDatabricksParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authentication_type: cdktn.stringToTerraform(struct!.authenticationType),
-    host: cdktn.stringToTerraform(struct!.host),
-    o_auth_parameters: quicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersToTerraform(struct!.oAuthParameters),
-    port: cdktn.numberToTerraform(struct!.port),
-    sql_endpoint_path: cdktn.stringToTerraform(struct!.sqlEndpointPath),
-  }
+  return quicksightDataSourceDataSourceParametersDatabricksParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersDatabricksParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersDatabricksParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authentication_type: {
-      value: cdktn.stringToHclTerraform(struct!.authenticationType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    o_auth_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersToHclTerraform(struct!.oAuthParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParameters",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    sql_endpoint_path: {
-      value: cdktn.stringToHclTerraform(struct!.sqlEndpointPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersDatabricksParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authenticationType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authenticationType = this._authenticationType;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._oAuthParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthParameters = this._oAuthParameters?.internalValue;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._sqlEndpointPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sqlEndpointPath = this._sqlEndpointPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersDatabricksParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authenticationType = undefined;
-      this._host = undefined;
-      this._oAuthParameters.internalValue = undefined;
-      this._port = undefined;
-      this._sqlEndpointPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authenticationType = value.authenticationType;
-      this._host = value.host;
-      this._oAuthParameters.internalValue = value.oAuthParameters;
-      this._port = value.port;
-      this._sqlEndpointPath = value.sqlEndpointPath;
-    }
-  }
-
-  // authentication_type - computed: true, optional: true, required: false
-  private _authenticationType?: string; 
-  public get authenticationType() {
-    return this.getStringAttribute('authentication_type');
-  }
-  public set authenticationType(value: string) {
-    this._authenticationType = value;
-  }
-  public resetAuthenticationType() {
-    this._authenticationType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationTypeInput() {
-    return this._authenticationType;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // o_auth_parameters - computed: true, optional: true, required: false
-  private _oAuthParameters = new QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParametersOutputReference(this, "o_auth_parameters");
-  public get oAuthParameters() {
-    return this._oAuthParameters;
-  }
-  public putOAuthParameters(value: QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOAuthParameters) {
-    this._oAuthParameters.internalValue = value;
-  }
-  public resetOAuthParameters() {
-    this._oAuthParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthParametersInput() {
-    return this._oAuthParameters.internalValue;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // sql_endpoint_path - computed: true, optional: true, required: false
-  private _sqlEndpointPath?: string; 
-  public get sqlEndpointPath() {
-    return this.getStringAttribute('sql_endpoint_path');
-  }
-  public set sqlEndpointPath(value: string) {
-    this._sqlEndpointPath = value;
-  }
-  public resetSqlEndpointPath() {
-    this._sqlEndpointPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sqlEndpointPathInput() {
-    return this._sqlEndpointPath;
-  }
+  return quicksightDataSourceDataSourceParametersDatabricksParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersMariaDbParameters {
   /**
@@ -1453,149 +327,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersMariaDbParamet
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersMariaDbParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersMariaDbParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersMariaDbParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersMariaDbParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersMariaDbParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersMariaDbParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersMariaDbParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersMySqlParameters {
   /**
@@ -1619,149 +355,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersMySqlParameter
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersMySqlParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersMySqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersMySqlParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersMySqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersMySqlParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersMySqlParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersMySqlParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersOracleParameters {
   /**
@@ -1789,178 +387,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersOracleParamete
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersOracleParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersOracleParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-    use_service_name: cdktn.booleanToTerraform(struct!.useServiceName),
-  }
+  return quicksightDataSourceDataSourceParametersOracleParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersOracleParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersOracleParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    use_service_name: {
-      value: cdktn.booleanToHclTerraform(struct!.useServiceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersOracleParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersOracleParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._useServiceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useServiceName = this._useServiceName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersOracleParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-      this._useServiceName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-      this._useServiceName = value.useServiceName;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // use_service_name - computed: true, optional: true, required: false
-  private _useServiceName?: boolean | cdktn.IResolvable; 
-  public get useServiceName() {
-    return this.getBooleanAttribute('use_service_name');
-  }
-  public set useServiceName(value: boolean | cdktn.IResolvable) {
-    this._useServiceName = value;
-  }
-  public resetUseServiceName() {
-    this._useServiceName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useServiceNameInput() {
-    return this._useServiceName;
-  }
+  return quicksightDataSourceDataSourceParametersOracleParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersPostgreSqlParameters {
   /**
@@ -1984,149 +415,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersPostgreSqlPara
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersPostgreSqlParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersPostgreSqlParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersPostgreSqlParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersPostgreSqlParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersPostgreSqlParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersPrestoParameters {
   /**
@@ -2150,149 +443,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersPrestoParamete
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersPrestoParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersPrestoParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    catalog: cdktn.stringToTerraform(struct!.catalog),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersTrinoParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersPrestoParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersPrestoParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    catalog: {
-      value: cdktn.stringToHclTerraform(struct!.catalog),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersPrestoParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersPrestoParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._catalog !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.catalog = this._catalog;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersPrestoParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._catalog = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._catalog = value.catalog;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // catalog - computed: true, optional: true, required: false
-  private _catalog?: string; 
-  public get catalog() {
-    return this.getStringAttribute('catalog');
-  }
-  public set catalog(value: string) {
-    this._catalog = value;
-  }
-  public resetCatalog() {
-    this._catalog = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get catalogInput() {
-    return this._catalog;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersTrinoParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersRdsParameters {
   /**
@@ -2310,120 +465,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersRdsParameters 
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersRdsParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersRdsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    instance_id: cdktn.stringToTerraform(struct!.instanceId),
-  }
+  return quicksightDataSourceDataSourceParametersRdsParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersRdsParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersRdsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    instance_id: {
-      value: cdktn.stringToHclTerraform(struct!.instanceId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersRdsParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersRdsParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._instanceId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceId = this._instanceId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersRdsParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._instanceId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._instanceId = value.instanceId;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // instance_id - computed: true, optional: true, required: false
-  private _instanceId?: string; 
-  public get instanceId() {
-    return this.getStringAttribute('instance_id');
-  }
-  public set instanceId(value: string) {
-    this._instanceId = value;
-  }
-  public resetInstanceId() {
-    this._instanceId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceIdInput() {
-    return this._instanceId;
-  }
+  return quicksightDataSourceDataSourceParametersRdsParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParameters {
   /**
@@ -2453,178 +499,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersRedshiftParame
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auto_create_database_user: cdktn.booleanToTerraform(struct!.autoCreateDatabaseUser),
-    database_groups: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.databaseGroups),
-    database_user: cdktn.stringToTerraform(struct!.databaseUser),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return quicksightDataSourceDataSourceParametersRedshiftParametersIamParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auto_create_database_user: {
-      value: cdktn.booleanToHclTerraform(struct!.autoCreateDatabaseUser),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    database_groups: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.databaseGroups),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    database_user: {
-      value: cdktn.stringToHclTerraform(struct!.databaseUser),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._autoCreateDatabaseUser !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.autoCreateDatabaseUser = this._autoCreateDatabaseUser;
-    }
-    if (this._databaseGroups !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseGroups = this._databaseGroups;
-    }
-    if (this._databaseUser !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseUser = this._databaseUser;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._autoCreateDatabaseUser = undefined;
-      this._databaseGroups = undefined;
-      this._databaseUser = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._autoCreateDatabaseUser = value.autoCreateDatabaseUser;
-      this._databaseGroups = value.databaseGroups;
-      this._databaseUser = value.databaseUser;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // auto_create_database_user - computed: true, optional: true, required: false
-  private _autoCreateDatabaseUser?: boolean | cdktn.IResolvable; 
-  public get autoCreateDatabaseUser() {
-    return this.getBooleanAttribute('auto_create_database_user');
-  }
-  public set autoCreateDatabaseUser(value: boolean | cdktn.IResolvable) {
-    this._autoCreateDatabaseUser = value;
-  }
-  public resetAutoCreateDatabaseUser() {
-    this._autoCreateDatabaseUser = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get autoCreateDatabaseUserInput() {
-    return this._autoCreateDatabaseUser;
-  }
-
-  // database_groups - computed: true, optional: true, required: false
-  private _databaseGroups?: string[]; 
-  public get databaseGroups() {
-    return this.getListAttribute('database_groups');
-  }
-  public set databaseGroups(value: string[]) {
-    this._databaseGroups = value;
-  }
-  public resetDatabaseGroups() {
-    this._databaseGroups = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseGroupsInput() {
-    return this._databaseGroups;
-  }
-
-  // database_user - computed: true, optional: true, required: false
-  private _databaseUser?: string; 
-  public get databaseUser() {
-    return this.getStringAttribute('database_user');
-  }
-  public set databaseUser(value: string) {
-    this._databaseUser = value;
-  }
-  public resetDatabaseUser() {
-    this._databaseUser = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseUserInput() {
-    return this._databaseUser;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return quicksightDataSourceDataSourceParametersRedshiftParametersIamParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration {
   /**
@@ -2636,91 +515,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersRedshiftParame
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable_identity_propagation: cdktn.booleanToTerraform(struct!.enableIdentityPropagation),
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable_identity_propagation: {
-      value: cdktn.booleanToHclTerraform(struct!.enableIdentityPropagation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enableIdentityPropagation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableIdentityPropagation = this._enableIdentityPropagation;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enableIdentityPropagation = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enableIdentityPropagation = value.enableIdentityPropagation;
-    }
-  }
-
-  // enable_identity_propagation - computed: true, optional: true, required: false
-  private _enableIdentityPropagation?: boolean | cdktn.IResolvable; 
-  public get enableIdentityPropagation() {
-    return this.getBooleanAttribute('enable_identity_propagation');
-  }
-  public set enableIdentityPropagation(value: boolean | cdktn.IResolvable) {
-    this._enableIdentityPropagation = value;
-  }
-  public resetEnableIdentityPropagation() {
-    this._enableIdentityPropagation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableIdentityPropagationInput() {
-    return this._enableIdentityPropagation;
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersRedshiftParameters {
   /**
@@ -2765,236 +564,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersRedshiftParame
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersRedshiftParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersRedshiftParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cluster_id: cdktn.stringToTerraform(struct!.clusterId),
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    iam_parameters: quicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParametersToTerraform(struct!.iamParameters),
-    identity_center_configuration: quicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationToTerraform(struct!.identityCenterConfiguration),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersRedshiftParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersRedshiftParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersRedshiftParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cluster_id: {
-      value: cdktn.stringToHclTerraform(struct!.clusterId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    iam_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParametersToHclTerraform(struct!.iamParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParameters",
-    },
-    identity_center_configuration: {
-      value: quicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationToHclTerraform(struct!.identityCenterConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersRedshiftParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clusterId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clusterId = this._clusterId;
-    }
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._iamParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iamParameters = this._iamParameters?.internalValue;
-    }
-    if (this._identityCenterConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityCenterConfiguration = this._identityCenterConfiguration?.internalValue;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersRedshiftParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clusterId = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._iamParameters.internalValue = undefined;
-      this._identityCenterConfiguration.internalValue = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clusterId = value.clusterId;
-      this._database = value.database;
-      this._host = value.host;
-      this._iamParameters.internalValue = value.iamParameters;
-      this._identityCenterConfiguration.internalValue = value.identityCenterConfiguration;
-      this._port = value.port;
-    }
-  }
-
-  // cluster_id - computed: true, optional: true, required: false
-  private _clusterId?: string; 
-  public get clusterId() {
-    return this.getStringAttribute('cluster_id');
-  }
-  public set clusterId(value: string) {
-    this._clusterId = value;
-  }
-  public resetClusterId() {
-    this._clusterId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clusterIdInput() {
-    return this._clusterId;
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // iam_parameters - computed: true, optional: true, required: false
-  private _iamParameters = new QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParametersOutputReference(this, "iam_parameters");
-  public get iamParameters() {
-    return this._iamParameters;
-  }
-  public putIamParameters(value: QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIamParameters) {
-    this._iamParameters.internalValue = value;
-  }
-  public resetIamParameters() {
-    this._iamParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iamParametersInput() {
-    return this._iamParameters.internalValue;
-  }
-
-  // identity_center_configuration - computed: true, optional: true, required: false
-  private _identityCenterConfiguration = new QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationOutputReference(this, "identity_center_configuration");
-  public get identityCenterConfiguration() {
-    return this._identityCenterConfiguration;
-  }
-  public putIdentityCenterConfiguration(value: QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration) {
-    this._identityCenterConfiguration.internalValue = value;
-  }
-  public resetIdentityCenterConfiguration() {
-    this._identityCenterConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityCenterConfigurationInput() {
-    return this._identityCenterConfiguration.internalValue;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersRedshiftParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocation {
   /**
@@ -3012,120 +586,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersS3ParametersMa
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocationToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    key: cdktn.stringToTerraform(struct!.key),
-  }
+  return quicksightDataSourceDataSourceParametersS3ParametersManifestFileLocationToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocationToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucket = undefined;
-      this._key = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucket = value.bucket;
-      this._key = value.key;
-    }
-  }
-
-  // bucket - computed: true, optional: true, required: false
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  public resetBucket() {
-    this._bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
+  return quicksightDataSourceDataSourceParametersS3ParametersManifestFileLocationToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersS3Parameters {
   /**
@@ -3143,120 +608,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersS3Parameters {
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersS3ParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersS3Parameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    manifest_file_location: quicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocationToTerraform(struct!.manifestFileLocation),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return quicksightDataSourceDataSourceParametersS3ParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersS3ParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersS3Parameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    manifest_file_location: {
-      value: quicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocationToHclTerraform(struct!.manifestFileLocation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocation",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersS3ParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersS3Parameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._manifestFileLocation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.manifestFileLocation = this._manifestFileLocation?.internalValue;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersS3Parameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._manifestFileLocation.internalValue = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._manifestFileLocation.internalValue = value.manifestFileLocation;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // manifest_file_location - computed: true, optional: true, required: false
-  private _manifestFileLocation = new QuicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocationOutputReference(this, "manifest_file_location");
-  public get manifestFileLocation() {
-    return this._manifestFileLocation;
-  }
-  public putManifestFileLocation(value: QuicksightDataSourceAlternateDataSourceParametersS3ParametersManifestFileLocation) {
-    this._manifestFileLocation.internalValue = value;
-  }
-  public resetManifestFileLocation() {
-    this._manifestFileLocation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get manifestFileLocationInput() {
-    return this._manifestFileLocation.internalValue;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return quicksightDataSourceDataSourceParametersS3ParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersS3TablesParameters {
   /**
@@ -3266,91 +622,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersS3TablesParame
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersS3TablesParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersS3TablesParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    table_bucket_arn: cdktn.stringToTerraform(struct!.tableBucketArn),
-  }
+  return quicksightDataSourceDataSourceParametersS3TablesParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersS3TablesParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersS3TablesParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    table_bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.tableBucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersS3TablesParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersS3TablesParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tableBucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tableBucketArn = this._tableBucketArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersS3TablesParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._tableBucketArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._tableBucketArn = value.tableBucketArn;
-    }
-  }
-
-  // table_bucket_arn - computed: true, optional: true, required: false
-  private _tableBucketArn?: string; 
-  public get tableBucketArn() {
-    return this.getStringAttribute('table_bucket_arn');
-  }
-  public set tableBucketArn(value: string) {
-    this._tableBucketArn = value;
-  }
-  public resetTableBucketArn() {
-    this._tableBucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tableBucketArnInput() {
-    return this._tableBucketArn;
-  }
+  return quicksightDataSourceDataSourceParametersS3TablesParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties {
   /**
@@ -3362,91 +638,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersSnowflakeParam
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    vpc_connection_arn: cdktn.stringToTerraform(struct!.vpcConnectionArn),
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    vpc_connection_arn: {
-      value: cdktn.stringToHclTerraform(struct!.vpcConnectionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._vpcConnectionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcConnectionArn = this._vpcConnectionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = value.vpcConnectionArn;
-    }
-  }
-
-  // vpc_connection_arn - computed: true, optional: true, required: false
-  private _vpcConnectionArn?: string; 
-  public get vpcConnectionArn() {
-    return this.getStringAttribute('vpc_connection_arn');
-  }
-  public set vpcConnectionArn(value: string) {
-    this._vpcConnectionArn = value;
-  }
-  public resetVpcConnectionArn() {
-    this._vpcConnectionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcConnectionArnInput() {
-    return this._vpcConnectionArn;
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParameters {
   /**
@@ -3470,178 +666,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersSnowflakeParam
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    identity_provider_resource_uri: cdktn.stringToTerraform(struct!.identityProviderResourceUri),
-    identity_provider_vpc_connection_properties: quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct!.identityProviderVpcConnectionProperties),
-    o_auth_scope: cdktn.stringToTerraform(struct!.oAuthScope),
-    token_provider_url: cdktn.stringToTerraform(struct!.tokenProviderUrl),
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    identity_provider_resource_uri: {
-      value: cdktn.stringToHclTerraform(struct!.identityProviderResourceUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identity_provider_vpc_connection_properties: {
-      value: quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct!.identityProviderVpcConnectionProperties),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties",
-    },
-    o_auth_scope: {
-      value: cdktn.stringToHclTerraform(struct!.oAuthScope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_provider_url: {
-      value: cdktn.stringToHclTerraform(struct!.tokenProviderUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._identityProviderResourceUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderResourceUri = this._identityProviderResourceUri;
-    }
-    if (this._identityProviderVpcConnectionProperties?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderVpcConnectionProperties = this._identityProviderVpcConnectionProperties?.internalValue;
-    }
-    if (this._oAuthScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthScope = this._oAuthScope;
-    }
-    if (this._tokenProviderUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenProviderUrl = this._tokenProviderUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = undefined;
-      this._identityProviderVpcConnectionProperties.internalValue = undefined;
-      this._oAuthScope = undefined;
-      this._tokenProviderUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = value.identityProviderResourceUri;
-      this._identityProviderVpcConnectionProperties.internalValue = value.identityProviderVpcConnectionProperties;
-      this._oAuthScope = value.oAuthScope;
-      this._tokenProviderUrl = value.tokenProviderUrl;
-    }
-  }
-
-  // identity_provider_resource_uri - computed: true, optional: true, required: false
-  private _identityProviderResourceUri?: string; 
-  public get identityProviderResourceUri() {
-    return this.getStringAttribute('identity_provider_resource_uri');
-  }
-  public set identityProviderResourceUri(value: string) {
-    this._identityProviderResourceUri = value;
-  }
-  public resetIdentityProviderResourceUri() {
-    this._identityProviderResourceUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderResourceUriInput() {
-    return this._identityProviderResourceUri;
-  }
-
-  // identity_provider_vpc_connection_properties - computed: true, optional: true, required: false
-  private _identityProviderVpcConnectionProperties = new QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference(this, "identity_provider_vpc_connection_properties");
-  public get identityProviderVpcConnectionProperties() {
-    return this._identityProviderVpcConnectionProperties;
-  }
-  public putIdentityProviderVpcConnectionProperties(value: QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties) {
-    this._identityProviderVpcConnectionProperties.internalValue = value;
-  }
-  public resetIdentityProviderVpcConnectionProperties() {
-    this._identityProviderVpcConnectionProperties.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderVpcConnectionPropertiesInput() {
-    return this._identityProviderVpcConnectionProperties.internalValue;
-  }
-
-  // o_auth_scope - computed: true, optional: true, required: false
-  private _oAuthScope?: string; 
-  public get oAuthScope() {
-    return this.getStringAttribute('o_auth_scope');
-  }
-  public set oAuthScope(value: string) {
-    this._oAuthScope = value;
-  }
-  public resetOAuthScope() {
-    this._oAuthScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthScopeInput() {
-    return this._oAuthScope;
-  }
-
-  // token_provider_url - computed: true, optional: true, required: false
-  private _tokenProviderUrl?: string; 
-  public get tokenProviderUrl() {
-    return this.getStringAttribute('token_provider_url');
-  }
-  public set tokenProviderUrl(value: string) {
-    this._tokenProviderUrl = value;
-  }
-  public resetTokenProviderUrl() {
-    this._tokenProviderUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenProviderUrlInput() {
-    return this._tokenProviderUrl;
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersSnowflakeParameters {
   /**
@@ -3677,236 +706,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersSnowflakeParam
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersSnowflakeParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authentication_type: cdktn.stringToTerraform(struct!.authenticationType),
-    database: cdktn.stringToTerraform(struct!.database),
-    database_access_control_role: cdktn.stringToTerraform(struct!.databaseAccessControlRole),
-    host: cdktn.stringToTerraform(struct!.host),
-    o_auth_parameters: quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct!.oAuthParameters),
-    warehouse: cdktn.stringToTerraform(struct!.warehouse),
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersSnowflakeParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authentication_type: {
-      value: cdktn.stringToHclTerraform(struct!.authenticationType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database_access_control_role: {
-      value: cdktn.stringToHclTerraform(struct!.databaseAccessControlRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    o_auth_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct!.oAuthParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParameters",
-    },
-    warehouse: {
-      value: cdktn.stringToHclTerraform(struct!.warehouse),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersSnowflakeParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authenticationType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authenticationType = this._authenticationType;
-    }
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._databaseAccessControlRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseAccessControlRole = this._databaseAccessControlRole;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._oAuthParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthParameters = this._oAuthParameters?.internalValue;
-    }
-    if (this._warehouse !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.warehouse = this._warehouse;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersSnowflakeParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authenticationType = undefined;
-      this._database = undefined;
-      this._databaseAccessControlRole = undefined;
-      this._host = undefined;
-      this._oAuthParameters.internalValue = undefined;
-      this._warehouse = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authenticationType = value.authenticationType;
-      this._database = value.database;
-      this._databaseAccessControlRole = value.databaseAccessControlRole;
-      this._host = value.host;
-      this._oAuthParameters.internalValue = value.oAuthParameters;
-      this._warehouse = value.warehouse;
-    }
-  }
-
-  // authentication_type - computed: true, optional: true, required: false
-  private _authenticationType?: string; 
-  public get authenticationType() {
-    return this.getStringAttribute('authentication_type');
-  }
-  public set authenticationType(value: string) {
-    this._authenticationType = value;
-  }
-  public resetAuthenticationType() {
-    this._authenticationType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationTypeInput() {
-    return this._authenticationType;
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // database_access_control_role - computed: true, optional: true, required: false
-  private _databaseAccessControlRole?: string; 
-  public get databaseAccessControlRole() {
-    return this.getStringAttribute('database_access_control_role');
-  }
-  public set databaseAccessControlRole(value: string) {
-    this._databaseAccessControlRole = value;
-  }
-  public resetDatabaseAccessControlRole() {
-    this._databaseAccessControlRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseAccessControlRoleInput() {
-    return this._databaseAccessControlRole;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // o_auth_parameters - computed: true, optional: true, required: false
-  private _oAuthParameters = new QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParametersOutputReference(this, "o_auth_parameters");
-  public get oAuthParameters() {
-    return this._oAuthParameters;
-  }
-  public putOAuthParameters(value: QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOAuthParameters) {
-    this._oAuthParameters.internalValue = value;
-  }
-  public resetOAuthParameters() {
-    this._oAuthParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthParametersInput() {
-    return this._oAuthParameters.internalValue;
-  }
-
-  // warehouse - computed: true, optional: true, required: false
-  private _warehouse?: string; 
-  public get warehouse() {
-    return this.getStringAttribute('warehouse');
-  }
-  public set warehouse(value: string) {
-    this._warehouse = value;
-  }
-  public resetWarehouse() {
-    this._warehouse = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get warehouseInput() {
-    return this._warehouse;
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersSparkParameters {
   /**
@@ -3924,120 +728,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersSparkParameter
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersSparkParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersSparkParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersSparkParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersSparkParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersSparkParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersSparkParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersSparkParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersSparkParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersSparkParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersSqlServerParameters {
   /**
@@ -4061,149 +756,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersSqlServerParam
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersSqlServerParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersSqlServerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersSqlServerParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersSqlServerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersSqlServerParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersSqlServerParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersSqlServerParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties {
   /**
@@ -4215,91 +772,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersStarburstParam
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    vpc_connection_arn: cdktn.stringToTerraform(struct!.vpcConnectionArn),
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    vpc_connection_arn: {
-      value: cdktn.stringToHclTerraform(struct!.vpcConnectionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._vpcConnectionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcConnectionArn = this._vpcConnectionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = value.vpcConnectionArn;
-    }
-  }
-
-  // vpc_connection_arn - computed: true, optional: true, required: false
-  private _vpcConnectionArn?: string; 
-  public get vpcConnectionArn() {
-    return this.getStringAttribute('vpc_connection_arn');
-  }
-  public set vpcConnectionArn(value: string) {
-    this._vpcConnectionArn = value;
-  }
-  public resetVpcConnectionArn() {
-    this._vpcConnectionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcConnectionArnInput() {
-    return this._vpcConnectionArn;
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParameters {
   /**
@@ -4323,178 +800,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersStarburstParam
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    identity_provider_resource_uri: cdktn.stringToTerraform(struct!.identityProviderResourceUri),
-    identity_provider_vpc_connection_properties: quicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct!.identityProviderVpcConnectionProperties),
-    o_auth_scope: cdktn.stringToTerraform(struct!.oAuthScope),
-    token_provider_url: cdktn.stringToTerraform(struct!.tokenProviderUrl),
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    identity_provider_resource_uri: {
-      value: cdktn.stringToHclTerraform(struct!.identityProviderResourceUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identity_provider_vpc_connection_properties: {
-      value: quicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct!.identityProviderVpcConnectionProperties),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties",
-    },
-    o_auth_scope: {
-      value: cdktn.stringToHclTerraform(struct!.oAuthScope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_provider_url: {
-      value: cdktn.stringToHclTerraform(struct!.tokenProviderUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._identityProviderResourceUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderResourceUri = this._identityProviderResourceUri;
-    }
-    if (this._identityProviderVpcConnectionProperties?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderVpcConnectionProperties = this._identityProviderVpcConnectionProperties?.internalValue;
-    }
-    if (this._oAuthScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthScope = this._oAuthScope;
-    }
-    if (this._tokenProviderUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenProviderUrl = this._tokenProviderUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = undefined;
-      this._identityProviderVpcConnectionProperties.internalValue = undefined;
-      this._oAuthScope = undefined;
-      this._tokenProviderUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = value.identityProviderResourceUri;
-      this._identityProviderVpcConnectionProperties.internalValue = value.identityProviderVpcConnectionProperties;
-      this._oAuthScope = value.oAuthScope;
-      this._tokenProviderUrl = value.tokenProviderUrl;
-    }
-  }
-
-  // identity_provider_resource_uri - computed: true, optional: true, required: false
-  private _identityProviderResourceUri?: string; 
-  public get identityProviderResourceUri() {
-    return this.getStringAttribute('identity_provider_resource_uri');
-  }
-  public set identityProviderResourceUri(value: string) {
-    this._identityProviderResourceUri = value;
-  }
-  public resetIdentityProviderResourceUri() {
-    this._identityProviderResourceUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderResourceUriInput() {
-    return this._identityProviderResourceUri;
-  }
-
-  // identity_provider_vpc_connection_properties - computed: true, optional: true, required: false
-  private _identityProviderVpcConnectionProperties = new QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference(this, "identity_provider_vpc_connection_properties");
-  public get identityProviderVpcConnectionProperties() {
-    return this._identityProviderVpcConnectionProperties;
-  }
-  public putIdentityProviderVpcConnectionProperties(value: QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties) {
-    this._identityProviderVpcConnectionProperties.internalValue = value;
-  }
-  public resetIdentityProviderVpcConnectionProperties() {
-    this._identityProviderVpcConnectionProperties.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderVpcConnectionPropertiesInput() {
-    return this._identityProviderVpcConnectionProperties.internalValue;
-  }
-
-  // o_auth_scope - computed: true, optional: true, required: false
-  private _oAuthScope?: string; 
-  public get oAuthScope() {
-    return this.getStringAttribute('o_auth_scope');
-  }
-  public set oAuthScope(value: string) {
-    this._oAuthScope = value;
-  }
-  public resetOAuthScope() {
-    this._oAuthScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthScopeInput() {
-    return this._oAuthScope;
-  }
-
-  // token_provider_url - computed: true, optional: true, required: false
-  private _tokenProviderUrl?: string; 
-  public get tokenProviderUrl() {
-    return this.getStringAttribute('token_provider_url');
-  }
-  public set tokenProviderUrl(value: string) {
-    this._tokenProviderUrl = value;
-  }
-  public resetTokenProviderUrl() {
-    this._tokenProviderUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenProviderUrlInput() {
-    return this._tokenProviderUrl;
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersStarburstParameters {
   /**
@@ -4534,265 +844,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersStarburstParam
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersStarburstParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersStarburstParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authentication_type: cdktn.stringToTerraform(struct!.authenticationType),
-    catalog: cdktn.stringToTerraform(struct!.catalog),
-    database_access_control_role: cdktn.stringToTerraform(struct!.databaseAccessControlRole),
-    host: cdktn.stringToTerraform(struct!.host),
-    o_auth_parameters: quicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersToTerraform(struct!.oAuthParameters),
-    port: cdktn.numberToTerraform(struct!.port),
-    product_type: cdktn.stringToTerraform(struct!.productType),
-  }
+  return quicksightDataSourceDataSourceParametersStarburstParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersStarburstParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersStarburstParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authentication_type: {
-      value: cdktn.stringToHclTerraform(struct!.authenticationType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    catalog: {
-      value: cdktn.stringToHclTerraform(struct!.catalog),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database_access_control_role: {
-      value: cdktn.stringToHclTerraform(struct!.databaseAccessControlRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    o_auth_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersToHclTerraform(struct!.oAuthParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParameters",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    product_type: {
-      value: cdktn.stringToHclTerraform(struct!.productType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersStarburstParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authenticationType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authenticationType = this._authenticationType;
-    }
-    if (this._catalog !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.catalog = this._catalog;
-    }
-    if (this._databaseAccessControlRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseAccessControlRole = this._databaseAccessControlRole;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._oAuthParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthParameters = this._oAuthParameters?.internalValue;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._productType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.productType = this._productType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersStarburstParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authenticationType = undefined;
-      this._catalog = undefined;
-      this._databaseAccessControlRole = undefined;
-      this._host = undefined;
-      this._oAuthParameters.internalValue = undefined;
-      this._port = undefined;
-      this._productType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authenticationType = value.authenticationType;
-      this._catalog = value.catalog;
-      this._databaseAccessControlRole = value.databaseAccessControlRole;
-      this._host = value.host;
-      this._oAuthParameters.internalValue = value.oAuthParameters;
-      this._port = value.port;
-      this._productType = value.productType;
-    }
-  }
-
-  // authentication_type - computed: true, optional: true, required: false
-  private _authenticationType?: string; 
-  public get authenticationType() {
-    return this.getStringAttribute('authentication_type');
-  }
-  public set authenticationType(value: string) {
-    this._authenticationType = value;
-  }
-  public resetAuthenticationType() {
-    this._authenticationType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationTypeInput() {
-    return this._authenticationType;
-  }
-
-  // catalog - computed: true, optional: true, required: false
-  private _catalog?: string; 
-  public get catalog() {
-    return this.getStringAttribute('catalog');
-  }
-  public set catalog(value: string) {
-    this._catalog = value;
-  }
-  public resetCatalog() {
-    this._catalog = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get catalogInput() {
-    return this._catalog;
-  }
-
-  // database_access_control_role - computed: true, optional: true, required: false
-  private _databaseAccessControlRole?: string; 
-  public get databaseAccessControlRole() {
-    return this.getStringAttribute('database_access_control_role');
-  }
-  public set databaseAccessControlRole(value: string) {
-    this._databaseAccessControlRole = value;
-  }
-  public resetDatabaseAccessControlRole() {
-    this._databaseAccessControlRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseAccessControlRoleInput() {
-    return this._databaseAccessControlRole;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // o_auth_parameters - computed: true, optional: true, required: false
-  private _oAuthParameters = new QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParametersOutputReference(this, "o_auth_parameters");
-  public get oAuthParameters() {
-    return this._oAuthParameters;
-  }
-  public putOAuthParameters(value: QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOAuthParameters) {
-    this._oAuthParameters.internalValue = value;
-  }
-  public resetOAuthParameters() {
-    this._oAuthParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthParametersInput() {
-    return this._oAuthParameters.internalValue;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // product_type - computed: true, optional: true, required: false
-  private _productType?: string; 
-  public get productType() {
-    return this.getStringAttribute('product_type');
-  }
-  public set productType(value: string) {
-    this._productType = value;
-  }
-  public resetProductType() {
-    this._productType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get productTypeInput() {
-    return this._productType;
-  }
+  return quicksightDataSourceDataSourceParametersStarburstParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersTeradataParameters {
   /**
@@ -4816,149 +872,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersTeradataParame
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersTeradataParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersTeradataParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersTeradataParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersTeradataParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersTeradataParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersTeradataParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersTeradataParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParametersTrinoParameters {
   /**
@@ -4982,149 +900,11 @@ export interface QuicksightDataSourceAlternateDataSourceParametersTrinoParameter
 }
 
 export function quicksightDataSourceAlternateDataSourceParametersTrinoParametersToTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersTrinoParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    catalog: cdktn.stringToTerraform(struct!.catalog),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersTrinoParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceAlternateDataSourceParametersTrinoParametersToHclTerraform(struct?: QuicksightDataSourceAlternateDataSourceParametersTrinoParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    catalog: {
-      value: cdktn.stringToHclTerraform(struct!.catalog),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceAlternateDataSourceParametersTrinoParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceAlternateDataSourceParametersTrinoParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._catalog !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.catalog = this._catalog;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceAlternateDataSourceParametersTrinoParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._catalog = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._catalog = value.catalog;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // catalog - computed: true, optional: true, required: false
-  private _catalog?: string; 
-  public get catalog() {
-    return this.getStringAttribute('catalog');
-  }
-  public set catalog(value: string) {
-    this._catalog = value;
-  }
-  public resetCatalog() {
-    this._catalog = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get catalogInput() {
-    return this._catalog;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersTrinoParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceAlternateDataSourceParameters {
   /**
@@ -5260,27 +1040,27 @@ export function quicksightDataSourceAlternateDataSourceParametersToTerraform(str
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    amazon_elasticsearch_parameters: quicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParametersToTerraform(struct!.amazonElasticsearchParameters),
-    amazon_open_search_parameters: quicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParametersToTerraform(struct!.amazonOpenSearchParameters),
-    athena_parameters: quicksightDataSourceAlternateDataSourceParametersAthenaParametersToTerraform(struct!.athenaParameters),
-    aurora_parameters: quicksightDataSourceAlternateDataSourceParametersAuroraParametersToTerraform(struct!.auroraParameters),
-    aurora_postgre_sql_parameters: quicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParametersToTerraform(struct!.auroraPostgreSqlParameters),
-    databricks_parameters: quicksightDataSourceAlternateDataSourceParametersDatabricksParametersToTerraform(struct!.databricksParameters),
-    maria_db_parameters: quicksightDataSourceAlternateDataSourceParametersMariaDbParametersToTerraform(struct!.mariaDbParameters),
-    my_sql_parameters: quicksightDataSourceAlternateDataSourceParametersMySqlParametersToTerraform(struct!.mySqlParameters),
-    oracle_parameters: quicksightDataSourceAlternateDataSourceParametersOracleParametersToTerraform(struct!.oracleParameters),
-    postgre_sql_parameters: quicksightDataSourceAlternateDataSourceParametersPostgreSqlParametersToTerraform(struct!.postgreSqlParameters),
-    presto_parameters: quicksightDataSourceAlternateDataSourceParametersPrestoParametersToTerraform(struct!.prestoParameters),
-    rds_parameters: quicksightDataSourceAlternateDataSourceParametersRdsParametersToTerraform(struct!.rdsParameters),
-    redshift_parameters: quicksightDataSourceAlternateDataSourceParametersRedshiftParametersToTerraform(struct!.redshiftParameters),
-    s3_parameters: quicksightDataSourceAlternateDataSourceParametersS3ParametersToTerraform(struct!.s3Parameters),
-    s3_tables_parameters: quicksightDataSourceAlternateDataSourceParametersS3TablesParametersToTerraform(struct!.s3TablesParameters),
-    snowflake_parameters: quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersToTerraform(struct!.snowflakeParameters),
-    spark_parameters: quicksightDataSourceAlternateDataSourceParametersSparkParametersToTerraform(struct!.sparkParameters),
-    sql_server_parameters: quicksightDataSourceAlternateDataSourceParametersSqlServerParametersToTerraform(struct!.sqlServerParameters),
-    starburst_parameters: quicksightDataSourceAlternateDataSourceParametersStarburstParametersToTerraform(struct!.starburstParameters),
-    teradata_parameters: quicksightDataSourceAlternateDataSourceParametersTeradataParametersToTerraform(struct!.teradataParameters),
-    trino_parameters: quicksightDataSourceAlternateDataSourceParametersTrinoParametersToTerraform(struct!.trinoParameters),
+    amazon_elasticsearch_parameters: quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToTerraform(struct!.amazonElasticsearchParameters),
+    amazon_open_search_parameters: quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToTerraform(struct!.amazonOpenSearchParameters),
+    athena_parameters: quicksightDataSourceDataSourceParametersAthenaParametersToTerraform(struct!.athenaParameters),
+    aurora_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.auroraParameters),
+    aurora_postgre_sql_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.auroraPostgreSqlParameters),
+    databricks_parameters: quicksightDataSourceDataSourceParametersDatabricksParametersToTerraform(struct!.databricksParameters),
+    maria_db_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.mariaDbParameters),
+    my_sql_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.mySqlParameters),
+    oracle_parameters: quicksightDataSourceDataSourceParametersOracleParametersToTerraform(struct!.oracleParameters),
+    postgre_sql_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.postgreSqlParameters),
+    presto_parameters: quicksightDataSourceDataSourceParametersTrinoParametersToTerraform(struct!.prestoParameters),
+    rds_parameters: quicksightDataSourceDataSourceParametersRdsParametersToTerraform(struct!.rdsParameters),
+    redshift_parameters: quicksightDataSourceDataSourceParametersRedshiftParametersToTerraform(struct!.redshiftParameters),
+    s3_parameters: quicksightDataSourceDataSourceParametersS3ParametersToTerraform(struct!.s3Parameters),
+    s3_tables_parameters: quicksightDataSourceDataSourceParametersS3TablesParametersToTerraform(struct!.s3TablesParameters),
+    snowflake_parameters: quicksightDataSourceDataSourceParametersSnowflakeParametersToTerraform(struct!.snowflakeParameters),
+    spark_parameters: quicksightDataSourceDataSourceParametersSparkParametersToTerraform(struct!.sparkParameters),
+    sql_server_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.sqlServerParameters),
+    starburst_parameters: quicksightDataSourceDataSourceParametersStarburstParametersToTerraform(struct!.starburstParameters),
+    teradata_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.teradataParameters),
+    trino_parameters: quicksightDataSourceDataSourceParametersTrinoParametersToTerraform(struct!.trinoParameters),
   }
 }
 
@@ -5292,130 +1072,130 @@ export function quicksightDataSourceAlternateDataSourceParametersToHclTerraform(
   }
   const attrs = {
     amazon_elasticsearch_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParametersToHclTerraform(struct!.amazonElasticsearchParameters),
+      value: quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct!.amazonElasticsearchParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersAmazonOpenSearchParameters",
     },
     amazon_open_search_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct!.amazonOpenSearchParameters),
+      value: quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct!.amazonOpenSearchParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersAmazonOpenSearchParameters",
     },
     athena_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersAthenaParametersToHclTerraform(struct!.athenaParameters),
+      value: quicksightDataSourceDataSourceParametersAthenaParametersToHclTerraform(struct!.athenaParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersAthenaParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersAthenaParameters",
     },
     aurora_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersAuroraParametersToHclTerraform(struct!.auroraParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.auroraParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersAuroraParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     aurora_postgre_sql_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParametersToHclTerraform(struct!.auroraPostgreSqlParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.auroraPostgreSqlParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     databricks_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersDatabricksParametersToHclTerraform(struct!.databricksParameters),
+      value: quicksightDataSourceDataSourceParametersDatabricksParametersToHclTerraform(struct!.databricksParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersDatabricksParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersDatabricksParameters",
     },
     maria_db_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersMariaDbParametersToHclTerraform(struct!.mariaDbParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.mariaDbParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersMariaDbParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     my_sql_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersMySqlParametersToHclTerraform(struct!.mySqlParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.mySqlParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersMySqlParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     oracle_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersOracleParametersToHclTerraform(struct!.oracleParameters),
+      value: quicksightDataSourceDataSourceParametersOracleParametersToHclTerraform(struct!.oracleParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersOracleParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersOracleParameters",
     },
     postgre_sql_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersPostgreSqlParametersToHclTerraform(struct!.postgreSqlParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.postgreSqlParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersPostgreSqlParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     presto_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersPrestoParametersToHclTerraform(struct!.prestoParameters),
+      value: quicksightDataSourceDataSourceParametersTrinoParametersToHclTerraform(struct!.prestoParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersPrestoParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersTrinoParameters",
     },
     rds_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersRdsParametersToHclTerraform(struct!.rdsParameters),
+      value: quicksightDataSourceDataSourceParametersRdsParametersToHclTerraform(struct!.rdsParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersRdsParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersRdsParameters",
     },
     redshift_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersRedshiftParametersToHclTerraform(struct!.redshiftParameters),
+      value: quicksightDataSourceDataSourceParametersRedshiftParametersToHclTerraform(struct!.redshiftParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersRedshiftParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersRedshiftParameters",
     },
     s3_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersS3ParametersToHclTerraform(struct!.s3Parameters),
+      value: quicksightDataSourceDataSourceParametersS3ParametersToHclTerraform(struct!.s3Parameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersS3Parameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersS3Parameters",
     },
     s3_tables_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersS3TablesParametersToHclTerraform(struct!.s3TablesParameters),
+      value: quicksightDataSourceDataSourceParametersS3TablesParametersToHclTerraform(struct!.s3TablesParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersS3TablesParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersS3TablesParameters",
     },
     snowflake_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersSnowflakeParametersToHclTerraform(struct!.snowflakeParameters),
+      value: quicksightDataSourceDataSourceParametersSnowflakeParametersToHclTerraform(struct!.snowflakeParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersSnowflakeParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersSnowflakeParameters",
     },
     spark_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersSparkParametersToHclTerraform(struct!.sparkParameters),
+      value: quicksightDataSourceDataSourceParametersSparkParametersToHclTerraform(struct!.sparkParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersSparkParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersSparkParameters",
     },
     sql_server_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersSqlServerParametersToHclTerraform(struct!.sqlServerParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.sqlServerParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersSqlServerParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     starburst_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersStarburstParametersToHclTerraform(struct!.starburstParameters),
+      value: quicksightDataSourceDataSourceParametersStarburstParametersToHclTerraform(struct!.starburstParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersStarburstParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersStarburstParameters",
     },
     teradata_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersTeradataParametersToHclTerraform(struct!.teradataParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.teradataParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersTeradataParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     trino_parameters: {
-      value: quicksightDataSourceAlternateDataSourceParametersTrinoParametersToHclTerraform(struct!.trinoParameters),
+      value: quicksightDataSourceDataSourceParametersTrinoParametersToHclTerraform(struct!.trinoParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersTrinoParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersTrinoParameters",
     },
   };
 
@@ -5588,7 +1368,7 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
   }
 
   // amazon_elasticsearch_parameters - computed: true, optional: true, required: false
-  private _amazonElasticsearchParameters = new QuicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParametersOutputReference(this, "amazon_elasticsearch_parameters");
+  private _amazonElasticsearchParameters = new QuicksightDataSourceDataSourceParametersAmazonOpenSearchParametersOutputReference(this, "amazon_elasticsearch_parameters");
   public get amazonElasticsearchParameters() {
     return this._amazonElasticsearchParameters;
   }
@@ -5599,12 +1379,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._amazonElasticsearchParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get amazonElasticsearchParametersInput() {
+  public get amazonElasticsearchParametersInput(): QuicksightDataSourceAlternateDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable | undefined {
     return this._amazonElasticsearchParameters.internalValue;
   }
 
   // amazon_open_search_parameters - computed: true, optional: true, required: false
-  private _amazonOpenSearchParameters = new QuicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParametersOutputReference(this, "amazon_open_search_parameters");
+  private _amazonOpenSearchParameters = new QuicksightDataSourceDataSourceParametersAmazonOpenSearchParametersOutputReference(this, "amazon_open_search_parameters");
   public get amazonOpenSearchParameters() {
     return this._amazonOpenSearchParameters;
   }
@@ -5615,12 +1395,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._amazonOpenSearchParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get amazonOpenSearchParametersInput() {
+  public get amazonOpenSearchParametersInput(): QuicksightDataSourceAlternateDataSourceParametersAmazonOpenSearchParameters | cdktn.IResolvable | undefined {
     return this._amazonOpenSearchParameters.internalValue;
   }
 
   // athena_parameters - computed: true, optional: true, required: false
-  private _athenaParameters = new QuicksightDataSourceAlternateDataSourceParametersAthenaParametersOutputReference(this, "athena_parameters");
+  private _athenaParameters = new QuicksightDataSourceDataSourceParametersAthenaParametersOutputReference(this, "athena_parameters");
   public get athenaParameters() {
     return this._athenaParameters;
   }
@@ -5631,12 +1411,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._athenaParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get athenaParametersInput() {
+  public get athenaParametersInput(): QuicksightDataSourceAlternateDataSourceParametersAthenaParameters | cdktn.IResolvable | undefined {
     return this._athenaParameters.internalValue;
   }
 
   // aurora_parameters - computed: true, optional: true, required: false
-  private _auroraParameters = new QuicksightDataSourceAlternateDataSourceParametersAuroraParametersOutputReference(this, "aurora_parameters");
+  private _auroraParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "aurora_parameters");
   public get auroraParameters() {
     return this._auroraParameters;
   }
@@ -5647,12 +1427,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._auroraParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get auroraParametersInput() {
+  public get auroraParametersInput(): QuicksightDataSourceAlternateDataSourceParametersAuroraParameters | cdktn.IResolvable | undefined {
     return this._auroraParameters.internalValue;
   }
 
   // aurora_postgre_sql_parameters - computed: true, optional: true, required: false
-  private _auroraPostgreSqlParameters = new QuicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParametersOutputReference(this, "aurora_postgre_sql_parameters");
+  private _auroraPostgreSqlParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "aurora_postgre_sql_parameters");
   public get auroraPostgreSqlParameters() {
     return this._auroraPostgreSqlParameters;
   }
@@ -5663,12 +1443,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._auroraPostgreSqlParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get auroraPostgreSqlParametersInput() {
+  public get auroraPostgreSqlParametersInput(): QuicksightDataSourceAlternateDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable | undefined {
     return this._auroraPostgreSqlParameters.internalValue;
   }
 
   // databricks_parameters - computed: true, optional: true, required: false
-  private _databricksParameters = new QuicksightDataSourceAlternateDataSourceParametersDatabricksParametersOutputReference(this, "databricks_parameters");
+  private _databricksParameters = new QuicksightDataSourceDataSourceParametersDatabricksParametersOutputReference(this, "databricks_parameters");
   public get databricksParameters() {
     return this._databricksParameters;
   }
@@ -5679,12 +1459,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._databricksParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get databricksParametersInput() {
+  public get databricksParametersInput(): QuicksightDataSourceAlternateDataSourceParametersDatabricksParameters | cdktn.IResolvable | undefined {
     return this._databricksParameters.internalValue;
   }
 
   // maria_db_parameters - computed: true, optional: true, required: false
-  private _mariaDbParameters = new QuicksightDataSourceAlternateDataSourceParametersMariaDbParametersOutputReference(this, "maria_db_parameters");
+  private _mariaDbParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "maria_db_parameters");
   public get mariaDbParameters() {
     return this._mariaDbParameters;
   }
@@ -5695,12 +1475,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._mariaDbParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mariaDbParametersInput() {
+  public get mariaDbParametersInput(): QuicksightDataSourceAlternateDataSourceParametersMariaDbParameters | cdktn.IResolvable | undefined {
     return this._mariaDbParameters.internalValue;
   }
 
   // my_sql_parameters - computed: true, optional: true, required: false
-  private _mySqlParameters = new QuicksightDataSourceAlternateDataSourceParametersMySqlParametersOutputReference(this, "my_sql_parameters");
+  private _mySqlParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "my_sql_parameters");
   public get mySqlParameters() {
     return this._mySqlParameters;
   }
@@ -5711,12 +1491,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._mySqlParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mySqlParametersInput() {
+  public get mySqlParametersInput(): QuicksightDataSourceAlternateDataSourceParametersMySqlParameters | cdktn.IResolvable | undefined {
     return this._mySqlParameters.internalValue;
   }
 
   // oracle_parameters - computed: true, optional: true, required: false
-  private _oracleParameters = new QuicksightDataSourceAlternateDataSourceParametersOracleParametersOutputReference(this, "oracle_parameters");
+  private _oracleParameters = new QuicksightDataSourceDataSourceParametersOracleParametersOutputReference(this, "oracle_parameters");
   public get oracleParameters() {
     return this._oracleParameters;
   }
@@ -5727,12 +1507,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._oracleParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oracleParametersInput() {
+  public get oracleParametersInput(): QuicksightDataSourceAlternateDataSourceParametersOracleParameters | cdktn.IResolvable | undefined {
     return this._oracleParameters.internalValue;
   }
 
   // postgre_sql_parameters - computed: true, optional: true, required: false
-  private _postgreSqlParameters = new QuicksightDataSourceAlternateDataSourceParametersPostgreSqlParametersOutputReference(this, "postgre_sql_parameters");
+  private _postgreSqlParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "postgre_sql_parameters");
   public get postgreSqlParameters() {
     return this._postgreSqlParameters;
   }
@@ -5743,12 +1523,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._postgreSqlParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get postgreSqlParametersInput() {
+  public get postgreSqlParametersInput(): QuicksightDataSourceAlternateDataSourceParametersPostgreSqlParameters | cdktn.IResolvable | undefined {
     return this._postgreSqlParameters.internalValue;
   }
 
   // presto_parameters - computed: true, optional: true, required: false
-  private _prestoParameters = new QuicksightDataSourceAlternateDataSourceParametersPrestoParametersOutputReference(this, "presto_parameters");
+  private _prestoParameters = new QuicksightDataSourceDataSourceParametersTrinoParametersOutputReference(this, "presto_parameters");
   public get prestoParameters() {
     return this._prestoParameters;
   }
@@ -5759,12 +1539,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._prestoParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get prestoParametersInput() {
+  public get prestoParametersInput(): QuicksightDataSourceAlternateDataSourceParametersPrestoParameters | cdktn.IResolvable | undefined {
     return this._prestoParameters.internalValue;
   }
 
   // rds_parameters - computed: true, optional: true, required: false
-  private _rdsParameters = new QuicksightDataSourceAlternateDataSourceParametersRdsParametersOutputReference(this, "rds_parameters");
+  private _rdsParameters = new QuicksightDataSourceDataSourceParametersRdsParametersOutputReference(this, "rds_parameters");
   public get rdsParameters() {
     return this._rdsParameters;
   }
@@ -5775,12 +1555,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._rdsParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rdsParametersInput() {
+  public get rdsParametersInput(): QuicksightDataSourceAlternateDataSourceParametersRdsParameters | cdktn.IResolvable | undefined {
     return this._rdsParameters.internalValue;
   }
 
   // redshift_parameters - computed: true, optional: true, required: false
-  private _redshiftParameters = new QuicksightDataSourceAlternateDataSourceParametersRedshiftParametersOutputReference(this, "redshift_parameters");
+  private _redshiftParameters = new QuicksightDataSourceDataSourceParametersRedshiftParametersOutputReference(this, "redshift_parameters");
   public get redshiftParameters() {
     return this._redshiftParameters;
   }
@@ -5791,12 +1571,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._redshiftParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get redshiftParametersInput() {
+  public get redshiftParametersInput(): QuicksightDataSourceAlternateDataSourceParametersRedshiftParameters | cdktn.IResolvable | undefined {
     return this._redshiftParameters.internalValue;
   }
 
   // s3_parameters - computed: true, optional: true, required: false
-  private _s3Parameters = new QuicksightDataSourceAlternateDataSourceParametersS3ParametersOutputReference(this, "s3_parameters");
+  private _s3Parameters = new QuicksightDataSourceDataSourceParametersS3ParametersOutputReference(this, "s3_parameters");
   public get s3Parameters() {
     return this._s3Parameters;
   }
@@ -5807,12 +1587,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._s3Parameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3ParametersInput() {
+  public get s3ParametersInput(): QuicksightDataSourceAlternateDataSourceParametersS3Parameters | cdktn.IResolvable | undefined {
     return this._s3Parameters.internalValue;
   }
 
   // s3_tables_parameters - computed: true, optional: true, required: false
-  private _s3TablesParameters = new QuicksightDataSourceAlternateDataSourceParametersS3TablesParametersOutputReference(this, "s3_tables_parameters");
+  private _s3TablesParameters = new QuicksightDataSourceDataSourceParametersS3TablesParametersOutputReference(this, "s3_tables_parameters");
   public get s3TablesParameters() {
     return this._s3TablesParameters;
   }
@@ -5823,12 +1603,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._s3TablesParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3TablesParametersInput() {
+  public get s3TablesParametersInput(): QuicksightDataSourceAlternateDataSourceParametersS3TablesParameters | cdktn.IResolvable | undefined {
     return this._s3TablesParameters.internalValue;
   }
 
   // snowflake_parameters - computed: true, optional: true, required: false
-  private _snowflakeParameters = new QuicksightDataSourceAlternateDataSourceParametersSnowflakeParametersOutputReference(this, "snowflake_parameters");
+  private _snowflakeParameters = new QuicksightDataSourceDataSourceParametersSnowflakeParametersOutputReference(this, "snowflake_parameters");
   public get snowflakeParameters() {
     return this._snowflakeParameters;
   }
@@ -5839,12 +1619,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._snowflakeParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get snowflakeParametersInput() {
+  public get snowflakeParametersInput(): QuicksightDataSourceAlternateDataSourceParametersSnowflakeParameters | cdktn.IResolvable | undefined {
     return this._snowflakeParameters.internalValue;
   }
 
   // spark_parameters - computed: true, optional: true, required: false
-  private _sparkParameters = new QuicksightDataSourceAlternateDataSourceParametersSparkParametersOutputReference(this, "spark_parameters");
+  private _sparkParameters = new QuicksightDataSourceDataSourceParametersSparkParametersOutputReference(this, "spark_parameters");
   public get sparkParameters() {
     return this._sparkParameters;
   }
@@ -5855,12 +1635,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._sparkParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sparkParametersInput() {
+  public get sparkParametersInput(): QuicksightDataSourceAlternateDataSourceParametersSparkParameters | cdktn.IResolvable | undefined {
     return this._sparkParameters.internalValue;
   }
 
   // sql_server_parameters - computed: true, optional: true, required: false
-  private _sqlServerParameters = new QuicksightDataSourceAlternateDataSourceParametersSqlServerParametersOutputReference(this, "sql_server_parameters");
+  private _sqlServerParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "sql_server_parameters");
   public get sqlServerParameters() {
     return this._sqlServerParameters;
   }
@@ -5871,12 +1651,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._sqlServerParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sqlServerParametersInput() {
+  public get sqlServerParametersInput(): QuicksightDataSourceAlternateDataSourceParametersSqlServerParameters | cdktn.IResolvable | undefined {
     return this._sqlServerParameters.internalValue;
   }
 
   // starburst_parameters - computed: true, optional: true, required: false
-  private _starburstParameters = new QuicksightDataSourceAlternateDataSourceParametersStarburstParametersOutputReference(this, "starburst_parameters");
+  private _starburstParameters = new QuicksightDataSourceDataSourceParametersStarburstParametersOutputReference(this, "starburst_parameters");
   public get starburstParameters() {
     return this._starburstParameters;
   }
@@ -5887,12 +1667,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._starburstParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get starburstParametersInput() {
+  public get starburstParametersInput(): QuicksightDataSourceAlternateDataSourceParametersStarburstParameters | cdktn.IResolvable | undefined {
     return this._starburstParameters.internalValue;
   }
 
   // teradata_parameters - computed: true, optional: true, required: false
-  private _teradataParameters = new QuicksightDataSourceAlternateDataSourceParametersTeradataParametersOutputReference(this, "teradata_parameters");
+  private _teradataParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "teradata_parameters");
   public get teradataParameters() {
     return this._teradataParameters;
   }
@@ -5903,12 +1683,12 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._teradataParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get teradataParametersInput() {
+  public get teradataParametersInput(): QuicksightDataSourceAlternateDataSourceParametersTeradataParameters | cdktn.IResolvable | undefined {
     return this._teradataParameters.internalValue;
   }
 
   // trino_parameters - computed: true, optional: true, required: false
-  private _trinoParameters = new QuicksightDataSourceAlternateDataSourceParametersTrinoParametersOutputReference(this, "trino_parameters");
+  private _trinoParameters = new QuicksightDataSourceDataSourceParametersTrinoParametersOutputReference(this, "trino_parameters");
   public get trinoParameters() {
     return this._trinoParameters;
   }
@@ -5919,7 +1699,7 @@ export class QuicksightDataSourceAlternateDataSourceParametersOutputReference ex
     this._trinoParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get trinoParametersInput() {
+  public get trinoParametersInput(): QuicksightDataSourceAlternateDataSourceParametersTrinoParameters | cdktn.IResolvable | undefined {
     return this._trinoParameters.internalValue;
   }
 }
@@ -5953,91 +1733,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    domain: cdktn.stringToTerraform(struct!.domain),
-  }
+  return quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    domain: {
-      value: cdktn.stringToHclTerraform(struct!.domain),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._domain !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.domain = this._domain;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._domain = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._domain = value.domain;
-    }
-  }
-
-  // domain - computed: true, optional: true, required: false
-  private _domain?: string; 
-  public get domain() {
-    return this.getStringAttribute('domain');
-  }
-  public set domain(value: string) {
-    this._domain = value;
-  }
-  public resetDomain() {
-    this._domain = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get domainInput() {
-    return this._domain;
-  }
+  return quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParameters {
   /**
@@ -6049,91 +1749,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    domain: cdktn.stringToTerraform(struct!.domain),
-  }
+  return quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    domain: {
-      value: cdktn.stringToHclTerraform(struct!.domain),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._domain !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.domain = this._domain;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._domain = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._domain = value.domain;
-    }
-  }
-
-  // domain - computed: true, optional: true, required: false
-  private _domain?: string; 
-  public get domain() {
-    return this.getStringAttribute('domain');
-  }
-  public set domain(value: string) {
-    this._domain = value;
-  }
-  public resetDomain() {
-    this._domain = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get domainInput() {
-    return this._domain;
-  }
+  return quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration {
   /**
@@ -6145,91 +1765,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable_identity_propagation: cdktn.booleanToTerraform(struct!.enableIdentityPropagation),
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable_identity_propagation: {
-      value: cdktn.booleanToHclTerraform(struct!.enableIdentityPropagation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enableIdentityPropagation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableIdentityPropagation = this._enableIdentityPropagation;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enableIdentityPropagation = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enableIdentityPropagation = value.enableIdentityPropagation;
-    }
-  }
-
-  // enable_identity_propagation - computed: true, optional: true, required: false
-  private _enableIdentityPropagation?: boolean | cdktn.IResolvable; 
-  public get enableIdentityPropagation() {
-    return this.getBooleanAttribute('enable_identity_propagation');
-  }
-  public set enableIdentityPropagation(value: boolean | cdktn.IResolvable) {
-    this._enableIdentityPropagation = value;
-  }
-  public resetEnableIdentityPropagation() {
-    this._enableIdentityPropagation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableIdentityPropagationInput() {
-    return this._enableIdentityPropagation;
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParameters {
   /**
@@ -6257,178 +1797,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    consumer_account_role_arn: cdktn.stringToTerraform(struct!.consumerAccountRoleArn),
-    identity_center_configuration: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationToTerraform(struct!.identityCenterConfiguration),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    work_group: cdktn.stringToTerraform(struct!.workGroup),
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    consumer_account_role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.consumerAccountRoleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identity_center_configuration: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationToHclTerraform(struct!.identityCenterConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    work_group: {
-      value: cdktn.stringToHclTerraform(struct!.workGroup),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._consumerAccountRoleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.consumerAccountRoleArn = this._consumerAccountRoleArn;
-    }
-    if (this._identityCenterConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityCenterConfiguration = this._identityCenterConfiguration?.internalValue;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._workGroup !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.workGroup = this._workGroup;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._consumerAccountRoleArn = undefined;
-      this._identityCenterConfiguration.internalValue = undefined;
-      this._roleArn = undefined;
-      this._workGroup = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._consumerAccountRoleArn = value.consumerAccountRoleArn;
-      this._identityCenterConfiguration.internalValue = value.identityCenterConfiguration;
-      this._roleArn = value.roleArn;
-      this._workGroup = value.workGroup;
-    }
-  }
-
-  // consumer_account_role_arn - computed: true, optional: true, required: false
-  private _consumerAccountRoleArn?: string; 
-  public get consumerAccountRoleArn() {
-    return this.getStringAttribute('consumer_account_role_arn');
-  }
-  public set consumerAccountRoleArn(value: string) {
-    this._consumerAccountRoleArn = value;
-  }
-  public resetConsumerAccountRoleArn() {
-    this._consumerAccountRoleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get consumerAccountRoleArnInput() {
-    return this._consumerAccountRoleArn;
-  }
-
-  // identity_center_configuration - computed: true, optional: true, required: false
-  private _identityCenterConfiguration = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfigurationOutputReference(this, "identity_center_configuration");
-  public get identityCenterConfiguration() {
-    return this._identityCenterConfiguration;
-  }
-  public putIdentityCenterConfiguration(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersIdentityCenterConfiguration) {
-    this._identityCenterConfiguration.internalValue = value;
-  }
-  public resetIdentityCenterConfiguration() {
-    this._identityCenterConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityCenterConfigurationInput() {
-    return this._identityCenterConfiguration.internalValue;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // work_group - computed: true, optional: true, required: false
-  private _workGroup?: string; 
-  public get workGroup() {
-    return this.getStringAttribute('work_group');
-  }
-  public set workGroup(value: string) {
-    this._workGroup = value;
-  }
-  public resetWorkGroup() {
-    this._workGroup = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get workGroupInput() {
-    return this._workGroup;
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParameters {
   /**
@@ -6452,149 +1825,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParameters {
   /**
@@ -6618,149 +1853,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties {
   /**
@@ -6772,91 +1869,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    vpc_connection_arn: cdktn.stringToTerraform(struct!.vpcConnectionArn),
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    vpc_connection_arn: {
-      value: cdktn.stringToHclTerraform(struct!.vpcConnectionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._vpcConnectionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcConnectionArn = this._vpcConnectionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = value.vpcConnectionArn;
-    }
-  }
-
-  // vpc_connection_arn - computed: true, optional: true, required: false
-  private _vpcConnectionArn?: string; 
-  public get vpcConnectionArn() {
-    return this.getStringAttribute('vpc_connection_arn');
-  }
-  public set vpcConnectionArn(value: string) {
-    this._vpcConnectionArn = value;
-  }
-  public resetVpcConnectionArn() {
-    this._vpcConnectionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcConnectionArnInput() {
-    return this._vpcConnectionArn;
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParameters {
   /**
@@ -6880,178 +1897,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    identity_provider_resource_uri: cdktn.stringToTerraform(struct!.identityProviderResourceUri),
-    identity_provider_vpc_connection_properties: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct!.identityProviderVpcConnectionProperties),
-    o_auth_scope: cdktn.stringToTerraform(struct!.oAuthScope),
-    token_provider_url: cdktn.stringToTerraform(struct!.tokenProviderUrl),
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    identity_provider_resource_uri: {
-      value: cdktn.stringToHclTerraform(struct!.identityProviderResourceUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identity_provider_vpc_connection_properties: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct!.identityProviderVpcConnectionProperties),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties",
-    },
-    o_auth_scope: {
-      value: cdktn.stringToHclTerraform(struct!.oAuthScope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_provider_url: {
-      value: cdktn.stringToHclTerraform(struct!.tokenProviderUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._identityProviderResourceUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderResourceUri = this._identityProviderResourceUri;
-    }
-    if (this._identityProviderVpcConnectionProperties?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderVpcConnectionProperties = this._identityProviderVpcConnectionProperties?.internalValue;
-    }
-    if (this._oAuthScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthScope = this._oAuthScope;
-    }
-    if (this._tokenProviderUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenProviderUrl = this._tokenProviderUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = undefined;
-      this._identityProviderVpcConnectionProperties.internalValue = undefined;
-      this._oAuthScope = undefined;
-      this._tokenProviderUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = value.identityProviderResourceUri;
-      this._identityProviderVpcConnectionProperties.internalValue = value.identityProviderVpcConnectionProperties;
-      this._oAuthScope = value.oAuthScope;
-      this._tokenProviderUrl = value.tokenProviderUrl;
-    }
-  }
-
-  // identity_provider_resource_uri - computed: true, optional: true, required: false
-  private _identityProviderResourceUri?: string; 
-  public get identityProviderResourceUri() {
-    return this.getStringAttribute('identity_provider_resource_uri');
-  }
-  public set identityProviderResourceUri(value: string) {
-    this._identityProviderResourceUri = value;
-  }
-  public resetIdentityProviderResourceUri() {
-    this._identityProviderResourceUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderResourceUriInput() {
-    return this._identityProviderResourceUri;
-  }
-
-  // identity_provider_vpc_connection_properties - computed: true, optional: true, required: false
-  private _identityProviderVpcConnectionProperties = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference(this, "identity_provider_vpc_connection_properties");
-  public get identityProviderVpcConnectionProperties() {
-    return this._identityProviderVpcConnectionProperties;
-  }
-  public putIdentityProviderVpcConnectionProperties(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties) {
-    this._identityProviderVpcConnectionProperties.internalValue = value;
-  }
-  public resetIdentityProviderVpcConnectionProperties() {
-    this._identityProviderVpcConnectionProperties.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderVpcConnectionPropertiesInput() {
-    return this._identityProviderVpcConnectionProperties.internalValue;
-  }
-
-  // o_auth_scope - computed: true, optional: true, required: false
-  private _oAuthScope?: string; 
-  public get oAuthScope() {
-    return this.getStringAttribute('o_auth_scope');
-  }
-  public set oAuthScope(value: string) {
-    this._oAuthScope = value;
-  }
-  public resetOAuthScope() {
-    this._oAuthScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthScopeInput() {
-    return this._oAuthScope;
-  }
-
-  // token_provider_url - computed: true, optional: true, required: false
-  private _tokenProviderUrl?: string; 
-  public get tokenProviderUrl() {
-    return this.getStringAttribute('token_provider_url');
-  }
-  public set tokenProviderUrl(value: string) {
-    this._tokenProviderUrl = value;
-  }
-  public resetTokenProviderUrl() {
-    this._tokenProviderUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenProviderUrlInput() {
-    return this._tokenProviderUrl;
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParameters {
   /**
@@ -7083,207 +1933,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authentication_type: cdktn.stringToTerraform(struct!.authenticationType),
-    host: cdktn.stringToTerraform(struct!.host),
-    o_auth_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersToTerraform(struct!.oAuthParameters),
-    port: cdktn.numberToTerraform(struct!.port),
-    sql_endpoint_path: cdktn.stringToTerraform(struct!.sqlEndpointPath),
-  }
+  return quicksightDataSourceDataSourceParametersDatabricksParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authentication_type: {
-      value: cdktn.stringToHclTerraform(struct!.authenticationType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    o_auth_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersToHclTerraform(struct!.oAuthParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParameters",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    sql_endpoint_path: {
-      value: cdktn.stringToHclTerraform(struct!.sqlEndpointPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authenticationType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authenticationType = this._authenticationType;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._oAuthParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthParameters = this._oAuthParameters?.internalValue;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._sqlEndpointPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sqlEndpointPath = this._sqlEndpointPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authenticationType = undefined;
-      this._host = undefined;
-      this._oAuthParameters.internalValue = undefined;
-      this._port = undefined;
-      this._sqlEndpointPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authenticationType = value.authenticationType;
-      this._host = value.host;
-      this._oAuthParameters.internalValue = value.oAuthParameters;
-      this._port = value.port;
-      this._sqlEndpointPath = value.sqlEndpointPath;
-    }
-  }
-
-  // authentication_type - computed: true, optional: true, required: false
-  private _authenticationType?: string; 
-  public get authenticationType() {
-    return this.getStringAttribute('authentication_type');
-  }
-  public set authenticationType(value: string) {
-    this._authenticationType = value;
-  }
-  public resetAuthenticationType() {
-    this._authenticationType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationTypeInput() {
-    return this._authenticationType;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // o_auth_parameters - computed: true, optional: true, required: false
-  private _oAuthParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParametersOutputReference(this, "o_auth_parameters");
-  public get oAuthParameters() {
-    return this._oAuthParameters;
-  }
-  public putOAuthParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOAuthParameters) {
-    this._oAuthParameters.internalValue = value;
-  }
-  public resetOAuthParameters() {
-    this._oAuthParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthParametersInput() {
-    return this._oAuthParameters.internalValue;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // sql_endpoint_path - computed: true, optional: true, required: false
-  private _sqlEndpointPath?: string; 
-  public get sqlEndpointPath() {
-    return this.getStringAttribute('sql_endpoint_path');
-  }
-  public set sqlEndpointPath(value: string) {
-    this._sqlEndpointPath = value;
-  }
-  public resetSqlEndpointPath() {
-    this._sqlEndpointPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sqlEndpointPathInput() {
-    return this._sqlEndpointPath;
-  }
+  return quicksightDataSourceDataSourceParametersDatabricksParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParameters {
   /**
@@ -7307,149 +1961,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParameters {
   /**
@@ -7473,149 +1989,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParameters {
   /**
@@ -7643,178 +2021,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-    use_service_name: cdktn.booleanToTerraform(struct!.useServiceName),
-  }
+  return quicksightDataSourceDataSourceParametersOracleParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    use_service_name: {
-      value: cdktn.booleanToHclTerraform(struct!.useServiceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._useServiceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useServiceName = this._useServiceName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-      this._useServiceName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-      this._useServiceName = value.useServiceName;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // use_service_name - computed: true, optional: true, required: false
-  private _useServiceName?: boolean | cdktn.IResolvable; 
-  public get useServiceName() {
-    return this.getBooleanAttribute('use_service_name');
-  }
-  public set useServiceName(value: boolean | cdktn.IResolvable) {
-    this._useServiceName = value;
-  }
-  public resetUseServiceName() {
-    this._useServiceName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useServiceNameInput() {
-    return this._useServiceName;
-  }
+  return quicksightDataSourceDataSourceParametersOracleParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParameters {
   /**
@@ -7838,149 +2049,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParameters {
   /**
@@ -8004,149 +2077,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    catalog: cdktn.stringToTerraform(struct!.catalog),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersTrinoParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    catalog: {
-      value: cdktn.stringToHclTerraform(struct!.catalog),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._catalog !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.catalog = this._catalog;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._catalog = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._catalog = value.catalog;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // catalog - computed: true, optional: true, required: false
-  private _catalog?: string; 
-  public get catalog() {
-    return this.getStringAttribute('catalog');
-  }
-  public set catalog(value: string) {
-    this._catalog = value;
-  }
-  public resetCatalog() {
-    this._catalog = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get catalogInput() {
-    return this._catalog;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersTrinoParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParameters {
   /**
@@ -8164,120 +2099,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    instance_id: cdktn.stringToTerraform(struct!.instanceId),
-  }
+  return quicksightDataSourceDataSourceParametersRdsParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    instance_id: {
-      value: cdktn.stringToHclTerraform(struct!.instanceId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._instanceId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceId = this._instanceId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._instanceId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._instanceId = value.instanceId;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // instance_id - computed: true, optional: true, required: false
-  private _instanceId?: string; 
-  public get instanceId() {
-    return this.getStringAttribute('instance_id');
-  }
-  public set instanceId(value: string) {
-    this._instanceId = value;
-  }
-  public resetInstanceId() {
-    this._instanceId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceIdInput() {
-    return this._instanceId;
-  }
+  return quicksightDataSourceDataSourceParametersRdsParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParameters {
   /**
@@ -8307,178 +2133,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auto_create_database_user: cdktn.booleanToTerraform(struct!.autoCreateDatabaseUser),
-    database_groups: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.databaseGroups),
-    database_user: cdktn.stringToTerraform(struct!.databaseUser),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return quicksightDataSourceDataSourceParametersRedshiftParametersIamParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auto_create_database_user: {
-      value: cdktn.booleanToHclTerraform(struct!.autoCreateDatabaseUser),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    database_groups: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.databaseGroups),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    database_user: {
-      value: cdktn.stringToHclTerraform(struct!.databaseUser),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._autoCreateDatabaseUser !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.autoCreateDatabaseUser = this._autoCreateDatabaseUser;
-    }
-    if (this._databaseGroups !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseGroups = this._databaseGroups;
-    }
-    if (this._databaseUser !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseUser = this._databaseUser;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._autoCreateDatabaseUser = undefined;
-      this._databaseGroups = undefined;
-      this._databaseUser = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._autoCreateDatabaseUser = value.autoCreateDatabaseUser;
-      this._databaseGroups = value.databaseGroups;
-      this._databaseUser = value.databaseUser;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // auto_create_database_user - computed: true, optional: true, required: false
-  private _autoCreateDatabaseUser?: boolean | cdktn.IResolvable; 
-  public get autoCreateDatabaseUser() {
-    return this.getBooleanAttribute('auto_create_database_user');
-  }
-  public set autoCreateDatabaseUser(value: boolean | cdktn.IResolvable) {
-    this._autoCreateDatabaseUser = value;
-  }
-  public resetAutoCreateDatabaseUser() {
-    this._autoCreateDatabaseUser = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get autoCreateDatabaseUserInput() {
-    return this._autoCreateDatabaseUser;
-  }
-
-  // database_groups - computed: true, optional: true, required: false
-  private _databaseGroups?: string[]; 
-  public get databaseGroups() {
-    return this.getListAttribute('database_groups');
-  }
-  public set databaseGroups(value: string[]) {
-    this._databaseGroups = value;
-  }
-  public resetDatabaseGroups() {
-    this._databaseGroups = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseGroupsInput() {
-    return this._databaseGroups;
-  }
-
-  // database_user - computed: true, optional: true, required: false
-  private _databaseUser?: string; 
-  public get databaseUser() {
-    return this.getStringAttribute('database_user');
-  }
-  public set databaseUser(value: string) {
-    this._databaseUser = value;
-  }
-  public resetDatabaseUser() {
-    this._databaseUser = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseUserInput() {
-    return this._databaseUser;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return quicksightDataSourceDataSourceParametersRedshiftParametersIamParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration {
   /**
@@ -8490,91 +2149,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable_identity_propagation: cdktn.booleanToTerraform(struct!.enableIdentityPropagation),
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable_identity_propagation: {
-      value: cdktn.booleanToHclTerraform(struct!.enableIdentityPropagation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enableIdentityPropagation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableIdentityPropagation = this._enableIdentityPropagation;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enableIdentityPropagation = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enableIdentityPropagation = value.enableIdentityPropagation;
-    }
-  }
-
-  // enable_identity_propagation - computed: true, optional: true, required: false
-  private _enableIdentityPropagation?: boolean | cdktn.IResolvable; 
-  public get enableIdentityPropagation() {
-    return this.getBooleanAttribute('enable_identity_propagation');
-  }
-  public set enableIdentityPropagation(value: boolean | cdktn.IResolvable) {
-    this._enableIdentityPropagation = value;
-  }
-  public resetEnableIdentityPropagation() {
-    this._enableIdentityPropagation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableIdentityPropagationInput() {
-    return this._enableIdentityPropagation;
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParameters {
   /**
@@ -8619,236 +2198,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cluster_id: cdktn.stringToTerraform(struct!.clusterId),
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    iam_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParametersToTerraform(struct!.iamParameters),
-    identity_center_configuration: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationToTerraform(struct!.identityCenterConfiguration),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersRedshiftParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cluster_id: {
-      value: cdktn.stringToHclTerraform(struct!.clusterId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    iam_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParametersToHclTerraform(struct!.iamParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParameters",
-    },
-    identity_center_configuration: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationToHclTerraform(struct!.identityCenterConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clusterId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clusterId = this._clusterId;
-    }
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._iamParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iamParameters = this._iamParameters?.internalValue;
-    }
-    if (this._identityCenterConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityCenterConfiguration = this._identityCenterConfiguration?.internalValue;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clusterId = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._iamParameters.internalValue = undefined;
-      this._identityCenterConfiguration.internalValue = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clusterId = value.clusterId;
-      this._database = value.database;
-      this._host = value.host;
-      this._iamParameters.internalValue = value.iamParameters;
-      this._identityCenterConfiguration.internalValue = value.identityCenterConfiguration;
-      this._port = value.port;
-    }
-  }
-
-  // cluster_id - computed: true, optional: true, required: false
-  private _clusterId?: string; 
-  public get clusterId() {
-    return this.getStringAttribute('cluster_id');
-  }
-  public set clusterId(value: string) {
-    this._clusterId = value;
-  }
-  public resetClusterId() {
-    this._clusterId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clusterIdInput() {
-    return this._clusterId;
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // iam_parameters - computed: true, optional: true, required: false
-  private _iamParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParametersOutputReference(this, "iam_parameters");
-  public get iamParameters() {
-    return this._iamParameters;
-  }
-  public putIamParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIamParameters) {
-    this._iamParameters.internalValue = value;
-  }
-  public resetIamParameters() {
-    this._iamParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iamParametersInput() {
-    return this._iamParameters.internalValue;
-  }
-
-  // identity_center_configuration - computed: true, optional: true, required: false
-  private _identityCenterConfiguration = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfigurationOutputReference(this, "identity_center_configuration");
-  public get identityCenterConfiguration() {
-    return this._identityCenterConfiguration;
-  }
-  public putIdentityCenterConfiguration(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersIdentityCenterConfiguration) {
-    this._identityCenterConfiguration.internalValue = value;
-  }
-  public resetIdentityCenterConfiguration() {
-    this._identityCenterConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityCenterConfigurationInput() {
-    return this._identityCenterConfiguration.internalValue;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersRedshiftParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocation {
   /**
@@ -8866,120 +2220,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocationToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    key: cdktn.stringToTerraform(struct!.key),
-  }
+  return quicksightDataSourceDataSourceParametersS3ParametersManifestFileLocationToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocationToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucket = undefined;
-      this._key = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucket = value.bucket;
-      this._key = value.key;
-    }
-  }
-
-  // bucket - computed: true, optional: true, required: false
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  public resetBucket() {
-    this._bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
+  return quicksightDataSourceDataSourceParametersS3ParametersManifestFileLocationToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3Parameters {
   /**
@@ -8997,120 +2242,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3Parameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    manifest_file_location: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocationToTerraform(struct!.manifestFileLocation),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return quicksightDataSourceDataSourceParametersS3ParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3Parameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    manifest_file_location: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocationToHclTerraform(struct!.manifestFileLocation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocation",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3Parameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._manifestFileLocation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.manifestFileLocation = this._manifestFileLocation?.internalValue;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3Parameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._manifestFileLocation.internalValue = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._manifestFileLocation.internalValue = value.manifestFileLocation;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // manifest_file_location - computed: true, optional: true, required: false
-  private _manifestFileLocation = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocationOutputReference(this, "manifest_file_location");
-  public get manifestFileLocation() {
-    return this._manifestFileLocation;
-  }
-  public putManifestFileLocation(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersManifestFileLocation) {
-    this._manifestFileLocation.internalValue = value;
-  }
-  public resetManifestFileLocation() {
-    this._manifestFileLocation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get manifestFileLocationInput() {
-    return this._manifestFileLocation.internalValue;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return quicksightDataSourceDataSourceParametersS3ParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParameters {
   /**
@@ -9120,91 +2256,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    table_bucket_arn: cdktn.stringToTerraform(struct!.tableBucketArn),
-  }
+  return quicksightDataSourceDataSourceParametersS3TablesParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    table_bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.tableBucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tableBucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tableBucketArn = this._tableBucketArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._tableBucketArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._tableBucketArn = value.tableBucketArn;
-    }
-  }
-
-  // table_bucket_arn - computed: true, optional: true, required: false
-  private _tableBucketArn?: string; 
-  public get tableBucketArn() {
-    return this.getStringAttribute('table_bucket_arn');
-  }
-  public set tableBucketArn(value: string) {
-    this._tableBucketArn = value;
-  }
-  public resetTableBucketArn() {
-    this._tableBucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tableBucketArnInput() {
-    return this._tableBucketArn;
-  }
+  return quicksightDataSourceDataSourceParametersS3TablesParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties {
   /**
@@ -9216,91 +2272,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    vpc_connection_arn: cdktn.stringToTerraform(struct!.vpcConnectionArn),
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    vpc_connection_arn: {
-      value: cdktn.stringToHclTerraform(struct!.vpcConnectionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._vpcConnectionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcConnectionArn = this._vpcConnectionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = value.vpcConnectionArn;
-    }
-  }
-
-  // vpc_connection_arn - computed: true, optional: true, required: false
-  private _vpcConnectionArn?: string; 
-  public get vpcConnectionArn() {
-    return this.getStringAttribute('vpc_connection_arn');
-  }
-  public set vpcConnectionArn(value: string) {
-    this._vpcConnectionArn = value;
-  }
-  public resetVpcConnectionArn() {
-    this._vpcConnectionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcConnectionArnInput() {
-    return this._vpcConnectionArn;
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParameters {
   /**
@@ -9324,178 +2300,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    identity_provider_resource_uri: cdktn.stringToTerraform(struct!.identityProviderResourceUri),
-    identity_provider_vpc_connection_properties: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct!.identityProviderVpcConnectionProperties),
-    o_auth_scope: cdktn.stringToTerraform(struct!.oAuthScope),
-    token_provider_url: cdktn.stringToTerraform(struct!.tokenProviderUrl),
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    identity_provider_resource_uri: {
-      value: cdktn.stringToHclTerraform(struct!.identityProviderResourceUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identity_provider_vpc_connection_properties: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct!.identityProviderVpcConnectionProperties),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties",
-    },
-    o_auth_scope: {
-      value: cdktn.stringToHclTerraform(struct!.oAuthScope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_provider_url: {
-      value: cdktn.stringToHclTerraform(struct!.tokenProviderUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._identityProviderResourceUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderResourceUri = this._identityProviderResourceUri;
-    }
-    if (this._identityProviderVpcConnectionProperties?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderVpcConnectionProperties = this._identityProviderVpcConnectionProperties?.internalValue;
-    }
-    if (this._oAuthScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthScope = this._oAuthScope;
-    }
-    if (this._tokenProviderUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenProviderUrl = this._tokenProviderUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = undefined;
-      this._identityProviderVpcConnectionProperties.internalValue = undefined;
-      this._oAuthScope = undefined;
-      this._tokenProviderUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = value.identityProviderResourceUri;
-      this._identityProviderVpcConnectionProperties.internalValue = value.identityProviderVpcConnectionProperties;
-      this._oAuthScope = value.oAuthScope;
-      this._tokenProviderUrl = value.tokenProviderUrl;
-    }
-  }
-
-  // identity_provider_resource_uri - computed: true, optional: true, required: false
-  private _identityProviderResourceUri?: string; 
-  public get identityProviderResourceUri() {
-    return this.getStringAttribute('identity_provider_resource_uri');
-  }
-  public set identityProviderResourceUri(value: string) {
-    this._identityProviderResourceUri = value;
-  }
-  public resetIdentityProviderResourceUri() {
-    this._identityProviderResourceUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderResourceUriInput() {
-    return this._identityProviderResourceUri;
-  }
-
-  // identity_provider_vpc_connection_properties - computed: true, optional: true, required: false
-  private _identityProviderVpcConnectionProperties = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference(this, "identity_provider_vpc_connection_properties");
-  public get identityProviderVpcConnectionProperties() {
-    return this._identityProviderVpcConnectionProperties;
-  }
-  public putIdentityProviderVpcConnectionProperties(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties) {
-    this._identityProviderVpcConnectionProperties.internalValue = value;
-  }
-  public resetIdentityProviderVpcConnectionProperties() {
-    this._identityProviderVpcConnectionProperties.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderVpcConnectionPropertiesInput() {
-    return this._identityProviderVpcConnectionProperties.internalValue;
-  }
-
-  // o_auth_scope - computed: true, optional: true, required: false
-  private _oAuthScope?: string; 
-  public get oAuthScope() {
-    return this.getStringAttribute('o_auth_scope');
-  }
-  public set oAuthScope(value: string) {
-    this._oAuthScope = value;
-  }
-  public resetOAuthScope() {
-    this._oAuthScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthScopeInput() {
-    return this._oAuthScope;
-  }
-
-  // token_provider_url - computed: true, optional: true, required: false
-  private _tokenProviderUrl?: string; 
-  public get tokenProviderUrl() {
-    return this.getStringAttribute('token_provider_url');
-  }
-  public set tokenProviderUrl(value: string) {
-    this._tokenProviderUrl = value;
-  }
-  public resetTokenProviderUrl() {
-    this._tokenProviderUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenProviderUrlInput() {
-    return this._tokenProviderUrl;
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParameters {
   /**
@@ -9531,236 +2340,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authentication_type: cdktn.stringToTerraform(struct!.authenticationType),
-    database: cdktn.stringToTerraform(struct!.database),
-    database_access_control_role: cdktn.stringToTerraform(struct!.databaseAccessControlRole),
-    host: cdktn.stringToTerraform(struct!.host),
-    o_auth_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct!.oAuthParameters),
-    warehouse: cdktn.stringToTerraform(struct!.warehouse),
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authentication_type: {
-      value: cdktn.stringToHclTerraform(struct!.authenticationType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database_access_control_role: {
-      value: cdktn.stringToHclTerraform(struct!.databaseAccessControlRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    o_auth_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct!.oAuthParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParameters",
-    },
-    warehouse: {
-      value: cdktn.stringToHclTerraform(struct!.warehouse),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authenticationType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authenticationType = this._authenticationType;
-    }
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._databaseAccessControlRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseAccessControlRole = this._databaseAccessControlRole;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._oAuthParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthParameters = this._oAuthParameters?.internalValue;
-    }
-    if (this._warehouse !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.warehouse = this._warehouse;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authenticationType = undefined;
-      this._database = undefined;
-      this._databaseAccessControlRole = undefined;
-      this._host = undefined;
-      this._oAuthParameters.internalValue = undefined;
-      this._warehouse = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authenticationType = value.authenticationType;
-      this._database = value.database;
-      this._databaseAccessControlRole = value.databaseAccessControlRole;
-      this._host = value.host;
-      this._oAuthParameters.internalValue = value.oAuthParameters;
-      this._warehouse = value.warehouse;
-    }
-  }
-
-  // authentication_type - computed: true, optional: true, required: false
-  private _authenticationType?: string; 
-  public get authenticationType() {
-    return this.getStringAttribute('authentication_type');
-  }
-  public set authenticationType(value: string) {
-    this._authenticationType = value;
-  }
-  public resetAuthenticationType() {
-    this._authenticationType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationTypeInput() {
-    return this._authenticationType;
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // database_access_control_role - computed: true, optional: true, required: false
-  private _databaseAccessControlRole?: string; 
-  public get databaseAccessControlRole() {
-    return this.getStringAttribute('database_access_control_role');
-  }
-  public set databaseAccessControlRole(value: string) {
-    this._databaseAccessControlRole = value;
-  }
-  public resetDatabaseAccessControlRole() {
-    this._databaseAccessControlRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseAccessControlRoleInput() {
-    return this._databaseAccessControlRole;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // o_auth_parameters - computed: true, optional: true, required: false
-  private _oAuthParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParametersOutputReference(this, "o_auth_parameters");
-  public get oAuthParameters() {
-    return this._oAuthParameters;
-  }
-  public putOAuthParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOAuthParameters) {
-    this._oAuthParameters.internalValue = value;
-  }
-  public resetOAuthParameters() {
-    this._oAuthParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthParametersInput() {
-    return this._oAuthParameters.internalValue;
-  }
-
-  // warehouse - computed: true, optional: true, required: false
-  private _warehouse?: string; 
-  public get warehouse() {
-    return this.getStringAttribute('warehouse');
-  }
-  public set warehouse(value: string) {
-    this._warehouse = value;
-  }
-  public resetWarehouse() {
-    this._warehouse = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get warehouseInput() {
-    return this._warehouse;
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParameters {
   /**
@@ -9778,120 +2362,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersSparkParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersSparkParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParameters {
   /**
@@ -9915,149 +2390,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties {
   /**
@@ -10069,91 +2406,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    vpc_connection_arn: cdktn.stringToTerraform(struct!.vpcConnectionArn),
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    vpc_connection_arn: {
-      value: cdktn.stringToHclTerraform(struct!.vpcConnectionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._vpcConnectionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcConnectionArn = this._vpcConnectionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = value.vpcConnectionArn;
-    }
-  }
-
-  // vpc_connection_arn - computed: true, optional: true, required: false
-  private _vpcConnectionArn?: string; 
-  public get vpcConnectionArn() {
-    return this.getStringAttribute('vpc_connection_arn');
-  }
-  public set vpcConnectionArn(value: string) {
-    this._vpcConnectionArn = value;
-  }
-  public resetVpcConnectionArn() {
-    this._vpcConnectionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcConnectionArnInput() {
-    return this._vpcConnectionArn;
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParameters {
   /**
@@ -10177,178 +2434,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    identity_provider_resource_uri: cdktn.stringToTerraform(struct!.identityProviderResourceUri),
-    identity_provider_vpc_connection_properties: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct!.identityProviderVpcConnectionProperties),
-    o_auth_scope: cdktn.stringToTerraform(struct!.oAuthScope),
-    token_provider_url: cdktn.stringToTerraform(struct!.tokenProviderUrl),
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    identity_provider_resource_uri: {
-      value: cdktn.stringToHclTerraform(struct!.identityProviderResourceUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identity_provider_vpc_connection_properties: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct!.identityProviderVpcConnectionProperties),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties",
-    },
-    o_auth_scope: {
-      value: cdktn.stringToHclTerraform(struct!.oAuthScope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_provider_url: {
-      value: cdktn.stringToHclTerraform(struct!.tokenProviderUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._identityProviderResourceUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderResourceUri = this._identityProviderResourceUri;
-    }
-    if (this._identityProviderVpcConnectionProperties?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderVpcConnectionProperties = this._identityProviderVpcConnectionProperties?.internalValue;
-    }
-    if (this._oAuthScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthScope = this._oAuthScope;
-    }
-    if (this._tokenProviderUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenProviderUrl = this._tokenProviderUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = undefined;
-      this._identityProviderVpcConnectionProperties.internalValue = undefined;
-      this._oAuthScope = undefined;
-      this._tokenProviderUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = value.identityProviderResourceUri;
-      this._identityProviderVpcConnectionProperties.internalValue = value.identityProviderVpcConnectionProperties;
-      this._oAuthScope = value.oAuthScope;
-      this._tokenProviderUrl = value.tokenProviderUrl;
-    }
-  }
-
-  // identity_provider_resource_uri - computed: true, optional: true, required: false
-  private _identityProviderResourceUri?: string; 
-  public get identityProviderResourceUri() {
-    return this.getStringAttribute('identity_provider_resource_uri');
-  }
-  public set identityProviderResourceUri(value: string) {
-    this._identityProviderResourceUri = value;
-  }
-  public resetIdentityProviderResourceUri() {
-    this._identityProviderResourceUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderResourceUriInput() {
-    return this._identityProviderResourceUri;
-  }
-
-  // identity_provider_vpc_connection_properties - computed: true, optional: true, required: false
-  private _identityProviderVpcConnectionProperties = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference(this, "identity_provider_vpc_connection_properties");
-  public get identityProviderVpcConnectionProperties() {
-    return this._identityProviderVpcConnectionProperties;
-  }
-  public putIdentityProviderVpcConnectionProperties(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties) {
-    this._identityProviderVpcConnectionProperties.internalValue = value;
-  }
-  public resetIdentityProviderVpcConnectionProperties() {
-    this._identityProviderVpcConnectionProperties.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderVpcConnectionPropertiesInput() {
-    return this._identityProviderVpcConnectionProperties.internalValue;
-  }
-
-  // o_auth_scope - computed: true, optional: true, required: false
-  private _oAuthScope?: string; 
-  public get oAuthScope() {
-    return this.getStringAttribute('o_auth_scope');
-  }
-  public set oAuthScope(value: string) {
-    this._oAuthScope = value;
-  }
-  public resetOAuthScope() {
-    this._oAuthScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthScopeInput() {
-    return this._oAuthScope;
-  }
-
-  // token_provider_url - computed: true, optional: true, required: false
-  private _tokenProviderUrl?: string; 
-  public get tokenProviderUrl() {
-    return this.getStringAttribute('token_provider_url');
-  }
-  public set tokenProviderUrl(value: string) {
-    this._tokenProviderUrl = value;
-  }
-  public resetTokenProviderUrl() {
-    this._tokenProviderUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenProviderUrlInput() {
-    return this._tokenProviderUrl;
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParameters {
   /**
@@ -10388,265 +2478,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authentication_type: cdktn.stringToTerraform(struct!.authenticationType),
-    catalog: cdktn.stringToTerraform(struct!.catalog),
-    database_access_control_role: cdktn.stringToTerraform(struct!.databaseAccessControlRole),
-    host: cdktn.stringToTerraform(struct!.host),
-    o_auth_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersToTerraform(struct!.oAuthParameters),
-    port: cdktn.numberToTerraform(struct!.port),
-    product_type: cdktn.stringToTerraform(struct!.productType),
-  }
+  return quicksightDataSourceDataSourceParametersStarburstParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authentication_type: {
-      value: cdktn.stringToHclTerraform(struct!.authenticationType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    catalog: {
-      value: cdktn.stringToHclTerraform(struct!.catalog),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database_access_control_role: {
-      value: cdktn.stringToHclTerraform(struct!.databaseAccessControlRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    o_auth_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersToHclTerraform(struct!.oAuthParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParameters",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    product_type: {
-      value: cdktn.stringToHclTerraform(struct!.productType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authenticationType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authenticationType = this._authenticationType;
-    }
-    if (this._catalog !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.catalog = this._catalog;
-    }
-    if (this._databaseAccessControlRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseAccessControlRole = this._databaseAccessControlRole;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._oAuthParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthParameters = this._oAuthParameters?.internalValue;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._productType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.productType = this._productType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authenticationType = undefined;
-      this._catalog = undefined;
-      this._databaseAccessControlRole = undefined;
-      this._host = undefined;
-      this._oAuthParameters.internalValue = undefined;
-      this._port = undefined;
-      this._productType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authenticationType = value.authenticationType;
-      this._catalog = value.catalog;
-      this._databaseAccessControlRole = value.databaseAccessControlRole;
-      this._host = value.host;
-      this._oAuthParameters.internalValue = value.oAuthParameters;
-      this._port = value.port;
-      this._productType = value.productType;
-    }
-  }
-
-  // authentication_type - computed: true, optional: true, required: false
-  private _authenticationType?: string; 
-  public get authenticationType() {
-    return this.getStringAttribute('authentication_type');
-  }
-  public set authenticationType(value: string) {
-    this._authenticationType = value;
-  }
-  public resetAuthenticationType() {
-    this._authenticationType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationTypeInput() {
-    return this._authenticationType;
-  }
-
-  // catalog - computed: true, optional: true, required: false
-  private _catalog?: string; 
-  public get catalog() {
-    return this.getStringAttribute('catalog');
-  }
-  public set catalog(value: string) {
-    this._catalog = value;
-  }
-  public resetCatalog() {
-    this._catalog = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get catalogInput() {
-    return this._catalog;
-  }
-
-  // database_access_control_role - computed: true, optional: true, required: false
-  private _databaseAccessControlRole?: string; 
-  public get databaseAccessControlRole() {
-    return this.getStringAttribute('database_access_control_role');
-  }
-  public set databaseAccessControlRole(value: string) {
-    this._databaseAccessControlRole = value;
-  }
-  public resetDatabaseAccessControlRole() {
-    this._databaseAccessControlRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseAccessControlRoleInput() {
-    return this._databaseAccessControlRole;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // o_auth_parameters - computed: true, optional: true, required: false
-  private _oAuthParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParametersOutputReference(this, "o_auth_parameters");
-  public get oAuthParameters() {
-    return this._oAuthParameters;
-  }
-  public putOAuthParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOAuthParameters) {
-    this._oAuthParameters.internalValue = value;
-  }
-  public resetOAuthParameters() {
-    this._oAuthParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthParametersInput() {
-    return this._oAuthParameters.internalValue;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // product_type - computed: true, optional: true, required: false
-  private _productType?: string; 
-  public get productType() {
-    return this.getStringAttribute('product_type');
-  }
-  public set productType(value: string) {
-    this._productType = value;
-  }
-  public resetProductType() {
-    this._productType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get productTypeInput() {
-    return this._productType;
-  }
+  return quicksightDataSourceDataSourceParametersStarburstParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParameters {
   /**
@@ -10670,149 +2506,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParameters {
   /**
@@ -10836,149 +2534,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    catalog: cdktn.stringToTerraform(struct!.catalog),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersTrinoParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    catalog: {
-      value: cdktn.stringToHclTerraform(struct!.catalog),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._catalog !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.catalog = this._catalog;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._catalog = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._catalog = value.catalog;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // catalog - computed: true, optional: true, required: false
-  private _catalog?: string; 
-  public get catalog() {
-    return this.getStringAttribute('catalog');
-  }
-  public set catalog(value: string) {
-    this._catalog = value;
-  }
-  public resetCatalog() {
-    this._catalog = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get catalogInput() {
-    return this._catalog;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersTrinoParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParameters {
   /**
@@ -11109,693 +2669,11 @@ export interface QuicksightDataSourceCredentialsCredentialPairAlternateDataSourc
 }
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersToTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    amazon_elasticsearch_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParametersToTerraform(struct!.amazonElasticsearchParameters),
-    amazon_open_search_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParametersToTerraform(struct!.amazonOpenSearchParameters),
-    athena_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersToTerraform(struct!.athenaParameters),
-    aurora_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParametersToTerraform(struct!.auroraParameters),
-    aurora_postgre_sql_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParametersToTerraform(struct!.auroraPostgreSqlParameters),
-    databricks_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersToTerraform(struct!.databricksParameters),
-    maria_db_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParametersToTerraform(struct!.mariaDbParameters),
-    my_sql_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParametersToTerraform(struct!.mySqlParameters),
-    oracle_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParametersToTerraform(struct!.oracleParameters),
-    postgre_sql_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParametersToTerraform(struct!.postgreSqlParameters),
-    presto_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParametersToTerraform(struct!.prestoParameters),
-    rds_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParametersToTerraform(struct!.rdsParameters),
-    redshift_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersToTerraform(struct!.redshiftParameters),
-    s3_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersToTerraform(struct!.s3Parameters),
-    s3_tables_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParametersToTerraform(struct!.s3TablesParameters),
-    snowflake_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersToTerraform(struct!.snowflakeParameters),
-    spark_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParametersToTerraform(struct!.sparkParameters),
-    sql_server_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParametersToTerraform(struct!.sqlServerParameters),
-    starburst_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersToTerraform(struct!.starburstParameters),
-    teradata_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParametersToTerraform(struct!.teradataParameters),
-    trino_parameters: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParametersToTerraform(struct!.trinoParameters),
-  }
+  return quicksightDataSourceAlternateDataSourceParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersToHclTerraform(struct?: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    amazon_elasticsearch_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParametersToHclTerraform(struct!.amazonElasticsearchParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParameters",
-    },
-    amazon_open_search_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct!.amazonOpenSearchParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParameters",
-    },
-    athena_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersToHclTerraform(struct!.athenaParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParameters",
-    },
-    aurora_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParametersToHclTerraform(struct!.auroraParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParameters",
-    },
-    aurora_postgre_sql_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParametersToHclTerraform(struct!.auroraPostgreSqlParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParameters",
-    },
-    databricks_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersToHclTerraform(struct!.databricksParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParameters",
-    },
-    maria_db_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParametersToHclTerraform(struct!.mariaDbParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParameters",
-    },
-    my_sql_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParametersToHclTerraform(struct!.mySqlParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParameters",
-    },
-    oracle_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParametersToHclTerraform(struct!.oracleParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParameters",
-    },
-    postgre_sql_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParametersToHclTerraform(struct!.postgreSqlParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParameters",
-    },
-    presto_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParametersToHclTerraform(struct!.prestoParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParameters",
-    },
-    rds_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParametersToHclTerraform(struct!.rdsParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParameters",
-    },
-    redshift_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersToHclTerraform(struct!.redshiftParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParameters",
-    },
-    s3_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersToHclTerraform(struct!.s3Parameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3Parameters",
-    },
-    s3_tables_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParametersToHclTerraform(struct!.s3TablesParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParameters",
-    },
-    snowflake_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersToHclTerraform(struct!.snowflakeParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParameters",
-    },
-    spark_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParametersToHclTerraform(struct!.sparkParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParameters",
-    },
-    sql_server_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParametersToHclTerraform(struct!.sqlServerParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParameters",
-    },
-    starburst_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersToHclTerraform(struct!.starburstParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParameters",
-    },
-    teradata_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParametersToHclTerraform(struct!.teradataParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParameters",
-    },
-    trino_parameters: {
-      value: quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParametersToHclTerraform(struct!.trinoParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParameters",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._amazonElasticsearchParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.amazonElasticsearchParameters = this._amazonElasticsearchParameters?.internalValue;
-    }
-    if (this._amazonOpenSearchParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.amazonOpenSearchParameters = this._amazonOpenSearchParameters?.internalValue;
-    }
-    if (this._athenaParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.athenaParameters = this._athenaParameters?.internalValue;
-    }
-    if (this._auroraParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.auroraParameters = this._auroraParameters?.internalValue;
-    }
-    if (this._auroraPostgreSqlParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.auroraPostgreSqlParameters = this._auroraPostgreSqlParameters?.internalValue;
-    }
-    if (this._databricksParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databricksParameters = this._databricksParameters?.internalValue;
-    }
-    if (this._mariaDbParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mariaDbParameters = this._mariaDbParameters?.internalValue;
-    }
-    if (this._mySqlParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mySqlParameters = this._mySqlParameters?.internalValue;
-    }
-    if (this._oracleParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oracleParameters = this._oracleParameters?.internalValue;
-    }
-    if (this._postgreSqlParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.postgreSqlParameters = this._postgreSqlParameters?.internalValue;
-    }
-    if (this._prestoParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prestoParameters = this._prestoParameters?.internalValue;
-    }
-    if (this._rdsParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rdsParameters = this._rdsParameters?.internalValue;
-    }
-    if (this._redshiftParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redshiftParameters = this._redshiftParameters?.internalValue;
-    }
-    if (this._s3Parameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Parameters = this._s3Parameters?.internalValue;
-    }
-    if (this._s3TablesParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3TablesParameters = this._s3TablesParameters?.internalValue;
-    }
-    if (this._snowflakeParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.snowflakeParameters = this._snowflakeParameters?.internalValue;
-    }
-    if (this._sparkParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sparkParameters = this._sparkParameters?.internalValue;
-    }
-    if (this._sqlServerParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sqlServerParameters = this._sqlServerParameters?.internalValue;
-    }
-    if (this._starburstParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.starburstParameters = this._starburstParameters?.internalValue;
-    }
-    if (this._teradataParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.teradataParameters = this._teradataParameters?.internalValue;
-    }
-    if (this._trinoParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trinoParameters = this._trinoParameters?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._amazonElasticsearchParameters.internalValue = undefined;
-      this._amazonOpenSearchParameters.internalValue = undefined;
-      this._athenaParameters.internalValue = undefined;
-      this._auroraParameters.internalValue = undefined;
-      this._auroraPostgreSqlParameters.internalValue = undefined;
-      this._databricksParameters.internalValue = undefined;
-      this._mariaDbParameters.internalValue = undefined;
-      this._mySqlParameters.internalValue = undefined;
-      this._oracleParameters.internalValue = undefined;
-      this._postgreSqlParameters.internalValue = undefined;
-      this._prestoParameters.internalValue = undefined;
-      this._rdsParameters.internalValue = undefined;
-      this._redshiftParameters.internalValue = undefined;
-      this._s3Parameters.internalValue = undefined;
-      this._s3TablesParameters.internalValue = undefined;
-      this._snowflakeParameters.internalValue = undefined;
-      this._sparkParameters.internalValue = undefined;
-      this._sqlServerParameters.internalValue = undefined;
-      this._starburstParameters.internalValue = undefined;
-      this._teradataParameters.internalValue = undefined;
-      this._trinoParameters.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._amazonElasticsearchParameters.internalValue = value.amazonElasticsearchParameters;
-      this._amazonOpenSearchParameters.internalValue = value.amazonOpenSearchParameters;
-      this._athenaParameters.internalValue = value.athenaParameters;
-      this._auroraParameters.internalValue = value.auroraParameters;
-      this._auroraPostgreSqlParameters.internalValue = value.auroraPostgreSqlParameters;
-      this._databricksParameters.internalValue = value.databricksParameters;
-      this._mariaDbParameters.internalValue = value.mariaDbParameters;
-      this._mySqlParameters.internalValue = value.mySqlParameters;
-      this._oracleParameters.internalValue = value.oracleParameters;
-      this._postgreSqlParameters.internalValue = value.postgreSqlParameters;
-      this._prestoParameters.internalValue = value.prestoParameters;
-      this._rdsParameters.internalValue = value.rdsParameters;
-      this._redshiftParameters.internalValue = value.redshiftParameters;
-      this._s3Parameters.internalValue = value.s3Parameters;
-      this._s3TablesParameters.internalValue = value.s3TablesParameters;
-      this._snowflakeParameters.internalValue = value.snowflakeParameters;
-      this._sparkParameters.internalValue = value.sparkParameters;
-      this._sqlServerParameters.internalValue = value.sqlServerParameters;
-      this._starburstParameters.internalValue = value.starburstParameters;
-      this._teradataParameters.internalValue = value.teradataParameters;
-      this._trinoParameters.internalValue = value.trinoParameters;
-    }
-  }
-
-  // amazon_elasticsearch_parameters - computed: true, optional: true, required: false
-  private _amazonElasticsearchParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParametersOutputReference(this, "amazon_elasticsearch_parameters");
-  public get amazonElasticsearchParameters() {
-    return this._amazonElasticsearchParameters;
-  }
-  public putAmazonElasticsearchParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonElasticsearchParameters) {
-    this._amazonElasticsearchParameters.internalValue = value;
-  }
-  public resetAmazonElasticsearchParameters() {
-    this._amazonElasticsearchParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get amazonElasticsearchParametersInput() {
-    return this._amazonElasticsearchParameters.internalValue;
-  }
-
-  // amazon_open_search_parameters - computed: true, optional: true, required: false
-  private _amazonOpenSearchParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParametersOutputReference(this, "amazon_open_search_parameters");
-  public get amazonOpenSearchParameters() {
-    return this._amazonOpenSearchParameters;
-  }
-  public putAmazonOpenSearchParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAmazonOpenSearchParameters) {
-    this._amazonOpenSearchParameters.internalValue = value;
-  }
-  public resetAmazonOpenSearchParameters() {
-    this._amazonOpenSearchParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get amazonOpenSearchParametersInput() {
-    return this._amazonOpenSearchParameters.internalValue;
-  }
-
-  // athena_parameters - computed: true, optional: true, required: false
-  private _athenaParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParametersOutputReference(this, "athena_parameters");
-  public get athenaParameters() {
-    return this._athenaParameters;
-  }
-  public putAthenaParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAthenaParameters) {
-    this._athenaParameters.internalValue = value;
-  }
-  public resetAthenaParameters() {
-    this._athenaParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get athenaParametersInput() {
-    return this._athenaParameters.internalValue;
-  }
-
-  // aurora_parameters - computed: true, optional: true, required: false
-  private _auroraParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParametersOutputReference(this, "aurora_parameters");
-  public get auroraParameters() {
-    return this._auroraParameters;
-  }
-  public putAuroraParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraParameters) {
-    this._auroraParameters.internalValue = value;
-  }
-  public resetAuroraParameters() {
-    this._auroraParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get auroraParametersInput() {
-    return this._auroraParameters.internalValue;
-  }
-
-  // aurora_postgre_sql_parameters - computed: true, optional: true, required: false
-  private _auroraPostgreSqlParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParametersOutputReference(this, "aurora_postgre_sql_parameters");
-  public get auroraPostgreSqlParameters() {
-    return this._auroraPostgreSqlParameters;
-  }
-  public putAuroraPostgreSqlParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersAuroraPostgreSqlParameters) {
-    this._auroraPostgreSqlParameters.internalValue = value;
-  }
-  public resetAuroraPostgreSqlParameters() {
-    this._auroraPostgreSqlParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get auroraPostgreSqlParametersInput() {
-    return this._auroraPostgreSqlParameters.internalValue;
-  }
-
-  // databricks_parameters - computed: true, optional: true, required: false
-  private _databricksParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParametersOutputReference(this, "databricks_parameters");
-  public get databricksParameters() {
-    return this._databricksParameters;
-  }
-  public putDatabricksParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersDatabricksParameters) {
-    this._databricksParameters.internalValue = value;
-  }
-  public resetDatabricksParameters() {
-    this._databricksParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databricksParametersInput() {
-    return this._databricksParameters.internalValue;
-  }
-
-  // maria_db_parameters - computed: true, optional: true, required: false
-  private _mariaDbParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParametersOutputReference(this, "maria_db_parameters");
-  public get mariaDbParameters() {
-    return this._mariaDbParameters;
-  }
-  public putMariaDbParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMariaDbParameters) {
-    this._mariaDbParameters.internalValue = value;
-  }
-  public resetMariaDbParameters() {
-    this._mariaDbParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mariaDbParametersInput() {
-    return this._mariaDbParameters.internalValue;
-  }
-
-  // my_sql_parameters - computed: true, optional: true, required: false
-  private _mySqlParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParametersOutputReference(this, "my_sql_parameters");
-  public get mySqlParameters() {
-    return this._mySqlParameters;
-  }
-  public putMySqlParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersMySqlParameters) {
-    this._mySqlParameters.internalValue = value;
-  }
-  public resetMySqlParameters() {
-    this._mySqlParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mySqlParametersInput() {
-    return this._mySqlParameters.internalValue;
-  }
-
-  // oracle_parameters - computed: true, optional: true, required: false
-  private _oracleParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParametersOutputReference(this, "oracle_parameters");
-  public get oracleParameters() {
-    return this._oracleParameters;
-  }
-  public putOracleParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOracleParameters) {
-    this._oracleParameters.internalValue = value;
-  }
-  public resetOracleParameters() {
-    this._oracleParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oracleParametersInput() {
-    return this._oracleParameters.internalValue;
-  }
-
-  // postgre_sql_parameters - computed: true, optional: true, required: false
-  private _postgreSqlParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParametersOutputReference(this, "postgre_sql_parameters");
-  public get postgreSqlParameters() {
-    return this._postgreSqlParameters;
-  }
-  public putPostgreSqlParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPostgreSqlParameters) {
-    this._postgreSqlParameters.internalValue = value;
-  }
-  public resetPostgreSqlParameters() {
-    this._postgreSqlParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get postgreSqlParametersInput() {
-    return this._postgreSqlParameters.internalValue;
-  }
-
-  // presto_parameters - computed: true, optional: true, required: false
-  private _prestoParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParametersOutputReference(this, "presto_parameters");
-  public get prestoParameters() {
-    return this._prestoParameters;
-  }
-  public putPrestoParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersPrestoParameters) {
-    this._prestoParameters.internalValue = value;
-  }
-  public resetPrestoParameters() {
-    this._prestoParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prestoParametersInput() {
-    return this._prestoParameters.internalValue;
-  }
-
-  // rds_parameters - computed: true, optional: true, required: false
-  private _rdsParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParametersOutputReference(this, "rds_parameters");
-  public get rdsParameters() {
-    return this._rdsParameters;
-  }
-  public putRdsParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRdsParameters) {
-    this._rdsParameters.internalValue = value;
-  }
-  public resetRdsParameters() {
-    this._rdsParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rdsParametersInput() {
-    return this._rdsParameters.internalValue;
-  }
-
-  // redshift_parameters - computed: true, optional: true, required: false
-  private _redshiftParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParametersOutputReference(this, "redshift_parameters");
-  public get redshiftParameters() {
-    return this._redshiftParameters;
-  }
-  public putRedshiftParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersRedshiftParameters) {
-    this._redshiftParameters.internalValue = value;
-  }
-  public resetRedshiftParameters() {
-    this._redshiftParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redshiftParametersInput() {
-    return this._redshiftParameters.internalValue;
-  }
-
-  // s3_parameters - computed: true, optional: true, required: false
-  private _s3Parameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3ParametersOutputReference(this, "s3_parameters");
-  public get s3Parameters() {
-    return this._s3Parameters;
-  }
-  public putS3Parameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3Parameters) {
-    this._s3Parameters.internalValue = value;
-  }
-  public resetS3Parameters() {
-    this._s3Parameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3ParametersInput() {
-    return this._s3Parameters.internalValue;
-  }
-
-  // s3_tables_parameters - computed: true, optional: true, required: false
-  private _s3TablesParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParametersOutputReference(this, "s3_tables_parameters");
-  public get s3TablesParameters() {
-    return this._s3TablesParameters;
-  }
-  public putS3TablesParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersS3TablesParameters) {
-    this._s3TablesParameters.internalValue = value;
-  }
-  public resetS3TablesParameters() {
-    this._s3TablesParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3TablesParametersInput() {
-    return this._s3TablesParameters.internalValue;
-  }
-
-  // snowflake_parameters - computed: true, optional: true, required: false
-  private _snowflakeParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParametersOutputReference(this, "snowflake_parameters");
-  public get snowflakeParameters() {
-    return this._snowflakeParameters;
-  }
-  public putSnowflakeParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSnowflakeParameters) {
-    this._snowflakeParameters.internalValue = value;
-  }
-  public resetSnowflakeParameters() {
-    this._snowflakeParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get snowflakeParametersInput() {
-    return this._snowflakeParameters.internalValue;
-  }
-
-  // spark_parameters - computed: true, optional: true, required: false
-  private _sparkParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParametersOutputReference(this, "spark_parameters");
-  public get sparkParameters() {
-    return this._sparkParameters;
-  }
-  public putSparkParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSparkParameters) {
-    this._sparkParameters.internalValue = value;
-  }
-  public resetSparkParameters() {
-    this._sparkParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sparkParametersInput() {
-    return this._sparkParameters.internalValue;
-  }
-
-  // sql_server_parameters - computed: true, optional: true, required: false
-  private _sqlServerParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParametersOutputReference(this, "sql_server_parameters");
-  public get sqlServerParameters() {
-    return this._sqlServerParameters;
-  }
-  public putSqlServerParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersSqlServerParameters) {
-    this._sqlServerParameters.internalValue = value;
-  }
-  public resetSqlServerParameters() {
-    this._sqlServerParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sqlServerParametersInput() {
-    return this._sqlServerParameters.internalValue;
-  }
-
-  // starburst_parameters - computed: true, optional: true, required: false
-  private _starburstParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParametersOutputReference(this, "starburst_parameters");
-  public get starburstParameters() {
-    return this._starburstParameters;
-  }
-  public putStarburstParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersStarburstParameters) {
-    this._starburstParameters.internalValue = value;
-  }
-  public resetStarburstParameters() {
-    this._starburstParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get starburstParametersInput() {
-    return this._starburstParameters.internalValue;
-  }
-
-  // teradata_parameters - computed: true, optional: true, required: false
-  private _teradataParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParametersOutputReference(this, "teradata_parameters");
-  public get teradataParameters() {
-    return this._teradataParameters;
-  }
-  public putTeradataParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTeradataParameters) {
-    this._teradataParameters.internalValue = value;
-  }
-  public resetTeradataParameters() {
-    this._teradataParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get teradataParametersInput() {
-    return this._teradataParameters.internalValue;
-  }
-
-  // trino_parameters - computed: true, optional: true, required: false
-  private _trinoParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParametersOutputReference(this, "trino_parameters");
-  public get trinoParameters() {
-    return this._trinoParameters;
-  }
-  public putTrinoParameters(value: QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersTrinoParameters) {
-    this._trinoParameters.internalValue = value;
-  }
-  public resetTrinoParameters() {
-    this._trinoParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trinoParametersInput() {
-    return this._trinoParameters.internalValue;
-  }
-}
-
-export class QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersList extends cdktn.ComplexList {
-  public internalValue? : QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOutputReference {
-    return new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightDataSourceAlternateDataSourceParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceCredentialsCredentialPair {
   /**
@@ -11832,7 +2710,7 @@ export function quicksightDataSourceCredentialsCredentialPairToTerraform(struct?
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    alternate_data_source_parameters: cdktn.listMapper(quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersToTerraform, false)(struct!.alternateDataSourceParameters),
+    alternate_data_source_parameters: cdktn.listMapper(quicksightDataSourceAlternateDataSourceParametersToTerraform, false)(struct!.alternateDataSourceParameters),
     password: cdktn.stringToTerraform(struct!.password),
     username: cdktn.stringToTerraform(struct!.username),
   }
@@ -11846,10 +2724,10 @@ export function quicksightDataSourceCredentialsCredentialPairToHclTerraform(stru
   }
   const attrs = {
     alternate_data_source_parameters: {
-      value: cdktn.listMapperHcl(quicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersToHclTerraform, false)(struct!.alternateDataSourceParameters),
+      value: cdktn.listMapperHcl(quicksightDataSourceAlternateDataSourceParametersToHclTerraform, false)(struct!.alternateDataSourceParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersList",
+      storageClassType: "QuicksightDataSourceAlternateDataSourceParametersList",
     },
     password: {
       value: cdktn.stringToHclTerraform(struct!.password),
@@ -11924,7 +2802,7 @@ export class QuicksightDataSourceCredentialsCredentialPairOutputReference extend
   }
 
   // alternate_data_source_parameters - computed: true, optional: true, required: false
-  private _alternateDataSourceParameters = new QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParametersList(this, "alternate_data_source_parameters", false);
+  private _alternateDataSourceParameters = new QuicksightDataSourceAlternateDataSourceParametersList(this, "alternate_data_source_parameters", false);
   public get alternateDataSourceParameters() {
     return this._alternateDataSourceParameters;
   }
@@ -11935,7 +2813,7 @@ export class QuicksightDataSourceCredentialsCredentialPairOutputReference extend
     this._alternateDataSourceParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get alternateDataSourceParametersInput() {
+  public get alternateDataSourceParametersInput(): QuicksightDataSourceCredentialsCredentialPairAlternateDataSourceParameters[] | cdktn.IResolvable | undefined {
     return this._alternateDataSourceParameters.internalValue;
   }
 
@@ -12536,91 +3414,11 @@ export interface QuicksightDataSourceDataSourceParametersAmazonElasticsearchPara
 }
 
 export function quicksightDataSourceDataSourceParametersAmazonElasticsearchParametersToTerraform(struct?: QuicksightDataSourceDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    domain: cdktn.stringToTerraform(struct!.domain),
-  }
+  return quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersAmazonElasticsearchParametersToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    domain: {
-      value: cdktn.stringToHclTerraform(struct!.domain),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersAmazonElasticsearchParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._domain !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.domain = this._domain;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._domain = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._domain = value.domain;
-    }
-  }
-
-  // domain - computed: true, optional: true, required: false
-  private _domain?: string; 
-  public get domain() {
-    return this.getStringAttribute('domain');
-  }
-  public set domain(value: string) {
-    this._domain = value;
-  }
-  public resetDomain() {
-    this._domain = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get domainInput() {
-    return this._domain;
-  }
+  return quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersAmazonOpenSearchParameters {
   /**
@@ -13035,149 +3833,11 @@ export interface QuicksightDataSourceDataSourceParametersAuroraParameters {
 }
 
 export function quicksightDataSourceDataSourceParametersAuroraParametersToTerraform(struct?: QuicksightDataSourceDataSourceParametersAuroraParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersAuroraParametersToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersAuroraParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersAuroraParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersAuroraParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersAuroraParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersAuroraPostgreSqlParameters {
   /**
@@ -13201,149 +3861,11 @@ export interface QuicksightDataSourceDataSourceParametersAuroraPostgreSqlParamet
 }
 
 export function quicksightDataSourceDataSourceParametersAuroraPostgreSqlParametersToTerraform(struct?: QuicksightDataSourceDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersAuroraPostgreSqlParametersToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersAuroraPostgreSqlParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties {
   /**
@@ -13355,91 +3877,11 @@ export interface QuicksightDataSourceDataSourceParametersDatabricksParametersOAu
 }
 
 export function quicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct?: QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    vpc_connection_arn: cdktn.stringToTerraform(struct!.vpcConnectionArn),
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    vpc_connection_arn: {
-      value: cdktn.stringToHclTerraform(struct!.vpcConnectionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._vpcConnectionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcConnectionArn = this._vpcConnectionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = value.vpcConnectionArn;
-    }
-  }
-
-  // vpc_connection_arn - computed: true, optional: true, required: false
-  private _vpcConnectionArn?: string; 
-  public get vpcConnectionArn() {
-    return this.getStringAttribute('vpc_connection_arn');
-  }
-  public set vpcConnectionArn(value: string) {
-    this._vpcConnectionArn = value;
-  }
-  public resetVpcConnectionArn() {
-    this._vpcConnectionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcConnectionArnInput() {
-    return this._vpcConnectionArn;
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParameters {
   /**
@@ -13463,178 +3905,11 @@ export interface QuicksightDataSourceDataSourceParametersDatabricksParametersOAu
 }
 
 export function quicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersToTerraform(struct?: QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    identity_provider_resource_uri: cdktn.stringToTerraform(struct!.identityProviderResourceUri),
-    identity_provider_vpc_connection_properties: quicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct!.identityProviderVpcConnectionProperties),
-    o_auth_scope: cdktn.stringToTerraform(struct!.oAuthScope),
-    token_provider_url: cdktn.stringToTerraform(struct!.tokenProviderUrl),
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    identity_provider_resource_uri: {
-      value: cdktn.stringToHclTerraform(struct!.identityProviderResourceUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identity_provider_vpc_connection_properties: {
-      value: quicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct!.identityProviderVpcConnectionProperties),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties",
-    },
-    o_auth_scope: {
-      value: cdktn.stringToHclTerraform(struct!.oAuthScope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_provider_url: {
-      value: cdktn.stringToHclTerraform(struct!.tokenProviderUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._identityProviderResourceUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderResourceUri = this._identityProviderResourceUri;
-    }
-    if (this._identityProviderVpcConnectionProperties?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderVpcConnectionProperties = this._identityProviderVpcConnectionProperties?.internalValue;
-    }
-    if (this._oAuthScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthScope = this._oAuthScope;
-    }
-    if (this._tokenProviderUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenProviderUrl = this._tokenProviderUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = undefined;
-      this._identityProviderVpcConnectionProperties.internalValue = undefined;
-      this._oAuthScope = undefined;
-      this._tokenProviderUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = value.identityProviderResourceUri;
-      this._identityProviderVpcConnectionProperties.internalValue = value.identityProviderVpcConnectionProperties;
-      this._oAuthScope = value.oAuthScope;
-      this._tokenProviderUrl = value.tokenProviderUrl;
-    }
-  }
-
-  // identity_provider_resource_uri - computed: true, optional: true, required: false
-  private _identityProviderResourceUri?: string; 
-  public get identityProviderResourceUri() {
-    return this.getStringAttribute('identity_provider_resource_uri');
-  }
-  public set identityProviderResourceUri(value: string) {
-    this._identityProviderResourceUri = value;
-  }
-  public resetIdentityProviderResourceUri() {
-    this._identityProviderResourceUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderResourceUriInput() {
-    return this._identityProviderResourceUri;
-  }
-
-  // identity_provider_vpc_connection_properties - computed: true, optional: true, required: false
-  private _identityProviderVpcConnectionProperties = new QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference(this, "identity_provider_vpc_connection_properties");
-  public get identityProviderVpcConnectionProperties() {
-    return this._identityProviderVpcConnectionProperties;
-  }
-  public putIdentityProviderVpcConnectionProperties(value: QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersIdentityProviderVpcConnectionProperties) {
-    this._identityProviderVpcConnectionProperties.internalValue = value;
-  }
-  public resetIdentityProviderVpcConnectionProperties() {
-    this._identityProviderVpcConnectionProperties.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderVpcConnectionPropertiesInput() {
-    return this._identityProviderVpcConnectionProperties.internalValue;
-  }
-
-  // o_auth_scope - computed: true, optional: true, required: false
-  private _oAuthScope?: string; 
-  public get oAuthScope() {
-    return this.getStringAttribute('o_auth_scope');
-  }
-  public set oAuthScope(value: string) {
-    this._oAuthScope = value;
-  }
-  public resetOAuthScope() {
-    this._oAuthScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthScopeInput() {
-    return this._oAuthScope;
-  }
-
-  // token_provider_url - computed: true, optional: true, required: false
-  private _tokenProviderUrl?: string; 
-  public get tokenProviderUrl() {
-    return this.getStringAttribute('token_provider_url');
-  }
-  public set tokenProviderUrl(value: string) {
-    this._tokenProviderUrl = value;
-  }
-  public resetTokenProviderUrl() {
-    this._tokenProviderUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenProviderUrlInput() {
-    return this._tokenProviderUrl;
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersDatabricksParameters {
   /**
@@ -13673,7 +3948,7 @@ export function quicksightDataSourceDataSourceParametersDatabricksParametersToTe
   return {
     authentication_type: cdktn.stringToTerraform(struct!.authenticationType),
     host: cdktn.stringToTerraform(struct!.host),
-    o_auth_parameters: quicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersToTerraform(struct!.oAuthParameters),
+    o_auth_parameters: quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct!.oAuthParameters),
     port: cdktn.numberToTerraform(struct!.port),
     sql_endpoint_path: cdktn.stringToTerraform(struct!.sqlEndpointPath),
   }
@@ -13699,10 +3974,10 @@ export function quicksightDataSourceDataSourceParametersDatabricksParametersToHc
       storageClassType: "string",
     },
     o_auth_parameters: {
-      value: quicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersToHclTerraform(struct!.oAuthParameters),
+      value: quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct!.oAuthParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParameters",
     },
     port: {
       value: cdktn.numberToHclTerraform(struct!.port),
@@ -13821,7 +4096,7 @@ export class QuicksightDataSourceDataSourceParametersDatabricksParametersOutputR
   }
 
   // o_auth_parameters - computed: true, optional: true, required: false
-  private _oAuthParameters = new QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParametersOutputReference(this, "o_auth_parameters");
+  private _oAuthParameters = new QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersOutputReference(this, "o_auth_parameters");
   public get oAuthParameters() {
     return this._oAuthParameters;
   }
@@ -13832,7 +4107,7 @@ export class QuicksightDataSourceDataSourceParametersDatabricksParametersOutputR
     this._oAuthParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oAuthParametersInput() {
+  public get oAuthParametersInput(): QuicksightDataSourceDataSourceParametersDatabricksParametersOAuthParameters | cdktn.IResolvable | undefined {
     return this._oAuthParameters.internalValue;
   }
 
@@ -13890,149 +4165,11 @@ export interface QuicksightDataSourceDataSourceParametersMariaDbParameters {
 }
 
 export function quicksightDataSourceDataSourceParametersMariaDbParametersToTerraform(struct?: QuicksightDataSourceDataSourceParametersMariaDbParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersMariaDbParametersToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersMariaDbParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersMariaDbParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersMariaDbParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersMariaDbParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersMySqlParameters {
   /**
@@ -14421,149 +4558,11 @@ export interface QuicksightDataSourceDataSourceParametersPostgreSqlParameters {
 }
 
 export function quicksightDataSourceDataSourceParametersPostgreSqlParametersToTerraform(struct?: QuicksightDataSourceDataSourceParametersPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersPostgreSqlParametersToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersPostgreSqlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersPostgreSqlParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersPostgreSqlParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersPostgreSqlParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersPrestoParameters {
   /**
@@ -14587,149 +4586,11 @@ export interface QuicksightDataSourceDataSourceParametersPrestoParameters {
 }
 
 export function quicksightDataSourceDataSourceParametersPrestoParametersToTerraform(struct?: QuicksightDataSourceDataSourceParametersPrestoParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    catalog: cdktn.stringToTerraform(struct!.catalog),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersTrinoParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersPrestoParametersToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersPrestoParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    catalog: {
-      value: cdktn.stringToHclTerraform(struct!.catalog),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersPrestoParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersPrestoParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._catalog !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.catalog = this._catalog;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersPrestoParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._catalog = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._catalog = value.catalog;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // catalog - computed: true, optional: true, required: false
-  private _catalog?: string; 
-  public get catalog() {
-    return this.getStringAttribute('catalog');
-  }
-  public set catalog(value: string) {
-    this._catalog = value;
-  }
-  public resetCatalog() {
-    this._catalog = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get catalogInput() {
-    return this._catalog;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersTrinoParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersRdsParameters {
   /**
@@ -15073,91 +4934,11 @@ export interface QuicksightDataSourceDataSourceParametersRedshiftParametersIdent
 }
 
 export function quicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfigurationToTerraform(struct?: QuicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable_identity_propagation: cdktn.booleanToTerraform(struct!.enableIdentityPropagation),
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfigurationToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable_identity_propagation: {
-      value: cdktn.booleanToHclTerraform(struct!.enableIdentityPropagation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enableIdentityPropagation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableIdentityPropagation = this._enableIdentityPropagation;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enableIdentityPropagation = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enableIdentityPropagation = value.enableIdentityPropagation;
-    }
-  }
-
-  // enable_identity_propagation - computed: true, optional: true, required: false
-  private _enableIdentityPropagation?: boolean | cdktn.IResolvable; 
-  public get enableIdentityPropagation() {
-    return this.getBooleanAttribute('enable_identity_propagation');
-  }
-  public set enableIdentityPropagation(value: boolean | cdktn.IResolvable) {
-    this._enableIdentityPropagation = value;
-  }
-  public resetEnableIdentityPropagation() {
-    this._enableIdentityPropagation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableIdentityPropagationInput() {
-    return this._enableIdentityPropagation;
-  }
+  return quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersRedshiftParameters {
   /**
@@ -15211,7 +4992,7 @@ export function quicksightDataSourceDataSourceParametersRedshiftParametersToTerr
     database: cdktn.stringToTerraform(struct!.database),
     host: cdktn.stringToTerraform(struct!.host),
     iam_parameters: quicksightDataSourceDataSourceParametersRedshiftParametersIamParametersToTerraform(struct!.iamParameters),
-    identity_center_configuration: quicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfigurationToTerraform(struct!.identityCenterConfiguration),
+    identity_center_configuration: quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToTerraform(struct!.identityCenterConfiguration),
     port: cdktn.numberToTerraform(struct!.port),
   }
 }
@@ -15248,10 +5029,10 @@ export function quicksightDataSourceDataSourceParametersRedshiftParametersToHclT
       storageClassType: "QuicksightDataSourceDataSourceParametersRedshiftParametersIamParameters",
     },
     identity_center_configuration: {
-      value: quicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfigurationToHclTerraform(struct!.identityCenterConfiguration),
+      value: quicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationToHclTerraform(struct!.identityCenterConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfiguration",
+      storageClassType: "QuicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfiguration",
     },
     port: {
       value: cdktn.numberToHclTerraform(struct!.port),
@@ -15402,7 +5183,7 @@ export class QuicksightDataSourceDataSourceParametersRedshiftParametersOutputRef
   }
 
   // identity_center_configuration - computed: true, optional: true, required: false
-  private _identityCenterConfiguration = new QuicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfigurationOutputReference(this, "identity_center_configuration");
+  private _identityCenterConfiguration = new QuicksightDataSourceDataSourceParametersAthenaParametersIdentityCenterConfigurationOutputReference(this, "identity_center_configuration");
   public get identityCenterConfiguration() {
     return this._identityCenterConfiguration;
   }
@@ -15413,7 +5194,7 @@ export class QuicksightDataSourceDataSourceParametersRedshiftParametersOutputRef
     this._identityCenterConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get identityCenterConfigurationInput() {
+  public get identityCenterConfigurationInput(): QuicksightDataSourceDataSourceParametersRedshiftParametersIdentityCenterConfiguration | cdktn.IResolvable | undefined {
     return this._identityCenterConfiguration.internalValue;
   }
 
@@ -15799,91 +5580,11 @@ export interface QuicksightDataSourceDataSourceParametersSnowflakeParametersOAut
 }
 
 export function quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct?: QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    vpc_connection_arn: cdktn.stringToTerraform(struct!.vpcConnectionArn),
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    vpc_connection_arn: {
-      value: cdktn.stringToHclTerraform(struct!.vpcConnectionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._vpcConnectionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcConnectionArn = this._vpcConnectionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = value.vpcConnectionArn;
-    }
-  }
-
-  // vpc_connection_arn - computed: true, optional: true, required: false
-  private _vpcConnectionArn?: string; 
-  public get vpcConnectionArn() {
-    return this.getStringAttribute('vpc_connection_arn');
-  }
-  public set vpcConnectionArn(value: string) {
-    this._vpcConnectionArn = value;
-  }
-  public resetVpcConnectionArn() {
-    this._vpcConnectionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcConnectionArnInput() {
-    return this._vpcConnectionArn;
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParameters {
   /**
@@ -15913,7 +5614,7 @@ export function quicksightDataSourceDataSourceParametersSnowflakeParametersOAuth
   }
   return {
     identity_provider_resource_uri: cdktn.stringToTerraform(struct!.identityProviderResourceUri),
-    identity_provider_vpc_connection_properties: quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct!.identityProviderVpcConnectionProperties),
+    identity_provider_vpc_connection_properties: quicksightDataSourceVpcConnectionPropertiesToTerraform(struct!.identityProviderVpcConnectionProperties),
     o_auth_scope: cdktn.stringToTerraform(struct!.oAuthScope),
     token_provider_url: cdktn.stringToTerraform(struct!.tokenProviderUrl),
   }
@@ -15933,10 +5634,10 @@ export function quicksightDataSourceDataSourceParametersSnowflakeParametersOAuth
       storageClassType: "string",
     },
     identity_provider_vpc_connection_properties: {
-      value: quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct!.identityProviderVpcConnectionProperties),
+      value: quicksightDataSourceVpcConnectionPropertiesToHclTerraform(struct!.identityProviderVpcConnectionProperties),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties",
+      storageClassType: "QuicksightDataSourceVpcConnectionProperties",
     },
     o_auth_scope: {
       value: cdktn.stringToHclTerraform(struct!.oAuthScope),
@@ -16033,7 +5734,7 @@ export class QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthPar
   }
 
   // identity_provider_vpc_connection_properties - computed: true, optional: true, required: false
-  private _identityProviderVpcConnectionProperties = new QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference(this, "identity_provider_vpc_connection_properties");
+  private _identityProviderVpcConnectionProperties = new QuicksightDataSourceVpcConnectionPropertiesOutputReference(this, "identity_provider_vpc_connection_properties");
   public get identityProviderVpcConnectionProperties() {
     return this._identityProviderVpcConnectionProperties;
   }
@@ -16044,7 +5745,7 @@ export class QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthPar
     this._identityProviderVpcConnectionProperties.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get identityProviderVpcConnectionPropertiesInput() {
+  public get identityProviderVpcConnectionPropertiesInput(): QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined {
     return this._identityProviderVpcConnectionProperties.internalValue;
   }
 
@@ -16498,149 +6199,11 @@ export interface QuicksightDataSourceDataSourceParametersSqlServerParameters {
 }
 
 export function quicksightDataSourceDataSourceParametersSqlServerParametersToTerraform(struct?: QuicksightDataSourceDataSourceParametersSqlServerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersSqlServerParametersToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersSqlServerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersSqlServerParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersSqlServerParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersSqlServerParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties {
   /**
@@ -16652,91 +6215,11 @@ export interface QuicksightDataSourceDataSourceParametersStarburstParametersOAut
 }
 
 export function quicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct?: QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    vpc_connection_arn: cdktn.stringToTerraform(struct!.vpcConnectionArn),
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    vpc_connection_arn: {
-      value: cdktn.stringToHclTerraform(struct!.vpcConnectionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._vpcConnectionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcConnectionArn = this._vpcConnectionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._vpcConnectionArn = value.vpcConnectionArn;
-    }
-  }
-
-  // vpc_connection_arn - computed: true, optional: true, required: false
-  private _vpcConnectionArn?: string; 
-  public get vpcConnectionArn() {
-    return this.getStringAttribute('vpc_connection_arn');
-  }
-  public set vpcConnectionArn(value: string) {
-    this._vpcConnectionArn = value;
-  }
-  public resetVpcConnectionArn() {
-    this._vpcConnectionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcConnectionArnInput() {
-    return this._vpcConnectionArn;
-  }
+  return quicksightDataSourceVpcConnectionPropertiesToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParameters {
   /**
@@ -16760,178 +6243,11 @@ export interface QuicksightDataSourceDataSourceParametersStarburstParametersOAut
 }
 
 export function quicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersToTerraform(struct?: QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    identity_provider_resource_uri: cdktn.stringToTerraform(struct!.identityProviderResourceUri),
-    identity_provider_vpc_connection_properties: quicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToTerraform(struct!.identityProviderVpcConnectionProperties),
-    o_auth_scope: cdktn.stringToTerraform(struct!.oAuthScope),
-    token_provider_url: cdktn.stringToTerraform(struct!.tokenProviderUrl),
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    identity_provider_resource_uri: {
-      value: cdktn.stringToHclTerraform(struct!.identityProviderResourceUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identity_provider_vpc_connection_properties: {
-      value: quicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesToHclTerraform(struct!.identityProviderVpcConnectionProperties),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties",
-    },
-    o_auth_scope: {
-      value: cdktn.stringToHclTerraform(struct!.oAuthScope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_provider_url: {
-      value: cdktn.stringToHclTerraform(struct!.tokenProviderUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._identityProviderResourceUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderResourceUri = this._identityProviderResourceUri;
-    }
-    if (this._identityProviderVpcConnectionProperties?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityProviderVpcConnectionProperties = this._identityProviderVpcConnectionProperties?.internalValue;
-    }
-    if (this._oAuthScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthScope = this._oAuthScope;
-    }
-    if (this._tokenProviderUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenProviderUrl = this._tokenProviderUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = undefined;
-      this._identityProviderVpcConnectionProperties.internalValue = undefined;
-      this._oAuthScope = undefined;
-      this._tokenProviderUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._identityProviderResourceUri = value.identityProviderResourceUri;
-      this._identityProviderVpcConnectionProperties.internalValue = value.identityProviderVpcConnectionProperties;
-      this._oAuthScope = value.oAuthScope;
-      this._tokenProviderUrl = value.tokenProviderUrl;
-    }
-  }
-
-  // identity_provider_resource_uri - computed: true, optional: true, required: false
-  private _identityProviderResourceUri?: string; 
-  public get identityProviderResourceUri() {
-    return this.getStringAttribute('identity_provider_resource_uri');
-  }
-  public set identityProviderResourceUri(value: string) {
-    this._identityProviderResourceUri = value;
-  }
-  public resetIdentityProviderResourceUri() {
-    this._identityProviderResourceUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderResourceUriInput() {
-    return this._identityProviderResourceUri;
-  }
-
-  // identity_provider_vpc_connection_properties - computed: true, optional: true, required: false
-  private _identityProviderVpcConnectionProperties = new QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionPropertiesOutputReference(this, "identity_provider_vpc_connection_properties");
-  public get identityProviderVpcConnectionProperties() {
-    return this._identityProviderVpcConnectionProperties;
-  }
-  public putIdentityProviderVpcConnectionProperties(value: QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersIdentityProviderVpcConnectionProperties) {
-    this._identityProviderVpcConnectionProperties.internalValue = value;
-  }
-  public resetIdentityProviderVpcConnectionProperties() {
-    this._identityProviderVpcConnectionProperties.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityProviderVpcConnectionPropertiesInput() {
-    return this._identityProviderVpcConnectionProperties.internalValue;
-  }
-
-  // o_auth_scope - computed: true, optional: true, required: false
-  private _oAuthScope?: string; 
-  public get oAuthScope() {
-    return this.getStringAttribute('o_auth_scope');
-  }
-  public set oAuthScope(value: string) {
-    this._oAuthScope = value;
-  }
-  public resetOAuthScope() {
-    this._oAuthScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthScopeInput() {
-    return this._oAuthScope;
-  }
-
-  // token_provider_url - computed: true, optional: true, required: false
-  private _tokenProviderUrl?: string; 
-  public get tokenProviderUrl() {
-    return this.getStringAttribute('token_provider_url');
-  }
-  public set tokenProviderUrl(value: string) {
-    this._tokenProviderUrl = value;
-  }
-  public resetTokenProviderUrl() {
-    this._tokenProviderUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenProviderUrlInput() {
-    return this._tokenProviderUrl;
-  }
+  return quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersStarburstParameters {
   /**
@@ -16980,7 +6296,7 @@ export function quicksightDataSourceDataSourceParametersStarburstParametersToTer
     catalog: cdktn.stringToTerraform(struct!.catalog),
     database_access_control_role: cdktn.stringToTerraform(struct!.databaseAccessControlRole),
     host: cdktn.stringToTerraform(struct!.host),
-    o_auth_parameters: quicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersToTerraform(struct!.oAuthParameters),
+    o_auth_parameters: quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToTerraform(struct!.oAuthParameters),
     port: cdktn.numberToTerraform(struct!.port),
     product_type: cdktn.stringToTerraform(struct!.productType),
   }
@@ -17018,10 +6334,10 @@ export function quicksightDataSourceDataSourceParametersStarburstParametersToHcl
       storageClassType: "string",
     },
     o_auth_parameters: {
-      value: quicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersToHclTerraform(struct!.oAuthParameters),
+      value: quicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersToHclTerraform(struct!.oAuthParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParameters",
     },
     port: {
       value: cdktn.numberToHclTerraform(struct!.port),
@@ -17184,7 +6500,7 @@ export class QuicksightDataSourceDataSourceParametersStarburstParametersOutputRe
   }
 
   // o_auth_parameters - computed: true, optional: true, required: false
-  private _oAuthParameters = new QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParametersOutputReference(this, "o_auth_parameters");
+  private _oAuthParameters = new QuicksightDataSourceDataSourceParametersSnowflakeParametersOAuthParametersOutputReference(this, "o_auth_parameters");
   public get oAuthParameters() {
     return this._oAuthParameters;
   }
@@ -17195,7 +6511,7 @@ export class QuicksightDataSourceDataSourceParametersStarburstParametersOutputRe
     this._oAuthParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oAuthParametersInput() {
+  public get oAuthParametersInput(): QuicksightDataSourceDataSourceParametersStarburstParametersOAuthParameters | cdktn.IResolvable | undefined {
     return this._oAuthParameters.internalValue;
   }
 
@@ -17253,149 +6569,11 @@ export interface QuicksightDataSourceDataSourceParametersTeradataParameters {
 }
 
 export function quicksightDataSourceDataSourceParametersTeradataParametersToTerraform(struct?: QuicksightDataSourceDataSourceParametersTeradataParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct);
 }
-
 
 export function quicksightDataSourceDataSourceParametersTeradataParametersToHclTerraform(struct?: QuicksightDataSourceDataSourceParametersTeradataParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceDataSourceParametersTeradataParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSourceDataSourceParametersTeradataParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceDataSourceParametersTeradataParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: true, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct);
 }
 export interface QuicksightDataSourceDataSourceParametersTrinoParameters {
   /**
@@ -17697,26 +6875,26 @@ export function quicksightDataSourceDataSourceParametersToTerraform(struct?: Qui
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    amazon_elasticsearch_parameters: quicksightDataSourceDataSourceParametersAmazonElasticsearchParametersToTerraform(struct!.amazonElasticsearchParameters),
+    amazon_elasticsearch_parameters: quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToTerraform(struct!.amazonElasticsearchParameters),
     amazon_open_search_parameters: quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToTerraform(struct!.amazonOpenSearchParameters),
     athena_parameters: quicksightDataSourceDataSourceParametersAthenaParametersToTerraform(struct!.athenaParameters),
-    aurora_parameters: quicksightDataSourceDataSourceParametersAuroraParametersToTerraform(struct!.auroraParameters),
-    aurora_postgre_sql_parameters: quicksightDataSourceDataSourceParametersAuroraPostgreSqlParametersToTerraform(struct!.auroraPostgreSqlParameters),
+    aurora_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.auroraParameters),
+    aurora_postgre_sql_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.auroraPostgreSqlParameters),
     databricks_parameters: quicksightDataSourceDataSourceParametersDatabricksParametersToTerraform(struct!.databricksParameters),
-    maria_db_parameters: quicksightDataSourceDataSourceParametersMariaDbParametersToTerraform(struct!.mariaDbParameters),
+    maria_db_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.mariaDbParameters),
     my_sql_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.mySqlParameters),
     oracle_parameters: quicksightDataSourceDataSourceParametersOracleParametersToTerraform(struct!.oracleParameters),
-    postgre_sql_parameters: quicksightDataSourceDataSourceParametersPostgreSqlParametersToTerraform(struct!.postgreSqlParameters),
-    presto_parameters: quicksightDataSourceDataSourceParametersPrestoParametersToTerraform(struct!.prestoParameters),
+    postgre_sql_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.postgreSqlParameters),
+    presto_parameters: quicksightDataSourceDataSourceParametersTrinoParametersToTerraform(struct!.prestoParameters),
     rds_parameters: quicksightDataSourceDataSourceParametersRdsParametersToTerraform(struct!.rdsParameters),
     redshift_parameters: quicksightDataSourceDataSourceParametersRedshiftParametersToTerraform(struct!.redshiftParameters),
     s3_parameters: quicksightDataSourceDataSourceParametersS3ParametersToTerraform(struct!.s3Parameters),
     s3_tables_parameters: quicksightDataSourceDataSourceParametersS3TablesParametersToTerraform(struct!.s3TablesParameters),
     snowflake_parameters: quicksightDataSourceDataSourceParametersSnowflakeParametersToTerraform(struct!.snowflakeParameters),
     spark_parameters: quicksightDataSourceDataSourceParametersSparkParametersToTerraform(struct!.sparkParameters),
-    sql_server_parameters: quicksightDataSourceDataSourceParametersSqlServerParametersToTerraform(struct!.sqlServerParameters),
+    sql_server_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.sqlServerParameters),
     starburst_parameters: quicksightDataSourceDataSourceParametersStarburstParametersToTerraform(struct!.starburstParameters),
-    teradata_parameters: quicksightDataSourceDataSourceParametersTeradataParametersToTerraform(struct!.teradataParameters),
+    teradata_parameters: quicksightDataSourceDataSourceParametersMySqlParametersToTerraform(struct!.teradataParameters),
     trino_parameters: quicksightDataSourceDataSourceParametersTrinoParametersToTerraform(struct!.trinoParameters),
   }
 }
@@ -17729,10 +6907,10 @@ export function quicksightDataSourceDataSourceParametersToHclTerraform(struct?: 
   }
   const attrs = {
     amazon_elasticsearch_parameters: {
-      value: quicksightDataSourceDataSourceParametersAmazonElasticsearchParametersToHclTerraform(struct!.amazonElasticsearchParameters),
+      value: quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct!.amazonElasticsearchParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersAmazonElasticsearchParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersAmazonOpenSearchParameters",
     },
     amazon_open_search_parameters: {
       value: quicksightDataSourceDataSourceParametersAmazonOpenSearchParametersToHclTerraform(struct!.amazonOpenSearchParameters),
@@ -17747,16 +6925,16 @@ export function quicksightDataSourceDataSourceParametersToHclTerraform(struct?: 
       storageClassType: "QuicksightDataSourceDataSourceParametersAthenaParameters",
     },
     aurora_parameters: {
-      value: quicksightDataSourceDataSourceParametersAuroraParametersToHclTerraform(struct!.auroraParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.auroraParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersAuroraParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     aurora_postgre_sql_parameters: {
-      value: quicksightDataSourceDataSourceParametersAuroraPostgreSqlParametersToHclTerraform(struct!.auroraPostgreSqlParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.auroraPostgreSqlParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersAuroraPostgreSqlParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     databricks_parameters: {
       value: quicksightDataSourceDataSourceParametersDatabricksParametersToHclTerraform(struct!.databricksParameters),
@@ -17765,10 +6943,10 @@ export function quicksightDataSourceDataSourceParametersToHclTerraform(struct?: 
       storageClassType: "QuicksightDataSourceDataSourceParametersDatabricksParameters",
     },
     maria_db_parameters: {
-      value: quicksightDataSourceDataSourceParametersMariaDbParametersToHclTerraform(struct!.mariaDbParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.mariaDbParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersMariaDbParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     my_sql_parameters: {
       value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.mySqlParameters),
@@ -17783,16 +6961,16 @@ export function quicksightDataSourceDataSourceParametersToHclTerraform(struct?: 
       storageClassType: "QuicksightDataSourceDataSourceParametersOracleParameters",
     },
     postgre_sql_parameters: {
-      value: quicksightDataSourceDataSourceParametersPostgreSqlParametersToHclTerraform(struct!.postgreSqlParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.postgreSqlParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersPostgreSqlParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     presto_parameters: {
-      value: quicksightDataSourceDataSourceParametersPrestoParametersToHclTerraform(struct!.prestoParameters),
+      value: quicksightDataSourceDataSourceParametersTrinoParametersToHclTerraform(struct!.prestoParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersPrestoParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersTrinoParameters",
     },
     rds_parameters: {
       value: quicksightDataSourceDataSourceParametersRdsParametersToHclTerraform(struct!.rdsParameters),
@@ -17831,10 +7009,10 @@ export function quicksightDataSourceDataSourceParametersToHclTerraform(struct?: 
       storageClassType: "QuicksightDataSourceDataSourceParametersSparkParameters",
     },
     sql_server_parameters: {
-      value: quicksightDataSourceDataSourceParametersSqlServerParametersToHclTerraform(struct!.sqlServerParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.sqlServerParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersSqlServerParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     starburst_parameters: {
       value: quicksightDataSourceDataSourceParametersStarburstParametersToHclTerraform(struct!.starburstParameters),
@@ -17843,10 +7021,10 @@ export function quicksightDataSourceDataSourceParametersToHclTerraform(struct?: 
       storageClassType: "QuicksightDataSourceDataSourceParametersStarburstParameters",
     },
     teradata_parameters: {
-      value: quicksightDataSourceDataSourceParametersTeradataParametersToHclTerraform(struct!.teradataParameters),
+      value: quicksightDataSourceDataSourceParametersMySqlParametersToHclTerraform(struct!.teradataParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSourceDataSourceParametersTeradataParameters",
+      storageClassType: "QuicksightDataSourceDataSourceParametersMySqlParameters",
     },
     trino_parameters: {
       value: quicksightDataSourceDataSourceParametersTrinoParametersToHclTerraform(struct!.trinoParameters),
@@ -18023,7 +7201,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
   }
 
   // amazon_elasticsearch_parameters - computed: true, optional: true, required: false
-  private _amazonElasticsearchParameters = new QuicksightDataSourceDataSourceParametersAmazonElasticsearchParametersOutputReference(this, "amazon_elasticsearch_parameters");
+  private _amazonElasticsearchParameters = new QuicksightDataSourceDataSourceParametersAmazonOpenSearchParametersOutputReference(this, "amazon_elasticsearch_parameters");
   public get amazonElasticsearchParameters() {
     return this._amazonElasticsearchParameters;
   }
@@ -18034,7 +7212,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
     this._amazonElasticsearchParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get amazonElasticsearchParametersInput() {
+  public get amazonElasticsearchParametersInput(): QuicksightDataSourceDataSourceParametersAmazonElasticsearchParameters | cdktn.IResolvable | undefined {
     return this._amazonElasticsearchParameters.internalValue;
   }
 
@@ -18071,7 +7249,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
   }
 
   // aurora_parameters - computed: true, optional: true, required: false
-  private _auroraParameters = new QuicksightDataSourceDataSourceParametersAuroraParametersOutputReference(this, "aurora_parameters");
+  private _auroraParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "aurora_parameters");
   public get auroraParameters() {
     return this._auroraParameters;
   }
@@ -18082,12 +7260,12 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
     this._auroraParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get auroraParametersInput() {
+  public get auroraParametersInput(): QuicksightDataSourceDataSourceParametersAuroraParameters | cdktn.IResolvable | undefined {
     return this._auroraParameters.internalValue;
   }
 
   // aurora_postgre_sql_parameters - computed: true, optional: true, required: false
-  private _auroraPostgreSqlParameters = new QuicksightDataSourceDataSourceParametersAuroraPostgreSqlParametersOutputReference(this, "aurora_postgre_sql_parameters");
+  private _auroraPostgreSqlParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "aurora_postgre_sql_parameters");
   public get auroraPostgreSqlParameters() {
     return this._auroraPostgreSqlParameters;
   }
@@ -18098,7 +7276,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
     this._auroraPostgreSqlParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get auroraPostgreSqlParametersInput() {
+  public get auroraPostgreSqlParametersInput(): QuicksightDataSourceDataSourceParametersAuroraPostgreSqlParameters | cdktn.IResolvable | undefined {
     return this._auroraPostgreSqlParameters.internalValue;
   }
 
@@ -18119,7 +7297,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
   }
 
   // maria_db_parameters - computed: true, optional: true, required: false
-  private _mariaDbParameters = new QuicksightDataSourceDataSourceParametersMariaDbParametersOutputReference(this, "maria_db_parameters");
+  private _mariaDbParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "maria_db_parameters");
   public get mariaDbParameters() {
     return this._mariaDbParameters;
   }
@@ -18130,7 +7308,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
     this._mariaDbParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mariaDbParametersInput() {
+  public get mariaDbParametersInput(): QuicksightDataSourceDataSourceParametersMariaDbParameters | cdktn.IResolvable | undefined {
     return this._mariaDbParameters.internalValue;
   }
 
@@ -18167,7 +7345,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
   }
 
   // postgre_sql_parameters - computed: true, optional: true, required: false
-  private _postgreSqlParameters = new QuicksightDataSourceDataSourceParametersPostgreSqlParametersOutputReference(this, "postgre_sql_parameters");
+  private _postgreSqlParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "postgre_sql_parameters");
   public get postgreSqlParameters() {
     return this._postgreSqlParameters;
   }
@@ -18178,12 +7356,12 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
     this._postgreSqlParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get postgreSqlParametersInput() {
+  public get postgreSqlParametersInput(): QuicksightDataSourceDataSourceParametersPostgreSqlParameters | cdktn.IResolvable | undefined {
     return this._postgreSqlParameters.internalValue;
   }
 
   // presto_parameters - computed: true, optional: true, required: false
-  private _prestoParameters = new QuicksightDataSourceDataSourceParametersPrestoParametersOutputReference(this, "presto_parameters");
+  private _prestoParameters = new QuicksightDataSourceDataSourceParametersTrinoParametersOutputReference(this, "presto_parameters");
   public get prestoParameters() {
     return this._prestoParameters;
   }
@@ -18194,7 +7372,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
     this._prestoParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get prestoParametersInput() {
+  public get prestoParametersInput(): QuicksightDataSourceDataSourceParametersPrestoParameters | cdktn.IResolvable | undefined {
     return this._prestoParameters.internalValue;
   }
 
@@ -18295,7 +7473,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
   }
 
   // sql_server_parameters - computed: true, optional: true, required: false
-  private _sqlServerParameters = new QuicksightDataSourceDataSourceParametersSqlServerParametersOutputReference(this, "sql_server_parameters");
+  private _sqlServerParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "sql_server_parameters");
   public get sqlServerParameters() {
     return this._sqlServerParameters;
   }
@@ -18306,7 +7484,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
     this._sqlServerParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sqlServerParametersInput() {
+  public get sqlServerParametersInput(): QuicksightDataSourceDataSourceParametersSqlServerParameters | cdktn.IResolvable | undefined {
     return this._sqlServerParameters.internalValue;
   }
 
@@ -18327,7 +7505,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
   }
 
   // teradata_parameters - computed: true, optional: true, required: false
-  private _teradataParameters = new QuicksightDataSourceDataSourceParametersTeradataParametersOutputReference(this, "teradata_parameters");
+  private _teradataParameters = new QuicksightDataSourceDataSourceParametersMySqlParametersOutputReference(this, "teradata_parameters");
   public get teradataParameters() {
     return this._teradataParameters;
   }
@@ -18338,7 +7516,7 @@ export class QuicksightDataSourceDataSourceParametersOutputReference extends cdk
     this._teradataParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get teradataParametersInput() {
+  public get teradataParametersInput(): QuicksightDataSourceDataSourceParametersTeradataParameters | cdktn.IResolvable | undefined {
     return this._teradataParameters.internalValue;
   }
 

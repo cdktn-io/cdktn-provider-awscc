@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 dataawsccnetworkflowmonitorperformancemonitor.NewDataAwsccNetworkflowmonitorPerformanceMonitor(scope Construct, id *string, config DataAwsccNetworkflowmonitorPerformanceMonitorConfig) DataAwsccNetworkflowmonitorPerformanceMonitor
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitor.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 dataawsccnetworkflowmonitorperformancemonitor.DataAwsccNetworkflowmonitorPerformanceMonitor_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitor.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 dataawsccnetworkflowmonitorperformancemonitor.DataAwsccNetworkflowmonitorPerformanceMonitor_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworkflowmonitorperformancemonitor.DataAwsccNetworkflowmonitorPerform
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitor.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 dataawsccnetworkflowmonitorperformancemonitor.DataAwsccNetworkflowmonitorPerformanceMonitor_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworkflowmonitorperformancemonitor.DataAwsccNetworkflowmonitorPerform
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitor.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 dataawsccnetworkflowmonitorperformancemonitor.DataAwsccNetworkflowmonitorPerformanceMonitor_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 &dataawsccnetworkflowmonitorperformancemonitor.DataAwsccNetworkflowmonitorPerformanceMonitorConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 &dataawsccnetworkflowmonitorperformancemonitor.DataAwsccNetworkflowmonitorPerformanceMonitorTags {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitorTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 &dataawsccnetworkflowmonitorperformancemonitor.DataAwsccNetworkflowmonitorPerformanceMonitorTargets {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 dataawsccnetworkflowmonitorperformancemonitor.NewDataAwsccNetworkflowmonitorPerformanceMonitorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNetworkflowmonitorPerformanceMonitorTagsList
 ```
@@ -1019,7 +1019,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 dataawsccnetworkflowmonitorperformancemonitor.NewDataAwsccNetworkflowmonitorPerformanceMonitorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNetworkflowmonitorPerformanceMonitorTagsOutputReference
 ```
@@ -1308,7 +1308,7 @@ func InternalValue() DataAwsccNetworkflowmonitorPerformanceMonitorTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitorTargetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 dataawsccnetworkflowmonitorperformancemonitor.NewDataAwsccNetworkflowmonitorPerformanceMonitorTargetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNetworkflowmonitorPerformanceMonitorTargetsList
 ```
@@ -1457,7 +1457,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorPerformanceMonitor.DataAwsccNetworkflowmonitorPerformanceMonitorTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorperformancemonitor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorperformancemonitor"
 
 dataawsccnetworkflowmonitorperformancemonitor.NewDataAwsccNetworkflowmonitorPerformanceMonitorTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNetworkflowmonitorPerformanceMonitorTargetsOutputReference
 ```

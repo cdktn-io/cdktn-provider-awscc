@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 dataawsccwisdomassistantassociation.NewDataAwsccWisdomAssistantAssociation(scope Construct, id *string, config DataAwsccWisdomAssistantAssociationConfig) DataAwsccWisdomAssistantAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 dataawsccwisdomassistantassociation.DataAwsccWisdomAssistantAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 dataawsccwisdomassistantassociation.DataAwsccWisdomAssistantAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccwisdomassistantassociation.DataAwsccWisdomAssistantAssociation_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 dataawsccwisdomassistantassociation.DataAwsccWisdomAssistantAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccwisdomassistantassociation.DataAwsccWisdomAssistantAssociation_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 dataawsccwisdomassistantassociation.DataAwsccWisdomAssistantAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociationAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 &dataawsccwisdomassistantassociation.DataAwsccWisdomAssistantAssociationAssociation {
 
@@ -712,7 +712,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociationAssociationExternalBedrockKnowledgeBaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 &dataawsccwisdomassistantassociation.DataAwsccWisdomAssistantAssociationAssociationExternalBedrockKnowledgeBaseConfig {
 
@@ -725,7 +725,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 &dataawsccwisdomassistantassociation.DataAwsccWisdomAssistantAssociationConfig {
 	Connection: interface{},
@@ -846,7 +846,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 &dataawsccwisdomassistantassociation.DataAwsccWisdomAssistantAssociationTags {
 
@@ -861,7 +861,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociationAssociationExternalBedrockKnowledgeBaseConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 dataawsccwisdomassistantassociation.NewDataAwsccWisdomAssistantAssociationAssociationExternalBedrockKnowledgeBaseConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccWisdomAssistantAssociationAssociationExternalBedrockKnowledgeBaseConfigOutputReference
 ```
@@ -1132,7 +1132,7 @@ func InternalValue() DataAwsccWisdomAssistantAssociationAssociationExternalBedro
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociationAssociationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 dataawsccwisdomassistantassociation.NewDataAwsccWisdomAssistantAssociationAssociationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccWisdomAssistantAssociationAssociationOutputReference
 ```
@@ -1403,7 +1403,7 @@ func InternalValue() DataAwsccWisdomAssistantAssociationAssociation
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 dataawsccwisdomassistantassociation.NewDataAwsccWisdomAssistantAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWisdomAssistantAssociationTagsList
 ```
@@ -1552,7 +1552,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomAssistantAssociation.DataAwsccWisdomAssistantAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdomassistantassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdomassistantassociation"
 
 dataawsccwisdomassistantassociation.NewDataAwsccWisdomAssistantAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWisdomAssistantAssociationTagsOutputReference
 ```

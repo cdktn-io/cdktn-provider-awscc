@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNode.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 dataawsccmedialivenode.NewDataAwsccMedialiveNode(scope Construct, id *string, config DataAwsccMedialiveNodeConfig) DataAwsccMedialiveNode
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNode.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 dataawsccmedialivenode.DataAwsccMedialiveNode_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNode.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 dataawsccmedialivenode.DataAwsccMedialiveNode_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmedialivenode.DataAwsccMedialiveNode_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNode.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 dataawsccmedialivenode.DataAwsccMedialiveNode_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmedialivenode.DataAwsccMedialiveNode_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNode.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 dataawsccmedialivenode.DataAwsccMedialiveNode_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNodeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 &dataawsccmedialivenode.DataAwsccMedialiveNodeConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNodeNodeInterfaceMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 &dataawsccmedialivenode.DataAwsccMedialiveNodeNodeInterfaceMappings {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiven
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNodeSdiSourceMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 &dataawsccmedialivenode.DataAwsccMedialiveNodeSdiSourceMappings {
 
@@ -901,7 +901,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiven
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNodeTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 &dataawsccmedialivenode.DataAwsccMedialiveNodeTags {
 
@@ -916,7 +916,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiven
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNodeNodeInterfaceMappingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 dataawsccmedialivenode.NewDataAwsccMedialiveNodeNodeInterfaceMappingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMedialiveNodeNodeInterfaceMappingsList
 ```
@@ -1065,7 +1065,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNodeNodeInterfaceMappingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 dataawsccmedialivenode.NewDataAwsccMedialiveNodeNodeInterfaceMappingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMedialiveNodeNodeInterfaceMappingsOutputReference
 ```
@@ -1365,7 +1365,7 @@ func InternalValue() DataAwsccMedialiveNodeNodeInterfaceMappings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNodeSdiSourceMappingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 dataawsccmedialivenode.NewDataAwsccMedialiveNodeSdiSourceMappingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMedialiveNodeSdiSourceMappingsList
 ```
@@ -1514,7 +1514,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNodeSdiSourceMappingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 dataawsccmedialivenode.NewDataAwsccMedialiveNodeSdiSourceMappingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMedialiveNodeSdiSourceMappingsOutputReference
 ```
@@ -1814,7 +1814,7 @@ func InternalValue() DataAwsccMedialiveNodeSdiSourceMappings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNodeTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 dataawsccmedialivenode.NewDataAwsccMedialiveNodeTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMedialiveNodeTagsList
 ```
@@ -1963,7 +1963,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNode.DataAwsccMedialiveNodeTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivenode"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivenode"
 
 dataawsccmedialivenode.NewDataAwsccMedialiveNodeTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMedialiveNodeTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferCertificates.DataAwsccTransferCertificates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransfercertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransfercertificates"
 
 dataawscctransfercertificates.NewDataAwsccTransferCertificates(scope Construct, id *string, config DataAwsccTransferCertificatesConfig) DataAwsccTransferCertificates
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccTransferCertificates.DataAwsccTransferCertificates.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransfercertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransfercertificates"
 
 dataawscctransfercertificates.DataAwsccTransferCertificates_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccTransferCertificates.DataAwsccTransferCertificates.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransfercertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransfercertificates"
 
 dataawscctransfercertificates.DataAwsccTransferCertificates_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscctransfercertificates.DataAwsccTransferCertificates_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccTransferCertificates.DataAwsccTransferCertificates.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransfercertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransfercertificates"
 
 dataawscctransfercertificates.DataAwsccTransferCertificates_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscctransfercertificates.DataAwsccTransferCertificates_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccTransferCertificates.DataAwsccTransferCertificates.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransfercertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransfercertificates"
 
 dataawscctransfercertificates.DataAwsccTransferCertificates_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferCertificates.DataAwsccTransferCertificatesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransfercertificates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransfercertificates"
 
 &dataawscctransfercertificates.DataAwsccTransferCertificatesConfig {
 	Connection: interface{},

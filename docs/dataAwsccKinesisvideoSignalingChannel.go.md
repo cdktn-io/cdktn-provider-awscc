@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisvideoSignalingChannel.DataAwsccKinesisvideoSignalingChannel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisvideosignalingchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/dataawscckinesisvideosignalingchannel"
 
 dataawscckinesisvideosignalingchannel.NewDataAwsccKinesisvideoSignalingChannel(scope Construct, id *string, config DataAwsccKinesisvideoSignalingChannelConfig) DataAwsccKinesisvideoSignalingChannel
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKinesisvideoSignalingChannel.DataAwsccKinesisvideoSignalingChannel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisvideosignalingchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/dataawscckinesisvideosignalingchannel"
 
 dataawscckinesisvideosignalingchannel.DataAwsccKinesisvideoSignalingChannel_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKinesisvideoSignalingChannel.DataAwsccKinesisvideoSignalingChannel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisvideosignalingchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/dataawscckinesisvideosignalingchannel"
 
 dataawscckinesisvideosignalingchannel.DataAwsccKinesisvideoSignalingChannel_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckinesisvideosignalingchannel.DataAwsccKinesisvideoSignalingChannel_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKinesisvideoSignalingChannel.DataAwsccKinesisvideoSignalingChannel.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisvideosignalingchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/dataawscckinesisvideosignalingchannel"
 
 dataawscckinesisvideosignalingchannel.DataAwsccKinesisvideoSignalingChannel_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckinesisvideosignalingchannel.DataAwsccKinesisvideoSignalingChannel_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKinesisvideoSignalingChannel.DataAwsccKinesisvideoSignalingChannel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisvideosignalingchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/dataawscckinesisvideosignalingchannel"
 
 dataawscckinesisvideosignalingchannel.DataAwsccKinesisvideoSignalingChannel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKinesisvideoSignalingChannel.DataAwsccKinesisvideoSignalingChannelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisvideosignalingchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/dataawscckinesisvideosignalingchannel"
 
 &dataawscckinesisvideosignalingchannel.DataAwsccKinesisvideoSignalingChannelConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKinesisvideoSignalingChannel.DataAwsccKinesisvideoSignalingChannelTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisvideosignalingchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/dataawscckinesisvideosignalingchannel"
 
 &dataawscckinesisvideosignalingchannel.DataAwsccKinesisvideoSignalingChannelTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisvid
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisvideoSignalingChannel.DataAwsccKinesisvideoSignalingChannelTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisvideosignalingchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/dataawscckinesisvideosignalingchannel"
 
 dataawscckinesisvideosignalingchannel.NewDataAwsccKinesisvideoSignalingChannelTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccKinesisvideoSignalingChannelTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisvideoSignalingChannel.DataAwsccKinesisvideoSignalingChannelTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisvideosignalingchannel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisvideo/v3/dataawscckinesisvideosignalingchannel"
 
 dataawscckinesisvideosignalingchannel.NewDataAwsccKinesisvideoSignalingChannelTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccKinesisvideoSignalingChannelTagsOutputReference
 ```

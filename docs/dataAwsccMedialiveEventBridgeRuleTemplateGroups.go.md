@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveEventBridgeRuleTemplateGroups.DataAwsccMedialiveEventBridgeRuleTemplateGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveeventbridgeruletemplategroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveeventbridgeruletemplategroups"
 
 dataawsccmedialiveeventbridgeruletemplategroups.NewDataAwsccMedialiveEventBridgeRuleTemplateGroups(scope Construct, id *string, config DataAwsccMedialiveEventBridgeRuleTemplateGroupsConfig) DataAwsccMedialiveEventBridgeRuleTemplateGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMedialiveEventBridgeRuleTemplateGroups.DataAwsccMedialiveEventBridgeRuleTemplateGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveeventbridgeruletemplategroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveeventbridgeruletemplategroups"
 
 dataawsccmedialiveeventbridgeruletemplategroups.DataAwsccMedialiveEventBridgeRuleTemplateGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMedialiveEventBridgeRuleTemplateGroups.DataAwsccMedialiveEventBridgeRuleTemplateGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveeventbridgeruletemplategroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveeventbridgeruletemplategroups"
 
 dataawsccmedialiveeventbridgeruletemplategroups.DataAwsccMedialiveEventBridgeRuleTemplateGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmedialiveeventbridgeruletemplategroups.DataAwsccMedialiveEventBridgeRul
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMedialiveEventBridgeRuleTemplateGroups.DataAwsccMedialiveEventBridgeRuleTemplateGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveeventbridgeruletemplategroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveeventbridgeruletemplategroups"
 
 dataawsccmedialiveeventbridgeruletemplategroups.DataAwsccMedialiveEventBridgeRuleTemplateGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmedialiveeventbridgeruletemplategroups.DataAwsccMedialiveEventBridgeRul
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMedialiveEventBridgeRuleTemplateGroups.DataAwsccMedialiveEventBridgeRuleTemplateGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveeventbridgeruletemplategroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveeventbridgeruletemplategroups"
 
 dataawsccmedialiveeventbridgeruletemplategroups.DataAwsccMedialiveEventBridgeRuleTemplateGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMedialiveEventBridgeRuleTemplateGroups.DataAwsccMedialiveEventBridgeRuleTemplateGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialiveeventbridgeruletemplategroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialiveeventbridgeruletemplategroups"
 
 &dataawsccmedialiveeventbridgeruletemplategroups.DataAwsccMedialiveEventBridgeRuleTemplateGroupsConfig {
 	Connection: interface{},

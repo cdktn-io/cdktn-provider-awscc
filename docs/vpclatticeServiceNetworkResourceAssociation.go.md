@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeServiceNetworkResourceAssociation.VpclatticeServiceNetworkResourceAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeservicenetworkresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeservicenetworkresourceassociation"
 
 vpclatticeservicenetworkresourceassociation.NewVpclatticeServiceNetworkResourceAssociation(scope Construct, id *string, config VpclatticeServiceNetworkResourceAssociationConfig) VpclatticeServiceNetworkResourceAssociation
 ```
@@ -476,7 +476,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.vpclatticeServiceNetworkResourceAssociation.VpclatticeServiceNetworkResourceAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeservicenetworkresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeservicenetworkresourceassociation"
 
 vpclatticeservicenetworkresourceassociation.VpclatticeServiceNetworkResourceAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.vpclatticeServiceNetworkResourceAssociation.VpclatticeServiceNetworkResourceAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeservicenetworkresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeservicenetworkresourceassociation"
 
 vpclatticeservicenetworkresourceassociation.VpclatticeServiceNetworkResourceAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ vpclatticeservicenetworkresourceassociation.VpclatticeServiceNetworkResourceAsso
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.vpclatticeServiceNetworkResourceAssociation.VpclatticeServiceNetworkResourceAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeservicenetworkresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeservicenetworkresourceassociation"
 
 vpclatticeservicenetworkresourceassociation.VpclatticeServiceNetworkResourceAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ vpclatticeservicenetworkresourceassociation.VpclatticeServiceNetworkResourceAsso
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.vpclatticeServiceNetworkResourceAssociation.VpclatticeServiceNetworkResourceAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeservicenetworkresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeservicenetworkresourceassociation"
 
 vpclatticeservicenetworkresourceassociation.VpclatticeServiceNetworkResourceAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -886,7 +886,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeServiceNetworkResourceAssociation.VpclatticeServiceNetworkResourceAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeservicenetworkresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeservicenetworkresourceassociation"
 
 &vpclatticeservicenetworkresourceassociation.VpclatticeServiceNetworkResourceAssociationConfig {
 	Connection: interface{},
@@ -1044,7 +1044,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeServiceNetworkResourceAssociation.VpclatticeServiceNetworkResourceAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeservicenetworkresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeservicenetworkresourceassociation"
 
 &vpclatticeservicenetworkresourceassociation.VpclatticeServiceNetworkResourceAssociationTags {
 	Key: *string,
@@ -1092,7 +1092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeServiceNetworkResourceAssociation.VpclatticeServiceNetworkResourceAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeservicenetworkresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeservicenetworkresourceassociation"
 
 vpclatticeservicenetworkresourceassociation.NewVpclatticeServiceNetworkResourceAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VpclatticeServiceNetworkResourceAssociationTagsList
 ```
@@ -1252,7 +1252,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeServiceNetworkResourceAssociation.VpclatticeServiceNetworkResourceAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticeservicenetworkresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticeservicenetworkresourceassociation"
 
 vpclatticeservicenetworkresourceassociation.NewVpclatticeServiceNetworkResourceAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VpclatticeServiceNetworkResourceAssociationTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembership.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/identitystoregroupmembership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/identitystore/v3/identitystoregroupmembership"
 
 identitystoregroupmembership.NewIdentitystoreGroupMembership(scope Construct, id *string, config IdentitystoreGroupMembershipConfig) IdentitystoreGroupMembership
 ```
@@ -448,7 +448,7 @@ func PutMemberId(value IdentitystoreGroupMembershipMemberId)
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembership.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/identitystoregroupmembership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/identitystore/v3/identitystoregroupmembership"
 
 identitystoregroupmembership.IdentitystoreGroupMembership_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembership.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/identitystoregroupmembership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/identitystore/v3/identitystoregroupmembership"
 
 identitystoregroupmembership.IdentitystoreGroupMembership_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ identitystoregroupmembership.IdentitystoreGroupMembership_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembership.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/identitystoregroupmembership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/identitystore/v3/identitystoregroupmembership"
 
 identitystoregroupmembership.IdentitystoreGroupMembership_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ identitystoregroupmembership.IdentitystoreGroupMembership_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembership.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/identitystoregroupmembership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/identitystore/v3/identitystoregroupmembership"
 
 identitystoregroupmembership.IdentitystoreGroupMembership_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -825,7 +825,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembershipConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/identitystoregroupmembership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/identitystore/v3/identitystoregroupmembership"
 
 &identitystoregroupmembership.IdentitystoreGroupMembershipConfig {
 	Connection: interface{},
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/identitystoregroupm
 	Provisioners: *[]interface{},
 	GroupId: *string,
 	IdentityStoreId: *string,
-	MemberId: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.identitystoreGroupMembership.IdentitystoreGroupMembershipMemberId,
+	MemberId: github.com/cdktn-io/cdktn-provider-awscc-go/identitystore/v3.identitystoreGroupMembership.IdentitystoreGroupMembershipMemberId,
 }
 ```
 
@@ -975,7 +975,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembershipMemberId.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/identitystoregroupmembership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/identitystore/v3/identitystoregroupmembership"
 
 &identitystoregroupmembership.IdentitystoreGroupMembershipMemberId {
 	UserId: *string,
@@ -1011,7 +1011,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembershipMemberIdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/identitystoregroupmembership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/identitystore/v3/identitystoregroupmembership"
 
 identitystoregroupmembership.NewIdentitystoreGroupMembershipMemberIdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IdentitystoreGroupMembershipMemberIdOutputReference
 ```

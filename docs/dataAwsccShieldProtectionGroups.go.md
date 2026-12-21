@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccShieldProtectionGroups.DataAwsccShieldProtectionGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotectiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotectiongroups"
 
 dataawsccshieldprotectiongroups.NewDataAwsccShieldProtectionGroups(scope Construct, id *string, config DataAwsccShieldProtectionGroupsConfig) DataAwsccShieldProtectionGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccShieldProtectionGroups.DataAwsccShieldProtectionGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotectiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotectiongroups"
 
 dataawsccshieldprotectiongroups.DataAwsccShieldProtectionGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccShieldProtectionGroups.DataAwsccShieldProtectionGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotectiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotectiongroups"
 
 dataawsccshieldprotectiongroups.DataAwsccShieldProtectionGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccshieldprotectiongroups.DataAwsccShieldProtectionGroups_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccShieldProtectionGroups.DataAwsccShieldProtectionGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotectiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotectiongroups"
 
 dataawsccshieldprotectiongroups.DataAwsccShieldProtectionGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccshieldprotectiongroups.DataAwsccShieldProtectionGroups_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccShieldProtectionGroups.DataAwsccShieldProtectionGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotectiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotectiongroups"
 
 dataawsccshieldprotectiongroups.DataAwsccShieldProtectionGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccShieldProtectionGroups.DataAwsccShieldProtectionGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldprotectiongroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldprotectiongroups"
 
 &dataawsccshieldprotectiongroups.DataAwsccShieldProtectionGroupsConfig {
 	Connection: interface{},

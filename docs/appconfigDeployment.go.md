@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeployment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 appconfigdeployment.NewAppconfigDeployment(scope Construct, id *string, config AppconfigDeploymentConfig) AppconfigDeployment
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeployment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 appconfigdeployment.AppconfigDeployment_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeployment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 appconfigdeployment.AppconfigDeployment_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ appconfigdeployment.AppconfigDeployment_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeployment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 appconfigdeployment.AppconfigDeployment_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ appconfigdeployment.AppconfigDeployment_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeployment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 appconfigdeployment.AppconfigDeployment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1009,7 +1009,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeploymentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 &appconfigdeployment.AppconfigDeploymentConfig {
 	Connection: interface{},
@@ -1255,7 +1255,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeploymentDynamicExtensionParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 &appconfigdeployment.AppconfigDeploymentDynamicExtensionParameters {
 	ExtensionReference: *string,
@@ -1315,7 +1315,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeploymentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 &appconfigdeployment.AppconfigDeploymentTags {
 	Key: *string,
@@ -1369,7 +1369,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeploymentDynamicExtensionParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 appconfigdeployment.NewAppconfigDeploymentDynamicExtensionParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppconfigDeploymentDynamicExtensionParametersList
 ```
@@ -1529,7 +1529,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeploymentDynamicExtensionParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 appconfigdeployment.NewAppconfigDeploymentDynamicExtensionParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppconfigDeploymentDynamicExtensionParametersOutputReference
 ```
@@ -1883,7 +1883,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeploymentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 appconfigdeployment.NewAppconfigDeploymentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppconfigDeploymentTagsList
 ```
@@ -2043,7 +2043,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigDeployment.AppconfigDeploymentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigdeployment"
 
 appconfigdeployment.NewAppconfigDeploymentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppconfigDeploymentTagsOutputReference
 ```

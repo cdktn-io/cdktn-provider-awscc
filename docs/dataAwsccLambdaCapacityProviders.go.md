@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaCapacityProviders.DataAwsccLambdaCapacityProviders.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacapacityproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacapacityproviders"
 
 dataawscclambdacapacityproviders.NewDataAwsccLambdaCapacityProviders(scope Construct, id *string, config DataAwsccLambdaCapacityProvidersConfig) DataAwsccLambdaCapacityProviders
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLambdaCapacityProviders.DataAwsccLambdaCapacityProviders.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacapacityproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacapacityproviders"
 
 dataawscclambdacapacityproviders.DataAwsccLambdaCapacityProviders_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLambdaCapacityProviders.DataAwsccLambdaCapacityProviders.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacapacityproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacapacityproviders"
 
 dataawscclambdacapacityproviders.DataAwsccLambdaCapacityProviders_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclambdacapacityproviders.DataAwsccLambdaCapacityProviders_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLambdaCapacityProviders.DataAwsccLambdaCapacityProviders.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacapacityproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacapacityproviders"
 
 dataawscclambdacapacityproviders.DataAwsccLambdaCapacityProviders_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclambdacapacityproviders.DataAwsccLambdaCapacityProviders_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLambdaCapacityProviders.DataAwsccLambdaCapacityProviders.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacapacityproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacapacityproviders"
 
 dataawscclambdacapacityproviders.DataAwsccLambdaCapacityProviders_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLambdaCapacityProviders.DataAwsccLambdaCapacityProvidersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclambdacapacityproviders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/dataawscclambdacapacityproviders"
 
 &dataawscclambdacapacityproviders.DataAwsccLambdaCapacityProvidersConfig {
 	Connection: interface{},

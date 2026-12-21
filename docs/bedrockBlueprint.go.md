@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockblueprint"
 
 bedrockblueprint.NewBedrockBlueprint(scope Construct, id *string, config BedrockBlueprintConfig) BedrockBlueprint
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockblueprint"
 
 bedrockblueprint.BedrockBlueprint_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockblueprint"
 
 bedrockblueprint.BedrockBlueprint_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ bedrockblueprint.BedrockBlueprint_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockblueprint"
 
 bedrockblueprint.BedrockBlueprint_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ bedrockblueprint.BedrockBlueprint_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockblueprint"
 
 bedrockblueprint.BedrockBlueprint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -945,7 +945,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprintConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockblueprint"
 
 &bedrockblueprint.BedrockBlueprintConfig {
 	Connection: interface{},
@@ -1143,7 +1143,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprintTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockblueprint"
 
 &bedrockblueprint.BedrockBlueprintTags {
 	Key: *string,
@@ -1195,7 +1195,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprintTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockblueprint"
 
 bedrockblueprint.NewBedrockBlueprintTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockBlueprintTagsList
 ```
@@ -1355,7 +1355,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprintTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockblueprint"
 
 bedrockblueprint.NewBedrockBlueprintTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockBlueprintTagsOutputReference
 ```

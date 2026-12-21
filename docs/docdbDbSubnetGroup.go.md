@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.docdbDbSubnetGroup.DocdbDbSubnetGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbdbsubnetgroup"
 
 docdbdbsubnetgroup.NewDocdbDbSubnetGroup(scope Construct, id *string, config DocdbDbSubnetGroupConfig) DocdbDbSubnetGroup
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.docdbDbSubnetGroup.DocdbDbSubnetGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbdbsubnetgroup"
 
 docdbdbsubnetgroup.DocdbDbSubnetGroup_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.docdbDbSubnetGroup.DocdbDbSubnetGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbdbsubnetgroup"
 
 docdbdbsubnetgroup.DocdbDbSubnetGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ docdbdbsubnetgroup.DocdbDbSubnetGroup_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.docdbDbSubnetGroup.DocdbDbSubnetGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbdbsubnetgroup"
 
 docdbdbsubnetgroup.DocdbDbSubnetGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ docdbdbsubnetgroup.DocdbDbSubnetGroup_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.docdbDbSubnetGroup.DocdbDbSubnetGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbdbsubnetgroup"
 
 docdbdbsubnetgroup.DocdbDbSubnetGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -850,7 +850,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.docdbDbSubnetGroup.DocdbDbSubnetGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbdbsubnetgroup"
 
 &docdbdbsubnetgroup.DocdbDbSubnetGroupConfig {
 	Connection: interface{},
@@ -1016,7 +1016,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.docdbDbSubnetGroup.DocdbDbSubnetGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbdbsubnetgroup"
 
 &docdbdbsubnetgroup.DocdbDbSubnetGroupTags {
 	Key: *string,
@@ -1064,7 +1064,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.docdbDbSubnetGroup.DocdbDbSubnetGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbdbsubnetgroup"
 
 docdbdbsubnetgroup.NewDocdbDbSubnetGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DocdbDbSubnetGroupTagsList
 ```
@@ -1224,7 +1224,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.docdbDbSubnetGroup.DocdbDbSubnetGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbdbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbdbsubnetgroup"
 
 docdbdbsubnetgroup.NewDocdbDbSubnetGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DocdbDbSubnetGroupTagsOutputReference
 ```

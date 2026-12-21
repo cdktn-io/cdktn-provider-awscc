@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneDbInstance.DataAwsccNeptuneDbInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbinstance"
 
 dataawsccneptunedbinstance.NewDataAwsccNeptuneDbInstance(scope Construct, id *string, config DataAwsccNeptuneDbInstanceConfig) DataAwsccNeptuneDbInstance
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNeptuneDbInstance.DataAwsccNeptuneDbInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbinstance"
 
 dataawsccneptunedbinstance.DataAwsccNeptuneDbInstance_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNeptuneDbInstance.DataAwsccNeptuneDbInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbinstance"
 
 dataawsccneptunedbinstance.DataAwsccNeptuneDbInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccneptunedbinstance.DataAwsccNeptuneDbInstance_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNeptuneDbInstance.DataAwsccNeptuneDbInstance.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbinstance"
 
 dataawsccneptunedbinstance.DataAwsccNeptuneDbInstance_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccneptunedbinstance.DataAwsccNeptuneDbInstance_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNeptuneDbInstance.DataAwsccNeptuneDbInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbinstance"
 
 dataawsccneptunedbinstance.DataAwsccNeptuneDbInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNeptuneDbInstance.DataAwsccNeptuneDbInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbinstance"
 
 &dataawsccneptunedbinstance.DataAwsccNeptuneDbInstanceConfig {
 	Connection: interface{},
@@ -897,7 +897,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNeptuneDbInstance.DataAwsccNeptuneDbInstanceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbinstance"
 
 &dataawsccneptunedbinstance.DataAwsccNeptuneDbInstanceTags {
 
@@ -912,7 +912,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneDbInstance.DataAwsccNeptuneDbInstanceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbinstance"
 
 dataawsccneptunedbinstance.NewDataAwsccNeptuneDbInstanceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNeptuneDbInstanceTagsList
 ```
@@ -1061,7 +1061,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneDbInstance.DataAwsccNeptuneDbInstanceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptunedbinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptunedbinstance"
 
 dataawsccneptunedbinstance.NewDataAwsccNeptuneDbInstanceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNeptuneDbInstanceTagsOutputReference
 ```

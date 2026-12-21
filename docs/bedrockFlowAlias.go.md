@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockFlowAlias.BedrockFlowAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockflowalias"
 
 bedrockflowalias.NewBedrockFlowAlias(scope Construct, id *string, config BedrockFlowAliasConfig) BedrockFlowAlias
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockFlowAlias.BedrockFlowAlias.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockflowalias"
 
 bedrockflowalias.BedrockFlowAlias_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockFlowAlias.BedrockFlowAlias.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockflowalias"
 
 bedrockflowalias.BedrockFlowAlias_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ bedrockflowalias.BedrockFlowAlias_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockFlowAlias.BedrockFlowAlias.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockflowalias"
 
 bedrockflowalias.BedrockFlowAlias_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ bedrockflowalias.BedrockFlowAlias_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockFlowAlias.BedrockFlowAlias.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockflowalias"
 
 bedrockflowalias.BedrockFlowAlias_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -969,7 +969,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockFlowAlias.BedrockFlowAliasConcurrencyConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockflowalias"
 
 &bedrockflowalias.BedrockFlowAliasConcurrencyConfiguration {
 	MaxConcurrency: *f64,
@@ -1017,7 +1017,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockFlowAlias.BedrockFlowAliasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockflowalias"
 
 &bedrockflowalias.BedrockFlowAliasConfig {
 	Connection: interface{},
@@ -1030,7 +1030,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
 	FlowArn: *string,
 	Name: *string,
 	RoutingConfiguration: interface{},
-	ConcurrencyConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockFlowAlias.BedrockFlowAliasConcurrencyConfiguration,
+	ConcurrencyConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockFlowAlias.BedrockFlowAliasConcurrencyConfiguration,
 	Description: *string,
 	Tags: *map[string]*string,
 }
@@ -1213,7 +1213,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockFlowAlias.BedrockFlowAliasRoutingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockflowalias"
 
 &bedrockflowalias.BedrockFlowAliasRoutingConfiguration {
 	FlowVersion: *string,
@@ -1249,7 +1249,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockFlowAlias.BedrockFlowAliasConcurrencyConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockflowalias"
 
 bedrockflowalias.NewBedrockFlowAliasConcurrencyConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockFlowAliasConcurrencyConfigurationOutputReference
 ```
@@ -1556,7 +1556,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockFlowAlias.BedrockFlowAliasRoutingConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockflowalias"
 
 bedrockflowalias.NewBedrockFlowAliasRoutingConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockFlowAliasRoutingConfigurationList
 ```
@@ -1716,7 +1716,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockFlowAlias.BedrockFlowAliasRoutingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockflowalias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockflowalias"
 
 bedrockflowalias.NewBedrockFlowAliasRoutingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockFlowAliasRoutingConfigurationOutputReference
 ```

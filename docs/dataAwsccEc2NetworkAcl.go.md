@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2NetworkAcl.DataAwsccEc2NetworkAcl.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkacl"
 
 dataawsccec2networkacl.NewDataAwsccEc2NetworkAcl(scope Construct, id *string, config DataAwsccEc2NetworkAclConfig) DataAwsccEc2NetworkAcl
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2NetworkAcl.DataAwsccEc2NetworkAcl.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkacl"
 
 dataawsccec2networkacl.DataAwsccEc2NetworkAcl_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2NetworkAcl.DataAwsccEc2NetworkAcl.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkacl"
 
 dataawsccec2networkacl.DataAwsccEc2NetworkAcl_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2networkacl.DataAwsccEc2NetworkAcl_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2NetworkAcl.DataAwsccEc2NetworkAcl.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkacl"
 
 dataawsccec2networkacl.DataAwsccEc2NetworkAcl_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2networkacl.DataAwsccEc2NetworkAcl_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2NetworkAcl.DataAwsccEc2NetworkAcl.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkacl"
 
 dataawsccec2networkacl.DataAwsccEc2NetworkAcl_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2NetworkAcl.DataAwsccEc2NetworkAclConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkacl"
 
 &dataawsccec2networkacl.DataAwsccEc2NetworkAclConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2NetworkAcl.DataAwsccEc2NetworkAclTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkacl"
 
 &dataawsccec2networkacl.DataAwsccEc2NetworkAclTags {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2network
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2NetworkAcl.DataAwsccEc2NetworkAclTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkacl"
 
 dataawsccec2networkacl.NewDataAwsccEc2NetworkAclTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2NetworkAclTagsList
 ```
@@ -940,7 +940,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2NetworkAcl.DataAwsccEc2NetworkAclTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2networkacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2networkacl"
 
 dataawsccec2networkacl.NewDataAwsccEc2NetworkAclTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2NetworkAclTagsOutputReference
 ```

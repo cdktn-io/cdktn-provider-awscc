@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudformationPublishers.DataAwsccCloudformationPublishers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationpublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationpublishers"
 
 dataawscccloudformationpublishers.NewDataAwsccCloudformationPublishers(scope Construct, id *string, config DataAwsccCloudformationPublishersConfig) DataAwsccCloudformationPublishers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudformationPublishers.DataAwsccCloudformationPublishers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationpublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationpublishers"
 
 dataawscccloudformationpublishers.DataAwsccCloudformationPublishers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudformationPublishers.DataAwsccCloudformationPublishers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationpublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationpublishers"
 
 dataawscccloudformationpublishers.DataAwsccCloudformationPublishers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudformationpublishers.DataAwsccCloudformationPublishers_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudformationPublishers.DataAwsccCloudformationPublishers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationpublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationpublishers"
 
 dataawscccloudformationpublishers.DataAwsccCloudformationPublishers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudformationpublishers.DataAwsccCloudformationPublishers_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudformationPublishers.DataAwsccCloudformationPublishers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationpublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationpublishers"
 
 dataawscccloudformationpublishers.DataAwsccCloudformationPublishers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudformationPublishers.DataAwsccCloudformationPublishersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationpublishers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationpublishers"
 
 &dataawscccloudformationpublishers.DataAwsccCloudformationPublishersConfig {
 	Connection: interface{},

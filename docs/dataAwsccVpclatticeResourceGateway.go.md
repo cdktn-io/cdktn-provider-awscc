@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeResourceGateway.DataAwsccVpclatticeResourceGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeresourcegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeresourcegateway"
 
 dataawsccvpclatticeresourcegateway.NewDataAwsccVpclatticeResourceGateway(scope Construct, id *string, config DataAwsccVpclatticeResourceGatewayConfig) DataAwsccVpclatticeResourceGateway
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccVpclatticeResourceGateway.DataAwsccVpclatticeResourceGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeresourcegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeresourcegateway"
 
 dataawsccvpclatticeresourcegateway.DataAwsccVpclatticeResourceGateway_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccVpclatticeResourceGateway.DataAwsccVpclatticeResourceGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeresourcegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeresourcegateway"
 
 dataawsccvpclatticeresourcegateway.DataAwsccVpclatticeResourceGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccvpclatticeresourcegateway.DataAwsccVpclatticeResourceGateway_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccVpclatticeResourceGateway.DataAwsccVpclatticeResourceGateway.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeresourcegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeresourcegateway"
 
 dataawsccvpclatticeresourcegateway.DataAwsccVpclatticeResourceGateway_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccvpclatticeresourcegateway.DataAwsccVpclatticeResourceGateway_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccVpclatticeResourceGateway.DataAwsccVpclatticeResourceGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeresourcegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeresourcegateway"
 
 dataawsccvpclatticeresourcegateway.DataAwsccVpclatticeResourceGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVpclatticeResourceGateway.DataAwsccVpclatticeResourceGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeresourcegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeresourcegateway"
 
 &dataawsccvpclatticeresourcegateway.DataAwsccVpclatticeResourceGatewayConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVpclatticeResourceGateway.DataAwsccVpclatticeResourceGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeresourcegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeresourcegateway"
 
 &dataawsccvpclatticeresourcegateway.DataAwsccVpclatticeResourceGatewayTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclattice
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeResourceGateway.DataAwsccVpclatticeResourceGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeresourcegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeresourcegateway"
 
 dataawsccvpclatticeresourcegateway.NewDataAwsccVpclatticeResourceGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccVpclatticeResourceGatewayTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeResourceGateway.DataAwsccVpclatticeResourceGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeresourcegateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeresourcegateway"
 
 dataawsccvpclatticeresourcegateway.NewDataAwsccVpclatticeResourceGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccVpclatticeResourceGatewayTagsOutputReference
 ```

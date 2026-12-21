@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Subnets.DataAwsccEc2Subnets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnets"
 
 dataawsccec2subnets.NewDataAwsccEc2Subnets(scope Construct, id *string, config DataAwsccEc2SubnetsConfig) DataAwsccEc2Subnets
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2Subnets.DataAwsccEc2Subnets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnets"
 
 dataawsccec2subnets.DataAwsccEc2Subnets_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2Subnets.DataAwsccEc2Subnets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnets"
 
 dataawsccec2subnets.DataAwsccEc2Subnets_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2subnets.DataAwsccEc2Subnets_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2Subnets.DataAwsccEc2Subnets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnets"
 
 dataawsccec2subnets.DataAwsccEc2Subnets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2subnets.DataAwsccEc2Subnets_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2Subnets.DataAwsccEc2Subnets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnets"
 
 dataawsccec2subnets.DataAwsccEc2Subnets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2Subnets.DataAwsccEc2SubnetsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2subnets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2subnets"
 
 &dataawsccec2subnets.DataAwsccEc2SubnetsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectPhoneNumber.DataAwsccConnectPhoneNumber.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectphonenumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectphonenumber"
 
 dataawsccconnectphonenumber.NewDataAwsccConnectPhoneNumber(scope Construct, id *string, config DataAwsccConnectPhoneNumberConfig) DataAwsccConnectPhoneNumber
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectPhoneNumber.DataAwsccConnectPhoneNumber.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectphonenumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectphonenumber"
 
 dataawsccconnectphonenumber.DataAwsccConnectPhoneNumber_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectPhoneNumber.DataAwsccConnectPhoneNumber.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectphonenumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectphonenumber"
 
 dataawsccconnectphonenumber.DataAwsccConnectPhoneNumber_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectphonenumber.DataAwsccConnectPhoneNumber_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectPhoneNumber.DataAwsccConnectPhoneNumber.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectphonenumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectphonenumber"
 
 dataawsccconnectphonenumber.DataAwsccConnectPhoneNumber_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectphonenumber.DataAwsccConnectPhoneNumber_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectPhoneNumber.DataAwsccConnectPhoneNumber.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectphonenumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectphonenumber"
 
 dataawsccconnectphonenumber.DataAwsccConnectPhoneNumber_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectPhoneNumber.DataAwsccConnectPhoneNumberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectphonenumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectphonenumber"
 
 &dataawsccconnectphonenumber.DataAwsccConnectPhoneNumberConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectPhoneNumber.DataAwsccConnectPhoneNumberTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectphonenumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectphonenumber"
 
 &dataawsccconnectphonenumber.DataAwsccConnectPhoneNumberTags {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectpho
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectPhoneNumber.DataAwsccConnectPhoneNumberTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectphonenumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectphonenumber"
 
 dataawsccconnectphonenumber.NewDataAwsccConnectPhoneNumberTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConnectPhoneNumberTagsList
 ```
@@ -1006,7 +1006,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectPhoneNumber.DataAwsccConnectPhoneNumberTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectphonenumber"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectphonenumber"
 
 dataawsccconnectphonenumber.NewDataAwsccConnectPhoneNumberTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConnectPhoneNumberTagsOutputReference
 ```

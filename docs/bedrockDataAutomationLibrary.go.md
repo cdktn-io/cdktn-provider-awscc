@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibrary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 bedrockdataautomationlibrary.NewBedrockDataAutomationLibrary(scope Construct, id *string, config BedrockDataAutomationLibraryConfig) BedrockDataAutomationLibrary
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibrary.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 bedrockdataautomationlibrary.BedrockDataAutomationLibrary_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibrary.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 bedrockdataautomationlibrary.BedrockDataAutomationLibrary_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ bedrockdataautomationlibrary.BedrockDataAutomationLibrary_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibrary.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 bedrockdataautomationlibrary.BedrockDataAutomationLibrary_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ bedrockdataautomationlibrary.BedrockDataAutomationLibrary_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibrary.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 bedrockdataautomationlibrary.BedrockDataAutomationLibrary_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -914,7 +914,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 &bedrockdataautomationlibrary.BedrockDataAutomationLibraryConfig {
 	Connection: interface{},
@@ -925,7 +925,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomati
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	LibraryName: *string,
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEncryptionConfiguration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEncryptionConfiguration,
 	LibraryDescription: *string,
 	Tags: interface{},
 }
@@ -1080,7 +1080,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 &bedrockdataautomationlibrary.BedrockDataAutomationLibraryEncryptionConfiguration {
 	KmsEncryptionContext: *map[string]*string,
@@ -1130,7 +1130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEntityTypes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 &bedrockdataautomationlibrary.BedrockDataAutomationLibraryEntityTypes {
 
@@ -1143,7 +1143,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomati
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 &bedrockdataautomationlibrary.BedrockDataAutomationLibraryTags {
 	Key: *string,
@@ -1195,7 +1195,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 bedrockdataautomationlibrary.NewBedrockDataAutomationLibraryEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockDataAutomationLibraryEncryptionConfigurationOutputReference
 ```
@@ -1502,7 +1502,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEntityTypesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 bedrockdataautomationlibrary.NewBedrockDataAutomationLibraryEntityTypesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockDataAutomationLibraryEntityTypesList
 ```
@@ -1651,7 +1651,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEntityTypesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 bedrockdataautomationlibrary.NewBedrockDataAutomationLibraryEntityTypesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockDataAutomationLibraryEntityTypesOutputReference
 ```
@@ -1940,7 +1940,7 @@ func InternalValue() BedrockDataAutomationLibraryEntityTypes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 bedrockdataautomationlibrary.NewBedrockDataAutomationLibraryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockDataAutomationLibraryTagsList
 ```
@@ -2100,7 +2100,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockdataautomationlibrary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockdataautomationlibrary"
 
 bedrockdataautomationlibrary.NewBedrockDataAutomationLibraryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockDataAutomationLibraryTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueSchemaVersionMetadata.DataAwsccGlueSchemaVersionMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschemaversionmetadata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschemaversionmetadata"
 
 dataawsccglueschemaversionmetadata.NewDataAwsccGlueSchemaVersionMetadata(scope Construct, id *string, config DataAwsccGlueSchemaVersionMetadataConfig) DataAwsccGlueSchemaVersionMetadata
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueSchemaVersionMetadata.DataAwsccGlueSchemaVersionMetadata.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschemaversionmetadata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschemaversionmetadata"
 
 dataawsccglueschemaversionmetadata.DataAwsccGlueSchemaVersionMetadata_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueSchemaVersionMetadata.DataAwsccGlueSchemaVersionMetadata.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschemaversionmetadata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschemaversionmetadata"
 
 dataawsccglueschemaversionmetadata.DataAwsccGlueSchemaVersionMetadata_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccglueschemaversionmetadata.DataAwsccGlueSchemaVersionMetadata_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueSchemaVersionMetadata.DataAwsccGlueSchemaVersionMetadata.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschemaversionmetadata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschemaversionmetadata"
 
 dataawsccglueschemaversionmetadata.DataAwsccGlueSchemaVersionMetadata_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccglueschemaversionmetadata.DataAwsccGlueSchemaVersionMetadata_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueSchemaVersionMetadata.DataAwsccGlueSchemaVersionMetadata.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschemaversionmetadata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschemaversionmetadata"
 
 dataawsccglueschemaversionmetadata.DataAwsccGlueSchemaVersionMetadata_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueSchemaVersionMetadata.DataAwsccGlueSchemaVersionMetadataConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueschemaversionmetadata"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueschemaversionmetadata"
 
 &dataawsccglueschemaversionmetadata.DataAwsccGlueSchemaVersionMetadataConfig {
 	Connection: interface{},

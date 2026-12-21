@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStores.DataAwsccVerifiedpermissionsPolicyStores.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystores"
 
 dataawsccverifiedpermissionspolicystores.NewDataAwsccVerifiedpermissionsPolicyStores(scope Construct, id *string, config DataAwsccVerifiedpermissionsPolicyStoresConfig) DataAwsccVerifiedpermissionsPolicyStores
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStores.DataAwsccVerifiedpermissionsPolicyStores.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystores"
 
 dataawsccverifiedpermissionspolicystores.DataAwsccVerifiedpermissionsPolicyStores_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStores.DataAwsccVerifiedpermissionsPolicyStores.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystores"
 
 dataawsccverifiedpermissionspolicystores.DataAwsccVerifiedpermissionsPolicyStores_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccverifiedpermissionspolicystores.DataAwsccVerifiedpermissionsPolicyStore
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStores.DataAwsccVerifiedpermissionsPolicyStores.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystores"
 
 dataawsccverifiedpermissionspolicystores.DataAwsccVerifiedpermissionsPolicyStores_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccverifiedpermissionspolicystores.DataAwsccVerifiedpermissionsPolicyStore
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStores.DataAwsccVerifiedpermissionsPolicyStores.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystores"
 
 dataawsccverifiedpermissionspolicystores.DataAwsccVerifiedpermissionsPolicyStores_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVerifiedpermissionsPolicyStores.DataAwsccVerifiedpermissionsPolicyStoresConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccverifiedpermissionspolicystores"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/dataawsccverifiedpermissionspolicystores"
 
 &dataawsccverifiedpermissionspolicystores.DataAwsccVerifiedpermissionsPolicyStoresConfig {
 	Connection: interface{},

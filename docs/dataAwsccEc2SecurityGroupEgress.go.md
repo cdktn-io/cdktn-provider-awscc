@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SecurityGroupEgress.DataAwsccEc2SecurityGroupEgress.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2securitygroupegress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2securitygroupegress"
 
 dataawsccec2securitygroupegress.NewDataAwsccEc2SecurityGroupEgress(scope Construct, id *string, config DataAwsccEc2SecurityGroupEgressConfig) DataAwsccEc2SecurityGroupEgress
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2SecurityGroupEgress.DataAwsccEc2SecurityGroupEgress.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2securitygroupegress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2securitygroupegress"
 
 dataawsccec2securitygroupegress.DataAwsccEc2SecurityGroupEgress_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2SecurityGroupEgress.DataAwsccEc2SecurityGroupEgress.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2securitygroupegress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2securitygroupegress"
 
 dataawsccec2securitygroupegress.DataAwsccEc2SecurityGroupEgress_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2securitygroupegress.DataAwsccEc2SecurityGroupEgress_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2SecurityGroupEgress.DataAwsccEc2SecurityGroupEgress.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2securitygroupegress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2securitygroupegress"
 
 dataawsccec2securitygroupegress.DataAwsccEc2SecurityGroupEgress_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2securitygroupegress.DataAwsccEc2SecurityGroupEgress_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2SecurityGroupEgress.DataAwsccEc2SecurityGroupEgress.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2securitygroupegress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2securitygroupegress"
 
 dataawsccec2securitygroupegress.DataAwsccEc2SecurityGroupEgress_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2SecurityGroupEgress.DataAwsccEc2SecurityGroupEgressConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2securitygroupegress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2securitygroupegress"
 
 &dataawsccec2securitygroupegress.DataAwsccEc2SecurityGroupEgressConfig {
 	Connection: interface{},

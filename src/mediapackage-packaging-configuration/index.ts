@@ -71,120 +71,11 @@ export interface MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKey
 }
 
 export function mediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct?: MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    preset_speke_20_audio: cdktn.stringToTerraform(struct!.presetSpeke20Audio),
-    preset_speke_20_video: cdktn.stringToTerraform(struct!.presetSpeke20Video),
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct?: MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    preset_speke_20_audio: {
-      value: cdktn.stringToHclTerraform(struct!.presetSpeke20Audio),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    preset_speke_20_video: {
-      value: cdktn.stringToHclTerraform(struct!.presetSpeke20Video),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._presetSpeke20Audio !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.presetSpeke20Audio = this._presetSpeke20Audio;
-    }
-    if (this._presetSpeke20Video !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.presetSpeke20Video = this._presetSpeke20Video;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._presetSpeke20Audio = undefined;
-      this._presetSpeke20Video = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._presetSpeke20Audio = value.presetSpeke20Audio;
-      this._presetSpeke20Video = value.presetSpeke20Video;
-    }
-  }
-
-  // preset_speke_20_audio - computed: true, optional: true, required: false
-  private _presetSpeke20Audio?: string; 
-  public get presetSpeke20Audio() {
-    return this.getStringAttribute('preset_speke_20_audio');
-  }
-  public set presetSpeke20Audio(value: string) {
-    this._presetSpeke20Audio = value;
-  }
-  public resetPresetSpeke20Audio() {
-    this._presetSpeke20Audio = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get presetSpeke20AudioInput() {
-    return this._presetSpeke20Audio;
-  }
-
-  // preset_speke_20_video - computed: true, optional: true, required: false
-  private _presetSpeke20Video?: string; 
-  public get presetSpeke20Video() {
-    return this.getStringAttribute('preset_speke_20_video');
-  }
-  public set presetSpeke20Video(value: string) {
-    this._presetSpeke20Video = value;
-  }
-  public resetPresetSpeke20Video() {
-    this._presetSpeke20Video = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get presetSpeke20VideoInput() {
-    return this._presetSpeke20Video;
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider {
   /**
@@ -214,178 +105,11 @@ export interface MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKey
 }
 
 export function mediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderToTerraform(struct?: MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_contract_configuration: mediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct!.encryptionContractConfiguration),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    system_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.systemIds),
-    url: cdktn.stringToTerraform(struct!.url),
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderToHclTerraform(struct?: MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_contract_configuration: {
-      value: mediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct!.encryptionContractConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    system_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.systemIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    url: {
-      value: cdktn.stringToHclTerraform(struct!.url),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionContractConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionContractConfiguration = this._encryptionContractConfiguration?.internalValue;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._systemIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.systemIds = this._systemIds;
-    }
-    if (this._url !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.url = this._url;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionContractConfiguration.internalValue = undefined;
-      this._roleArn = undefined;
-      this._systemIds = undefined;
-      this._url = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionContractConfiguration.internalValue = value.encryptionContractConfiguration;
-      this._roleArn = value.roleArn;
-      this._systemIds = value.systemIds;
-      this._url = value.url;
-    }
-  }
-
-  // encryption_contract_configuration - computed: true, optional: true, required: false
-  private _encryptionContractConfiguration = new MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference(this, "encryption_contract_configuration");
-  public get encryptionContractConfiguration() {
-    return this._encryptionContractConfiguration;
-  }
-  public putEncryptionContractConfiguration(value: MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration) {
-    this._encryptionContractConfiguration.internalValue = value;
-  }
-  public resetEncryptionContractConfiguration() {
-    this._encryptionContractConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionContractConfigurationInput() {
-    return this._encryptionContractConfiguration.internalValue;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // system_ids - computed: true, optional: true, required: false
-  private _systemIds?: string[]; 
-  public get systemIds() {
-    return this.getListAttribute('system_ids');
-  }
-  public set systemIds(value: string[]) {
-    this._systemIds = value;
-  }
-  public resetSystemIds() {
-    this._systemIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get systemIdsInput() {
-    return this._systemIds;
-  }
-
-  // url - computed: true, optional: true, required: false
-  private _url?: string; 
-  public get url() {
-    return this.getStringAttribute('url');
-  }
-  public set url(value: string) {
-    this._url = value;
-  }
-  public resetUrl() {
-    this._url = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlInput() {
-    return this._url;
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationCmafPackageEncryption {
   /**
@@ -397,91 +121,11 @@ export interface MediapackagePackagingConfigurationCmafPackageEncryption {
 }
 
 export function mediapackagePackagingConfigurationCmafPackageEncryptionToTerraform(struct?: MediapackagePackagingConfigurationCmafPackageEncryption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    speke_key_provider: mediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderToTerraform(struct!.spekeKeyProvider),
-  }
+  return mediapackagePackagingConfigurationMssPackageEncryptionToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationCmafPackageEncryptionToHclTerraform(struct?: MediapackagePackagingConfigurationCmafPackageEncryption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    speke_key_provider: {
-      value: mediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderToHclTerraform(struct!.spekeKeyProvider),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationCmafPackageEncryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationCmafPackageEncryption | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._spekeKeyProvider?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.spekeKeyProvider = this._spekeKeyProvider?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationCmafPackageEncryption | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._spekeKeyProvider.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._spekeKeyProvider.internalValue = value.spekeKeyProvider;
-    }
-  }
-
-  // speke_key_provider - computed: true, optional: true, required: false
-  private _spekeKeyProvider = new MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderOutputReference(this, "speke_key_provider");
-  public get spekeKeyProvider() {
-    return this._spekeKeyProvider;
-  }
-  public putSpekeKeyProvider(value: MediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider) {
-    this._spekeKeyProvider.internalValue = value;
-  }
-  public resetSpekeKeyProvider() {
-    this._spekeKeyProvider.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get spekeKeyProviderInput() {
-    return this._spekeKeyProvider.internalValue;
-  }
+  return mediapackagePackagingConfigurationMssPackageEncryptionToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection {
   /**
@@ -505,149 +149,11 @@ export interface MediapackagePackagingConfigurationCmafPackageHlsManifestsStream
 }
 
 export function mediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelectionToTerraform(struct?: MediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_video_bits_per_second: cdktn.numberToTerraform(struct!.maxVideoBitsPerSecond),
-    min_video_bits_per_second: cdktn.numberToTerraform(struct!.minVideoBitsPerSecond),
-    stream_order: cdktn.stringToTerraform(struct!.streamOrder),
-  }
+  return mediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelectionToHclTerraform(struct?: MediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_video_bits_per_second: {
-      value: cdktn.numberToHclTerraform(struct!.maxVideoBitsPerSecond),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_video_bits_per_second: {
-      value: cdktn.numberToHclTerraform(struct!.minVideoBitsPerSecond),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    stream_order: {
-      value: cdktn.stringToHclTerraform(struct!.streamOrder),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelectionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxVideoBitsPerSecond !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxVideoBitsPerSecond = this._maxVideoBitsPerSecond;
-    }
-    if (this._minVideoBitsPerSecond !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minVideoBitsPerSecond = this._minVideoBitsPerSecond;
-    }
-    if (this._streamOrder !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.streamOrder = this._streamOrder;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxVideoBitsPerSecond = undefined;
-      this._minVideoBitsPerSecond = undefined;
-      this._streamOrder = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxVideoBitsPerSecond = value.maxVideoBitsPerSecond;
-      this._minVideoBitsPerSecond = value.minVideoBitsPerSecond;
-      this._streamOrder = value.streamOrder;
-    }
-  }
-
-  // max_video_bits_per_second - computed: true, optional: true, required: false
-  private _maxVideoBitsPerSecond?: number; 
-  public get maxVideoBitsPerSecond() {
-    return this.getNumberAttribute('max_video_bits_per_second');
-  }
-  public set maxVideoBitsPerSecond(value: number) {
-    this._maxVideoBitsPerSecond = value;
-  }
-  public resetMaxVideoBitsPerSecond() {
-    this._maxVideoBitsPerSecond = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxVideoBitsPerSecondInput() {
-    return this._maxVideoBitsPerSecond;
-  }
-
-  // min_video_bits_per_second - computed: true, optional: true, required: false
-  private _minVideoBitsPerSecond?: number; 
-  public get minVideoBitsPerSecond() {
-    return this.getNumberAttribute('min_video_bits_per_second');
-  }
-  public set minVideoBitsPerSecond(value: number) {
-    this._minVideoBitsPerSecond = value;
-  }
-  public resetMinVideoBitsPerSecond() {
-    this._minVideoBitsPerSecond = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minVideoBitsPerSecondInput() {
-    return this._minVideoBitsPerSecond;
-  }
-
-  // stream_order - computed: true, optional: true, required: false
-  private _streamOrder?: string; 
-  public get streamOrder() {
-    return this.getStringAttribute('stream_order');
-  }
-  public set streamOrder(value: string) {
-    this._streamOrder = value;
-  }
-  public resetStreamOrder() {
-    this._streamOrder = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get streamOrderInput() {
-    return this._streamOrder;
-  }
+  return mediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationCmafPackageHlsManifests {
   /**
@@ -689,258 +195,11 @@ export interface MediapackagePackagingConfigurationCmafPackageHlsManifests {
 }
 
 export function mediapackagePackagingConfigurationCmafPackageHlsManifestsToTerraform(struct?: MediapackagePackagingConfigurationCmafPackageHlsManifests | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ad_markers: cdktn.stringToTerraform(struct!.adMarkers),
-    include_iframe_only_stream: cdktn.booleanToTerraform(struct!.includeIframeOnlyStream),
-    manifest_name: cdktn.stringToTerraform(struct!.manifestName),
-    program_date_time_interval_seconds: cdktn.numberToTerraform(struct!.programDateTimeIntervalSeconds),
-    repeat_ext_x_key: cdktn.booleanToTerraform(struct!.repeatExtXKey),
-    stream_selection: mediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelectionToTerraform(struct!.streamSelection),
-  }
+  return mediapackagePackagingConfigurationHlsPackageHlsManifestsToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationCmafPackageHlsManifestsToHclTerraform(struct?: MediapackagePackagingConfigurationCmafPackageHlsManifests | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ad_markers: {
-      value: cdktn.stringToHclTerraform(struct!.adMarkers),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    include_iframe_only_stream: {
-      value: cdktn.booleanToHclTerraform(struct!.includeIframeOnlyStream),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    manifest_name: {
-      value: cdktn.stringToHclTerraform(struct!.manifestName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    program_date_time_interval_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.programDateTimeIntervalSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    repeat_ext_x_key: {
-      value: cdktn.booleanToHclTerraform(struct!.repeatExtXKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    stream_selection: {
-      value: mediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelectionToHclTerraform(struct!.streamSelection),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationCmafPackageHlsManifestsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationCmafPackageHlsManifests | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._adMarkers !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.adMarkers = this._adMarkers;
-    }
-    if (this._includeIframeOnlyStream !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includeIframeOnlyStream = this._includeIframeOnlyStream;
-    }
-    if (this._manifestName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.manifestName = this._manifestName;
-    }
-    if (this._programDateTimeIntervalSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.programDateTimeIntervalSeconds = this._programDateTimeIntervalSeconds;
-    }
-    if (this._repeatExtXKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.repeatExtXKey = this._repeatExtXKey;
-    }
-    if (this._streamSelection?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.streamSelection = this._streamSelection?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationCmafPackageHlsManifests | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._adMarkers = undefined;
-      this._includeIframeOnlyStream = undefined;
-      this._manifestName = undefined;
-      this._programDateTimeIntervalSeconds = undefined;
-      this._repeatExtXKey = undefined;
-      this._streamSelection.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._adMarkers = value.adMarkers;
-      this._includeIframeOnlyStream = value.includeIframeOnlyStream;
-      this._manifestName = value.manifestName;
-      this._programDateTimeIntervalSeconds = value.programDateTimeIntervalSeconds;
-      this._repeatExtXKey = value.repeatExtXKey;
-      this._streamSelection.internalValue = value.streamSelection;
-    }
-  }
-
-  // ad_markers - computed: true, optional: true, required: false
-  private _adMarkers?: string; 
-  public get adMarkers() {
-    return this.getStringAttribute('ad_markers');
-  }
-  public set adMarkers(value: string) {
-    this._adMarkers = value;
-  }
-  public resetAdMarkers() {
-    this._adMarkers = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get adMarkersInput() {
-    return this._adMarkers;
-  }
-
-  // include_iframe_only_stream - computed: true, optional: true, required: false
-  private _includeIframeOnlyStream?: boolean | cdktn.IResolvable; 
-  public get includeIframeOnlyStream() {
-    return this.getBooleanAttribute('include_iframe_only_stream');
-  }
-  public set includeIframeOnlyStream(value: boolean | cdktn.IResolvable) {
-    this._includeIframeOnlyStream = value;
-  }
-  public resetIncludeIframeOnlyStream() {
-    this._includeIframeOnlyStream = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeIframeOnlyStreamInput() {
-    return this._includeIframeOnlyStream;
-  }
-
-  // manifest_name - computed: true, optional: true, required: false
-  private _manifestName?: string; 
-  public get manifestName() {
-    return this.getStringAttribute('manifest_name');
-  }
-  public set manifestName(value: string) {
-    this._manifestName = value;
-  }
-  public resetManifestName() {
-    this._manifestName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get manifestNameInput() {
-    return this._manifestName;
-  }
-
-  // program_date_time_interval_seconds - computed: true, optional: true, required: false
-  private _programDateTimeIntervalSeconds?: number; 
-  public get programDateTimeIntervalSeconds() {
-    return this.getNumberAttribute('program_date_time_interval_seconds');
-  }
-  public set programDateTimeIntervalSeconds(value: number) {
-    this._programDateTimeIntervalSeconds = value;
-  }
-  public resetProgramDateTimeIntervalSeconds() {
-    this._programDateTimeIntervalSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get programDateTimeIntervalSecondsInput() {
-    return this._programDateTimeIntervalSeconds;
-  }
-
-  // repeat_ext_x_key - computed: true, optional: true, required: false
-  private _repeatExtXKey?: boolean | cdktn.IResolvable; 
-  public get repeatExtXKey() {
-    return this.getBooleanAttribute('repeat_ext_x_key');
-  }
-  public set repeatExtXKey(value: boolean | cdktn.IResolvable) {
-    this._repeatExtXKey = value;
-  }
-  public resetRepeatExtXKey() {
-    this._repeatExtXKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get repeatExtXKeyInput() {
-    return this._repeatExtXKey;
-  }
-
-  // stream_selection - computed: true, optional: true, required: false
-  private _streamSelection = new MediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelectionOutputReference(this, "stream_selection");
-  public get streamSelection() {
-    return this._streamSelection;
-  }
-  public putStreamSelection(value: MediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection) {
-    this._streamSelection.internalValue = value;
-  }
-  public resetStreamSelection() {
-    this._streamSelection.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get streamSelectionInput() {
-    return this._streamSelection.internalValue;
-  }
-}
-
-export class MediapackagePackagingConfigurationCmafPackageHlsManifestsList extends cdktn.ComplexList {
-  public internalValue? : MediapackagePackagingConfigurationCmafPackageHlsManifests[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MediapackagePackagingConfigurationCmafPackageHlsManifestsOutputReference {
-    return new MediapackagePackagingConfigurationCmafPackageHlsManifestsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mediapackagePackagingConfigurationHlsPackageHlsManifestsToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationCmafPackage {
   /**
@@ -975,8 +234,8 @@ export function mediapackagePackagingConfigurationCmafPackageToTerraform(struct?
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    encryption: mediapackagePackagingConfigurationCmafPackageEncryptionToTerraform(struct!.encryption),
-    hls_manifests: cdktn.listMapper(mediapackagePackagingConfigurationCmafPackageHlsManifestsToTerraform, false)(struct!.hlsManifests),
+    encryption: mediapackagePackagingConfigurationMssPackageEncryptionToTerraform(struct!.encryption),
+    hls_manifests: cdktn.listMapper(mediapackagePackagingConfigurationHlsPackageHlsManifestsToTerraform, false)(struct!.hlsManifests),
     include_encoder_configuration_in_segments: cdktn.booleanToTerraform(struct!.includeEncoderConfigurationInSegments),
     segment_duration_seconds: cdktn.numberToTerraform(struct!.segmentDurationSeconds),
   }
@@ -990,16 +249,16 @@ export function mediapackagePackagingConfigurationCmafPackageToHclTerraform(stru
   }
   const attrs = {
     encryption: {
-      value: mediapackagePackagingConfigurationCmafPackageEncryptionToHclTerraform(struct!.encryption),
+      value: mediapackagePackagingConfigurationMssPackageEncryptionToHclTerraform(struct!.encryption),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediapackagePackagingConfigurationCmafPackageEncryption",
+      storageClassType: "MediapackagePackagingConfigurationMssPackageEncryption",
     },
     hls_manifests: {
-      value: cdktn.listMapperHcl(mediapackagePackagingConfigurationCmafPackageHlsManifestsToHclTerraform, false)(struct!.hlsManifests),
+      value: cdktn.listMapperHcl(mediapackagePackagingConfigurationHlsPackageHlsManifestsToHclTerraform, false)(struct!.hlsManifests),
       isBlock: true,
       type: "list",
-      storageClassType: "MediapackagePackagingConfigurationCmafPackageHlsManifestsList",
+      storageClassType: "MediapackagePackagingConfigurationHlsPackageHlsManifestsList",
     },
     include_encoder_configuration_in_segments: {
       value: cdktn.booleanToHclTerraform(struct!.includeEncoderConfigurationInSegments),
@@ -1080,7 +339,7 @@ export class MediapackagePackagingConfigurationCmafPackageOutputReference extend
   }
 
   // encryption - computed: true, optional: true, required: false
-  private _encryption = new MediapackagePackagingConfigurationCmafPackageEncryptionOutputReference(this, "encryption");
+  private _encryption = new MediapackagePackagingConfigurationMssPackageEncryptionOutputReference(this, "encryption");
   public get encryption() {
     return this._encryption;
   }
@@ -1091,12 +350,12 @@ export class MediapackagePackagingConfigurationCmafPackageOutputReference extend
     this._encryption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionInput() {
+  public get encryptionInput(): MediapackagePackagingConfigurationCmafPackageEncryption | cdktn.IResolvable | undefined {
     return this._encryption.internalValue;
   }
 
   // hls_manifests - computed: true, optional: true, required: false
-  private _hlsManifests = new MediapackagePackagingConfigurationCmafPackageHlsManifestsList(this, "hls_manifests", false);
+  private _hlsManifests = new MediapackagePackagingConfigurationHlsPackageHlsManifestsList(this, "hls_manifests", false);
   public get hlsManifests() {
     return this._hlsManifests;
   }
@@ -1107,7 +366,7 @@ export class MediapackagePackagingConfigurationCmafPackageOutputReference extend
     this._hlsManifests.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get hlsManifestsInput() {
+  public get hlsManifestsInput(): MediapackagePackagingConfigurationCmafPackageHlsManifests[] | cdktn.IResolvable | undefined {
     return this._hlsManifests.internalValue;
   }
 
@@ -1165,149 +424,11 @@ export interface MediapackagePackagingConfigurationDashPackageDashManifestsStrea
 }
 
 export function mediapackagePackagingConfigurationDashPackageDashManifestsStreamSelectionToTerraform(struct?: MediapackagePackagingConfigurationDashPackageDashManifestsStreamSelection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_video_bits_per_second: cdktn.numberToTerraform(struct!.maxVideoBitsPerSecond),
-    min_video_bits_per_second: cdktn.numberToTerraform(struct!.minVideoBitsPerSecond),
-    stream_order: cdktn.stringToTerraform(struct!.streamOrder),
-  }
+  return mediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationDashPackageDashManifestsStreamSelectionToHclTerraform(struct?: MediapackagePackagingConfigurationDashPackageDashManifestsStreamSelection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_video_bits_per_second: {
-      value: cdktn.numberToHclTerraform(struct!.maxVideoBitsPerSecond),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_video_bits_per_second: {
-      value: cdktn.numberToHclTerraform(struct!.minVideoBitsPerSecond),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    stream_order: {
-      value: cdktn.stringToHclTerraform(struct!.streamOrder),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationDashPackageDashManifestsStreamSelectionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationDashPackageDashManifestsStreamSelection | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxVideoBitsPerSecond !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxVideoBitsPerSecond = this._maxVideoBitsPerSecond;
-    }
-    if (this._minVideoBitsPerSecond !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minVideoBitsPerSecond = this._minVideoBitsPerSecond;
-    }
-    if (this._streamOrder !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.streamOrder = this._streamOrder;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationDashPackageDashManifestsStreamSelection | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxVideoBitsPerSecond = undefined;
-      this._minVideoBitsPerSecond = undefined;
-      this._streamOrder = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxVideoBitsPerSecond = value.maxVideoBitsPerSecond;
-      this._minVideoBitsPerSecond = value.minVideoBitsPerSecond;
-      this._streamOrder = value.streamOrder;
-    }
-  }
-
-  // max_video_bits_per_second - computed: true, optional: true, required: false
-  private _maxVideoBitsPerSecond?: number; 
-  public get maxVideoBitsPerSecond() {
-    return this.getNumberAttribute('max_video_bits_per_second');
-  }
-  public set maxVideoBitsPerSecond(value: number) {
-    this._maxVideoBitsPerSecond = value;
-  }
-  public resetMaxVideoBitsPerSecond() {
-    this._maxVideoBitsPerSecond = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxVideoBitsPerSecondInput() {
-    return this._maxVideoBitsPerSecond;
-  }
-
-  // min_video_bits_per_second - computed: true, optional: true, required: false
-  private _minVideoBitsPerSecond?: number; 
-  public get minVideoBitsPerSecond() {
-    return this.getNumberAttribute('min_video_bits_per_second');
-  }
-  public set minVideoBitsPerSecond(value: number) {
-    this._minVideoBitsPerSecond = value;
-  }
-  public resetMinVideoBitsPerSecond() {
-    this._minVideoBitsPerSecond = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minVideoBitsPerSecondInput() {
-    return this._minVideoBitsPerSecond;
-  }
-
-  // stream_order - computed: true, optional: true, required: false
-  private _streamOrder?: string; 
-  public get streamOrder() {
-    return this.getStringAttribute('stream_order');
-  }
-  public set streamOrder(value: string) {
-    this._streamOrder = value;
-  }
-  public resetStreamOrder() {
-    this._streamOrder = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get streamOrderInput() {
-    return this._streamOrder;
-  }
+  return mediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationDashPackageDashManifests {
   /**
@@ -1359,7 +480,7 @@ export function mediapackagePackagingConfigurationDashPackageDashManifestsToTerr
     min_buffer_time_seconds: cdktn.numberToTerraform(struct!.minBufferTimeSeconds),
     profile: cdktn.stringToTerraform(struct!.profile),
     scte_markers_source: cdktn.stringToTerraform(struct!.scteMarkersSource),
-    stream_selection: mediapackagePackagingConfigurationDashPackageDashManifestsStreamSelectionToTerraform(struct!.streamSelection),
+    stream_selection: mediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToTerraform(struct!.streamSelection),
   }
 }
 
@@ -1401,10 +522,10 @@ export function mediapackagePackagingConfigurationDashPackageDashManifestsToHclT
       storageClassType: "string",
     },
     stream_selection: {
-      value: mediapackagePackagingConfigurationDashPackageDashManifestsStreamSelectionToHclTerraform(struct!.streamSelection),
+      value: mediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToHclTerraform(struct!.streamSelection),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediapackagePackagingConfigurationDashPackageDashManifestsStreamSelection",
+      storageClassType: "MediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelection",
     },
   };
 
@@ -1567,7 +688,7 @@ export class MediapackagePackagingConfigurationDashPackageDashManifestsOutputRef
   }
 
   // stream_selection - computed: true, optional: true, required: false
-  private _streamSelection = new MediapackagePackagingConfigurationDashPackageDashManifestsStreamSelectionOutputReference(this, "stream_selection");
+  private _streamSelection = new MediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionOutputReference(this, "stream_selection");
   public get streamSelection() {
     return this._streamSelection;
   }
@@ -1578,7 +699,7 @@ export class MediapackagePackagingConfigurationDashPackageDashManifestsOutputRef
     this._streamSelection.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get streamSelectionInput() {
+  public get streamSelectionInput(): MediapackagePackagingConfigurationDashPackageDashManifestsStreamSelection | cdktn.IResolvable | undefined {
     return this._streamSelection.internalValue;
   }
 }
@@ -1618,120 +739,11 @@ export interface MediapackagePackagingConfigurationDashPackageEncryptionSpekeKey
 }
 
 export function mediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct?: MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    preset_speke_20_audio: cdktn.stringToTerraform(struct!.presetSpeke20Audio),
-    preset_speke_20_video: cdktn.stringToTerraform(struct!.presetSpeke20Video),
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct?: MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    preset_speke_20_audio: {
-      value: cdktn.stringToHclTerraform(struct!.presetSpeke20Audio),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    preset_speke_20_video: {
-      value: cdktn.stringToHclTerraform(struct!.presetSpeke20Video),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._presetSpeke20Audio !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.presetSpeke20Audio = this._presetSpeke20Audio;
-    }
-    if (this._presetSpeke20Video !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.presetSpeke20Video = this._presetSpeke20Video;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._presetSpeke20Audio = undefined;
-      this._presetSpeke20Video = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._presetSpeke20Audio = value.presetSpeke20Audio;
-      this._presetSpeke20Video = value.presetSpeke20Video;
-    }
-  }
-
-  // preset_speke_20_audio - computed: true, optional: true, required: false
-  private _presetSpeke20Audio?: string; 
-  public get presetSpeke20Audio() {
-    return this.getStringAttribute('preset_speke_20_audio');
-  }
-  public set presetSpeke20Audio(value: string) {
-    this._presetSpeke20Audio = value;
-  }
-  public resetPresetSpeke20Audio() {
-    this._presetSpeke20Audio = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get presetSpeke20AudioInput() {
-    return this._presetSpeke20Audio;
-  }
-
-  // preset_speke_20_video - computed: true, optional: true, required: false
-  private _presetSpeke20Video?: string; 
-  public get presetSpeke20Video() {
-    return this.getStringAttribute('preset_speke_20_video');
-  }
-  public set presetSpeke20Video(value: string) {
-    this._presetSpeke20Video = value;
-  }
-  public resetPresetSpeke20Video() {
-    this._presetSpeke20Video = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get presetSpeke20VideoInput() {
-    return this._presetSpeke20Video;
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider {
   /**
@@ -1761,178 +773,11 @@ export interface MediapackagePackagingConfigurationDashPackageEncryptionSpekeKey
 }
 
 export function mediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderToTerraform(struct?: MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_contract_configuration: mediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct!.encryptionContractConfiguration),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    system_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.systemIds),
-    url: cdktn.stringToTerraform(struct!.url),
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderToHclTerraform(struct?: MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_contract_configuration: {
-      value: mediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct!.encryptionContractConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    system_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.systemIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    url: {
-      value: cdktn.stringToHclTerraform(struct!.url),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionContractConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionContractConfiguration = this._encryptionContractConfiguration?.internalValue;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._systemIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.systemIds = this._systemIds;
-    }
-    if (this._url !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.url = this._url;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionContractConfiguration.internalValue = undefined;
-      this._roleArn = undefined;
-      this._systemIds = undefined;
-      this._url = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionContractConfiguration.internalValue = value.encryptionContractConfiguration;
-      this._roleArn = value.roleArn;
-      this._systemIds = value.systemIds;
-      this._url = value.url;
-    }
-  }
-
-  // encryption_contract_configuration - computed: true, optional: true, required: false
-  private _encryptionContractConfiguration = new MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference(this, "encryption_contract_configuration");
-  public get encryptionContractConfiguration() {
-    return this._encryptionContractConfiguration;
-  }
-  public putEncryptionContractConfiguration(value: MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration) {
-    this._encryptionContractConfiguration.internalValue = value;
-  }
-  public resetEncryptionContractConfiguration() {
-    this._encryptionContractConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionContractConfigurationInput() {
-    return this._encryptionContractConfiguration.internalValue;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // system_ids - computed: true, optional: true, required: false
-  private _systemIds?: string[]; 
-  public get systemIds() {
-    return this.getListAttribute('system_ids');
-  }
-  public set systemIds(value: string[]) {
-    this._systemIds = value;
-  }
-  public resetSystemIds() {
-    this._systemIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get systemIdsInput() {
-    return this._systemIds;
-  }
-
-  // url - computed: true, optional: true, required: false
-  private _url?: string; 
-  public get url() {
-    return this.getStringAttribute('url');
-  }
-  public set url(value: string) {
-    this._url = value;
-  }
-  public resetUrl() {
-    this._url = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlInput() {
-    return this._url;
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationDashPackageEncryption {
   /**
@@ -1944,91 +789,11 @@ export interface MediapackagePackagingConfigurationDashPackageEncryption {
 }
 
 export function mediapackagePackagingConfigurationDashPackageEncryptionToTerraform(struct?: MediapackagePackagingConfigurationDashPackageEncryption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    speke_key_provider: mediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderToTerraform(struct!.spekeKeyProvider),
-  }
+  return mediapackagePackagingConfigurationMssPackageEncryptionToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationDashPackageEncryptionToHclTerraform(struct?: MediapackagePackagingConfigurationDashPackageEncryption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    speke_key_provider: {
-      value: mediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderToHclTerraform(struct!.spekeKeyProvider),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationDashPackageEncryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationDashPackageEncryption | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._spekeKeyProvider?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.spekeKeyProvider = this._spekeKeyProvider?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationDashPackageEncryption | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._spekeKeyProvider.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._spekeKeyProvider.internalValue = value.spekeKeyProvider;
-    }
-  }
-
-  // speke_key_provider - computed: true, optional: true, required: false
-  private _spekeKeyProvider = new MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderOutputReference(this, "speke_key_provider");
-  public get spekeKeyProvider() {
-    return this._spekeKeyProvider;
-  }
-  public putSpekeKeyProvider(value: MediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider) {
-    this._spekeKeyProvider.internalValue = value;
-  }
-  public resetSpekeKeyProvider() {
-    this._spekeKeyProvider.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get spekeKeyProviderInput() {
-    return this._spekeKeyProvider.internalValue;
-  }
+  return mediapackagePackagingConfigurationMssPackageEncryptionToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationDashPackage {
   /**
@@ -2082,7 +847,7 @@ export function mediapackagePackagingConfigurationDashPackageToTerraform(struct?
   }
   return {
     dash_manifests: cdktn.listMapper(mediapackagePackagingConfigurationDashPackageDashManifestsToTerraform, false)(struct!.dashManifests),
-    encryption: mediapackagePackagingConfigurationDashPackageEncryptionToTerraform(struct!.encryption),
+    encryption: mediapackagePackagingConfigurationMssPackageEncryptionToTerraform(struct!.encryption),
     include_encoder_configuration_in_segments: cdktn.booleanToTerraform(struct!.includeEncoderConfigurationInSegments),
     include_iframe_only_stream: cdktn.booleanToTerraform(struct!.includeIframeOnlyStream),
     period_triggers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.periodTriggers),
@@ -2105,10 +870,10 @@ export function mediapackagePackagingConfigurationDashPackageToHclTerraform(stru
       storageClassType: "MediapackagePackagingConfigurationDashPackageDashManifestsList",
     },
     encryption: {
-      value: mediapackagePackagingConfigurationDashPackageEncryptionToHclTerraform(struct!.encryption),
+      value: mediapackagePackagingConfigurationMssPackageEncryptionToHclTerraform(struct!.encryption),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediapackagePackagingConfigurationDashPackageEncryption",
+      storageClassType: "MediapackagePackagingConfigurationMssPackageEncryption",
     },
     include_encoder_configuration_in_segments: {
       value: cdktn.booleanToHclTerraform(struct!.includeEncoderConfigurationInSegments),
@@ -2241,7 +1006,7 @@ export class MediapackagePackagingConfigurationDashPackageOutputReference extend
   }
 
   // encryption - computed: true, optional: true, required: false
-  private _encryption = new MediapackagePackagingConfigurationDashPackageEncryptionOutputReference(this, "encryption");
+  private _encryption = new MediapackagePackagingConfigurationMssPackageEncryptionOutputReference(this, "encryption");
   public get encryption() {
     return this._encryption;
   }
@@ -2252,7 +1017,7 @@ export class MediapackagePackagingConfigurationDashPackageOutputReference extend
     this._encryption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionInput() {
+  public get encryptionInput(): MediapackagePackagingConfigurationDashPackageEncryption | cdktn.IResolvable | undefined {
     return this._encryption.internalValue;
   }
 
@@ -3545,120 +2310,11 @@ export interface MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyP
 }
 
 export function mediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct?: MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    preset_speke_20_audio: cdktn.stringToTerraform(struct!.presetSpeke20Audio),
-    preset_speke_20_video: cdktn.stringToTerraform(struct!.presetSpeke20Video),
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct?: MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    preset_speke_20_audio: {
-      value: cdktn.stringToHclTerraform(struct!.presetSpeke20Audio),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    preset_speke_20_video: {
-      value: cdktn.stringToHclTerraform(struct!.presetSpeke20Video),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._presetSpeke20Audio !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.presetSpeke20Audio = this._presetSpeke20Audio;
-    }
-    if (this._presetSpeke20Video !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.presetSpeke20Video = this._presetSpeke20Video;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._presetSpeke20Audio = undefined;
-      this._presetSpeke20Video = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._presetSpeke20Audio = value.presetSpeke20Audio;
-      this._presetSpeke20Video = value.presetSpeke20Video;
-    }
-  }
-
-  // preset_speke_20_audio - computed: true, optional: true, required: false
-  private _presetSpeke20Audio?: string; 
-  public get presetSpeke20Audio() {
-    return this.getStringAttribute('preset_speke_20_audio');
-  }
-  public set presetSpeke20Audio(value: string) {
-    this._presetSpeke20Audio = value;
-  }
-  public resetPresetSpeke20Audio() {
-    this._presetSpeke20Audio = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get presetSpeke20AudioInput() {
-    return this._presetSpeke20Audio;
-  }
-
-  // preset_speke_20_video - computed: true, optional: true, required: false
-  private _presetSpeke20Video?: string; 
-  public get presetSpeke20Video() {
-    return this.getStringAttribute('preset_speke_20_video');
-  }
-  public set presetSpeke20Video(value: string) {
-    this._presetSpeke20Video = value;
-  }
-  public resetPresetSpeke20Video() {
-    this._presetSpeke20Video = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get presetSpeke20VideoInput() {
-    return this._presetSpeke20Video;
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider {
   /**
@@ -3688,178 +2344,11 @@ export interface MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyP
 }
 
 export function mediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderToTerraform(struct?: MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_contract_configuration: mediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct!.encryptionContractConfiguration),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    system_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.systemIds),
-    url: cdktn.stringToTerraform(struct!.url),
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderToHclTerraform(struct?: MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_contract_configuration: {
-      value: mediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct!.encryptionContractConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    system_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.systemIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    url: {
-      value: cdktn.stringToHclTerraform(struct!.url),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionContractConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionContractConfiguration = this._encryptionContractConfiguration?.internalValue;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._systemIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.systemIds = this._systemIds;
-    }
-    if (this._url !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.url = this._url;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionContractConfiguration.internalValue = undefined;
-      this._roleArn = undefined;
-      this._systemIds = undefined;
-      this._url = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionContractConfiguration.internalValue = value.encryptionContractConfiguration;
-      this._roleArn = value.roleArn;
-      this._systemIds = value.systemIds;
-      this._url = value.url;
-    }
-  }
-
-  // encryption_contract_configuration - computed: true, optional: true, required: false
-  private _encryptionContractConfiguration = new MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference(this, "encryption_contract_configuration");
-  public get encryptionContractConfiguration() {
-    return this._encryptionContractConfiguration;
-  }
-  public putEncryptionContractConfiguration(value: MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration) {
-    this._encryptionContractConfiguration.internalValue = value;
-  }
-  public resetEncryptionContractConfiguration() {
-    this._encryptionContractConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionContractConfigurationInput() {
-    return this._encryptionContractConfiguration.internalValue;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // system_ids - computed: true, optional: true, required: false
-  private _systemIds?: string[]; 
-  public get systemIds() {
-    return this.getListAttribute('system_ids');
-  }
-  public set systemIds(value: string[]) {
-    this._systemIds = value;
-  }
-  public resetSystemIds() {
-    this._systemIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get systemIdsInput() {
-    return this._systemIds;
-  }
-
-  // url - computed: true, optional: true, required: false
-  private _url?: string; 
-  public get url() {
-    return this.getStringAttribute('url');
-  }
-  public set url(value: string) {
-    this._url = value;
-  }
-  public resetUrl() {
-    this._url = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlInput() {
-    return this._url;
-  }
+  return mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationMssPackageEncryption {
   /**
@@ -3876,7 +2365,7 @@ export function mediapackagePackagingConfigurationMssPackageEncryptionToTerrafor
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    speke_key_provider: mediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderToTerraform(struct!.spekeKeyProvider),
+    speke_key_provider: mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToTerraform(struct!.spekeKeyProvider),
   }
 }
 
@@ -3888,10 +2377,10 @@ export function mediapackagePackagingConfigurationMssPackageEncryptionToHclTerra
   }
   const attrs = {
     speke_key_provider: {
-      value: mediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderToHclTerraform(struct!.spekeKeyProvider),
+      value: mediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToHclTerraform(struct!.spekeKeyProvider),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider",
+      storageClassType: "MediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProvider",
     },
   };
 
@@ -3942,7 +2431,7 @@ export class MediapackagePackagingConfigurationMssPackageEncryptionOutputReferen
   }
 
   // speke_key_provider - computed: true, optional: true, required: false
-  private _spekeKeyProvider = new MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderOutputReference(this, "speke_key_provider");
+  private _spekeKeyProvider = new MediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderOutputReference(this, "speke_key_provider");
   public get spekeKeyProvider() {
     return this._spekeKeyProvider;
   }
@@ -3953,7 +2442,7 @@ export class MediapackagePackagingConfigurationMssPackageEncryptionOutputReferen
     this._spekeKeyProvider.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get spekeKeyProviderInput() {
+  public get spekeKeyProviderInput(): MediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider | cdktn.IResolvable | undefined {
     return this._spekeKeyProvider.internalValue;
   }
 }
@@ -3979,149 +2468,11 @@ export interface MediapackagePackagingConfigurationMssPackageMssManifestsStreamS
 }
 
 export function mediapackagePackagingConfigurationMssPackageMssManifestsStreamSelectionToTerraform(struct?: MediapackagePackagingConfigurationMssPackageMssManifestsStreamSelection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_video_bits_per_second: cdktn.numberToTerraform(struct!.maxVideoBitsPerSecond),
-    min_video_bits_per_second: cdktn.numberToTerraform(struct!.minVideoBitsPerSecond),
-    stream_order: cdktn.stringToTerraform(struct!.streamOrder),
-  }
+  return mediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToTerraform(struct);
 }
-
 
 export function mediapackagePackagingConfigurationMssPackageMssManifestsStreamSelectionToHclTerraform(struct?: MediapackagePackagingConfigurationMssPackageMssManifestsStreamSelection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_video_bits_per_second: {
-      value: cdktn.numberToHclTerraform(struct!.maxVideoBitsPerSecond),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_video_bits_per_second: {
-      value: cdktn.numberToHclTerraform(struct!.minVideoBitsPerSecond),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    stream_order: {
-      value: cdktn.stringToHclTerraform(struct!.streamOrder),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediapackagePackagingConfigurationMssPackageMssManifestsStreamSelectionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediapackagePackagingConfigurationMssPackageMssManifestsStreamSelection | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxVideoBitsPerSecond !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxVideoBitsPerSecond = this._maxVideoBitsPerSecond;
-    }
-    if (this._minVideoBitsPerSecond !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minVideoBitsPerSecond = this._minVideoBitsPerSecond;
-    }
-    if (this._streamOrder !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.streamOrder = this._streamOrder;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediapackagePackagingConfigurationMssPackageMssManifestsStreamSelection | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxVideoBitsPerSecond = undefined;
-      this._minVideoBitsPerSecond = undefined;
-      this._streamOrder = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxVideoBitsPerSecond = value.maxVideoBitsPerSecond;
-      this._minVideoBitsPerSecond = value.minVideoBitsPerSecond;
-      this._streamOrder = value.streamOrder;
-    }
-  }
-
-  // max_video_bits_per_second - computed: true, optional: true, required: false
-  private _maxVideoBitsPerSecond?: number; 
-  public get maxVideoBitsPerSecond() {
-    return this.getNumberAttribute('max_video_bits_per_second');
-  }
-  public set maxVideoBitsPerSecond(value: number) {
-    this._maxVideoBitsPerSecond = value;
-  }
-  public resetMaxVideoBitsPerSecond() {
-    this._maxVideoBitsPerSecond = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxVideoBitsPerSecondInput() {
-    return this._maxVideoBitsPerSecond;
-  }
-
-  // min_video_bits_per_second - computed: true, optional: true, required: false
-  private _minVideoBitsPerSecond?: number; 
-  public get minVideoBitsPerSecond() {
-    return this.getNumberAttribute('min_video_bits_per_second');
-  }
-  public set minVideoBitsPerSecond(value: number) {
-    this._minVideoBitsPerSecond = value;
-  }
-  public resetMinVideoBitsPerSecond() {
-    this._minVideoBitsPerSecond = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minVideoBitsPerSecondInput() {
-    return this._minVideoBitsPerSecond;
-  }
-
-  // stream_order - computed: true, optional: true, required: false
-  private _streamOrder?: string; 
-  public get streamOrder() {
-    return this.getStringAttribute('stream_order');
-  }
-  public set streamOrder(value: string) {
-    this._streamOrder = value;
-  }
-  public resetStreamOrder() {
-    this._streamOrder = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get streamOrderInput() {
-    return this._streamOrder;
-  }
+  return mediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToHclTerraform(struct);
 }
 export interface MediapackagePackagingConfigurationMssPackageMssManifests {
   /**
@@ -4145,7 +2496,7 @@ export function mediapackagePackagingConfigurationMssPackageMssManifestsToTerraf
   }
   return {
     manifest_name: cdktn.stringToTerraform(struct!.manifestName),
-    stream_selection: mediapackagePackagingConfigurationMssPackageMssManifestsStreamSelectionToTerraform(struct!.streamSelection),
+    stream_selection: mediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToTerraform(struct!.streamSelection),
   }
 }
 
@@ -4163,10 +2514,10 @@ export function mediapackagePackagingConfigurationMssPackageMssManifestsToHclTer
       storageClassType: "string",
     },
     stream_selection: {
-      value: mediapackagePackagingConfigurationMssPackageMssManifestsStreamSelectionToHclTerraform(struct!.streamSelection),
+      value: mediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToHclTerraform(struct!.streamSelection),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediapackagePackagingConfigurationMssPackageMssManifestsStreamSelection",
+      storageClassType: "MediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelection",
     },
   };
 
@@ -4241,7 +2592,7 @@ export class MediapackagePackagingConfigurationMssPackageMssManifestsOutputRefer
   }
 
   // stream_selection - computed: true, optional: true, required: false
-  private _streamSelection = new MediapackagePackagingConfigurationMssPackageMssManifestsStreamSelectionOutputReference(this, "stream_selection");
+  private _streamSelection = new MediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionOutputReference(this, "stream_selection");
   public get streamSelection() {
     return this._streamSelection;
   }
@@ -4252,7 +2603,7 @@ export class MediapackagePackagingConfigurationMssPackageMssManifestsOutputRefer
     this._streamSelection.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get streamSelectionInput() {
+  public get streamSelectionInput(): MediapackagePackagingConfigurationMssPackageMssManifestsStreamSelection | cdktn.IResolvable | undefined {
     return this._streamSelection.internalValue;
   }
 }

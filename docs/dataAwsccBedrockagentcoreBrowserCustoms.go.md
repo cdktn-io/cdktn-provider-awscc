@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreBrowserCustoms.DataAwsccBedrockagentcoreBrowserCustoms.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorebrowsercustoms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorebrowsercustoms"
 
 dataawsccbedrockagentcorebrowsercustoms.NewDataAwsccBedrockagentcoreBrowserCustoms(scope Construct, id *string, config DataAwsccBedrockagentcoreBrowserCustomsConfig) DataAwsccBedrockagentcoreBrowserCustoms
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreBrowserCustoms.DataAwsccBedrockagentcoreBrowserCustoms.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorebrowsercustoms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorebrowsercustoms"
 
 dataawsccbedrockagentcorebrowsercustoms.DataAwsccBedrockagentcoreBrowserCustoms_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreBrowserCustoms.DataAwsccBedrockagentcoreBrowserCustoms.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorebrowsercustoms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorebrowsercustoms"
 
 dataawsccbedrockagentcorebrowsercustoms.DataAwsccBedrockagentcoreBrowserCustoms_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbedrockagentcorebrowsercustoms.DataAwsccBedrockagentcoreBrowserCustoms_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreBrowserCustoms.DataAwsccBedrockagentcoreBrowserCustoms.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorebrowsercustoms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorebrowsercustoms"
 
 dataawsccbedrockagentcorebrowsercustoms.DataAwsccBedrockagentcoreBrowserCustoms_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbedrockagentcorebrowsercustoms.DataAwsccBedrockagentcoreBrowserCustoms_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreBrowserCustoms.DataAwsccBedrockagentcoreBrowserCustoms.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorebrowsercustoms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorebrowsercustoms"
 
 dataawsccbedrockagentcorebrowsercustoms.DataAwsccBedrockagentcoreBrowserCustoms_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreBrowserCustoms.DataAwsccBedrockagentcoreBrowserCustomsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcorebrowsercustoms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcorebrowsercustoms"
 
 &dataawsccbedrockagentcorebrowsercustoms.DataAwsccBedrockagentcoreBrowserCustomsConfig {
 	Connection: interface{},

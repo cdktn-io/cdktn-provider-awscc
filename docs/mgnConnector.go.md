@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnConnector.MgnConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnconnector"
 
 mgnconnector.NewMgnConnector(scope Construct, id *string, config MgnConnectorConfig) MgnConnector
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mgnConnector.MgnConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnconnector"
 
 mgnconnector.MgnConnector_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mgnConnector.MgnConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnconnector"
 
 mgnconnector.MgnConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ mgnconnector.MgnConnector_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mgnConnector.MgnConnector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnconnector"
 
 mgnconnector.MgnConnector_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ mgnconnector.MgnConnector_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mgnConnector.MgnConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnconnector"
 
 mgnconnector.MgnConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -885,7 +885,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnconnector"
 
 &mgnconnector.MgnConnectorConfig {
 	Connection: interface{},
@@ -897,7 +897,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
 	Provisioners: *[]interface{},
 	Name: *string,
 	SsmInstanceId: *string,
-	SsmCommandConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mgnConnector.MgnConnectorSsmCommandConfig,
+	SsmCommandConfig: github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3.mgnConnector.MgnConnectorSsmCommandConfig,
 	Tags: interface{},
 }
 ```
@@ -1051,7 +1051,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorSsmCommandConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnconnector"
 
 &mgnconnector.MgnConnectorSsmCommandConfig {
 	CloudwatchLogGroupName: *string,
@@ -1133,7 +1133,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnconnector"
 
 &mgnconnector.MgnConnectorTags {
 	Key: *string,
@@ -1185,7 +1185,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorSsmCommandConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnconnector"
 
 mgnconnector.NewMgnConnectorSsmCommandConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MgnConnectorSsmCommandConfigOutputReference
 ```
@@ -1550,7 +1550,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnconnector"
 
 mgnconnector.NewMgnConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MgnConnectorTagsList
 ```
@@ -1710,7 +1710,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnconnector"
 
 mgnconnector.NewMgnConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MgnConnectorTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraper.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraper(scope Construct, id *string, config DataAwsccApsScraperConfig) DataAwsccApsScraper
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraper.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.DataAwsccApsScraper_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraper.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.DataAwsccApsScraper_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapsscraper.DataAwsccApsScraper_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraper.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.DataAwsccApsScraper_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapsscraper.DataAwsccApsScraper_IsTerraformDataSource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraper.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.DataAwsccApsScraper_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperDestination {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperDestinationAmpConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperDestinationAmpConfiguration {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperDestinationCloudwatchConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperDestinationCloudwatchConfiguration {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperRoleConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperRoleConfiguration {
 
@@ -905,7 +905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScrapeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperScrapeConfiguration {
 
@@ -918,7 +918,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScraperLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperScraperLoggingConfiguration {
 
@@ -931,7 +931,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScraperLoggingConfigurationLoggingDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperScraperLoggingConfigurationLoggingDestination {
 
@@ -944,7 +944,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogs {
 
@@ -957,7 +957,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScraperLoggingConfigurationScraperComponents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperScraperLoggingConfigurationScraperComponents {
 
@@ -970,7 +970,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScraperLoggingConfigurationScraperComponentsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperScraperLoggingConfigurationScraperComponentsConfig {
 
@@ -983,7 +983,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperSource {
 
@@ -996,7 +996,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperSourceEksConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperSourceEksConfiguration {
 
@@ -1009,7 +1009,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperSourceVpcConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperSourceVpcConfiguration {
 
@@ -1022,7 +1022,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 &dataawsccapsscraper.DataAwsccApsScraperTags {
 
@@ -1037,7 +1037,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperDestinationAmpConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperDestinationAmpConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperDestinationAmpConfigurationOutputReference
 ```
@@ -1297,7 +1297,7 @@ func InternalValue() DataAwsccApsScraperDestinationAmpConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperDestinationCloudwatchConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperDestinationCloudwatchConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperDestinationCloudwatchConfigurationOutputReference
 ```
@@ -1557,7 +1557,7 @@ func InternalValue() DataAwsccApsScraperDestinationCloudwatchConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperDestinationOutputReference
 ```
@@ -1828,7 +1828,7 @@ func InternalValue() DataAwsccApsScraperDestination
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperRoleConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperRoleConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperRoleConfigurationOutputReference
 ```
@@ -2099,7 +2099,7 @@ func InternalValue() DataAwsccApsScraperRoleConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScrapeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperScrapeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperScrapeConfigurationOutputReference
 ```
@@ -2359,7 +2359,7 @@ func InternalValue() DataAwsccApsScraperScrapeConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogsOutputReference
 ```
@@ -2619,7 +2619,7 @@ func InternalValue() DataAwsccApsScraperScraperLoggingConfigurationLoggingDestin
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScraperLoggingConfigurationLoggingDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperScraperLoggingConfigurationLoggingDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperScraperLoggingConfigurationLoggingDestinationOutputReference
 ```
@@ -2879,7 +2879,7 @@ func InternalValue() DataAwsccApsScraperScraperLoggingConfigurationLoggingDestin
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScraperLoggingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperScraperLoggingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperScraperLoggingConfigurationOutputReference
 ```
@@ -3150,7 +3150,7 @@ func InternalValue() DataAwsccApsScraperScraperLoggingConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScraperLoggingConfigurationScraperComponentsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperScraperLoggingConfigurationScraperComponentsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperScraperLoggingConfigurationScraperComponentsConfigOutputReference
 ```
@@ -3410,7 +3410,7 @@ func InternalValue() DataAwsccApsScraperScraperLoggingConfigurationScraperCompon
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScraperLoggingConfigurationScraperComponentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperScraperLoggingConfigurationScraperComponentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApsScraperScraperLoggingConfigurationScraperComponentsList
 ```
@@ -3559,7 +3559,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperScraperLoggingConfigurationScraperComponentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperScraperLoggingConfigurationScraperComponentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApsScraperScraperLoggingConfigurationScraperComponentsOutputReference
 ```
@@ -3848,7 +3848,7 @@ func InternalValue() DataAwsccApsScraperScraperLoggingConfigurationScraperCompon
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperSourceEksConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperSourceEksConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperSourceEksConfigurationOutputReference
 ```
@@ -4130,7 +4130,7 @@ func InternalValue() DataAwsccApsScraperSourceEksConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperSourceOutputReference
 ```
@@ -4401,7 +4401,7 @@ func InternalValue() DataAwsccApsScraperSource
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperSourceVpcConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperSourceVpcConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApsScraperSourceVpcConfigurationOutputReference
 ```
@@ -4672,7 +4672,7 @@ func InternalValue() DataAwsccApsScraperSourceVpcConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApsScraperTagsList
 ```
@@ -4821,7 +4821,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApsScraper.DataAwsccApsScraperTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/dataawsccapsscraper"
 
 dataawsccapsscraper.NewDataAwsccApsScraperTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApsScraperTagsOutputReference
 ```

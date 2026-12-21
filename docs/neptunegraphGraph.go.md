@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraph.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 neptunegraphgraph.NewNeptunegraphGraph(scope Construct, id *string, config NeptunegraphGraphConfig) NeptunegraphGraph
 ```
@@ -530,7 +530,7 @@ func ResetVectorSearchConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraph.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 neptunegraphgraph.NeptunegraphGraph_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraph.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 neptunegraphgraph.NeptunegraphGraph_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ neptunegraphgraph.NeptunegraphGraph_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraph.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 neptunegraphgraph.NeptunegraphGraph_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ neptunegraphgraph.NeptunegraphGraph_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraph.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 neptunegraphgraph.NeptunegraphGraph_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1083,7 +1083,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 &neptunegraphgraph.NeptunegraphGraphConfig {
 	Connection: interface{},
@@ -1096,12 +1096,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
 	ProvisionedMemory: *f64,
 	DeletionProtection: interface{},
 	GraphName: *string,
-	ImportTask: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.neptunegraphGraph.NeptunegraphGraphImportTask,
+	ImportTask: github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3.neptunegraphGraph.NeptunegraphGraphImportTask,
 	KmsKeyIdentifier: *string,
 	PublicConnectivity: interface{},
 	ReplicaCount: *f64,
 	Tags: interface{},
-	VectorSearchConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.neptunegraphGraph.NeptunegraphGraphVectorSearchConfiguration,
+	VectorSearchConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3.neptunegraphGraph.NeptunegraphGraphVectorSearchConfiguration,
 }
 ```
 
@@ -1351,13 +1351,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphImportTask.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 &neptunegraphgraph.NeptunegraphGraphImportTask {
 	BlankNodeHandling: *string,
 	FailOnError: interface{},
 	Format: *string,
-	ImportOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.neptunegraphGraph.NeptunegraphGraphImportTaskImportOptions,
+	ImportOptions: github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3.neptunegraphGraph.NeptunegraphGraphImportTaskImportOptions,
 	MaxProvisionedMemory: *f64,
 	MinProvisionedMemory: *f64,
 	ParquetType: *string,
@@ -1525,10 +1525,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphImportTaskImportOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 &neptunegraphgraph.NeptunegraphGraphImportTaskImportOptions {
-	Neptune: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.neptunegraphGraph.NeptunegraphGraphImportTaskImportOptionsNeptune,
+	Neptune: github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3.neptunegraphGraph.NeptunegraphGraphImportTaskImportOptionsNeptune,
 }
 ```
 
@@ -1559,7 +1559,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphImportTaskImportOptionsNeptune.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 &neptunegraphgraph.NeptunegraphGraphImportTaskImportOptionsNeptune {
 	PreserveDefaultVertexLabels: interface{},
@@ -1645,7 +1645,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 &neptunegraphgraph.NeptunegraphGraphTags {
 	Key: *string,
@@ -1699,7 +1699,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphVectorSearchConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 &neptunegraphgraph.NeptunegraphGraphVectorSearchConfiguration {
 	VectorSearchDimension: *f64,
@@ -1735,7 +1735,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphImportTaskImportOptionsNeptuneOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 neptunegraphgraph.NewNeptunegraphGraphImportTaskImportOptionsNeptuneOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NeptunegraphGraphImportTaskImportOptionsNeptuneOutputReference
 ```
@@ -2100,7 +2100,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphImportTaskImportOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 neptunegraphgraph.NewNeptunegraphGraphImportTaskImportOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NeptunegraphGraphImportTaskImportOptionsOutputReference
 ```
@@ -2391,7 +2391,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphImportTaskOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 neptunegraphgraph.NewNeptunegraphGraphImportTaskOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NeptunegraphGraphImportTaskOutputReference
 ```
@@ -2914,7 +2914,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 neptunegraphgraph.NewNeptunegraphGraphTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NeptunegraphGraphTagsList
 ```
@@ -3074,7 +3074,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 neptunegraphgraph.NewNeptunegraphGraphTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NeptunegraphGraphTagsOutputReference
 ```
@@ -3399,7 +3399,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptunegraphGraph.NeptunegraphGraphVectorSearchConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraph"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraph"
 
 neptunegraphgraph.NewNeptunegraphGraphVectorSearchConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NeptunegraphGraphVectorSearchConfigurationOutputReference
 ```

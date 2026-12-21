@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisStreamConsumers.DataAwsccKinesisStreamConsumers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisstreamconsumers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisstreamconsumers"
 
 dataawscckinesisstreamconsumers.NewDataAwsccKinesisStreamConsumers(scope Construct, id *string, config DataAwsccKinesisStreamConsumersConfig) DataAwsccKinesisStreamConsumers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKinesisStreamConsumers.DataAwsccKinesisStreamConsumers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisstreamconsumers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisstreamconsumers"
 
 dataawscckinesisstreamconsumers.DataAwsccKinesisStreamConsumers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKinesisStreamConsumers.DataAwsccKinesisStreamConsumers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisstreamconsumers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisstreamconsumers"
 
 dataawscckinesisstreamconsumers.DataAwsccKinesisStreamConsumers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckinesisstreamconsumers.DataAwsccKinesisStreamConsumers_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKinesisStreamConsumers.DataAwsccKinesisStreamConsumers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisstreamconsumers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisstreamconsumers"
 
 dataawscckinesisstreamconsumers.DataAwsccKinesisStreamConsumers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckinesisstreamconsumers.DataAwsccKinesisStreamConsumers_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKinesisStreamConsumers.DataAwsccKinesisStreamConsumers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisstreamconsumers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisstreamconsumers"
 
 dataawscckinesisstreamconsumers.DataAwsccKinesisStreamConsumers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKinesisStreamConsumers.DataAwsccKinesisStreamConsumersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckinesisstreamconsumers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/dataawscckinesisstreamconsumers"
 
 &dataawscckinesisstreamconsumers.DataAwsccKinesisStreamConsumersConfig {
 	Connection: interface{},

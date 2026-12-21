@@ -67,120 +67,11 @@ export interface CodeartifactPackageGroupOriginConfigurationRestrictionsExternal
 }
 
 export function codeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstreamToTerraform(struct?: CodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstream | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    repositories: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.repositories),
-    restriction_mode: cdktn.stringToTerraform(struct!.restrictionMode),
-  }
+  return codeartifactPackageGroupOriginConfigurationRestrictionsPublishToTerraform(struct);
 }
-
 
 export function codeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstreamToHclTerraform(struct?: CodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstream | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    repositories: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.repositories),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    restriction_mode: {
-      value: cdktn.stringToHclTerraform(struct!.restrictionMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstreamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstream | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._repositories !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.repositories = this._repositories;
-    }
-    if (this._restrictionMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.restrictionMode = this._restrictionMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstream | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._repositories = undefined;
-      this._restrictionMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._repositories = value.repositories;
-      this._restrictionMode = value.restrictionMode;
-    }
-  }
-
-  // repositories - computed: true, optional: true, required: false
-  private _repositories?: string[]; 
-  public get repositories() {
-    return this.getListAttribute('repositories');
-  }
-  public set repositories(value: string[]) {
-    this._repositories = value;
-  }
-  public resetRepositories() {
-    this._repositories = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get repositoriesInput() {
-    return this._repositories;
-  }
-
-  // restriction_mode - computed: true, optional: true, required: false
-  private _restrictionMode?: string; 
-  public get restrictionMode() {
-    return this.getStringAttribute('restriction_mode');
-  }
-  public set restrictionMode(value: string) {
-    this._restrictionMode = value;
-  }
-  public resetRestrictionMode() {
-    this._restrictionMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get restrictionModeInput() {
-    return this._restrictionMode;
-  }
+  return codeartifactPackageGroupOriginConfigurationRestrictionsPublishToHclTerraform(struct);
 }
 export interface CodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream {
   /**
@@ -194,120 +85,11 @@ export interface CodeartifactPackageGroupOriginConfigurationRestrictionsInternal
 }
 
 export function codeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstreamToTerraform(struct?: CodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    repositories: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.repositories),
-    restriction_mode: cdktn.stringToTerraform(struct!.restrictionMode),
-  }
+  return codeartifactPackageGroupOriginConfigurationRestrictionsPublishToTerraform(struct);
 }
-
 
 export function codeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstreamToHclTerraform(struct?: CodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    repositories: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.repositories),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    restriction_mode: {
-      value: cdktn.stringToHclTerraform(struct!.restrictionMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstreamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._repositories !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.repositories = this._repositories;
-    }
-    if (this._restrictionMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.restrictionMode = this._restrictionMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._repositories = undefined;
-      this._restrictionMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._repositories = value.repositories;
-      this._restrictionMode = value.restrictionMode;
-    }
-  }
-
-  // repositories - computed: true, optional: true, required: false
-  private _repositories?: string[]; 
-  public get repositories() {
-    return this.getListAttribute('repositories');
-  }
-  public set repositories(value: string[]) {
-    this._repositories = value;
-  }
-  public resetRepositories() {
-    this._repositories = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get repositoriesInput() {
-    return this._repositories;
-  }
-
-  // restriction_mode - computed: true, optional: true, required: false
-  private _restrictionMode?: string; 
-  public get restrictionMode() {
-    return this.getStringAttribute('restriction_mode');
-  }
-  public set restrictionMode(value: string) {
-    this._restrictionMode = value;
-  }
-  public resetRestrictionMode() {
-    this._restrictionMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get restrictionModeInput() {
-    return this._restrictionMode;
-  }
+  return codeartifactPackageGroupOriginConfigurationRestrictionsPublishToHclTerraform(struct);
 }
 export interface CodeartifactPackageGroupOriginConfigurationRestrictionsPublish {
   /**
@@ -463,8 +245,8 @@ export function codeartifactPackageGroupOriginConfigurationRestrictionsToTerrafo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    external_upstream: codeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstreamToTerraform(struct!.externalUpstream),
-    internal_upstream: codeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstreamToTerraform(struct!.internalUpstream),
+    external_upstream: codeartifactPackageGroupOriginConfigurationRestrictionsPublishToTerraform(struct!.externalUpstream),
+    internal_upstream: codeartifactPackageGroupOriginConfigurationRestrictionsPublishToTerraform(struct!.internalUpstream),
     publish: codeartifactPackageGroupOriginConfigurationRestrictionsPublishToTerraform(struct!.publish),
   }
 }
@@ -477,16 +259,16 @@ export function codeartifactPackageGroupOriginConfigurationRestrictionsToHclTerr
   }
   const attrs = {
     external_upstream: {
-      value: codeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstreamToHclTerraform(struct!.externalUpstream),
+      value: codeartifactPackageGroupOriginConfigurationRestrictionsPublishToHclTerraform(struct!.externalUpstream),
       isBlock: true,
       type: "struct",
-      storageClassType: "CodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstream",
+      storageClassType: "CodeartifactPackageGroupOriginConfigurationRestrictionsPublish",
     },
     internal_upstream: {
-      value: codeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstreamToHclTerraform(struct!.internalUpstream),
+      value: codeartifactPackageGroupOriginConfigurationRestrictionsPublishToHclTerraform(struct!.internalUpstream),
       isBlock: true,
       type: "struct",
-      storageClassType: "CodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream",
+      storageClassType: "CodeartifactPackageGroupOriginConfigurationRestrictionsPublish",
     },
     publish: {
       value: codeartifactPackageGroupOriginConfigurationRestrictionsPublishToHclTerraform(struct!.publish),
@@ -555,7 +337,7 @@ export class CodeartifactPackageGroupOriginConfigurationRestrictionsOutputRefere
   }
 
   // external_upstream - computed: true, optional: true, required: false
-  private _externalUpstream = new CodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstreamOutputReference(this, "external_upstream");
+  private _externalUpstream = new CodeartifactPackageGroupOriginConfigurationRestrictionsPublishOutputReference(this, "external_upstream");
   public get externalUpstream() {
     return this._externalUpstream;
   }
@@ -566,12 +348,12 @@ export class CodeartifactPackageGroupOriginConfigurationRestrictionsOutputRefere
     this._externalUpstream.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get externalUpstreamInput() {
+  public get externalUpstreamInput(): CodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstream | cdktn.IResolvable | undefined {
     return this._externalUpstream.internalValue;
   }
 
   // internal_upstream - computed: true, optional: true, required: false
-  private _internalUpstream = new CodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstreamOutputReference(this, "internal_upstream");
+  private _internalUpstream = new CodeartifactPackageGroupOriginConfigurationRestrictionsPublishOutputReference(this, "internal_upstream");
   public get internalUpstream() {
     return this._internalUpstream;
   }
@@ -582,7 +364,7 @@ export class CodeartifactPackageGroupOriginConfigurationRestrictionsOutputRefere
     this._internalUpstream.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get internalUpstreamInput() {
+  public get internalUpstreamInput(): CodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream | cdktn.IResolvable | undefined {
     return this._internalUpstream.internalValue;
   }
 

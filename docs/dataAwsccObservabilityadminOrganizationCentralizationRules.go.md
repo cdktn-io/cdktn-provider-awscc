@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccObservabilityadminOrganizationCentralizationRules.DataAwsccObservabilityadminOrganizationCentralizationRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadminorganizationcentralizationrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadminorganizationcentralizationrules"
 
 dataawsccobservabilityadminorganizationcentralizationrules.NewDataAwsccObservabilityadminOrganizationCentralizationRules(scope Construct, id *string, config DataAwsccObservabilityadminOrganizationCentralizationRulesConfig) DataAwsccObservabilityadminOrganizationCentralizationRules
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccObservabilityadminOrganizationCentralizationRules.DataAwsccObservabilityadminOrganizationCentralizationRules.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadminorganizationcentralizationrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadminorganizationcentralizationrules"
 
 dataawsccobservabilityadminorganizationcentralizationrules.DataAwsccObservabilityadminOrganizationCentralizationRules_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccObservabilityadminOrganizationCentralizationRules.DataAwsccObservabilityadminOrganizationCentralizationRules.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadminorganizationcentralizationrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadminorganizationcentralizationrules"
 
 dataawsccobservabilityadminorganizationcentralizationrules.DataAwsccObservabilityadminOrganizationCentralizationRules_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccobservabilityadminorganizationcentralizationrules.DataAwsccObservabilit
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccObservabilityadminOrganizationCentralizationRules.DataAwsccObservabilityadminOrganizationCentralizationRules.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadminorganizationcentralizationrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadminorganizationcentralizationrules"
 
 dataawsccobservabilityadminorganizationcentralizationrules.DataAwsccObservabilityadminOrganizationCentralizationRules_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccobservabilityadminorganizationcentralizationrules.DataAwsccObservabilit
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccObservabilityadminOrganizationCentralizationRules.DataAwsccObservabilityadminOrganizationCentralizationRules.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadminorganizationcentralizationrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadminorganizationcentralizationrules"
 
 dataawsccobservabilityadminorganizationcentralizationrules.DataAwsccObservabilityadminOrganizationCentralizationRules_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccObservabilityadminOrganizationCentralizationRules.DataAwsccObservabilityadminOrganizationCentralizationRulesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadminorganizationcentralizationrules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadminorganizationcentralizationrules"
 
 &dataawsccobservabilityadminorganizationcentralizationrules.DataAwsccObservabilityadminOrganizationCentralizationRulesConfig {
 	Connection: interface{},

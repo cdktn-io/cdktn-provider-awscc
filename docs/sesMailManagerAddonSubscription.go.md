@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerAddonSubscription.SesMailManagerAddonSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddonsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddonsubscription"
 
 sesmailmanageraddonsubscription.NewSesMailManagerAddonSubscription(scope Construct, id *string, config SesMailManagerAddonSubscriptionConfig) SesMailManagerAddonSubscription
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesMailManagerAddonSubscription.SesMailManagerAddonSubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddonsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddonsubscription"
 
 sesmailmanageraddonsubscription.SesMailManagerAddonSubscription_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesMailManagerAddonSubscription.SesMailManagerAddonSubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddonsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddonsubscription"
 
 sesmailmanageraddonsubscription.SesMailManagerAddonSubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ sesmailmanageraddonsubscription.SesMailManagerAddonSubscription_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesMailManagerAddonSubscription.SesMailManagerAddonSubscription.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddonsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddonsubscription"
 
 sesmailmanageraddonsubscription.SesMailManagerAddonSubscription_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ sesmailmanageraddonsubscription.SesMailManagerAddonSubscription_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesMailManagerAddonSubscription.SesMailManagerAddonSubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddonsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddonsubscription"
 
 sesmailmanageraddonsubscription.SesMailManagerAddonSubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -821,7 +821,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerAddonSubscription.SesMailManagerAddonSubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddonsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddonsubscription"
 
 &sesmailmanageraddonsubscription.SesMailManagerAddonSubscriptionConfig {
 	Connection: interface{},
@@ -951,7 +951,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerAddonSubscription.SesMailManagerAddonSubscriptionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddonsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddonsubscription"
 
 &sesmailmanageraddonsubscription.SesMailManagerAddonSubscriptionTags {
 	Key: *string,
@@ -999,7 +999,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerAddonSubscription.SesMailManagerAddonSubscriptionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddonsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddonsubscription"
 
 sesmailmanageraddonsubscription.NewSesMailManagerAddonSubscriptionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SesMailManagerAddonSubscriptionTagsList
 ```
@@ -1159,7 +1159,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerAddonSubscription.SesMailManagerAddonSubscriptionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddonsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddonsubscription"
 
 sesmailmanageraddonsubscription.NewSesMailManagerAddonSubscriptionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SesMailManagerAddonSubscriptionTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolver.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolveroutpostresolver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolveroutpostresolver"
 
 route53resolveroutpostresolver.NewRoute53ResolverOutpostResolver(scope Construct, id *string, config Route53ResolverOutpostResolverConfig) Route53ResolverOutpostResolver
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolver.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolveroutpostresolver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolveroutpostresolver"
 
 route53resolveroutpostresolver.Route53ResolverOutpostResolver_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolver.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolveroutpostresolver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolveroutpostresolver"
 
 route53resolveroutpostresolver.Route53ResolverOutpostResolver_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ route53resolveroutpostresolver.Route53ResolverOutpostResolver_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolver.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolveroutpostresolver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolveroutpostresolver"
 
 route53resolveroutpostresolver.Route53ResolverOutpostResolver_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ route53resolveroutpostresolver.Route53ResolverOutpostResolver_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolver.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolveroutpostresolver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolveroutpostresolver"
 
 route53resolveroutpostresolver.Route53ResolverOutpostResolver_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -949,7 +949,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolverConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolveroutpostresolver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolveroutpostresolver"
 
 &route53resolveroutpostresolver.Route53ResolverOutpostResolverConfig {
 	Connection: interface{},
@@ -1131,7 +1131,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolverTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolveroutpostresolver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolveroutpostresolver"
 
 &route53resolveroutpostresolver.Route53ResolverOutpostResolverTags {
 	Key: *string,
@@ -1187,7 +1187,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolverTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolveroutpostresolver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolveroutpostresolver"
 
 route53resolveroutpostresolver.NewRoute53ResolverOutpostResolverTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Route53ResolverOutpostResolverTagsList
 ```
@@ -1347,7 +1347,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolverTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolveroutpostresolver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolveroutpostresolver"
 
 route53resolveroutpostresolver.NewRoute53ResolverOutpostResolverTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Route53ResolverOutpostResolverTagsOutputReference
 ```

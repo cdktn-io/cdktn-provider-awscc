@@ -137,91 +137,11 @@ export interface IotsitewiseAccessPolicyAccessPolicyIdentityIamUser {
 }
 
 export function iotsitewiseAccessPolicyAccessPolicyIdentityIamUserToTerraform(struct?: IotsitewiseAccessPolicyAccessPolicyIdentityIamUser | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-  }
+  return iotsitewiseAccessPolicyAccessPolicyIdentityIamRoleToTerraform(struct);
 }
-
 
 export function iotsitewiseAccessPolicyAccessPolicyIdentityIamUserToHclTerraform(struct?: IotsitewiseAccessPolicyAccessPolicyIdentityIamUser | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotsitewiseAccessPolicyAccessPolicyIdentityIamUserOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotsitewiseAccessPolicyAccessPolicyIdentityIamUser | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotsitewiseAccessPolicyAccessPolicyIdentityIamUser | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arn = value.arn;
-    }
-  }
-
-  // arn - computed: true, optional: true, required: false
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  public resetArn() {
-    this._arn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
+  return iotsitewiseAccessPolicyAccessPolicyIdentityIamRoleToHclTerraform(struct);
 }
 export interface IotsitewiseAccessPolicyAccessPolicyIdentityUser {
   /**
@@ -350,7 +270,7 @@ export function iotsitewiseAccessPolicyAccessPolicyIdentityToTerraform(struct?: 
   }
   return {
     iam_role: iotsitewiseAccessPolicyAccessPolicyIdentityIamRoleToTerraform(struct!.iamRole),
-    iam_user: iotsitewiseAccessPolicyAccessPolicyIdentityIamUserToTerraform(struct!.iamUser),
+    iam_user: iotsitewiseAccessPolicyAccessPolicyIdentityIamRoleToTerraform(struct!.iamUser),
     user: iotsitewiseAccessPolicyAccessPolicyIdentityUserToTerraform(struct!.user),
   }
 }
@@ -369,10 +289,10 @@ export function iotsitewiseAccessPolicyAccessPolicyIdentityToHclTerraform(struct
       storageClassType: "IotsitewiseAccessPolicyAccessPolicyIdentityIamRole",
     },
     iam_user: {
-      value: iotsitewiseAccessPolicyAccessPolicyIdentityIamUserToHclTerraform(struct!.iamUser),
+      value: iotsitewiseAccessPolicyAccessPolicyIdentityIamRoleToHclTerraform(struct!.iamUser),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotsitewiseAccessPolicyAccessPolicyIdentityIamUser",
+      storageClassType: "IotsitewiseAccessPolicyAccessPolicyIdentityIamRole",
     },
     user: {
       value: iotsitewiseAccessPolicyAccessPolicyIdentityUserToHclTerraform(struct!.user),
@@ -457,7 +377,7 @@ export class IotsitewiseAccessPolicyAccessPolicyIdentityOutputReference extends 
   }
 
   // iam_user - computed: true, optional: true, required: false
-  private _iamUser = new IotsitewiseAccessPolicyAccessPolicyIdentityIamUserOutputReference(this, "iam_user");
+  private _iamUser = new IotsitewiseAccessPolicyAccessPolicyIdentityIamRoleOutputReference(this, "iam_user");
   public get iamUser() {
     return this._iamUser;
   }
@@ -468,7 +388,7 @@ export class IotsitewiseAccessPolicyAccessPolicyIdentityOutputReference extends 
     this._iamUser.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get iamUserInput() {
+  public get iamUserInput(): IotsitewiseAccessPolicyAccessPolicyIdentityIamUser | cdktn.IResolvable | undefined {
     return this._iamUser.internalValue;
   }
 
@@ -501,91 +421,11 @@ export interface IotsitewiseAccessPolicyAccessPolicyResourcePortal {
 }
 
 export function iotsitewiseAccessPolicyAccessPolicyResourcePortalToTerraform(struct?: IotsitewiseAccessPolicyAccessPolicyResourcePortal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-  }
+  return iotsitewiseAccessPolicyAccessPolicyIdentityUserToTerraform(struct);
 }
-
 
 export function iotsitewiseAccessPolicyAccessPolicyResourcePortalToHclTerraform(struct?: IotsitewiseAccessPolicyAccessPolicyResourcePortal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotsitewiseAccessPolicyAccessPolicyResourcePortalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotsitewiseAccessPolicyAccessPolicyResourcePortal | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotsitewiseAccessPolicyAccessPolicyResourcePortal | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._id = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._id = value.id;
-    }
-  }
-
-  // id - computed: true, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
+  return iotsitewiseAccessPolicyAccessPolicyIdentityUserToHclTerraform(struct);
 }
 export interface IotsitewiseAccessPolicyAccessPolicyResourceProject {
   /**
@@ -600,91 +440,11 @@ export interface IotsitewiseAccessPolicyAccessPolicyResourceProject {
 }
 
 export function iotsitewiseAccessPolicyAccessPolicyResourceProjectToTerraform(struct?: IotsitewiseAccessPolicyAccessPolicyResourceProject | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-  }
+  return iotsitewiseAccessPolicyAccessPolicyIdentityUserToTerraform(struct);
 }
-
 
 export function iotsitewiseAccessPolicyAccessPolicyResourceProjectToHclTerraform(struct?: IotsitewiseAccessPolicyAccessPolicyResourceProject | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotsitewiseAccessPolicyAccessPolicyResourceProjectOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotsitewiseAccessPolicyAccessPolicyResourceProject | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotsitewiseAccessPolicyAccessPolicyResourceProject | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._id = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._id = value.id;
-    }
-  }
-
-  // id - computed: true, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
+  return iotsitewiseAccessPolicyAccessPolicyIdentityUserToHclTerraform(struct);
 }
 export interface IotsitewiseAccessPolicyAccessPolicyResource {
   /**
@@ -707,8 +467,8 @@ export function iotsitewiseAccessPolicyAccessPolicyResourceToTerraform(struct?: 
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    portal: iotsitewiseAccessPolicyAccessPolicyResourcePortalToTerraform(struct!.portal),
-    project: iotsitewiseAccessPolicyAccessPolicyResourceProjectToTerraform(struct!.project),
+    portal: iotsitewiseAccessPolicyAccessPolicyIdentityUserToTerraform(struct!.portal),
+    project: iotsitewiseAccessPolicyAccessPolicyIdentityUserToTerraform(struct!.project),
   }
 }
 
@@ -720,16 +480,16 @@ export function iotsitewiseAccessPolicyAccessPolicyResourceToHclTerraform(struct
   }
   const attrs = {
     portal: {
-      value: iotsitewiseAccessPolicyAccessPolicyResourcePortalToHclTerraform(struct!.portal),
+      value: iotsitewiseAccessPolicyAccessPolicyIdentityUserToHclTerraform(struct!.portal),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotsitewiseAccessPolicyAccessPolicyResourcePortal",
+      storageClassType: "IotsitewiseAccessPolicyAccessPolicyIdentityUser",
     },
     project: {
-      value: iotsitewiseAccessPolicyAccessPolicyResourceProjectToHclTerraform(struct!.project),
+      value: iotsitewiseAccessPolicyAccessPolicyIdentityUserToHclTerraform(struct!.project),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotsitewiseAccessPolicyAccessPolicyResourceProject",
+      storageClassType: "IotsitewiseAccessPolicyAccessPolicyIdentityUser",
     },
   };
 
@@ -786,7 +546,7 @@ export class IotsitewiseAccessPolicyAccessPolicyResourceOutputReference extends 
   }
 
   // portal - computed: true, optional: true, required: false
-  private _portal = new IotsitewiseAccessPolicyAccessPolicyResourcePortalOutputReference(this, "portal");
+  private _portal = new IotsitewiseAccessPolicyAccessPolicyIdentityUserOutputReference(this, "portal");
   public get portal() {
     return this._portal;
   }
@@ -797,12 +557,12 @@ export class IotsitewiseAccessPolicyAccessPolicyResourceOutputReference extends 
     this._portal.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get portalInput() {
+  public get portalInput(): IotsitewiseAccessPolicyAccessPolicyResourcePortal | cdktn.IResolvable | undefined {
     return this._portal.internalValue;
   }
 
   // project - computed: true, optional: true, required: false
-  private _project = new IotsitewiseAccessPolicyAccessPolicyResourceProjectOutputReference(this, "project");
+  private _project = new IotsitewiseAccessPolicyAccessPolicyIdentityUserOutputReference(this, "project");
   public get project() {
     return this._project;
   }
@@ -813,7 +573,7 @@ export class IotsitewiseAccessPolicyAccessPolicyResourceOutputReference extends 
     this._project.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get projectInput() {
+  public get projectInput(): IotsitewiseAccessPolicyAccessPolicyResourceProject | cdktn.IResolvable | undefined {
     return this._project.internalValue;
   }
 }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmb.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 datasynclocationsmb.NewDatasyncLocationSmb(scope Construct, id *string, config DatasyncLocationSmbConfig) DatasyncLocationSmb
 ```
@@ -585,7 +585,7 @@ func ResetUser()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmb.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 datasynclocationsmb.DatasyncLocationSmb_IsConstruct(x interface{}) *bool
 ```
@@ -617,7 +617,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmb.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 datasynclocationsmb.DatasyncLocationSmb_IsTerraformElement(x interface{}) *bool
 ```
@@ -631,7 +631,7 @@ datasynclocationsmb.DatasyncLocationSmb_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmb.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 datasynclocationsmb.DatasyncLocationSmb_IsTerraformResource(x interface{}) *bool
 ```
@@ -645,7 +645,7 @@ datasynclocationsmb.DatasyncLocationSmb_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmb.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 datasynclocationsmb.DatasyncLocationSmb_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1248,7 +1248,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbCmkSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 &datasynclocationsmb.DatasyncLocationSmbCmkSecretConfig {
 	KmsKeyArn: *string,
@@ -1284,7 +1284,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 &datasynclocationsmb.DatasyncLocationSmbConfig {
 	Connection: interface{},
@@ -1296,14 +1296,14 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb
 	Provisioners: *[]interface{},
 	AgentArns: *[]*string,
 	AuthenticationType: *string,
-	CmkSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationSmb.DatasyncLocationSmbCmkSecretConfig,
-	CustomSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationSmb.DatasyncLocationSmbCustomSecretConfig,
+	CmkSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationSmb.DatasyncLocationSmbCmkSecretConfig,
+	CustomSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationSmb.DatasyncLocationSmbCustomSecretConfig,
 	DnsIpAddresses: *[]*string,
 	Domain: *string,
 	KerberosKeytab: *string,
 	KerberosKrb5Conf: *string,
 	KerberosPrincipal: *string,
-	MountOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationSmb.DatasyncLocationSmbMountOptions,
+	MountOptions: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationSmb.DatasyncLocationSmbMountOptions,
 	Password: *string,
 	ServerHostname: *string,
 	Subdirectory: *string,
@@ -1634,7 +1634,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbCustomSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 &datasynclocationsmb.DatasyncLocationSmbCustomSecretConfig {
 	SecretAccessRoleArn: *string,
@@ -1684,7 +1684,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbManagedSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 &datasynclocationsmb.DatasyncLocationSmbManagedSecretConfig {
 
@@ -1697,7 +1697,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbMountOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 &datasynclocationsmb.DatasyncLocationSmbMountOptions {
 	Version: *string,
@@ -1731,7 +1731,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 &datasynclocationsmb.DatasyncLocationSmbTags {
 	Key: *string,
@@ -1783,7 +1783,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbCmkSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 datasynclocationsmb.NewDatasyncLocationSmbCmkSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationSmbCmkSecretConfigOutputReference
 ```
@@ -2072,7 +2072,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbCustomSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 datasynclocationsmb.NewDatasyncLocationSmbCustomSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationSmbCustomSecretConfigOutputReference
 ```
@@ -2379,7 +2379,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbManagedSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 datasynclocationsmb.NewDatasyncLocationSmbManagedSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationSmbManagedSecretConfigOutputReference
 ```
@@ -2639,7 +2639,7 @@ func InternalValue() DatasyncLocationSmbManagedSecretConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbMountOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 datasynclocationsmb.NewDatasyncLocationSmbMountOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationSmbMountOptionsOutputReference
 ```
@@ -2917,7 +2917,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 datasynclocationsmb.NewDatasyncLocationSmbTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatasyncLocationSmbTagsList
 ```
@@ -3077,7 +3077,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationSmb.DatasyncLocationSmbTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationsmb"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationsmb"
 
 datasynclocationsmb.NewDatasyncLocationSmbTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatasyncLocationSmbTagsOutputReference
 ```

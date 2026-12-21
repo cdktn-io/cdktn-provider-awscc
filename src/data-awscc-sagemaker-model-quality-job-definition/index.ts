@@ -235,55 +235,11 @@ export interface DataAwsccSagemakerModelQualityJobDefinitionModelQualityBaseline
 }
 
 export function dataAwsccSagemakerModelQualityJobDefinitionModelQualityBaselineConfigConstraintsResourceToTerraform(struct?: DataAwsccSagemakerModelQualityJobDefinitionModelQualityBaselineConfigConstraintsResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerModelQualityJobDefinitionModelQualityJobInputGroundTruthS3InputToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerModelQualityJobDefinitionModelQualityBaselineConfigConstraintsResourceToHclTerraform(struct?: DataAwsccSagemakerModelQualityJobDefinitionModelQualityBaselineConfigConstraintsResource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerModelQualityJobDefinitionModelQualityBaselineConfigConstraintsResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerModelQualityJobDefinitionModelQualityBaselineConfigConstraintsResource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerModelQualityJobDefinitionModelQualityBaselineConfigConstraintsResource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // s3_uri - computed: true, optional: false, required: false
-  public get s3Uri() {
-    return this.getStringAttribute('s3_uri');
-  }
+  return dataAwsccSagemakerModelQualityJobDefinitionModelQualityJobInputGroundTruthS3InputToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerModelQualityJobDefinitionModelQualityBaselineConfig {
 }
@@ -340,7 +296,7 @@ export class DataAwsccSagemakerModelQualityJobDefinitionModelQualityBaselineConf
   }
 
   // constraints_resource - computed: true, optional: false, required: false
-  private _constraintsResource = new DataAwsccSagemakerModelQualityJobDefinitionModelQualityBaselineConfigConstraintsResourceOutputReference(this, "constraints_resource");
+  private _constraintsResource = new DataAwsccSagemakerModelQualityJobDefinitionModelQualityJobInputGroundTruthS3InputOutputReference(this, "constraints_resource");
   public get constraintsResource() {
     return this._constraintsResource;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerCoreNetworkPrefixListAssociation.DataAwsccNetworkmanagerCoreNetworkPrefixListAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagercorenetworkprefixlistassociation"
 
 dataawsccnetworkmanagercorenetworkprefixlistassociation.NewDataAwsccNetworkmanagerCoreNetworkPrefixListAssociation(scope Construct, id *string, config DataAwsccNetworkmanagerCoreNetworkPrefixListAssociationConfig) DataAwsccNetworkmanagerCoreNetworkPrefixListAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerCoreNetworkPrefixListAssociation.DataAwsccNetworkmanagerCoreNetworkPrefixListAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagercorenetworkprefixlistassociation"
 
 dataawsccnetworkmanagercorenetworkprefixlistassociation.DataAwsccNetworkmanagerCoreNetworkPrefixListAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerCoreNetworkPrefixListAssociation.DataAwsccNetworkmanagerCoreNetworkPrefixListAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagercorenetworkprefixlistassociation"
 
 dataawsccnetworkmanagercorenetworkprefixlistassociation.DataAwsccNetworkmanagerCoreNetworkPrefixListAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworkmanagercorenetworkprefixlistassociation.DataAwsccNetworkmanagerC
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerCoreNetworkPrefixListAssociation.DataAwsccNetworkmanagerCoreNetworkPrefixListAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagercorenetworkprefixlistassociation"
 
 dataawsccnetworkmanagercorenetworkprefixlistassociation.DataAwsccNetworkmanagerCoreNetworkPrefixListAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworkmanagercorenetworkprefixlistassociation.DataAwsccNetworkmanagerC
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerCoreNetworkPrefixListAssociation.DataAwsccNetworkmanagerCoreNetworkPrefixListAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagercorenetworkprefixlistassociation"
 
 dataawsccnetworkmanagercorenetworkprefixlistassociation.DataAwsccNetworkmanagerCoreNetworkPrefixListAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerCoreNetworkPrefixListAssociation.DataAwsccNetworkmanagerCoreNetworkPrefixListAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccnetworkmanagercorenetworkprefixlistassociation"
 
 &dataawsccnetworkmanagercorenetworkprefixlistassociation.DataAwsccNetworkmanagerCoreNetworkPrefixListAssociationConfig {
 	Connection: interface{},

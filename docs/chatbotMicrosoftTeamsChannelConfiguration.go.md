@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotmicrosoftteamschannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotmicrosoftteamschannelconfiguration"
 
 chatbotmicrosoftteamschannelconfiguration.NewChatbotMicrosoftTeamsChannelConfiguration(scope Construct, id *string, config ChatbotMicrosoftTeamsChannelConfigurationConfig) ChatbotMicrosoftTeamsChannelConfiguration
 ```
@@ -497,7 +497,7 @@ func ResetUserRoleRequired()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotmicrosoftteamschannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotmicrosoftteamschannelconfiguration"
 
 chatbotmicrosoftteamschannelconfiguration.ChatbotMicrosoftTeamsChannelConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotmicrosoftteamschannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotmicrosoftteamschannelconfiguration"
 
 chatbotmicrosoftteamschannelconfiguration.ChatbotMicrosoftTeamsChannelConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ chatbotmicrosoftteamschannelconfiguration.ChatbotMicrosoftTeamsChannelConfigurat
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotmicrosoftteamschannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotmicrosoftteamschannelconfiguration"
 
 chatbotmicrosoftteamschannelconfiguration.ChatbotMicrosoftTeamsChannelConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ chatbotmicrosoftteamschannelconfiguration.ChatbotMicrosoftTeamsChannelConfigurat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotmicrosoftteamschannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotmicrosoftteamschannelconfiguration"
 
 chatbotmicrosoftteamschannelconfiguration.ChatbotMicrosoftTeamsChannelConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1072,7 +1072,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotmicrosoftteamschannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotmicrosoftteamschannelconfiguration"
 
 &chatbotmicrosoftteamschannelconfiguration.ChatbotMicrosoftTeamsChannelConfigurationConfig {
 	Connection: interface{},
@@ -1370,7 +1370,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotmicrosoftteamschannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotmicrosoftteamschannelconfiguration"
 
 &chatbotmicrosoftteamschannelconfiguration.ChatbotMicrosoftTeamsChannelConfigurationTags {
 	Key: *string,
@@ -1418,7 +1418,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotmicrosoftteamschannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotmicrosoftteamschannelconfiguration"
 
 chatbotmicrosoftteamschannelconfiguration.NewChatbotMicrosoftTeamsChannelConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChatbotMicrosoftTeamsChannelConfigurationTagsList
 ```
@@ -1578,7 +1578,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chatbotmicrosoftteamschannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotmicrosoftteamschannelconfiguration"
 
 chatbotmicrosoftteamschannelconfiguration.NewChatbotMicrosoftTeamsChannelConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChatbotMicrosoftTeamsChannelConfigurationTagsOutputReference
 ```

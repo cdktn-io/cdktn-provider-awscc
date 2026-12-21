@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMskConfiguration.DataAwsccMskConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskconfiguration"
 
 dataawsccmskconfiguration.NewDataAwsccMskConfiguration(scope Construct, id *string, config DataAwsccMskConfigurationConfig) DataAwsccMskConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMskConfiguration.DataAwsccMskConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskconfiguration"
 
 dataawsccmskconfiguration.DataAwsccMskConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMskConfiguration.DataAwsccMskConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskconfiguration"
 
 dataawsccmskconfiguration.DataAwsccMskConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmskconfiguration.DataAwsccMskConfiguration_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMskConfiguration.DataAwsccMskConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskconfiguration"
 
 dataawsccmskconfiguration.DataAwsccMskConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmskconfiguration.DataAwsccMskConfiguration_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMskConfiguration.DataAwsccMskConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskconfiguration"
 
 dataawsccmskconfiguration.DataAwsccMskConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMskConfiguration.DataAwsccMskConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskconfiguration"
 
 &dataawsccmskconfiguration.DataAwsccMskConfigurationConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMskConfiguration.DataAwsccMskConfigurationLatestRevision.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskconfiguration"
 
 &dataawsccmskconfiguration.DataAwsccMskConfigurationLatestRevision {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskconfigu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMskConfiguration.DataAwsccMskConfigurationLatestRevisionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskconfiguration"
 
 dataawsccmskconfiguration.NewDataAwsccMskConfigurationLatestRevisionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMskConfigurationLatestRevisionOutputReference
 ```

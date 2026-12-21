@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbPeeringConnection.OdbOdbPeeringConnection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbpeeringconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbpeeringconnection"
 
 odbodbpeeringconnection.NewOdbOdbPeeringConnection(scope Construct, id *string, config OdbOdbPeeringConnectionConfig) OdbOdbPeeringConnection
 ```
@@ -490,7 +490,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.odbOdbPeeringConnection.OdbOdbPeeringConnection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbpeeringconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbpeeringconnection"
 
 odbodbpeeringconnection.OdbOdbPeeringConnection_IsConstruct(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.odbOdbPeeringConnection.OdbOdbPeeringConnection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbpeeringconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbpeeringconnection"
 
 odbodbpeeringconnection.OdbOdbPeeringConnection_IsTerraformElement(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ odbodbpeeringconnection.OdbOdbPeeringConnection_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.odbOdbPeeringConnection.OdbOdbPeeringConnection.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbpeeringconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbpeeringconnection"
 
 odbodbpeeringconnection.OdbOdbPeeringConnection_IsTerraformResource(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ odbodbpeeringconnection.OdbOdbPeeringConnection_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.odbOdbPeeringConnection.OdbOdbPeeringConnection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbpeeringconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbpeeringconnection"
 
 odbodbpeeringconnection.OdbOdbPeeringConnection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -977,7 +977,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbPeeringConnection.OdbOdbPeeringConnectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbpeeringconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbpeeringconnection"
 
 &odbodbpeeringconnection.OdbOdbPeeringConnectionConfig {
 	Connection: interface{},
@@ -1175,7 +1175,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.odbOdbPeeringConnection.OdbOdbPeeringConnectionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbpeeringconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbpeeringconnection"
 
 &odbodbpeeringconnection.OdbOdbPeeringConnectionTags {
 	Key: *string,
@@ -1229,7 +1229,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbPeeringConnection.OdbOdbPeeringConnectionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbpeeringconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbpeeringconnection"
 
 odbodbpeeringconnection.NewOdbOdbPeeringConnectionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OdbOdbPeeringConnectionTagsList
 ```
@@ -1389,7 +1389,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbPeeringConnection.OdbOdbPeeringConnectionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/odbodbpeeringconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbodbpeeringconnection"
 
 odbodbpeeringconnection.NewOdbOdbPeeringConnectionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OdbOdbPeeringConnectionTagsOutputReference
 ```

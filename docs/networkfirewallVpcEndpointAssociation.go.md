@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpcendpointassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallvpcendpointassociation"
 
 networkfirewallvpcendpointassociation.NewNetworkfirewallVpcEndpointAssociation(scope Construct, id *string, config NetworkfirewallVpcEndpointAssociationConfig) NetworkfirewallVpcEndpointAssociation
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpcendpointassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallvpcendpointassociation"
 
 networkfirewallvpcendpointassociation.NetworkfirewallVpcEndpointAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpcendpointassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallvpcendpointassociation"
 
 networkfirewallvpcendpointassociation.NetworkfirewallVpcEndpointAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ networkfirewallvpcendpointassociation.NetworkfirewallVpcEndpointAssociation_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpcendpointassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallvpcendpointassociation"
 
 networkfirewallvpcendpointassociation.NetworkfirewallVpcEndpointAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ networkfirewallvpcendpointassociation.NetworkfirewallVpcEndpointAssociation_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpcendpointassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallvpcendpointassociation"
 
 networkfirewallvpcendpointassociation.NetworkfirewallVpcEndpointAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -918,7 +918,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpcendpointassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallvpcendpointassociation"
 
 &networkfirewallvpcendpointassociation.NetworkfirewallVpcEndpointAssociationConfig {
 	Connection: interface{},
@@ -929,7 +929,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpce
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	FirewallArn: *string,
-	SubnetMapping: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociationSubnetMapping,
+	SubnetMapping: github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociationSubnetMapping,
 	VpcId: *string,
 	Description: *string,
 	Tags: interface{},
@@ -1092,7 +1092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociationSubnetMapping.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpcendpointassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallvpcendpointassociation"
 
 &networkfirewallvpcendpointassociation.NetworkfirewallVpcEndpointAssociationSubnetMapping {
 	SubnetId: *string,
@@ -1142,7 +1142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpcendpointassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallvpcendpointassociation"
 
 &networkfirewallvpcendpointassociation.NetworkfirewallVpcEndpointAssociationTags {
 	Key: *string,
@@ -1190,7 +1190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociationSubnetMappingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpcendpointassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallvpcendpointassociation"
 
 networkfirewallvpcendpointassociation.NewNetworkfirewallVpcEndpointAssociationSubnetMappingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NetworkfirewallVpcEndpointAssociationSubnetMappingOutputReference
 ```
@@ -1490,7 +1490,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpcendpointassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallvpcendpointassociation"
 
 networkfirewallvpcendpointassociation.NewNetworkfirewallVpcEndpointAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkfirewallVpcEndpointAssociationTagsList
 ```
@@ -1650,7 +1650,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkfirewallVpcEndpointAssociation.NetworkfirewallVpcEndpointAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkfirewallvpcendpointassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkfirewall/v3/networkfirewallvpcendpointassociation"
 
 networkfirewallvpcendpointassociation.NewNetworkfirewallVpcEndpointAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkfirewallVpcEndpointAssociationTagsOutputReference
 ```

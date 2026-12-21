@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsrecoveryplan"
 
 drsrecoveryplan.NewDrsRecoveryPlan(scope Construct, id *string, config DrsRecoveryPlanConfig) DrsRecoveryPlan
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlan.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsrecoveryplan"
 
 drsrecoveryplan.DrsRecoveryPlan_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlan.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsrecoveryplan"
 
 drsrecoveryplan.DrsRecoveryPlan_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ drsrecoveryplan.DrsRecoveryPlan_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlan.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsrecoveryplan"
 
 drsrecoveryplan.DrsRecoveryPlan_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ drsrecoveryplan.DrsRecoveryPlan_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlan.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsrecoveryplan"
 
 drsrecoveryplan.DrsRecoveryPlan_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -883,7 +883,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsrecoveryplan"
 
 &drsrecoveryplan.DrsRecoveryPlanConfig {
 	Connection: interface{},
@@ -1033,7 +1033,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsrecoveryplan"
 
 &drsrecoveryplan.DrsRecoveryPlanTags {
 	Key: *string,
@@ -1081,7 +1081,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsrecoveryplan"
 
 drsrecoveryplan.NewDrsRecoveryPlanTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DrsRecoveryPlanTagsList
 ```
@@ -1241,7 +1241,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/drsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsrecoveryplan"
 
 drsrecoveryplan.NewDrsRecoveryPlanTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DrsRecoveryPlanTagsOutputReference
 ```

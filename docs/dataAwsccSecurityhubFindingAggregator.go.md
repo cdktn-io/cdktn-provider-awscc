@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubFindingAggregator.DataAwsccSecurityhubFindingAggregator.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhubfindingaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhubfindingaggregator"
 
 dataawsccsecurityhubfindingaggregator.NewDataAwsccSecurityhubFindingAggregator(scope Construct, id *string, config DataAwsccSecurityhubFindingAggregatorConfig) DataAwsccSecurityhubFindingAggregator
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecurityhubFindingAggregator.DataAwsccSecurityhubFindingAggregator.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhubfindingaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhubfindingaggregator"
 
 dataawsccsecurityhubfindingaggregator.DataAwsccSecurityhubFindingAggregator_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecurityhubFindingAggregator.DataAwsccSecurityhubFindingAggregator.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhubfindingaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhubfindingaggregator"
 
 dataawsccsecurityhubfindingaggregator.DataAwsccSecurityhubFindingAggregator_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecurityhubfindingaggregator.DataAwsccSecurityhubFindingAggregator_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecurityhubFindingAggregator.DataAwsccSecurityhubFindingAggregator.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhubfindingaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhubfindingaggregator"
 
 dataawsccsecurityhubfindingaggregator.DataAwsccSecurityhubFindingAggregator_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecurityhubfindingaggregator.DataAwsccSecurityhubFindingAggregator_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecurityhubFindingAggregator.DataAwsccSecurityhubFindingAggregator.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhubfindingaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhubfindingaggregator"
 
 dataawsccsecurityhubfindingaggregator.DataAwsccSecurityhubFindingAggregator_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityhubFindingAggregator.DataAwsccSecurityhubFindingAggregatorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityhubfindingaggregator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecurityhubfindingaggregator"
 
 &dataawsccsecurityhubfindingaggregator.DataAwsccSecurityhubFindingAggregatorConfig {
 	Connection: interface{},

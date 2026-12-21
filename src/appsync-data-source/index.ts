@@ -1224,120 +1224,11 @@ export interface AppsyncDataSourceOpenSearchServiceConfig {
 }
 
 export function appsyncDataSourceOpenSearchServiceConfigToTerraform(struct?: AppsyncDataSourceOpenSearchServiceConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    aws_region: cdktn.stringToTerraform(struct!.awsRegion),
-    endpoint: cdktn.stringToTerraform(struct!.endpoint),
-  }
+  return appsyncDataSourceElasticsearchConfigToTerraform(struct);
 }
-
 
 export function appsyncDataSourceOpenSearchServiceConfigToHclTerraform(struct?: AppsyncDataSourceOpenSearchServiceConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    aws_region: {
-      value: cdktn.stringToHclTerraform(struct!.awsRegion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.endpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppsyncDataSourceOpenSearchServiceConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppsyncDataSourceOpenSearchServiceConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awsRegion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awsRegion = this._awsRegion;
-    }
-    if (this._endpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endpoint = this._endpoint;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppsyncDataSourceOpenSearchServiceConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awsRegion = undefined;
-      this._endpoint = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awsRegion = value.awsRegion;
-      this._endpoint = value.endpoint;
-    }
-  }
-
-  // aws_region - computed: true, optional: true, required: false
-  private _awsRegion?: string; 
-  public get awsRegion() {
-    return this.getStringAttribute('aws_region');
-  }
-  public set awsRegion(value: string) {
-    this._awsRegion = value;
-  }
-  public resetAwsRegion() {
-    this._awsRegion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awsRegionInput() {
-    return this._awsRegion;
-  }
-
-  // endpoint - computed: true, optional: true, required: false
-  private _endpoint?: string; 
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
-  public set endpoint(value: string) {
-    this._endpoint = value;
-  }
-  public resetEndpoint() {
-    this._endpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endpointInput() {
-    return this._endpoint;
-  }
+  return appsyncDataSourceElasticsearchConfigToHclTerraform(struct);
 }
 export interface AppsyncDataSourceRelationalDatabaseConfigRdsHttpEndpointConfig {
   /**
@@ -1926,7 +1817,7 @@ export class AppsyncDataSource extends cdktn.TerraformResource {
   }
 
   // open_search_service_config - computed: true, optional: true, required: false
-  private _openSearchServiceConfig = new AppsyncDataSourceOpenSearchServiceConfigOutputReference(this, "open_search_service_config");
+  private _openSearchServiceConfig = new AppsyncDataSourceElasticsearchConfigOutputReference(this, "open_search_service_config");
   public get openSearchServiceConfig() {
     return this._openSearchServiceConfig;
   }
@@ -1937,7 +1828,7 @@ export class AppsyncDataSource extends cdktn.TerraformResource {
     this._openSearchServiceConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get openSearchServiceConfigInput() {
+  public get openSearchServiceConfigInput(): AppsyncDataSourceOpenSearchServiceConfig | cdktn.IResolvable | undefined {
     return this._openSearchServiceConfig.internalValue;
   }
 
@@ -2001,7 +1892,7 @@ export class AppsyncDataSource extends cdktn.TerraformResource {
       lambda_config: appsyncDataSourceLambdaConfigToTerraform(this._lambdaConfig.internalValue),
       metrics_config: cdktn.stringToTerraform(this._metricsConfig),
       name: cdktn.stringToTerraform(this._name),
-      open_search_service_config: appsyncDataSourceOpenSearchServiceConfigToTerraform(this._openSearchServiceConfig.internalValue),
+      open_search_service_config: appsyncDataSourceElasticsearchConfigToTerraform(this._openSearchServiceConfig.internalValue),
       relational_database_config: appsyncDataSourceRelationalDatabaseConfigToTerraform(this._relationalDatabaseConfig.internalValue),
       service_role_arn: cdktn.stringToTerraform(this._serviceRoleArn),
       type: cdktn.stringToTerraform(this._type),
@@ -2065,10 +1956,10 @@ export class AppsyncDataSource extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       open_search_service_config: {
-        value: appsyncDataSourceOpenSearchServiceConfigToHclTerraform(this._openSearchServiceConfig.internalValue),
+        value: appsyncDataSourceElasticsearchConfigToHclTerraform(this._openSearchServiceConfig.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "AppsyncDataSourceOpenSearchServiceConfig",
+        storageClassType: "AppsyncDataSourceElasticsearchConfig",
       },
       relational_database_config: {
         value: appsyncDataSourceRelationalDatabaseConfigToHclTerraform(this._relationalDatabaseConfig.internalValue),

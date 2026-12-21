@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublisher.DataAwsccAgentregistryPublisher.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublisher"
 
 dataawsccagentregistrypublisher.NewDataAwsccAgentregistryPublisher(scope Construct, id *string, config DataAwsccAgentregistryPublisherConfig) DataAwsccAgentregistryPublisher
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublisher.DataAwsccAgentregistryPublisher.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublisher"
 
 dataawsccagentregistrypublisher.DataAwsccAgentregistryPublisher_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublisher.DataAwsccAgentregistryPublisher.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublisher"
 
 dataawsccagentregistrypublisher.DataAwsccAgentregistryPublisher_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccagentregistrypublisher.DataAwsccAgentregistryPublisher_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublisher.DataAwsccAgentregistryPublisher.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublisher"
 
 dataawsccagentregistrypublisher.DataAwsccAgentregistryPublisher_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccagentregistrypublisher.DataAwsccAgentregistryPublisher_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublisher.DataAwsccAgentregistryPublisher.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublisher"
 
 dataawsccagentregistrypublisher.DataAwsccAgentregistryPublisher_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublisher.DataAwsccAgentregistryPublisherConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublisher"
 
 &dataawsccagentregistrypublisher.DataAwsccAgentregistryPublisherConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublisher.DataAwsccAgentregistryPublisherTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublisher"
 
 &dataawsccagentregistrypublisher.DataAwsccAgentregistryPublisherTags {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublisher.DataAwsccAgentregistryPublisherValue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublisher"
 
 &dataawsccagentregistrypublisher.DataAwsccAgentregistryPublisherValue {
 
@@ -837,7 +837,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregis
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublisher.DataAwsccAgentregistryPublisherTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublisher"
 
 dataawsccagentregistrypublisher.NewDataAwsccAgentregistryPublisherTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAgentregistryPublisherTagsList
 ```
@@ -986,7 +986,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublisher.DataAwsccAgentregistryPublisherTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublisher"
 
 dataawsccagentregistrypublisher.NewDataAwsccAgentregistryPublisherTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAgentregistryPublisherTagsOutputReference
 ```
@@ -1275,7 +1275,7 @@ func InternalValue() DataAwsccAgentregistryPublisherTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublisher.DataAwsccAgentregistryPublisherValueOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccagentregistrypublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/dataawsccagentregistrypublisher"
 
 dataawsccagentregistrypublisher.NewDataAwsccAgentregistryPublisherValueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAgentregistryPublisherValueOutputReference
 ```

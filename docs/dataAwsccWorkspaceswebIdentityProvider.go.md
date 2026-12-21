@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebIdentityProvider.DataAwsccWorkspaceswebIdentityProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebidentityprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebidentityprovider"
 
 dataawsccworkspaceswebidentityprovider.NewDataAwsccWorkspaceswebIdentityProvider(scope Construct, id *string, config DataAwsccWorkspaceswebIdentityProviderConfig) DataAwsccWorkspaceswebIdentityProvider
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebIdentityProvider.DataAwsccWorkspaceswebIdentityProvider.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebidentityprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebidentityprovider"
 
 dataawsccworkspaceswebidentityprovider.DataAwsccWorkspaceswebIdentityProvider_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebIdentityProvider.DataAwsccWorkspaceswebIdentityProvider.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebidentityprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebidentityprovider"
 
 dataawsccworkspaceswebidentityprovider.DataAwsccWorkspaceswebIdentityProvider_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccworkspaceswebidentityprovider.DataAwsccWorkspaceswebIdentityProvider_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebIdentityProvider.DataAwsccWorkspaceswebIdentityProvider.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebidentityprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebidentityprovider"
 
 dataawsccworkspaceswebidentityprovider.DataAwsccWorkspaceswebIdentityProvider_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccworkspaceswebidentityprovider.DataAwsccWorkspaceswebIdentityProvider_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebIdentityProvider.DataAwsccWorkspaceswebIdentityProvider.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebidentityprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebidentityprovider"
 
 dataawsccworkspaceswebidentityprovider.DataAwsccWorkspaceswebIdentityProvider_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebIdentityProvider.DataAwsccWorkspaceswebIdentityProviderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebidentityprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebidentityprovider"
 
 &dataawsccworkspaceswebidentityprovider.DataAwsccWorkspaceswebIdentityProviderConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebIdentityProvider.DataAwsccWorkspaceswebIdentityProviderTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebidentityprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebidentityprovider"
 
 &dataawsccworkspaceswebidentityprovider.DataAwsccWorkspaceswebIdentityProviderTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaces
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebIdentityProvider.DataAwsccWorkspaceswebIdentityProviderTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebidentityprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebidentityprovider"
 
 dataawsccworkspaceswebidentityprovider.NewDataAwsccWorkspaceswebIdentityProviderTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWorkspaceswebIdentityProviderTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebIdentityProvider.DataAwsccWorkspaceswebIdentityProviderTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspaceswebidentityprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesweb/v3/dataawsccworkspaceswebidentityprovider"
 
 dataawsccworkspaceswebidentityprovider.NewDataAwsccWorkspaceswebIdentityProviderTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWorkspaceswebIdentityProviderTagsOutputReference
 ```

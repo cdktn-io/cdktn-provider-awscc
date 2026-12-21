@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPermission.QbusinessPermission.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesspermission"
 
 qbusinesspermission.NewQbusinessPermission(scope Construct, id *string, config QbusinessPermissionConfig) QbusinessPermission
 ```
@@ -455,7 +455,7 @@ func ResetConditions()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.qbusinessPermission.QbusinessPermission.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesspermission"
 
 qbusinesspermission.QbusinessPermission_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.qbusinessPermission.QbusinessPermission.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesspermission"
 
 qbusinesspermission.QbusinessPermission_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ qbusinesspermission.QbusinessPermission_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.qbusinessPermission.QbusinessPermission.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesspermission"
 
 qbusinesspermission.QbusinessPermission_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ qbusinesspermission.QbusinessPermission_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.qbusinessPermission.QbusinessPermission.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesspermission"
 
 qbusinesspermission.QbusinessPermission_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -865,7 +865,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessPermission.QbusinessPermissionConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesspermission"
 
 &qbusinesspermission.QbusinessPermissionConditions {
 	ConditionKey: *string,
@@ -925,7 +925,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessPermission.QbusinessPermissionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesspermission"
 
 &qbusinesspermission.QbusinessPermissionConfig {
 	Connection: interface{},
@@ -1099,7 +1099,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPermission.QbusinessPermissionConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesspermission"
 
 qbusinesspermission.NewQbusinessPermissionConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QbusinessPermissionConditionsList
 ```
@@ -1259,7 +1259,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessPermission.QbusinessPermissionConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesspermission"
 
 qbusinesspermission.NewQbusinessPermissionConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QbusinessPermissionConditionsOutputReference
 ```

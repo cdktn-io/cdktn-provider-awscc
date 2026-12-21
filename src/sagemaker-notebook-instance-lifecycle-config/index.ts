@@ -45,113 +45,11 @@ export interface SagemakerNotebookInstanceLifecycleConfigOnCreate {
 }
 
 export function sagemakerNotebookInstanceLifecycleConfigOnCreateToTerraform(struct?: SagemakerNotebookInstanceLifecycleConfigOnCreate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-  }
+  return sagemakerNotebookInstanceLifecycleConfigOnStartToTerraform(struct);
 }
-
 
 export function sagemakerNotebookInstanceLifecycleConfigOnCreateToHclTerraform(struct?: SagemakerNotebookInstanceLifecycleConfigOnCreate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerNotebookInstanceLifecycleConfigOnCreateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerNotebookInstanceLifecycleConfigOnCreate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerNotebookInstanceLifecycleConfigOnCreate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-    }
-  }
-
-  // content - computed: true, optional: true, required: false
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  public resetContent() {
-    this._content = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-}
-
-export class SagemakerNotebookInstanceLifecycleConfigOnCreateList extends cdktn.ComplexList {
-  public internalValue? : SagemakerNotebookInstanceLifecycleConfigOnCreate[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerNotebookInstanceLifecycleConfigOnCreateOutputReference {
-    return new SagemakerNotebookInstanceLifecycleConfigOnCreateOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerNotebookInstanceLifecycleConfigOnStartToHclTerraform(struct);
 }
 export interface SagemakerNotebookInstanceLifecycleConfigOnStart {
   /**
@@ -511,7 +409,7 @@ export class SagemakerNotebookInstanceLifecycleConfig extends cdktn.TerraformRes
   }
 
   // on_create - computed: true, optional: true, required: false
-  private _onCreate = new SagemakerNotebookInstanceLifecycleConfigOnCreateList(this, "on_create", false);
+  private _onCreate = new SagemakerNotebookInstanceLifecycleConfigOnStartList(this, "on_create", false);
   public get onCreate() {
     return this._onCreate;
   }
@@ -522,7 +420,7 @@ export class SagemakerNotebookInstanceLifecycleConfig extends cdktn.TerraformRes
     this._onCreate.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get onCreateInput() {
+  public get onCreateInput(): SagemakerNotebookInstanceLifecycleConfigOnCreate[] | cdktn.IResolvable | undefined {
     return this._onCreate.internalValue;
   }
 
@@ -565,7 +463,7 @@ export class SagemakerNotebookInstanceLifecycleConfig extends cdktn.TerraformRes
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
       notebook_instance_lifecycle_config_name: cdktn.stringToTerraform(this._notebookInstanceLifecycleConfigName),
-      on_create: cdktn.listMapper(sagemakerNotebookInstanceLifecycleConfigOnCreateToTerraform, false)(this._onCreate.internalValue),
+      on_create: cdktn.listMapper(sagemakerNotebookInstanceLifecycleConfigOnStartToTerraform, false)(this._onCreate.internalValue),
       on_start: cdktn.listMapper(sagemakerNotebookInstanceLifecycleConfigOnStartToTerraform, false)(this._onStart.internalValue),
       tags: cdktn.listMapper(sagemakerNotebookInstanceLifecycleConfigTagsToTerraform, false)(this._tags.internalValue),
     };
@@ -580,10 +478,10 @@ export class SagemakerNotebookInstanceLifecycleConfig extends cdktn.TerraformRes
         storageClassType: "string",
       },
       on_create: {
-        value: cdktn.listMapperHcl(sagemakerNotebookInstanceLifecycleConfigOnCreateToHclTerraform, false)(this._onCreate.internalValue),
+        value: cdktn.listMapperHcl(sagemakerNotebookInstanceLifecycleConfigOnStartToHclTerraform, false)(this._onCreate.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "SagemakerNotebookInstanceLifecycleConfigOnCreateList",
+        storageClassType: "SagemakerNotebookInstanceLifecycleConfigOnStartList",
       },
       on_start: {
         value: cdktn.listMapperHcl(sagemakerNotebookInstanceLifecycleConfigOnStartToHclTerraform, false)(this._onStart.internalValue),

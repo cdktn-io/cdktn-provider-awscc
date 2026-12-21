@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBase(scope Construct, id *string, config QuicksightKnowledgeBaseConfig) QuicksightKnowledgeBase
 ```
@@ -549,7 +549,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBase.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.QuicksightKnowledgeBase_IsConstruct(x interface{}) *bool
 ```
@@ -581,7 +581,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBase.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.QuicksightKnowledgeBase_IsTerraformElement(x interface{}) *bool
 ```
@@ -595,7 +595,7 @@ quicksightknowledgebase.QuicksightKnowledgeBase_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBase.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.QuicksightKnowledgeBase_IsTerraformResource(x interface{}) *bool
 ```
@@ -609,7 +609,7 @@ quicksightknowledgebase.QuicksightKnowledgeBase_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBase.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.QuicksightKnowledgeBase_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1201,7 +1201,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseAccessControlConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 &quicksightknowledgebase.QuicksightKnowledgeBaseAccessControlConfiguration {
 	IsAclEnabled: interface{},
@@ -1233,7 +1233,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 &quicksightknowledgebase.QuicksightKnowledgeBaseConfig {
 	Connection: interface{},
@@ -1245,13 +1245,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledge
 	Provisioners: *[]interface{},
 	AwsAccountId: *string,
 	DataSourceArn: *string,
-	KnowledgeBaseConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightKnowledgeBase.QuicksightKnowledgeBaseKnowledgeBaseConfiguration,
+	KnowledgeBaseConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightKnowledgeBase.QuicksightKnowledgeBaseKnowledgeBaseConfiguration,
 	KnowledgeBaseId: *string,
 	Name: *string,
-	AccessControlConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightKnowledgeBase.QuicksightKnowledgeBaseAccessControlConfiguration,
+	AccessControlConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightKnowledgeBase.QuicksightKnowledgeBaseAccessControlConfiguration,
 	Description: *string,
 	IsEmailNotificationOptedForIngestionFailures: interface{},
-	MediaExtractionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfiguration,
+	MediaExtractionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfiguration,
 	Permissions: interface{},
 	PrimaryOwnerArn: *string,
 	Tags: interface{},
@@ -1503,10 +1503,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseKnowledgeBaseConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 &quicksightknowledgebase.QuicksightKnowledgeBaseKnowledgeBaseConfiguration {
-	TemplateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightKnowledgeBase.QuicksightKnowledgeBaseKnowledgeBaseConfigurationTemplateConfiguration,
+	TemplateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightKnowledgeBase.QuicksightKnowledgeBaseKnowledgeBaseConfigurationTemplateConfiguration,
 }
 ```
 
@@ -1535,7 +1535,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseKnowledgeBaseConfigurationTemplateConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 &quicksightknowledgebase.QuicksightKnowledgeBaseKnowledgeBaseConfigurationTemplateConfiguration {
 	Template: *string,
@@ -1567,12 +1567,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 &quicksightknowledgebase.QuicksightKnowledgeBaseMediaExtractionConfiguration {
-	AudioExtractionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationAudioExtractionConfiguration,
-	ImageExtractionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationImageExtractionConfiguration,
-	VideoExtractionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationVideoExtractionConfiguration,
+	AudioExtractionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationAudioExtractionConfiguration,
+	ImageExtractionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationImageExtractionConfiguration,
+	VideoExtractionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationVideoExtractionConfiguration,
 }
 ```
 
@@ -1627,7 +1627,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationAudioExtractionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 &quicksightknowledgebase.QuicksightKnowledgeBaseMediaExtractionConfigurationAudioExtractionConfiguration {
 	AudioExtractionStatus: *string,
@@ -1659,7 +1659,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationImageExtractionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 &quicksightknowledgebase.QuicksightKnowledgeBaseMediaExtractionConfigurationImageExtractionConfiguration {
 	ImageExtractionStatus: *string,
@@ -1691,7 +1691,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationVideoExtractionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 &quicksightknowledgebase.QuicksightKnowledgeBaseMediaExtractionConfigurationVideoExtractionConfiguration {
 	VideoExtractionStatus: *string,
@@ -1737,7 +1737,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBasePermissions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 &quicksightknowledgebase.QuicksightKnowledgeBasePermissions {
 	Actions: *[]*string,
@@ -1817,7 +1817,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 &quicksightknowledgebase.QuicksightKnowledgeBaseTags {
 	Key: *string,
@@ -1869,7 +1869,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseAccessControlConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBaseAccessControlConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightKnowledgeBaseAccessControlConfigurationOutputReference
 ```
@@ -2147,7 +2147,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseKnowledgeBaseConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBaseKnowledgeBaseConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightKnowledgeBaseKnowledgeBaseConfigurationOutputReference
 ```
@@ -2438,7 +2438,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseKnowledgeBaseConfigurationTemplateConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBaseKnowledgeBaseConfigurationTemplateConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightKnowledgeBaseKnowledgeBaseConfigurationTemplateConfigurationOutputReference
 ```
@@ -2716,7 +2716,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationAudioExtractionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBaseMediaExtractionConfigurationAudioExtractionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightKnowledgeBaseMediaExtractionConfigurationAudioExtractionConfigurationOutputReference
 ```
@@ -2994,7 +2994,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationImageExtractionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBaseMediaExtractionConfigurationImageExtractionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightKnowledgeBaseMediaExtractionConfigurationImageExtractionConfigurationOutputReference
 ```
@@ -3272,7 +3272,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBaseMediaExtractionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightKnowledgeBaseMediaExtractionConfigurationOutputReference
 ```
@@ -3647,7 +3647,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseMediaExtractionConfigurationVideoExtractionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBaseMediaExtractionConfigurationVideoExtractionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightKnowledgeBaseMediaExtractionConfigurationVideoExtractionConfigurationOutputReference
 ```
@@ -3954,7 +3954,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBasePermissionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBasePermissionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightKnowledgeBasePermissionsList
 ```
@@ -4114,7 +4114,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBasePermissionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBasePermissionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightKnowledgeBasePermissionsOutputReference
 ```
@@ -4468,7 +4468,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBaseTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightKnowledgeBaseTagsList
 ```
@@ -4628,7 +4628,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightKnowledgeBase.QuicksightKnowledgeBaseTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightknowledgebase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightknowledgebase"
 
 quicksightknowledgebase.NewQuicksightKnowledgeBaseTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightKnowledgeBaseTagsOutputReference
 ```

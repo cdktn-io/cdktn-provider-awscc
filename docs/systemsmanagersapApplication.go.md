@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 systemsmanagersapapplication.NewSystemsmanagersapApplication(scope Construct, id *string, config SystemsmanagersapApplicationConfig) SystemsmanagersapApplication
 ```
@@ -523,7 +523,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 systemsmanagersapapplication.SystemsmanagersapApplication_IsConstruct(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 systemsmanagersapapplication.SystemsmanagersapApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ systemsmanagersapapplication.SystemsmanagersapApplication_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplication.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 systemsmanagersapapplication.SystemsmanagersapApplication_IsTerraformResource(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ systemsmanagersapapplication.SystemsmanagersapApplication_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 systemsmanagersapapplication.SystemsmanagersapApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1032,7 +1032,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplicationComponentsInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 &systemsmanagersapapplication.SystemsmanagersapApplicationComponentsInfo {
 	ComponentType: *string,
@@ -1092,7 +1092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 &systemsmanagersapapplication.SystemsmanagersapApplicationConfig {
 	Connection: interface{},
@@ -1326,7 +1326,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplicationCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 &systemsmanagersapapplication.SystemsmanagersapApplicationCredentials {
 	CredentialType: *string,
@@ -1386,7 +1386,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 &systemsmanagersapapplication.SystemsmanagersapApplicationTags {
 	Key: *string,
@@ -1442,7 +1442,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplicationComponentsInfoList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 systemsmanagersapapplication.NewSystemsmanagersapApplicationComponentsInfoList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SystemsmanagersapApplicationComponentsInfoList
 ```
@@ -1602,7 +1602,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplicationComponentsInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 systemsmanagersapapplication.NewSystemsmanagersapApplicationComponentsInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SystemsmanagersapApplicationComponentsInfoOutputReference
 ```
@@ -1956,7 +1956,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplicationCredentialsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 systemsmanagersapapplication.NewSystemsmanagersapApplicationCredentialsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SystemsmanagersapApplicationCredentialsList
 ```
@@ -2116,7 +2116,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplicationCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 systemsmanagersapapplication.NewSystemsmanagersapApplicationCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SystemsmanagersapApplicationCredentialsOutputReference
 ```
@@ -2470,7 +2470,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 systemsmanagersapapplication.NewSystemsmanagersapApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SystemsmanagersapApplicationTagsList
 ```
@@ -2630,7 +2630,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.systemsmanagersapApplication.SystemsmanagersapApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/systemsmanagersapapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/systemsmanagersap/v3/systemsmanagersapapplication"
 
 systemsmanagersapapplication.NewSystemsmanagersapApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SystemsmanagersapApplicationTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipeline.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipeline(scope Construct, id *string, config OsisPipelineConfig) OsisPipeline
 ```
@@ -562,7 +562,7 @@ func ResetVpcOptions()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.osisPipeline.OsisPipeline.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.OsisPipeline_IsConstruct(x interface{}) *bool
 ```
@@ -594,7 +594,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.osisPipeline.OsisPipeline.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.OsisPipeline_IsTerraformElement(x interface{}) *bool
 ```
@@ -608,7 +608,7 @@ osispipeline.OsisPipeline_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.osisPipeline.OsisPipeline.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.OsisPipeline_IsTerraformResource(x interface{}) *bool
 ```
@@ -622,7 +622,7 @@ osispipeline.OsisPipeline_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.osisPipeline.OsisPipeline.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.OsisPipeline_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1148,7 +1148,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineBufferOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineBufferOptions {
 	PersistentBufferEnabled: interface{},
@@ -1182,7 +1182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineConfig {
 	Connection: interface{},
@@ -1196,13 +1196,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
 	MinUnits: *f64,
 	PipelineConfigurationBody: *string,
 	PipelineName: *string,
-	BufferOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.osisPipeline.OsisPipelineBufferOptions,
-	EncryptionAtRestOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.osisPipeline.OsisPipelineEncryptionAtRestOptions,
-	LogPublishingOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.osisPipeline.OsisPipelineLogPublishingOptions,
+	BufferOptions: github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3.osisPipeline.OsisPipelineBufferOptions,
+	EncryptionAtRestOptions: github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3.osisPipeline.OsisPipelineEncryptionAtRestOptions,
+	LogPublishingOptions: github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3.osisPipeline.OsisPipelineLogPublishingOptions,
 	PipelineRoleArn: *string,
-	ResourcePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.osisPipeline.OsisPipelineResourcePolicy,
+	ResourcePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3.osisPipeline.OsisPipelineResourcePolicy,
 	Tags: interface{},
-	VpcOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.osisPipeline.OsisPipelineVpcOptions,
+	VpcOptions: github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3.osisPipeline.OsisPipelineVpcOptions,
 }
 ```
 
@@ -1462,7 +1462,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineEncryptionAtRestOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineEncryptionAtRestOptions {
 	KmsKeyArn: *string,
@@ -1496,10 +1496,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineLogPublishingOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineLogPublishingOptions {
-	CloudwatchLogDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.osisPipeline.OsisPipelineLogPublishingOptionsCloudwatchLogDestination,
+	CloudwatchLogDestination: github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3.osisPipeline.OsisPipelineLogPublishingOptionsCloudwatchLogDestination,
 	IsLoggingEnabled: interface{},
 }
 ```
@@ -1546,7 +1546,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineLogPublishingOptionsCloudwatchLogDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineLogPublishingOptionsCloudwatchLogDestination {
 	LogGroup: *string,
@@ -1578,7 +1578,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineResourcePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineResourcePolicy {
 	Policy: *string,
@@ -1610,7 +1610,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineTags {
 	Key: *string,
@@ -1664,7 +1664,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineVpcEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineVpcEndpoints {
 
@@ -1677,7 +1677,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineVpcEndpointsVpcOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineVpcEndpointsVpcOptions {
 
@@ -1690,7 +1690,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptions {
 
@@ -1703,12 +1703,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineVpcOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineVpcOptions {
 	SecurityGroupIds: *[]*string,
 	SubnetIds: *[]*string,
-	VpcAttachmentOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.osisPipeline.OsisPipelineVpcOptionsVpcAttachmentOptions,
+	VpcAttachmentOptions: github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3.osisPipeline.OsisPipelineVpcOptionsVpcAttachmentOptions,
 	VpcEndpointManagement: *string,
 }
 ```
@@ -1785,7 +1785,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineVpcOptionsVpcAttachmentOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 &osispipeline.OsisPipelineVpcOptionsVpcAttachmentOptions {
 	AttachToVpc: interface{},
@@ -1837,7 +1837,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineBufferOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineBufferOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OsisPipelineBufferOptionsOutputReference
 ```
@@ -2115,7 +2115,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineEncryptionAtRestOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineEncryptionAtRestOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OsisPipelineEncryptionAtRestOptionsOutputReference
 ```
@@ -2393,7 +2393,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineLogPublishingOptionsCloudwatchLogDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineLogPublishingOptionsCloudwatchLogDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OsisPipelineLogPublishingOptionsCloudwatchLogDestinationOutputReference
 ```
@@ -2671,7 +2671,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineLogPublishingOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineLogPublishingOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OsisPipelineLogPublishingOptionsOutputReference
 ```
@@ -2991,7 +2991,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineResourcePolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineResourcePolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OsisPipelineResourcePolicyOutputReference
 ```
@@ -3269,7 +3269,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OsisPipelineTagsList
 ```
@@ -3429,7 +3429,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OsisPipelineTagsOutputReference
 ```
@@ -3754,7 +3754,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineVpcEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineVpcEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OsisPipelineVpcEndpointsList
 ```
@@ -3903,7 +3903,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineVpcEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineVpcEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OsisPipelineVpcEndpointsOutputReference
 ```
@@ -4203,7 +4203,7 @@ func InternalValue() OsisPipelineVpcEndpoints
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineVpcEndpointsVpcOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineVpcEndpointsVpcOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OsisPipelineVpcEndpointsVpcOptionsOutputReference
 ```
@@ -4496,7 +4496,7 @@ func InternalValue() OsisPipelineVpcEndpointsVpcOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptionsOutputReference
 ```
@@ -4767,7 +4767,7 @@ func InternalValue() OsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineVpcOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineVpcOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OsisPipelineVpcOptionsOutputReference
 ```
@@ -5145,7 +5145,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipeline.OsisPipelineVpcOptionsVpcAttachmentOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/osispipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/osispipeline"
 
 osispipeline.NewOsisPipelineVpcOptionsVpcAttachmentOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OsisPipelineVpcOptionsVpcAttachmentOptionsOutputReference
 ```

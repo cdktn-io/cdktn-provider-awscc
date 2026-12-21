@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncType.AppsyncType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsynctype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsynctype"
 
 appsynctype.NewAppsyncType(scope Construct, id *string, config AppsyncTypeConfig) AppsyncType
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appsyncType.AppsyncType.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsynctype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsynctype"
 
 appsynctype.AppsyncType_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appsyncType.AppsyncType.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsynctype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsynctype"
 
 appsynctype.AppsyncType_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ appsynctype.AppsyncType_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appsyncType.AppsyncType.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsynctype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsynctype"
 
 appsynctype.AppsyncType_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ appsynctype.AppsyncType_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appsyncType.AppsyncType.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsynctype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsynctype"
 
 appsynctype.AppsyncType_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -823,7 +823,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appsyncType.AppsyncTypeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appsynctype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appsync/v3/appsynctype"
 
 &appsynctype.AppsyncTypeConfig {
 	Connection: interface{},

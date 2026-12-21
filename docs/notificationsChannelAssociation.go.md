@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.notificationsChannelAssociation.NotificationsChannelAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationschannelassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationschannelassociation"
 
 notificationschannelassociation.NewNotificationsChannelAssociation(scope Construct, id *string, config NotificationsChannelAssociationConfig) NotificationsChannelAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.notificationsChannelAssociation.NotificationsChannelAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationschannelassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationschannelassociation"
 
 notificationschannelassociation.NotificationsChannelAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.notificationsChannelAssociation.NotificationsChannelAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationschannelassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationschannelassociation"
 
 notificationschannelassociation.NotificationsChannelAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ notificationschannelassociation.NotificationsChannelAssociation_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.notificationsChannelAssociation.NotificationsChannelAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationschannelassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationschannelassociation"
 
 notificationschannelassociation.NotificationsChannelAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ notificationschannelassociation.NotificationsChannelAssociation_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.notificationsChannelAssociation.NotificationsChannelAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationschannelassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationschannelassociation"
 
 notificationschannelassociation.NotificationsChannelAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -779,7 +779,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.notificationsChannelAssociation.NotificationsChannelAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/notificationschannelassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificationschannelassociation"
 
 &notificationschannelassociation.NotificationsChannelAssociationConfig {
 	Connection: interface{},

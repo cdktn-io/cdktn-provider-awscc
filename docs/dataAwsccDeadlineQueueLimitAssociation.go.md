@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueLimitAssociation.DataAwsccDeadlineQueueLimitAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuelimitassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuelimitassociation"
 
 dataawsccdeadlinequeuelimitassociation.NewDataAwsccDeadlineQueueLimitAssociation(scope Construct, id *string, config DataAwsccDeadlineQueueLimitAssociationConfig) DataAwsccDeadlineQueueLimitAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueLimitAssociation.DataAwsccDeadlineQueueLimitAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuelimitassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuelimitassociation"
 
 dataawsccdeadlinequeuelimitassociation.DataAwsccDeadlineQueueLimitAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueLimitAssociation.DataAwsccDeadlineQueueLimitAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuelimitassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuelimitassociation"
 
 dataawsccdeadlinequeuelimitassociation.DataAwsccDeadlineQueueLimitAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdeadlinequeuelimitassociation.DataAwsccDeadlineQueueLimitAssociation_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueLimitAssociation.DataAwsccDeadlineQueueLimitAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuelimitassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuelimitassociation"
 
 dataawsccdeadlinequeuelimitassociation.DataAwsccDeadlineQueueLimitAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdeadlinequeuelimitassociation.DataAwsccDeadlineQueueLimitAssociation_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueLimitAssociation.DataAwsccDeadlineQueueLimitAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuelimitassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuelimitassociation"
 
 dataawsccdeadlinequeuelimitassociation.DataAwsccDeadlineQueueLimitAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDeadlineQueueLimitAssociation.DataAwsccDeadlineQueueLimitAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinequeuelimitassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinequeuelimitassociation"
 
 &dataawsccdeadlinequeuelimitassociation.DataAwsccDeadlineQueueLimitAssociationConfig {
 	Connection: interface{},

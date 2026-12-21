@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsRepositoryLink.DataAwsccCodestarconnectionsRepositoryLink.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionsrepositorylink"
 
 dataawscccodestarconnectionsrepositorylink.NewDataAwsccCodestarconnectionsRepositoryLink(scope Construct, id *string, config DataAwsccCodestarconnectionsRepositoryLinkConfig) DataAwsccCodestarconnectionsRepositoryLink
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsRepositoryLink.DataAwsccCodestarconnectionsRepositoryLink.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionsrepositorylink"
 
 dataawscccodestarconnectionsrepositorylink.DataAwsccCodestarconnectionsRepositoryLink_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsRepositoryLink.DataAwsccCodestarconnectionsRepositoryLink.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionsrepositorylink"
 
 dataawscccodestarconnectionsrepositorylink.DataAwsccCodestarconnectionsRepositoryLink_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodestarconnectionsrepositorylink.DataAwsccCodestarconnectionsRepositor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsRepositoryLink.DataAwsccCodestarconnectionsRepositoryLink.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionsrepositorylink"
 
 dataawscccodestarconnectionsrepositorylink.DataAwsccCodestarconnectionsRepositoryLink_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodestarconnectionsrepositorylink.DataAwsccCodestarconnectionsRepositor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsRepositoryLink.DataAwsccCodestarconnectionsRepositoryLink.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionsrepositorylink"
 
 dataawscccodestarconnectionsrepositorylink.DataAwsccCodestarconnectionsRepositoryLink_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsRepositoryLink.DataAwsccCodestarconnectionsRepositoryLinkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionsrepositorylink"
 
 &dataawscccodestarconnectionsrepositorylink.DataAwsccCodestarconnectionsRepositoryLinkConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsRepositoryLink.DataAwsccCodestarconnectionsRepositoryLinkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionsrepositorylink"
 
 &dataawscccodestarconnectionsrepositorylink.DataAwsccCodestarconnectionsRepositoryLinkTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarco
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsRepositoryLink.DataAwsccCodestarconnectionsRepositoryLinkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionsrepositorylink"
 
 dataawscccodestarconnectionsrepositorylink.NewDataAwsccCodestarconnectionsRepositoryLinkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodestarconnectionsRepositoryLinkTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsRepositoryLink.DataAwsccCodestarconnectionsRepositoryLinkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionsrepositorylink"
 
 dataawscccodestarconnectionsrepositorylink.NewDataAwsccCodestarconnectionsRepositoryLinkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodestarconnectionsRepositoryLinkTagsOutputReference
 ```

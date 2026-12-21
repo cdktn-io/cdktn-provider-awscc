@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnect.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 networkmanagersseconnect.NewNetworkmanagerSseConnect(scope Construct, id *string, config NetworkmanagerSseConnectConfig) NetworkmanagerSseConnect
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnect.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 networkmanagersseconnect.NetworkmanagerSseConnect_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnect.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 networkmanagersseconnect.NetworkmanagerSseConnect_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ networkmanagersseconnect.NetworkmanagerSseConnect_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnect.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 networkmanagersseconnect.NetworkmanagerSseConnect_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ networkmanagersseconnect.NetworkmanagerSseConnect_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnect.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 networkmanagersseconnect.NetworkmanagerSseConnect_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -958,7 +958,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 &networkmanagersseconnect.NetworkmanagerSseConnectConfig {
 	Connection: interface{},
@@ -1132,7 +1132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 &networkmanagersseconnect.NetworkmanagerSseConnectSseRegions {
 	RegionName: *string,
@@ -1164,7 +1164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 &networkmanagersseconnect.NetworkmanagerSseConnectTags {
 	Key: *string,
@@ -1216,7 +1216,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 networkmanagersseconnect.NewNetworkmanagerSseConnectSseRegionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkmanagerSseConnectSseRegionsList
 ```
@@ -1376,7 +1376,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 networkmanagersseconnect.NewNetworkmanagerSseConnectSseRegionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkmanagerSseConnectSseRegionsOutputReference
 ```
@@ -1665,7 +1665,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 networkmanagersseconnect.NewNetworkmanagerSseConnectTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkmanagerSseConnectTagsList
 ```
@@ -1825,7 +1825,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagersseconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagersseconnect"
 
 networkmanagersseconnect.NewNetworkmanagerSseConnectTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkmanagerSseConnectTagsOutputReference
 ```

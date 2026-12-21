@@ -442,91 +442,11 @@ export interface GlueCatalogCreateDatabaseDefaultPermissionsPrincipal {
 }
 
 export function glueCatalogCreateDatabaseDefaultPermissionsPrincipalToTerraform(struct?: GlueCatalogCreateDatabaseDefaultPermissionsPrincipal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_lake_principal_identifier: cdktn.stringToTerraform(struct!.dataLakePrincipalIdentifier),
-  }
+  return glueCatalogCreateTableDefaultPermissionsPrincipalToTerraform(struct);
 }
-
 
 export function glueCatalogCreateDatabaseDefaultPermissionsPrincipalToHclTerraform(struct?: GlueCatalogCreateDatabaseDefaultPermissionsPrincipal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_lake_principal_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.dataLakePrincipalIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueCatalogCreateDatabaseDefaultPermissionsPrincipalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueCatalogCreateDatabaseDefaultPermissionsPrincipal | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataLakePrincipalIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataLakePrincipalIdentifier = this._dataLakePrincipalIdentifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueCatalogCreateDatabaseDefaultPermissionsPrincipal | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataLakePrincipalIdentifier = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataLakePrincipalIdentifier = value.dataLakePrincipalIdentifier;
-    }
-  }
-
-  // data_lake_principal_identifier - computed: true, optional: true, required: false
-  private _dataLakePrincipalIdentifier?: string; 
-  public get dataLakePrincipalIdentifier() {
-    return this.getStringAttribute('data_lake_principal_identifier');
-  }
-  public set dataLakePrincipalIdentifier(value: string) {
-    this._dataLakePrincipalIdentifier = value;
-  }
-  public resetDataLakePrincipalIdentifier() {
-    this._dataLakePrincipalIdentifier = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataLakePrincipalIdentifierInput() {
-    return this._dataLakePrincipalIdentifier;
-  }
+  return glueCatalogCreateTableDefaultPermissionsPrincipalToHclTerraform(struct);
 }
 export interface GlueCatalogCreateDatabaseDefaultPermissions {
   /**
@@ -544,142 +464,11 @@ export interface GlueCatalogCreateDatabaseDefaultPermissions {
 }
 
 export function glueCatalogCreateDatabaseDefaultPermissionsToTerraform(struct?: GlueCatalogCreateDatabaseDefaultPermissions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    permissions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.permissions),
-    principal: glueCatalogCreateDatabaseDefaultPermissionsPrincipalToTerraform(struct!.principal),
-  }
+  return glueCatalogCreateTableDefaultPermissionsToTerraform(struct);
 }
-
 
 export function glueCatalogCreateDatabaseDefaultPermissionsToHclTerraform(struct?: GlueCatalogCreateDatabaseDefaultPermissions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    permissions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.permissions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    principal: {
-      value: glueCatalogCreateDatabaseDefaultPermissionsPrincipalToHclTerraform(struct!.principal),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueCatalogCreateDatabaseDefaultPermissionsPrincipal",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueCatalogCreateDatabaseDefaultPermissionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GlueCatalogCreateDatabaseDefaultPermissions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._permissions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.permissions = this._permissions;
-    }
-    if (this._principal?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.principal = this._principal?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueCatalogCreateDatabaseDefaultPermissions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._permissions = undefined;
-      this._principal.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._permissions = value.permissions;
-      this._principal.internalValue = value.principal;
-    }
-  }
-
-  // permissions - computed: true, optional: true, required: false
-  private _permissions?: string[]; 
-  public get permissions() {
-    return this.getListAttribute('permissions');
-  }
-  public set permissions(value: string[]) {
-    this._permissions = value;
-  }
-  public resetPermissions() {
-    this._permissions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get permissionsInput() {
-    return this._permissions;
-  }
-
-  // principal - computed: true, optional: true, required: false
-  private _principal = new GlueCatalogCreateDatabaseDefaultPermissionsPrincipalOutputReference(this, "principal");
-  public get principal() {
-    return this._principal;
-  }
-  public putPrincipal(value: GlueCatalogCreateDatabaseDefaultPermissionsPrincipal) {
-    this._principal.internalValue = value;
-  }
-  public resetPrincipal() {
-    this._principal.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get principalInput() {
-    return this._principal.internalValue;
-  }
-}
-
-export class GlueCatalogCreateDatabaseDefaultPermissionsList extends cdktn.ComplexList {
-  public internalValue? : GlueCatalogCreateDatabaseDefaultPermissions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GlueCatalogCreateDatabaseDefaultPermissionsOutputReference {
-    return new GlueCatalogCreateDatabaseDefaultPermissionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return glueCatalogCreateTableDefaultPermissionsToHclTerraform(struct);
 }
 export interface GlueCatalogCreateTableDefaultPermissionsPrincipal {
   /**
@@ -1195,125 +984,21 @@ export interface GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigur
 }
 
 export function glueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsErrorToTerraform(struct?: GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return glueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationManagedCrawlerDetailsErrorToTerraform(struct);
 }
-
 
 export function glueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsErrorToHclTerraform(struct?: GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsErrorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsError | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsError | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // error_code - computed: true, optional: false, required: false
-  public get errorCode() {
-    return this.getStringAttribute('error_code');
-  }
-
-  // error_message - computed: true, optional: false, required: false
-  public get errorMessage() {
-    return this.getStringAttribute('error_message');
-  }
+  return glueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationManagedCrawlerDetailsErrorToHclTerraform(struct);
 }
 export interface GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetails {
 }
 
 export function glueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsToTerraform(struct?: GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return glueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationManagedCrawlerDetailsToTerraform(struct);
 }
-
 
 export function glueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsToHclTerraform(struct?: GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // crawler_arn - computed: true, optional: false, required: false
-  public get crawlerArn() {
-    return this.getStringAttribute('crawler_arn');
-  }
-
-  // error - computed: true, optional: false, required: false
-  private _error = new GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsErrorOutputReference(this, "error");
-  public get error() {
-    return this._error;
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return glueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationManagedCrawlerDetailsToHclTerraform(struct);
 }
 export interface GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration {
   /**
@@ -1331,126 +1016,11 @@ export interface GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigur
 }
 
 export function glueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationToTerraform(struct?: GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    refresh_interval_minutes: cdktn.numberToTerraform(struct!.refreshIntervalMinutes),
-    status: cdktn.stringToTerraform(struct!.status),
-  }
+  return glueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationToTerraform(struct);
 }
-
 
 export function glueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationToHclTerraform(struct?: GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    refresh_interval_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.refreshIntervalMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    status: {
-      value: cdktn.stringToHclTerraform(struct!.status),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._refreshIntervalMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.refreshIntervalMinutes = this._refreshIntervalMinutes;
-    }
-    if (this._status !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.status = this._status;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._refreshIntervalMinutes = undefined;
-      this._status = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._refreshIntervalMinutes = value.refreshIntervalMinutes;
-      this._status = value.status;
-    }
-  }
-
-  // managed_crawler_details - computed: true, optional: false, required: false
-  private _managedCrawlerDetails = new GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsOutputReference(this, "managed_crawler_details");
-  public get managedCrawlerDetails() {
-    return this._managedCrawlerDetails;
-  }
-
-  // refresh_interval_minutes - computed: true, optional: true, required: false
-  private _refreshIntervalMinutes?: number; 
-  public get refreshIntervalMinutes() {
-    return this.getNumberAttribute('refresh_interval_minutes');
-  }
-  public set refreshIntervalMinutes(value: number) {
-    this._refreshIntervalMinutes = value;
-  }
-  public resetRefreshIntervalMinutes() {
-    this._refreshIntervalMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get refreshIntervalMinutesInput() {
-    return this._refreshIntervalMinutes;
-  }
-
-  // status - computed: true, optional: true, required: false
-  private _status?: string; 
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-  public set status(value: string) {
-    this._status = value;
-  }
-  public resetStatus() {
-    this._status = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusInput() {
-    return this._status;
-  }
+  return glueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationToHclTerraform(struct);
 }
 export interface GlueCatalogFederatedCatalogSyncConfiguration {
   /**
@@ -1480,7 +1050,7 @@ export function glueCatalogFederatedCatalogSyncConfigurationToTerraform(struct?:
   }
   return {
     assets_sync_configuration: glueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationToTerraform(struct!.assetsSyncConfiguration),
-    lineage_sync_configuration: glueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationToTerraform(struct!.lineageSyncConfiguration),
+    lineage_sync_configuration: glueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationToTerraform(struct!.lineageSyncConfiguration),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
   }
 }
@@ -1499,10 +1069,10 @@ export function glueCatalogFederatedCatalogSyncConfigurationToHclTerraform(struc
       storageClassType: "GlueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfiguration",
     },
     lineage_sync_configuration: {
-      value: glueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationToHclTerraform(struct!.lineageSyncConfiguration),
+      value: glueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationToHclTerraform(struct!.lineageSyncConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration",
+      storageClassType: "GlueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfiguration",
     },
     role_arn: {
       value: cdktn.stringToHclTerraform(struct!.roleArn),
@@ -1587,7 +1157,7 @@ export class GlueCatalogFederatedCatalogSyncConfigurationOutputReference extends
   }
 
   // lineage_sync_configuration - computed: true, optional: true, required: false
-  private _lineageSyncConfiguration = new GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationOutputReference(this, "lineage_sync_configuration");
+  private _lineageSyncConfiguration = new GlueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationOutputReference(this, "lineage_sync_configuration");
   public get lineageSyncConfiguration() {
     return this._lineageSyncConfiguration;
   }
@@ -1598,7 +1168,7 @@ export class GlueCatalogFederatedCatalogSyncConfigurationOutputReference extends
     this._lineageSyncConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lineageSyncConfigurationInput() {
+  public get lineageSyncConfigurationInput(): GlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration | cdktn.IResolvable | undefined {
     return this._lineageSyncConfiguration.internalValue;
   }
 
@@ -2175,7 +1745,7 @@ export class GlueCatalog extends cdktn.TerraformResource {
   }
 
   // create_database_default_permissions - computed: true, optional: true, required: false
-  private _createDatabaseDefaultPermissions = new GlueCatalogCreateDatabaseDefaultPermissionsList(this, "create_database_default_permissions", false);
+  private _createDatabaseDefaultPermissions = new GlueCatalogCreateTableDefaultPermissionsList(this, "create_database_default_permissions", false);
   public get createDatabaseDefaultPermissions() {
     return this._createDatabaseDefaultPermissions;
   }
@@ -2186,7 +1756,7 @@ export class GlueCatalog extends cdktn.TerraformResource {
     this._createDatabaseDefaultPermissions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get createDatabaseDefaultPermissionsInput() {
+  public get createDatabaseDefaultPermissionsInput(): GlueCatalogCreateDatabaseDefaultPermissions[] | cdktn.IResolvable | undefined {
     return this._createDatabaseDefaultPermissions.internalValue;
   }
 
@@ -2343,7 +1913,7 @@ export class GlueCatalog extends cdktn.TerraformResource {
     return {
       allow_full_table_external_data_access: cdktn.stringToTerraform(this._allowFullTableExternalDataAccess),
       catalog_properties: glueCatalogCatalogPropertiesToTerraform(this._catalogProperties.internalValue),
-      create_database_default_permissions: cdktn.listMapper(glueCatalogCreateDatabaseDefaultPermissionsToTerraform, false)(this._createDatabaseDefaultPermissions.internalValue),
+      create_database_default_permissions: cdktn.listMapper(glueCatalogCreateTableDefaultPermissionsToTerraform, false)(this._createDatabaseDefaultPermissions.internalValue),
       create_table_default_permissions: cdktn.listMapper(glueCatalogCreateTableDefaultPermissionsToTerraform, false)(this._createTableDefaultPermissions.internalValue),
       description: cdktn.stringToTerraform(this._description),
       federated_catalog: glueCatalogFederatedCatalogToTerraform(this._federatedCatalog.internalValue),
@@ -2370,10 +1940,10 @@ export class GlueCatalog extends cdktn.TerraformResource {
         storageClassType: "GlueCatalogCatalogProperties",
       },
       create_database_default_permissions: {
-        value: cdktn.listMapperHcl(glueCatalogCreateDatabaseDefaultPermissionsToHclTerraform, false)(this._createDatabaseDefaultPermissions.internalValue),
+        value: cdktn.listMapperHcl(glueCatalogCreateTableDefaultPermissionsToHclTerraform, false)(this._createDatabaseDefaultPermissions.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GlueCatalogCreateDatabaseDefaultPermissionsList",
+        storageClassType: "GlueCatalogCreateTableDefaultPermissionsList",
       },
       create_table_default_permissions: {
         value: cdktn.listMapperHcl(glueCatalogCreateTableDefaultPermissionsToHclTerraform, false)(this._createTableDefaultPermissions.internalValue),

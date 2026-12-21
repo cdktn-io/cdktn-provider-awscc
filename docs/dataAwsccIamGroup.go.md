@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamGroup.DataAwsccIamGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamgroup"
 
 dataawscciamgroup.NewDataAwsccIamGroup(scope Construct, id *string, config DataAwsccIamGroupConfig) DataAwsccIamGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIamGroup.DataAwsccIamGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamgroup"
 
 dataawscciamgroup.DataAwsccIamGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIamGroup.DataAwsccIamGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamgroup"
 
 dataawscciamgroup.DataAwsccIamGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciamgroup.DataAwsccIamGroup_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIamGroup.DataAwsccIamGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamgroup"
 
 dataawscciamgroup.DataAwsccIamGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciamgroup.DataAwsccIamGroup_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIamGroup.DataAwsccIamGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamgroup"
 
 dataawscciamgroup.DataAwsccIamGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamGroup.DataAwsccIamGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamgroup"
 
 &dataawscciamgroup.DataAwsccIamGroupConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamGroup.DataAwsccIamGroupPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamgroup"
 
 &dataawscciamgroup.DataAwsccIamGroupPolicies {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamgroup"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamGroup.DataAwsccIamGroupPoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamgroup"
 
 dataawscciamgroup.NewDataAwsccIamGroupPoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIamGroupPoliciesList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamGroup.DataAwsccIamGroupPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamgroup"
 
 dataawscciamgroup.NewDataAwsccIamGroupPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIamGroupPoliciesOutputReference
 ```

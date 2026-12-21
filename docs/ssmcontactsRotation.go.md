@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotation(scope Construct, id *string, config SsmcontactsRotationConfig) SsmcontactsRotation
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.SsmcontactsRotation_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.SsmcontactsRotation_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ ssmcontactsrotation.SsmcontactsRotation_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.SsmcontactsRotation_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ ssmcontactsrotation.SsmcontactsRotation_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.SsmcontactsRotation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -911,7 +911,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 &ssmcontactsrotation.SsmcontactsRotationConfig {
 	Connection: interface{},
@@ -923,7 +923,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation
 	Provisioners: *[]interface{},
 	ContactIds: *[]*string,
 	Name: *string,
-	Recurrence: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmcontactsRotation.SsmcontactsRotationRecurrence,
+	Recurrence: github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3.ssmcontactsRotation.SsmcontactsRotationRecurrence,
 	StartTime: *string,
 	TimeZoneId: *string,
 	Tags: interface{},
@@ -1107,7 +1107,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrence.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 &ssmcontactsrotation.SsmcontactsRotationRecurrence {
 	DailySettings: *[]*string,
@@ -1221,7 +1221,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceMonthlySettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 &ssmcontactsrotation.SsmcontactsRotationRecurrenceMonthlySettings {
 	DayOfMonth: *f64,
@@ -1271,7 +1271,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceShiftCoverages.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 &ssmcontactsrotation.SsmcontactsRotationRecurrenceShiftCoverages {
 	CoverageTimes: interface{},
@@ -1321,7 +1321,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 &ssmcontactsrotation.SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimes {
 	EndTime: *string,
@@ -1371,7 +1371,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceWeeklySettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 &ssmcontactsrotation.SsmcontactsRotationRecurrenceWeeklySettings {
 	DayOfWeek: *string,
@@ -1421,7 +1421,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 &ssmcontactsrotation.SsmcontactsRotationTags {
 	Key: *string,
@@ -1473,7 +1473,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceMonthlySettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotationRecurrenceMonthlySettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmcontactsRotationRecurrenceMonthlySettingsList
 ```
@@ -1633,7 +1633,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceMonthlySettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotationRecurrenceMonthlySettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmcontactsRotationRecurrenceMonthlySettingsOutputReference
 ```
@@ -1958,7 +1958,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotationRecurrenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmcontactsRotationRecurrenceOutputReference
 ```
@@ -2420,7 +2420,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesList
 ```
@@ -2580,7 +2580,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesOutputReference
 ```
@@ -2905,7 +2905,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceShiftCoveragesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotationRecurrenceShiftCoveragesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmcontactsRotationRecurrenceShiftCoveragesList
 ```
@@ -3065,7 +3065,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceShiftCoveragesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotationRecurrenceShiftCoveragesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmcontactsRotationRecurrenceShiftCoveragesOutputReference
 ```
@@ -3403,7 +3403,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceWeeklySettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotationRecurrenceWeeklySettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmcontactsRotationRecurrenceWeeklySettingsList
 ```
@@ -3563,7 +3563,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationRecurrenceWeeklySettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotationRecurrenceWeeklySettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmcontactsRotationRecurrenceWeeklySettingsOutputReference
 ```
@@ -3888,7 +3888,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmcontactsRotationTagsList
 ```
@@ -4048,7 +4048,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsRotation.SsmcontactsRotationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsrotation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsrotation"
 
 ssmcontactsrotation.NewSsmcontactsRotationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmcontactsRotationTagsOutputReference
 ```

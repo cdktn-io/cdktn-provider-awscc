@@ -41,91 +41,11 @@ export interface GuarddutyDetectorDataSourcesKubernetesAuditLogs {
 }
 
 export function guarddutyDetectorDataSourcesKubernetesAuditLogsToTerraform(struct?: GuarddutyDetectorDataSourcesKubernetesAuditLogs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable: cdktn.booleanToTerraform(struct!.enable),
-  }
+  return guarddutyDetectorDataSourcesS3LogsToTerraform(struct);
 }
-
 
 export function guarddutyDetectorDataSourcesKubernetesAuditLogsToHclTerraform(struct?: GuarddutyDetectorDataSourcesKubernetesAuditLogs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable: {
-      value: cdktn.booleanToHclTerraform(struct!.enable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GuarddutyDetectorDataSourcesKubernetesAuditLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GuarddutyDetectorDataSourcesKubernetesAuditLogs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enable = this._enable;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GuarddutyDetectorDataSourcesKubernetesAuditLogs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enable = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enable = value.enable;
-    }
-  }
-
-  // enable - computed: true, optional: true, required: false
-  private _enable?: boolean | cdktn.IResolvable; 
-  public get enable() {
-    return this.getBooleanAttribute('enable');
-  }
-  public set enable(value: boolean | cdktn.IResolvable) {
-    this._enable = value;
-  }
-  public resetEnable() {
-    this._enable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableInput() {
-    return this._enable;
-  }
+  return guarddutyDetectorDataSourcesS3LogsToHclTerraform(struct);
 }
 export interface GuarddutyDetectorDataSourcesKubernetes {
   /**
@@ -140,7 +60,7 @@ export function guarddutyDetectorDataSourcesKubernetesToTerraform(struct?: Guard
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    audit_logs: guarddutyDetectorDataSourcesKubernetesAuditLogsToTerraform(struct!.auditLogs),
+    audit_logs: guarddutyDetectorDataSourcesS3LogsToTerraform(struct!.auditLogs),
   }
 }
 
@@ -152,10 +72,10 @@ export function guarddutyDetectorDataSourcesKubernetesToHclTerraform(struct?: Gu
   }
   const attrs = {
     audit_logs: {
-      value: guarddutyDetectorDataSourcesKubernetesAuditLogsToHclTerraform(struct!.auditLogs),
+      value: guarddutyDetectorDataSourcesS3LogsToHclTerraform(struct!.auditLogs),
       isBlock: true,
       type: "struct",
-      storageClassType: "GuarddutyDetectorDataSourcesKubernetesAuditLogs",
+      storageClassType: "GuarddutyDetectorDataSourcesS3Logs",
     },
   };
 
@@ -206,7 +126,7 @@ export class GuarddutyDetectorDataSourcesKubernetesOutputReference extends cdktn
   }
 
   // audit_logs - computed: true, optional: true, required: false
-  private _auditLogs = new GuarddutyDetectorDataSourcesKubernetesAuditLogsOutputReference(this, "audit_logs");
+  private _auditLogs = new GuarddutyDetectorDataSourcesS3LogsOutputReference(this, "audit_logs");
   public get auditLogs() {
     return this._auditLogs;
   }
@@ -217,7 +137,7 @@ export class GuarddutyDetectorDataSourcesKubernetesOutputReference extends cdktn
     this._auditLogs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get auditLogsInput() {
+  public get auditLogsInput(): GuarddutyDetectorDataSourcesKubernetesAuditLogs | cdktn.IResolvable | undefined {
     return this._auditLogs.internalValue;
   }
 }

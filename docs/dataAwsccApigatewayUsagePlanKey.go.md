@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlanKey.DataAwsccApigatewayUsagePlanKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplankey"
 
 dataawsccapigatewayusageplankey.NewDataAwsccApigatewayUsagePlanKey(scope Construct, id *string, config DataAwsccApigatewayUsagePlanKeyConfig) DataAwsccApigatewayUsagePlanKey
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlanKey.DataAwsccApigatewayUsagePlanKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplankey"
 
 dataawsccapigatewayusageplankey.DataAwsccApigatewayUsagePlanKey_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlanKey.DataAwsccApigatewayUsagePlanKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplankey"
 
 dataawsccapigatewayusageplankey.DataAwsccApigatewayUsagePlanKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapigatewayusageplankey.DataAwsccApigatewayUsagePlanKey_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlanKey.DataAwsccApigatewayUsagePlanKey.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplankey"
 
 dataawsccapigatewayusageplankey.DataAwsccApigatewayUsagePlanKey_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapigatewayusageplankey.DataAwsccApigatewayUsagePlanKey_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlanKey.DataAwsccApigatewayUsagePlanKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplankey"
 
 dataawsccapigatewayusageplankey.DataAwsccApigatewayUsagePlanKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayUsagePlanKey.DataAwsccApigatewayUsagePlanKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayusageplankey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewayusageplankey"
 
 &dataawsccapigatewayusageplankey.DataAwsccApigatewayUsagePlanKeyConfig {
 	Connection: interface{},

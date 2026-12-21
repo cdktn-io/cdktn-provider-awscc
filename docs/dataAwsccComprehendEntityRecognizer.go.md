@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizer(scope Construct, id *string, config DataAwsccComprehendEntityRecognizerConfig) DataAwsccComprehendEntityRecognizer
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizer_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizer_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizer_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizer.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizer_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizer_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 &dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizerConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 &dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizerInputDataConfig {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigAnnotations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 &dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigAnnotations {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigAugmentedManifests.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 &dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigAugmentedManifests {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigDocuments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 &dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigDocuments {
 
@@ -916,7 +916,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigEntityListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 &dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigEntityListStruct {
 
@@ -929,7 +929,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigEntityTypes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 &dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigEntityTypes {
 
@@ -942,7 +942,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 &dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizerTags {
 
@@ -955,7 +955,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 &dataawscccomprehendentityrecognizer.DataAwsccComprehendEntityRecognizerVpcConfig {
 
@@ -970,7 +970,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehend
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigAnnotationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizerInputDataConfigAnnotationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccComprehendEntityRecognizerInputDataConfigAnnotationsOutputReference
 ```
@@ -1241,7 +1241,7 @@ func InternalValue() DataAwsccComprehendEntityRecognizerInputDataConfigAnnotatio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigAugmentedManifestsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizerInputDataConfigAugmentedManifestsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccComprehendEntityRecognizerInputDataConfigAugmentedManifestsList
 ```
@@ -1390,7 +1390,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigAugmentedManifestsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizerInputDataConfigAugmentedManifestsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccComprehendEntityRecognizerInputDataConfigAugmentedManifestsOutputReference
 ```
@@ -1723,7 +1723,7 @@ func InternalValue() DataAwsccComprehendEntityRecognizerInputDataConfigAugmented
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigDocumentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizerInputDataConfigDocumentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccComprehendEntityRecognizerInputDataConfigDocumentsOutputReference
 ```
@@ -2005,7 +2005,7 @@ func InternalValue() DataAwsccComprehendEntityRecognizerInputDataConfigDocuments
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigEntityListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizerInputDataConfigEntityListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccComprehendEntityRecognizerInputDataConfigEntityListStructOutputReference
 ```
@@ -2265,7 +2265,7 @@ func InternalValue() DataAwsccComprehendEntityRecognizerInputDataConfigEntityLis
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigEntityTypesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizerInputDataConfigEntityTypesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccComprehendEntityRecognizerInputDataConfigEntityTypesList
 ```
@@ -2414,7 +2414,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigEntityTypesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizerInputDataConfigEntityTypesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccComprehendEntityRecognizerInputDataConfigEntityTypesOutputReference
 ```
@@ -2692,7 +2692,7 @@ func InternalValue() DataAwsccComprehendEntityRecognizerInputDataConfigEntityTyp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerInputDataConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizerInputDataConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccComprehendEntityRecognizerInputDataConfigOutputReference
 ```
@@ -3007,7 +3007,7 @@ func InternalValue() DataAwsccComprehendEntityRecognizerInputDataConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccComprehendEntityRecognizerTagsList
 ```
@@ -3156,7 +3156,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccComprehendEntityRecognizerTagsOutputReference
 ```
@@ -3445,7 +3445,7 @@ func InternalValue() DataAwsccComprehendEntityRecognizerTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizer.DataAwsccComprehendEntityRecognizerVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccomprehendentityrecognizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/dataawscccomprehendentityrecognizer"
 
 dataawscccomprehendentityrecognizer.NewDataAwsccComprehendEntityRecognizerVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccComprehendEntityRecognizerVpcConfigOutputReference
 ```

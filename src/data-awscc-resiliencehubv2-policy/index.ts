@@ -198,65 +198,11 @@ export interface DataAwsccResiliencehubv2PolicyMultiRegion {
 }
 
 export function dataAwsccResiliencehubv2PolicyMultiRegionToTerraform(struct?: DataAwsccResiliencehubv2PolicyMultiRegion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccResiliencehubv2PolicyMultiAzToTerraform(struct);
 }
-
 
 export function dataAwsccResiliencehubv2PolicyMultiRegionToHclTerraform(struct?: DataAwsccResiliencehubv2PolicyMultiRegion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccResiliencehubv2PolicyMultiRegionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccResiliencehubv2PolicyMultiRegion | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccResiliencehubv2PolicyMultiRegion | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // disaster_recovery_approach - computed: true, optional: false, required: false
-  public get disasterRecoveryApproach() {
-    return this.getStringAttribute('disaster_recovery_approach');
-  }
-
-  // rpo_in_minutes - computed: true, optional: false, required: false
-  public get rpoInMinutes() {
-    return this.getNumberAttribute('rpo_in_minutes');
-  }
-
-  // rto_in_minutes - computed: true, optional: false, required: false
-  public get rtoInMinutes() {
-    return this.getNumberAttribute('rto_in_minutes');
-  }
+  return dataAwsccResiliencehubv2PolicyMultiAzToHclTerraform(struct);
 }
 export interface DataAwsccResiliencehubv2PolicyTags {
 }
@@ -449,7 +395,7 @@ export class DataAwsccResiliencehubv2Policy extends cdktn.TerraformDataSource {
   }
 
   // multi_region - computed: true, optional: false, required: false
-  private _multiRegion = new DataAwsccResiliencehubv2PolicyMultiRegionOutputReference(this, "multi_region");
+  private _multiRegion = new DataAwsccResiliencehubv2PolicyMultiAzOutputReference(this, "multi_region");
   public get multiRegion() {
     return this._multiRegion;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 dataawsccinspectorv2codesecurityscanconfiguration.NewDataAwsccInspectorv2CodeSecurityScanConfiguration(scope Construct, id *string, config DataAwsccInspectorv2CodeSecurityScanConfigurationConfig) DataAwsccInspectorv2CodeSecurityScanConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 dataawsccinspectorv2codesecurityscanconfiguration.DataAwsccInspectorv2CodeSecurityScanConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 dataawsccinspectorv2codesecurityscanconfiguration.DataAwsccInspectorv2CodeSecurityScanConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccinspectorv2codesecurityscanconfiguration.DataAwsccInspectorv2CodeSecuri
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 dataawsccinspectorv2codesecurityscanconfiguration.DataAwsccInspectorv2CodeSecurityScanConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccinspectorv2codesecurityscanconfiguration.DataAwsccInspectorv2CodeSecuri
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 dataawsccinspectorv2codesecurityscanconfiguration.DataAwsccInspectorv2CodeSecurityScanConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 &dataawsccinspectorv2codesecurityscanconfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 &dataawsccinspectorv2codesecurityscanconfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationConfiguration {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 &dataawsccinspectorv2codesecurityscanconfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfiguration {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 &dataawsccinspectorv2codesecurityscanconfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfiguration {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationScopeSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 &dataawsccinspectorv2codesecurityscanconfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationScopeSettings {
 
@@ -863,7 +863,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 dataawsccinspectorv2codesecurityscanconfiguration.NewDataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationContinuousIntegrationScanConfigurationOutputReference
 ```
@@ -1123,7 +1123,7 @@ func InternalValue() DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 dataawsccinspectorv2codesecurityscanconfiguration.NewDataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationOutputReference
 ```
@@ -1405,7 +1405,7 @@ func InternalValue() DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 dataawsccinspectorv2codesecurityscanconfiguration.NewDataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurationPeriodicScanConfigurationOutputReference
 ```
@@ -1676,7 +1676,7 @@ func InternalValue() DataAwsccInspectorv2CodeSecurityScanConfigurationConfigurat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfiguration.DataAwsccInspectorv2CodeSecurityScanConfigurationScopeSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccinspectorv2codesecurityscanconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/inspectorv2/v3/dataawsccinspectorv2codesecurityscanconfiguration"
 
 dataawsccinspectorv2codesecurityscanconfiguration.NewDataAwsccInspectorv2CodeSecurityScanConfigurationScopeSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccInspectorv2CodeSecurityScanConfigurationScopeSettingsOutputReference
 ```

@@ -238,120 +238,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    append_to_prompt: cdktn.stringToTerraform(struct!.appendToPrompt),
-    model_id: cdktn.stringToTerraform(struct!.modelId),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    append_to_prompt: {
-      value: cdktn.stringToHclTerraform(struct!.appendToPrompt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model_id: {
-      value: cdktn.stringToHclTerraform(struct!.modelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appendToPrompt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appendToPrompt = this._appendToPrompt;
-    }
-    if (this._modelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelId = this._modelId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = undefined;
-      this._modelId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = value.appendToPrompt;
-      this._modelId = value.modelId;
-    }
-  }
-
-  // append_to_prompt - computed: true, optional: true, required: false
-  private _appendToPrompt?: string; 
-  public get appendToPrompt() {
-    return this.getStringAttribute('append_to_prompt');
-  }
-  public set appendToPrompt(value: string) {
-    this._appendToPrompt = value;
-  }
-  public resetAppendToPrompt() {
-    this._appendToPrompt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appendToPromptInput() {
-    return this._appendToPrompt;
-  }
-
-  // model_id - computed: true, optional: true, required: false
-  private _modelId?: string; 
-  public get modelId() {
-    return this.getStringAttribute('model_id');
-  }
-  public set modelId(value: string) {
-    this._modelId = value;
-  }
-  public resetModelId() {
-    this._modelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelIdInput() {
-    return this._modelId;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtraction {
   /**
@@ -494,120 +385,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_value: cdktn.numberToTerraform(struct!.maxValue),
-    min_value: cdktn.numberToTerraform(struct!.minValue),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_value: {
-      value: cdktn.numberToHclTerraform(struct!.maxValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_value: {
-      value: cdktn.numberToHclTerraform(struct!.minValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxValue = this._maxValue;
-    }
-    if (this._minValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minValue = this._minValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxValue = undefined;
-      this._minValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxValue = value.maxValue;
-      this._minValue = value.minValue;
-    }
-  }
-
-  // max_value - computed: true, optional: true, required: false
-  private _maxValue?: number; 
-  public get maxValue() {
-    return this.getNumberAttribute('max_value');
-  }
-  public set maxValue(value: number) {
-    this._maxValue = value;
-  }
-  public resetMaxValue() {
-    this._maxValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxValueInput() {
-    return this._maxValue;
-  }
-
-  // min_value - computed: true, optional: true, required: false
-  private _minValue?: number; 
-  public get minValue() {
-    return this.getNumberAttribute('min_value');
-  }
-  public set minValue(value: number) {
-    this._minValue = value;
-  }
-  public resetMinValue() {
-    this._minValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minValueInput() {
-    return this._minValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation {
   /**
@@ -621,120 +403,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    max_items: cdktn.numberToTerraform(struct!.maxItems),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    max_items: {
-      value: cdktn.numberToHclTerraform(struct!.maxItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._maxItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxItems = this._maxItems;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._maxItems = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._maxItems = value.maxItems;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // max_items - computed: true, optional: true, required: false
-  private _maxItems?: number; 
-  public get maxItems() {
-    return this.getNumberAttribute('max_items');
-  }
-  public set maxItems(value: number) {
-    this._maxItems = value;
-  }
-  public resetMaxItems() {
-    this._maxItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxItemsInput() {
-    return this._maxItems;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation {
   /**
@@ -744,91 +417,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation {
   /**
@@ -846,149 +439,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    number_validation: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct!.numberValidation),
-    string_list_validation: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct!.stringListValidation),
-    string_validation: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct!.stringValidation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    number_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct!.numberValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation",
-    },
-    string_list_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct!.stringListValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation",
-    },
-    string_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct!.stringValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._numberValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValidation = this._numberValidation?.internalValue;
-    }
-    if (this._stringListValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValidation = this._stringListValidation?.internalValue;
-    }
-    if (this._stringValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValidation = this._stringValidation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = undefined;
-      this._stringListValidation.internalValue = undefined;
-      this._stringValidation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = value.numberValidation;
-      this._stringListValidation.internalValue = value.stringListValidation;
-      this._stringValidation.internalValue = value.stringValidation;
-    }
-  }
-
-  // number_validation - computed: true, optional: true, required: false
-  private _numberValidation = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference(this, "number_validation");
-  public get numberValidation() {
-    return this._numberValidation;
-  }
-  public putNumberValidation(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation) {
-    this._numberValidation.internalValue = value;
-  }
-  public resetNumberValidation() {
-    this._numberValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValidationInput() {
-    return this._numberValidation.internalValue;
-  }
-
-  // string_list_validation - computed: true, optional: true, required: false
-  private _stringListValidation = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference(this, "string_list_validation");
-  public get stringListValidation() {
-    return this._stringListValidation;
-  }
-  public putStringListValidation(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation) {
-    this._stringListValidation.internalValue = value;
-  }
-  public resetStringListValidation() {
-    this._stringListValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValidationInput() {
-    return this._stringListValidation.internalValue;
-  }
-
-  // string_validation - computed: true, optional: true, required: false
-  private _stringValidation = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference(this, "string_validation");
-  public get stringValidation() {
-    return this._stringValidation;
-  }
-  public putStringValidation(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation) {
-    this._stringValidation.internalValue = value;
-  }
-  public resetStringValidation() {
-    this._stringValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValidationInput() {
-    return this._stringValidation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig {
   /**
@@ -1010,149 +465,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    definition: cdktn.stringToTerraform(struct!.definition),
-    llm_extraction_instruction: cdktn.stringToTerraform(struct!.llmExtractionInstruction),
-    validation: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct!.validation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    definition: {
-      value: cdktn.stringToHclTerraform(struct!.definition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    llm_extraction_instruction: {
-      value: cdktn.stringToHclTerraform(struct!.llmExtractionInstruction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct!.validation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._definition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.definition = this._definition;
-    }
-    if (this._llmExtractionInstruction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionInstruction = this._llmExtractionInstruction;
-    }
-    if (this._validation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.validation = this._validation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._definition = undefined;
-      this._llmExtractionInstruction = undefined;
-      this._validation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._definition = value.definition;
-      this._llmExtractionInstruction = value.llmExtractionInstruction;
-      this._validation.internalValue = value.validation;
-    }
-  }
-
-  // definition - computed: true, optional: true, required: false
-  private _definition?: string; 
-  public get definition() {
-    return this.getStringAttribute('definition');
-  }
-  public set definition(value: string) {
-    this._definition = value;
-  }
-  public resetDefinition() {
-    this._definition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get definitionInput() {
-    return this._definition;
-  }
-
-  // llm_extraction_instruction - computed: true, optional: true, required: false
-  private _llmExtractionInstruction?: string; 
-  public get llmExtractionInstruction() {
-    return this.getStringAttribute('llm_extraction_instruction');
-  }
-  public set llmExtractionInstruction(value: string) {
-    this._llmExtractionInstruction = value;
-  }
-  public resetLlmExtractionInstruction() {
-    this._llmExtractionInstruction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionInstructionInput() {
-    return this._llmExtractionInstruction;
-  }
-
-  // validation - computed: true, optional: true, required: false
-  private _validation = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference(this, "validation");
-  public get validation() {
-    return this._validation;
-  }
-  public putValidation(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation) {
-    this._validation.internalValue = value;
-  }
-  public resetValidation() {
-    this._validation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get validationInput() {
-    return this._validation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfig {
   /**
@@ -1162,91 +479,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    llm_extraction_config: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct!.llmExtractionConfig),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    llm_extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct!.llmExtractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._llmExtractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionConfig = this._llmExtractionConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = value.llmExtractionConfig;
-    }
-  }
-
-  // llm_extraction_config - computed: true, optional: true, required: false
-  private _llmExtractionConfig = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference(this, "llm_extraction_config");
-  public get llmExtractionConfig() {
-    return this._llmExtractionConfig;
-  }
-  public putLlmExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig) {
-    this._llmExtractionConfig.internalValue = value;
-  }
-  public resetLlmExtractionConfig() {
-    this._llmExtractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionConfigInput() {
-    return this._llmExtractionConfig.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchema {
   /**
@@ -1274,200 +511,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    extraction_config: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct!.extractionConfig),
-    extraction_type: cdktn.stringToTerraform(struct!.extractionType),
-    key: cdktn.stringToTerraform(struct!.key),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct!.extractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfig",
-    },
-    extraction_type: {
-      value: cdktn.stringToHclTerraform(struct!.extractionType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._extractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionConfig = this._extractionConfig?.internalValue;
-    }
-    if (this._extractionType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionType = this._extractionType;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = undefined;
-      this._extractionType = undefined;
-      this._key = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = value.extractionConfig;
-      this._extractionType = value.extractionType;
-      this._key = value.key;
-      this._type = value.type;
-    }
-  }
-
-  // extraction_config - computed: true, optional: true, required: false
-  private _extractionConfig = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference(this, "extraction_config");
-  public get extractionConfig() {
-    return this._extractionConfig;
-  }
-  public putExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaExtractionConfig) {
-    this._extractionConfig.internalValue = value;
-  }
-  public resetExtractionConfig() {
-    this._extractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionConfigInput() {
-    return this._extractionConfig.internalValue;
-  }
-
-  // extraction_type - computed: true, optional: true, required: false
-  private _extractionType?: string; 
-  public get extractionType() {
-    return this.getStringAttribute('extraction_type');
-  }
-  public set extractionType(value: string) {
-    this._extractionType = value;
-  }
-  public resetExtractionType() {
-    this._extractionType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionTypeInput() {
-    return this._extractionType;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaOutputReference {
-    return new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchema {
   /**
@@ -1479,91 +527,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata_schema: cdktn.listMapper(bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaToTerraform, false)(struct!.metadataSchema),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata_schema: {
-      value: cdktn.listMapperHcl(bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaToHclTerraform, false)(struct!.metadataSchema),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadataSchema?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadataSchema = this._metadataSchema?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = value.metadataSchema;
-    }
-  }
-
-  // metadata_schema - computed: true, optional: true, required: false
-  private _metadataSchema = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchemaList(this, "metadata_schema", false);
-  public get metadataSchema() {
-    return this._metadataSchema;
-  }
-  public putMetadataSchema(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable) {
-    this._metadataSchema.internalValue = value;
-  }
-  public resetMetadataSchema() {
-    this._metadataSchema.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataSchemaInput() {
-    return this._metadataSchema.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflection {
   /**
@@ -1601,7 +569,7 @@ export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfig
   }
   return {
     append_to_prompt: cdktn.stringToTerraform(struct!.appendToPrompt),
-    memory_record_schema: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaToTerraform(struct!.memoryRecordSchema),
+    memory_record_schema: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToTerraform(struct!.memoryRecordSchema),
     model_id: cdktn.stringToTerraform(struct!.modelId),
     namespace_templates: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaceTemplates),
     namespaces: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaces),
@@ -1622,10 +590,10 @@ export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfig
       storageClassType: "string",
     },
     memory_record_schema: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaToHclTerraform(struct!.memoryRecordSchema),
+      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToHclTerraform(struct!.memoryRecordSchema),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchema",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchema",
     },
     model_id: {
       value: cdktn.stringToHclTerraform(struct!.modelId),
@@ -1734,7 +702,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigura
   }
 
   // memory_record_schema - computed: true, optional: true, required: false
-  private _memoryRecordSchema = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchemaOutputReference(this, "memory_record_schema");
+  private _memoryRecordSchema = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaOutputReference(this, "memory_record_schema");
   public get memoryRecordSchema() {
     return this._memoryRecordSchema;
   }
@@ -1745,7 +713,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigura
     this._memoryRecordSchema.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get memoryRecordSchemaInput() {
+  public get memoryRecordSchemaInput(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionMemoryRecordSchema | cdktn.IResolvable | undefined {
     return this._memoryRecordSchema.internalValue;
   }
 
@@ -1818,7 +786,7 @@ export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfig
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    consolidation: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidationToTerraform(struct!.consolidation),
+    consolidation: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToTerraform(struct!.consolidation),
     extraction: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToTerraform(struct!.extraction),
     reflection: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideReflectionToTerraform(struct!.reflection),
   }
@@ -1832,10 +800,10 @@ export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfig
   }
   const attrs = {
     consolidation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidationToHclTerraform(struct!.consolidation),
+      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToHclTerraform(struct!.consolidation),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidation",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtraction",
     },
     extraction: {
       value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToHclTerraform(struct!.extraction),
@@ -1910,7 +878,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigura
   }
 
   // consolidation - computed: true, optional: true, required: false
-  private _consolidation = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidationOutputReference(this, "consolidation");
+  private _consolidation = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionOutputReference(this, "consolidation");
   public get consolidation() {
     return this._consolidation;
   }
@@ -1921,7 +889,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigura
     this._consolidation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get consolidationInput() {
+  public get consolidationInput(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideConsolidation | cdktn.IResolvable | undefined {
     return this._consolidation.internalValue;
   }
 
@@ -2724,120 +1692,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    append_to_prompt: cdktn.stringToTerraform(struct!.appendToPrompt),
-    model_id: cdktn.stringToTerraform(struct!.modelId),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    append_to_prompt: {
-      value: cdktn.stringToHclTerraform(struct!.appendToPrompt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model_id: {
-      value: cdktn.stringToHclTerraform(struct!.modelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appendToPrompt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appendToPrompt = this._appendToPrompt;
-    }
-    if (this._modelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelId = this._modelId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = undefined;
-      this._modelId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = value.appendToPrompt;
-      this._modelId = value.modelId;
-    }
-  }
-
-  // append_to_prompt - computed: true, optional: true, required: false
-  private _appendToPrompt?: string; 
-  public get appendToPrompt() {
-    return this.getStringAttribute('append_to_prompt');
-  }
-  public set appendToPrompt(value: string) {
-    this._appendToPrompt = value;
-  }
-  public resetAppendToPrompt() {
-    this._appendToPrompt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appendToPromptInput() {
-    return this._appendToPrompt;
-  }
-
-  // model_id - computed: true, optional: true, required: false
-  private _modelId?: string; 
-  public get modelId() {
-    return this.getStringAttribute('model_id');
-  }
-  public set modelId(value: string) {
-    this._modelId = value;
-  }
-  public resetModelId() {
-    this._modelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelIdInput() {
-    return this._modelId;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtraction {
   /**
@@ -2853,120 +1712,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtractionToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtraction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    append_to_prompt: cdktn.stringToTerraform(struct!.appendToPrompt),
-    model_id: cdktn.stringToTerraform(struct!.modelId),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtractionToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtraction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    append_to_prompt: {
-      value: cdktn.stringToHclTerraform(struct!.appendToPrompt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model_id: {
-      value: cdktn.stringToHclTerraform(struct!.modelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtractionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtraction | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appendToPrompt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appendToPrompt = this._appendToPrompt;
-    }
-    if (this._modelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelId = this._modelId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtraction | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = undefined;
-      this._modelId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = value.appendToPrompt;
-      this._modelId = value.modelId;
-    }
-  }
-
-  // append_to_prompt - computed: true, optional: true, required: false
-  private _appendToPrompt?: string; 
-  public get appendToPrompt() {
-    return this.getStringAttribute('append_to_prompt');
-  }
-  public set appendToPrompt(value: string) {
-    this._appendToPrompt = value;
-  }
-  public resetAppendToPrompt() {
-    this._appendToPrompt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appendToPromptInput() {
-    return this._appendToPrompt;
-  }
-
-  // model_id - computed: true, optional: true, required: false
-  private _modelId?: string; 
-  public get modelId() {
-    return this.getStringAttribute('model_id');
-  }
-  public set modelId(value: string) {
-    this._modelId = value;
-  }
-  public resetModelId() {
-    this._modelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelIdInput() {
-    return this._modelId;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverride {
   /**
@@ -2985,8 +1735,8 @@ export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfig
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    consolidation: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidationToTerraform(struct!.consolidation),
-    extraction: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtractionToTerraform(struct!.extraction),
+    consolidation: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToTerraform(struct!.consolidation),
+    extraction: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToTerraform(struct!.extraction),
   }
 }
 
@@ -2998,16 +1748,16 @@ export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfig
   }
   const attrs = {
     consolidation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidationToHclTerraform(struct!.consolidation),
+      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToHclTerraform(struct!.consolidation),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidation",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtraction",
     },
     extraction: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtractionToHclTerraform(struct!.extraction),
+      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToHclTerraform(struct!.extraction),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtraction",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtraction",
     },
   };
 
@@ -3064,7 +1814,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigura
   }
 
   // consolidation - computed: true, optional: true, required: false
-  private _consolidation = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidationOutputReference(this, "consolidation");
+  private _consolidation = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionOutputReference(this, "consolidation");
   public get consolidation() {
     return this._consolidation;
   }
@@ -3075,12 +1825,12 @@ export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigura
     this._consolidation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get consolidationInput() {
+  public get consolidationInput(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideConsolidation | cdktn.IResolvable | undefined {
     return this._consolidation.internalValue;
   }
 
   // extraction - computed: true, optional: true, required: false
-  private _extraction = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtractionOutputReference(this, "extraction");
+  private _extraction = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionOutputReference(this, "extraction");
   public get extraction() {
     return this._extraction;
   }
@@ -3091,7 +1841,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigura
     this._extraction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get extractionInput() {
+  public get extractionInput(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideExtraction | cdktn.IResolvable | undefined {
     return this._extraction.internalValue;
   }
 }
@@ -3109,120 +1859,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    append_to_prompt: cdktn.stringToTerraform(struct!.appendToPrompt),
-    model_id: cdktn.stringToTerraform(struct!.modelId),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    append_to_prompt: {
-      value: cdktn.stringToHclTerraform(struct!.appendToPrompt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model_id: {
-      value: cdktn.stringToHclTerraform(struct!.modelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appendToPrompt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appendToPrompt = this._appendToPrompt;
-    }
-    if (this._modelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelId = this._modelId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = undefined;
-      this._modelId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = value.appendToPrompt;
-      this._modelId = value.modelId;
-    }
-  }
-
-  // append_to_prompt - computed: true, optional: true, required: false
-  private _appendToPrompt?: string; 
-  public get appendToPrompt() {
-    return this.getStringAttribute('append_to_prompt');
-  }
-  public set appendToPrompt(value: string) {
-    this._appendToPrompt = value;
-  }
-  public resetAppendToPrompt() {
-    this._appendToPrompt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appendToPromptInput() {
-    return this._appendToPrompt;
-  }
-
-  // model_id - computed: true, optional: true, required: false
-  private _modelId?: string; 
-  public get modelId() {
-    return this.getStringAttribute('model_id');
-  }
-  public set modelId(value: string) {
-    this._modelId = value;
-  }
-  public resetModelId() {
-    this._modelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelIdInput() {
-    return this._modelId;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverride {
   /**
@@ -3237,7 +1878,7 @@ export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfig
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    consolidation: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidationToTerraform(struct!.consolidation),
+    consolidation: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToTerraform(struct!.consolidation),
   }
 }
 
@@ -3249,10 +1890,10 @@ export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfig
   }
   const attrs = {
     consolidation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidationToHclTerraform(struct!.consolidation),
+      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToHclTerraform(struct!.consolidation),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidation",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtraction",
     },
   };
 
@@ -3303,7 +1944,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigura
   }
 
   // consolidation - computed: true, optional: true, required: false
-  private _consolidation = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidationOutputReference(this, "consolidation");
+  private _consolidation = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionOutputReference(this, "consolidation");
   public get consolidation() {
     return this._consolidation;
   }
@@ -3314,7 +1955,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigura
     this._consolidation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get consolidationInput() {
+  public get consolidationInput(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideConsolidation | cdktn.IResolvable | undefined {
     return this._consolidation.internalValue;
   }
 }
@@ -3332,120 +1973,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    append_to_prompt: cdktn.stringToTerraform(struct!.appendToPrompt),
-    model_id: cdktn.stringToTerraform(struct!.modelId),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    append_to_prompt: {
-      value: cdktn.stringToHclTerraform(struct!.appendToPrompt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model_id: {
-      value: cdktn.stringToHclTerraform(struct!.modelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appendToPrompt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appendToPrompt = this._appendToPrompt;
-    }
-    if (this._modelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelId = this._modelId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = undefined;
-      this._modelId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = value.appendToPrompt;
-      this._modelId = value.modelId;
-    }
-  }
-
-  // append_to_prompt - computed: true, optional: true, required: false
-  private _appendToPrompt?: string; 
-  public get appendToPrompt() {
-    return this.getStringAttribute('append_to_prompt');
-  }
-  public set appendToPrompt(value: string) {
-    this._appendToPrompt = value;
-  }
-  public resetAppendToPrompt() {
-    this._appendToPrompt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appendToPromptInput() {
-    return this._appendToPrompt;
-  }
-
-  // model_id - computed: true, optional: true, required: false
-  private _modelId?: string; 
-  public get modelId() {
-    return this.getStringAttribute('model_id');
-  }
-  public set modelId(value: string) {
-    this._modelId = value;
-  }
-  public resetModelId() {
-    this._modelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelIdInput() {
-    return this._modelId;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtraction {
   /**
@@ -3461,120 +1993,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtractionToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtraction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    append_to_prompt: cdktn.stringToTerraform(struct!.appendToPrompt),
-    model_id: cdktn.stringToTerraform(struct!.modelId),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtractionToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtraction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    append_to_prompt: {
-      value: cdktn.stringToHclTerraform(struct!.appendToPrompt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model_id: {
-      value: cdktn.stringToHclTerraform(struct!.modelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtractionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtraction | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appendToPrompt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appendToPrompt = this._appendToPrompt;
-    }
-    if (this._modelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelId = this._modelId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtraction | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = undefined;
-      this._modelId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appendToPrompt = value.appendToPrompt;
-      this._modelId = value.modelId;
-    }
-  }
-
-  // append_to_prompt - computed: true, optional: true, required: false
-  private _appendToPrompt?: string; 
-  public get appendToPrompt() {
-    return this.getStringAttribute('append_to_prompt');
-  }
-  public set appendToPrompt(value: string) {
-    this._appendToPrompt = value;
-  }
-  public resetAppendToPrompt() {
-    this._appendToPrompt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appendToPromptInput() {
-    return this._appendToPrompt;
-  }
-
-  // model_id - computed: true, optional: true, required: false
-  private _modelId?: string; 
-  public get modelId() {
-    return this.getStringAttribute('model_id');
-  }
-  public set modelId(value: string) {
-    this._modelId = value;
-  }
-  public resetModelId() {
-    this._modelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelIdInput() {
-    return this._modelId;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationEpisodicOverrideExtractionToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverride {
   /**
@@ -3588,120 +2011,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfi
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverride | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    consolidation: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidationToTerraform(struct!.consolidation),
-    extraction: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtractionToTerraform(struct!.extraction),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverride | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    consolidation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidationToHclTerraform(struct!.consolidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidation",
-    },
-    extraction: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtractionToHclTerraform(struct!.extraction),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtraction",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverride | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._consolidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.consolidation = this._consolidation?.internalValue;
-    }
-    if (this._extraction?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extraction = this._extraction?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverride | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._consolidation.internalValue = undefined;
-      this._extraction.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._consolidation.internalValue = value.consolidation;
-      this._extraction.internalValue = value.extraction;
-    }
-  }
-
-  // consolidation - computed: true, optional: true, required: false
-  private _consolidation = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidationOutputReference(this, "consolidation");
-  public get consolidation() {
-    return this._consolidation;
-  }
-  public putConsolidation(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideConsolidation) {
-    this._consolidation.internalValue = value;
-  }
-  public resetConsolidation() {
-    this._consolidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get consolidationInput() {
-    return this._consolidation.internalValue;
-  }
-
-  // extraction - computed: true, optional: true, required: false
-  private _extraction = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtractionOutputReference(this, "extraction");
-  public get extraction() {
-    return this._extraction;
-  }
-  public putExtraction(value: BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideExtraction) {
-    this._extraction.internalValue = value;
-  }
-  public resetExtraction() {
-    this._extraction.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionInput() {
-    return this._extraction.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfiguration {
   /**
@@ -3736,7 +2050,7 @@ export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfig
     self_managed_configuration: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSelfManagedConfigurationToTerraform(struct!.selfManagedConfiguration),
     semantic_override: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideToTerraform(struct!.semanticOverride),
     summary_override: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverrideToTerraform(struct!.summaryOverride),
-    user_preference_override: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideToTerraform(struct!.userPreferenceOverride),
+    user_preference_override: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideToTerraform(struct!.userPreferenceOverride),
   }
 }
 
@@ -3772,10 +2086,10 @@ export function bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfig
       storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSummaryOverride",
     },
     user_preference_override: {
-      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideToHclTerraform(struct!.userPreferenceOverride),
+      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideToHclTerraform(struct!.userPreferenceOverride),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverride",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverride",
     },
   };
 
@@ -3914,7 +2228,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigura
   }
 
   // user_preference_override - computed: true, optional: true, required: false
-  private _userPreferenceOverride = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverrideOutputReference(this, "user_preference_override");
+  private _userPreferenceOverride = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationSemanticOverrideOutputReference(this, "user_preference_override");
   public get userPreferenceOverride() {
     return this._userPreferenceOverride;
   }
@@ -3925,7 +2239,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigura
     this._userPreferenceOverride.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get userPreferenceOverrideInput() {
+  public get userPreferenceOverrideInput(): BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyConfigurationUserPreferenceOverride | cdktn.IResolvable | undefined {
     return this._userPreferenceOverride.internalValue;
   }
 }
@@ -5632,120 +3946,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_value: cdktn.numberToTerraform(struct!.maxValue),
-    min_value: cdktn.numberToTerraform(struct!.minValue),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_value: {
-      value: cdktn.numberToHclTerraform(struct!.maxValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_value: {
-      value: cdktn.numberToHclTerraform(struct!.minValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxValue = this._maxValue;
-    }
-    if (this._minValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minValue = this._minValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxValue = undefined;
-      this._minValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxValue = value.maxValue;
-      this._minValue = value.minValue;
-    }
-  }
-
-  // max_value - computed: true, optional: true, required: false
-  private _maxValue?: number; 
-  public get maxValue() {
-    return this.getNumberAttribute('max_value');
-  }
-  public set maxValue(value: number) {
-    this._maxValue = value;
-  }
-  public resetMaxValue() {
-    this._maxValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxValueInput() {
-    return this._maxValue;
-  }
-
-  // min_value - computed: true, optional: true, required: false
-  private _minValue?: number; 
-  public get minValue() {
-    return this.getNumberAttribute('min_value');
-  }
-  public set minValue(value: number) {
-    this._minValue = value;
-  }
-  public resetMinValue() {
-    this._minValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minValueInput() {
-    return this._minValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation {
   /**
@@ -5759,120 +3964,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    max_items: cdktn.numberToTerraform(struct!.maxItems),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    max_items: {
-      value: cdktn.numberToHclTerraform(struct!.maxItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._maxItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxItems = this._maxItems;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._maxItems = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._maxItems = value.maxItems;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // max_items - computed: true, optional: true, required: false
-  private _maxItems?: number; 
-  public get maxItems() {
-    return this.getNumberAttribute('max_items');
-  }
-  public set maxItems(value: number) {
-    this._maxItems = value;
-  }
-  public resetMaxItems() {
-    this._maxItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxItemsInput() {
-    return this._maxItems;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation {
   /**
@@ -5882,91 +3978,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation {
   /**
@@ -5984,149 +4000,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    number_validation: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct!.numberValidation),
-    string_list_validation: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct!.stringListValidation),
-    string_validation: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct!.stringValidation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    number_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct!.numberValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation",
-    },
-    string_list_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct!.stringListValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation",
-    },
-    string_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct!.stringValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._numberValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValidation = this._numberValidation?.internalValue;
-    }
-    if (this._stringListValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValidation = this._stringListValidation?.internalValue;
-    }
-    if (this._stringValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValidation = this._stringValidation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = undefined;
-      this._stringListValidation.internalValue = undefined;
-      this._stringValidation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = value.numberValidation;
-      this._stringListValidation.internalValue = value.stringListValidation;
-      this._stringValidation.internalValue = value.stringValidation;
-    }
-  }
-
-  // number_validation - computed: true, optional: true, required: false
-  private _numberValidation = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference(this, "number_validation");
-  public get numberValidation() {
-    return this._numberValidation;
-  }
-  public putNumberValidation(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation) {
-    this._numberValidation.internalValue = value;
-  }
-  public resetNumberValidation() {
-    this._numberValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValidationInput() {
-    return this._numberValidation.internalValue;
-  }
-
-  // string_list_validation - computed: true, optional: true, required: false
-  private _stringListValidation = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference(this, "string_list_validation");
-  public get stringListValidation() {
-    return this._stringListValidation;
-  }
-  public putStringListValidation(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation) {
-    this._stringListValidation.internalValue = value;
-  }
-  public resetStringListValidation() {
-    this._stringListValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValidationInput() {
-    return this._stringListValidation.internalValue;
-  }
-
-  // string_validation - computed: true, optional: true, required: false
-  private _stringValidation = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference(this, "string_validation");
-  public get stringValidation() {
-    return this._stringValidation;
-  }
-  public putStringValidation(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation) {
-    this._stringValidation.internalValue = value;
-  }
-  public resetStringValidation() {
-    this._stringValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValidationInput() {
-    return this._stringValidation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig {
   /**
@@ -6148,149 +4026,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    definition: cdktn.stringToTerraform(struct!.definition),
-    llm_extraction_instruction: cdktn.stringToTerraform(struct!.llmExtractionInstruction),
-    validation: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct!.validation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    definition: {
-      value: cdktn.stringToHclTerraform(struct!.definition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    llm_extraction_instruction: {
-      value: cdktn.stringToHclTerraform(struct!.llmExtractionInstruction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct!.validation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._definition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.definition = this._definition;
-    }
-    if (this._llmExtractionInstruction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionInstruction = this._llmExtractionInstruction;
-    }
-    if (this._validation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.validation = this._validation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._definition = undefined;
-      this._llmExtractionInstruction = undefined;
-      this._validation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._definition = value.definition;
-      this._llmExtractionInstruction = value.llmExtractionInstruction;
-      this._validation.internalValue = value.validation;
-    }
-  }
-
-  // definition - computed: true, optional: true, required: false
-  private _definition?: string; 
-  public get definition() {
-    return this.getStringAttribute('definition');
-  }
-  public set definition(value: string) {
-    this._definition = value;
-  }
-  public resetDefinition() {
-    this._definition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get definitionInput() {
-    return this._definition;
-  }
-
-  // llm_extraction_instruction - computed: true, optional: true, required: false
-  private _llmExtractionInstruction?: string; 
-  public get llmExtractionInstruction() {
-    return this.getStringAttribute('llm_extraction_instruction');
-  }
-  public set llmExtractionInstruction(value: string) {
-    this._llmExtractionInstruction = value;
-  }
-  public resetLlmExtractionInstruction() {
-    this._llmExtractionInstruction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionInstructionInput() {
-    return this._llmExtractionInstruction;
-  }
-
-  // validation - computed: true, optional: true, required: false
-  private _validation = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference(this, "validation");
-  public get validation() {
-    return this._validation;
-  }
-  public putValidation(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation) {
-    this._validation.internalValue = value;
-  }
-  public resetValidation() {
-    this._validation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get validationInput() {
-    return this._validation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig {
   /**
@@ -6300,91 +4040,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    llm_extraction_config: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct!.llmExtractionConfig),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    llm_extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct!.llmExtractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._llmExtractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionConfig = this._llmExtractionConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = value.llmExtractionConfig;
-    }
-  }
-
-  // llm_extraction_config - computed: true, optional: true, required: false
-  private _llmExtractionConfig = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference(this, "llm_extraction_config");
-  public get llmExtractionConfig() {
-    return this._llmExtractionConfig;
-  }
-  public putLlmExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig) {
-    this._llmExtractionConfig.internalValue = value;
-  }
-  public resetLlmExtractionConfig() {
-    this._llmExtractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionConfigInput() {
-    return this._llmExtractionConfig.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchema {
   /**
@@ -6412,200 +4072,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    extraction_config: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct!.extractionConfig),
-    extraction_type: cdktn.stringToTerraform(struct!.extractionType),
-    key: cdktn.stringToTerraform(struct!.key),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct!.extractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig",
-    },
-    extraction_type: {
-      value: cdktn.stringToHclTerraform(struct!.extractionType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._extractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionConfig = this._extractionConfig?.internalValue;
-    }
-    if (this._extractionType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionType = this._extractionType;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = undefined;
-      this._extractionType = undefined;
-      this._key = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = value.extractionConfig;
-      this._extractionType = value.extractionType;
-      this._key = value.key;
-      this._type = value.type;
-    }
-  }
-
-  // extraction_config - computed: true, optional: true, required: false
-  private _extractionConfig = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference(this, "extraction_config");
-  public get extractionConfig() {
-    return this._extractionConfig;
-  }
-  public putExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig) {
-    this._extractionConfig.internalValue = value;
-  }
-  public resetExtractionConfig() {
-    this._extractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionConfigInput() {
-    return this._extractionConfig.internalValue;
-  }
-
-  // extraction_type - computed: true, optional: true, required: false
-  private _extractionType?: string; 
-  public get extractionType() {
-    return this.getStringAttribute('extraction_type');
-  }
-  public set extractionType(value: string) {
-    this._extractionType = value;
-  }
-  public resetExtractionType() {
-    this._extractionType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionTypeInput() {
-    return this._extractionType;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference {
-    return new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchema {
   /**
@@ -6617,91 +4088,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata_schema: cdktn.listMapper(bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform, false)(struct!.metadataSchema),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata_schema: {
-      value: cdktn.listMapperHcl(bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform, false)(struct!.metadataSchema),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadataSchema?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadataSchema = this._metadataSchema?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = value.metadataSchema;
-    }
-  }
-
-  // metadata_schema - computed: true, optional: true, required: false
-  private _metadataSchema = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchemaList(this, "metadata_schema", false);
-  public get metadataSchema() {
-    return this._metadataSchema;
-  }
-  public putMetadataSchema(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable) {
-    this._metadataSchema.internalValue = value;
-  }
-  public resetMetadataSchema() {
-    this._metadataSchema.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataSchemaInput() {
-    return this._metadataSchema.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecification {
   /**
@@ -6713,91 +4104,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRec
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecificationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    record_expiry_duration_days: cdktn.numberToTerraform(struct!.recordExpiryDurationDays),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecificationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    record_expiry_duration_days: {
-      value: cdktn.numberToHclTerraform(struct!.recordExpiryDurationDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecificationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecification | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._recordExpiryDurationDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recordExpiryDurationDays = this._recordExpiryDurationDays;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecification | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._recordExpiryDurationDays = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._recordExpiryDurationDays = value.recordExpiryDurationDays;
-    }
-  }
-
-  // record_expiry_duration_days - computed: true, optional: true, required: false
-  private _recordExpiryDurationDays?: number; 
-  public get recordExpiryDurationDays() {
-    return this.getNumberAttribute('record_expiry_duration_days');
-  }
-  public set recordExpiryDurationDays(value: number) {
-    this._recordExpiryDurationDays = value;
-  }
-  public resetRecordExpiryDurationDays() {
-    this._recordExpiryDurationDays = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recordExpiryDurationDaysInput() {
-    return this._recordExpiryDurationDays;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation {
   /**
@@ -6811,120 +4122,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRef
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_value: cdktn.numberToTerraform(struct!.maxValue),
-    min_value: cdktn.numberToTerraform(struct!.minValue),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_value: {
-      value: cdktn.numberToHclTerraform(struct!.maxValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_value: {
-      value: cdktn.numberToHclTerraform(struct!.minValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxValue = this._maxValue;
-    }
-    if (this._minValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minValue = this._minValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxValue = undefined;
-      this._minValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxValue = value.maxValue;
-      this._minValue = value.minValue;
-    }
-  }
-
-  // max_value - computed: true, optional: true, required: false
-  private _maxValue?: number; 
-  public get maxValue() {
-    return this.getNumberAttribute('max_value');
-  }
-  public set maxValue(value: number) {
-    this._maxValue = value;
-  }
-  public resetMaxValue() {
-    this._maxValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxValueInput() {
-    return this._maxValue;
-  }
-
-  // min_value - computed: true, optional: true, required: false
-  private _minValue?: number; 
-  public get minValue() {
-    return this.getNumberAttribute('min_value');
-  }
-  public set minValue(value: number) {
-    this._minValue = value;
-  }
-  public resetMinValue() {
-    this._minValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minValueInput() {
-    return this._minValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation {
   /**
@@ -6938,120 +4140,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRef
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    max_items: cdktn.numberToTerraform(struct!.maxItems),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    max_items: {
-      value: cdktn.numberToHclTerraform(struct!.maxItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._maxItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxItems = this._maxItems;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._maxItems = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._maxItems = value.maxItems;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // max_items - computed: true, optional: true, required: false
-  private _maxItems?: number; 
-  public get maxItems() {
-    return this.getNumberAttribute('max_items');
-  }
-  public set maxItems(value: number) {
-    this._maxItems = value;
-  }
-  public resetMaxItems() {
-    this._maxItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxItemsInput() {
-    return this._maxItems;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation {
   /**
@@ -7061,91 +4154,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRef
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation {
   /**
@@ -7163,149 +4176,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRef
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    number_validation: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct!.numberValidation),
-    string_list_validation: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct!.stringListValidation),
-    string_validation: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct!.stringValidation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    number_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct!.numberValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation",
-    },
-    string_list_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct!.stringListValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation",
-    },
-    string_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct!.stringValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._numberValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValidation = this._numberValidation?.internalValue;
-    }
-    if (this._stringListValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValidation = this._stringListValidation?.internalValue;
-    }
-    if (this._stringValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValidation = this._stringValidation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = undefined;
-      this._stringListValidation.internalValue = undefined;
-      this._stringValidation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = value.numberValidation;
-      this._stringListValidation.internalValue = value.stringListValidation;
-      this._stringValidation.internalValue = value.stringValidation;
-    }
-  }
-
-  // number_validation - computed: true, optional: true, required: false
-  private _numberValidation = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference(this, "number_validation");
-  public get numberValidation() {
-    return this._numberValidation;
-  }
-  public putNumberValidation(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation) {
-    this._numberValidation.internalValue = value;
-  }
-  public resetNumberValidation() {
-    this._numberValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValidationInput() {
-    return this._numberValidation.internalValue;
-  }
-
-  // string_list_validation - computed: true, optional: true, required: false
-  private _stringListValidation = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference(this, "string_list_validation");
-  public get stringListValidation() {
-    return this._stringListValidation;
-  }
-  public putStringListValidation(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation) {
-    this._stringListValidation.internalValue = value;
-  }
-  public resetStringListValidation() {
-    this._stringListValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValidationInput() {
-    return this._stringListValidation.internalValue;
-  }
-
-  // string_validation - computed: true, optional: true, required: false
-  private _stringValidation = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference(this, "string_validation");
-  public get stringValidation() {
-    return this._stringValidation;
-  }
-  public putStringValidation(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation) {
-    this._stringValidation.internalValue = value;
-  }
-  public resetStringValidation() {
-    this._stringValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValidationInput() {
-    return this._stringValidation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig {
   /**
@@ -7327,149 +4202,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRef
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    definition: cdktn.stringToTerraform(struct!.definition),
-    llm_extraction_instruction: cdktn.stringToTerraform(struct!.llmExtractionInstruction),
-    validation: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct!.validation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    definition: {
-      value: cdktn.stringToHclTerraform(struct!.definition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    llm_extraction_instruction: {
-      value: cdktn.stringToHclTerraform(struct!.llmExtractionInstruction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct!.validation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._definition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.definition = this._definition;
-    }
-    if (this._llmExtractionInstruction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionInstruction = this._llmExtractionInstruction;
-    }
-    if (this._validation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.validation = this._validation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._definition = undefined;
-      this._llmExtractionInstruction = undefined;
-      this._validation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._definition = value.definition;
-      this._llmExtractionInstruction = value.llmExtractionInstruction;
-      this._validation.internalValue = value.validation;
-    }
-  }
-
-  // definition - computed: true, optional: true, required: false
-  private _definition?: string; 
-  public get definition() {
-    return this.getStringAttribute('definition');
-  }
-  public set definition(value: string) {
-    this._definition = value;
-  }
-  public resetDefinition() {
-    this._definition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get definitionInput() {
-    return this._definition;
-  }
-
-  // llm_extraction_instruction - computed: true, optional: true, required: false
-  private _llmExtractionInstruction?: string; 
-  public get llmExtractionInstruction() {
-    return this.getStringAttribute('llm_extraction_instruction');
-  }
-  public set llmExtractionInstruction(value: string) {
-    this._llmExtractionInstruction = value;
-  }
-  public resetLlmExtractionInstruction() {
-    this._llmExtractionInstruction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionInstructionInput() {
-    return this._llmExtractionInstruction;
-  }
-
-  // validation - computed: true, optional: true, required: false
-  private _validation = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference(this, "validation");
-  public get validation() {
-    return this._validation;
-  }
-  public putValidation(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation) {
-    this._validation.internalValue = value;
-  }
-  public resetValidation() {
-    this._validation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get validationInput() {
-    return this._validation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfig {
   /**
@@ -7479,91 +4216,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRef
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    llm_extraction_config: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct!.llmExtractionConfig),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    llm_extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct!.llmExtractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._llmExtractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionConfig = this._llmExtractionConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = value.llmExtractionConfig;
-    }
-  }
-
-  // llm_extraction_config - computed: true, optional: true, required: false
-  private _llmExtractionConfig = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference(this, "llm_extraction_config");
-  public get llmExtractionConfig() {
-    return this._llmExtractionConfig;
-  }
-  public putLlmExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig) {
-    this._llmExtractionConfig.internalValue = value;
-  }
-  public resetLlmExtractionConfig() {
-    this._llmExtractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionConfigInput() {
-    return this._llmExtractionConfig.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchema {
   /**
@@ -7591,200 +4248,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRef
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    extraction_config: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct!.extractionConfig),
-    extraction_type: cdktn.stringToTerraform(struct!.extractionType),
-    key: cdktn.stringToTerraform(struct!.key),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct!.extractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfig",
-    },
-    extraction_type: {
-      value: cdktn.stringToHclTerraform(struct!.extractionType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._extractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionConfig = this._extractionConfig?.internalValue;
-    }
-    if (this._extractionType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionType = this._extractionType;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = undefined;
-      this._extractionType = undefined;
-      this._key = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = value.extractionConfig;
-      this._extractionType = value.extractionType;
-      this._key = value.key;
-      this._type = value.type;
-    }
-  }
-
-  // extraction_config - computed: true, optional: true, required: false
-  private _extractionConfig = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference(this, "extraction_config");
-  public get extractionConfig() {
-    return this._extractionConfig;
-  }
-  public putExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaExtractionConfig) {
-    this._extractionConfig.internalValue = value;
-  }
-  public resetExtractionConfig() {
-    this._extractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionConfigInput() {
-    return this._extractionConfig.internalValue;
-  }
-
-  // extraction_type - computed: true, optional: true, required: false
-  private _extractionType?: string; 
-  public get extractionType() {
-    return this.getStringAttribute('extraction_type');
-  }
-  public set extractionType(value: string) {
-    this._extractionType = value;
-  }
-  public resetExtractionType() {
-    this._extractionType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionTypeInput() {
-    return this._extractionType;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaOutputReference {
-    return new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchema {
   /**
@@ -7796,91 +4264,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRef
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata_schema: cdktn.listMapper(bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaToTerraform, false)(struct!.metadataSchema),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata_schema: {
-      value: cdktn.listMapperHcl(bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaToHclTerraform, false)(struct!.metadataSchema),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadataSchema?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadataSchema = this._metadataSchema?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = value.metadataSchema;
-    }
-  }
-
-  // metadata_schema - computed: true, optional: true, required: false
-  private _metadataSchema = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchemaList(this, "metadata_schema", false);
-  public get metadataSchema() {
-    return this._metadataSchema;
-  }
-  public putMetadataSchema(value: BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable) {
-    this._metadataSchema.internalValue = value;
-  }
-  public resetMetadataSchema() {
-    this._metadataSchema.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataSchemaInput() {
-    return this._metadataSchema.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfiguration {
   /**
@@ -7907,7 +4295,7 @@ export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRefl
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    memory_record_schema: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaToTerraform(struct!.memoryRecordSchema),
+    memory_record_schema: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToTerraform(struct!.memoryRecordSchema),
     namespace_templates: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaceTemplates),
     namespaces: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaces),
   }
@@ -7921,10 +4309,10 @@ export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRefl
   }
   const attrs = {
     memory_record_schema: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaToHclTerraform(struct!.memoryRecordSchema),
+      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToHclTerraform(struct!.memoryRecordSchema),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchema",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchema",
     },
     namespace_templates: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.namespaceTemplates),
@@ -7999,7 +4387,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflect
   }
 
   // memory_record_schema - computed: true, optional: true, required: false
-  private _memoryRecordSchema = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchemaOutputReference(this, "memory_record_schema");
+  private _memoryRecordSchema = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaOutputReference(this, "memory_record_schema");
   public get memoryRecordSchema() {
     return this._memoryRecordSchema;
   }
@@ -8010,7 +4398,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflect
     this._memoryRecordSchema.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get memoryRecordSchemaInput() {
+  public get memoryRecordSchemaInput(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationMemoryRecordSchema | cdktn.IResolvable | undefined {
     return this._memoryRecordSchema.internalValue;
   }
 
@@ -8131,12 +4519,12 @@ export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyToTe
   return {
     created_at: cdktn.stringToTerraform(struct!.createdAt),
     description: cdktn.stringToTerraform(struct!.description),
-    memory_record_schema: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaToTerraform(struct!.memoryRecordSchema),
+    memory_record_schema: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToTerraform(struct!.memoryRecordSchema),
     name: cdktn.stringToTerraform(struct!.name),
     namespace_templates: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaceTemplates),
     namespaces: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaces),
     record_expiry_duration_days: cdktn.numberToTerraform(struct!.recordExpiryDurationDays),
-    record_expiry_specification: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecificationToTerraform(struct!.recordExpirySpecification),
+    record_expiry_specification: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToTerraform(struct!.recordExpirySpecification),
     reflection_configuration: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationToTerraform(struct!.reflectionConfiguration),
     status: cdktn.stringToTerraform(struct!.status),
     strategy_id: cdktn.stringToTerraform(struct!.strategyId),
@@ -8165,10 +4553,10 @@ export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyToHc
       storageClassType: "string",
     },
     memory_record_schema: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaToHclTerraform(struct!.memoryRecordSchema),
+      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToHclTerraform(struct!.memoryRecordSchema),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchema",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchema",
     },
     name: {
       value: cdktn.stringToHclTerraform(struct!.name),
@@ -8195,10 +4583,10 @@ export function bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyToHc
       storageClassType: "number",
     },
     record_expiry_specification: {
-      value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecificationToHclTerraform(struct!.recordExpirySpecification),
+      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToHclTerraform(struct!.recordExpirySpecification),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecification",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecification",
     },
     reflection_configuration: {
       value: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyReflectionConfigurationToHclTerraform(struct!.reflectionConfiguration),
@@ -8383,7 +4771,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyOutputR
   }
 
   // memory_record_schema - computed: true, optional: true, required: false
-  private _memoryRecordSchema = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchemaOutputReference(this, "memory_record_schema");
+  private _memoryRecordSchema = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaOutputReference(this, "memory_record_schema");
   public get memoryRecordSchema() {
     return this._memoryRecordSchema;
   }
@@ -8394,7 +4782,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyOutputR
     this._memoryRecordSchema.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get memoryRecordSchemaInput() {
+  public get memoryRecordSchemaInput(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyMemoryRecordSchema | cdktn.IResolvable | undefined {
     return this._memoryRecordSchema.internalValue;
   }
 
@@ -8463,7 +4851,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyOutputR
   }
 
   // record_expiry_specification - computed: true, optional: true, required: false
-  private _recordExpirySpecification = new BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecificationOutputReference(this, "record_expiry_specification");
+  private _recordExpirySpecification = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationOutputReference(this, "record_expiry_specification");
   public get recordExpirySpecification() {
     return this._recordExpirySpecification;
   }
@@ -8474,7 +4862,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyOutputR
     this._recordExpirySpecification.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get recordExpirySpecificationInput() {
+  public get recordExpirySpecificationInput(): BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyRecordExpirySpecification | cdktn.IResolvable | undefined {
     return this._recordExpirySpecification.internalValue;
   }
 
@@ -8570,120 +4958,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_value: cdktn.numberToTerraform(struct!.maxValue),
-    min_value: cdktn.numberToTerraform(struct!.minValue),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_value: {
-      value: cdktn.numberToHclTerraform(struct!.maxValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_value: {
-      value: cdktn.numberToHclTerraform(struct!.minValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxValue = this._maxValue;
-    }
-    if (this._minValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minValue = this._minValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxValue = undefined;
-      this._minValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxValue = value.maxValue;
-      this._minValue = value.minValue;
-    }
-  }
-
-  // max_value - computed: true, optional: true, required: false
-  private _maxValue?: number; 
-  public get maxValue() {
-    return this.getNumberAttribute('max_value');
-  }
-  public set maxValue(value: number) {
-    this._maxValue = value;
-  }
-  public resetMaxValue() {
-    this._maxValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxValueInput() {
-    return this._maxValue;
-  }
-
-  // min_value - computed: true, optional: true, required: false
-  private _minValue?: number; 
-  public get minValue() {
-    return this.getNumberAttribute('min_value');
-  }
-  public set minValue(value: number) {
-    this._minValue = value;
-  }
-  public resetMinValue() {
-    this._minValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minValueInput() {
-    return this._minValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation {
   /**
@@ -8697,120 +4976,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    max_items: cdktn.numberToTerraform(struct!.maxItems),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    max_items: {
-      value: cdktn.numberToHclTerraform(struct!.maxItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._maxItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxItems = this._maxItems;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._maxItems = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._maxItems = value.maxItems;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // max_items - computed: true, optional: true, required: false
-  private _maxItems?: number; 
-  public get maxItems() {
-    return this.getNumberAttribute('max_items');
-  }
-  public set maxItems(value: number) {
-    this._maxItems = value;
-  }
-  public resetMaxItems() {
-    this._maxItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxItemsInput() {
-    return this._maxItems;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation {
   /**
@@ -8820,91 +4990,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation {
   /**
@@ -8922,149 +5012,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    number_validation: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct!.numberValidation),
-    string_list_validation: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct!.stringListValidation),
-    string_validation: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct!.stringValidation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    number_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct!.numberValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation",
-    },
-    string_list_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct!.stringListValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation",
-    },
-    string_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct!.stringValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._numberValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValidation = this._numberValidation?.internalValue;
-    }
-    if (this._stringListValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValidation = this._stringListValidation?.internalValue;
-    }
-    if (this._stringValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValidation = this._stringValidation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = undefined;
-      this._stringListValidation.internalValue = undefined;
-      this._stringValidation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = value.numberValidation;
-      this._stringListValidation.internalValue = value.stringListValidation;
-      this._stringValidation.internalValue = value.stringValidation;
-    }
-  }
-
-  // number_validation - computed: true, optional: true, required: false
-  private _numberValidation = new BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference(this, "number_validation");
-  public get numberValidation() {
-    return this._numberValidation;
-  }
-  public putNumberValidation(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation) {
-    this._numberValidation.internalValue = value;
-  }
-  public resetNumberValidation() {
-    this._numberValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValidationInput() {
-    return this._numberValidation.internalValue;
-  }
-
-  // string_list_validation - computed: true, optional: true, required: false
-  private _stringListValidation = new BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference(this, "string_list_validation");
-  public get stringListValidation() {
-    return this._stringListValidation;
-  }
-  public putStringListValidation(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation) {
-    this._stringListValidation.internalValue = value;
-  }
-  public resetStringListValidation() {
-    this._stringListValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValidationInput() {
-    return this._stringListValidation.internalValue;
-  }
-
-  // string_validation - computed: true, optional: true, required: false
-  private _stringValidation = new BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference(this, "string_validation");
-  public get stringValidation() {
-    return this._stringValidation;
-  }
-  public putStringValidation(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation) {
-    this._stringValidation.internalValue = value;
-  }
-  public resetStringValidation() {
-    this._stringValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValidationInput() {
-    return this._stringValidation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig {
   /**
@@ -9086,149 +5038,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    definition: cdktn.stringToTerraform(struct!.definition),
-    llm_extraction_instruction: cdktn.stringToTerraform(struct!.llmExtractionInstruction),
-    validation: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct!.validation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    definition: {
-      value: cdktn.stringToHclTerraform(struct!.definition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    llm_extraction_instruction: {
-      value: cdktn.stringToHclTerraform(struct!.llmExtractionInstruction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct!.validation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._definition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.definition = this._definition;
-    }
-    if (this._llmExtractionInstruction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionInstruction = this._llmExtractionInstruction;
-    }
-    if (this._validation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.validation = this._validation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._definition = undefined;
-      this._llmExtractionInstruction = undefined;
-      this._validation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._definition = value.definition;
-      this._llmExtractionInstruction = value.llmExtractionInstruction;
-      this._validation.internalValue = value.validation;
-    }
-  }
-
-  // definition - computed: true, optional: true, required: false
-  private _definition?: string; 
-  public get definition() {
-    return this.getStringAttribute('definition');
-  }
-  public set definition(value: string) {
-    this._definition = value;
-  }
-  public resetDefinition() {
-    this._definition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get definitionInput() {
-    return this._definition;
-  }
-
-  // llm_extraction_instruction - computed: true, optional: true, required: false
-  private _llmExtractionInstruction?: string; 
-  public get llmExtractionInstruction() {
-    return this.getStringAttribute('llm_extraction_instruction');
-  }
-  public set llmExtractionInstruction(value: string) {
-    this._llmExtractionInstruction = value;
-  }
-  public resetLlmExtractionInstruction() {
-    this._llmExtractionInstruction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionInstructionInput() {
-    return this._llmExtractionInstruction;
-  }
-
-  // validation - computed: true, optional: true, required: false
-  private _validation = new BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference(this, "validation");
-  public get validation() {
-    return this._validation;
-  }
-  public putValidation(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation) {
-    this._validation.internalValue = value;
-  }
-  public resetValidation() {
-    this._validation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get validationInput() {
-    return this._validation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig {
   /**
@@ -9238,91 +5052,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    llm_extraction_config: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct!.llmExtractionConfig),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    llm_extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct!.llmExtractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._llmExtractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionConfig = this._llmExtractionConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = value.llmExtractionConfig;
-    }
-  }
-
-  // llm_extraction_config - computed: true, optional: true, required: false
-  private _llmExtractionConfig = new BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference(this, "llm_extraction_config");
-  public get llmExtractionConfig() {
-    return this._llmExtractionConfig;
-  }
-  public putLlmExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig) {
-    this._llmExtractionConfig.internalValue = value;
-  }
-  public resetLlmExtractionConfig() {
-    this._llmExtractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionConfigInput() {
-    return this._llmExtractionConfig.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchema {
   /**
@@ -9350,200 +5084,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    extraction_config: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct!.extractionConfig),
-    extraction_type: cdktn.stringToTerraform(struct!.extractionType),
-    key: cdktn.stringToTerraform(struct!.key),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct!.extractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig",
-    },
-    extraction_type: {
-      value: cdktn.stringToHclTerraform(struct!.extractionType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._extractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionConfig = this._extractionConfig?.internalValue;
-    }
-    if (this._extractionType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionType = this._extractionType;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = undefined;
-      this._extractionType = undefined;
-      this._key = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = value.extractionConfig;
-      this._extractionType = value.extractionType;
-      this._key = value.key;
-      this._type = value.type;
-    }
-  }
-
-  // extraction_config - computed: true, optional: true, required: false
-  private _extractionConfig = new BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference(this, "extraction_config");
-  public get extractionConfig() {
-    return this._extractionConfig;
-  }
-  public putExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig) {
-    this._extractionConfig.internalValue = value;
-  }
-  public resetExtractionConfig() {
-    this._extractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionConfigInput() {
-    return this._extractionConfig.internalValue;
-  }
-
-  // extraction_type - computed: true, optional: true, required: false
-  private _extractionType?: string; 
-  public get extractionType() {
-    return this.getStringAttribute('extraction_type');
-  }
-  public set extractionType(value: string) {
-    this._extractionType = value;
-  }
-  public resetExtractionType() {
-    this._extractionType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionTypeInput() {
-    return this._extractionType;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference {
-    return new BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchema {
   /**
@@ -9555,91 +5100,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMem
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata_schema: cdktn.listMapper(bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform, false)(struct!.metadataSchema),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata_schema: {
-      value: cdktn.listMapperHcl(bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform, false)(struct!.metadataSchema),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadataSchema?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadataSchema = this._metadataSchema?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = value.metadataSchema;
-    }
-  }
-
-  // metadata_schema - computed: true, optional: true, required: false
-  private _metadataSchema = new BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchemaList(this, "metadata_schema", false);
-  public get metadataSchema() {
-    return this._metadataSchema;
-  }
-  public putMetadataSchema(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable) {
-    this._metadataSchema.internalValue = value;
-  }
-  public resetMetadataSchema() {
-    this._metadataSchema.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataSchemaInput() {
-    return this._metadataSchema.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecification {
   /**
@@ -9651,91 +5116,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRec
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecificationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    record_expiry_duration_days: cdktn.numberToTerraform(struct!.recordExpiryDurationDays),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecificationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    record_expiry_duration_days: {
-      value: cdktn.numberToHclTerraform(struct!.recordExpiryDurationDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecificationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecification | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._recordExpiryDurationDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recordExpiryDurationDays = this._recordExpiryDurationDays;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecification | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._recordExpiryDurationDays = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._recordExpiryDurationDays = value.recordExpiryDurationDays;
-    }
-  }
-
-  // record_expiry_duration_days - computed: true, optional: true, required: false
-  private _recordExpiryDurationDays?: number; 
-  public get recordExpiryDurationDays() {
-    return this.getNumberAttribute('record_expiry_duration_days');
-  }
-  public set recordExpiryDurationDays(value: number) {
-    this._recordExpiryDurationDays = value;
-  }
-  public resetRecordExpiryDurationDays() {
-    this._recordExpiryDurationDays = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recordExpiryDurationDaysInput() {
-    return this._recordExpiryDurationDays;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategy {
   /**
@@ -9811,410 +5196,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategy {
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    created_at: cdktn.stringToTerraform(struct!.createdAt),
-    description: cdktn.stringToTerraform(struct!.description),
-    memory_record_schema: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaToTerraform(struct!.memoryRecordSchema),
-    name: cdktn.stringToTerraform(struct!.name),
-    namespace_templates: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaceTemplates),
-    namespaces: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaces),
-    record_expiry_duration_days: cdktn.numberToTerraform(struct!.recordExpiryDurationDays),
-    record_expiry_specification: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecificationToTerraform(struct!.recordExpirySpecification),
-    status: cdktn.stringToTerraform(struct!.status),
-    strategy_id: cdktn.stringToTerraform(struct!.strategyId),
-    type: cdktn.stringToTerraform(struct!.type),
-    updated_at: cdktn.stringToTerraform(struct!.updatedAt),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    created_at: {
-      value: cdktn.stringToHclTerraform(struct!.createdAt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    memory_record_schema: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaToHclTerraform(struct!.memoryRecordSchema),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchema",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    namespace_templates: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.namespaceTemplates),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    namespaces: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.namespaces),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    record_expiry_duration_days: {
-      value: cdktn.numberToHclTerraform(struct!.recordExpiryDurationDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    record_expiry_specification: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecificationToHclTerraform(struct!.recordExpirySpecification),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecification",
-    },
-    status: {
-      value: cdktn.stringToHclTerraform(struct!.status),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    strategy_id: {
-      value: cdktn.stringToHclTerraform(struct!.strategyId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    updated_at: {
-      value: cdktn.stringToHclTerraform(struct!.updatedAt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._createdAt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.createdAt = this._createdAt;
-    }
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._memoryRecordSchema?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.memoryRecordSchema = this._memoryRecordSchema?.internalValue;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._namespaceTemplates !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespaceTemplates = this._namespaceTemplates;
-    }
-    if (this._namespaces !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespaces = this._namespaces;
-    }
-    if (this._recordExpiryDurationDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recordExpiryDurationDays = this._recordExpiryDurationDays;
-    }
-    if (this._recordExpirySpecification?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recordExpirySpecification = this._recordExpirySpecification?.internalValue;
-    }
-    if (this._status !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.status = this._status;
-    }
-    if (this._strategyId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.strategyId = this._strategyId;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._updatedAt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.updatedAt = this._updatedAt;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._createdAt = undefined;
-      this._description = undefined;
-      this._memoryRecordSchema.internalValue = undefined;
-      this._name = undefined;
-      this._namespaceTemplates = undefined;
-      this._namespaces = undefined;
-      this._recordExpiryDurationDays = undefined;
-      this._recordExpirySpecification.internalValue = undefined;
-      this._status = undefined;
-      this._strategyId = undefined;
-      this._type = undefined;
-      this._updatedAt = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._createdAt = value.createdAt;
-      this._description = value.description;
-      this._memoryRecordSchema.internalValue = value.memoryRecordSchema;
-      this._name = value.name;
-      this._namespaceTemplates = value.namespaceTemplates;
-      this._namespaces = value.namespaces;
-      this._recordExpiryDurationDays = value.recordExpiryDurationDays;
-      this._recordExpirySpecification.internalValue = value.recordExpirySpecification;
-      this._status = value.status;
-      this._strategyId = value.strategyId;
-      this._type = value.type;
-      this._updatedAt = value.updatedAt;
-    }
-  }
-
-  // created_at - computed: true, optional: true, required: false
-  private _createdAt?: string; 
-  public get createdAt() {
-    return this.getStringAttribute('created_at');
-  }
-  public set createdAt(value: string) {
-    this._createdAt = value;
-  }
-  public resetCreatedAt() {
-    this._createdAt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get createdAtInput() {
-    return this._createdAt;
-  }
-
-  // description - computed: true, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // memory_record_schema - computed: true, optional: true, required: false
-  private _memoryRecordSchema = new BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchemaOutputReference(this, "memory_record_schema");
-  public get memoryRecordSchema() {
-    return this._memoryRecordSchema;
-  }
-  public putMemoryRecordSchema(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyMemoryRecordSchema) {
-    this._memoryRecordSchema.internalValue = value;
-  }
-  public resetMemoryRecordSchema() {
-    this._memoryRecordSchema.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get memoryRecordSchemaInput() {
-    return this._memoryRecordSchema.internalValue;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // namespace_templates - computed: true, optional: true, required: false
-  private _namespaceTemplates?: string[]; 
-  public get namespaceTemplates() {
-    return this.getListAttribute('namespace_templates');
-  }
-  public set namespaceTemplates(value: string[]) {
-    this._namespaceTemplates = value;
-  }
-  public resetNamespaceTemplates() {
-    this._namespaceTemplates = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespaceTemplatesInput() {
-    return this._namespaceTemplates;
-  }
-
-  // namespaces - computed: true, optional: true, required: false
-  private _namespaces?: string[]; 
-  public get namespaces() {
-    return this.getListAttribute('namespaces');
-  }
-  public set namespaces(value: string[]) {
-    this._namespaces = value;
-  }
-  public resetNamespaces() {
-    this._namespaces = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespacesInput() {
-    return this._namespaces;
-  }
-
-  // record_expiry_duration_days - computed: true, optional: true, required: false
-  private _recordExpiryDurationDays?: number; 
-  public get recordExpiryDurationDays() {
-    return this.getNumberAttribute('record_expiry_duration_days');
-  }
-  public set recordExpiryDurationDays(value: number) {
-    this._recordExpiryDurationDays = value;
-  }
-  public resetRecordExpiryDurationDays() {
-    this._recordExpiryDurationDays = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recordExpiryDurationDaysInput() {
-    return this._recordExpiryDurationDays;
-  }
-
-  // record_expiry_specification - computed: true, optional: true, required: false
-  private _recordExpirySpecification = new BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecificationOutputReference(this, "record_expiry_specification");
-  public get recordExpirySpecification() {
-    return this._recordExpirySpecification;
-  }
-  public putRecordExpirySpecification(value: BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyRecordExpirySpecification) {
-    this._recordExpirySpecification.internalValue = value;
-  }
-  public resetRecordExpirySpecification() {
-    this._recordExpirySpecification.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recordExpirySpecificationInput() {
-    return this._recordExpirySpecification.internalValue;
-  }
-
-  // status - computed: true, optional: true, required: false
-  private _status?: string; 
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-  public set status(value: string) {
-    this._status = value;
-  }
-  public resetStatus() {
-    this._status = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusInput() {
-    return this._status;
-  }
-
-  // strategy_id - computed: true, optional: true, required: false
-  private _strategyId?: string; 
-  public get strategyId() {
-    return this.getStringAttribute('strategy_id');
-  }
-  public set strategyId(value: string) {
-    this._strategyId = value;
-  }
-  public resetStrategyId() {
-    this._strategyId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get strategyIdInput() {
-    return this._strategyId;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // updated_at - computed: true, optional: true, required: false
-  private _updatedAt?: string; 
-  public get updatedAt() {
-    return this.getStringAttribute('updated_at');
-  }
-  public set updatedAt(value: string) {
-    this._updatedAt = value;
-  }
-  public resetUpdatedAt() {
-    this._updatedAt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get updatedAtInput() {
-    return this._updatedAt;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation {
   /**
@@ -10228,120 +5214,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemo
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_value: cdktn.numberToTerraform(struct!.maxValue),
-    min_value: cdktn.numberToTerraform(struct!.minValue),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_value: {
-      value: cdktn.numberToHclTerraform(struct!.maxValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_value: {
-      value: cdktn.numberToHclTerraform(struct!.minValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxValue = this._maxValue;
-    }
-    if (this._minValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minValue = this._minValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxValue = undefined;
-      this._minValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxValue = value.maxValue;
-      this._minValue = value.minValue;
-    }
-  }
-
-  // max_value - computed: true, optional: true, required: false
-  private _maxValue?: number; 
-  public get maxValue() {
-    return this.getNumberAttribute('max_value');
-  }
-  public set maxValue(value: number) {
-    this._maxValue = value;
-  }
-  public resetMaxValue() {
-    this._maxValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxValueInput() {
-    return this._maxValue;
-  }
-
-  // min_value - computed: true, optional: true, required: false
-  private _minValue?: number; 
-  public get minValue() {
-    return this.getNumberAttribute('min_value');
-  }
-  public set minValue(value: number) {
-    this._minValue = value;
-  }
-  public resetMinValue() {
-    this._minValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minValueInput() {
-    return this._minValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation {
   /**
@@ -10355,120 +5232,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemo
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    max_items: cdktn.numberToTerraform(struct!.maxItems),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    max_items: {
-      value: cdktn.numberToHclTerraform(struct!.maxItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._maxItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxItems = this._maxItems;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._maxItems = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._maxItems = value.maxItems;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // max_items - computed: true, optional: true, required: false
-  private _maxItems?: number; 
-  public get maxItems() {
-    return this.getNumberAttribute('max_items');
-  }
-  public set maxItems(value: number) {
-    this._maxItems = value;
-  }
-  public resetMaxItems() {
-    this._maxItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxItemsInput() {
-    return this._maxItems;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation {
   /**
@@ -10478,91 +5246,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemo
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation {
   /**
@@ -10580,149 +5268,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemo
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    number_validation: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct!.numberValidation),
-    string_list_validation: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct!.stringListValidation),
-    string_validation: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct!.stringValidation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    number_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct!.numberValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation",
-    },
-    string_list_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct!.stringListValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation",
-    },
-    string_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct!.stringValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._numberValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValidation = this._numberValidation?.internalValue;
-    }
-    if (this._stringListValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValidation = this._stringListValidation?.internalValue;
-    }
-    if (this._stringValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValidation = this._stringValidation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = undefined;
-      this._stringListValidation.internalValue = undefined;
-      this._stringValidation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = value.numberValidation;
-      this._stringListValidation.internalValue = value.stringListValidation;
-      this._stringValidation.internalValue = value.stringValidation;
-    }
-  }
-
-  // number_validation - computed: true, optional: true, required: false
-  private _numberValidation = new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference(this, "number_validation");
-  public get numberValidation() {
-    return this._numberValidation;
-  }
-  public putNumberValidation(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation) {
-    this._numberValidation.internalValue = value;
-  }
-  public resetNumberValidation() {
-    this._numberValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValidationInput() {
-    return this._numberValidation.internalValue;
-  }
-
-  // string_list_validation - computed: true, optional: true, required: false
-  private _stringListValidation = new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference(this, "string_list_validation");
-  public get stringListValidation() {
-    return this._stringListValidation;
-  }
-  public putStringListValidation(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation) {
-    this._stringListValidation.internalValue = value;
-  }
-  public resetStringListValidation() {
-    this._stringListValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValidationInput() {
-    return this._stringListValidation.internalValue;
-  }
-
-  // string_validation - computed: true, optional: true, required: false
-  private _stringValidation = new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference(this, "string_validation");
-  public get stringValidation() {
-    return this._stringValidation;
-  }
-  public putStringValidation(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation) {
-    this._stringValidation.internalValue = value;
-  }
-  public resetStringValidation() {
-    this._stringValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValidationInput() {
-    return this._stringValidation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig {
   /**
@@ -10744,149 +5294,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemo
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    definition: cdktn.stringToTerraform(struct!.definition),
-    llm_extraction_instruction: cdktn.stringToTerraform(struct!.llmExtractionInstruction),
-    validation: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct!.validation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    definition: {
-      value: cdktn.stringToHclTerraform(struct!.definition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    llm_extraction_instruction: {
-      value: cdktn.stringToHclTerraform(struct!.llmExtractionInstruction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct!.validation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._definition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.definition = this._definition;
-    }
-    if (this._llmExtractionInstruction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionInstruction = this._llmExtractionInstruction;
-    }
-    if (this._validation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.validation = this._validation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._definition = undefined;
-      this._llmExtractionInstruction = undefined;
-      this._validation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._definition = value.definition;
-      this._llmExtractionInstruction = value.llmExtractionInstruction;
-      this._validation.internalValue = value.validation;
-    }
-  }
-
-  // definition - computed: true, optional: true, required: false
-  private _definition?: string; 
-  public get definition() {
-    return this.getStringAttribute('definition');
-  }
-  public set definition(value: string) {
-    this._definition = value;
-  }
-  public resetDefinition() {
-    this._definition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get definitionInput() {
-    return this._definition;
-  }
-
-  // llm_extraction_instruction - computed: true, optional: true, required: false
-  private _llmExtractionInstruction?: string; 
-  public get llmExtractionInstruction() {
-    return this.getStringAttribute('llm_extraction_instruction');
-  }
-  public set llmExtractionInstruction(value: string) {
-    this._llmExtractionInstruction = value;
-  }
-  public resetLlmExtractionInstruction() {
-    this._llmExtractionInstruction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionInstructionInput() {
-    return this._llmExtractionInstruction;
-  }
-
-  // validation - computed: true, optional: true, required: false
-  private _validation = new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference(this, "validation");
-  public get validation() {
-    return this._validation;
-  }
-  public putValidation(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation) {
-    this._validation.internalValue = value;
-  }
-  public resetValidation() {
-    this._validation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get validationInput() {
-    return this._validation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig {
   /**
@@ -10896,91 +5308,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemo
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    llm_extraction_config: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct!.llmExtractionConfig),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    llm_extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct!.llmExtractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._llmExtractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionConfig = this._llmExtractionConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = value.llmExtractionConfig;
-    }
-  }
-
-  // llm_extraction_config - computed: true, optional: true, required: false
-  private _llmExtractionConfig = new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference(this, "llm_extraction_config");
-  public get llmExtractionConfig() {
-    return this._llmExtractionConfig;
-  }
-  public putLlmExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig) {
-    this._llmExtractionConfig.internalValue = value;
-  }
-  public resetLlmExtractionConfig() {
-    this._llmExtractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionConfigInput() {
-    return this._llmExtractionConfig.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchema {
   /**
@@ -11008,200 +5340,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemo
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    extraction_config: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct!.extractionConfig),
-    extraction_type: cdktn.stringToTerraform(struct!.extractionType),
-    key: cdktn.stringToTerraform(struct!.key),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct!.extractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig",
-    },
-    extraction_type: {
-      value: cdktn.stringToHclTerraform(struct!.extractionType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._extractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionConfig = this._extractionConfig?.internalValue;
-    }
-    if (this._extractionType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionType = this._extractionType;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = undefined;
-      this._extractionType = undefined;
-      this._key = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = value.extractionConfig;
-      this._extractionType = value.extractionType;
-      this._key = value.key;
-      this._type = value.type;
-    }
-  }
-
-  // extraction_config - computed: true, optional: true, required: false
-  private _extractionConfig = new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference(this, "extraction_config");
-  public get extractionConfig() {
-    return this._extractionConfig;
-  }
-  public putExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig) {
-    this._extractionConfig.internalValue = value;
-  }
-  public resetExtractionConfig() {
-    this._extractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionConfigInput() {
-    return this._extractionConfig.internalValue;
-  }
-
-  // extraction_type - computed: true, optional: true, required: false
-  private _extractionType?: string; 
-  public get extractionType() {
-    return this.getStringAttribute('extraction_type');
-  }
-  public set extractionType(value: string) {
-    this._extractionType = value;
-  }
-  public resetExtractionType() {
-    this._extractionType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionTypeInput() {
-    return this._extractionType;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference {
-    return new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchema {
   /**
@@ -11213,91 +5356,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemo
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata_schema: cdktn.listMapper(bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform, false)(struct!.metadataSchema),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata_schema: {
-      value: cdktn.listMapperHcl(bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform, false)(struct!.metadataSchema),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadataSchema?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadataSchema = this._metadataSchema?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = value.metadataSchema;
-    }
-  }
-
-  // metadata_schema - computed: true, optional: true, required: false
-  private _metadataSchema = new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchemaList(this, "metadata_schema", false);
-  public get metadataSchema() {
-    return this._metadataSchema;
-  }
-  public putMetadataSchema(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable) {
-    this._metadataSchema.internalValue = value;
-  }
-  public resetMetadataSchema() {
-    this._metadataSchema.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataSchemaInput() {
-    return this._metadataSchema.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecification {
   /**
@@ -11309,91 +5372,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyReco
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecificationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    record_expiry_duration_days: cdktn.numberToTerraform(struct!.recordExpiryDurationDays),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecificationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    record_expiry_duration_days: {
-      value: cdktn.numberToHclTerraform(struct!.recordExpiryDurationDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecificationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecification | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._recordExpiryDurationDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recordExpiryDurationDays = this._recordExpiryDurationDays;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecification | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._recordExpiryDurationDays = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._recordExpiryDurationDays = value.recordExpiryDurationDays;
-    }
-  }
-
-  // record_expiry_duration_days - computed: true, optional: true, required: false
-  private _recordExpiryDurationDays?: number; 
-  public get recordExpiryDurationDays() {
-    return this.getNumberAttribute('record_expiry_duration_days');
-  }
-  public set recordExpiryDurationDays(value: number) {
-    this._recordExpiryDurationDays = value;
-  }
-  public resetRecordExpiryDurationDays() {
-    this._recordExpiryDurationDays = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recordExpiryDurationDaysInput() {
-    return this._recordExpiryDurationDays;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategy {
   /**
@@ -11476,12 +5459,12 @@ export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToTer
   return {
     created_at: cdktn.stringToTerraform(struct!.createdAt),
     description: cdktn.stringToTerraform(struct!.description),
-    memory_record_schema: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaToTerraform(struct!.memoryRecordSchema),
+    memory_record_schema: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToTerraform(struct!.memoryRecordSchema),
     name: cdktn.stringToTerraform(struct!.name),
     namespace_templates: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaceTemplates),
     namespaces: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaces),
     record_expiry_duration_days: cdktn.numberToTerraform(struct!.recordExpiryDurationDays),
-    record_expiry_specification: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecificationToTerraform(struct!.recordExpirySpecification),
+    record_expiry_specification: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToTerraform(struct!.recordExpirySpecification),
     status: cdktn.stringToTerraform(struct!.status),
     strategy_id: cdktn.stringToTerraform(struct!.strategyId),
     type: cdktn.stringToTerraform(struct!.type),
@@ -11509,10 +5492,10 @@ export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToHcl
       storageClassType: "string",
     },
     memory_record_schema: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaToHclTerraform(struct!.memoryRecordSchema),
+      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToHclTerraform(struct!.memoryRecordSchema),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchema",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchema",
     },
     name: {
       value: cdktn.stringToHclTerraform(struct!.name),
@@ -11539,10 +5522,10 @@ export function bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToHcl
       storageClassType: "number",
     },
     record_expiry_specification: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecificationToHclTerraform(struct!.recordExpirySpecification),
+      value: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToHclTerraform(struct!.recordExpirySpecification),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecification",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecification",
     },
     status: {
       value: cdktn.stringToHclTerraform(struct!.status),
@@ -11715,7 +5698,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyOutputRe
   }
 
   // memory_record_schema - computed: true, optional: true, required: false
-  private _memoryRecordSchema = new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchemaOutputReference(this, "memory_record_schema");
+  private _memoryRecordSchema = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaOutputReference(this, "memory_record_schema");
   public get memoryRecordSchema() {
     return this._memoryRecordSchema;
   }
@@ -11726,7 +5709,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyOutputRe
     this._memoryRecordSchema.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get memoryRecordSchemaInput() {
+  public get memoryRecordSchemaInput(): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyMemoryRecordSchema | cdktn.IResolvable | undefined {
     return this._memoryRecordSchema.internalValue;
   }
 
@@ -11795,7 +5778,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyOutputRe
   }
 
   // record_expiry_specification - computed: true, optional: true, required: false
-  private _recordExpirySpecification = new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecificationOutputReference(this, "record_expiry_specification");
+  private _recordExpirySpecification = new BedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationOutputReference(this, "record_expiry_specification");
   public get recordExpirySpecification() {
     return this._recordExpirySpecification;
   }
@@ -11806,7 +5789,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyOutputRe
     this._recordExpirySpecification.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get recordExpirySpecificationInput() {
+  public get recordExpirySpecificationInput(): BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyRecordExpirySpecification | cdktn.IResolvable | undefined {
     return this._recordExpirySpecification.internalValue;
   }
 
@@ -11886,120 +5869,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrat
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_value: cdktn.numberToTerraform(struct!.maxValue),
-    min_value: cdktn.numberToTerraform(struct!.minValue),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_value: {
-      value: cdktn.numberToHclTerraform(struct!.maxValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_value: {
-      value: cdktn.numberToHclTerraform(struct!.minValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxValue = this._maxValue;
-    }
-    if (this._minValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minValue = this._minValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxValue = undefined;
-      this._minValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxValue = value.maxValue;
-      this._minValue = value.minValue;
-    }
-  }
-
-  // max_value - computed: true, optional: true, required: false
-  private _maxValue?: number; 
-  public get maxValue() {
-    return this.getNumberAttribute('max_value');
-  }
-  public set maxValue(value: number) {
-    this._maxValue = value;
-  }
-  public resetMaxValue() {
-    this._maxValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxValueInput() {
-    return this._maxValue;
-  }
-
-  // min_value - computed: true, optional: true, required: false
-  private _minValue?: number; 
-  public get minValue() {
-    return this.getNumberAttribute('min_value');
-  }
-  public set minValue(value: number) {
-    this._minValue = value;
-  }
-  public resetMinValue() {
-    this._minValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minValueInput() {
-    return this._minValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation {
   /**
@@ -12013,120 +5887,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrat
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    max_items: cdktn.numberToTerraform(struct!.maxItems),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    max_items: {
-      value: cdktn.numberToHclTerraform(struct!.maxItems),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._maxItems !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxItems = this._maxItems;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._maxItems = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._maxItems = value.maxItems;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // max_items - computed: true, optional: true, required: false
-  private _maxItems?: number; 
-  public get maxItems() {
-    return this.getNumberAttribute('max_items');
-  }
-  public set maxItems(value: number) {
-    this._maxItems = value;
-  }
-  public resetMaxItems() {
-    this._maxItems = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxItemsInput() {
-    return this._maxItems;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation {
   /**
@@ -12136,91 +5901,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrat
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation {
   /**
@@ -12238,149 +5923,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrat
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    number_validation: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToTerraform(struct!.numberValidation),
-    string_list_validation: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToTerraform(struct!.stringListValidation),
-    string_validation: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToTerraform(struct!.stringValidation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    number_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationToHclTerraform(struct!.numberValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation",
-    },
-    string_list_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationToHclTerraform(struct!.stringListValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation",
-    },
-    string_validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationToHclTerraform(struct!.stringValidation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._numberValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValidation = this._numberValidation?.internalValue;
-    }
-    if (this._stringListValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValidation = this._stringListValidation?.internalValue;
-    }
-    if (this._stringValidation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValidation = this._stringValidation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = undefined;
-      this._stringListValidation.internalValue = undefined;
-      this._stringValidation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._numberValidation.internalValue = value.numberValidation;
-      this._stringListValidation.internalValue = value.stringListValidation;
-      this._stringValidation.internalValue = value.stringValidation;
-    }
-  }
-
-  // number_validation - computed: true, optional: true, required: false
-  private _numberValidation = new BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidationOutputReference(this, "number_validation");
-  public get numberValidation() {
-    return this._numberValidation;
-  }
-  public putNumberValidation(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationNumberValidation) {
-    this._numberValidation.internalValue = value;
-  }
-  public resetNumberValidation() {
-    this._numberValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValidationInput() {
-    return this._numberValidation.internalValue;
-  }
-
-  // string_list_validation - computed: true, optional: true, required: false
-  private _stringListValidation = new BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidationOutputReference(this, "string_list_validation");
-  public get stringListValidation() {
-    return this._stringListValidation;
-  }
-  public putStringListValidation(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringListValidation) {
-    this._stringListValidation.internalValue = value;
-  }
-  public resetStringListValidation() {
-    this._stringListValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValidationInput() {
-    return this._stringListValidation.internalValue;
-  }
-
-  // string_validation - computed: true, optional: true, required: false
-  private _stringValidation = new BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidationOutputReference(this, "string_validation");
-  public get stringValidation() {
-    return this._stringValidation;
-  }
-  public putStringValidation(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationStringValidation) {
-    this._stringValidation.internalValue = value;
-  }
-  public resetStringValidation() {
-    this._stringValidation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValidationInput() {
-    return this._stringValidation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig {
   /**
@@ -12402,149 +5949,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrat
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    definition: cdktn.stringToTerraform(struct!.definition),
-    llm_extraction_instruction: cdktn.stringToTerraform(struct!.llmExtractionInstruction),
-    validation: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToTerraform(struct!.validation),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    definition: {
-      value: cdktn.stringToHclTerraform(struct!.definition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    llm_extraction_instruction: {
-      value: cdktn.stringToHclTerraform(struct!.llmExtractionInstruction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    validation: {
-      value: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationToHclTerraform(struct!.validation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._definition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.definition = this._definition;
-    }
-    if (this._llmExtractionInstruction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionInstruction = this._llmExtractionInstruction;
-    }
-    if (this._validation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.validation = this._validation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._definition = undefined;
-      this._llmExtractionInstruction = undefined;
-      this._validation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._definition = value.definition;
-      this._llmExtractionInstruction = value.llmExtractionInstruction;
-      this._validation.internalValue = value.validation;
-    }
-  }
-
-  // definition - computed: true, optional: true, required: false
-  private _definition?: string; 
-  public get definition() {
-    return this.getStringAttribute('definition');
-  }
-  public set definition(value: string) {
-    this._definition = value;
-  }
-  public resetDefinition() {
-    this._definition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get definitionInput() {
-    return this._definition;
-  }
-
-  // llm_extraction_instruction - computed: true, optional: true, required: false
-  private _llmExtractionInstruction?: string; 
-  public get llmExtractionInstruction() {
-    return this.getStringAttribute('llm_extraction_instruction');
-  }
-  public set llmExtractionInstruction(value: string) {
-    this._llmExtractionInstruction = value;
-  }
-  public resetLlmExtractionInstruction() {
-    this._llmExtractionInstruction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionInstructionInput() {
-    return this._llmExtractionInstruction;
-  }
-
-  // validation - computed: true, optional: true, required: false
-  private _validation = new BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidationOutputReference(this, "validation");
-  public get validation() {
-    return this._validation;
-  }
-  public putValidation(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigValidation) {
-    this._validation.internalValue = value;
-  }
-  public resetValidation() {
-    this._validation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get validationInput() {
-    return this._validation.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig {
   /**
@@ -12554,91 +5963,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrat
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    llm_extraction_config: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToTerraform(struct!.llmExtractionConfig),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    llm_extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigToHclTerraform(struct!.llmExtractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._llmExtractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.llmExtractionConfig = this._llmExtractionConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._llmExtractionConfig.internalValue = value.llmExtractionConfig;
-    }
-  }
-
-  // llm_extraction_config - computed: true, optional: true, required: false
-  private _llmExtractionConfig = new BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfigOutputReference(this, "llm_extraction_config");
-  public get llmExtractionConfig() {
-    return this._llmExtractionConfig;
-  }
-  public putLlmExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigLlmExtractionConfig) {
-    this._llmExtractionConfig.internalValue = value;
-  }
-  public resetLlmExtractionConfig() {
-    this._llmExtractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get llmExtractionConfigInput() {
-    return this._llmExtractionConfig.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchema {
   /**
@@ -12666,200 +5995,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrat
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    extraction_config: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToTerraform(struct!.extractionConfig),
-    extraction_type: cdktn.stringToTerraform(struct!.extractionType),
-    key: cdktn.stringToTerraform(struct!.key),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    extraction_config: {
-      value: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigToHclTerraform(struct!.extractionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig",
-    },
-    extraction_type: {
-      value: cdktn.stringToHclTerraform(struct!.extractionType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._extractionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionConfig = this._extractionConfig?.internalValue;
-    }
-    if (this._extractionType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extractionType = this._extractionType;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = undefined;
-      this._extractionType = undefined;
-      this._key = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._extractionConfig.internalValue = value.extractionConfig;
-      this._extractionType = value.extractionType;
-      this._key = value.key;
-      this._type = value.type;
-    }
-  }
-
-  // extraction_config - computed: true, optional: true, required: false
-  private _extractionConfig = new BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfigOutputReference(this, "extraction_config");
-  public get extractionConfig() {
-    return this._extractionConfig;
-  }
-  public putExtractionConfig(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaExtractionConfig) {
-    this._extractionConfig.internalValue = value;
-  }
-  public resetExtractionConfig() {
-    this._extractionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionConfigInput() {
-    return this._extractionConfig.internalValue;
-  }
-
-  // extraction_type - computed: true, optional: true, required: false
-  private _extractionType?: string; 
-  public get extractionType() {
-    return this.getStringAttribute('extraction_type');
-  }
-  public set extractionType(value: string) {
-    this._extractionType = value;
-  }
-  public resetExtractionType() {
-    this._extractionType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionTypeInput() {
-    return this._extractionType;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference {
-    return new BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchema {
   /**
@@ -12871,91 +6011,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrat
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metadata_schema: cdktn.listMapper(bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaToTerraform, false)(struct!.metadataSchema),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metadata_schema: {
-      value: cdktn.listMapperHcl(bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaToHclTerraform, false)(struct!.metadataSchema),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metadataSchema?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadataSchema = this._metadataSchema?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._metadataSchema.internalValue = value.metadataSchema;
-    }
-  }
-
-  // metadata_schema - computed: true, optional: true, required: false
-  private _metadataSchema = new BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchemaList(this, "metadata_schema", false);
-  public get metadataSchema() {
-    return this._metadataSchema;
-  }
-  public putMetadataSchema(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaMetadataSchema[] | cdktn.IResolvable) {
-    this._metadataSchema.internalValue = value;
-  }
-  public resetMetadataSchema() {
-    this._metadataSchema.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataSchemaInput() {
-    return this._metadataSchema.internalValue;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyMemoryRecordSchemaToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecification {
   /**
@@ -12967,91 +6027,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrat
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecificationToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    record_expiry_duration_days: cdktn.numberToTerraform(struct!.recordExpiryDurationDays),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecificationToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    record_expiry_duration_days: {
-      value: cdktn.numberToHclTerraform(struct!.recordExpiryDurationDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecificationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecification | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._recordExpiryDurationDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recordExpiryDurationDays = this._recordExpiryDurationDays;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecification | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._recordExpiryDurationDays = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._recordExpiryDurationDays = value.recordExpiryDurationDays;
-    }
-  }
-
-  // record_expiry_duration_days - computed: true, optional: true, required: false
-  private _recordExpiryDurationDays?: number; 
-  public get recordExpiryDurationDays() {
-    return this.getNumberAttribute('record_expiry_duration_days');
-  }
-  public set recordExpiryDurationDays(value: number) {
-    this._recordExpiryDurationDays = value;
-  }
-  public resetRecordExpiryDurationDays() {
-    this._recordExpiryDurationDays = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recordExpiryDurationDaysInput() {
-    return this._recordExpiryDurationDays;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyRecordExpirySpecificationToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategy {
   /**
@@ -13127,410 +6107,11 @@ export interface BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrat
 }
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyToTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    created_at: cdktn.stringToTerraform(struct!.createdAt),
-    description: cdktn.stringToTerraform(struct!.description),
-    memory_record_schema: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaToTerraform(struct!.memoryRecordSchema),
-    name: cdktn.stringToTerraform(struct!.name),
-    namespace_templates: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaceTemplates),
-    namespaces: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.namespaces),
-    record_expiry_duration_days: cdktn.numberToTerraform(struct!.recordExpiryDurationDays),
-    record_expiry_specification: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecificationToTerraform(struct!.recordExpirySpecification),
-    status: cdktn.stringToTerraform(struct!.status),
-    strategy_id: cdktn.stringToTerraform(struct!.strategyId),
-    type: cdktn.stringToTerraform(struct!.type),
-    updated_at: cdktn.stringToTerraform(struct!.updatedAt),
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToTerraform(struct);
 }
-
 
 export function bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyToHclTerraform(struct?: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    created_at: {
-      value: cdktn.stringToHclTerraform(struct!.createdAt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    memory_record_schema: {
-      value: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaToHclTerraform(struct!.memoryRecordSchema),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchema",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    namespace_templates: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.namespaceTemplates),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    namespaces: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.namespaces),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    record_expiry_duration_days: {
-      value: cdktn.numberToHclTerraform(struct!.recordExpiryDurationDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    record_expiry_specification: {
-      value: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecificationToHclTerraform(struct!.recordExpirySpecification),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecification",
-    },
-    status: {
-      value: cdktn.stringToHclTerraform(struct!.status),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    strategy_id: {
-      value: cdktn.stringToHclTerraform(struct!.strategyId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    updated_at: {
-      value: cdktn.stringToHclTerraform(struct!.updatedAt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._createdAt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.createdAt = this._createdAt;
-    }
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._memoryRecordSchema?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.memoryRecordSchema = this._memoryRecordSchema?.internalValue;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._namespaceTemplates !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespaceTemplates = this._namespaceTemplates;
-    }
-    if (this._namespaces !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespaces = this._namespaces;
-    }
-    if (this._recordExpiryDurationDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recordExpiryDurationDays = this._recordExpiryDurationDays;
-    }
-    if (this._recordExpirySpecification?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recordExpirySpecification = this._recordExpirySpecification?.internalValue;
-    }
-    if (this._status !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.status = this._status;
-    }
-    if (this._strategyId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.strategyId = this._strategyId;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._updatedAt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.updatedAt = this._updatedAt;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._createdAt = undefined;
-      this._description = undefined;
-      this._memoryRecordSchema.internalValue = undefined;
-      this._name = undefined;
-      this._namespaceTemplates = undefined;
-      this._namespaces = undefined;
-      this._recordExpiryDurationDays = undefined;
-      this._recordExpirySpecification.internalValue = undefined;
-      this._status = undefined;
-      this._strategyId = undefined;
-      this._type = undefined;
-      this._updatedAt = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._createdAt = value.createdAt;
-      this._description = value.description;
-      this._memoryRecordSchema.internalValue = value.memoryRecordSchema;
-      this._name = value.name;
-      this._namespaceTemplates = value.namespaceTemplates;
-      this._namespaces = value.namespaces;
-      this._recordExpiryDurationDays = value.recordExpiryDurationDays;
-      this._recordExpirySpecification.internalValue = value.recordExpirySpecification;
-      this._status = value.status;
-      this._strategyId = value.strategyId;
-      this._type = value.type;
-      this._updatedAt = value.updatedAt;
-    }
-  }
-
-  // created_at - computed: true, optional: true, required: false
-  private _createdAt?: string; 
-  public get createdAt() {
-    return this.getStringAttribute('created_at');
-  }
-  public set createdAt(value: string) {
-    this._createdAt = value;
-  }
-  public resetCreatedAt() {
-    this._createdAt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get createdAtInput() {
-    return this._createdAt;
-  }
-
-  // description - computed: true, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // memory_record_schema - computed: true, optional: true, required: false
-  private _memoryRecordSchema = new BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchemaOutputReference(this, "memory_record_schema");
-  public get memoryRecordSchema() {
-    return this._memoryRecordSchema;
-  }
-  public putMemoryRecordSchema(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyMemoryRecordSchema) {
-    this._memoryRecordSchema.internalValue = value;
-  }
-  public resetMemoryRecordSchema() {
-    this._memoryRecordSchema.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get memoryRecordSchemaInput() {
-    return this._memoryRecordSchema.internalValue;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // namespace_templates - computed: true, optional: true, required: false
-  private _namespaceTemplates?: string[]; 
-  public get namespaceTemplates() {
-    return this.getListAttribute('namespace_templates');
-  }
-  public set namespaceTemplates(value: string[]) {
-    this._namespaceTemplates = value;
-  }
-  public resetNamespaceTemplates() {
-    this._namespaceTemplates = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespaceTemplatesInput() {
-    return this._namespaceTemplates;
-  }
-
-  // namespaces - computed: true, optional: true, required: false
-  private _namespaces?: string[]; 
-  public get namespaces() {
-    return this.getListAttribute('namespaces');
-  }
-  public set namespaces(value: string[]) {
-    this._namespaces = value;
-  }
-  public resetNamespaces() {
-    this._namespaces = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespacesInput() {
-    return this._namespaces;
-  }
-
-  // record_expiry_duration_days - computed: true, optional: true, required: false
-  private _recordExpiryDurationDays?: number; 
-  public get recordExpiryDurationDays() {
-    return this.getNumberAttribute('record_expiry_duration_days');
-  }
-  public set recordExpiryDurationDays(value: number) {
-    this._recordExpiryDurationDays = value;
-  }
-  public resetRecordExpiryDurationDays() {
-    this._recordExpiryDurationDays = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recordExpiryDurationDaysInput() {
-    return this._recordExpiryDurationDays;
-  }
-
-  // record_expiry_specification - computed: true, optional: true, required: false
-  private _recordExpirySpecification = new BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecificationOutputReference(this, "record_expiry_specification");
-  public get recordExpirySpecification() {
-    return this._recordExpirySpecification;
-  }
-  public putRecordExpirySpecification(value: BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyRecordExpirySpecification) {
-    this._recordExpirySpecification.internalValue = value;
-  }
-  public resetRecordExpirySpecification() {
-    this._recordExpirySpecification.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recordExpirySpecificationInput() {
-    return this._recordExpirySpecification.internalValue;
-  }
-
-  // status - computed: true, optional: true, required: false
-  private _status?: string; 
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-  public set status(value: string) {
-    this._status = value;
-  }
-  public resetStatus() {
-    this._status = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusInput() {
-    return this._status;
-  }
-
-  // strategy_id - computed: true, optional: true, required: false
-  private _strategyId?: string; 
-  public get strategyId() {
-    return this.getStringAttribute('strategy_id');
-  }
-  public set strategyId(value: string) {
-    this._strategyId = value;
-  }
-  public resetStrategyId() {
-    this._strategyId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get strategyIdInput() {
-    return this._strategyId;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // updated_at - computed: true, optional: true, required: false
-  private _updatedAt?: string; 
-  public get updatedAt() {
-    return this.getStringAttribute('updated_at');
-  }
-  public set updatedAt(value: string) {
-    this._updatedAt = value;
-  }
-  public resetUpdatedAt() {
-    this._updatedAt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get updatedAtInput() {
-    return this._updatedAt;
-  }
+  return bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToHclTerraform(struct);
 }
 export interface BedrockagentcoreMemoryMemoryStrategies {
   /**
@@ -13563,9 +6144,9 @@ export function bedrockagentcoreMemoryMemoryStrategiesToTerraform(struct?: Bedro
   return {
     custom_memory_strategy: bedrockagentcoreMemoryMemoryStrategiesCustomMemoryStrategyToTerraform(struct!.customMemoryStrategy),
     episodic_memory_strategy: bedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategyToTerraform(struct!.episodicMemoryStrategy),
-    semantic_memory_strategy: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyToTerraform(struct!.semanticMemoryStrategy),
+    semantic_memory_strategy: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToTerraform(struct!.semanticMemoryStrategy),
     summary_memory_strategy: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToTerraform(struct!.summaryMemoryStrategy),
-    user_preference_memory_strategy: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyToTerraform(struct!.userPreferenceMemoryStrategy),
+    user_preference_memory_strategy: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToTerraform(struct!.userPreferenceMemoryStrategy),
   }
 }
 
@@ -13589,10 +6170,10 @@ export function bedrockagentcoreMemoryMemoryStrategiesToHclTerraform(struct?: Be
       storageClassType: "BedrockagentcoreMemoryMemoryStrategiesEpisodicMemoryStrategy",
     },
     semantic_memory_strategy: {
-      value: bedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyToHclTerraform(struct!.semanticMemoryStrategy),
+      value: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToHclTerraform(struct!.semanticMemoryStrategy),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategy",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategy",
     },
     summary_memory_strategy: {
       value: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToHclTerraform(struct!.summaryMemoryStrategy),
@@ -13601,10 +6182,10 @@ export function bedrockagentcoreMemoryMemoryStrategiesToHclTerraform(struct?: Be
       storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategy",
     },
     user_preference_memory_strategy: {
-      value: bedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyToHclTerraform(struct!.userPreferenceMemoryStrategy),
+      value: bedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyToHclTerraform(struct!.userPreferenceMemoryStrategy),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategy",
+      storageClassType: "BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategy",
     },
   };
 
@@ -13713,7 +6294,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesOutputReference extends cdktn
   }
 
   // semantic_memory_strategy - computed: true, optional: true, required: false
-  private _semanticMemoryStrategy = new BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategyOutputReference(this, "semantic_memory_strategy");
+  private _semanticMemoryStrategy = new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyOutputReference(this, "semantic_memory_strategy");
   public get semanticMemoryStrategy() {
     return this._semanticMemoryStrategy;
   }
@@ -13724,7 +6305,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesOutputReference extends cdktn
     this._semanticMemoryStrategy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get semanticMemoryStrategyInput() {
+  public get semanticMemoryStrategyInput(): BedrockagentcoreMemoryMemoryStrategiesSemanticMemoryStrategy | cdktn.IResolvable | undefined {
     return this._semanticMemoryStrategy.internalValue;
   }
 
@@ -13745,7 +6326,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesOutputReference extends cdktn
   }
 
   // user_preference_memory_strategy - computed: true, optional: true, required: false
-  private _userPreferenceMemoryStrategy = new BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategyOutputReference(this, "user_preference_memory_strategy");
+  private _userPreferenceMemoryStrategy = new BedrockagentcoreMemoryMemoryStrategiesSummaryMemoryStrategyOutputReference(this, "user_preference_memory_strategy");
   public get userPreferenceMemoryStrategy() {
     return this._userPreferenceMemoryStrategy;
   }
@@ -13756,7 +6337,7 @@ export class BedrockagentcoreMemoryMemoryStrategiesOutputReference extends cdktn
     this._userPreferenceMemoryStrategy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get userPreferenceMemoryStrategyInput() {
+  public get userPreferenceMemoryStrategyInput(): BedrockagentcoreMemoryMemoryStrategiesUserPreferenceMemoryStrategy | cdktn.IResolvable | undefined {
     return this._userPreferenceMemoryStrategy.internalValue;
   }
 }

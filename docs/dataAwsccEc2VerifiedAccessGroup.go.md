@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VerifiedAccessGroup.DataAwsccEc2VerifiedAccessGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2verifiedaccessgroup"
 
 dataawsccec2verifiedaccessgroup.NewDataAwsccEc2VerifiedAccessGroup(scope Construct, id *string, config DataAwsccEc2VerifiedAccessGroupConfig) DataAwsccEc2VerifiedAccessGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2VerifiedAccessGroup.DataAwsccEc2VerifiedAccessGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2verifiedaccessgroup"
 
 dataawsccec2verifiedaccessgroup.DataAwsccEc2VerifiedAccessGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2VerifiedAccessGroup.DataAwsccEc2VerifiedAccessGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2verifiedaccessgroup"
 
 dataawsccec2verifiedaccessgroup.DataAwsccEc2VerifiedAccessGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2verifiedaccessgroup.DataAwsccEc2VerifiedAccessGroup_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2VerifiedAccessGroup.DataAwsccEc2VerifiedAccessGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2verifiedaccessgroup"
 
 dataawsccec2verifiedaccessgroup.DataAwsccEc2VerifiedAccessGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2verifiedaccessgroup.DataAwsccEc2VerifiedAccessGroup_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2VerifiedAccessGroup.DataAwsccEc2VerifiedAccessGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2verifiedaccessgroup"
 
 dataawsccec2verifiedaccessgroup.DataAwsccEc2VerifiedAccessGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2VerifiedAccessGroup.DataAwsccEc2VerifiedAccessGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2verifiedaccessgroup"
 
 &dataawsccec2verifiedaccessgroup.DataAwsccEc2VerifiedAccessGroupConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2VerifiedAccessGroup.DataAwsccEc2VerifiedAccessGroupSseSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2verifiedaccessgroup"
 
 &dataawsccec2verifiedaccessgroup.DataAwsccEc2VerifiedAccessGroupSseSpecification {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifie
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2VerifiedAccessGroup.DataAwsccEc2VerifiedAccessGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2verifiedaccessgroup"
 
 &dataawsccec2verifiedaccessgroup.DataAwsccEc2VerifiedAccessGroupTags {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifie
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VerifiedAccessGroup.DataAwsccEc2VerifiedAccessGroupSseSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2verifiedaccessgroup"
 
 dataawsccec2verifiedaccessgroup.NewDataAwsccEc2VerifiedAccessGroupSseSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEc2VerifiedAccessGroupSseSpecificationOutputReference
 ```
@@ -1163,7 +1163,7 @@ func InternalValue() DataAwsccEc2VerifiedAccessGroupSseSpecification
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VerifiedAccessGroup.DataAwsccEc2VerifiedAccessGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2verifiedaccessgroup"
 
 dataawsccec2verifiedaccessgroup.NewDataAwsccEc2VerifiedAccessGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2VerifiedAccessGroupTagsList
 ```
@@ -1312,7 +1312,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VerifiedAccessGroup.DataAwsccEc2VerifiedAccessGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2verifiedaccessgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2verifiedaccessgroup"
 
 dataawsccec2verifiedaccessgroup.NewDataAwsccEc2VerifiedAccessGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2VerifiedAccessGroupTagsOutputReference
 ```

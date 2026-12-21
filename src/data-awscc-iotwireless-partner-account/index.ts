@@ -144,55 +144,11 @@ export interface DataAwsccIotwirelessPartnerAccountSidewalkUpdate {
 }
 
 export function dataAwsccIotwirelessPartnerAccountSidewalkUpdateToTerraform(struct?: DataAwsccIotwirelessPartnerAccountSidewalkUpdate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotwirelessPartnerAccountSidewalkToTerraform(struct);
 }
-
 
 export function dataAwsccIotwirelessPartnerAccountSidewalkUpdateToHclTerraform(struct?: DataAwsccIotwirelessPartnerAccountSidewalkUpdate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotwirelessPartnerAccountSidewalkUpdateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotwirelessPartnerAccountSidewalkUpdate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotwirelessPartnerAccountSidewalkUpdate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // app_server_private_key - computed: true, optional: false, required: false
-  public get appServerPrivateKey() {
-    return this.getStringAttribute('app_server_private_key');
-  }
+  return dataAwsccIotwirelessPartnerAccountSidewalkToHclTerraform(struct);
 }
 export interface DataAwsccIotwirelessPartnerAccountTags {
 }
@@ -384,7 +340,7 @@ export class DataAwsccIotwirelessPartnerAccount extends cdktn.TerraformDataSourc
   }
 
   // sidewalk_update - computed: true, optional: false, required: false
-  private _sidewalkUpdate = new DataAwsccIotwirelessPartnerAccountSidewalkUpdateOutputReference(this, "sidewalk_update");
+  private _sidewalkUpdate = new DataAwsccIotwirelessPartnerAccountSidewalkOutputReference(this, "sidewalk_update");
   public get sidewalkUpdate() {
     return this._sidewalkUpdate;
   }

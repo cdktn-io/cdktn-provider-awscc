@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackagev2ChannelGroup.Mediapackagev2ChannelGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelgroup"
 
 mediapackagev2channelgroup.NewMediapackagev2ChannelGroup(scope Construct, id *string, config Mediapackagev2ChannelGroupConfig) Mediapackagev2ChannelGroup
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediapackagev2ChannelGroup.Mediapackagev2ChannelGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelgroup"
 
 mediapackagev2channelgroup.Mediapackagev2ChannelGroup_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediapackagev2ChannelGroup.Mediapackagev2ChannelGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelgroup"
 
 mediapackagev2channelgroup.Mediapackagev2ChannelGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ mediapackagev2channelgroup.Mediapackagev2ChannelGroup_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediapackagev2ChannelGroup.Mediapackagev2ChannelGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelgroup"
 
 mediapackagev2channelgroup.Mediapackagev2ChannelGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ mediapackagev2channelgroup.Mediapackagev2ChannelGroup_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediapackagev2ChannelGroup.Mediapackagev2ChannelGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelgroup"
 
 mediapackagev2channelgroup.Mediapackagev2ChannelGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackagev2ChannelGroup.Mediapackagev2ChannelGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelgroup"
 
 &mediapackagev2channelgroup.Mediapackagev2ChannelGroupConfig {
 	Connection: interface{},
@@ -1018,7 +1018,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackagev2ChannelGroup.Mediapackagev2ChannelGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelgroup"
 
 &mediapackagev2channelgroup.Mediapackagev2ChannelGroupTags {
 	Key: *string,
@@ -1066,7 +1066,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackagev2ChannelGroup.Mediapackagev2ChannelGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelgroup"
 
 mediapackagev2channelgroup.NewMediapackagev2ChannelGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Mediapackagev2ChannelGroupTagsList
 ```
@@ -1226,7 +1226,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackagev2ChannelGroup.Mediapackagev2ChannelGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelgroup"
 
 mediapackagev2channelgroup.NewMediapackagev2ChannelGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Mediapackagev2ChannelGroupTagsOutputReference
 ```

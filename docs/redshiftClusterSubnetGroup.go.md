@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftClusterSubnetGroup.RedshiftClusterSubnetGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclustersubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclustersubnetgroup"
 
 redshiftclustersubnetgroup.NewRedshiftClusterSubnetGroup(scope Construct, id *string, config RedshiftClusterSubnetGroupConfig) RedshiftClusterSubnetGroup
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.redshiftClusterSubnetGroup.RedshiftClusterSubnetGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclustersubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclustersubnetgroup"
 
 redshiftclustersubnetgroup.RedshiftClusterSubnetGroup_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.redshiftClusterSubnetGroup.RedshiftClusterSubnetGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclustersubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclustersubnetgroup"
 
 redshiftclustersubnetgroup.RedshiftClusterSubnetGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ redshiftclustersubnetgroup.RedshiftClusterSubnetGroup_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.redshiftClusterSubnetGroup.RedshiftClusterSubnetGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclustersubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclustersubnetgroup"
 
 redshiftclustersubnetgroup.RedshiftClusterSubnetGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ redshiftclustersubnetgroup.RedshiftClusterSubnetGroup_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.redshiftClusterSubnetGroup.RedshiftClusterSubnetGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclustersubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclustersubnetgroup"
 
 redshiftclustersubnetgroup.RedshiftClusterSubnetGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -832,7 +832,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftClusterSubnetGroup.RedshiftClusterSubnetGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclustersubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclustersubnetgroup"
 
 &redshiftclustersubnetgroup.RedshiftClusterSubnetGroupConfig {
 	Connection: interface{},
@@ -982,7 +982,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftClusterSubnetGroup.RedshiftClusterSubnetGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclustersubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclustersubnetgroup"
 
 &redshiftclustersubnetgroup.RedshiftClusterSubnetGroupTags {
 	Key: *string,
@@ -1038,7 +1038,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftClusterSubnetGroup.RedshiftClusterSubnetGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclustersubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclustersubnetgroup"
 
 redshiftclustersubnetgroup.NewRedshiftClusterSubnetGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedshiftClusterSubnetGroupTagsList
 ```
@@ -1198,7 +1198,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftClusterSubnetGroup.RedshiftClusterSubnetGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclustersubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclustersubnetgroup"
 
 redshiftclustersubnetgroup.NewRedshiftClusterSubnetGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedshiftClusterSubnetGroupTagsOutputReference
 ```

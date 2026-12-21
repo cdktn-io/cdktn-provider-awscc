@@ -184,144 +184,21 @@ export interface DataAwsccDmsDataProviderSettingsIbmDb2ZOsSettings {
 }
 
 export function dataAwsccDmsDataProviderSettingsIbmDb2ZOsSettingsToTerraform(struct?: DataAwsccDmsDataProviderSettingsIbmDb2ZOsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDmsDataProviderSettingsDocDbSettingsToTerraform(struct);
 }
-
 
 export function dataAwsccDmsDataProviderSettingsIbmDb2ZOsSettingsToHclTerraform(struct?: DataAwsccDmsDataProviderSettingsIbmDb2ZOsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDmsDataProviderSettingsIbmDb2ZOsSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDmsDataProviderSettingsIbmDb2ZOsSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDmsDataProviderSettingsIbmDb2ZOsSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // certificate_arn - computed: true, optional: false, required: false
-  public get certificateArn() {
-    return this.getStringAttribute('certificate_arn');
-  }
-
-  // database_name - computed: true, optional: false, required: false
-  public get databaseName() {
-    return this.getStringAttribute('database_name');
-  }
-
-  // port - computed: true, optional: false, required: false
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-
-  // server_name - computed: true, optional: false, required: false
-  public get serverName() {
-    return this.getStringAttribute('server_name');
-  }
-
-  // ssl_mode - computed: true, optional: false, required: false
-  public get sslMode() {
-    return this.getStringAttribute('ssl_mode');
-  }
+  return dataAwsccDmsDataProviderSettingsDocDbSettingsToHclTerraform(struct);
 }
 export interface DataAwsccDmsDataProviderSettingsMariaDbSettings {
 }
 
 export function dataAwsccDmsDataProviderSettingsMariaDbSettingsToTerraform(struct?: DataAwsccDmsDataProviderSettingsMariaDbSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDmsDataProviderSettingsMySqlSettingsToTerraform(struct);
 }
-
 
 export function dataAwsccDmsDataProviderSettingsMariaDbSettingsToHclTerraform(struct?: DataAwsccDmsDataProviderSettingsMariaDbSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDmsDataProviderSettingsMariaDbSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDmsDataProviderSettingsMariaDbSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDmsDataProviderSettingsMariaDbSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // certificate_arn - computed: true, optional: false, required: false
-  public get certificateArn() {
-    return this.getStringAttribute('certificate_arn');
-  }
-
-  // port - computed: true, optional: false, required: false
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-
-  // server_name - computed: true, optional: false, required: false
-  public get serverName() {
-    return this.getStringAttribute('server_name');
-  }
-
-  // ssl_mode - computed: true, optional: false, required: false
-  public get sslMode() {
-    return this.getStringAttribute('ssl_mode');
-  }
+  return dataAwsccDmsDataProviderSettingsMySqlSettingsToHclTerraform(struct);
 }
 export interface DataAwsccDmsDataProviderSettingsMicrosoftSqlServerSettings {
 }
@@ -678,75 +555,11 @@ export interface DataAwsccDmsDataProviderSettingsPostgreSqlSettings {
 }
 
 export function dataAwsccDmsDataProviderSettingsPostgreSqlSettingsToTerraform(struct?: DataAwsccDmsDataProviderSettingsPostgreSqlSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDmsDataProviderSettingsDocDbSettingsToTerraform(struct);
 }
-
 
 export function dataAwsccDmsDataProviderSettingsPostgreSqlSettingsToHclTerraform(struct?: DataAwsccDmsDataProviderSettingsPostgreSqlSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDmsDataProviderSettingsPostgreSqlSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDmsDataProviderSettingsPostgreSqlSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDmsDataProviderSettingsPostgreSqlSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // certificate_arn - computed: true, optional: false, required: false
-  public get certificateArn() {
-    return this.getStringAttribute('certificate_arn');
-  }
-
-  // database_name - computed: true, optional: false, required: false
-  public get databaseName() {
-    return this.getStringAttribute('database_name');
-  }
-
-  // port - computed: true, optional: false, required: false
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-
-  // server_name - computed: true, optional: false, required: false
-  public get serverName() {
-    return this.getStringAttribute('server_name');
-  }
-
-  // ssl_mode - computed: true, optional: false, required: false
-  public get sslMode() {
-    return this.getStringAttribute('ssl_mode');
-  }
+  return dataAwsccDmsDataProviderSettingsDocDbSettingsToHclTerraform(struct);
 }
 export interface DataAwsccDmsDataProviderSettingsRedshiftSettings {
 }
@@ -953,13 +766,13 @@ export class DataAwsccDmsDataProviderSettingsOutputReference extends cdktn.Compl
   }
 
   // ibm_db_2_z_os_settings - computed: true, optional: false, required: false
-  private _ibmDb2ZOsSettings = new DataAwsccDmsDataProviderSettingsIbmDb2ZOsSettingsOutputReference(this, "ibm_db_2_z_os_settings");
+  private _ibmDb2ZOsSettings = new DataAwsccDmsDataProviderSettingsDocDbSettingsOutputReference(this, "ibm_db_2_z_os_settings");
   public get ibmDb2ZOsSettings() {
     return this._ibmDb2ZOsSettings;
   }
 
   // maria_db_settings - computed: true, optional: false, required: false
-  private _mariaDbSettings = new DataAwsccDmsDataProviderSettingsMariaDbSettingsOutputReference(this, "maria_db_settings");
+  private _mariaDbSettings = new DataAwsccDmsDataProviderSettingsMySqlSettingsOutputReference(this, "maria_db_settings");
   public get mariaDbSettings() {
     return this._mariaDbSettings;
   }
@@ -989,7 +802,7 @@ export class DataAwsccDmsDataProviderSettingsOutputReference extends cdktn.Compl
   }
 
   // postgre_sql_settings - computed: true, optional: false, required: false
-  private _postgreSqlSettings = new DataAwsccDmsDataProviderSettingsPostgreSqlSettingsOutputReference(this, "postgre_sql_settings");
+  private _postgreSqlSettings = new DataAwsccDmsDataProviderSettingsDocDbSettingsOutputReference(this, "postgre_sql_settings");
   public get postgreSqlSettings() {
     return this._postgreSqlSettings;
   }

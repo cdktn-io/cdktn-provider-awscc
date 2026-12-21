@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsIntegration.DataAwsccRdsIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsintegration"
 
 dataawsccrdsintegration.NewDataAwsccRdsIntegration(scope Construct, id *string, config DataAwsccRdsIntegrationConfig) DataAwsccRdsIntegration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRdsIntegration.DataAwsccRdsIntegration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsintegration"
 
 dataawsccrdsintegration.DataAwsccRdsIntegration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRdsIntegration.DataAwsccRdsIntegration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsintegration"
 
 dataawsccrdsintegration.DataAwsccRdsIntegration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrdsintegration.DataAwsccRdsIntegration_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRdsIntegration.DataAwsccRdsIntegration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsintegration"
 
 dataawsccrdsintegration.DataAwsccRdsIntegration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrdsintegration.DataAwsccRdsIntegration_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRdsIntegration.DataAwsccRdsIntegration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsintegration"
 
 dataawsccrdsintegration.DataAwsccRdsIntegration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsIntegration.DataAwsccRdsIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsintegration"
 
 &dataawsccrdsintegration.DataAwsccRdsIntegrationConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsIntegration.DataAwsccRdsIntegrationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsintegration"
 
 &dataawsccrdsintegration.DataAwsccRdsIntegrationTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsintegra
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsIntegration.DataAwsccRdsIntegrationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsintegration"
 
 dataawsccrdsintegration.NewDataAwsccRdsIntegrationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRdsIntegrationTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsIntegration.DataAwsccRdsIntegrationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsintegration"
 
 dataawsccrdsintegration.NewDataAwsccRdsIntegrationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRdsIntegrationTagsOutputReference
 ```

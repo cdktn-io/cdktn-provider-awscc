@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddon.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 dataawscceksaddon.NewDataAwsccEksAddon(scope Construct, id *string, config DataAwsccEksAddonConfig) DataAwsccEksAddon
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddon.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 dataawscceksaddon.DataAwsccEksAddon_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddon.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 dataawscceksaddon.DataAwsccEksAddon_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscceksaddon.DataAwsccEksAddon_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddon.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 dataawscceksaddon.DataAwsccEksAddon_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscceksaddon.DataAwsccEksAddon_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddon.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 dataawscceksaddon.DataAwsccEksAddon_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddonConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 &dataawscceksaddon.DataAwsccEksAddonConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddonNamespaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 &dataawscceksaddon.DataAwsccEksAddonNamespaceConfig {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddonPodIdentityAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 &dataawscceksaddon.DataAwsccEksAddonPodIdentityAssociations {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddonTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 &dataawscceksaddon.DataAwsccEksAddonTags {
 
@@ -905,7 +905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddonNamespaceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 dataawscceksaddon.NewDataAwsccEksAddonNamespaceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEksAddonNamespaceConfigOutputReference
 ```
@@ -1165,7 +1165,7 @@ func InternalValue() DataAwsccEksAddonNamespaceConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddonPodIdentityAssociationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 dataawscceksaddon.NewDataAwsccEksAddonPodIdentityAssociationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEksAddonPodIdentityAssociationsList
 ```
@@ -1314,7 +1314,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddonPodIdentityAssociationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 dataawscceksaddon.NewDataAwsccEksAddonPodIdentityAssociationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEksAddonPodIdentityAssociationsOutputReference
 ```
@@ -1603,7 +1603,7 @@ func InternalValue() DataAwsccEksAddonPodIdentityAssociations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddonTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 dataawscceksaddon.NewDataAwsccEksAddonTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEksAddonTagsList
 ```
@@ -1752,7 +1752,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksAddon.DataAwsccEksAddonTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceksaddon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawscceksaddon"
 
 dataawscceksaddon.NewDataAwsccEksAddonTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEksAddonTagsOutputReference
 ```

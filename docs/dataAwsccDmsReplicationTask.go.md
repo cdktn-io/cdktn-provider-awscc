@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsReplicationTask.DataAwsccDmsReplicationTask.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsreplicationtask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsreplicationtask"
 
 dataawsccdmsreplicationtask.NewDataAwsccDmsReplicationTask(scope Construct, id *string, config DataAwsccDmsReplicationTaskConfig) DataAwsccDmsReplicationTask
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDmsReplicationTask.DataAwsccDmsReplicationTask.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsreplicationtask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsreplicationtask"
 
 dataawsccdmsreplicationtask.DataAwsccDmsReplicationTask_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDmsReplicationTask.DataAwsccDmsReplicationTask.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsreplicationtask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsreplicationtask"
 
 dataawsccdmsreplicationtask.DataAwsccDmsReplicationTask_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdmsreplicationtask.DataAwsccDmsReplicationTask_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDmsReplicationTask.DataAwsccDmsReplicationTask.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsreplicationtask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsreplicationtask"
 
 dataawsccdmsreplicationtask.DataAwsccDmsReplicationTask_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdmsreplicationtask.DataAwsccDmsReplicationTask_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDmsReplicationTask.DataAwsccDmsReplicationTask.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsreplicationtask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsreplicationtask"
 
 dataawsccdmsreplicationtask.DataAwsccDmsReplicationTask_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDmsReplicationTask.DataAwsccDmsReplicationTaskConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsreplicationtask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsreplicationtask"
 
 &dataawsccdmsreplicationtask.DataAwsccDmsReplicationTaskConfig {
 	Connection: interface{},
@@ -897,7 +897,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDmsReplicationTask.DataAwsccDmsReplicationTaskTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsreplicationtask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsreplicationtask"
 
 &dataawsccdmsreplicationtask.DataAwsccDmsReplicationTaskTags {
 
@@ -912,7 +912,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsreplica
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsReplicationTask.DataAwsccDmsReplicationTaskTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsreplicationtask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsreplicationtask"
 
 dataawsccdmsreplicationtask.NewDataAwsccDmsReplicationTaskTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDmsReplicationTaskTagsList
 ```
@@ -1061,7 +1061,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsReplicationTask.DataAwsccDmsReplicationTaskTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsreplicationtask"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsreplicationtask"
 
 dataawsccdmsreplicationtask.NewDataAwsccDmsReplicationTaskTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDmsReplicationTaskTagsOutputReference
 ```

@@ -26,55 +26,11 @@ export interface DataAwsccOamLinkLinkConfigurationLogGroupConfiguration {
 }
 
 export function dataAwsccOamLinkLinkConfigurationLogGroupConfigurationToTerraform(struct?: DataAwsccOamLinkLinkConfigurationLogGroupConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccOamLinkLinkConfigurationMetricConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccOamLinkLinkConfigurationLogGroupConfigurationToHclTerraform(struct?: DataAwsccOamLinkLinkConfigurationLogGroupConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccOamLinkLinkConfigurationLogGroupConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccOamLinkLinkConfigurationLogGroupConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccOamLinkLinkConfigurationLogGroupConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // filter - computed: true, optional: false, required: false
-  public get filter() {
-    return this.getStringAttribute('filter');
-  }
+  return dataAwsccOamLinkLinkConfigurationMetricConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccOamLinkLinkConfigurationMetricConfiguration {
 }
@@ -180,7 +136,7 @@ export class DataAwsccOamLinkLinkConfigurationOutputReference extends cdktn.Comp
   }
 
   // log_group_configuration - computed: true, optional: false, required: false
-  private _logGroupConfiguration = new DataAwsccOamLinkLinkConfigurationLogGroupConfigurationOutputReference(this, "log_group_configuration");
+  private _logGroupConfiguration = new DataAwsccOamLinkLinkConfigurationMetricConfigurationOutputReference(this, "log_group_configuration");
   public get logGroupConfiguration() {
     return this._logGroupConfiguration;
   }

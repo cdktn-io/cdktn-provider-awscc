@@ -71,91 +71,11 @@ export interface PanoramaApplicationInstanceManifestOverridesPayload {
 }
 
 export function panoramaApplicationInstanceManifestOverridesPayloadToTerraform(struct?: PanoramaApplicationInstanceManifestOverridesPayload | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    payload_data: cdktn.stringToTerraform(struct!.payloadData),
-  }
+  return panoramaApplicationInstanceManifestPayloadToTerraform(struct);
 }
-
 
 export function panoramaApplicationInstanceManifestOverridesPayloadToHclTerraform(struct?: PanoramaApplicationInstanceManifestOverridesPayload | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    payload_data: {
-      value: cdktn.stringToHclTerraform(struct!.payloadData),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PanoramaApplicationInstanceManifestOverridesPayloadOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PanoramaApplicationInstanceManifestOverridesPayload | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._payloadData !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.payloadData = this._payloadData;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PanoramaApplicationInstanceManifestOverridesPayload | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._payloadData = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._payloadData = value.payloadData;
-    }
-  }
-
-  // payload_data - computed: true, optional: true, required: false
-  private _payloadData?: string; 
-  public get payloadData() {
-    return this.getStringAttribute('payload_data');
-  }
-  public set payloadData(value: string) {
-    this._payloadData = value;
-  }
-  public resetPayloadData() {
-    this._payloadData = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get payloadDataInput() {
-    return this._payloadData;
-  }
+  return panoramaApplicationInstanceManifestPayloadToHclTerraform(struct);
 }
 export interface PanoramaApplicationInstanceManifestPayload {
   /**
@@ -549,7 +469,7 @@ export class PanoramaApplicationInstance extends cdktn.TerraformResource {
   }
 
   // manifest_overrides_payload - computed: true, optional: true, required: false
-  private _manifestOverridesPayload = new PanoramaApplicationInstanceManifestOverridesPayloadOutputReference(this, "manifest_overrides_payload");
+  private _manifestOverridesPayload = new PanoramaApplicationInstanceManifestPayloadOutputReference(this, "manifest_overrides_payload");
   public get manifestOverridesPayload() {
     return this._manifestOverridesPayload;
   }
@@ -560,7 +480,7 @@ export class PanoramaApplicationInstance extends cdktn.TerraformResource {
     this._manifestOverridesPayload.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get manifestOverridesPayloadInput() {
+  public get manifestOverridesPayloadInput(): PanoramaApplicationInstanceManifestOverridesPayload | cdktn.IResolvable | undefined {
     return this._manifestOverridesPayload.internalValue;
   }
 
@@ -644,7 +564,7 @@ export class PanoramaApplicationInstance extends cdktn.TerraformResource {
       application_instance_id_to_replace: cdktn.stringToTerraform(this._applicationInstanceIdToReplace),
       default_runtime_context_device: cdktn.stringToTerraform(this._defaultRuntimeContextDevice),
       description: cdktn.stringToTerraform(this._description),
-      manifest_overrides_payload: panoramaApplicationInstanceManifestOverridesPayloadToTerraform(this._manifestOverridesPayload.internalValue),
+      manifest_overrides_payload: panoramaApplicationInstanceManifestPayloadToTerraform(this._manifestOverridesPayload.internalValue),
       manifest_payload: panoramaApplicationInstanceManifestPayloadToTerraform(this._manifestPayload.internalValue),
       name: cdktn.stringToTerraform(this._name),
       runtime_role_arn: cdktn.stringToTerraform(this._runtimeRoleArn),
@@ -673,10 +593,10 @@ export class PanoramaApplicationInstance extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       manifest_overrides_payload: {
-        value: panoramaApplicationInstanceManifestOverridesPayloadToHclTerraform(this._manifestOverridesPayload.internalValue),
+        value: panoramaApplicationInstanceManifestPayloadToHclTerraform(this._manifestOverridesPayload.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "PanoramaApplicationInstanceManifestOverridesPayload",
+        storageClassType: "PanoramaApplicationInstanceManifestPayload",
       },
       manifest_payload: {
         value: panoramaApplicationInstanceManifestPayloadToHclTerraform(this._manifestPayload.internalValue),

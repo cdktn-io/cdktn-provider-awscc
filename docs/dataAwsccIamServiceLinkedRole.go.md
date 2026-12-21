@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamServiceLinkedRole.DataAwsccIamServiceLinkedRole.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamservicelinkedrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamservicelinkedrole"
 
 dataawscciamservicelinkedrole.NewDataAwsccIamServiceLinkedRole(scope Construct, id *string, config DataAwsccIamServiceLinkedRoleConfig) DataAwsccIamServiceLinkedRole
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIamServiceLinkedRole.DataAwsccIamServiceLinkedRole.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamservicelinkedrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamservicelinkedrole"
 
 dataawscciamservicelinkedrole.DataAwsccIamServiceLinkedRole_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIamServiceLinkedRole.DataAwsccIamServiceLinkedRole.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamservicelinkedrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamservicelinkedrole"
 
 dataawscciamservicelinkedrole.DataAwsccIamServiceLinkedRole_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciamservicelinkedrole.DataAwsccIamServiceLinkedRole_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIamServiceLinkedRole.DataAwsccIamServiceLinkedRole.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamservicelinkedrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamservicelinkedrole"
 
 dataawscciamservicelinkedrole.DataAwsccIamServiceLinkedRole_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciamservicelinkedrole.DataAwsccIamServiceLinkedRole_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIamServiceLinkedRole.DataAwsccIamServiceLinkedRole.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamservicelinkedrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamservicelinkedrole"
 
 dataawscciamservicelinkedrole.DataAwsccIamServiceLinkedRole_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamServiceLinkedRole.DataAwsccIamServiceLinkedRoleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamservicelinkedrole"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamservicelinkedrole"
 
 &dataawscciamservicelinkedrole.DataAwsccIamServiceLinkedRoleConfig {
 	Connection: interface{},

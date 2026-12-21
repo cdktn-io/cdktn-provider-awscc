@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudformationModuleVersion.DataAwsccCloudformationModuleVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationmoduleversion"
 
 dataawscccloudformationmoduleversion.NewDataAwsccCloudformationModuleVersion(scope Construct, id *string, config DataAwsccCloudformationModuleVersionConfig) DataAwsccCloudformationModuleVersion
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudformationModuleVersion.DataAwsccCloudformationModuleVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationmoduleversion"
 
 dataawscccloudformationmoduleversion.DataAwsccCloudformationModuleVersion_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudformationModuleVersion.DataAwsccCloudformationModuleVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationmoduleversion"
 
 dataawscccloudformationmoduleversion.DataAwsccCloudformationModuleVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudformationmoduleversion.DataAwsccCloudformationModuleVersion_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudformationModuleVersion.DataAwsccCloudformationModuleVersion.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationmoduleversion"
 
 dataawscccloudformationmoduleversion.DataAwsccCloudformationModuleVersion_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudformationmoduleversion.DataAwsccCloudformationModuleVersion_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudformationModuleVersion.DataAwsccCloudformationModuleVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationmoduleversion"
 
 dataawscccloudformationmoduleversion.DataAwsccCloudformationModuleVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudformationModuleVersion.DataAwsccCloudformationModuleVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationmoduleversion"
 
 &dataawscccloudformationmoduleversion.DataAwsccCloudformationModuleVersionConfig {
 	Connection: interface{},

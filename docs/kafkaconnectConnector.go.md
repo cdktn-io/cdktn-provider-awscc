@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnector(scope Construct, id *string, config KafkaconnectConnectorConfig) KafkaconnectConnector
 ```
@@ -574,7 +574,7 @@ func ResetWorkerConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.KafkaconnectConnector_IsConstruct(x interface{}) *bool
 ```
@@ -606,7 +606,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.KafkaconnectConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -620,7 +620,7 @@ kafkaconnectconnector.KafkaconnectConnector_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.KafkaconnectConnector_IsTerraformResource(x interface{}) *bool
 ```
@@ -634,7 +634,7 @@ kafkaconnectconnector.KafkaconnectConnector_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.KafkaconnectConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1193,11 +1193,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorCapacity {
-	AutoScaling: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScaling,
-	ProvisionedCapacity: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorCapacityProvisionedCapacity,
+	AutoScaling: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScaling,
+	ProvisionedCapacity: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorCapacityProvisionedCapacity,
 }
 ```
 
@@ -1243,15 +1243,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScaling.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorCapacityAutoScaling {
 	MaxAutoscalingTaskCount: *f64,
 	MaxWorkerCount: *f64,
 	McuCount: *f64,
 	MinWorkerCount: *f64,
-	ScaleInPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleInPolicy,
-	ScaleOutPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicy,
+	ScaleInPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleInPolicy,
+	ScaleOutPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicy,
 }
 ```
 
@@ -1357,7 +1357,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleInPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorCapacityAutoScalingScaleInPolicy {
 	CpuUtilizationPercentage: *f64,
@@ -1391,7 +1391,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicy {
 	CpuUtilizationPercentage: *f64,
@@ -1425,7 +1425,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityProvisionedCapacity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorCapacityProvisionedCapacity {
 	McuCount: *f64,
@@ -1475,7 +1475,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorConfig {
 	Connection: interface{},
@@ -1485,20 +1485,20 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnect
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Capacity: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorCapacity,
+	Capacity: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorCapacity,
 	ConnectorConfiguration: *map[string]*string,
 	ConnectorName: *string,
-	KafkaCluster: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorKafkaCluster,
-	KafkaClusterClientAuthentication: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterClientAuthentication,
-	KafkaClusterEncryptionInTransit: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterEncryptionInTransit,
+	KafkaCluster: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorKafkaCluster,
+	KafkaClusterClientAuthentication: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterClientAuthentication,
+	KafkaClusterEncryptionInTransit: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterEncryptionInTransit,
 	KafkaConnectVersion: *string,
 	Plugins: interface{},
 	ServiceExecutionRoleArn: *string,
 	ConnectorDescription: *string,
-	LogDelivery: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorLogDelivery,
+	LogDelivery: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorLogDelivery,
 	NetworkType: *string,
 	Tags: interface{},
-	WorkerConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorWorkerConfiguration,
+	WorkerConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorWorkerConfiguration,
 }
 ```
 
@@ -1801,10 +1801,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorKafkaCluster {
-	ApacheKafkaCluster: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaCluster,
+	ApacheKafkaCluster: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaCluster,
 }
 ```
 
@@ -1835,11 +1835,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorKafkaClusterApacheKafkaCluster {
 	BootstrapServers: *string,
-	Vpc: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaClusterVpc,
+	Vpc: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaClusterVpc,
 }
 ```
 
@@ -1885,7 +1885,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaClusterVpc.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorKafkaClusterApacheKafkaClusterVpc {
 	SecurityGroups: *[]*string,
@@ -1937,7 +1937,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterClientAuthentication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorKafkaClusterClientAuthentication {
 	AuthenticationType: *string,
@@ -1973,7 +1973,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterEncryptionInTransit.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorKafkaClusterEncryptionInTransit {
 	EncryptionType: *string,
@@ -2007,10 +2007,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDelivery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorLogDelivery {
-	WorkerLogDelivery: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDelivery,
+	WorkerLogDelivery: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDelivery,
 }
 ```
 
@@ -2041,12 +2041,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDelivery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorLogDeliveryWorkerLogDelivery {
-	CloudwatchLogs: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogs,
-	Firehose: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehose,
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3,
+	CloudwatchLogs: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogs,
+	Firehose: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehose,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3,
 }
 ```
 
@@ -2107,7 +2107,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogs {
 	Enabled: interface{},
@@ -2157,7 +2157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehose.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehose {
 	DeliveryStream: *string,
@@ -2207,7 +2207,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3 {
 	Bucket: *string,
@@ -2273,10 +2273,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorPlugins.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorPlugins {
-	CustomPlugin: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kafkaconnectConnector.KafkaconnectConnectorPluginsCustomPlugin,
+	CustomPlugin: github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3.kafkaconnectConnector.KafkaconnectConnectorPluginsCustomPlugin,
 }
 ```
 
@@ -2307,7 +2307,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorPluginsCustomPlugin.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorPluginsCustomPlugin {
 	CustomPluginArn: *string,
@@ -2357,7 +2357,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorTags {
 	Key: *string,
@@ -2403,7 +2403,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorWorkerConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 &kafkaconnectconnector.KafkaconnectConnectorWorkerConfiguration {
 	Revision: *f64,
@@ -2455,7 +2455,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorCapacityAutoScalingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorCapacityAutoScalingOutputReference
 ```
@@ -2729,7 +2729,7 @@ func ResetScaleOutPolicy()
 | <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference.property.scaleInPolicy">ScaleInPolicy</a></code> | <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference">KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference.property.scaleOutPolicy">ScaleOutPolicy</a></code> | <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference">KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference.property.scaleOutPolicy">ScaleOutPolicy</a></code> | <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference">KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference.property.maxAutoscalingTaskCountInput">MaxAutoscalingTaskCountInput</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference.property.maxWorkerCountInput">MaxWorkerCountInput</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference.property.mcuCountInput">McuCountInput</a></code> | <code>*f64</code> | *No description.* |
@@ -2781,10 +2781,10 @@ func ScaleInPolicy() KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutput
 ##### `ScaleOutPolicy`<sup>Required</sup> <a name="ScaleOutPolicy" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference.property.scaleOutPolicy"></a>
 
 ```go
-func ScaleOutPolicy() KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference
+func ScaleOutPolicy() KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference">KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference">KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference</a>
 
 ---
 
@@ -2904,7 +2904,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference
 ```
@@ -3177,290 +3177,12 @@ func InternalValue() interface{}
 ---
 
 
-### KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference <a name="KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
-
-kafkaconnectconnector.NewKafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.resetCpuUtilizationPercentage">ResetCpuUtilizationPercentage</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetCpuUtilizationPercentage` <a name="ResetCpuUtilizationPercentage" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.resetCpuUtilizationPercentage"></a>
-
-```go
-func ResetCpuUtilizationPercentage()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.property.cpuUtilizationPercentageInput">CpuUtilizationPercentageInput</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.property.cpuUtilizationPercentage">CpuUtilizationPercentage</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `CpuUtilizationPercentageInput`<sup>Optional</sup> <a name="CpuUtilizationPercentageInput" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.property.cpuUtilizationPercentageInput"></a>
-
-```go
-func CpuUtilizationPercentageInput() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `CpuUtilizationPercentage`<sup>Required</sup> <a name="CpuUtilizationPercentage" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.property.cpuUtilizationPercentage"></a>
-
-```go
-func CpuUtilizationPercentage() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() interface{}
-```
-
-- *Type:* interface{}
-
----
-
-
 ### KafkaconnectConnectorCapacityOutputReference <a name="KafkaconnectConnectorCapacityOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorCapacityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorCapacityOutputReference
 ```
@@ -3793,7 +3515,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityProvisionedCapacityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorCapacityProvisionedCapacityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorCapacityProvisionedCapacityOutputReference
 ```
@@ -4100,7 +3822,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaClusterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorKafkaClusterApacheKafkaClusterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorKafkaClusterApacheKafkaClusterOutputReference
 ```
@@ -4406,7 +4128,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference
 ```
@@ -4699,7 +4421,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterClientAuthenticationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorKafkaClusterClientAuthenticationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorKafkaClusterClientAuthenticationOutputReference
 ```
@@ -4970,7 +4692,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterEncryptionInTransitOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorKafkaClusterEncryptionInTransitOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorKafkaClusterEncryptionInTransitOutputReference
 ```
@@ -5241,7 +4963,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorKafkaClusterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorKafkaClusterOutputReference
 ```
@@ -5525,7 +5247,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorLogDeliveryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorLogDeliveryOutputReference
 ```
@@ -5816,7 +5538,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutputReference
 ```
@@ -6123,7 +5845,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputReference
 ```
@@ -6430,7 +6152,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorLogDeliveryWorkerLogDeliveryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorLogDeliveryWorkerLogDeliveryOutputReference
 ```
@@ -6805,7 +6527,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3OutputReference
 ```
@@ -7141,7 +6863,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorPluginsCustomPluginOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorPluginsCustomPluginOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorPluginsCustomPluginOutputReference
 ```
@@ -7434,7 +7156,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorPluginsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorPluginsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KafkaconnectConnectorPluginsList
 ```
@@ -7594,7 +7316,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorPluginsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorPluginsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KafkaconnectConnectorPluginsOutputReference
 ```
@@ -7896,7 +7618,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KafkaconnectConnectorTagsList
 ```
@@ -8056,7 +7778,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KafkaconnectConnectorTagsOutputReference
 ```
@@ -8381,7 +8103,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorWorkerConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kafkaconnectconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kafkaconnect/v3/kafkaconnectconnector"
 
 kafkaconnectconnector.NewKafkaconnectConnectorWorkerConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KafkaconnectConnectorWorkerConfigurationOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 globalacceleratorcrossaccountattachment.NewGlobalacceleratorCrossAccountAttachment(scope Construct, id *string, config GlobalacceleratorCrossAccountAttachmentConfig) GlobalacceleratorCrossAccountAttachment
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 globalacceleratorcrossaccountattachment.GlobalacceleratorCrossAccountAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 globalacceleratorcrossaccountattachment.GlobalacceleratorCrossAccountAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ globalacceleratorcrossaccountattachment.GlobalacceleratorCrossAccountAttachment_
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 globalacceleratorcrossaccountattachment.GlobalacceleratorCrossAccountAttachment_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ globalacceleratorcrossaccountattachment.GlobalacceleratorCrossAccountAttachment_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 globalacceleratorcrossaccountattachment.GlobalacceleratorCrossAccountAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -881,7 +881,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 &globalacceleratorcrossaccountattachment.GlobalacceleratorCrossAccountAttachmentConfig {
 	Connection: interface{},
@@ -1045,7 +1045,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachmentResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 &globalacceleratorcrossaccountattachment.GlobalacceleratorCrossAccountAttachmentResources {
 	Cidr: *string,
@@ -1105,7 +1105,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachmentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 &globalacceleratorcrossaccountattachment.GlobalacceleratorCrossAccountAttachmentTags {
 	Key: *string,
@@ -1157,7 +1157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachmentResourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 globalacceleratorcrossaccountattachment.NewGlobalacceleratorCrossAccountAttachmentResourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GlobalacceleratorCrossAccountAttachmentResourcesList
 ```
@@ -1317,7 +1317,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachmentResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 globalacceleratorcrossaccountattachment.NewGlobalacceleratorCrossAccountAttachmentResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GlobalacceleratorCrossAccountAttachmentResourcesOutputReference
 ```
@@ -1671,7 +1671,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachmentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 globalacceleratorcrossaccountattachment.NewGlobalacceleratorCrossAccountAttachmentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GlobalacceleratorCrossAccountAttachmentTagsList
 ```
@@ -1831,7 +1831,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorCrossAccountAttachment.GlobalacceleratorCrossAccountAttachmentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/globalacceleratorcrossaccountattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/globalacceleratorcrossaccountattachment"
 
 globalacceleratorcrossaccountattachment.NewGlobalacceleratorCrossAccountAttachmentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GlobalacceleratorCrossAccountAttachmentTagsOutputReference
 ```

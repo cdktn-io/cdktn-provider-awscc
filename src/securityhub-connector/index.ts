@@ -133,120 +133,11 @@ export interface SecurityhubConnectorProviderNameAzureScopeConfiguration {
 }
 
 export function securityhubConnectorProviderNameAzureScopeConfigurationToTerraform(struct?: SecurityhubConnectorProviderNameAzureScopeConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scope_type: cdktn.stringToTerraform(struct!.scopeType),
-    scope_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.scopeValues),
-  }
+  return securityhubConnectorProviderNameGcpScopeConfigurationToTerraform(struct);
 }
-
 
 export function securityhubConnectorProviderNameAzureScopeConfigurationToHclTerraform(struct?: SecurityhubConnectorProviderNameAzureScopeConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scope_type: {
-      value: cdktn.stringToHclTerraform(struct!.scopeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scope_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.scopeValues),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubConnectorProviderNameAzureScopeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SecurityhubConnectorProviderNameAzureScopeConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scopeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeType = this._scopeType;
-    }
-    if (this._scopeValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeValues = this._scopeValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubConnectorProviderNameAzureScopeConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._scopeType = undefined;
-      this._scopeValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._scopeType = value.scopeType;
-      this._scopeValues = value.scopeValues;
-    }
-  }
-
-  // scope_type - computed: true, optional: true, required: false
-  private _scopeType?: string; 
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-  public set scopeType(value: string) {
-    this._scopeType = value;
-  }
-  public resetScopeType() {
-    this._scopeType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeTypeInput() {
-    return this._scopeType;
-  }
-
-  // scope_values - computed: true, optional: true, required: false
-  private _scopeValues?: string[]; 
-  public get scopeValues() {
-    return cdktn.Fn.tolist(this.getListAttribute('scope_values'));
-  }
-  public set scopeValues(value: string[]) {
-    this._scopeValues = value;
-  }
-  public resetScopeValues() {
-    this._scopeValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeValuesInput() {
-    return this._scopeValues;
-  }
+  return securityhubConnectorProviderNameGcpScopeConfigurationToHclTerraform(struct);
 }
 export interface SecurityhubConnectorProviderNameAzure {
   /**
@@ -277,7 +168,7 @@ export function securityhubConnectorProviderNameAzureToTerraform(struct?: Securi
   return {
     aws_config_connector_arn: cdktn.stringToTerraform(struct!.awsConfigConnectorArn),
     azure_regions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.azureRegions),
-    scope_configuration: securityhubConnectorProviderNameAzureScopeConfigurationToTerraform(struct!.scopeConfiguration),
+    scope_configuration: securityhubConnectorProviderNameGcpScopeConfigurationToTerraform(struct!.scopeConfiguration),
   }
 }
 
@@ -301,10 +192,10 @@ export function securityhubConnectorProviderNameAzureToHclTerraform(struct?: Sec
       storageClassType: "stringList",
     },
     scope_configuration: {
-      value: securityhubConnectorProviderNameAzureScopeConfigurationToHclTerraform(struct!.scopeConfiguration),
+      value: securityhubConnectorProviderNameGcpScopeConfigurationToHclTerraform(struct!.scopeConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "SecurityhubConnectorProviderNameAzureScopeConfiguration",
+      storageClassType: "SecurityhubConnectorProviderNameGcpScopeConfiguration",
     },
   };
 
@@ -399,7 +290,7 @@ export class SecurityhubConnectorProviderNameAzureOutputReference extends cdktn.
   }
 
   // scope_configuration - computed: true, optional: true, required: false
-  private _scopeConfiguration = new SecurityhubConnectorProviderNameAzureScopeConfigurationOutputReference(this, "scope_configuration");
+  private _scopeConfiguration = new SecurityhubConnectorProviderNameGcpScopeConfigurationOutputReference(this, "scope_configuration");
   public get scopeConfiguration() {
     return this._scopeConfiguration;
   }
@@ -410,7 +301,7 @@ export class SecurityhubConnectorProviderNameAzureOutputReference extends cdktn.
     this._scopeConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scopeConfigurationInput() {
+  public get scopeConfigurationInput(): SecurityhubConnectorProviderNameAzureScopeConfiguration | cdktn.IResolvable | undefined {
     return this._scopeConfiguration.internalValue;
   }
 }

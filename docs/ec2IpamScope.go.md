@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamScope.Ec2IpamScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamscope"
 
 ec2ipamscope.NewEc2IpamScope(scope Construct, id *string, config Ec2IpamScopeConfig) Ec2IpamScope
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2IpamScope.Ec2IpamScope.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamscope"
 
 ec2ipamscope.Ec2IpamScope_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2IpamScope.Ec2IpamScope.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamscope"
 
 ec2ipamscope.Ec2IpamScope_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ ec2ipamscope.Ec2IpamScope_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2IpamScope.Ec2IpamScope.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamscope"
 
 ec2ipamscope.Ec2IpamScope_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ ec2ipamscope.Ec2IpamScope_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2IpamScope.Ec2IpamScope.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamscope"
 
 ec2ipamscope.Ec2IpamScope_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -936,7 +936,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2IpamScope.Ec2IpamScopeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamscope"
 
 &ec2ipamscope.Ec2IpamScopeConfig {
 	Connection: interface{},
@@ -948,7 +948,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
 	Provisioners: *[]interface{},
 	IpamId: *string,
 	Description: *string,
-	ExternalAuthorityConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2IpamScope.Ec2IpamScopeExternalAuthorityConfiguration,
+	ExternalAuthorityConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2IpamScope.Ec2IpamScopeExternalAuthorityConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1100,7 +1100,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2IpamScope.Ec2IpamScopeExternalAuthorityConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamscope"
 
 &ec2ipamscope.Ec2IpamScopeExternalAuthorityConfiguration {
 	ExternalResourceIdentifier: *string,
@@ -1150,7 +1150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2IpamScope.Ec2IpamScopeTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamscope"
 
 &ec2ipamscope.Ec2IpamScopeTags {
 	Key: *string,
@@ -1206,7 +1206,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamScope.Ec2IpamScopeExternalAuthorityConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamscope"
 
 ec2ipamscope.NewEc2IpamScopeExternalAuthorityConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2IpamScopeExternalAuthorityConfigurationOutputReference
 ```
@@ -1513,7 +1513,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamScope.Ec2IpamScopeTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamscope"
 
 ec2ipamscope.NewEc2IpamScopeTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2IpamScopeTagsList
 ```
@@ -1673,7 +1673,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamScope.Ec2IpamScopeTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamscope"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamscope"
 
 ec2ipamscope.NewEc2IpamScopeTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2IpamScopeTagsOutputReference
 ```

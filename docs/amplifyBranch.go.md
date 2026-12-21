@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 amplifybranch.NewAmplifyBranch(scope Construct, id *string, config AmplifyBranchConfig) AmplifyBranch
 ```
@@ -585,7 +585,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranch.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 amplifybranch.AmplifyBranch_IsConstruct(x interface{}) *bool
 ```
@@ -617,7 +617,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranch.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 amplifybranch.AmplifyBranch_IsTerraformElement(x interface{}) *bool
 ```
@@ -631,7 +631,7 @@ amplifybranch.AmplifyBranch_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranch.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 amplifybranch.AmplifyBranch_IsTerraformResource(x interface{}) *bool
 ```
@@ -645,7 +645,7 @@ amplifybranch.AmplifyBranch_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranch.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 amplifybranch.AmplifyBranch_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1248,7 +1248,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranchBackend.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 &amplifybranch.AmplifyBranchBackend {
 	StackArn: *string,
@@ -1280,7 +1280,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranchBasicAuthConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 &amplifybranch.AmplifyBranchBasicAuthConfig {
 	EnableBasicAuth: interface{},
@@ -1340,7 +1340,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranchConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 &amplifybranch.AmplifyBranchConfig {
 	Connection: interface{},
@@ -1352,8 +1352,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
 	Provisioners: *[]interface{},
 	AppId: *string,
 	BranchName: *string,
-	Backend: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.amplifyBranch.AmplifyBranchBackend,
-	BasicAuthConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.amplifyBranch.AmplifyBranchBasicAuthConfig,
+	Backend: github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3.amplifyBranch.AmplifyBranchBackend,
+	BasicAuthConfig: github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3.amplifyBranch.AmplifyBranchBasicAuthConfig,
 	BuildSpec: *string,
 	ComputeRoleArn: *string,
 	Description: *string,
@@ -1666,7 +1666,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranchEnvironmentVariables.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 &amplifybranch.AmplifyBranchEnvironmentVariables {
 	Name: *string,
@@ -1712,7 +1712,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranchTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 &amplifybranch.AmplifyBranchTags {
 	Key: *string,
@@ -1760,7 +1760,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranchBackendOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 amplifybranch.NewAmplifyBranchBackendOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AmplifyBranchBackendOutputReference
 ```
@@ -2038,7 +2038,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranchBasicAuthConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 amplifybranch.NewAmplifyBranchBasicAuthConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AmplifyBranchBasicAuthConfigOutputReference
 ```
@@ -2374,7 +2374,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranchEnvironmentVariablesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 amplifybranch.NewAmplifyBranchEnvironmentVariablesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AmplifyBranchEnvironmentVariablesList
 ```
@@ -2534,7 +2534,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranchEnvironmentVariablesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 amplifybranch.NewAmplifyBranchEnvironmentVariablesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AmplifyBranchEnvironmentVariablesOutputReference
 ```
@@ -2859,7 +2859,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranchTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 amplifybranch.NewAmplifyBranchTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AmplifyBranchTagsList
 ```
@@ -3019,7 +3019,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifyBranch.AmplifyBranchTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifybranch"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplify/v3/amplifybranch"
 
 amplifybranch.NewAmplifyBranchTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AmplifyBranchTagsOutputReference
 ```

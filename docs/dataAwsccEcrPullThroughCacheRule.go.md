@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrPullThroughCacheRule.DataAwsccEcrPullThroughCacheRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpullthroughcacherule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpullthroughcacherule"
 
 dataawsccecrpullthroughcacherule.NewDataAwsccEcrPullThroughCacheRule(scope Construct, id *string, config DataAwsccEcrPullThroughCacheRuleConfig) DataAwsccEcrPullThroughCacheRule
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEcrPullThroughCacheRule.DataAwsccEcrPullThroughCacheRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpullthroughcacherule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpullthroughcacherule"
 
 dataawsccecrpullthroughcacherule.DataAwsccEcrPullThroughCacheRule_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEcrPullThroughCacheRule.DataAwsccEcrPullThroughCacheRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpullthroughcacherule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpullthroughcacherule"
 
 dataawsccecrpullthroughcacherule.DataAwsccEcrPullThroughCacheRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccecrpullthroughcacherule.DataAwsccEcrPullThroughCacheRule_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEcrPullThroughCacheRule.DataAwsccEcrPullThroughCacheRule.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpullthroughcacherule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpullthroughcacherule"
 
 dataawsccecrpullthroughcacherule.DataAwsccEcrPullThroughCacheRule_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccecrpullthroughcacherule.DataAwsccEcrPullThroughCacheRule_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEcrPullThroughCacheRule.DataAwsccEcrPullThroughCacheRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpullthroughcacherule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpullthroughcacherule"
 
 dataawsccecrpullthroughcacherule.DataAwsccEcrPullThroughCacheRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcrPullThroughCacheRule.DataAwsccEcrPullThroughCacheRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrpullthroughcacherule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrpullthroughcacherule"
 
 &dataawsccecrpullthroughcacherule.DataAwsccEcrPullThroughCacheRuleConfig {
 	Connection: interface{},

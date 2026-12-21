@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDataset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 dataawsccforecastdataset.NewDataAwsccForecastDataset(scope Construct, id *string, config DataAwsccForecastDatasetConfig) DataAwsccForecastDataset
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDataset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 dataawsccforecastdataset.DataAwsccForecastDataset_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDataset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 dataawsccforecastdataset.DataAwsccForecastDataset_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccforecastdataset.DataAwsccForecastDataset_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDataset.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 dataawsccforecastdataset.DataAwsccForecastDataset_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccforecastdataset.DataAwsccForecastDataset_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDataset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 dataawsccforecastdataset.DataAwsccForecastDataset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDatasetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 &dataawsccforecastdataset.DataAwsccForecastDatasetConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDatasetEncryptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 &dataawsccforecastdataset.DataAwsccForecastDatasetEncryptionConfig {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDatasetSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 &dataawsccforecastdataset.DataAwsccForecastDatasetSchema {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDatasetSchemaAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 &dataawsccforecastdataset.DataAwsccForecastDatasetSchemaAttributes {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastda
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDatasetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 &dataawsccforecastdataset.DataAwsccForecastDatasetTags {
 
@@ -885,7 +885,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastda
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDatasetEncryptionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 dataawsccforecastdataset.NewDataAwsccForecastDatasetEncryptionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccForecastDatasetEncryptionConfigOutputReference
 ```
@@ -1156,7 +1156,7 @@ func InternalValue() DataAwsccForecastDatasetEncryptionConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDatasetSchemaAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 dataawsccforecastdataset.NewDataAwsccForecastDatasetSchemaAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccForecastDatasetSchemaAttributesList
 ```
@@ -1305,7 +1305,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDatasetSchemaAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 dataawsccforecastdataset.NewDataAwsccForecastDatasetSchemaAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccForecastDatasetSchemaAttributesOutputReference
 ```
@@ -1594,7 +1594,7 @@ func InternalValue() DataAwsccForecastDatasetSchemaAttributes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDatasetSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 dataawsccforecastdataset.NewDataAwsccForecastDatasetSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccForecastDatasetSchemaOutputReference
 ```
@@ -1854,7 +1854,7 @@ func InternalValue() DataAwsccForecastDatasetSchema
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDatasetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 dataawsccforecastdataset.NewDataAwsccForecastDatasetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccForecastDatasetTagsList
 ```
@@ -2003,7 +2003,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccForecastDataset.DataAwsccForecastDatasetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccforecastdataset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/forecast/v3/dataawsccforecastdataset"
 
 dataawsccforecastdataset.NewDataAwsccForecastDatasetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccForecastDatasetTagsOutputReference
 ```

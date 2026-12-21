@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWafv2LoggingConfigurations.DataAwsccWafv2LoggingConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2loggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2loggingconfigurations"
 
 dataawsccwafv2loggingconfigurations.NewDataAwsccWafv2LoggingConfigurations(scope Construct, id *string, config DataAwsccWafv2LoggingConfigurationsConfig) DataAwsccWafv2LoggingConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWafv2LoggingConfigurations.DataAwsccWafv2LoggingConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2loggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2loggingconfigurations"
 
 dataawsccwafv2loggingconfigurations.DataAwsccWafv2LoggingConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWafv2LoggingConfigurations.DataAwsccWafv2LoggingConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2loggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2loggingconfigurations"
 
 dataawsccwafv2loggingconfigurations.DataAwsccWafv2LoggingConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccwafv2loggingconfigurations.DataAwsccWafv2LoggingConfigurations_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWafv2LoggingConfigurations.DataAwsccWafv2LoggingConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2loggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2loggingconfigurations"
 
 dataawsccwafv2loggingconfigurations.DataAwsccWafv2LoggingConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccwafv2loggingconfigurations.DataAwsccWafv2LoggingConfigurations_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWafv2LoggingConfigurations.DataAwsccWafv2LoggingConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2loggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2loggingconfigurations"
 
 dataawsccwafv2loggingconfigurations.DataAwsccWafv2LoggingConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWafv2LoggingConfigurations.DataAwsccWafv2LoggingConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwafv2loggingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/dataawsccwafv2loggingconfigurations"
 
 &dataawsccwafv2loggingconfigurations.DataAwsccWafv2LoggingConfigurationsConfig {
 	Connection: interface{},

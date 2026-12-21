@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewSchedule.DataAwsccDatabrewSchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewschedule"
 
 dataawsccdatabrewschedule.NewDataAwsccDatabrewSchedule(scope Construct, id *string, config DataAwsccDatabrewScheduleConfig) DataAwsccDatabrewSchedule
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDatabrewSchedule.DataAwsccDatabrewSchedule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewschedule"
 
 dataawsccdatabrewschedule.DataAwsccDatabrewSchedule_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDatabrewSchedule.DataAwsccDatabrewSchedule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewschedule"
 
 dataawsccdatabrewschedule.DataAwsccDatabrewSchedule_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdatabrewschedule.DataAwsccDatabrewSchedule_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDatabrewSchedule.DataAwsccDatabrewSchedule.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewschedule"
 
 dataawsccdatabrewschedule.DataAwsccDatabrewSchedule_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdatabrewschedule.DataAwsccDatabrewSchedule_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDatabrewSchedule.DataAwsccDatabrewSchedule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewschedule"
 
 dataawsccdatabrewschedule.DataAwsccDatabrewSchedule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatabrewSchedule.DataAwsccDatabrewScheduleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewschedule"
 
 &dataawsccdatabrewschedule.DataAwsccDatabrewScheduleConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatabrewSchedule.DataAwsccDatabrewScheduleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewschedule"
 
 &dataawsccdatabrewschedule.DataAwsccDatabrewScheduleTags {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewsc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewSchedule.DataAwsccDatabrewScheduleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewschedule"
 
 dataawsccdatabrewschedule.NewDataAwsccDatabrewScheduleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDatabrewScheduleTagsList
 ```
@@ -951,7 +951,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewSchedule.DataAwsccDatabrewScheduleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewschedule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewschedule"
 
 dataawsccdatabrewschedule.NewDataAwsccDatabrewScheduleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDatabrewScheduleTagsOutputReference
 ```

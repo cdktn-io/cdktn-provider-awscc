@@ -89,142 +89,11 @@ export interface WorkspacesthinclientEnvironmentDeviceCreationTags {
 }
 
 export function workspacesthinclientEnvironmentDeviceCreationTagsToTerraform(struct?: WorkspacesthinclientEnvironmentDeviceCreationTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return workspacesthinclientEnvironmentTagsToTerraform(struct);
 }
-
 
 export function workspacesthinclientEnvironmentDeviceCreationTagsToHclTerraform(struct?: WorkspacesthinclientEnvironmentDeviceCreationTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class WorkspacesthinclientEnvironmentDeviceCreationTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): WorkspacesthinclientEnvironmentDeviceCreationTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: WorkspacesthinclientEnvironmentDeviceCreationTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class WorkspacesthinclientEnvironmentDeviceCreationTagsList extends cdktn.ComplexList {
-  public internalValue? : WorkspacesthinclientEnvironmentDeviceCreationTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): WorkspacesthinclientEnvironmentDeviceCreationTagsOutputReference {
-    return new WorkspacesthinclientEnvironmentDeviceCreationTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return workspacesthinclientEnvironmentTagsToHclTerraform(struct);
 }
 export interface WorkspacesthinclientEnvironmentMaintenanceWindow {
   /**
@@ -819,7 +688,7 @@ export class WorkspacesthinclientEnvironment extends cdktn.TerraformResource {
   }
 
   // device_creation_tags - computed: true, optional: true, required: false
-  private _deviceCreationTags = new WorkspacesthinclientEnvironmentDeviceCreationTagsList(this, "device_creation_tags", true);
+  private _deviceCreationTags = new WorkspacesthinclientEnvironmentTagsList(this, "device_creation_tags", true);
   public get deviceCreationTags() {
     return this._deviceCreationTags;
   }
@@ -830,7 +699,7 @@ export class WorkspacesthinclientEnvironment extends cdktn.TerraformResource {
     this._deviceCreationTags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deviceCreationTagsInput() {
+  public get deviceCreationTagsInput(): WorkspacesthinclientEnvironmentDeviceCreationTags[] | cdktn.IResolvable | undefined {
     return this._deviceCreationTags.internalValue;
   }
 
@@ -974,7 +843,7 @@ export class WorkspacesthinclientEnvironment extends cdktn.TerraformResource {
       desired_software_set_id: cdktn.stringToTerraform(this._desiredSoftwareSetId),
       desktop_arn: cdktn.stringToTerraform(this._desktopArn),
       desktop_endpoint: cdktn.stringToTerraform(this._desktopEndpoint),
-      device_creation_tags: cdktn.listMapper(workspacesthinclientEnvironmentDeviceCreationTagsToTerraform, false)(this._deviceCreationTags.internalValue),
+      device_creation_tags: cdktn.listMapper(workspacesthinclientEnvironmentTagsToTerraform, false)(this._deviceCreationTags.internalValue),
       kms_key_arn: cdktn.stringToTerraform(this._kmsKeyArn),
       maintenance_window: workspacesthinclientEnvironmentMaintenanceWindowToTerraform(this._maintenanceWindow.internalValue),
       name: cdktn.stringToTerraform(this._name),
@@ -1005,10 +874,10 @@ export class WorkspacesthinclientEnvironment extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       device_creation_tags: {
-        value: cdktn.listMapperHcl(workspacesthinclientEnvironmentDeviceCreationTagsToHclTerraform, false)(this._deviceCreationTags.internalValue),
+        value: cdktn.listMapperHcl(workspacesthinclientEnvironmentTagsToHclTerraform, false)(this._deviceCreationTags.internalValue),
         isBlock: true,
         type: "set",
-        storageClassType: "WorkspacesthinclientEnvironmentDeviceCreationTagsList",
+        storageClassType: "WorkspacesthinclientEnvironmentTagsList",
       },
       kms_key_arn: {
         value: cdktn.stringToHclTerraform(this._kmsKeyArn),

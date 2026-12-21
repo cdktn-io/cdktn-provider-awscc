@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipe.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.NewDataAwsccImagebuilderImageRecipe(scope Construct, id *string, config DataAwsccImagebuilderImageRecipeConfig) DataAwsccImagebuilderImageRecipe
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipe.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipe_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipe.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipe_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipe_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipe.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipe_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipe_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipe.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipe_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeAdditionalInstanceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 &dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipeAdditionalInstanceConfiguration {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeAdditionalInstanceConfigurationSystemsManagerAgent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 &dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipeAdditionalInstanceConfigurationSystemsManagerAgent {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeBlockDeviceMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 &dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipeBlockDeviceMappings {
 
@@ -804,7 +804,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeBlockDeviceMappingsEbs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 &dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipeBlockDeviceMappingsEbs {
 
@@ -817,7 +817,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeComponents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 &dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipeComponents {
 
@@ -830,7 +830,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeComponentsParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 &dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipeComponentsParameters {
 
@@ -843,7 +843,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 &dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipeConfig {
 	Connection: interface{},
@@ -964,7 +964,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeLatestVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 &dataawsccimagebuilderimagerecipe.DataAwsccImagebuilderImageRecipeLatestVersion {
 
@@ -979,7 +979,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeAdditionalInstanceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.NewDataAwsccImagebuilderImageRecipeAdditionalInstanceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderImageRecipeAdditionalInstanceConfigurationOutputReference
 ```
@@ -1250,7 +1250,7 @@ func InternalValue() DataAwsccImagebuilderImageRecipeAdditionalInstanceConfigura
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeAdditionalInstanceConfigurationSystemsManagerAgentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.NewDataAwsccImagebuilderImageRecipeAdditionalInstanceConfigurationSystemsManagerAgentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderImageRecipeAdditionalInstanceConfigurationSystemsManagerAgentOutputReference
 ```
@@ -1510,7 +1510,7 @@ func InternalValue() DataAwsccImagebuilderImageRecipeAdditionalInstanceConfigura
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeBlockDeviceMappingsEbsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.NewDataAwsccImagebuilderImageRecipeBlockDeviceMappingsEbsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderImageRecipeBlockDeviceMappingsEbsOutputReference
 ```
@@ -1847,7 +1847,7 @@ func InternalValue() DataAwsccImagebuilderImageRecipeBlockDeviceMappingsEbs
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeBlockDeviceMappingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.NewDataAwsccImagebuilderImageRecipeBlockDeviceMappingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccImagebuilderImageRecipeBlockDeviceMappingsList
 ```
@@ -1996,7 +1996,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeBlockDeviceMappingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.NewDataAwsccImagebuilderImageRecipeBlockDeviceMappingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccImagebuilderImageRecipeBlockDeviceMappingsOutputReference
 ```
@@ -2307,7 +2307,7 @@ func InternalValue() DataAwsccImagebuilderImageRecipeBlockDeviceMappings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeComponentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.NewDataAwsccImagebuilderImageRecipeComponentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccImagebuilderImageRecipeComponentsList
 ```
@@ -2456,7 +2456,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeComponentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.NewDataAwsccImagebuilderImageRecipeComponentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccImagebuilderImageRecipeComponentsOutputReference
 ```
@@ -2745,7 +2745,7 @@ func InternalValue() DataAwsccImagebuilderImageRecipeComponents
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeComponentsParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.NewDataAwsccImagebuilderImageRecipeComponentsParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccImagebuilderImageRecipeComponentsParametersList
 ```
@@ -2894,7 +2894,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeComponentsParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.NewDataAwsccImagebuilderImageRecipeComponentsParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccImagebuilderImageRecipeComponentsParametersOutputReference
 ```
@@ -3183,7 +3183,7 @@ func InternalValue() DataAwsccImagebuilderImageRecipeComponentsParameters
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderImageRecipe.DataAwsccImagebuilderImageRecipeLatestVersionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderimagerecipe"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderimagerecipe"
 
 dataawsccimagebuilderimagerecipe.NewDataAwsccImagebuilderImageRecipeLatestVersionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderImageRecipeLatestVersionOutputReference
 ```

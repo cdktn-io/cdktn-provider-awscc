@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcaconnectoradConnector.PcaconnectoradConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradconnector"
 
 pcaconnectoradconnector.NewPcaconnectoradConnector(scope Construct, id *string, config PcaconnectoradConnectorConfig) PcaconnectoradConnector
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.pcaconnectoradConnector.PcaconnectoradConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradconnector"
 
 pcaconnectoradconnector.PcaconnectoradConnector_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.pcaconnectoradConnector.PcaconnectoradConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradconnector"
 
 pcaconnectoradconnector.PcaconnectoradConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ pcaconnectoradconnector.PcaconnectoradConnector_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.pcaconnectoradConnector.PcaconnectoradConnector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradconnector"
 
 pcaconnectoradconnector.PcaconnectoradConnector_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ pcaconnectoradconnector.PcaconnectoradConnector_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.pcaconnectoradConnector.PcaconnectoradConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradconnector"
 
 pcaconnectoradconnector.PcaconnectoradConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -854,7 +854,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcaconnectoradConnector.PcaconnectoradConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradconnector"
 
 &pcaconnectoradconnector.PcaconnectoradConnectorConfig {
 	Connection: interface{},
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradconne
 	Provisioners: *[]interface{},
 	CertificateAuthorityArn: *string,
 	DirectoryId: *string,
-	VpcInformation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.pcaconnectoradConnector.PcaconnectoradConnectorVpcInformation,
+	VpcInformation: github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3.pcaconnectoradConnector.PcaconnectoradConnectorVpcInformation,
 	Tags: *map[string]*string,
 }
 ```
@@ -1012,7 +1012,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcaconnectoradConnector.PcaconnectoradConnectorVpcInformation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradconnector"
 
 &pcaconnectoradconnector.PcaconnectoradConnectorVpcInformation {
 	SecurityGroupIds: *[]*string,
@@ -1060,7 +1060,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcaconnectoradConnector.PcaconnectoradConnectorVpcInformationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradconnector"
 
 pcaconnectoradconnector.NewPcaconnectoradConnectorVpcInformationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PcaconnectoradConnectorVpcInformationOutputReference
 ```

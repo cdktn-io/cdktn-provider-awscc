@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerMlflowTrackingServer.SagemakerMlflowTrackingServer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowtrackingserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowtrackingserver"
 
 sagemakermlflowtrackingserver.NewSagemakerMlflowTrackingServer(scope Construct, id *string, config SagemakerMlflowTrackingServerConfig) SagemakerMlflowTrackingServer
 ```
@@ -483,7 +483,7 @@ func ResetWeeklyMaintenanceWindowStart()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerMlflowTrackingServer.SagemakerMlflowTrackingServer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowtrackingserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowtrackingserver"
 
 sagemakermlflowtrackingserver.SagemakerMlflowTrackingServer_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerMlflowTrackingServer.SagemakerMlflowTrackingServer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowtrackingserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowtrackingserver"
 
 sagemakermlflowtrackingserver.SagemakerMlflowTrackingServer_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ sagemakermlflowtrackingserver.SagemakerMlflowTrackingServer_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerMlflowTrackingServer.SagemakerMlflowTrackingServer.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowtrackingserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowtrackingserver"
 
 sagemakermlflowtrackingserver.SagemakerMlflowTrackingServer_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ sagemakermlflowtrackingserver.SagemakerMlflowTrackingServer_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerMlflowTrackingServer.SagemakerMlflowTrackingServer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowtrackingserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowtrackingserver"
 
 sagemakermlflowtrackingserver.SagemakerMlflowTrackingServer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -970,7 +970,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerMlflowTrackingServer.SagemakerMlflowTrackingServerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowtrackingserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowtrackingserver"
 
 &sagemakermlflowtrackingserver.SagemakerMlflowTrackingServerConfig {
 	Connection: interface{},
@@ -1200,7 +1200,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerMlflowTrackingServer.SagemakerMlflowTrackingServerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowtrackingserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowtrackingserver"
 
 &sagemakermlflowtrackingserver.SagemakerMlflowTrackingServerTags {
 	Key: *string,
@@ -1256,7 +1256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerMlflowTrackingServer.SagemakerMlflowTrackingServerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowtrackingserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowtrackingserver"
 
 sagemakermlflowtrackingserver.NewSagemakerMlflowTrackingServerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerMlflowTrackingServerTagsList
 ```
@@ -1416,7 +1416,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerMlflowTrackingServer.SagemakerMlflowTrackingServerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakermlflowtrackingserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflowtrackingserver"
 
 sagemakermlflowtrackingserver.NewSagemakerMlflowTrackingServerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerMlflowTrackingServerTagsOutputReference
 ```

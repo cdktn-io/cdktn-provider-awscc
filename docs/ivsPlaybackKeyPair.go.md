@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPair.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsplaybackkeypair"
 
 ivsplaybackkeypair.NewIvsPlaybackKeyPair(scope Construct, id *string, config IvsPlaybackKeyPairConfig) IvsPlaybackKeyPair
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPair.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsplaybackkeypair"
 
 ivsplaybackkeypair.IvsPlaybackKeyPair_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPair.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsplaybackkeypair"
 
 ivsplaybackkeypair.IvsPlaybackKeyPair_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ivsplaybackkeypair.IvsPlaybackKeyPair_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPair.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsplaybackkeypair"
 
 ivsplaybackkeypair.IvsPlaybackKeyPair_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ ivsplaybackkeypair.IvsPlaybackKeyPair_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPair.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsplaybackkeypair"
 
 ivsplaybackkeypair.IvsPlaybackKeyPair_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -857,7 +857,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsplaybackkeypair"
 
 &ivsplaybackkeypair.IvsPlaybackKeyPairConfig {
 	Connection: interface{},
@@ -1009,7 +1009,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsplaybackkeypair"
 
 &ivsplaybackkeypair.IvsPlaybackKeyPairTags {
 	Key: *string,
@@ -1057,7 +1057,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsplaybackkeypair"
 
 ivsplaybackkeypair.NewIvsPlaybackKeyPairTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IvsPlaybackKeyPairTagsList
 ```
@@ -1217,7 +1217,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ivsplaybackkeypair"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivsplaybackkeypair"
 
 ivsplaybackkeypair.NewIvsPlaybackKeyPairTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IvsPlaybackKeyPairTagsOutputReference
 ```

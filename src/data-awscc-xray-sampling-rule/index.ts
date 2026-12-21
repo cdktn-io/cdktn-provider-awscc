@@ -206,181 +206,21 @@ export interface DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleSampling
 }
 
 export function dataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoostToTerraform(struct?: DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccXraySamplingRuleSamplingRuleSamplingRateBoostToTerraform(struct);
 }
-
 
 export function dataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoostToHclTerraform(struct?: DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoostOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cooldown_window_minutes - computed: true, optional: false, required: false
-  public get cooldownWindowMinutes() {
-    return this.getNumberAttribute('cooldown_window_minutes');
-  }
-
-  // max_rate - computed: true, optional: false, required: false
-  public get maxRate() {
-    return this.getNumberAttribute('max_rate');
-  }
+  return dataAwsccXraySamplingRuleSamplingRuleSamplingRateBoostToHclTerraform(struct);
 }
 export interface DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRule {
 }
 
 export function dataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleToTerraform(struct?: DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccXraySamplingRuleSamplingRuleToTerraform(struct);
 }
-
 
 export function dataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleToHclTerraform(struct?: DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // attributes - computed: true, optional: false, required: false
-  private _attributes = new cdktn.StringMap(this, "attributes");
-  public get attributes() {
-    return this._attributes;
-  }
-
-  // fixed_rate - computed: true, optional: false, required: false
-  public get fixedRate() {
-    return this.getNumberAttribute('fixed_rate');
-  }
-
-  // host - computed: true, optional: false, required: false
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-
-  // http_method - computed: true, optional: false, required: false
-  public get httpMethod() {
-    return this.getStringAttribute('http_method');
-  }
-
-  // priority - computed: true, optional: false, required: false
-  public get priority() {
-    return this.getNumberAttribute('priority');
-  }
-
-  // reservoir_size - computed: true, optional: false, required: false
-  public get reservoirSize() {
-    return this.getNumberAttribute('reservoir_size');
-  }
-
-  // resource_arn - computed: true, optional: false, required: false
-  public get resourceArn() {
-    return this.getStringAttribute('resource_arn');
-  }
-
-  // rule_arn - computed: true, optional: false, required: false
-  public get ruleArn() {
-    return this.getStringAttribute('rule_arn');
-  }
-
-  // rule_name - computed: true, optional: false, required: false
-  public get ruleName() {
-    return this.getStringAttribute('rule_name');
-  }
-
-  // sampling_rate_boost - computed: true, optional: false, required: false
-  private _samplingRateBoost = new DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoostOutputReference(this, "sampling_rate_boost");
-  public get samplingRateBoost() {
-    return this._samplingRateBoost;
-  }
-
-  // service_name - computed: true, optional: false, required: false
-  public get serviceName() {
-    return this.getStringAttribute('service_name');
-  }
-
-  // service_type - computed: true, optional: false, required: false
-  public get serviceType() {
-    return this.getStringAttribute('service_type');
-  }
-
-  // url_path - computed: true, optional: false, required: false
-  public get urlPath() {
-    return this.getStringAttribute('url_path');
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getNumberAttribute('version');
-  }
+  return dataAwsccXraySamplingRuleSamplingRuleToHclTerraform(struct);
 }
 export interface DataAwsccXraySamplingRuleSamplingRuleRecord {
 }
@@ -442,7 +282,7 @@ export class DataAwsccXraySamplingRuleSamplingRuleRecordOutputReference extends 
   }
 
   // sampling_rule - computed: true, optional: false, required: false
-  private _samplingRule = new DataAwsccXraySamplingRuleSamplingRuleRecordSamplingRuleOutputReference(this, "sampling_rule");
+  private _samplingRule = new DataAwsccXraySamplingRuleSamplingRuleOutputReference(this, "sampling_rule");
   public get samplingRule() {
     return this._samplingRule;
   }
@@ -451,60 +291,11 @@ export interface DataAwsccXraySamplingRuleSamplingRuleUpdateSamplingRateBoost {
 }
 
 export function dataAwsccXraySamplingRuleSamplingRuleUpdateSamplingRateBoostToTerraform(struct?: DataAwsccXraySamplingRuleSamplingRuleUpdateSamplingRateBoost): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccXraySamplingRuleSamplingRuleSamplingRateBoostToTerraform(struct);
 }
-
 
 export function dataAwsccXraySamplingRuleSamplingRuleUpdateSamplingRateBoostToHclTerraform(struct?: DataAwsccXraySamplingRuleSamplingRuleUpdateSamplingRateBoost): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccXraySamplingRuleSamplingRuleUpdateSamplingRateBoostOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccXraySamplingRuleSamplingRuleUpdateSamplingRateBoost | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccXraySamplingRuleSamplingRuleUpdateSamplingRateBoost | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cooldown_window_minutes - computed: true, optional: false, required: false
-  public get cooldownWindowMinutes() {
-    return this.getNumberAttribute('cooldown_window_minutes');
-  }
-
-  // max_rate - computed: true, optional: false, required: false
-  public get maxRate() {
-    return this.getNumberAttribute('max_rate');
-  }
+  return dataAwsccXraySamplingRuleSamplingRuleSamplingRateBoostToHclTerraform(struct);
 }
 export interface DataAwsccXraySamplingRuleSamplingRuleUpdate {
 }
@@ -602,7 +393,7 @@ export class DataAwsccXraySamplingRuleSamplingRuleUpdateOutputReference extends 
   }
 
   // sampling_rate_boost - computed: true, optional: false, required: false
-  private _samplingRateBoost = new DataAwsccXraySamplingRuleSamplingRuleUpdateSamplingRateBoostOutputReference(this, "sampling_rate_boost");
+  private _samplingRateBoost = new DataAwsccXraySamplingRuleSamplingRuleSamplingRateBoostOutputReference(this, "sampling_rate_boost");
   public get samplingRateBoost() {
     return this._samplingRateBoost;
   }

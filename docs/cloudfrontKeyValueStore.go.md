@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontKeyValueStore.CloudfrontKeyValueStore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvaluestore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontkeyvaluestore"
 
 cloudfrontkeyvaluestore.NewCloudfrontKeyValueStore(scope Construct, id *string, config CloudfrontKeyValueStoreConfig) CloudfrontKeyValueStore
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudfrontKeyValueStore.CloudfrontKeyValueStore.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvaluestore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontkeyvaluestore"
 
 cloudfrontkeyvaluestore.CloudfrontKeyValueStore_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudfrontKeyValueStore.CloudfrontKeyValueStore.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvaluestore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontkeyvaluestore"
 
 cloudfrontkeyvaluestore.CloudfrontKeyValueStore_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ cloudfrontkeyvaluestore.CloudfrontKeyValueStore_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudfrontKeyValueStore.CloudfrontKeyValueStore.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvaluestore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontkeyvaluestore"
 
 cloudfrontkeyvaluestore.CloudfrontKeyValueStore_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ cloudfrontkeyvaluestore.CloudfrontKeyValueStore_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudfrontKeyValueStore.CloudfrontKeyValueStore.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvaluestore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontkeyvaluestore"
 
 cloudfrontkeyvaluestore.CloudfrontKeyValueStore_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -903,7 +903,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontKeyValueStore.CloudfrontKeyValueStoreConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvaluestore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontkeyvaluestore"
 
 &cloudfrontkeyvaluestore.CloudfrontKeyValueStoreConfig {
 	Connection: interface{},
@@ -915,7 +915,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvalues
 	Provisioners: *[]interface{},
 	Name: *string,
 	Comment: *string,
-	ImportSource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudfrontKeyValueStore.CloudfrontKeyValueStoreImportSource,
+	ImportSource: github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3.cloudfrontKeyValueStore.CloudfrontKeyValueStoreImportSource,
 	Tags: interface{},
 }
 ```
@@ -1071,7 +1071,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontKeyValueStore.CloudfrontKeyValueStoreImportSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvaluestore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontkeyvaluestore"
 
 &cloudfrontkeyvaluestore.CloudfrontKeyValueStoreImportSource {
 	SourceArn: *string,
@@ -1121,7 +1121,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudfrontKeyValueStore.CloudfrontKeyValueStoreTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvaluestore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontkeyvaluestore"
 
 &cloudfrontkeyvaluestore.CloudfrontKeyValueStoreTags {
 	Key: *string,
@@ -1173,7 +1173,7 @@ The string length should be between 0 and 256 characters. Valid characters inclu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontKeyValueStore.CloudfrontKeyValueStoreImportSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvaluestore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontkeyvaluestore"
 
 cloudfrontkeyvaluestore.NewCloudfrontKeyValueStoreImportSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudfrontKeyValueStoreImportSourceOutputReference
 ```
@@ -1480,7 +1480,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontKeyValueStore.CloudfrontKeyValueStoreTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvaluestore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontkeyvaluestore"
 
 cloudfrontkeyvaluestore.NewCloudfrontKeyValueStoreTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CloudfrontKeyValueStoreTagsList
 ```
@@ -1640,7 +1640,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudfrontKeyValueStore.CloudfrontKeyValueStoreTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudfrontkeyvaluestore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudfront/v3/cloudfrontkeyvaluestore"
 
 cloudfrontkeyvaluestore.NewCloudfrontKeyValueStoreTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CloudfrontKeyValueStoreTagsOutputReference
 ```

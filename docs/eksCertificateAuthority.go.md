@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthority.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateauthority"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscertificateauthority"
 
 ekscertificateauthority.NewEksCertificateAuthority(scope Construct, id *string, config EksCertificateAuthorityConfig) EksCertificateAuthority
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthority.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateauthority"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscertificateauthority"
 
 ekscertificateauthority.EksCertificateAuthority_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthority.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateauthority"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscertificateauthority"
 
 ekscertificateauthority.EksCertificateAuthority_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ ekscertificateauthority.EksCertificateAuthority_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthority.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateauthority"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscertificateauthority"
 
 ekscertificateauthority.EksCertificateAuthority_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ekscertificateauthority.EksCertificateAuthority_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthority.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateauthority"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscertificateauthority"
 
 ekscertificateauthority.EksCertificateAuthority_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -878,7 +878,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthorityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateauthority"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscertificateauthority"
 
 &ekscertificateauthority.EksCertificateAuthorityConfig {
 	Connection: interface{},
@@ -996,7 +996,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthorityScheduledEvents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateauthority"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscertificateauthority"
 
 &ekscertificateauthority.EksCertificateAuthorityScheduledEvents {
 
@@ -1009,7 +1009,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateautho
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthorityValidity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateauthority"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscertificateauthority"
 
 &ekscertificateauthority.EksCertificateAuthorityValidity {
 
@@ -1024,7 +1024,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateautho
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthorityScheduledEventsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateauthority"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscertificateauthority"
 
 ekscertificateauthority.NewEksCertificateAuthorityScheduledEventsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EksCertificateAuthorityScheduledEventsOutputReference
 ```
@@ -1295,7 +1295,7 @@ func InternalValue() EksCertificateAuthorityScheduledEvents
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthorityValidityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ekscertificateauthority"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/ekscertificateauthority"
 
 ekscertificateauthority.NewEksCertificateAuthorityValidityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EksCertificateAuthorityValidityOutputReference
 ```

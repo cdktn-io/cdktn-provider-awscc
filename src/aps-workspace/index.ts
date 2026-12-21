@@ -161,91 +161,11 @@ export interface ApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs
 }
 
 export function apsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogsToTerraform(struct?: ApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    log_group_arn: cdktn.stringToTerraform(struct!.logGroupArn),
-  }
+  return apsWorkspaceLoggingConfigurationToTerraform(struct);
 }
-
 
 export function apsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogsToHclTerraform(struct?: ApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    log_group_arn: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._logGroupArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupArn = this._logGroupArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._logGroupArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._logGroupArn = value.logGroupArn;
-    }
-  }
-
-  // log_group_arn - computed: true, optional: true, required: false
-  private _logGroupArn?: string; 
-  public get logGroupArn() {
-    return this.getStringAttribute('log_group_arn');
-  }
-  public set logGroupArn(value: string) {
-    this._logGroupArn = value;
-  }
-  public resetLogGroupArn() {
-    this._logGroupArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupArnInput() {
-    return this._logGroupArn;
-  }
+  return apsWorkspaceLoggingConfigurationToHclTerraform(struct);
 }
 export interface ApsWorkspaceQueryLoggingConfigurationDestinationsFilters {
   /**
@@ -364,7 +284,7 @@ export function apsWorkspaceQueryLoggingConfigurationDestinationsToTerraform(str
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cloudwatch_logs: apsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogsToTerraform(struct!.cloudwatchLogs),
+    cloudwatch_logs: apsWorkspaceLoggingConfigurationToTerraform(struct!.cloudwatchLogs),
     filters: apsWorkspaceQueryLoggingConfigurationDestinationsFiltersToTerraform(struct!.filters),
   }
 }
@@ -377,10 +297,10 @@ export function apsWorkspaceQueryLoggingConfigurationDestinationsToHclTerraform(
   }
   const attrs = {
     cloudwatch_logs: {
-      value: apsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogsToHclTerraform(struct!.cloudwatchLogs),
+      value: apsWorkspaceLoggingConfigurationToHclTerraform(struct!.cloudwatchLogs),
       isBlock: true,
       type: "struct",
-      storageClassType: "ApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs",
+      storageClassType: "ApsWorkspaceLoggingConfiguration",
     },
     filters: {
       value: apsWorkspaceQueryLoggingConfigurationDestinationsFiltersToHclTerraform(struct!.filters),
@@ -445,7 +365,7 @@ export class ApsWorkspaceQueryLoggingConfigurationDestinationsOutputReference ex
   }
 
   // cloudwatch_logs - computed: true, optional: true, required: false
-  private _cloudwatchLogs = new ApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogsOutputReference(this, "cloudwatch_logs");
+  private _cloudwatchLogs = new ApsWorkspaceLoggingConfigurationOutputReference(this, "cloudwatch_logs");
   public get cloudwatchLogs() {
     return this._cloudwatchLogs;
   }
@@ -456,7 +376,7 @@ export class ApsWorkspaceQueryLoggingConfigurationDestinationsOutputReference ex
     this._cloudwatchLogs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cloudwatchLogsInput() {
+  public get cloudwatchLogsInput(): ApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs | cdktn.IResolvable | undefined {
     return this._cloudwatchLogs.internalValue;
   }
 

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcIngressConnections.DataAwsccApprunnerVpcIngressConnections.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcingressconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcingressconnections"
 
 dataawsccapprunnervpcingressconnections.NewDataAwsccApprunnerVpcIngressConnections(scope Construct, id *string, config DataAwsccApprunnerVpcIngressConnectionsConfig) DataAwsccApprunnerVpcIngressConnections
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcIngressConnections.DataAwsccApprunnerVpcIngressConnections.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcingressconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcingressconnections"
 
 dataawsccapprunnervpcingressconnections.DataAwsccApprunnerVpcIngressConnections_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcIngressConnections.DataAwsccApprunnerVpcIngressConnections.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcingressconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcingressconnections"
 
 dataawsccapprunnervpcingressconnections.DataAwsccApprunnerVpcIngressConnections_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapprunnervpcingressconnections.DataAwsccApprunnerVpcIngressConnections_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcIngressConnections.DataAwsccApprunnerVpcIngressConnections.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcingressconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcingressconnections"
 
 dataawsccapprunnervpcingressconnections.DataAwsccApprunnerVpcIngressConnections_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapprunnervpcingressconnections.DataAwsccApprunnerVpcIngressConnections_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcIngressConnections.DataAwsccApprunnerVpcIngressConnections.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcingressconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcingressconnections"
 
 dataawsccapprunnervpcingressconnections.DataAwsccApprunnerVpcIngressConnections_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcIngressConnections.DataAwsccApprunnerVpcIngressConnectionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapprunnervpcingressconnections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/dataawsccapprunnervpcingressconnections"
 
 &dataawsccapprunnervpcingressconnections.DataAwsccApprunnerVpcIngressConnectionsConfig {
 	Connection: interface{},

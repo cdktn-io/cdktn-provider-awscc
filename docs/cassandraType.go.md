@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cassandraType.CassandraType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandratype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandratype"
 
 cassandratype.NewCassandraType(scope Construct, id *string, config CassandraTypeConfig) CassandraType
 ```
@@ -448,7 +448,7 @@ func PutFields(value interface{})
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cassandraType.CassandraType.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandratype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandratype"
 
 cassandratype.CassandraType_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cassandraType.CassandraType.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandratype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandratype"
 
 cassandratype.CassandraType_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ cassandratype.CassandraType_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cassandraType.CassandraType.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandratype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandratype"
 
 cassandratype.CassandraType_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ cassandratype.CassandraType_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cassandraType.CassandraType.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandratype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandratype"
 
 cassandratype.CassandraType_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -869,7 +869,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cassandraType.CassandraTypeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandratype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandratype"
 
 &cassandratype.CassandraTypeConfig {
 	Connection: interface{},
@@ -1019,7 +1019,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cassandraType.CassandraTypeFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandratype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandratype"
 
 &cassandratype.CassandraTypeFields {
 	FieldName: *string,
@@ -1067,7 +1067,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cassandraType.CassandraTypeFieldsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandratype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandratype"
 
 cassandratype.NewCassandraTypeFieldsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CassandraTypeFieldsList
 ```
@@ -1227,7 +1227,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cassandraType.CassandraTypeFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cassandratype"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/cassandratype"
 
 cassandratype.NewCassandraTypeFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CassandraTypeFieldsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 dataawsccmedialivecluster.NewDataAwsccMedialiveCluster(scope Construct, id *string, config DataAwsccMedialiveClusterConfig) DataAwsccMedialiveCluster
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 dataawsccmedialivecluster.DataAwsccMedialiveCluster_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 dataawsccmedialivecluster.DataAwsccMedialiveCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmedialivecluster.DataAwsccMedialiveCluster_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveCluster.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 dataawsccmedialivecluster.DataAwsccMedialiveCluster_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmedialivecluster.DataAwsccMedialiveCluster_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 dataawsccmedialivecluster.DataAwsccMedialiveCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 &dataawsccmedialivecluster.DataAwsccMedialiveClusterConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveClusterNetworkSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 &dataawsccmedialivecluster.DataAwsccMedialiveClusterNetworkSettings {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveClusterNetworkSettingsInterfaceMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 &dataawsccmedialivecluster.DataAwsccMedialiveClusterNetworkSettingsInterfaceMappings {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivec
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 &dataawsccmedialivecluster.DataAwsccMedialiveClusterTags {
 
@@ -883,7 +883,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivec
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveClusterNetworkSettingsInterfaceMappingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 dataawsccmedialivecluster.NewDataAwsccMedialiveClusterNetworkSettingsInterfaceMappingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMedialiveClusterNetworkSettingsInterfaceMappingsList
 ```
@@ -1032,7 +1032,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveClusterNetworkSettingsInterfaceMappingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 dataawsccmedialivecluster.NewDataAwsccMedialiveClusterNetworkSettingsInterfaceMappingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMedialiveClusterNetworkSettingsInterfaceMappingsOutputReference
 ```
@@ -1321,7 +1321,7 @@ func InternalValue() DataAwsccMedialiveClusterNetworkSettingsInterfaceMappings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveClusterNetworkSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 dataawsccmedialivecluster.NewDataAwsccMedialiveClusterNetworkSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccMedialiveClusterNetworkSettingsOutputReference
 ```
@@ -1592,7 +1592,7 @@ func InternalValue() DataAwsccMedialiveClusterNetworkSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 dataawsccmedialivecluster.NewDataAwsccMedialiveClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMedialiveClusterTagsList
 ```
@@ -1741,7 +1741,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveCluster.DataAwsccMedialiveClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmedialivecluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedialivecluster"
 
 dataawsccmedialivecluster.NewDataAwsccMedialiveClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMedialiveClusterTagsOutputReference
 ```

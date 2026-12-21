@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.NewVerifiedpermissionsPolicyStore(scope Construct, id *string, config VerifiedpermissionsPolicyStoreConfig) VerifiedpermissionsPolicyStore
 ```
@@ -535,7 +535,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStore.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.VerifiedpermissionsPolicyStore_IsConstruct(x interface{}) *bool
 ```
@@ -567,7 +567,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStore.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.VerifiedpermissionsPolicyStore_IsTerraformElement(x interface{}) *bool
 ```
@@ -581,7 +581,7 @@ verifiedpermissionspolicystore.VerifiedpermissionsPolicyStore_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStore.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.VerifiedpermissionsPolicyStore_IsTerraformResource(x interface{}) *bool
 ```
@@ -595,7 +595,7 @@ verifiedpermissionspolicystore.VerifiedpermissionsPolicyStore_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStore.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.VerifiedpermissionsPolicyStore_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1000,7 +1000,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 &verifiedpermissionspolicystore.VerifiedpermissionsPolicyStoreConfig {
 	Connection: interface{},
@@ -1010,11 +1010,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissions
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ValidationSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreValidationSettings,
-	DeletionProtection: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreDeletionProtection,
+	ValidationSettings: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreValidationSettings,
+	DeletionProtection: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreDeletionProtection,
 	Description: *string,
-	EncryptionSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionSettings,
-	Schema: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreSchema,
+	EncryptionSettings: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionSettings,
+	Schema: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreSchema,
 	Tags: interface{},
 }
 ```
@@ -1188,7 +1188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreDeletionProtection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 &verifiedpermissionspolicystore.VerifiedpermissionsPolicyStoreDeletionProtection {
 	Mode: *string,
@@ -1220,11 +1220,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 &verifiedpermissionspolicystore.VerifiedpermissionsPolicyStoreEncryptionSettings {
 	Default: *string,
-	KmsEncryptionSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettings,
+	KmsEncryptionSettings: github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettings,
 }
 ```
 
@@ -1266,7 +1266,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 &verifiedpermissionspolicystore.VerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettings {
 	EncryptionContext: *map[string]*string,
@@ -1312,7 +1312,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionState.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 &verifiedpermissionspolicystore.VerifiedpermissionsPolicyStoreEncryptionState {
 
@@ -1325,7 +1325,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissions
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionStateKmsEncryptionState.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 &verifiedpermissionspolicystore.VerifiedpermissionsPolicyStoreEncryptionStateKmsEncryptionState {
 
@@ -1338,7 +1338,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissions
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 &verifiedpermissionspolicystore.VerifiedpermissionsPolicyStoreSchema {
 	CedarJson: *string,
@@ -1370,7 +1370,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 &verifiedpermissionspolicystore.VerifiedpermissionsPolicyStoreTags {
 	Key: *string,
@@ -1416,7 +1416,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreValidationSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 &verifiedpermissionspolicystore.VerifiedpermissionsPolicyStoreValidationSettings {
 	Mode: *string,
@@ -1450,7 +1450,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreDeletionProtectionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.NewVerifiedpermissionsPolicyStoreDeletionProtectionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsPolicyStoreDeletionProtectionOutputReference
 ```
@@ -1728,7 +1728,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.NewVerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettingsOutputReference
 ```
@@ -2035,7 +2035,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.NewVerifiedpermissionsPolicyStoreEncryptionSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsPolicyStoreEncryptionSettingsOutputReference
 ```
@@ -2355,7 +2355,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionStateKmsEncryptionStateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.NewVerifiedpermissionsPolicyStoreEncryptionStateKmsEncryptionStateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsPolicyStoreEncryptionStateKmsEncryptionStateOutputReference
 ```
@@ -2626,7 +2626,7 @@ func InternalValue() VerifiedpermissionsPolicyStoreEncryptionStateKmsEncryptionS
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreEncryptionStateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.NewVerifiedpermissionsPolicyStoreEncryptionStateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsPolicyStoreEncryptionStateOutputReference
 ```
@@ -2897,7 +2897,7 @@ func InternalValue() VerifiedpermissionsPolicyStoreEncryptionState
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.NewVerifiedpermissionsPolicyStoreSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsPolicyStoreSchemaOutputReference
 ```
@@ -3175,7 +3175,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.NewVerifiedpermissionsPolicyStoreTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VerifiedpermissionsPolicyStoreTagsList
 ```
@@ -3335,7 +3335,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.NewVerifiedpermissionsPolicyStoreTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VerifiedpermissionsPolicyStoreTagsOutputReference
 ```
@@ -3660,7 +3660,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.verifiedpermissionsPolicyStore.VerifiedpermissionsPolicyStoreValidationSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/verifiedpermissionspolicystore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/verifiedpermissions/v3/verifiedpermissionspolicystore"
 
 verifiedpermissionspolicystore.NewVerifiedpermissionsPolicyStoreValidationSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VerifiedpermissionsPolicyStoreValidationSettingsOutputReference
 ```

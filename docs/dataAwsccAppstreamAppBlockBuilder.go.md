@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilder.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 dataawsccappstreamappblockbuilder.NewDataAwsccAppstreamAppBlockBuilder(scope Construct, id *string, config DataAwsccAppstreamAppBlockBuilderConfig) DataAwsccAppstreamAppBlockBuilder
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilder.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 dataawsccappstreamappblockbuilder.DataAwsccAppstreamAppBlockBuilder_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilder.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 dataawsccappstreamappblockbuilder.DataAwsccAppstreamAppBlockBuilder_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappstreamappblockbuilder.DataAwsccAppstreamAppBlockBuilder_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilder.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 dataawsccappstreamappblockbuilder.DataAwsccAppstreamAppBlockBuilder_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappstreamappblockbuilder.DataAwsccAppstreamAppBlockBuilder_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilder.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 dataawsccappstreamappblockbuilder.DataAwsccAppstreamAppBlockBuilder_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilderAccessEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 &dataawsccappstreamappblockbuilder.DataAwsccAppstreamAppBlockBuilderAccessEndpoints {
 
@@ -789,7 +789,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreama
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 &dataawsccappstreamappblockbuilder.DataAwsccAppstreamAppBlockBuilderConfig {
 	Connection: interface{},
@@ -910,7 +910,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilderTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 &dataawsccappstreamappblockbuilder.DataAwsccAppstreamAppBlockBuilderTags {
 
@@ -923,7 +923,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreama
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilderVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 &dataawsccappstreamappblockbuilder.DataAwsccAppstreamAppBlockBuilderVpcConfig {
 
@@ -938,7 +938,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreama
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilderAccessEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 dataawsccappstreamappblockbuilder.NewDataAwsccAppstreamAppBlockBuilderAccessEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAppstreamAppBlockBuilderAccessEndpointsList
 ```
@@ -1087,7 +1087,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilderAccessEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 dataawsccappstreamappblockbuilder.NewDataAwsccAppstreamAppBlockBuilderAccessEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAppstreamAppBlockBuilderAccessEndpointsOutputReference
 ```
@@ -1376,7 +1376,7 @@ func InternalValue() DataAwsccAppstreamAppBlockBuilderAccessEndpoints
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilderTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 dataawsccappstreamappblockbuilder.NewDataAwsccAppstreamAppBlockBuilderTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAppstreamAppBlockBuilderTagsList
 ```
@@ -1525,7 +1525,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilderTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 dataawsccappstreamappblockbuilder.NewDataAwsccAppstreamAppBlockBuilderTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAppstreamAppBlockBuilderTagsOutputReference
 ```
@@ -1814,7 +1814,7 @@ func InternalValue() DataAwsccAppstreamAppBlockBuilderTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilder.DataAwsccAppstreamAppBlockBuilderVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamappblockbuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamappblockbuilder"
 
 dataawsccappstreamappblockbuilder.NewDataAwsccAppstreamAppBlockBuilderVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAppstreamAppBlockBuilderVpcConfigOutputReference
 ```

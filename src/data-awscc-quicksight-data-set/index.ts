@@ -1168,55 +1168,11 @@ export interface DataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionR
 }
 
 export function dataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToTerraform(struct?: DataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToHclTerraform(struct?: DataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // unique_key - computed: true, optional: false, required: false
-  public get uniqueKey() {
-    return this.getBooleanAttribute('unique_key');
-  }
+  return dataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstruction {
 }
@@ -1284,7 +1240,7 @@ export class DataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionOutpu
   }
 
   // right_join_key_properties - computed: true, optional: false, required: false
-  private _rightJoinKeyProperties = new DataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesOutputReference(this, "right_join_key_properties");
+  private _rightJoinKeyProperties = new DataAwsccQuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesOutputReference(this, "right_join_key_properties");
   public get rightJoinKeyProperties() {
     return this._rightJoinKeyProperties;
   }
@@ -1768,81 +1724,11 @@ export interface DataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputC
 }
 
 export function dataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputColumnsToTerraform(struct?: DataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputColumns): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightDataSetPhysicalTableMapCustomSqlColumnsToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputColumnsToHclTerraform(struct?: DataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputColumns): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputColumnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputColumns | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputColumns | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-}
-
-export class DataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputColumnsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputColumnsOutputReference {
-    return new DataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputColumnsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccQuicksightDataSetPhysicalTableMapCustomSqlColumnsToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightDataSetPhysicalTableMapRelationalTable {
 }
@@ -1904,7 +1790,7 @@ export class DataAwsccQuicksightDataSetPhysicalTableMapRelationalTableOutputRefe
   }
 
   // input_columns - computed: true, optional: false, required: false
-  private _inputColumns = new DataAwsccQuicksightDataSetPhysicalTableMapRelationalTableInputColumnsList(this, "input_columns", false);
+  private _inputColumns = new DataAwsccQuicksightDataSetPhysicalTableMapCustomSqlColumnsList(this, "input_columns", false);
   public get inputColumns() {
     return this._inputColumns;
   }
@@ -1923,81 +1809,11 @@ export interface DataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumns 
 }
 
 export function dataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumnsToTerraform(struct?: DataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumns): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightDataSetPhysicalTableMapCustomSqlColumnsToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumnsToHclTerraform(struct?: DataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumns): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumns | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumns | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-}
-
-export class DataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumnsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumnsOutputReference {
-    return new DataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumnsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccQuicksightDataSetPhysicalTableMapCustomSqlColumnsToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightDataSetPhysicalTableMapS3SourceUploadSettings {
 }
@@ -2128,7 +1944,7 @@ export class DataAwsccQuicksightDataSetPhysicalTableMapS3SourceOutputReference e
   }
 
   // input_columns - computed: true, optional: false, required: false
-  private _inputColumns = new DataAwsccQuicksightDataSetPhysicalTableMapS3SourceInputColumnsList(this, "input_columns", false);
+  private _inputColumns = new DataAwsccQuicksightDataSetPhysicalTableMapCustomSqlColumnsList(this, "input_columns", false);
   public get inputColumns() {
     return this._inputColumns;
   }

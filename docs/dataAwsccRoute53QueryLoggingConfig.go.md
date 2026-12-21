@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53QueryLoggingConfig.DataAwsccRoute53QueryLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53queryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53queryloggingconfig"
 
 dataawsccroute53queryloggingconfig.NewDataAwsccRoute53QueryLoggingConfig(scope Construct, id *string, config DataAwsccRoute53QueryLoggingConfigConfig) DataAwsccRoute53QueryLoggingConfig
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53QueryLoggingConfig.DataAwsccRoute53QueryLoggingConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53queryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53queryloggingconfig"
 
 dataawsccroute53queryloggingconfig.DataAwsccRoute53QueryLoggingConfig_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53QueryLoggingConfig.DataAwsccRoute53QueryLoggingConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53queryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53queryloggingconfig"
 
 dataawsccroute53queryloggingconfig.DataAwsccRoute53QueryLoggingConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53queryloggingconfig.DataAwsccRoute53QueryLoggingConfig_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53QueryLoggingConfig.DataAwsccRoute53QueryLoggingConfig.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53queryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53queryloggingconfig"
 
 dataawsccroute53queryloggingconfig.DataAwsccRoute53QueryLoggingConfig_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53queryloggingconfig.DataAwsccRoute53QueryLoggingConfig_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53QueryLoggingConfig.DataAwsccRoute53QueryLoggingConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53queryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53queryloggingconfig"
 
 dataawsccroute53queryloggingconfig.DataAwsccRoute53QueryLoggingConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53QueryLoggingConfig.DataAwsccRoute53QueryLoggingConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53queryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53queryloggingconfig"
 
 &dataawsccroute53queryloggingconfig.DataAwsccRoute53QueryLoggingConfigConfig {
 	Connection: interface{},

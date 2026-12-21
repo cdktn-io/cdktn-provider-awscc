@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesReceiptFilter.DataAwsccSesReceiptFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesreceiptfilter"
 
 dataawsccsesreceiptfilter.NewDataAwsccSesReceiptFilter(scope Construct, id *string, config DataAwsccSesReceiptFilterConfig) DataAwsccSesReceiptFilter
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesReceiptFilter.DataAwsccSesReceiptFilter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesreceiptfilter"
 
 dataawsccsesreceiptfilter.DataAwsccSesReceiptFilter_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesReceiptFilter.DataAwsccSesReceiptFilter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesreceiptfilter"
 
 dataawsccsesreceiptfilter.DataAwsccSesReceiptFilter_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesreceiptfilter.DataAwsccSesReceiptFilter_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesReceiptFilter.DataAwsccSesReceiptFilter.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesreceiptfilter"
 
 dataawsccsesreceiptfilter.DataAwsccSesReceiptFilter_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesreceiptfilter.DataAwsccSesReceiptFilter_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesReceiptFilter.DataAwsccSesReceiptFilter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesreceiptfilter"
 
 dataawsccsesreceiptfilter.DataAwsccSesReceiptFilter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesReceiptFilter.DataAwsccSesReceiptFilterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesreceiptfilter"
 
 &dataawsccsesreceiptfilter.DataAwsccSesReceiptFilterConfig {
 	Connection: interface{},
@@ -765,7 +765,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesReceiptFilter.DataAwsccSesReceiptFilterFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesreceiptfilter"
 
 &dataawsccsesreceiptfilter.DataAwsccSesReceiptFilterFilter {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceipt
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesReceiptFilter.DataAwsccSesReceiptFilterFilterIpFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesreceiptfilter"
 
 &dataawsccsesreceiptfilter.DataAwsccSesReceiptFilterFilterIpFilter {
 
@@ -793,7 +793,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceipt
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesReceiptFilter.DataAwsccSesReceiptFilterFilterIpFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesreceiptfilter"
 
 dataawsccsesreceiptfilter.NewDataAwsccSesReceiptFilterFilterIpFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesReceiptFilterFilterIpFilterOutputReference
 ```
@@ -1064,7 +1064,7 @@ func InternalValue() DataAwsccSesReceiptFilterFilterIpFilter
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesReceiptFilter.DataAwsccSesReceiptFilterFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesreceiptfilter"
 
 dataawsccsesreceiptfilter.NewDataAwsccSesReceiptFilterFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesReceiptFilterFilterOutputReference
 ```

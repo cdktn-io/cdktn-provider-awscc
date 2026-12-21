@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDataQualityRulesets.DataAwsccGlueDataQualityRulesets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataqualityrulesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedataqualityrulesets"
 
 dataawsccgluedataqualityrulesets.NewDataAwsccGlueDataQualityRulesets(scope Construct, id *string, config DataAwsccGlueDataQualityRulesetsConfig) DataAwsccGlueDataQualityRulesets
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueDataQualityRulesets.DataAwsccGlueDataQualityRulesets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataqualityrulesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedataqualityrulesets"
 
 dataawsccgluedataqualityrulesets.DataAwsccGlueDataQualityRulesets_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueDataQualityRulesets.DataAwsccGlueDataQualityRulesets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataqualityrulesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedataqualityrulesets"
 
 dataawsccgluedataqualityrulesets.DataAwsccGlueDataQualityRulesets_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgluedataqualityrulesets.DataAwsccGlueDataQualityRulesets_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueDataQualityRulesets.DataAwsccGlueDataQualityRulesets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataqualityrulesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedataqualityrulesets"
 
 dataawsccgluedataqualityrulesets.DataAwsccGlueDataQualityRulesets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgluedataqualityrulesets.DataAwsccGlueDataQualityRulesets_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueDataQualityRulesets.DataAwsccGlueDataQualityRulesets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataqualityrulesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedataqualityrulesets"
 
 dataawsccgluedataqualityrulesets.DataAwsccGlueDataQualityRulesets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueDataQualityRulesets.DataAwsccGlueDataQualityRulesetsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataqualityrulesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedataqualityrulesets"
 
 &dataawsccgluedataqualityrulesets.DataAwsccGlueDataQualityRulesetsConfig {
 	Connection: interface{},

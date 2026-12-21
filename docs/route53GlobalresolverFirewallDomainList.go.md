@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53GlobalresolverFirewallDomainList.Route53GlobalresolverFirewallDomainList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewalldomainlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewalldomainlist"
 
 route53globalresolverfirewalldomainlist.NewRoute53GlobalresolverFirewallDomainList(scope Construct, id *string, config Route53GlobalresolverFirewallDomainListConfig) Route53GlobalresolverFirewallDomainList
 ```
@@ -483,7 +483,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.route53GlobalresolverFirewallDomainList.Route53GlobalresolverFirewallDomainList.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewalldomainlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewalldomainlist"
 
 route53globalresolverfirewalldomainlist.Route53GlobalresolverFirewallDomainList_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.route53GlobalresolverFirewallDomainList.Route53GlobalresolverFirewallDomainList.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewalldomainlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewalldomainlist"
 
 route53globalresolverfirewalldomainlist.Route53GlobalresolverFirewallDomainList_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ route53globalresolverfirewalldomainlist.Route53GlobalresolverFirewallDomainList_
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.route53GlobalresolverFirewallDomainList.Route53GlobalresolverFirewallDomainList.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewalldomainlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewalldomainlist"
 
 route53globalresolverfirewalldomainlist.Route53GlobalresolverFirewallDomainList_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ route53globalresolverfirewalldomainlist.Route53GlobalresolverFirewallDomainList_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.route53GlobalresolverFirewallDomainList.Route53GlobalresolverFirewallDomainList.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewalldomainlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewalldomainlist"
 
 route53globalresolverfirewalldomainlist.Route53GlobalresolverFirewallDomainList_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1014,7 +1014,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53GlobalresolverFirewallDomainList.Route53GlobalresolverFirewallDomainListConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewalldomainlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewalldomainlist"
 
 &route53globalresolverfirewalldomainlist.Route53GlobalresolverFirewallDomainListConfig {
 	Connection: interface{},
@@ -1218,7 +1218,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53GlobalresolverFirewallDomainList.Route53GlobalresolverFirewallDomainListTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewalldomainlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewalldomainlist"
 
 &route53globalresolverfirewalldomainlist.Route53GlobalresolverFirewallDomainListTags {
 	Key: *string,
@@ -1266,7 +1266,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53GlobalresolverFirewallDomainList.Route53GlobalresolverFirewallDomainListTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewalldomainlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewalldomainlist"
 
 route53globalresolverfirewalldomainlist.NewRoute53GlobalresolverFirewallDomainListTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Route53GlobalresolverFirewallDomainListTagsList
 ```
@@ -1426,7 +1426,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53GlobalresolverFirewallDomainList.Route53GlobalresolverFirewallDomainListTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewalldomainlist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewalldomainlist"
 
 route53globalresolverfirewalldomainlist.NewRoute53GlobalresolverFirewallDomainListTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Route53GlobalresolverFirewallDomainListTagsOutputReference
 ```

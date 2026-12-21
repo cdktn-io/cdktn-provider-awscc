@@ -250,142 +250,11 @@ export interface DatasyncTaskIncludes {
 }
 
 export function datasyncTaskIncludesToTerraform(struct?: DatasyncTaskIncludes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filter_type: cdktn.stringToTerraform(struct!.filterType),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return datasyncTaskExcludesToTerraform(struct);
 }
-
 
 export function datasyncTaskIncludesToHclTerraform(struct?: DatasyncTaskIncludes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filter_type: {
-      value: cdktn.stringToHclTerraform(struct!.filterType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatasyncTaskIncludesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatasyncTaskIncludes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filterType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterType = this._filterType;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatasyncTaskIncludes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._filterType = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._filterType = value.filterType;
-      this._value = value.value;
-    }
-  }
-
-  // filter_type - computed: true, optional: true, required: false
-  private _filterType?: string; 
-  public get filterType() {
-    return this.getStringAttribute('filter_type');
-  }
-  public set filterType(value: string) {
-    this._filterType = value;
-  }
-  public resetFilterType() {
-    this._filterType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterTypeInput() {
-    return this._filterType;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class DatasyncTaskIncludesList extends cdktn.ComplexList {
-  public internalValue? : DatasyncTaskIncludes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatasyncTaskIncludesOutputReference {
-    return new DatasyncTaskIncludesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datasyncTaskExcludesToHclTerraform(struct);
 }
 export interface DatasyncTaskManifestConfigSourceS3 {
   /**
@@ -2123,91 +1992,11 @@ export interface DatasyncTaskTaskReportConfigOverridesSkipped {
 }
 
 export function datasyncTaskTaskReportConfigOverridesSkippedToTerraform(struct?: DatasyncTaskTaskReportConfigOverridesSkipped | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    report_level: cdktn.stringToTerraform(struct!.reportLevel),
-  }
+  return datasyncTaskTaskReportConfigOverridesDeletedToTerraform(struct);
 }
-
 
 export function datasyncTaskTaskReportConfigOverridesSkippedToHclTerraform(struct?: DatasyncTaskTaskReportConfigOverridesSkipped | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    report_level: {
-      value: cdktn.stringToHclTerraform(struct!.reportLevel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatasyncTaskTaskReportConfigOverridesSkippedOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DatasyncTaskTaskReportConfigOverridesSkipped | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._reportLevel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.reportLevel = this._reportLevel;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatasyncTaskTaskReportConfigOverridesSkipped | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._reportLevel = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._reportLevel = value.reportLevel;
-    }
-  }
-
-  // report_level - computed: true, optional: true, required: false
-  private _reportLevel?: string; 
-  public get reportLevel() {
-    return this.getStringAttribute('report_level');
-  }
-  public set reportLevel(value: string) {
-    this._reportLevel = value;
-  }
-  public resetReportLevel() {
-    this._reportLevel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get reportLevelInput() {
-    return this._reportLevel;
-  }
+  return datasyncTaskTaskReportConfigOverridesDeletedToHclTerraform(struct);
 }
 export interface DatasyncTaskTaskReportConfigOverridesTransferred {
   /**
@@ -2219,91 +2008,11 @@ export interface DatasyncTaskTaskReportConfigOverridesTransferred {
 }
 
 export function datasyncTaskTaskReportConfigOverridesTransferredToTerraform(struct?: DatasyncTaskTaskReportConfigOverridesTransferred | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    report_level: cdktn.stringToTerraform(struct!.reportLevel),
-  }
+  return datasyncTaskTaskReportConfigOverridesDeletedToTerraform(struct);
 }
-
 
 export function datasyncTaskTaskReportConfigOverridesTransferredToHclTerraform(struct?: DatasyncTaskTaskReportConfigOverridesTransferred | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    report_level: {
-      value: cdktn.stringToHclTerraform(struct!.reportLevel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatasyncTaskTaskReportConfigOverridesTransferredOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DatasyncTaskTaskReportConfigOverridesTransferred | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._reportLevel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.reportLevel = this._reportLevel;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatasyncTaskTaskReportConfigOverridesTransferred | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._reportLevel = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._reportLevel = value.reportLevel;
-    }
-  }
-
-  // report_level - computed: true, optional: true, required: false
-  private _reportLevel?: string; 
-  public get reportLevel() {
-    return this.getStringAttribute('report_level');
-  }
-  public set reportLevel(value: string) {
-    this._reportLevel = value;
-  }
-  public resetReportLevel() {
-    this._reportLevel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get reportLevelInput() {
-    return this._reportLevel;
-  }
+  return datasyncTaskTaskReportConfigOverridesDeletedToHclTerraform(struct);
 }
 export interface DatasyncTaskTaskReportConfigOverridesVerified {
   /**
@@ -2315,91 +2024,11 @@ export interface DatasyncTaskTaskReportConfigOverridesVerified {
 }
 
 export function datasyncTaskTaskReportConfigOverridesVerifiedToTerraform(struct?: DatasyncTaskTaskReportConfigOverridesVerified | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    report_level: cdktn.stringToTerraform(struct!.reportLevel),
-  }
+  return datasyncTaskTaskReportConfigOverridesDeletedToTerraform(struct);
 }
-
 
 export function datasyncTaskTaskReportConfigOverridesVerifiedToHclTerraform(struct?: DatasyncTaskTaskReportConfigOverridesVerified | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    report_level: {
-      value: cdktn.stringToHclTerraform(struct!.reportLevel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatasyncTaskTaskReportConfigOverridesVerifiedOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DatasyncTaskTaskReportConfigOverridesVerified | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._reportLevel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.reportLevel = this._reportLevel;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatasyncTaskTaskReportConfigOverridesVerified | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._reportLevel = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._reportLevel = value.reportLevel;
-    }
-  }
-
-  // report_level - computed: true, optional: true, required: false
-  private _reportLevel?: string; 
-  public get reportLevel() {
-    return this.getStringAttribute('report_level');
-  }
-  public set reportLevel(value: string) {
-    this._reportLevel = value;
-  }
-  public resetReportLevel() {
-    this._reportLevel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get reportLevelInput() {
-    return this._reportLevel;
-  }
+  return datasyncTaskTaskReportConfigOverridesDeletedToHclTerraform(struct);
 }
 export interface DatasyncTaskTaskReportConfigOverrides {
   /**
@@ -2435,9 +2064,9 @@ export function datasyncTaskTaskReportConfigOverridesToTerraform(struct?: Datasy
   }
   return {
     deleted: datasyncTaskTaskReportConfigOverridesDeletedToTerraform(struct!.deleted),
-    skipped: datasyncTaskTaskReportConfigOverridesSkippedToTerraform(struct!.skipped),
-    transferred: datasyncTaskTaskReportConfigOverridesTransferredToTerraform(struct!.transferred),
-    verified: datasyncTaskTaskReportConfigOverridesVerifiedToTerraform(struct!.verified),
+    skipped: datasyncTaskTaskReportConfigOverridesDeletedToTerraform(struct!.skipped),
+    transferred: datasyncTaskTaskReportConfigOverridesDeletedToTerraform(struct!.transferred),
+    verified: datasyncTaskTaskReportConfigOverridesDeletedToTerraform(struct!.verified),
   }
 }
 
@@ -2455,22 +2084,22 @@ export function datasyncTaskTaskReportConfigOverridesToHclTerraform(struct?: Dat
       storageClassType: "DatasyncTaskTaskReportConfigOverridesDeleted",
     },
     skipped: {
-      value: datasyncTaskTaskReportConfigOverridesSkippedToHclTerraform(struct!.skipped),
+      value: datasyncTaskTaskReportConfigOverridesDeletedToHclTerraform(struct!.skipped),
       isBlock: true,
       type: "struct",
-      storageClassType: "DatasyncTaskTaskReportConfigOverridesSkipped",
+      storageClassType: "DatasyncTaskTaskReportConfigOverridesDeleted",
     },
     transferred: {
-      value: datasyncTaskTaskReportConfigOverridesTransferredToHclTerraform(struct!.transferred),
+      value: datasyncTaskTaskReportConfigOverridesDeletedToHclTerraform(struct!.transferred),
       isBlock: true,
       type: "struct",
-      storageClassType: "DatasyncTaskTaskReportConfigOverridesTransferred",
+      storageClassType: "DatasyncTaskTaskReportConfigOverridesDeleted",
     },
     verified: {
-      value: datasyncTaskTaskReportConfigOverridesVerifiedToHclTerraform(struct!.verified),
+      value: datasyncTaskTaskReportConfigOverridesDeletedToHclTerraform(struct!.verified),
       isBlock: true,
       type: "struct",
-      storageClassType: "DatasyncTaskTaskReportConfigOverridesVerified",
+      storageClassType: "DatasyncTaskTaskReportConfigOverridesDeleted",
     },
   };
 
@@ -2555,7 +2184,7 @@ export class DatasyncTaskTaskReportConfigOverridesOutputReference extends cdktn.
   }
 
   // skipped - computed: true, optional: true, required: false
-  private _skipped = new DatasyncTaskTaskReportConfigOverridesSkippedOutputReference(this, "skipped");
+  private _skipped = new DatasyncTaskTaskReportConfigOverridesDeletedOutputReference(this, "skipped");
   public get skipped() {
     return this._skipped;
   }
@@ -2566,12 +2195,12 @@ export class DatasyncTaskTaskReportConfigOverridesOutputReference extends cdktn.
     this._skipped.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get skippedInput() {
+  public get skippedInput(): DatasyncTaskTaskReportConfigOverridesSkipped | cdktn.IResolvable | undefined {
     return this._skipped.internalValue;
   }
 
   // transferred - computed: true, optional: true, required: false
-  private _transferred = new DatasyncTaskTaskReportConfigOverridesTransferredOutputReference(this, "transferred");
+  private _transferred = new DatasyncTaskTaskReportConfigOverridesDeletedOutputReference(this, "transferred");
   public get transferred() {
     return this._transferred;
   }
@@ -2582,12 +2211,12 @@ export class DatasyncTaskTaskReportConfigOverridesOutputReference extends cdktn.
     this._transferred.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get transferredInput() {
+  public get transferredInput(): DatasyncTaskTaskReportConfigOverridesTransferred | cdktn.IResolvable | undefined {
     return this._transferred.internalValue;
   }
 
   // verified - computed: true, optional: true, required: false
-  private _verified = new DatasyncTaskTaskReportConfigOverridesVerifiedOutputReference(this, "verified");
+  private _verified = new DatasyncTaskTaskReportConfigOverridesDeletedOutputReference(this, "verified");
   public get verified() {
     return this._verified;
   }
@@ -2598,7 +2227,7 @@ export class DatasyncTaskTaskReportConfigOverridesOutputReference extends cdktn.
     this._verified.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get verifiedInput() {
+  public get verifiedInput(): DatasyncTaskTaskReportConfigOverridesVerified | cdktn.IResolvable | undefined {
     return this._verified.internalValue;
   }
 }
@@ -2964,7 +2593,7 @@ export class DatasyncTask extends cdktn.TerraformResource {
   }
 
   // includes - computed: true, optional: true, required: false
-  private _includes = new DatasyncTaskIncludesList(this, "includes", false);
+  private _includes = new DatasyncTaskExcludesList(this, "includes", false);
   public get includes() {
     return this._includes;
   }
@@ -2975,7 +2604,7 @@ export class DatasyncTask extends cdktn.TerraformResource {
     this._includes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get includesInput() {
+  public get includesInput(): DatasyncTaskIncludes[] | cdktn.IResolvable | undefined {
     return this._includes.internalValue;
   }
 
@@ -3128,7 +2757,7 @@ export class DatasyncTask extends cdktn.TerraformResource {
       cloudwatch_log_group_arn: cdktn.stringToTerraform(this._cloudwatchLogGroupArn),
       destination_location_arn: cdktn.stringToTerraform(this._destinationLocationArn),
       excludes: cdktn.listMapper(datasyncTaskExcludesToTerraform, false)(this._excludes.internalValue),
-      includes: cdktn.listMapper(datasyncTaskIncludesToTerraform, false)(this._includes.internalValue),
+      includes: cdktn.listMapper(datasyncTaskExcludesToTerraform, false)(this._includes.internalValue),
       manifest_config: datasyncTaskManifestConfigToTerraform(this._manifestConfig.internalValue),
       name: cdktn.stringToTerraform(this._name),
       options: datasyncTaskOptionsToTerraform(this._options.internalValue),
@@ -3161,10 +2790,10 @@ export class DatasyncTask extends cdktn.TerraformResource {
         storageClassType: "DatasyncTaskExcludesList",
       },
       includes: {
-        value: cdktn.listMapperHcl(datasyncTaskIncludesToHclTerraform, false)(this._includes.internalValue),
+        value: cdktn.listMapperHcl(datasyncTaskExcludesToHclTerraform, false)(this._includes.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "DatasyncTaskIncludesList",
+        storageClassType: "DatasyncTaskExcludesList",
       },
       manifest_config: {
         value: datasyncTaskManifestConfigToHclTerraform(this._manifestConfig.internalValue),

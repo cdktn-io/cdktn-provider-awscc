@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccScnInstance.DataAwsccScnInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscninstance"
 
 dataawsccscninstance.NewDataAwsccScnInstance(scope Construct, id *string, config DataAwsccScnInstanceConfig) DataAwsccScnInstance
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccScnInstance.DataAwsccScnInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscninstance"
 
 dataawsccscninstance.DataAwsccScnInstance_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccScnInstance.DataAwsccScnInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscninstance"
 
 dataawsccscninstance.DataAwsccScnInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccscninstance.DataAwsccScnInstance_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccScnInstance.DataAwsccScnInstance.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscninstance"
 
 dataawsccscninstance.DataAwsccScnInstance_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccscninstance.DataAwsccScnInstance_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccScnInstance.DataAwsccScnInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscninstance"
 
 dataawsccscninstance.DataAwsccScnInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccScnInstance.DataAwsccScnInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscninstance"
 
 &dataawsccscninstance.DataAwsccScnInstanceConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccScnInstance.DataAwsccScnInstanceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscninstance"
 
 &dataawsccscninstance.DataAwsccScnInstanceTags {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscninstanc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccScnInstance.DataAwsccScnInstanceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscninstance"
 
 dataawsccscninstance.NewDataAwsccScnInstanceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccScnInstanceTagsList
 ```
@@ -1028,7 +1028,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccScnInstance.DataAwsccScnInstanceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccscninstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/scn/v3/dataawsccscninstance"
 
 dataawsccscninstance.NewDataAwsccScnInstanceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccScnInstanceTagsOutputReference
 ```

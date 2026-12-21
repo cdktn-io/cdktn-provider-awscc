@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 elasticachesnapshot.NewElasticacheSnapshot(scope Construct, id *string, config ElasticacheSnapshotConfig) ElasticacheSnapshot
 ```
@@ -476,7 +476,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 elasticachesnapshot.ElasticacheSnapshot_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 elasticachesnapshot.ElasticacheSnapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ elasticachesnapshot.ElasticacheSnapshot_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshot.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 elasticachesnapshot.ElasticacheSnapshot_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ elasticachesnapshot.ElasticacheSnapshot_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 elasticachesnapshot.ElasticacheSnapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1139,7 +1139,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 &elasticachesnapshot.ElasticacheSnapshotConfig {
 	Connection: interface{},
@@ -1323,7 +1323,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotNodeSnapshots.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 &elasticachesnapshot.ElasticacheSnapshotNodeSnapshots {
 
@@ -1336,7 +1336,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 &elasticachesnapshot.ElasticacheSnapshotTags {
 	Key: *string,
@@ -1388,7 +1388,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotNodeSnapshotsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 elasticachesnapshot.NewElasticacheSnapshotNodeSnapshotsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticacheSnapshotNodeSnapshotsList
 ```
@@ -1537,7 +1537,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotNodeSnapshotsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 elasticachesnapshot.NewElasticacheSnapshotNodeSnapshotsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticacheSnapshotNodeSnapshotsOutputReference
 ```
@@ -1870,7 +1870,7 @@ func InternalValue() ElasticacheSnapshotNodeSnapshots
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 elasticachesnapshot.NewElasticacheSnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticacheSnapshotTagsList
 ```
@@ -2030,7 +2030,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticachesnapshot"
 
 elasticachesnapshot.NewElasticacheSnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticacheSnapshotTagsOutputReference
 ```

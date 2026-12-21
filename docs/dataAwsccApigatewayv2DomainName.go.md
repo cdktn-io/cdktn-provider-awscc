@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2DomainName.DataAwsccApigatewayv2DomainName.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2domainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2domainname"
 
 dataawsccapigatewayv2domainname.NewDataAwsccApigatewayv2DomainName(scope Construct, id *string, config DataAwsccApigatewayv2DomainNameConfig) DataAwsccApigatewayv2DomainName
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApigatewayv2DomainName.DataAwsccApigatewayv2DomainName.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2domainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2domainname"
 
 dataawsccapigatewayv2domainname.DataAwsccApigatewayv2DomainName_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApigatewayv2DomainName.DataAwsccApigatewayv2DomainName.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2domainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2domainname"
 
 dataawsccapigatewayv2domainname.DataAwsccApigatewayv2DomainName_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapigatewayv2domainname.DataAwsccApigatewayv2DomainName_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApigatewayv2DomainName.DataAwsccApigatewayv2DomainName.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2domainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2domainname"
 
 dataawsccapigatewayv2domainname.DataAwsccApigatewayv2DomainName_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapigatewayv2domainname.DataAwsccApigatewayv2DomainName_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApigatewayv2DomainName.DataAwsccApigatewayv2DomainName.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2domainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2domainname"
 
 dataawsccapigatewayv2domainname.DataAwsccApigatewayv2DomainName_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayv2DomainName.DataAwsccApigatewayv2DomainNameConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2domainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2domainname"
 
 &dataawsccapigatewayv2domainname.DataAwsccApigatewayv2DomainNameConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayv2DomainName.DataAwsccApigatewayv2DomainNameDomainNameConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2domainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2domainname"
 
 &dataawsccapigatewayv2domainname.DataAwsccApigatewayv2DomainNameDomainNameConfigurations {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigateway
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayv2DomainName.DataAwsccApigatewayv2DomainNameMutualTlsAuthentication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2domainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2domainname"
 
 &dataawsccapigatewayv2domainname.DataAwsccApigatewayv2DomainNameMutualTlsAuthentication {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigateway
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2DomainName.DataAwsccApigatewayv2DomainNameDomainNameConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2domainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2domainname"
 
 dataawsccapigatewayv2domainname.NewDataAwsccApigatewayv2DomainNameDomainNameConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApigatewayv2DomainNameDomainNameConfigurationsList
 ```
@@ -1008,7 +1008,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2DomainName.DataAwsccApigatewayv2DomainNameDomainNameConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2domainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2domainname"
 
 dataawsccapigatewayv2domainname.NewDataAwsccApigatewayv2DomainNameDomainNameConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApigatewayv2DomainNameDomainNameConfigurationsOutputReference
 ```
@@ -1341,7 +1341,7 @@ func InternalValue() DataAwsccApigatewayv2DomainNameDomainNameConfigurations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2DomainName.DataAwsccApigatewayv2DomainNameMutualTlsAuthenticationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewayv2domainname"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/dataawsccapigatewayv2domainname"
 
 dataawsccapigatewayv2domainname.NewDataAwsccApigatewayv2DomainNameMutualTlsAuthenticationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApigatewayv2DomainNameMutualTlsAuthenticationOutputReference
 ```

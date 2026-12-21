@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoInstance.SsoInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoinstance"
 
 ssoinstance.NewSsoInstance(scope Construct, id *string, config SsoInstanceConfig) SsoInstance
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ssoInstance.SsoInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoinstance"
 
 ssoinstance.SsoInstance_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ssoInstance.SsoInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoinstance"
 
 ssoinstance.SsoInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ ssoinstance.SsoInstance_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ssoInstance.SsoInstance.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoinstance"
 
 ssoinstance.SsoInstance_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ ssoinstance.SsoInstance_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ssoInstance.SsoInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoinstance"
 
 ssoinstance.SsoInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -850,7 +850,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssoInstance.SsoInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoinstance"
 
 &ssoinstance.SsoInstanceConfig {
 	Connection: interface{},
@@ -982,7 +982,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssoInstance.SsoInstanceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoinstance"
 
 &ssoinstance.SsoInstanceTags {
 	Key: *string,
@@ -1030,7 +1030,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoInstance.SsoInstanceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoinstance"
 
 ssoinstance.NewSsoInstanceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsoInstanceTagsList
 ```
@@ -1190,7 +1190,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoInstance.SsoInstanceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssoinstance"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssoinstance"
 
 ssoinstance.NewSsoInstanceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsoInstanceTagsOutputReference
 ```

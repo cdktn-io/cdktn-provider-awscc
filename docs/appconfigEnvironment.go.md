@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 appconfigenvironment.NewAppconfigEnvironment(scope Construct, id *string, config AppconfigEnvironmentConfig) AppconfigEnvironment
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 appconfigenvironment.AppconfigEnvironment_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 appconfigenvironment.AppconfigEnvironment_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ appconfigenvironment.AppconfigEnvironment_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 appconfigenvironment.AppconfigEnvironment_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ appconfigenvironment.AppconfigEnvironment_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 appconfigenvironment.AppconfigEnvironment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -932,7 +932,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 &appconfigenvironment.AppconfigEnvironmentConfig {
 	Connection: interface{},
@@ -1134,7 +1134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentMonitors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 &appconfigenvironment.AppconfigEnvironmentMonitors {
 	AlarmArn: *string,
@@ -1184,7 +1184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 &appconfigenvironment.AppconfigEnvironmentTags {
 	Key: *string,
@@ -1238,7 +1238,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentMonitorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 appconfigenvironment.NewAppconfigEnvironmentMonitorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppconfigEnvironmentMonitorsList
 ```
@@ -1398,7 +1398,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentMonitorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 appconfigenvironment.NewAppconfigEnvironmentMonitorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppconfigEnvironmentMonitorsOutputReference
 ```
@@ -1723,7 +1723,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 appconfigenvironment.NewAppconfigEnvironmentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppconfigEnvironmentTagsList
 ```
@@ -1883,7 +1883,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appconfigenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/appconfigenvironment"
 
 appconfigenvironment.NewAppconfigEnvironmentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppconfigEnvironmentTagsOutputReference
 ```

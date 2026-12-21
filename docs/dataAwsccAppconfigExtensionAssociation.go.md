@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigExtensionAssociation.DataAwsccAppconfigExtensionAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigextensionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigextensionassociation"
 
 dataawsccappconfigextensionassociation.NewDataAwsccAppconfigExtensionAssociation(scope Construct, id *string, config DataAwsccAppconfigExtensionAssociationConfig) DataAwsccAppconfigExtensionAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppconfigExtensionAssociation.DataAwsccAppconfigExtensionAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigextensionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigextensionassociation"
 
 dataawsccappconfigextensionassociation.DataAwsccAppconfigExtensionAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppconfigExtensionAssociation.DataAwsccAppconfigExtensionAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigextensionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigextensionassociation"
 
 dataawsccappconfigextensionassociation.DataAwsccAppconfigExtensionAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappconfigextensionassociation.DataAwsccAppconfigExtensionAssociation_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppconfigExtensionAssociation.DataAwsccAppconfigExtensionAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigextensionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigextensionassociation"
 
 dataawsccappconfigextensionassociation.DataAwsccAppconfigExtensionAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappconfigextensionassociation.DataAwsccAppconfigExtensionAssociation_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppconfigExtensionAssociation.DataAwsccAppconfigExtensionAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigextensionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigextensionassociation"
 
 dataawsccappconfigextensionassociation.DataAwsccAppconfigExtensionAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppconfigExtensionAssociation.DataAwsccAppconfigExtensionAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigextensionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigextensionassociation"
 
 &dataawsccappconfigextensionassociation.DataAwsccAppconfigExtensionAssociationConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppconfigExtensionAssociation.DataAwsccAppconfigExtensionAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigextensionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigextensionassociation"
 
 &dataawsccappconfigextensionassociation.DataAwsccAppconfigExtensionAssociationTags {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfige
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigExtensionAssociation.DataAwsccAppconfigExtensionAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigextensionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigextensionassociation"
 
 dataawsccappconfigextensionassociation.NewDataAwsccAppconfigExtensionAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAppconfigExtensionAssociationTagsList
 ```
@@ -1006,7 +1006,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigExtensionAssociation.DataAwsccAppconfigExtensionAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigextensionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigextensionassociation"
 
 dataawsccappconfigextensionassociation.NewDataAwsccAppconfigExtensionAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAppconfigExtensionAssociationTagsOutputReference
 ```

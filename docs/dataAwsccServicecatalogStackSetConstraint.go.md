@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogStackSetConstraint.DataAwsccServicecatalogStackSetConstraint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogstacksetconstraint"
 
 dataawsccservicecatalogstacksetconstraint.NewDataAwsccServicecatalogStackSetConstraint(scope Construct, id *string, config DataAwsccServicecatalogStackSetConstraintConfig) DataAwsccServicecatalogStackSetConstraint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicecatalogStackSetConstraint.DataAwsccServicecatalogStackSetConstraint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogstacksetconstraint"
 
 dataawsccservicecatalogstacksetconstraint.DataAwsccServicecatalogStackSetConstraint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicecatalogStackSetConstraint.DataAwsccServicecatalogStackSetConstraint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogstacksetconstraint"
 
 dataawsccservicecatalogstacksetconstraint.DataAwsccServicecatalogStackSetConstraint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicecatalogstacksetconstraint.DataAwsccServicecatalogStackSetConstra
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicecatalogStackSetConstraint.DataAwsccServicecatalogStackSetConstraint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogstacksetconstraint"
 
 dataawsccservicecatalogstacksetconstraint.DataAwsccServicecatalogStackSetConstraint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicecatalogstacksetconstraint.DataAwsccServicecatalogStackSetConstra
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicecatalogStackSetConstraint.DataAwsccServicecatalogStackSetConstraint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogstacksetconstraint"
 
 dataawsccservicecatalogstacksetconstraint.DataAwsccServicecatalogStackSetConstraint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicecatalogStackSetConstraint.DataAwsccServicecatalogStackSetConstraintConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogstacksetconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecatalogstacksetconstraint"
 
 &dataawsccservicecatalogstacksetconstraint.DataAwsccServicecatalogStackSetConstraintConfig {
 	Connection: interface{},

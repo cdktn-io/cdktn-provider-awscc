@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryApplications.DataAwsccServicecatalogappregistryApplications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryapplications"
 
 dataawsccservicecatalogappregistryapplications.NewDataAwsccServicecatalogappregistryApplications(scope Construct, id *string, config DataAwsccServicecatalogappregistryApplicationsConfig) DataAwsccServicecatalogappregistryApplications
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryApplications.DataAwsccServicecatalogappregistryApplications.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryapplications"
 
 dataawsccservicecatalogappregistryapplications.DataAwsccServicecatalogappregistryApplications_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryApplications.DataAwsccServicecatalogappregistryApplications.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryapplications"
 
 dataawsccservicecatalogappregistryapplications.DataAwsccServicecatalogappregistryApplications_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicecatalogappregistryapplications.DataAwsccServicecatalogappregistr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryApplications.DataAwsccServicecatalogappregistryApplications.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryapplications"
 
 dataawsccservicecatalogappregistryapplications.DataAwsccServicecatalogappregistryApplications_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicecatalogappregistryapplications.DataAwsccServicecatalogappregistr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryApplications.DataAwsccServicecatalogappregistryApplications.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryapplications"
 
 dataawsccservicecatalogappregistryapplications.DataAwsccServicecatalogappregistryApplications_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicecatalogappregistryApplications.DataAwsccServicecatalogappregistryApplicationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecatalogappregistryapplications"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/dataawsccservicecatalogappregistryapplications"
 
 &dataawsccservicecatalogappregistryapplications.DataAwsccServicecatalogappregistryApplicationsConfig {
 	Connection: interface{},

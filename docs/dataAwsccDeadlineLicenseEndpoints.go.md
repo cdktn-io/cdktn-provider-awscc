@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDeadlineLicenseEndpoints.DataAwsccDeadlineLicenseEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelicenseendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelicenseendpoints"
 
 dataawsccdeadlinelicenseendpoints.NewDataAwsccDeadlineLicenseEndpoints(scope Construct, id *string, config DataAwsccDeadlineLicenseEndpointsConfig) DataAwsccDeadlineLicenseEndpoints
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDeadlineLicenseEndpoints.DataAwsccDeadlineLicenseEndpoints.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelicenseendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelicenseendpoints"
 
 dataawsccdeadlinelicenseendpoints.DataAwsccDeadlineLicenseEndpoints_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDeadlineLicenseEndpoints.DataAwsccDeadlineLicenseEndpoints.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelicenseendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelicenseendpoints"
 
 dataawsccdeadlinelicenseendpoints.DataAwsccDeadlineLicenseEndpoints_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdeadlinelicenseendpoints.DataAwsccDeadlineLicenseEndpoints_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDeadlineLicenseEndpoints.DataAwsccDeadlineLicenseEndpoints.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelicenseendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelicenseendpoints"
 
 dataawsccdeadlinelicenseendpoints.DataAwsccDeadlineLicenseEndpoints_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdeadlinelicenseendpoints.DataAwsccDeadlineLicenseEndpoints_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDeadlineLicenseEndpoints.DataAwsccDeadlineLicenseEndpoints.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelicenseendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelicenseendpoints"
 
 dataawsccdeadlinelicenseendpoints.DataAwsccDeadlineLicenseEndpoints_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDeadlineLicenseEndpoints.DataAwsccDeadlineLicenseEndpointsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdeadlinelicenseendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/deadline/v3/dataawsccdeadlinelicenseendpoints"
 
 &dataawsccdeadlinelicenseendpoints.DataAwsccDeadlineLicenseEndpointsConfig {
 	Connection: interface{},

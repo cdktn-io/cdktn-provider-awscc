@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.NewTimestreamTable(scope Construct, id *string, config TimestreamTableConfig) TimestreamTable
 ```
@@ -522,7 +522,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.timestreamTable.TimestreamTable.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.TimestreamTable_IsConstruct(x interface{}) *bool
 ```
@@ -554,7 +554,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.timestreamTable.TimestreamTable.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.TimestreamTable_IsTerraformElement(x interface{}) *bool
 ```
@@ -568,7 +568,7 @@ timestreamtable.TimestreamTable_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.timestreamTable.TimestreamTable.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.TimestreamTable_IsTerraformResource(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ timestreamtable.TimestreamTable_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.timestreamTable.TimestreamTable.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.TimestreamTable_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -976,7 +976,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 &timestreamtable.TimestreamTableConfig {
 	Connection: interface{},
@@ -987,9 +987,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	DatabaseName: *string,
-	MagneticStoreWriteProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.timestreamTable.TimestreamTableMagneticStoreWriteProperties,
-	RetentionProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.timestreamTable.TimestreamTableRetentionProperties,
-	Schema: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.timestreamTable.TimestreamTableSchema,
+	MagneticStoreWriteProperties: github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3.timestreamTable.TimestreamTableMagneticStoreWriteProperties,
+	RetentionProperties: github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3.timestreamTable.TimestreamTableRetentionProperties,
+	Schema: github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3.timestreamTable.TimestreamTableSchema,
 	TableName: *string,
 	Tags: interface{},
 }
@@ -1176,11 +1176,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWriteProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 &timestreamtable.TimestreamTableMagneticStoreWriteProperties {
 	EnableMagneticStoreWrites: interface{},
-	MagneticStoreRejectedDataLocation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocation,
+	MagneticStoreRejectedDataLocation: github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocation,
 }
 ```
 
@@ -1226,10 +1226,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 &timestreamtable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocation {
-	S3Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationS3Configuration,
+	S3Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationS3Configuration,
 }
 ```
 
@@ -1260,7 +1260,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationS3Configuration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 &timestreamtable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationS3Configuration {
 	BucketName: *string,
@@ -1342,7 +1342,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableRetentionProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 &timestreamtable.TimestreamTableRetentionProperties {
 	MagneticStoreRetentionPeriodInDays: *string,
@@ -1392,7 +1392,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 &timestreamtable.TimestreamTableSchema {
 	CompositePartitionKey: interface{},
@@ -1428,7 +1428,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableSchemaCompositePartitionKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 &timestreamtable.TimestreamTableSchemaCompositePartitionKey {
 	EnforcementInRecord: *string,
@@ -1496,7 +1496,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 &timestreamtable.TimestreamTableTags {
 	Key: *string,
@@ -1544,7 +1544,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.NewTimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationOutputReference
 ```
@@ -1835,7 +1835,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationS3ConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.NewTimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationS3ConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationS3ConfigurationOutputReference
 ```
@@ -2200,7 +2200,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWritePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.NewTimestreamTableMagneticStoreWritePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TimestreamTableMagneticStoreWritePropertiesOutputReference
 ```
@@ -2520,7 +2520,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableRetentionPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.NewTimestreamTableRetentionPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TimestreamTableRetentionPropertiesOutputReference
 ```
@@ -2827,7 +2827,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableSchemaCompositePartitionKeyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.NewTimestreamTableSchemaCompositePartitionKeyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TimestreamTableSchemaCompositePartitionKeyList
 ```
@@ -2987,7 +2987,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableSchemaCompositePartitionKeyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.NewTimestreamTableSchemaCompositePartitionKeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TimestreamTableSchemaCompositePartitionKeyOutputReference
 ```
@@ -3341,7 +3341,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.NewTimestreamTableSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TimestreamTableSchemaOutputReference
 ```
@@ -3632,7 +3632,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.NewTimestreamTableTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TimestreamTableTagsList
 ```
@@ -3792,7 +3792,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamtable"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamtable"
 
 timestreamtable.NewTimestreamTableTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TimestreamTableTagsOutputReference
 ```

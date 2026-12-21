@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSets.DataAwsccSesConfigurationSets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationsets"
 
 dataawsccsesconfigurationsets.NewDataAwsccSesConfigurationSets(scope Construct, id *string, config DataAwsccSesConfigurationSetsConfig) DataAwsccSesConfigurationSets
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSets.DataAwsccSesConfigurationSets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationsets"
 
 dataawsccsesconfigurationsets.DataAwsccSesConfigurationSets_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSets.DataAwsccSesConfigurationSets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationsets"
 
 dataawsccsesconfigurationsets.DataAwsccSesConfigurationSets_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesconfigurationsets.DataAwsccSesConfigurationSets_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSets.DataAwsccSesConfigurationSets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationsets"
 
 dataawsccsesconfigurationsets.DataAwsccSesConfigurationSets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesconfigurationsets.DataAwsccSesConfigurationSets_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSets.DataAwsccSesConfigurationSets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationsets"
 
 dataawsccsesconfigurationsets.DataAwsccSesConfigurationSets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSets.DataAwsccSesConfigurationSetsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationsets"
 
 &dataawsccsesconfigurationsets.DataAwsccSesConfigurationSetsConfig {
 	Connection: interface{},

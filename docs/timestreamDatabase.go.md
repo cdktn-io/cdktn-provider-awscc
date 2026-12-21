@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamDatabase.TimestreamDatabase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamdatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamdatabase"
 
 timestreamdatabase.NewTimestreamDatabase(scope Construct, id *string, config TimestreamDatabaseConfig) TimestreamDatabase
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.timestreamDatabase.TimestreamDatabase.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamdatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamdatabase"
 
 timestreamdatabase.TimestreamDatabase_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.timestreamDatabase.TimestreamDatabase.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamdatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamdatabase"
 
 timestreamdatabase.TimestreamDatabase_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ timestreamdatabase.TimestreamDatabase_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.timestreamDatabase.TimestreamDatabase.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamdatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamdatabase"
 
 timestreamdatabase.TimestreamDatabase_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ timestreamdatabase.TimestreamDatabase_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.timestreamDatabase.TimestreamDatabase.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamdatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamdatabase"
 
 timestreamdatabase.TimestreamDatabase_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -846,7 +846,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.timestreamDatabase.TimestreamDatabaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamdatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamdatabase"
 
 &timestreamdatabase.TimestreamDatabaseConfig {
 	Connection: interface{},
@@ -1000,7 +1000,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.timestreamDatabase.TimestreamDatabaseTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamdatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamdatabase"
 
 &timestreamdatabase.TimestreamDatabaseTags {
 	Key: *string,
@@ -1048,7 +1048,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamDatabase.TimestreamDatabaseTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamdatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamdatabase"
 
 timestreamdatabase.NewTimestreamDatabaseTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TimestreamDatabaseTagsList
 ```
@@ -1208,7 +1208,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamDatabase.TimestreamDatabaseTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/timestreamdatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/timestreamdatabase"
 
 timestreamdatabase.NewTimestreamDatabaseTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TimestreamDatabaseTagsOutputReference
 ```

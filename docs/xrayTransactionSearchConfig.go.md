@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.xrayTransactionSearchConfig.XrayTransactionSearchConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/xraytransactionsearchconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/xraytransactionsearchconfig"
 
 xraytransactionsearchconfig.NewXrayTransactionSearchConfig(scope Construct, id *string, config XrayTransactionSearchConfigConfig) XrayTransactionSearchConfig
 ```
@@ -462,7 +462,7 @@ func ResetIndexingPercentage()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.xrayTransactionSearchConfig.XrayTransactionSearchConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/xraytransactionsearchconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/xraytransactionsearchconfig"
 
 xraytransactionsearchconfig.XrayTransactionSearchConfig_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.xrayTransactionSearchConfig.XrayTransactionSearchConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/xraytransactionsearchconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/xraytransactionsearchconfig"
 
 xraytransactionsearchconfig.XrayTransactionSearchConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ xraytransactionsearchconfig.XrayTransactionSearchConfig_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.xrayTransactionSearchConfig.XrayTransactionSearchConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/xraytransactionsearchconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/xraytransactionsearchconfig"
 
 xraytransactionsearchconfig.XrayTransactionSearchConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ xraytransactionsearchconfig.XrayTransactionSearchConfig_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.xrayTransactionSearchConfig.XrayTransactionSearchConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/xraytransactionsearchconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/xraytransactionsearchconfig"
 
 xraytransactionsearchconfig.XrayTransactionSearchConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -817,7 +817,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.xrayTransactionSearchConfig.XrayTransactionSearchConfigCloudwatchLogsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/xraytransactionsearchconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/xraytransactionsearchconfig"
 
 &xraytransactionsearchconfig.XrayTransactionSearchConfigCloudwatchLogsConfiguration {
 	SpansLogGroupKmsKeyId: *string,
@@ -853,7 +853,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.xrayTransactionSearchConfig.XrayTransactionSearchConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/xraytransactionsearchconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/xraytransactionsearchconfig"
 
 &xraytransactionsearchconfig.XrayTransactionSearchConfigConfig {
 	Connection: interface{},
@@ -863,7 +863,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/xraytransactionsear
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	CloudwatchLogsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.xrayTransactionSearchConfig.XrayTransactionSearchConfigCloudwatchLogsConfiguration,
+	CloudwatchLogsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3.xrayTransactionSearchConfig.XrayTransactionSearchConfigCloudwatchLogsConfiguration,
 	IndexingPercentage: *f64,
 }
 ```
@@ -991,7 +991,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.xrayTransactionSearchConfig.XrayTransactionSearchConfigCloudwatchLogsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/xraytransactionsearchconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/xraytransactionsearchconfig"
 
 xraytransactionsearchconfig.NewXrayTransactionSearchConfigCloudwatchLogsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) XrayTransactionSearchConfigCloudwatchLogsConfigurationOutputReference
 ```

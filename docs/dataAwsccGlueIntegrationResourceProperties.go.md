@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperties.DataAwsccGlueIntegrationResourceProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperties"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperties"
 
 dataawsccglueintegrationresourceproperties.NewDataAwsccGlueIntegrationResourceProperties(scope Construct, id *string, config DataAwsccGlueIntegrationResourcePropertiesConfig) DataAwsccGlueIntegrationResourceProperties
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperties.DataAwsccGlueIntegrationResourceProperties.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperties"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperties"
 
 dataawsccglueintegrationresourceproperties.DataAwsccGlueIntegrationResourceProperties_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperties.DataAwsccGlueIntegrationResourceProperties.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperties"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperties"
 
 dataawsccglueintegrationresourceproperties.DataAwsccGlueIntegrationResourceProperties_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccglueintegrationresourceproperties.DataAwsccGlueIntegrationResourcePrope
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperties.DataAwsccGlueIntegrationResourceProperties.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperties"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperties"
 
 dataawsccglueintegrationresourceproperties.DataAwsccGlueIntegrationResourceProperties_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccglueintegrationresourceproperties.DataAwsccGlueIntegrationResourcePrope
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperties.DataAwsccGlueIntegrationResourceProperties.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperties"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperties"
 
 dataawsccglueintegrationresourceproperties.DataAwsccGlueIntegrationResourceProperties_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueIntegrationResourceProperties.DataAwsccGlueIntegrationResourcePropertiesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueintegrationresourceproperties"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueintegrationresourceproperties"
 
 &dataawsccglueintegrationresourceproperties.DataAwsccGlueIntegrationResourcePropertiesConfig {
 	Connection: interface{},

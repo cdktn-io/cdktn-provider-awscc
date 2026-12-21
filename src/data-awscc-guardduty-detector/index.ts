@@ -26,55 +26,11 @@ export interface DataAwsccGuarddutyDetectorDataSourcesKubernetesAuditLogs {
 }
 
 export function dataAwsccGuarddutyDetectorDataSourcesKubernetesAuditLogsToTerraform(struct?: DataAwsccGuarddutyDetectorDataSourcesKubernetesAuditLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGuarddutyDetectorDataSourcesS3LogsToTerraform(struct);
 }
-
 
 export function dataAwsccGuarddutyDetectorDataSourcesKubernetesAuditLogsToHclTerraform(struct?: DataAwsccGuarddutyDetectorDataSourcesKubernetesAuditLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGuarddutyDetectorDataSourcesKubernetesAuditLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccGuarddutyDetectorDataSourcesKubernetesAuditLogs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGuarddutyDetectorDataSourcesKubernetesAuditLogs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enable - computed: true, optional: false, required: false
-  public get enable() {
-    return this.getBooleanAttribute('enable');
-  }
+  return dataAwsccGuarddutyDetectorDataSourcesS3LogsToHclTerraform(struct);
 }
 export interface DataAwsccGuarddutyDetectorDataSourcesKubernetes {
 }
@@ -126,7 +82,7 @@ export class DataAwsccGuarddutyDetectorDataSourcesKubernetesOutputReference exte
   }
 
   // audit_logs - computed: true, optional: false, required: false
-  private _auditLogs = new DataAwsccGuarddutyDetectorDataSourcesKubernetesAuditLogsOutputReference(this, "audit_logs");
+  private _auditLogs = new DataAwsccGuarddutyDetectorDataSourcesS3LogsOutputReference(this, "audit_logs");
   public get auditLogs() {
     return this._auditLogs;
   }

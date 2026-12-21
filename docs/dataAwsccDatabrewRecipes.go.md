@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewRecipes.DataAwsccDatabrewRecipes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewrecipes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewrecipes"
 
 dataawsccdatabrewrecipes.NewDataAwsccDatabrewRecipes(scope Construct, id *string, config DataAwsccDatabrewRecipesConfig) DataAwsccDatabrewRecipes
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDatabrewRecipes.DataAwsccDatabrewRecipes.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewrecipes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewrecipes"
 
 dataawsccdatabrewrecipes.DataAwsccDatabrewRecipes_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDatabrewRecipes.DataAwsccDatabrewRecipes.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewrecipes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewrecipes"
 
 dataawsccdatabrewrecipes.DataAwsccDatabrewRecipes_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdatabrewrecipes.DataAwsccDatabrewRecipes_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDatabrewRecipes.DataAwsccDatabrewRecipes.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewrecipes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewrecipes"
 
 dataawsccdatabrewrecipes.DataAwsccDatabrewRecipes_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdatabrewrecipes.DataAwsccDatabrewRecipes_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDatabrewRecipes.DataAwsccDatabrewRecipes.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewrecipes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewrecipes"
 
 dataawsccdatabrewrecipes.DataAwsccDatabrewRecipes_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatabrewRecipes.DataAwsccDatabrewRecipesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatabrewrecipes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/dataawsccdatabrewrecipes"
 
 &dataawsccdatabrewrecipes.DataAwsccDatabrewRecipesConfig {
 	Connection: interface{},

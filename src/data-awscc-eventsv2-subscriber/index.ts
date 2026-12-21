@@ -932,167 +932,21 @@ export interface DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMess
 }
 
 export function dataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesToTerraform(struct?: DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToTerraform(struct);
 }
-
 
 export function dataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesToHclTerraform(struct?: DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectKey the key of this item in the map
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
-    super(terraformResource, terraformAttribute, false, complexObjectKey);
-  }
-
-  public get internalValue(): DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // binary_value - computed: true, optional: false, required: false
-  public get binaryValue() {
-    return this.getStringAttribute('binary_value');
-  }
-
-  // data_type - computed: true, optional: false, required: false
-  public get dataType() {
-    return this.getStringAttribute('data_type');
-  }
-
-  // string_value - computed: true, optional: false, required: false
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-}
-
-export class DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesMap extends cdktn.ComplexMap {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute);
-  }
-
-  /**
-  * @param key the key of the item to return
-  */
-  public get(key: string): DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesOutputReference {
-    return new DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesOutputReference(this.terraformResource, this.terraformAttribute, key);
-  }
+  return dataAwsccEventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToHclTerraform(struct);
 }
 export interface DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes {
 }
 
 export function dataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesToTerraform(struct?: DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToTerraform(struct);
 }
-
 
 export function dataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesToHclTerraform(struct?: DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectKey the key of this item in the map
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
-    super(terraformResource, terraformAttribute, false, complexObjectKey);
-  }
-
-  public get internalValue(): DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // binary_value - computed: true, optional: false, required: false
-  public get binaryValue() {
-    return this.getStringAttribute('binary_value');
-  }
-
-  // data_type - computed: true, optional: false, required: false
-  public get dataType() {
-    return this.getStringAttribute('data_type');
-  }
-
-  // string_value - computed: true, optional: false, required: false
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-}
-
-export class DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesMap extends cdktn.ComplexMap {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute);
-  }
-
-  /**
-  * @param key the key of the item to return
-  */
-  public get(key: string): DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesOutputReference {
-    return new DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesOutputReference(this.terraformResource, this.terraformAttribute, key);
-  }
+  return dataAwsccEventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToHclTerraform(struct);
 }
 export interface DataAwsccEventsv2SubscriberInvokeConfigurationSqsParameters {
 }
@@ -1149,7 +1003,7 @@ export class DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersOutputRe
   }
 
   // message_attributes - computed: true, optional: false, required: false
-  private _messageAttributes = new DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesMap(this, "message_attributes");
+  private _messageAttributes = new DataAwsccEventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesMap(this, "message_attributes");
   public get messageAttributes() {
     return this._messageAttributes;
   }
@@ -1165,7 +1019,7 @@ export class DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersOutputRe
   }
 
   // message_system_attributes - computed: true, optional: false, required: false
-  private _messageSystemAttributes = new DataAwsccEventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesMap(this, "message_system_attributes");
+  private _messageSystemAttributes = new DataAwsccEventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesMap(this, "message_system_attributes");
   public get messageSystemAttributes() {
     return this._messageSystemAttributes;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilters.DataAwsccPersonalizeFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizefilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizefilters"
 
 dataawsccpersonalizefilters.NewDataAwsccPersonalizeFilters(scope Construct, id *string, config DataAwsccPersonalizeFiltersConfig) DataAwsccPersonalizeFilters
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilters.DataAwsccPersonalizeFilters.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizefilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizefilters"
 
 dataawsccpersonalizefilters.DataAwsccPersonalizeFilters_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilters.DataAwsccPersonalizeFilters.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizefilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizefilters"
 
 dataawsccpersonalizefilters.DataAwsccPersonalizeFilters_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccpersonalizefilters.DataAwsccPersonalizeFilters_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilters.DataAwsccPersonalizeFilters.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizefilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizefilters"
 
 dataawsccpersonalizefilters.DataAwsccPersonalizeFilters_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccpersonalizefilters.DataAwsccPersonalizeFilters_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilters.DataAwsccPersonalizeFilters.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizefilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizefilters"
 
 dataawsccpersonalizefilters.DataAwsccPersonalizeFilters_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilters.DataAwsccPersonalizeFiltersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizefilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizefilters"
 
 &dataawsccpersonalizefilters.DataAwsccPersonalizeFiltersConfig {
 	Connection: interface{},

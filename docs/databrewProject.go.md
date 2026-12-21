@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewProject.DatabrewProject.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewproject"
 
 databrewproject.NewDatabrewProject(scope Construct, id *string, config DatabrewProjectConfig) DatabrewProject
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.databrewProject.DatabrewProject.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewproject"
 
 databrewproject.DatabrewProject_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.databrewProject.DatabrewProject.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewproject"
 
 databrewproject.DatabrewProject_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ databrewproject.DatabrewProject_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.databrewProject.DatabrewProject.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewproject"
 
 databrewproject.DatabrewProject_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ databrewproject.DatabrewProject_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.databrewProject.DatabrewProject.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewproject"
 
 databrewproject.DatabrewProject_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -907,7 +907,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.databrewProject.DatabrewProjectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewproject"
 
 &databrewproject.DatabrewProjectConfig {
 	Connection: interface{},
@@ -921,7 +921,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
 	Name: *string,
 	RecipeName: *string,
 	RoleArn: *string,
-	Sample: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.databrewProject.DatabrewProjectSample,
+	Sample: github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3.databrewProject.DatabrewProjectSample,
 	Tags: interface{},
 }
 ```
@@ -1103,7 +1103,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.databrewProject.DatabrewProjectSample.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewproject"
 
 &databrewproject.DatabrewProjectSample {
 	Size: *f64,
@@ -1153,7 +1153,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.databrewProject.DatabrewProjectTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewproject"
 
 &databrewproject.DatabrewProjectTags {
 	Key: *string,
@@ -1201,7 +1201,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewProject.DatabrewProjectSampleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewproject"
 
 databrewproject.NewDatabrewProjectSampleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatabrewProjectSampleOutputReference
 ```
@@ -1508,7 +1508,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewProject.DatabrewProjectTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewproject"
 
 databrewproject.NewDatabrewProjectTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatabrewProjectTagsList
 ```
@@ -1668,7 +1668,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.databrewProject.DatabrewProjectTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/databrewproject"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/databrew/v3/databrewproject"
 
 databrewproject.NewDatabrewProjectTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatabrewProjectTagsOutputReference
 ```

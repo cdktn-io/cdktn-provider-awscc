@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 ssopermissionset.NewSsoPermissionSet(scope Construct, id *string, config SsoPermissionSetConfig) SsoPermissionSet
 ```
@@ -530,7 +530,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 ssopermissionset.SsoPermissionSet_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 ssopermissionset.SsoPermissionSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ ssopermissionset.SsoPermissionSet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 ssopermissionset.SsoPermissionSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ ssopermissionset.SsoPermissionSet_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 ssopermissionset.SsoPermissionSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1061,7 +1061,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 &ssopermissionset.SsoPermissionSetConfig {
 	Connection: interface{},
@@ -1077,7 +1077,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
 	Description: *string,
 	InlinePolicy: *string,
 	ManagedPolicies: *[]*string,
-	PermissionsBoundary: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssoPermissionSet.SsoPermissionSetPermissionsBoundary,
+	PermissionsBoundary: github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3.ssoPermissionSet.SsoPermissionSetPermissionsBoundary,
 	RelayStateType: *string,
 	SessionDuration: *string,
 	Tags: interface{},
@@ -1315,7 +1315,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSetCustomerManagedPolicyReferences.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 &ssopermissionset.SsoPermissionSetCustomerManagedPolicyReferences {
 	Name: *string,
@@ -1361,10 +1361,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSetPermissionsBoundary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 &ssopermissionset.SsoPermissionSetPermissionsBoundary {
-	CustomerManagedPolicyReference: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssoPermissionSet.SsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReference,
+	CustomerManagedPolicyReference: github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3.ssoPermissionSet.SsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReference,
 	ManagedPolicyArn: *string,
 }
 ```
@@ -1409,7 +1409,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 &ssopermissionset.SsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReference {
 	Name: *string,
@@ -1455,7 +1455,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 &ssopermissionset.SsoPermissionSetTags {
 	Key: *string,
@@ -1503,7 +1503,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSetCustomerManagedPolicyReferencesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 ssopermissionset.NewSsoPermissionSetCustomerManagedPolicyReferencesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsoPermissionSetCustomerManagedPolicyReferencesList
 ```
@@ -1663,7 +1663,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSetCustomerManagedPolicyReferencesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 ssopermissionset.NewSsoPermissionSetCustomerManagedPolicyReferencesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsoPermissionSetCustomerManagedPolicyReferencesOutputReference
 ```
@@ -1988,7 +1988,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 ssopermissionset.NewSsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsoPermissionSetPermissionsBoundaryCustomerManagedPolicyReferenceOutputReference
 ```
@@ -2295,7 +2295,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSetPermissionsBoundaryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 ssopermissionset.NewSsoPermissionSetPermissionsBoundaryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsoPermissionSetPermissionsBoundaryOutputReference
 ```
@@ -2615,7 +2615,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 ssopermissionset.NewSsoPermissionSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsoPermissionSetTagsList
 ```
@@ -2775,7 +2775,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoPermissionSet.SsoPermissionSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssopermissionset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/ssopermissionset"
 
 ssopermissionset.NewSsoPermissionSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsoPermissionSetTagsOutputReference
 ```

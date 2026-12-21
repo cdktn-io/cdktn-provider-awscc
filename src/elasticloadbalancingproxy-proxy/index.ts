@@ -101,142 +101,11 @@ export interface ElasticloadbalancingproxyProxyAttributes {
 }
 
 export function elasticloadbalancingproxyProxyAttributesToTerraform(struct?: ElasticloadbalancingproxyProxyAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return elasticloadbalancingproxyProxyTagsToTerraform(struct);
 }
-
 
 export function elasticloadbalancingproxyProxyAttributesToHclTerraform(struct?: ElasticloadbalancingproxyProxyAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ElasticloadbalancingproxyProxyAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ElasticloadbalancingproxyProxyAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ElasticloadbalancingproxyProxyAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class ElasticloadbalancingproxyProxyAttributesList extends cdktn.ComplexList {
-  public internalValue? : ElasticloadbalancingproxyProxyAttributes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ElasticloadbalancingproxyProxyAttributesOutputReference {
-    return new ElasticloadbalancingproxyProxyAttributesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return elasticloadbalancingproxyProxyTagsToHclTerraform(struct);
 }
 export interface ElasticloadbalancingproxyProxyAvailabilityZones {
 }
@@ -333,91 +202,11 @@ export interface ElasticloadbalancingproxyProxyConfigurationArchive {
 }
 
 export function elasticloadbalancingproxyProxyConfigurationArchiveToTerraform(struct?: ElasticloadbalancingproxyProxyConfigurationArchive | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    configuration_bytes: cdktn.stringToTerraform(struct!.configurationBytes),
-  }
+  return elasticloadbalancingproxyProxyConfigurationFileToTerraform(struct);
 }
-
 
 export function elasticloadbalancingproxyProxyConfigurationArchiveToHclTerraform(struct?: ElasticloadbalancingproxyProxyConfigurationArchive | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    configuration_bytes: {
-      value: cdktn.stringToHclTerraform(struct!.configurationBytes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ElasticloadbalancingproxyProxyConfigurationArchiveOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ElasticloadbalancingproxyProxyConfigurationArchive | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._configurationBytes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.configurationBytes = this._configurationBytes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ElasticloadbalancingproxyProxyConfigurationArchive | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._configurationBytes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._configurationBytes = value.configurationBytes;
-    }
-  }
-
-  // configuration_bytes - computed: true, optional: true, required: false
-  private _configurationBytes?: string; 
-  public get configurationBytes() {
-    return this.getStringAttribute('configuration_bytes');
-  }
-  public set configurationBytes(value: string) {
-    this._configurationBytes = value;
-  }
-  public resetConfigurationBytes() {
-    this._configurationBytes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get configurationBytesInput() {
-    return this._configurationBytes;
-  }
+  return elasticloadbalancingproxyProxyConfigurationFileToHclTerraform(struct);
 }
 export interface ElasticloadbalancingproxyProxyConfigurationFile {
   /**
@@ -938,7 +727,7 @@ export class ElasticloadbalancingproxyProxy extends cdktn.TerraformResource {
   }
 
   // attributes - computed: true, optional: true, required: false
-  private _attributes = new ElasticloadbalancingproxyProxyAttributesList(this, "attributes", false);
+  private _attributes = new ElasticloadbalancingproxyProxyTagsList(this, "attributes", false);
   public get attributes() {
     return this._attributes;
   }
@@ -949,7 +738,7 @@ export class ElasticloadbalancingproxyProxy extends cdktn.TerraformResource {
     this._attributes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get attributesInput() {
+  public get attributesInput(): ElasticloadbalancingproxyProxyAttributes[] | cdktn.IResolvable | undefined {
     return this._attributes.internalValue;
   }
 
@@ -960,7 +749,7 @@ export class ElasticloadbalancingproxyProxy extends cdktn.TerraformResource {
   }
 
   // configuration_archive - computed: true, optional: true, required: false
-  private _configurationArchive = new ElasticloadbalancingproxyProxyConfigurationArchiveOutputReference(this, "configuration_archive");
+  private _configurationArchive = new ElasticloadbalancingproxyProxyConfigurationFileOutputReference(this, "configuration_archive");
   public get configurationArchive() {
     return this._configurationArchive;
   }
@@ -971,7 +760,7 @@ export class ElasticloadbalancingproxyProxy extends cdktn.TerraformResource {
     this._configurationArchive.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get configurationArchiveInput() {
+  public get configurationArchiveInput(): ElasticloadbalancingproxyProxyConfigurationArchive | cdktn.IResolvable | undefined {
     return this._configurationArchive.internalValue;
   }
 
@@ -1151,8 +940,8 @@ export class ElasticloadbalancingproxyProxy extends cdktn.TerraformResource {
 
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
-      attributes: cdktn.listMapper(elasticloadbalancingproxyProxyAttributesToTerraform, false)(this._attributes.internalValue),
-      configuration_archive: elasticloadbalancingproxyProxyConfigurationArchiveToTerraform(this._configurationArchive.internalValue),
+      attributes: cdktn.listMapper(elasticloadbalancingproxyProxyTagsToTerraform, false)(this._attributes.internalValue),
+      configuration_archive: elasticloadbalancingproxyProxyConfigurationFileToTerraform(this._configurationArchive.internalValue),
       configuration_file: elasticloadbalancingproxyProxyConfigurationFileToTerraform(this._configurationFile.internalValue),
       customer_kms_key_arn: cdktn.stringToTerraform(this._customerKmsKeyArn),
       ip_addressing_configuration: elasticloadbalancingproxyProxyIpAddressingConfigurationToTerraform(this._ipAddressingConfiguration.internalValue),
@@ -1169,16 +958,16 @@ export class ElasticloadbalancingproxyProxy extends cdktn.TerraformResource {
   protected synthesizeHclAttributes(): { [name: string]: any } {
     const attrs = {
       attributes: {
-        value: cdktn.listMapperHcl(elasticloadbalancingproxyProxyAttributesToHclTerraform, false)(this._attributes.internalValue),
+        value: cdktn.listMapperHcl(elasticloadbalancingproxyProxyTagsToHclTerraform, false)(this._attributes.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ElasticloadbalancingproxyProxyAttributesList",
+        storageClassType: "ElasticloadbalancingproxyProxyTagsList",
       },
       configuration_archive: {
-        value: elasticloadbalancingproxyProxyConfigurationArchiveToHclTerraform(this._configurationArchive.internalValue),
+        value: elasticloadbalancingproxyProxyConfigurationFileToHclTerraform(this._configurationArchive.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ElasticloadbalancingproxyProxyConfigurationArchive",
+        storageClassType: "ElasticloadbalancingproxyProxyConfigurationFile",
       },
       configuration_file: {
         value: elasticloadbalancingproxyProxyConfigurationFileToHclTerraform(this._configurationFile.internalValue),

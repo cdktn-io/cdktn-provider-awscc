@@ -26,817 +26,121 @@ export interface DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestina
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationS3FileLocationToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationS3FileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocationToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationS3FileLocationToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationS3FileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationS3FileLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationS3FileLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationS3FileLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccTransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocationToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocation {
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsCopyStepDetailsDestinationFileLocationToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // s3_file_location - computed: true, optional: false, required: false
-  private _s3FileLocation = new DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationS3FileLocationOutputReference(this, "s3_file_location");
-  public get s3FileLocation() {
-    return this._s3FileLocation;
-  }
+  return dataAwsccTransferWorkflowStepsCopyStepDetailsDestinationFileLocationToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetails {
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsCopyStepDetailsToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // destination_file_location - computed: true, optional: false, required: false
-  private _destinationFileLocation = new DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationOutputReference(this, "destination_file_location");
-  public get destinationFileLocation() {
-    return this._destinationFileLocation;
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // overwrite_existing - computed: true, optional: false, required: false
-  public get overwriteExisting() {
-    return this.getStringAttribute('overwrite_existing');
-  }
-
-  // source_file_location - computed: true, optional: false, required: false
-  public get sourceFileLocation() {
-    return this.getStringAttribute('source_file_location');
-  }
+  return dataAwsccTransferWorkflowStepsCopyStepDetailsToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowOnExceptionStepsCustomStepDetails {
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsCustomStepDetailsToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsCustomStepDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsCustomStepDetailsToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsCustomStepDetailsToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsCustomStepDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsCustomStepDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionStepsCustomStepDetails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionStepsCustomStepDetails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // source_file_location - computed: true, optional: false, required: false
-  public get sourceFileLocation() {
-    return this.getStringAttribute('source_file_location');
-  }
-
-  // target - computed: true, optional: false, required: false
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-
-  // timeout_seconds - computed: true, optional: false, required: false
-  public get timeoutSeconds() {
-    return this.getNumberAttribute('timeout_seconds');
-  }
+  return dataAwsccTransferWorkflowStepsCustomStepDetailsToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationEfsFileLocation {
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationEfsFileLocationToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationEfsFileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationEfsFileLocationToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationEfsFileLocationToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationEfsFileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationEfsFileLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationEfsFileLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationEfsFileLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // file_system_id - computed: true, optional: false, required: false
-  public get fileSystemId() {
-    return this.getStringAttribute('file_system_id');
-  }
-
-  // path - computed: true, optional: false, required: false
-  public get path() {
-    return this.getStringAttribute('path');
-  }
+  return dataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationEfsFileLocationToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationS3FileLocation {
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationS3FileLocationToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationS3FileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocationToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationS3FileLocationToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationS3FileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationS3FileLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationS3FileLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationS3FileLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccTransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocationToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocation {
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // efs_file_location - computed: true, optional: false, required: false
-  private _efsFileLocation = new DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationEfsFileLocationOutputReference(this, "efs_file_location");
-  public get efsFileLocation() {
-    return this._efsFileLocation;
-  }
-
-  // s3_file_location - computed: true, optional: false, required: false
-  private _s3FileLocation = new DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationS3FileLocationOutputReference(this, "s3_file_location");
-  public get s3FileLocation() {
-    return this._s3FileLocation;
-  }
+  return dataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetails {
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsDecryptStepDetailsToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // destination_file_location - computed: true, optional: false, required: false
-  private _destinationFileLocation = new DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocationOutputReference(this, "destination_file_location");
-  public get destinationFileLocation() {
-    return this._destinationFileLocation;
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // overwrite_existing - computed: true, optional: false, required: false
-  public get overwriteExisting() {
-    return this.getStringAttribute('overwrite_existing');
-  }
-
-  // source_file_location - computed: true, optional: false, required: false
-  public get sourceFileLocation() {
-    return this.getStringAttribute('source_file_location');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccTransferWorkflowStepsDecryptStepDetailsToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowOnExceptionStepsDeleteStepDetails {
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsDeleteStepDetailsToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsDeleteStepDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsDeleteStepDetailsToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsDeleteStepDetailsToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsDeleteStepDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsDeleteStepDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionStepsDeleteStepDetails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionStepsDeleteStepDetails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // source_file_location - computed: true, optional: false, required: false
-  public get sourceFileLocation() {
-    return this.getStringAttribute('source_file_location');
-  }
+  return dataAwsccTransferWorkflowStepsDeleteStepDetailsToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTags {
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTagsToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowTagsToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTagsToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTagsOutputReference {
-    return new DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccTransferWorkflowTagsToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowOnExceptionStepsTagStepDetails {
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsTagStepDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsTagStepDetailsToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionStepsTagStepDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionStepsTagStepDetails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionStepsTagStepDetails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // source_file_location - computed: true, optional: false, required: false
-  public get sourceFileLocation() {
-    return this.getStringAttribute('source_file_location');
-  }
-
-  // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsTagsList(this, "tags", true);
-  public get tags() {
-    return this._tags;
-  }
+  return dataAwsccTransferWorkflowStepsTagStepDetailsToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowOnExceptionSteps {
 }
 
 export function dataAwsccTransferWorkflowOnExceptionStepsToTerraform(struct?: DataAwsccTransferWorkflowOnExceptionSteps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowOnExceptionStepsToHclTerraform(struct?: DataAwsccTransferWorkflowOnExceptionSteps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowOnExceptionSteps | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowOnExceptionSteps | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // copy_step_details - computed: true, optional: false, required: false
-  private _copyStepDetails = new DataAwsccTransferWorkflowOnExceptionStepsCopyStepDetailsOutputReference(this, "copy_step_details");
-  public get copyStepDetails() {
-    return this._copyStepDetails;
-  }
-
-  // custom_step_details - computed: true, optional: false, required: false
-  private _customStepDetails = new DataAwsccTransferWorkflowOnExceptionStepsCustomStepDetailsOutputReference(this, "custom_step_details");
-  public get customStepDetails() {
-    return this._customStepDetails;
-  }
-
-  // decrypt_step_details - computed: true, optional: false, required: false
-  private _decryptStepDetails = new DataAwsccTransferWorkflowOnExceptionStepsDecryptStepDetailsOutputReference(this, "decrypt_step_details");
-  public get decryptStepDetails() {
-    return this._decryptStepDetails;
-  }
-
-  // delete_step_details - computed: true, optional: false, required: false
-  private _deleteStepDetails = new DataAwsccTransferWorkflowOnExceptionStepsDeleteStepDetailsOutputReference(this, "delete_step_details");
-  public get deleteStepDetails() {
-    return this._deleteStepDetails;
-  }
-
-  // tag_step_details - computed: true, optional: false, required: false
-  private _tagStepDetails = new DataAwsccTransferWorkflowOnExceptionStepsTagStepDetailsOutputReference(this, "tag_step_details");
-  public get tagStepDetails() {
-    return this._tagStepDetails;
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-}
-
-export class DataAwsccTransferWorkflowOnExceptionStepsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccTransferWorkflowOnExceptionStepsOutputReference {
-    return new DataAwsccTransferWorkflowOnExceptionStepsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccTransferWorkflowStepsToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocation {
 }
@@ -1154,60 +458,11 @@ export interface DataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFile
 }
 
 export function dataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationS3FileLocationToTerraform(struct?: DataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationS3FileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocationToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationS3FileLocationToHclTerraform(struct?: DataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationS3FileLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationS3FileLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationS3FileLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationS3FileLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccTransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocationToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocation {
 }
@@ -1265,7 +520,7 @@ export class DataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLoca
   }
 
   // s3_file_location - computed: true, optional: false, required: false
-  private _s3FileLocation = new DataAwsccTransferWorkflowStepsDecryptStepDetailsDestinationFileLocationS3FileLocationOutputReference(this, "s3_file_location");
+  private _s3FileLocation = new DataAwsccTransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocationOutputReference(this, "s3_file_location");
   public get s3FileLocation() {
     return this._s3FileLocation;
   }
@@ -1408,81 +663,11 @@ export interface DataAwsccTransferWorkflowStepsTagStepDetailsTags {
 }
 
 export function dataAwsccTransferWorkflowStepsTagStepDetailsTagsToTerraform(struct?: DataAwsccTransferWorkflowStepsTagStepDetailsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTransferWorkflowTagsToTerraform(struct);
 }
-
 
 export function dataAwsccTransferWorkflowStepsTagStepDetailsTagsToHclTerraform(struct?: DataAwsccTransferWorkflowStepsTagStepDetailsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTransferWorkflowStepsTagStepDetailsTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccTransferWorkflowStepsTagStepDetailsTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTransferWorkflowStepsTagStepDetailsTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccTransferWorkflowStepsTagStepDetailsTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccTransferWorkflowStepsTagStepDetailsTagsOutputReference {
-    return new DataAwsccTransferWorkflowStepsTagStepDetailsTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccTransferWorkflowTagsToHclTerraform(struct);
 }
 export interface DataAwsccTransferWorkflowStepsTagStepDetails {
 }
@@ -1544,7 +729,7 @@ export class DataAwsccTransferWorkflowStepsTagStepDetailsOutputReference extends
   }
 
   // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccTransferWorkflowStepsTagStepDetailsTagsList(this, "tags", true);
+  private _tags = new DataAwsccTransferWorkflowTagsList(this, "tags", true);
   public get tags() {
     return this._tags;
   }
@@ -1817,7 +1002,7 @@ export class DataAwsccTransferWorkflow extends cdktn.TerraformDataSource {
   }
 
   // on_exception_steps - computed: true, optional: false, required: false
-  private _onExceptionSteps = new DataAwsccTransferWorkflowOnExceptionStepsList(this, "on_exception_steps", false);
+  private _onExceptionSteps = new DataAwsccTransferWorkflowStepsList(this, "on_exception_steps", false);
   public get onExceptionSteps() {
     return this._onExceptionSteps;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListener.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.NewVpclatticeListener(scope Construct, id *string, config VpclatticeListenerConfig) VpclatticeListener
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListener.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.VpclatticeListener_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListener.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.VpclatticeListener_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ vpclatticelistener.VpclatticeListener_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListener.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.VpclatticeListener_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ vpclatticelistener.VpclatticeListener_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListener.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.VpclatticeListener_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -965,7 +965,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 &vpclatticelistener.VpclatticeListenerConfig {
 	Connection: interface{},
@@ -975,7 +975,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	DefaultAction: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeListener.VpclatticeListenerDefaultAction,
+	DefaultAction: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeListener.VpclatticeListenerDefaultAction,
 	Protocol: *string,
 	Name: *string,
 	Port: *f64,
@@ -1151,11 +1151,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerDefaultAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 &vpclatticelistener.VpclatticeListenerDefaultAction {
-	FixedResponse: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeListener.VpclatticeListenerDefaultActionFixedResponse,
-	Forward: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.vpclatticeListener.VpclatticeListenerDefaultActionForward,
+	FixedResponse: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeListener.VpclatticeListenerDefaultActionFixedResponse,
+	Forward: github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3.vpclatticeListener.VpclatticeListenerDefaultActionForward,
 }
 ```
 
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerDefaultActionFixedResponse.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 &vpclatticelistener.VpclatticeListenerDefaultActionFixedResponse {
 	StatusCode: *f64,
@@ -1229,7 +1229,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerDefaultActionForward.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 &vpclatticelistener.VpclatticeListenerDefaultActionForward {
 	TargetGroups: interface{},
@@ -1261,7 +1261,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerDefaultActionForwardTargetGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 &vpclatticelistener.VpclatticeListenerDefaultActionForwardTargetGroups {
 	TargetGroupIdentifier: *string,
@@ -1307,7 +1307,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 &vpclatticelistener.VpclatticeListenerTags {
 	Key: *string,
@@ -1355,7 +1355,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerDefaultActionFixedResponseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.NewVpclatticeListenerDefaultActionFixedResponseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeListenerDefaultActionFixedResponseOutputReference
 ```
@@ -1633,7 +1633,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerDefaultActionForwardOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.NewVpclatticeListenerDefaultActionForwardOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeListenerDefaultActionForwardOutputReference
 ```
@@ -1924,7 +1924,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerDefaultActionForwardTargetGroupsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.NewVpclatticeListenerDefaultActionForwardTargetGroupsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VpclatticeListenerDefaultActionForwardTargetGroupsList
 ```
@@ -2084,7 +2084,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerDefaultActionForwardTargetGroupsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.NewVpclatticeListenerDefaultActionForwardTargetGroupsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VpclatticeListenerDefaultActionForwardTargetGroupsOutputReference
 ```
@@ -2409,7 +2409,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerDefaultActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.NewVpclatticeListenerDefaultActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) VpclatticeListenerDefaultActionOutputReference
 ```
@@ -2742,7 +2742,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.NewVpclatticeListenerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) VpclatticeListenerTagsList
 ```
@@ -2902,7 +2902,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.vpclatticeListener.VpclatticeListenerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/vpclatticelistener"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/vpclatticelistener"
 
 vpclatticelistener.NewVpclatticeListenerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) VpclatticeListenerTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 dataawsccsecurityagenttargetdomain.NewDataAwsccSecurityagentTargetDomain(scope Construct, id *string, config DataAwsccSecurityagentTargetDomainConfig) DataAwsccSecurityagentTargetDomain
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 dataawsccsecurityagenttargetdomain.DataAwsccSecurityagentTargetDomain_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 dataawsccsecurityagenttargetdomain.DataAwsccSecurityagentTargetDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecurityagenttargetdomain.DataAwsccSecurityagentTargetDomain_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomain.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 dataawsccsecurityagenttargetdomain.DataAwsccSecurityagentTargetDomain_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecurityagenttargetdomain.DataAwsccSecurityagentTargetDomain_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 dataawsccsecurityagenttargetdomain.DataAwsccSecurityagentTargetDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 &dataawsccsecurityagenttargetdomain.DataAwsccSecurityagentTargetDomainConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomainTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 &dataawsccsecurityagenttargetdomain.DataAwsccSecurityagentTargetDomainTags {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomainVerificationDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 &dataawsccsecurityagenttargetdomain.DataAwsccSecurityagentTargetDomainVerificationDetails {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomainVerificationDetailsDnsTxt.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 &dataawsccsecurityagenttargetdomain.DataAwsccSecurityagentTargetDomainVerificationDetailsDnsTxt {
 
@@ -881,7 +881,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomainVerificationDetailsHttpRoute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 &dataawsccsecurityagenttargetdomain.DataAwsccSecurityagentTargetDomainVerificationDetailsHttpRoute {
 
@@ -896,7 +896,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityag
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomainTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 dataawsccsecurityagenttargetdomain.NewDataAwsccSecurityagentTargetDomainTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSecurityagentTargetDomainTagsList
 ```
@@ -1045,7 +1045,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomainTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 dataawsccsecurityagenttargetdomain.NewDataAwsccSecurityagentTargetDomainTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSecurityagentTargetDomainTagsOutputReference
 ```
@@ -1334,7 +1334,7 @@ func InternalValue() DataAwsccSecurityagentTargetDomainTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomainVerificationDetailsDnsTxtOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 dataawsccsecurityagenttargetdomain.NewDataAwsccSecurityagentTargetDomainVerificationDetailsDnsTxtOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSecurityagentTargetDomainVerificationDetailsDnsTxtOutputReference
 ```
@@ -1616,7 +1616,7 @@ func InternalValue() DataAwsccSecurityagentTargetDomainVerificationDetailsDnsTxt
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomainVerificationDetailsHttpRouteOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 dataawsccsecurityagenttargetdomain.NewDataAwsccSecurityagentTargetDomainVerificationDetailsHttpRouteOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSecurityagentTargetDomainVerificationDetailsHttpRouteOutputReference
 ```
@@ -1887,7 +1887,7 @@ func InternalValue() DataAwsccSecurityagentTargetDomainVerificationDetailsHttpRo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentTargetDomain.DataAwsccSecurityagentTargetDomainVerificationDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagenttargetdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagenttargetdomain"
 
 dataawsccsecurityagenttargetdomain.NewDataAwsccSecurityagentTargetDomainVerificationDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSecurityagentTargetDomainVerificationDetailsOutputReference
 ```

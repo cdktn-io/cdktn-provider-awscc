@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRegistrationAttachments.DataAwsccSmsvoiceRegistrationAttachments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceregistrationattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceregistrationattachments"
 
 dataawsccsmsvoiceregistrationattachments.NewDataAwsccSmsvoiceRegistrationAttachments(scope Construct, id *string, config DataAwsccSmsvoiceRegistrationAttachmentsConfig) DataAwsccSmsvoiceRegistrationAttachments
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRegistrationAttachments.DataAwsccSmsvoiceRegistrationAttachments.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceregistrationattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceregistrationattachments"
 
 dataawsccsmsvoiceregistrationattachments.DataAwsccSmsvoiceRegistrationAttachments_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRegistrationAttachments.DataAwsccSmsvoiceRegistrationAttachments.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceregistrationattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceregistrationattachments"
 
 dataawsccsmsvoiceregistrationattachments.DataAwsccSmsvoiceRegistrationAttachments_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsmsvoiceregistrationattachments.DataAwsccSmsvoiceRegistrationAttachment
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRegistrationAttachments.DataAwsccSmsvoiceRegistrationAttachments.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceregistrationattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceregistrationattachments"
 
 dataawsccsmsvoiceregistrationattachments.DataAwsccSmsvoiceRegistrationAttachments_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsmsvoiceregistrationattachments.DataAwsccSmsvoiceRegistrationAttachment
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRegistrationAttachments.DataAwsccSmsvoiceRegistrationAttachments.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceregistrationattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceregistrationattachments"
 
 dataawsccsmsvoiceregistrationattachments.DataAwsccSmsvoiceRegistrationAttachments_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSmsvoiceRegistrationAttachments.DataAwsccSmsvoiceRegistrationAttachmentsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceregistrationattachments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceregistrationattachments"
 
 &dataawsccsmsvoiceregistrationattachments.DataAwsccSmsvoiceRegistrationAttachmentsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancer(scope Construct, id *string, config ElasticloadbalancingLoadBalancerConfig) ElasticloadbalancingLoadBalancer
 ```
@@ -657,7 +657,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancer_IsConstruct(x interface{}) *bool
 ```
@@ -689,7 +689,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancer_IsTerraformElement(x interface{}) *bool
 ```
@@ -703,7 +703,7 @@ elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancer_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancer.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancer_IsTerraformResource(x interface{}) *bool
 ```
@@ -717,7 +717,7 @@ elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancer_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1353,7 +1353,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerAccessLoggingPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerAccessLoggingPolicy {
 	EmitInterval: *f64,
@@ -1439,7 +1439,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerAppCookieStickinessPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerAppCookieStickinessPolicy {
 	CookieName: *string,
@@ -1491,7 +1491,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerConfig {
 	Connection: interface{},
@@ -1502,13 +1502,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancin
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Listeners: interface{},
-	AccessLoggingPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerAccessLoggingPolicy,
+	AccessLoggingPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerAccessLoggingPolicy,
 	AppCookieStickinessPolicy: interface{},
 	AvailabilityZones: *[]*string,
-	ConnectionDrainingPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerConnectionDrainingPolicy,
-	ConnectionSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerConnectionSettings,
+	ConnectionDrainingPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerConnectionDrainingPolicy,
+	ConnectionSettings: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerConnectionSettings,
 	CrossZone: interface{},
-	HealthCheck: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerHealthCheck,
+	HealthCheck: github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerHealthCheck,
 	Instances: *[]*string,
 	LbCookieStickinessPolicy: interface{},
 	LoadBalancerName: *string,
@@ -1853,7 +1853,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerConnectionDrainingPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerConnectionDrainingPolicy {
 	Enabled: interface{},
@@ -1903,7 +1903,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerConnectionSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerConnectionSettings {
 	IdleTimeout: *f64,
@@ -1937,7 +1937,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerHealthCheck.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerHealthCheck {
 	HealthyThreshold: *string,
@@ -2037,7 +2037,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerLbCookieStickinessPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerLbCookieStickinessPolicy {
 	CookieExpirationPeriod: *string,
@@ -2089,7 +2089,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerListeners.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerListeners {
 	InstancePort: *string,
@@ -2211,7 +2211,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerPolicies {
 	Attributes: interface{},
@@ -2309,7 +2309,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerPoliciesAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerPoliciesAttributes {
 	Name: *string,
@@ -2355,7 +2355,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerSourceSecurityGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerSourceSecurityGroup {
 
@@ -2368,7 +2368,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancin
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 &elasticloadbalancingloadbalancer.ElasticloadbalancingLoadBalancerTags {
 	Key: *string,
@@ -2422,7 +2422,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerAccessLoggingPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerAccessLoggingPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticloadbalancingLoadBalancerAccessLoggingPolicyOutputReference
 ```
@@ -2787,7 +2787,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerAppCookieStickinessPolicyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerAppCookieStickinessPolicyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticloadbalancingLoadBalancerAppCookieStickinessPolicyList
 ```
@@ -2947,7 +2947,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerAppCookieStickinessPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerAppCookieStickinessPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticloadbalancingLoadBalancerAppCookieStickinessPolicyOutputReference
 ```
@@ -3272,7 +3272,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerConnectionDrainingPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerConnectionDrainingPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticloadbalancingLoadBalancerConnectionDrainingPolicyOutputReference
 ```
@@ -3579,7 +3579,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerConnectionSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerConnectionSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticloadbalancingLoadBalancerConnectionSettingsOutputReference
 ```
@@ -3857,7 +3857,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerHealthCheckOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerHealthCheckOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticloadbalancingLoadBalancerHealthCheckOutputReference
 ```
@@ -4251,7 +4251,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerLbCookieStickinessPolicyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerLbCookieStickinessPolicyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticloadbalancingLoadBalancerLbCookieStickinessPolicyList
 ```
@@ -4411,7 +4411,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerLbCookieStickinessPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerLbCookieStickinessPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticloadbalancingLoadBalancerLbCookieStickinessPolicyOutputReference
 ```
@@ -4736,7 +4736,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerListenersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerListenersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticloadbalancingLoadBalancerListenersList
 ```
@@ -4896,7 +4896,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerListenersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerListenersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticloadbalancingLoadBalancerListenersOutputReference
 ```
@@ -5316,7 +5316,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerPoliciesAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerPoliciesAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticloadbalancingLoadBalancerPoliciesAttributesList
 ```
@@ -5476,7 +5476,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerPoliciesAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerPoliciesAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticloadbalancingLoadBalancerPoliciesAttributesOutputReference
 ```
@@ -5801,7 +5801,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerPoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerPoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticloadbalancingLoadBalancerPoliciesList
 ```
@@ -5961,7 +5961,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticloadbalancingLoadBalancerPoliciesOutputReference
 ```
@@ -6386,7 +6386,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerSourceSecurityGroupOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerSourceSecurityGroupOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticloadbalancingLoadBalancerSourceSecurityGroupOutputReference
 ```
@@ -6657,7 +6657,7 @@ func InternalValue() ElasticloadbalancingLoadBalancerSourceSecurityGroup
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticloadbalancingLoadBalancerTagsList
 ```
@@ -6817,7 +6817,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingLoadBalancer.ElasticloadbalancingLoadBalancerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingloadbalancer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancing/v3/elasticloadbalancingloadbalancer"
 
 elasticloadbalancingloadbalancer.NewElasticloadbalancingLoadBalancerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticloadbalancingLoadBalancerTagsOutputReference
 ```

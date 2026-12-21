@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 elasticloadbalancingv2truststorerevocation.NewElasticloadbalancingv2TrustStoreRevocation(scope Construct, id *string, config Elasticloadbalancingv2TrustStoreRevocationConfig) Elasticloadbalancingv2TrustStoreRevocation
 ```
@@ -462,7 +462,7 @@ func ResetTrustStoreArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 elasticloadbalancingv2truststorerevocation.Elasticloadbalancingv2TrustStoreRevocation_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 elasticloadbalancingv2truststorerevocation.Elasticloadbalancingv2TrustStoreRevocation_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ elasticloadbalancingv2truststorerevocation.Elasticloadbalancingv2TrustStoreRevoc
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 elasticloadbalancingv2truststorerevocation.Elasticloadbalancingv2TrustStoreRevocation_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ elasticloadbalancingv2truststorerevocation.Elasticloadbalancingv2TrustStoreRevoc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 elasticloadbalancingv2truststorerevocation.Elasticloadbalancingv2TrustStoreRevocation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -828,7 +828,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 &elasticloadbalancingv2truststorerevocation.Elasticloadbalancingv2TrustStoreRevocationConfig {
 	Connection: interface{},
@@ -962,7 +962,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocationRevocationContents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 &elasticloadbalancingv2truststorerevocation.Elasticloadbalancingv2TrustStoreRevocationRevocationContents {
 	RevocationType: *string,
@@ -1036,7 +1036,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocationTrustStoreRevocations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 &elasticloadbalancingv2truststorerevocation.Elasticloadbalancingv2TrustStoreRevocationTrustStoreRevocations {
 
@@ -1051,7 +1051,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancin
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocationRevocationContentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 elasticloadbalancingv2truststorerevocation.NewElasticloadbalancingv2TrustStoreRevocationRevocationContentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Elasticloadbalancingv2TrustStoreRevocationRevocationContentsList
 ```
@@ -1211,7 +1211,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocationRevocationContentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 elasticloadbalancingv2truststorerevocation.NewElasticloadbalancingv2TrustStoreRevocationRevocationContentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Elasticloadbalancingv2TrustStoreRevocationRevocationContentsOutputReference
 ```
@@ -1594,7 +1594,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 elasticloadbalancingv2truststorerevocation.NewElasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Elasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsList
 ```
@@ -1743,7 +1743,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingv2TrustStoreRevocation.Elasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticloadbalancingv2truststorerevocation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticloadbalancingv2/v3/elasticloadbalancingv2truststorerevocation"
 
 elasticloadbalancingv2truststorerevocation.NewElasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Elasticloadbalancingv2TrustStoreRevocationTrustStoreRevocationsOutputReference
 ```

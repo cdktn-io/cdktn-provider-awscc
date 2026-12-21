@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.assuranceEnvironment.AssuranceEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/assuranceenvironment"
 
 assuranceenvironment.NewAssuranceEnvironment(scope Construct, id *string, config AssuranceEnvironmentConfig) AssuranceEnvironment
 ```
@@ -524,7 +524,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.assuranceEnvironment.AssuranceEnvironment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/assuranceenvironment"
 
 assuranceenvironment.AssuranceEnvironment_IsConstruct(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.assuranceEnvironment.AssuranceEnvironment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/assuranceenvironment"
 
 assuranceenvironment.AssuranceEnvironment_IsTerraformElement(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ assuranceenvironment.AssuranceEnvironment_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.assuranceEnvironment.AssuranceEnvironment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/assuranceenvironment"
 
 assuranceenvironment.AssuranceEnvironment_IsTerraformResource(x interface{}) *bool
 ```
@@ -584,7 +584,7 @@ assuranceenvironment.AssuranceEnvironment_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.assuranceEnvironment.AssuranceEnvironment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/assuranceenvironment"
 
 assuranceenvironment.AssuranceEnvironment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1110,7 +1110,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.assuranceEnvironment.AssuranceEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/assuranceenvironment"
 
 &assuranceenvironment.AssuranceEnvironmentConfig {
 	Connection: interface{},
@@ -1124,7 +1124,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironmen
 	Description: *string,
 	DomainPrefix: *string,
 	EnvironmentScope: *string,
-	IdentityStore: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.assuranceEnvironment.AssuranceEnvironmentIdentityStore,
+	IdentityStore: github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3.assuranceEnvironment.AssuranceEnvironmentIdentityStore,
 	KmsKeyArn: *string,
 	OperatorRole: *string,
 	OrganizationalUnitIds: *[]*string,
@@ -1378,7 +1378,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.assuranceEnvironment.AssuranceEnvironmentIdentityStore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/assuranceenvironment"
 
 &assuranceenvironment.AssuranceEnvironmentIdentityStore {
 	IdentityCenterRole: *string,
@@ -1428,7 +1428,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.assuranceEnvironment.AssuranceEnvironmentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/assuranceenvironment"
 
 &assuranceenvironment.AssuranceEnvironmentTags {
 	Key: *string,
@@ -1480,7 +1480,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.assuranceEnvironment.AssuranceEnvironmentIdentityStoreOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/assuranceenvironment"
 
 assuranceenvironment.NewAssuranceEnvironmentIdentityStoreOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AssuranceEnvironmentIdentityStoreOutputReference
 ```
@@ -1809,7 +1809,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.assuranceEnvironment.AssuranceEnvironmentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/assuranceenvironment"
 
 assuranceenvironment.NewAssuranceEnvironmentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AssuranceEnvironmentTagsList
 ```
@@ -1969,7 +1969,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.assuranceEnvironment.AssuranceEnvironmentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/assuranceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/assurance/v3/assuranceenvironment"
 
 assuranceenvironment.NewAssuranceEnvironmentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AssuranceEnvironmentTagsOutputReference
 ```

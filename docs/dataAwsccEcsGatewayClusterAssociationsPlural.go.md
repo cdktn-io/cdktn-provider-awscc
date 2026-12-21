@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsGatewayClusterAssociationsPlural.DataAwsccEcsGatewayClusterAssociationsPlural.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgatewayclusterassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgatewayclusterassociationsplural"
 
 dataawsccecsgatewayclusterassociationsplural.NewDataAwsccEcsGatewayClusterAssociationsPlural(scope Construct, id *string, config DataAwsccEcsGatewayClusterAssociationsPluralConfig) DataAwsccEcsGatewayClusterAssociationsPlural
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEcsGatewayClusterAssociationsPlural.DataAwsccEcsGatewayClusterAssociationsPlural.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgatewayclusterassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgatewayclusterassociationsplural"
 
 dataawsccecsgatewayclusterassociationsplural.DataAwsccEcsGatewayClusterAssociationsPlural_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEcsGatewayClusterAssociationsPlural.DataAwsccEcsGatewayClusterAssociationsPlural.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgatewayclusterassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgatewayclusterassociationsplural"
 
 dataawsccecsgatewayclusterassociationsplural.DataAwsccEcsGatewayClusterAssociationsPlural_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccecsgatewayclusterassociationsplural.DataAwsccEcsGatewayClusterAssociati
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEcsGatewayClusterAssociationsPlural.DataAwsccEcsGatewayClusterAssociationsPlural.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgatewayclusterassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgatewayclusterassociationsplural"
 
 dataawsccecsgatewayclusterassociationsplural.DataAwsccEcsGatewayClusterAssociationsPlural_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccecsgatewayclusterassociationsplural.DataAwsccEcsGatewayClusterAssociati
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEcsGatewayClusterAssociationsPlural.DataAwsccEcsGatewayClusterAssociationsPlural.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgatewayclusterassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgatewayclusterassociationsplural"
 
 dataawsccecsgatewayclusterassociationsplural.DataAwsccEcsGatewayClusterAssociationsPlural_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsGatewayClusterAssociationsPlural.DataAwsccEcsGatewayClusterAssociationsPluralConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsgatewayclusterassociationsplural"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsgatewayclusterassociationsplural"
 
 &dataawsccecsgatewayclusterassociationsplural.DataAwsccEcsGatewayClusterAssociationsPluralConfig {
 	Connection: interface{},

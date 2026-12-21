@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfiles.DataAwsccCloudextensionsProfiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofiles"
 
 dataawscccloudextensionsprofiles.NewDataAwsccCloudextensionsProfiles(scope Construct, id *string, config DataAwsccCloudextensionsProfilesConfig) DataAwsccCloudextensionsProfiles
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfiles.DataAwsccCloudextensionsProfiles.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofiles"
 
 dataawscccloudextensionsprofiles.DataAwsccCloudextensionsProfiles_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfiles.DataAwsccCloudextensionsProfiles.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofiles"
 
 dataawscccloudextensionsprofiles.DataAwsccCloudextensionsProfiles_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudextensionsprofiles.DataAwsccCloudextensionsProfiles_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfiles.DataAwsccCloudextensionsProfiles.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofiles"
 
 dataawscccloudextensionsprofiles.DataAwsccCloudextensionsProfiles_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudextensionsprofiles.DataAwsccCloudextensionsProfiles_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfiles.DataAwsccCloudextensionsProfiles.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofiles"
 
 dataawscccloudextensionsprofiles.DataAwsccCloudextensionsProfiles_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudextensionsProfiles.DataAwsccCloudextensionsProfilesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudextensionsprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudextensions/v3/dataawscccloudextensionsprofiles"
 
 &dataawscccloudextensionsprofiles.DataAwsccCloudextensionsProfilesConfig {
 	Connection: interface{},

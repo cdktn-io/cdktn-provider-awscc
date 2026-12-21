@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomainAssociations.DataAwsccEc2TransitGatewayMulticastDomainAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomainassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomainassociations"
 
 dataawsccec2transitgatewaymulticastdomainassociations.NewDataAwsccEc2TransitGatewayMulticastDomainAssociations(scope Construct, id *string, config DataAwsccEc2TransitGatewayMulticastDomainAssociationsConfig) DataAwsccEc2TransitGatewayMulticastDomainAssociations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomainAssociations.DataAwsccEc2TransitGatewayMulticastDomainAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomainassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomainassociations"
 
 dataawsccec2transitgatewaymulticastdomainassociations.DataAwsccEc2TransitGatewayMulticastDomainAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomainAssociations.DataAwsccEc2TransitGatewayMulticastDomainAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomainassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomainassociations"
 
 dataawsccec2transitgatewaymulticastdomainassociations.DataAwsccEc2TransitGatewayMulticastDomainAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2transitgatewaymulticastdomainassociations.DataAwsccEc2TransitGateway
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomainAssociations.DataAwsccEc2TransitGatewayMulticastDomainAssociations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomainassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomainassociations"
 
 dataawsccec2transitgatewaymulticastdomainassociations.DataAwsccEc2TransitGatewayMulticastDomainAssociations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2transitgatewaymulticastdomainassociations.DataAwsccEc2TransitGateway
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomainAssociations.DataAwsccEc2TransitGatewayMulticastDomainAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomainassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomainassociations"
 
 dataawsccec2transitgatewaymulticastdomainassociations.DataAwsccEc2TransitGatewayMulticastDomainAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMulticastDomainAssociations.DataAwsccEc2TransitGatewayMulticastDomainAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaymulticastdomainassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaymulticastdomainassociations"
 
 &dataawsccec2transitgatewaymulticastdomainassociations.DataAwsccEc2TransitGatewayMulticastDomainAssociationsConfig {
 	Connection: interface{},

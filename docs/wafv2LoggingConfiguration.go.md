@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.NewWafv2LoggingConfiguration(scope Construct, id *string, config Wafv2LoggingConfigurationConfig) Wafv2LoggingConfiguration
 ```
@@ -475,7 +475,7 @@ func ResetRedactedFields()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.Wafv2LoggingConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.Wafv2LoggingConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ wafv2loggingconfiguration.Wafv2LoggingConfiguration_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.Wafv2LoggingConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ wafv2loggingconfiguration.Wafv2LoggingConfiguration_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.Wafv2LoggingConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -874,7 +874,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 &wafv2loggingconfiguration.Wafv2LoggingConfigurationConfig {
 	Connection: interface{},
@@ -886,7 +886,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfigu
 	Provisioners: *[]interface{},
 	LogDestinationConfigs: *[]*string,
 	ResourceArn: *string,
-	LoggingFilter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilter,
+	LoggingFilter: github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilter,
 	RedactedFields: interface{},
 }
 ```
@@ -1044,7 +1044,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 &wafv2loggingconfiguration.Wafv2LoggingConfigurationLoggingFilter {
 	DefaultBehavior: *string,
@@ -1094,7 +1094,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 &wafv2loggingconfiguration.Wafv2LoggingConfigurationLoggingFilterFilters {
 	Behavior: *string,
@@ -1162,11 +1162,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 &wafv2loggingconfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditions {
-	ActionCondition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsActionCondition,
-	LabelNameCondition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsLabelNameCondition,
+	ActionCondition: github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsActionCondition,
+	LabelNameCondition: github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsLabelNameCondition,
 }
 ```
 
@@ -1212,7 +1212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsActionCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 &wafv2loggingconfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsActionCondition {
 	Action: *string,
@@ -1248,7 +1248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsLabelNameCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 &wafv2loggingconfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsLabelNameCondition {
 	LabelName: *string,
@@ -1284,12 +1284,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 &wafv2loggingconfiguration.Wafv2LoggingConfigurationRedactedFields {
 	Method: *string,
 	QueryString: *string,
-	SingleHeader: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsSingleHeader,
+	SingleHeader: github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsSingleHeader,
 	UriPath: *string,
 }
 ```
@@ -1374,7 +1374,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsSingleHeader.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 &wafv2loggingconfiguration.Wafv2LoggingConfigurationRedactedFieldsSingleHeader {
 	Name: *string,
@@ -1410,7 +1410,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsActionConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.NewWafv2LoggingConfigurationLoggingFilterFiltersConditionsActionConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Wafv2LoggingConfigurationLoggingFilterFiltersConditionsActionConditionOutputReference
 ```
@@ -1688,7 +1688,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsLabelNameConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.NewWafv2LoggingConfigurationLoggingFilterFiltersConditionsLabelNameConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Wafv2LoggingConfigurationLoggingFilterFiltersConditionsLabelNameConditionOutputReference
 ```
@@ -1966,7 +1966,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.NewWafv2LoggingConfigurationLoggingFilterFiltersConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Wafv2LoggingConfigurationLoggingFilterFiltersConditionsList
 ```
@@ -2126,7 +2126,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.NewWafv2LoggingConfigurationLoggingFilterFiltersConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Wafv2LoggingConfigurationLoggingFilterFiltersConditionsOutputReference
 ```
@@ -2477,7 +2477,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.NewWafv2LoggingConfigurationLoggingFilterFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Wafv2LoggingConfigurationLoggingFilterFiltersList
 ```
@@ -2637,7 +2637,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.NewWafv2LoggingConfigurationLoggingFilterFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Wafv2LoggingConfigurationLoggingFilterFiltersOutputReference
 ```
@@ -3004,7 +3004,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.NewWafv2LoggingConfigurationLoggingFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Wafv2LoggingConfigurationLoggingFilterOutputReference
 ```
@@ -3324,7 +3324,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.NewWafv2LoggingConfigurationRedactedFieldsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Wafv2LoggingConfigurationRedactedFieldsList
 ```
@@ -3484,7 +3484,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.NewWafv2LoggingConfigurationRedactedFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Wafv2LoggingConfigurationRedactedFieldsOutputReference
 ```
@@ -3880,7 +3880,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsSingleHeaderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wafv2loggingconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wafv2/v3/wafv2loggingconfiguration"
 
 wafv2loggingconfiguration.NewWafv2LoggingConfigurationRedactedFieldsSingleHeaderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Wafv2LoggingConfigurationRedactedFieldsSingleHeaderOutputReference
 ```

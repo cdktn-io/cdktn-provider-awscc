@@ -305,96 +305,11 @@ export interface EventsConnectionAuthParametersConnectivityParametersResourcePar
 }
 
 export function eventsConnectionAuthParametersConnectivityParametersResourceParametersToTerraform(struct?: EventsConnectionAuthParametersConnectivityParametersResourceParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    resource_configuration_arn: cdktn.stringToTerraform(struct!.resourceConfigurationArn),
-  }
+  return eventsConnectionInvocationConnectivityParametersResourceParametersToTerraform(struct);
 }
-
 
 export function eventsConnectionAuthParametersConnectivityParametersResourceParametersToHclTerraform(struct?: EventsConnectionAuthParametersConnectivityParametersResourceParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    resource_configuration_arn: {
-      value: cdktn.stringToHclTerraform(struct!.resourceConfigurationArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EventsConnectionAuthParametersConnectivityParametersResourceParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EventsConnectionAuthParametersConnectivityParametersResourceParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resourceConfigurationArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceConfigurationArn = this._resourceConfigurationArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EventsConnectionAuthParametersConnectivityParametersResourceParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._resourceConfigurationArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._resourceConfigurationArn = value.resourceConfigurationArn;
-    }
-  }
-
-  // resource_association_arn - computed: true, optional: false, required: false
-  public get resourceAssociationArn() {
-    return this.getStringAttribute('resource_association_arn');
-  }
-
-  // resource_configuration_arn - computed: true, optional: true, required: false
-  private _resourceConfigurationArn?: string; 
-  public get resourceConfigurationArn() {
-    return this.getStringAttribute('resource_configuration_arn');
-  }
-  public set resourceConfigurationArn(value: string) {
-    this._resourceConfigurationArn = value;
-  }
-  public resetResourceConfigurationArn() {
-    this._resourceConfigurationArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceConfigurationArnInput() {
-    return this._resourceConfigurationArn;
-  }
+  return eventsConnectionInvocationConnectivityParametersResourceParametersToHclTerraform(struct);
 }
 export interface EventsConnectionAuthParametersConnectivityParameters {
   /**
@@ -404,91 +319,11 @@ export interface EventsConnectionAuthParametersConnectivityParameters {
 }
 
 export function eventsConnectionAuthParametersConnectivityParametersToTerraform(struct?: EventsConnectionAuthParametersConnectivityParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    resource_parameters: eventsConnectionAuthParametersConnectivityParametersResourceParametersToTerraform(struct!.resourceParameters),
-  }
+  return eventsConnectionInvocationConnectivityParametersToTerraform(struct);
 }
-
 
 export function eventsConnectionAuthParametersConnectivityParametersToHclTerraform(struct?: EventsConnectionAuthParametersConnectivityParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    resource_parameters: {
-      value: eventsConnectionAuthParametersConnectivityParametersResourceParametersToHclTerraform(struct!.resourceParameters),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "EventsConnectionAuthParametersConnectivityParametersResourceParameters",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EventsConnectionAuthParametersConnectivityParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EventsConnectionAuthParametersConnectivityParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resourceParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceParameters = this._resourceParameters?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EventsConnectionAuthParametersConnectivityParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._resourceParameters.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._resourceParameters.internalValue = value.resourceParameters;
-    }
-  }
-
-  // resource_parameters - computed: true, optional: true, required: false
-  private _resourceParameters = new EventsConnectionAuthParametersConnectivityParametersResourceParametersOutputReference(this, "resource_parameters");
-  public get resourceParameters() {
-    return this._resourceParameters;
-  }
-  public putResourceParameters(value: EventsConnectionAuthParametersConnectivityParametersResourceParameters) {
-    this._resourceParameters.internalValue = value;
-  }
-  public resetResourceParameters() {
-    this._resourceParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceParametersInput() {
-    return this._resourceParameters.internalValue;
-  }
+  return eventsConnectionInvocationConnectivityParametersToHclTerraform(struct);
 }
 export interface EventsConnectionAuthParametersInvocationHttpParametersBodyParameters {
   /**
@@ -688,171 +523,11 @@ export interface EventsConnectionAuthParametersInvocationHttpParametersHeaderPar
 }
 
 export function eventsConnectionAuthParametersInvocationHttpParametersHeaderParametersToTerraform(struct?: EventsConnectionAuthParametersInvocationHttpParametersHeaderParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_value_secret: cdktn.booleanToTerraform(struct!.isValueSecret),
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform(struct);
 }
-
 
 export function eventsConnectionAuthParametersInvocationHttpParametersHeaderParametersToHclTerraform(struct?: EventsConnectionAuthParametersInvocationHttpParametersHeaderParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_value_secret: {
-      value: cdktn.booleanToHclTerraform(struct!.isValueSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EventsConnectionAuthParametersInvocationHttpParametersHeaderParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EventsConnectionAuthParametersInvocationHttpParametersHeaderParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isValueSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isValueSecret = this._isValueSecret;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EventsConnectionAuthParametersInvocationHttpParametersHeaderParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._isValueSecret = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._isValueSecret = value.isValueSecret;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // is_value_secret - computed: true, optional: true, required: false
-  private _isValueSecret?: boolean | cdktn.IResolvable; 
-  public get isValueSecret() {
-    return this.getBooleanAttribute('is_value_secret');
-  }
-  public set isValueSecret(value: boolean | cdktn.IResolvable) {
-    this._isValueSecret = value;
-  }
-  public resetIsValueSecret() {
-    this._isValueSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isValueSecretInput() {
-    return this._isValueSecret;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class EventsConnectionAuthParametersInvocationHttpParametersHeaderParametersList extends cdktn.ComplexList {
-  public internalValue? : EventsConnectionAuthParametersInvocationHttpParametersHeaderParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EventsConnectionAuthParametersInvocationHttpParametersHeaderParametersOutputReference {
-    return new EventsConnectionAuthParametersInvocationHttpParametersHeaderParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform(struct);
 }
 export interface EventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters {
   /**
@@ -870,171 +545,11 @@ export interface EventsConnectionAuthParametersInvocationHttpParametersQueryStri
 }
 
 export function eventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersToTerraform(struct?: EventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_value_secret: cdktn.booleanToTerraform(struct!.isValueSecret),
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform(struct);
 }
-
 
 export function eventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersToHclTerraform(struct?: EventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_value_secret: {
-      value: cdktn.booleanToHclTerraform(struct!.isValueSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isValueSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isValueSecret = this._isValueSecret;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._isValueSecret = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._isValueSecret = value.isValueSecret;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // is_value_secret - computed: true, optional: true, required: false
-  private _isValueSecret?: boolean | cdktn.IResolvable; 
-  public get isValueSecret() {
-    return this.getBooleanAttribute('is_value_secret');
-  }
-  public set isValueSecret(value: boolean | cdktn.IResolvable) {
-    this._isValueSecret = value;
-  }
-  public resetIsValueSecret() {
-    this._isValueSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isValueSecretInput() {
-    return this._isValueSecret;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class EventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersList extends cdktn.ComplexList {
-  public internalValue? : EventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersOutputReference {
-    return new EventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform(struct);
 }
 export interface EventsConnectionAuthParametersInvocationHttpParameters {
   /**
@@ -1058,8 +573,8 @@ export function eventsConnectionAuthParametersInvocationHttpParametersToTerrafor
   }
   return {
     body_parameters: cdktn.listMapper(eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform, false)(struct!.bodyParameters),
-    header_parameters: cdktn.listMapper(eventsConnectionAuthParametersInvocationHttpParametersHeaderParametersToTerraform, false)(struct!.headerParameters),
-    query_string_parameters: cdktn.listMapper(eventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersToTerraform, false)(struct!.queryStringParameters),
+    header_parameters: cdktn.listMapper(eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform, false)(struct!.headerParameters),
+    query_string_parameters: cdktn.listMapper(eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform, false)(struct!.queryStringParameters),
   }
 }
 
@@ -1077,16 +592,16 @@ export function eventsConnectionAuthParametersInvocationHttpParametersToHclTerra
       storageClassType: "EventsConnectionAuthParametersInvocationHttpParametersBodyParametersList",
     },
     header_parameters: {
-      value: cdktn.listMapperHcl(eventsConnectionAuthParametersInvocationHttpParametersHeaderParametersToHclTerraform, false)(struct!.headerParameters),
+      value: cdktn.listMapperHcl(eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform, false)(struct!.headerParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "EventsConnectionAuthParametersInvocationHttpParametersHeaderParametersList",
+      storageClassType: "EventsConnectionAuthParametersInvocationHttpParametersBodyParametersList",
     },
     query_string_parameters: {
-      value: cdktn.listMapperHcl(eventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersToHclTerraform, false)(struct!.queryStringParameters),
+      value: cdktn.listMapperHcl(eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform, false)(struct!.queryStringParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "EventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersList",
+      storageClassType: "EventsConnectionAuthParametersInvocationHttpParametersBodyParametersList",
     },
   };
 
@@ -1165,7 +680,7 @@ export class EventsConnectionAuthParametersInvocationHttpParametersOutputReferen
   }
 
   // header_parameters - computed: true, optional: true, required: false
-  private _headerParameters = new EventsConnectionAuthParametersInvocationHttpParametersHeaderParametersList(this, "header_parameters", false);
+  private _headerParameters = new EventsConnectionAuthParametersInvocationHttpParametersBodyParametersList(this, "header_parameters", false);
   public get headerParameters() {
     return this._headerParameters;
   }
@@ -1176,12 +691,12 @@ export class EventsConnectionAuthParametersInvocationHttpParametersOutputReferen
     this._headerParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get headerParametersInput() {
+  public get headerParametersInput(): EventsConnectionAuthParametersInvocationHttpParametersHeaderParameters[] | cdktn.IResolvable | undefined {
     return this._headerParameters.internalValue;
   }
 
   // query_string_parameters - computed: true, optional: true, required: false
-  private _queryStringParameters = new EventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersList(this, "query_string_parameters", false);
+  private _queryStringParameters = new EventsConnectionAuthParametersInvocationHttpParametersBodyParametersList(this, "query_string_parameters", false);
   public get queryStringParameters() {
     return this._queryStringParameters;
   }
@@ -1192,7 +707,7 @@ export class EventsConnectionAuthParametersInvocationHttpParametersOutputReferen
     this._queryStringParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get queryStringParametersInput() {
+  public get queryStringParametersInput(): EventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters[] | cdktn.IResolvable | undefined {
     return this._queryStringParameters.internalValue;
   }
 }
@@ -1339,171 +854,11 @@ export interface EventsConnectionAuthParametersOAuthParametersOAuthHttpParameter
 }
 
 export function eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersToTerraform(struct?: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_value_secret: cdktn.booleanToTerraform(struct!.isValueSecret),
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform(struct);
 }
-
 
 export function eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersToHclTerraform(struct?: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_value_secret: {
-      value: cdktn.booleanToHclTerraform(struct!.isValueSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isValueSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isValueSecret = this._isValueSecret;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._isValueSecret = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._isValueSecret = value.isValueSecret;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // is_value_secret - computed: true, optional: true, required: false
-  private _isValueSecret?: boolean | cdktn.IResolvable; 
-  public get isValueSecret() {
-    return this.getBooleanAttribute('is_value_secret');
-  }
-  public set isValueSecret(value: boolean | cdktn.IResolvable) {
-    this._isValueSecret = value;
-  }
-  public resetIsValueSecret() {
-    this._isValueSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isValueSecretInput() {
-    return this._isValueSecret;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersList extends cdktn.ComplexList {
-  public internalValue? : EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersOutputReference {
-    return new EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform(struct);
 }
 export interface EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters {
   /**
@@ -1521,171 +876,11 @@ export interface EventsConnectionAuthParametersOAuthParametersOAuthHttpParameter
 }
 
 export function eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersToTerraform(struct?: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_value_secret: cdktn.booleanToTerraform(struct!.isValueSecret),
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform(struct);
 }
-
 
 export function eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersToHclTerraform(struct?: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_value_secret: {
-      value: cdktn.booleanToHclTerraform(struct!.isValueSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isValueSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isValueSecret = this._isValueSecret;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._isValueSecret = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._isValueSecret = value.isValueSecret;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // is_value_secret - computed: true, optional: true, required: false
-  private _isValueSecret?: boolean | cdktn.IResolvable; 
-  public get isValueSecret() {
-    return this.getBooleanAttribute('is_value_secret');
-  }
-  public set isValueSecret(value: boolean | cdktn.IResolvable) {
-    this._isValueSecret = value;
-  }
-  public resetIsValueSecret() {
-    this._isValueSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isValueSecretInput() {
-    return this._isValueSecret;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersList extends cdktn.ComplexList {
-  public internalValue? : EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersOutputReference {
-    return new EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform(struct);
 }
 export interface EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters {
   /**
@@ -1703,171 +898,11 @@ export interface EventsConnectionAuthParametersOAuthParametersOAuthHttpParameter
 }
 
 export function eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersToTerraform(struct?: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_value_secret: cdktn.booleanToTerraform(struct!.isValueSecret),
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform(struct);
 }
-
 
 export function eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersToHclTerraform(struct?: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_value_secret: {
-      value: cdktn.booleanToHclTerraform(struct!.isValueSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isValueSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isValueSecret = this._isValueSecret;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._isValueSecret = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._isValueSecret = value.isValueSecret;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // is_value_secret - computed: true, optional: true, required: false
-  private _isValueSecret?: boolean | cdktn.IResolvable; 
-  public get isValueSecret() {
-    return this.getBooleanAttribute('is_value_secret');
-  }
-  public set isValueSecret(value: boolean | cdktn.IResolvable) {
-    this._isValueSecret = value;
-  }
-  public resetIsValueSecret() {
-    this._isValueSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isValueSecretInput() {
-    return this._isValueSecret;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersList extends cdktn.ComplexList {
-  public internalValue? : EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersOutputReference {
-    return new EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform(struct);
 }
 export interface EventsConnectionAuthParametersOAuthParametersOAuthHttpParameters {
   /**
@@ -1885,149 +920,11 @@ export interface EventsConnectionAuthParametersOAuthParametersOAuthHttpParameter
 }
 
 export function eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersToTerraform(struct?: EventsConnectionAuthParametersOAuthParametersOAuthHttpParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    body_parameters: cdktn.listMapper(eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersToTerraform, false)(struct!.bodyParameters),
-    header_parameters: cdktn.listMapper(eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersToTerraform, false)(struct!.headerParameters),
-    query_string_parameters: cdktn.listMapper(eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersToTerraform, false)(struct!.queryStringParameters),
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersToTerraform(struct);
 }
-
 
 export function eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersToHclTerraform(struct?: EventsConnectionAuthParametersOAuthParametersOAuthHttpParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    body_parameters: {
-      value: cdktn.listMapperHcl(eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersToHclTerraform, false)(struct!.bodyParameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersList",
-    },
-    header_parameters: {
-      value: cdktn.listMapperHcl(eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersToHclTerraform, false)(struct!.headerParameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersList",
-    },
-    query_string_parameters: {
-      value: cdktn.listMapperHcl(eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersToHclTerraform, false)(struct!.queryStringParameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EventsConnectionAuthParametersOAuthParametersOAuthHttpParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bodyParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bodyParameters = this._bodyParameters?.internalValue;
-    }
-    if (this._headerParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerParameters = this._headerParameters?.internalValue;
-    }
-    if (this._queryStringParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.queryStringParameters = this._queryStringParameters?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EventsConnectionAuthParametersOAuthParametersOAuthHttpParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bodyParameters.internalValue = undefined;
-      this._headerParameters.internalValue = undefined;
-      this._queryStringParameters.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bodyParameters.internalValue = value.bodyParameters;
-      this._headerParameters.internalValue = value.headerParameters;
-      this._queryStringParameters.internalValue = value.queryStringParameters;
-    }
-  }
-
-  // body_parameters - computed: true, optional: true, required: false
-  private _bodyParameters = new EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersList(this, "body_parameters", false);
-  public get bodyParameters() {
-    return this._bodyParameters;
-  }
-  public putBodyParameters(value: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParameters[] | cdktn.IResolvable) {
-    this._bodyParameters.internalValue = value;
-  }
-  public resetBodyParameters() {
-    this._bodyParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bodyParametersInput() {
-    return this._bodyParameters.internalValue;
-  }
-
-  // header_parameters - computed: true, optional: true, required: false
-  private _headerParameters = new EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersList(this, "header_parameters", false);
-  public get headerParameters() {
-    return this._headerParameters;
-  }
-  public putHeaderParameters(value: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters[] | cdktn.IResolvable) {
-    this._headerParameters.internalValue = value;
-  }
-  public resetHeaderParameters() {
-    this._headerParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerParametersInput() {
-    return this._headerParameters.internalValue;
-  }
-
-  // query_string_parameters - computed: true, optional: true, required: false
-  private _queryStringParameters = new EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersList(this, "query_string_parameters", false);
-  public get queryStringParameters() {
-    return this._queryStringParameters;
-  }
-  public putQueryStringParameters(value: EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters[] | cdktn.IResolvable) {
-    this._queryStringParameters.internalValue = value;
-  }
-  public resetQueryStringParameters() {
-    this._queryStringParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryStringParametersInput() {
-    return this._queryStringParameters.internalValue;
-  }
+  return eventsConnectionAuthParametersInvocationHttpParametersToHclTerraform(struct);
 }
 export interface EventsConnectionAuthParametersOAuthParameters {
   /**
@@ -2057,7 +954,7 @@ export function eventsConnectionAuthParametersOAuthParametersToTerraform(struct?
     authorization_endpoint: cdktn.stringToTerraform(struct!.authorizationEndpoint),
     client_parameters: eventsConnectionAuthParametersOAuthParametersClientParametersToTerraform(struct!.clientParameters),
     http_method: cdktn.stringToTerraform(struct!.httpMethod),
-    o_auth_http_parameters: eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersToTerraform(struct!.oAuthHttpParameters),
+    o_auth_http_parameters: eventsConnectionAuthParametersInvocationHttpParametersToTerraform(struct!.oAuthHttpParameters),
   }
 }
 
@@ -2087,10 +984,10 @@ export function eventsConnectionAuthParametersOAuthParametersToHclTerraform(stru
       storageClassType: "string",
     },
     o_auth_http_parameters: {
-      value: eventsConnectionAuthParametersOAuthParametersOAuthHttpParametersToHclTerraform(struct!.oAuthHttpParameters),
+      value: eventsConnectionAuthParametersInvocationHttpParametersToHclTerraform(struct!.oAuthHttpParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "EventsConnectionAuthParametersOAuthParametersOAuthHttpParameters",
+      storageClassType: "EventsConnectionAuthParametersInvocationHttpParameters",
     },
   };
 
@@ -2207,7 +1104,7 @@ export class EventsConnectionAuthParametersOAuthParametersOutputReference extend
   }
 
   // o_auth_http_parameters - computed: true, optional: true, required: false
-  private _oAuthHttpParameters = new EventsConnectionAuthParametersOAuthParametersOAuthHttpParametersOutputReference(this, "o_auth_http_parameters");
+  private _oAuthHttpParameters = new EventsConnectionAuthParametersInvocationHttpParametersOutputReference(this, "o_auth_http_parameters");
   public get oAuthHttpParameters() {
     return this._oAuthHttpParameters;
   }
@@ -2218,7 +1115,7 @@ export class EventsConnectionAuthParametersOAuthParametersOutputReference extend
     this._oAuthHttpParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oAuthHttpParametersInput() {
+  public get oAuthHttpParametersInput(): EventsConnectionAuthParametersOAuthParametersOAuthHttpParameters | cdktn.IResolvable | undefined {
     return this._oAuthHttpParameters.internalValue;
   }
 }
@@ -2253,7 +1150,7 @@ export function eventsConnectionAuthParametersToTerraform(struct?: EventsConnect
   return {
     api_key_auth_parameters: eventsConnectionAuthParametersApiKeyAuthParametersToTerraform(struct!.apiKeyAuthParameters),
     basic_auth_parameters: eventsConnectionAuthParametersBasicAuthParametersToTerraform(struct!.basicAuthParameters),
-    connectivity_parameters: eventsConnectionAuthParametersConnectivityParametersToTerraform(struct!.connectivityParameters),
+    connectivity_parameters: eventsConnectionInvocationConnectivityParametersToTerraform(struct!.connectivityParameters),
     invocation_http_parameters: eventsConnectionAuthParametersInvocationHttpParametersToTerraform(struct!.invocationHttpParameters),
     o_auth_parameters: eventsConnectionAuthParametersOAuthParametersToTerraform(struct!.oAuthParameters),
   }
@@ -2279,10 +1176,10 @@ export function eventsConnectionAuthParametersToHclTerraform(struct?: EventsConn
       storageClassType: "EventsConnectionAuthParametersBasicAuthParameters",
     },
     connectivity_parameters: {
-      value: eventsConnectionAuthParametersConnectivityParametersToHclTerraform(struct!.connectivityParameters),
+      value: eventsConnectionInvocationConnectivityParametersToHclTerraform(struct!.connectivityParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "EventsConnectionAuthParametersConnectivityParameters",
+      storageClassType: "EventsConnectionInvocationConnectivityParameters",
     },
     invocation_http_parameters: {
       value: eventsConnectionAuthParametersInvocationHttpParametersToHclTerraform(struct!.invocationHttpParameters),
@@ -2401,7 +1298,7 @@ export class EventsConnectionAuthParametersOutputReference extends cdktn.Complex
   }
 
   // connectivity_parameters - computed: true, optional: true, required: false
-  private _connectivityParameters = new EventsConnectionAuthParametersConnectivityParametersOutputReference(this, "connectivity_parameters");
+  private _connectivityParameters = new EventsConnectionInvocationConnectivityParametersOutputReference(this, "connectivity_parameters");
   public get connectivityParameters() {
     return this._connectivityParameters;
   }
@@ -2412,7 +1309,7 @@ export class EventsConnectionAuthParametersOutputReference extends cdktn.Complex
     this._connectivityParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get connectivityParametersInput() {
+  public get connectivityParametersInput(): EventsConnectionAuthParametersConnectivityParameters | cdktn.IResolvable | undefined {
     return this._connectivityParameters.internalValue;
   }
 

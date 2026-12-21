@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 dataawsccservicediscoverypublicdnsnamespace.NewDataAwsccServicediscoveryPublicDnsNamespace(scope Construct, id *string, config DataAwsccServicediscoveryPublicDnsNamespaceConfig) DataAwsccServicediscoveryPublicDnsNamespace
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 dataawsccservicediscoverypublicdnsnamespace.DataAwsccServicediscoveryPublicDnsNamespace_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 dataawsccservicediscoverypublicdnsnamespace.DataAwsccServicediscoveryPublicDnsNamespace_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicediscoverypublicdnsnamespace.DataAwsccServicediscoveryPublicDnsNa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespace.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 dataawsccservicediscoverypublicdnsnamespace.DataAwsccServicediscoveryPublicDnsNamespace_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicediscoverypublicdnsnamespace.DataAwsccServicediscoveryPublicDnsNa
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 dataawsccservicediscoverypublicdnsnamespace.DataAwsccServicediscoveryPublicDnsNamespace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 &dataawsccservicediscoverypublicdnsnamespace.DataAwsccServicediscoveryPublicDnsNamespaceConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespaceProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 &dataawsccservicediscoverypublicdnsnamespace.DataAwsccServicediscoveryPublicDnsNamespaceProperties {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicedis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 &dataawsccservicediscoverypublicdnsnamespace.DataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsProperties {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicedis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoa.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 &dataawsccservicediscoverypublicdnsnamespace.DataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoa {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicedis
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 &dataawsccservicediscoverypublicdnsnamespace.DataAwsccServicediscoveryPublicDnsNamespaceTags {
 
@@ -874,7 +874,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicedis
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 dataawsccservicediscoverypublicdnsnamespace.NewDataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesOutputReference
 ```
@@ -1134,7 +1134,7 @@ func InternalValue() DataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsPro
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 dataawsccservicediscoverypublicdnsnamespace.NewDataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsPropertiesSoaOutputReference
 ```
@@ -1394,7 +1394,7 @@ func InternalValue() DataAwsccServicediscoveryPublicDnsNamespacePropertiesDnsPro
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespacePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 dataawsccservicediscoverypublicdnsnamespace.NewDataAwsccServicediscoveryPublicDnsNamespacePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccServicediscoveryPublicDnsNamespacePropertiesOutputReference
 ```
@@ -1654,7 +1654,7 @@ func InternalValue() DataAwsccServicediscoveryPublicDnsNamespaceProperties
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 dataawsccservicediscoverypublicdnsnamespace.NewDataAwsccServicediscoveryPublicDnsNamespaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccServicediscoveryPublicDnsNamespaceTagsList
 ```
@@ -1803,7 +1803,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryPublicDnsNamespace.DataAwsccServicediscoveryPublicDnsNamespaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoverypublicdnsnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoverypublicdnsnamespace"
 
 dataawsccservicediscoverypublicdnsnamespace.NewDataAwsccServicediscoveryPublicDnsNamespaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccServicediscoveryPublicDnsNamespaceTagsOutputReference
 ```

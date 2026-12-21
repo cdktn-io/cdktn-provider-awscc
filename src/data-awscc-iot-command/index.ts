@@ -26,85 +26,11 @@ export interface DataAwsccIotCommandMandatoryParametersDefaultValue {
 }
 
 export function dataAwsccIotCommandMandatoryParametersDefaultValueToTerraform(struct?: DataAwsccIotCommandMandatoryParametersDefaultValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotCommandMandatoryParametersValueToTerraform(struct);
 }
-
 
 export function dataAwsccIotCommandMandatoryParametersDefaultValueToHclTerraform(struct?: DataAwsccIotCommandMandatoryParametersDefaultValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotCommandMandatoryParametersDefaultValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotCommandMandatoryParametersDefaultValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotCommandMandatoryParametersDefaultValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // b - computed: true, optional: false, required: false
-  public get b() {
-    return this.getBooleanAttribute('b');
-  }
-
-  // bin - computed: true, optional: false, required: false
-  public get bin() {
-    return this.getStringAttribute('bin');
-  }
-
-  // d - computed: true, optional: false, required: false
-  public get d() {
-    return this.getNumberAttribute('d');
-  }
-
-  // i - computed: true, optional: false, required: false
-  public get i() {
-    return this.getNumberAttribute('i');
-  }
-
-  // l - computed: true, optional: false, required: false
-  public get l() {
-    return this.getStringAttribute('l');
-  }
-
-  // s - computed: true, optional: false, required: false
-  public get s() {
-    return this.getStringAttribute('s');
-  }
-
-  // ul - computed: true, optional: false, required: false
-  public get ul() {
-    return this.getStringAttribute('ul');
-  }
+  return dataAwsccIotCommandMandatoryParametersValueToHclTerraform(struct);
 }
 export interface DataAwsccIotCommandMandatoryParametersValue {
 }
@@ -457,7 +383,7 @@ export class DataAwsccIotCommandMandatoryParametersOutputReference extends cdktn
   }
 
   // default_value - computed: true, optional: false, required: false
-  private _defaultValue = new DataAwsccIotCommandMandatoryParametersDefaultValueOutputReference(this, "default_value");
+  private _defaultValue = new DataAwsccIotCommandMandatoryParametersValueOutputReference(this, "default_value");
   public get defaultValue() {
     return this._defaultValue;
   }

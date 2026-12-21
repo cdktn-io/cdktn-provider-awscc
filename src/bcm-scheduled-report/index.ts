@@ -752,120 +752,11 @@ export interface BcmScheduledReportWidgetDateRangeOverrideStartTime {
 }
 
 export function bcmScheduledReportWidgetDateRangeOverrideStartTimeToTerraform(struct?: BcmScheduledReportWidgetDateRangeOverrideStartTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return bcmScheduledReportWidgetDateRangeOverrideEndTimeToTerraform(struct);
 }
-
 
 export function bcmScheduledReportWidgetDateRangeOverrideStartTimeToHclTerraform(struct?: BcmScheduledReportWidgetDateRangeOverrideStartTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BcmScheduledReportWidgetDateRangeOverrideStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BcmScheduledReportWidgetDateRangeOverrideStartTime | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BcmScheduledReportWidgetDateRangeOverrideStartTime | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return bcmScheduledReportWidgetDateRangeOverrideEndTimeToHclTerraform(struct);
 }
 export interface BcmScheduledReportWidgetDateRangeOverride {
   /**
@@ -889,7 +780,7 @@ export function bcmScheduledReportWidgetDateRangeOverrideToTerraform(struct?: Bc
   }
   return {
     end_time: bcmScheduledReportWidgetDateRangeOverrideEndTimeToTerraform(struct!.endTime),
-    start_time: bcmScheduledReportWidgetDateRangeOverrideStartTimeToTerraform(struct!.startTime),
+    start_time: bcmScheduledReportWidgetDateRangeOverrideEndTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -907,10 +798,10 @@ export function bcmScheduledReportWidgetDateRangeOverrideToHclTerraform(struct?:
       storageClassType: "BcmScheduledReportWidgetDateRangeOverrideEndTime",
     },
     start_time: {
-      value: bcmScheduledReportWidgetDateRangeOverrideStartTimeToHclTerraform(struct!.startTime),
+      value: bcmScheduledReportWidgetDateRangeOverrideEndTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "struct",
-      storageClassType: "BcmScheduledReportWidgetDateRangeOverrideStartTime",
+      storageClassType: "BcmScheduledReportWidgetDateRangeOverrideEndTime",
     },
   };
 
@@ -983,7 +874,7 @@ export class BcmScheduledReportWidgetDateRangeOverrideOutputReference extends cd
   }
 
   // start_time - computed: true, optional: true, required: false
-  private _startTime = new BcmScheduledReportWidgetDateRangeOverrideStartTimeOutputReference(this, "start_time");
+  private _startTime = new BcmScheduledReportWidgetDateRangeOverrideEndTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -994,7 +885,7 @@ export class BcmScheduledReportWidgetDateRangeOverrideOutputReference extends cd
     this._startTime.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): BcmScheduledReportWidgetDateRangeOverrideStartTime | cdktn.IResolvable | undefined {
     return this._startTime.internalValue;
   }
 }

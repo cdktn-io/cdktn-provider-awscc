@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpaces.DataAwsccDevopsagentAgentSpaces.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspaces"
 
 dataawsccdevopsagentagentspaces.NewDataAwsccDevopsagentAgentSpaces(scope Construct, id *string, config DataAwsccDevopsagentAgentSpacesConfig) DataAwsccDevopsagentAgentSpaces
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpaces.DataAwsccDevopsagentAgentSpaces.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspaces"
 
 dataawsccdevopsagentagentspaces.DataAwsccDevopsagentAgentSpaces_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpaces.DataAwsccDevopsagentAgentSpaces.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspaces"
 
 dataawsccdevopsagentagentspaces.DataAwsccDevopsagentAgentSpaces_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdevopsagentagentspaces.DataAwsccDevopsagentAgentSpaces_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpaces.DataAwsccDevopsagentAgentSpaces.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspaces"
 
 dataawsccdevopsagentagentspaces.DataAwsccDevopsagentAgentSpaces_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdevopsagentagentspaces.DataAwsccDevopsagentAgentSpaces_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpaces.DataAwsccDevopsagentAgentSpaces.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspaces"
 
 dataawsccdevopsagentagentspaces.DataAwsccDevopsagentAgentSpaces_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsagentAgentSpaces.DataAwsccDevopsagentAgentSpacesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagentagentspaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagentagentspaces"
 
 &dataawsccdevopsagentagentspaces.DataAwsccDevopsagentAgentSpacesConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupbackupaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupbackupaccesspoint"
 
 dataawsccbackupbackupaccesspoint.NewDataAwsccBackupBackupAccessPoint(scope Construct, id *string, config DataAwsccBackupBackupAccessPointConfig) DataAwsccBackupBackupAccessPoint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupbackupaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupbackupaccesspoint"
 
 dataawsccbackupbackupaccesspoint.DataAwsccBackupBackupAccessPoint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupbackupaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupbackupaccesspoint"
 
 dataawsccbackupbackupaccesspoint.DataAwsccBackupBackupAccessPoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbackupbackupaccesspoint.DataAwsccBackupBackupAccessPoint_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPoint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupbackupaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupbackupaccesspoint"
 
 dataawsccbackupbackupaccesspoint.DataAwsccBackupBackupAccessPoint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbackupbackupaccesspoint.DataAwsccBackupBackupAccessPoint_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupbackupaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupbackupaccesspoint"
 
 dataawsccbackupbackupaccesspoint.DataAwsccBackupBackupAccessPoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointAccessPointMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupbackupaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupbackupaccesspoint"
 
 &dataawsccbackupbackupaccesspoint.DataAwsccBackupBackupAccessPointAccessPointMetadata {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupback
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupbackupaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupbackupaccesspoint"
 
 &dataawsccbackupbackupaccesspoint.DataAwsccBackupBackupAccessPointConfig {
 	Connection: interface{},
@@ -899,7 +899,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupbackupaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupbackupaccesspoint"
 
 &dataawsccbackupbackupaccesspoint.DataAwsccBackupBackupAccessPointTags {
 
@@ -914,7 +914,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupback
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointAccessPointMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupbackupaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupbackupaccesspoint"
 
 dataawsccbackupbackupaccesspoint.NewDataAwsccBackupBackupAccessPointAccessPointMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBackupBackupAccessPointAccessPointMetadataOutputReference
 ```
@@ -1196,7 +1196,7 @@ func InternalValue() DataAwsccBackupBackupAccessPointAccessPointMetadata
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupbackupaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupbackupaccesspoint"
 
 dataawsccbackupbackupaccesspoint.NewDataAwsccBackupBackupAccessPointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBackupBackupAccessPointTagsList
 ```
@@ -1345,7 +1345,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupbackupaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupbackupaccesspoint"
 
 dataawsccbackupbackupaccesspoint.NewDataAwsccBackupBackupAccessPointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBackupBackupAccessPointTagsOutputReference
 ```

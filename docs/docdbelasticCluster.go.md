@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.docdbelasticCluster.DocdbelasticCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbelasticcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/docdbelasticcluster"
 
 docdbelasticcluster.NewDocdbelasticCluster(scope Construct, id *string, config DocdbelasticClusterConfig) DocdbelasticCluster
 ```
@@ -511,7 +511,7 @@ func ResetVpcSecurityGroupIds()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.docdbelasticCluster.DocdbelasticCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbelasticcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/docdbelasticcluster"
 
 docdbelasticcluster.DocdbelasticCluster_IsConstruct(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.docdbelasticCluster.DocdbelasticCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbelasticcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/docdbelasticcluster"
 
 docdbelasticcluster.DocdbelasticCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ docdbelasticcluster.DocdbelasticCluster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.docdbelasticCluster.DocdbelasticCluster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbelasticcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/docdbelasticcluster"
 
 docdbelasticcluster.DocdbelasticCluster_IsTerraformResource(x interface{}) *bool
 ```
@@ -571,7 +571,7 @@ docdbelasticcluster.DocdbelasticCluster_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.docdbelasticCluster.DocdbelasticCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbelasticcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/docdbelasticcluster"
 
 docdbelasticcluster.DocdbelasticCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1141,7 +1141,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.docdbelasticCluster.DocdbelasticClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbelasticcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/docdbelasticcluster"
 
 &docdbelasticcluster.DocdbelasticClusterConfig {
 	Connection: interface{},
@@ -1439,7 +1439,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.docdbelasticCluster.DocdbelasticClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbelasticcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/docdbelasticcluster"
 
 &docdbelasticcluster.DocdbelasticClusterTags {
 	Key: *string,
@@ -1487,7 +1487,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.docdbelasticCluster.DocdbelasticClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbelasticcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/docdbelasticcluster"
 
 docdbelasticcluster.NewDocdbelasticClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DocdbelasticClusterTagsList
 ```
@@ -1647,7 +1647,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.docdbelasticCluster.DocdbelasticClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbelasticcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdbelastic/v3/docdbelasticcluster"
 
 docdbelasticcluster.NewDocdbelasticClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DocdbelasticClusterTagsOutputReference
 ```

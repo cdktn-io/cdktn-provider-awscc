@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOutpostsOutpost.DataAwsccOutpostsOutpost.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccoutpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/dataawsccoutpostsoutpost"
 
 dataawsccoutpostsoutpost.NewDataAwsccOutpostsOutpost(scope Construct, id *string, config DataAwsccOutpostsOutpostConfig) DataAwsccOutpostsOutpost
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOutpostsOutpost.DataAwsccOutpostsOutpost.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccoutpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/dataawsccoutpostsoutpost"
 
 dataawsccoutpostsoutpost.DataAwsccOutpostsOutpost_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOutpostsOutpost.DataAwsccOutpostsOutpost.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccoutpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/dataawsccoutpostsoutpost"
 
 dataawsccoutpostsoutpost.DataAwsccOutpostsOutpost_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccoutpostsoutpost.DataAwsccOutpostsOutpost_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOutpostsOutpost.DataAwsccOutpostsOutpost.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccoutpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/dataawsccoutpostsoutpost"
 
 dataawsccoutpostsoutpost.DataAwsccOutpostsOutpost_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccoutpostsoutpost.DataAwsccOutpostsOutpost_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOutpostsOutpost.DataAwsccOutpostsOutpost.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccoutpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/dataawsccoutpostsoutpost"
 
 dataawsccoutpostsoutpost.DataAwsccOutpostsOutpost_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOutpostsOutpost.DataAwsccOutpostsOutpostConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccoutpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/dataawsccoutpostsoutpost"
 
 &dataawsccoutpostsoutpost.DataAwsccOutpostsOutpostConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOutpostsOutpost.DataAwsccOutpostsOutpostTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccoutpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/dataawsccoutpostsoutpost"
 
 &dataawsccoutpostsoutpost.DataAwsccOutpostsOutpostTags {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccoutpostsou
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOutpostsOutpost.DataAwsccOutpostsOutpostTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccoutpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/dataawsccoutpostsoutpost"
 
 dataawsccoutpostsoutpost.NewDataAwsccOutpostsOutpostTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccOutpostsOutpostTagsList
 ```
@@ -1039,7 +1039,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOutpostsOutpost.DataAwsccOutpostsOutpostTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccoutpostsoutpost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/outposts/v3/dataawsccoutpostsoutpost"
 
 dataawsccoutpostsoutpost.NewDataAwsccOutpostsOutpostTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccOutpostsOutpostTagsOutputReference
 ```

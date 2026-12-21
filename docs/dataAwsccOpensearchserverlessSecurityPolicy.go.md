@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessSecurityPolicy.DataAwsccOpensearchserverlessSecurityPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesssecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesssecuritypolicy"
 
 dataawsccopensearchserverlesssecuritypolicy.NewDataAwsccOpensearchserverlessSecurityPolicy(scope Construct, id *string, config DataAwsccOpensearchserverlessSecurityPolicyConfig) DataAwsccOpensearchserverlessSecurityPolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessSecurityPolicy.DataAwsccOpensearchserverlessSecurityPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesssecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesssecuritypolicy"
 
 dataawsccopensearchserverlesssecuritypolicy.DataAwsccOpensearchserverlessSecurityPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessSecurityPolicy.DataAwsccOpensearchserverlessSecurityPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesssecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesssecuritypolicy"
 
 dataawsccopensearchserverlesssecuritypolicy.DataAwsccOpensearchserverlessSecurityPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccopensearchserverlesssecuritypolicy.DataAwsccOpensearchserverlessSecurit
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessSecurityPolicy.DataAwsccOpensearchserverlessSecurityPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesssecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesssecuritypolicy"
 
 dataawsccopensearchserverlesssecuritypolicy.DataAwsccOpensearchserverlessSecurityPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccopensearchserverlesssecuritypolicy.DataAwsccOpensearchserverlessSecurit
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessSecurityPolicy.DataAwsccOpensearchserverlessSecurityPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesssecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesssecuritypolicy"
 
 dataawsccopensearchserverlesssecuritypolicy.DataAwsccOpensearchserverlessSecurityPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchserverlessSecurityPolicy.DataAwsccOpensearchserverlessSecurityPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchserverlesssecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/dataawsccopensearchserverlesssecuritypolicy"
 
 &dataawsccopensearchserverlesssecuritypolicy.DataAwsccOpensearchserverlessSecurityPolicyConfig {
 	Connection: interface{},

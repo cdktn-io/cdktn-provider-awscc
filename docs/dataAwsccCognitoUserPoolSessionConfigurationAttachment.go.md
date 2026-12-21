@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolSessionConfigurationAttachment.DataAwsccCognitoUserPoolSessionConfigurationAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolsessionconfigurationattachment"
 
 dataawscccognitouserpoolsessionconfigurationattachment.NewDataAwsccCognitoUserPoolSessionConfigurationAttachment(scope Construct, id *string, config DataAwsccCognitoUserPoolSessionConfigurationAttachmentConfig) DataAwsccCognitoUserPoolSessionConfigurationAttachment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolSessionConfigurationAttachment.DataAwsccCognitoUserPoolSessionConfigurationAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolsessionconfigurationattachment"
 
 dataawscccognitouserpoolsessionconfigurationattachment.DataAwsccCognitoUserPoolSessionConfigurationAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolSessionConfigurationAttachment.DataAwsccCognitoUserPoolSessionConfigurationAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolsessionconfigurationattachment"
 
 dataawscccognitouserpoolsessionconfigurationattachment.DataAwsccCognitoUserPoolSessionConfigurationAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccognitouserpoolsessionconfigurationattachment.DataAwsccCognitoUserPoolS
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolSessionConfigurationAttachment.DataAwsccCognitoUserPoolSessionConfigurationAttachment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolsessionconfigurationattachment"
 
 dataawscccognitouserpoolsessionconfigurationattachment.DataAwsccCognitoUserPoolSessionConfigurationAttachment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccognitouserpoolsessionconfigurationattachment.DataAwsccCognitoUserPoolS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolSessionConfigurationAttachment.DataAwsccCognitoUserPoolSessionConfigurationAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolsessionconfigurationattachment"
 
 dataawscccognitouserpoolsessionconfigurationattachment.DataAwsccCognitoUserPoolSessionConfigurationAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolSessionConfigurationAttachment.DataAwsccCognitoUserPoolSessionConfigurationAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolsessionconfigurationattachment"
 
 &dataawscccognitouserpoolsessionconfigurationattachment.DataAwsccCognitoUserPoolSessionConfigurationAttachmentConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolSessionConfigurationAttachment.DataAwsccCognitoUserPoolSessionConfigurationAttachmentTokenSession.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolsessionconfigurationattachment"
 
 &dataawscccognitouserpoolsessionconfigurationattachment.DataAwsccCognitoUserPoolSessionConfigurationAttachmentTokenSession {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouse
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoUserPoolSessionConfigurationAttachment.DataAwsccCognitoUserPoolSessionConfigurationAttachmentTokenSessionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitouserpoolsessionconfigurationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitouserpoolsessionconfigurationattachment"
 
 dataawscccognitouserpoolsessionconfigurationattachment.NewDataAwsccCognitoUserPoolSessionConfigurationAttachmentTokenSessionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCognitoUserPoolSessionConfigurationAttachmentTokenSessionOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Route.Ec2Route.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2route"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2route"
 
 ec2route.NewEc2Route(scope Construct, id *string, config Ec2RouteConfig) Ec2Route
 ```
@@ -540,7 +540,7 @@ func ResetVpcPeeringConnectionId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2Route.Ec2Route.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2route"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2route"
 
 ec2route.Ec2Route_IsConstruct(x interface{}) *bool
 ```
@@ -572,7 +572,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2Route.Ec2Route.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2route"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2route"
 
 ec2route.Ec2Route_IsTerraformElement(x interface{}) *bool
 ```
@@ -586,7 +586,7 @@ ec2route.Ec2Route_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2Route.Ec2Route.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2route"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2route"
 
 ec2route.Ec2Route_IsTerraformResource(x interface{}) *bool
 ```
@@ -600,7 +600,7 @@ ec2route.Ec2Route_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2Route.Ec2Route.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2route"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2route"
 
 ec2route.Ec2Route_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1203,7 +1203,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Route.Ec2RouteConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2route"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2route"
 
 &ec2route.Ec2RouteConfig {
 	Connection: interface{},

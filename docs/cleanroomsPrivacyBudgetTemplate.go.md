@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 cleanroomsprivacybudgettemplate.NewCleanroomsPrivacyBudgetTemplate(scope Construct, id *string, config CleanroomsPrivacyBudgetTemplateConfig) CleanroomsPrivacyBudgetTemplate
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 cleanroomsprivacybudgettemplate.CleanroomsPrivacyBudgetTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 cleanroomsprivacybudgettemplate.CleanroomsPrivacyBudgetTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ cleanroomsprivacybudgettemplate.CleanroomsPrivacyBudgetTemplate_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 cleanroomsprivacybudgettemplate.CleanroomsPrivacyBudgetTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ cleanroomsprivacybudgettemplate.CleanroomsPrivacyBudgetTemplate_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 cleanroomsprivacybudgettemplate.CleanroomsPrivacyBudgetTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -933,7 +933,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 &cleanroomsprivacybudgettemplate.CleanroomsPrivacyBudgetTemplateConfig {
 	Connection: interface{},
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybu
 	Provisioners: *[]interface{},
 	AutoRefresh: *string,
 	MembershipIdentifier: *string,
-	Parameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplateParameters,
+	Parameters: github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplateParameters,
 	PrivacyBudgetType: *string,
 	Tags: interface{},
 }
@@ -1107,7 +1107,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplateParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 &cleanroomsprivacybudgettemplate.CleanroomsPrivacyBudgetTemplateParameters {
 	BudgetParameters: interface{},
@@ -1181,7 +1181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplateParametersBudgetParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 &cleanroomsprivacybudgettemplate.CleanroomsPrivacyBudgetTemplateParametersBudgetParameters {
 	AutoRefresh: *string,
@@ -1241,7 +1241,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 &cleanroomsprivacybudgettemplate.CleanroomsPrivacyBudgetTemplateTags {
 	Key: *string,
@@ -1289,7 +1289,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplateParametersBudgetParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 cleanroomsprivacybudgettemplate.NewCleanroomsPrivacyBudgetTemplateParametersBudgetParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsPrivacyBudgetTemplateParametersBudgetParametersList
 ```
@@ -1449,7 +1449,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplateParametersBudgetParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 cleanroomsprivacybudgettemplate.NewCleanroomsPrivacyBudgetTemplateParametersBudgetParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsPrivacyBudgetTemplateParametersBudgetParametersOutputReference
 ```
@@ -1803,7 +1803,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplateParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 cleanroomsprivacybudgettemplate.NewCleanroomsPrivacyBudgetTemplateParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CleanroomsPrivacyBudgetTemplateParametersOutputReference
 ```
@@ -2181,7 +2181,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 cleanroomsprivacybudgettemplate.NewCleanroomsPrivacyBudgetTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CleanroomsPrivacyBudgetTemplateTagsList
 ```
@@ -2341,7 +2341,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cleanroomsPrivacyBudgetTemplate.CleanroomsPrivacyBudgetTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cleanroomsprivacybudgettemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cleanrooms/v3/cleanroomsprivacybudgettemplate"
 
 cleanroomsprivacybudgettemplate.NewCleanroomsPrivacyBudgetTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CleanroomsPrivacyBudgetTemplateTagsOutputReference
 ```

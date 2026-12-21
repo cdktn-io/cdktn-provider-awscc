@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotSoftwarePackage.IotSoftwarePackage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotsoftwarepackage"
 
 iotsoftwarepackage.NewIotSoftwarePackage(scope Construct, id *string, config IotSoftwarePackageConfig) IotSoftwarePackage
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotSoftwarePackage.IotSoftwarePackage.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotsoftwarepackage"
 
 iotsoftwarepackage.IotSoftwarePackage_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotSoftwarePackage.IotSoftwarePackage.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotsoftwarepackage"
 
 iotsoftwarepackage.IotSoftwarePackage_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ iotsoftwarepackage.IotSoftwarePackage_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotSoftwarePackage.IotSoftwarePackage.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotsoftwarepackage"
 
 iotsoftwarepackage.IotSoftwarePackage_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ iotsoftwarepackage.IotSoftwarePackage_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotSoftwarePackage.IotSoftwarePackage.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotsoftwarepackage"
 
 iotsoftwarepackage.IotSoftwarePackage_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -846,7 +846,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotSoftwarePackage.IotSoftwarePackageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotsoftwarepackage"
 
 &iotsoftwarepackage.IotSoftwarePackageConfig {
 	Connection: interface{},
@@ -992,7 +992,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotSoftwarePackage.IotSoftwarePackageTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotsoftwarepackage"
 
 &iotsoftwarepackage.IotSoftwarePackageTags {
 	Key: *string,
@@ -1048,7 +1048,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotSoftwarePackage.IotSoftwarePackageTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotsoftwarepackage"
 
 iotsoftwarepackage.NewIotSoftwarePackageTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotSoftwarePackageTagsList
 ```
@@ -1208,7 +1208,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotSoftwarePackage.IotSoftwarePackageTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotsoftwarepackage"
 
 iotsoftwarepackage.NewIotSoftwarePackageTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotSoftwarePackageTagsOutputReference
 ```

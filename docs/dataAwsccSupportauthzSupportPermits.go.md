@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermits.DataAwsccSupportauthzSupportPermits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermits"
 
 dataawsccsupportauthzsupportpermits.NewDataAwsccSupportauthzSupportPermits(scope Construct, id *string, config DataAwsccSupportauthzSupportPermitsConfig) DataAwsccSupportauthzSupportPermits
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermits.DataAwsccSupportauthzSupportPermits.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermits"
 
 dataawsccsupportauthzsupportpermits.DataAwsccSupportauthzSupportPermits_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermits.DataAwsccSupportauthzSupportPermits.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermits"
 
 dataawsccsupportauthzsupportpermits.DataAwsccSupportauthzSupportPermits_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsupportauthzsupportpermits.DataAwsccSupportauthzSupportPermits_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermits.DataAwsccSupportauthzSupportPermits.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermits"
 
 dataawsccsupportauthzsupportpermits.DataAwsccSupportauthzSupportPermits_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsupportauthzsupportpermits.DataAwsccSupportauthzSupportPermits_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermits.DataAwsccSupportauthzSupportPermits.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermits"
 
 dataawsccsupportauthzsupportpermits.DataAwsccSupportauthzSupportPermits_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermits.DataAwsccSupportauthzSupportPermitsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportauthzsupportpermits"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/dataawsccsupportauthzsupportpermits"
 
 &dataawsccsupportauthzsupportpermits.DataAwsccSupportauthzSupportPermitsConfig {
 	Connection: interface{},

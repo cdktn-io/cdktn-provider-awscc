@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingplan"
 
 dataawsccbillingconductorpricingplan.NewDataAwsccBillingconductorPricingPlan(scope Construct, id *string, config DataAwsccBillingconductorPricingPlanConfig) DataAwsccBillingconductorPricingPlan
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlan.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingplan"
 
 dataawsccbillingconductorpricingplan.DataAwsccBillingconductorPricingPlan_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlan.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingplan"
 
 dataawsccbillingconductorpricingplan.DataAwsccBillingconductorPricingPlan_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbillingconductorpricingplan.DataAwsccBillingconductorPricingPlan_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlan.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingplan"
 
 dataawsccbillingconductorpricingplan.DataAwsccBillingconductorPricingPlan_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbillingconductorpricingplan.DataAwsccBillingconductorPricingPlan_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlan.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingplan"
 
 dataawsccbillingconductorpricingplan.DataAwsccBillingconductorPricingPlan_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlanConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingplan"
 
 &dataawsccbillingconductorpricingplan.DataAwsccBillingconductorPricingPlanConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlanTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingplan"
 
 &dataawsccbillingconductorpricingplan.DataAwsccBillingconductorPricingPlanTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingcon
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlanTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingplan"
 
 dataawsccbillingconductorpricingplan.NewDataAwsccBillingconductorPricingPlanTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBillingconductorPricingPlanTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlanTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbillingconductorpricingplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/billingconductor/v3/dataawsccbillingconductorpricingplan"
 
 dataawsccbillingconductorpricingplan.NewDataAwsccBillingconductorPricingPlanTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBillingconductorPricingPlanTagsOutputReference
 ```

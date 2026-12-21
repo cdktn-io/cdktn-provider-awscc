@@ -337,55 +337,11 @@ export interface DataAwsccQuicksightThemeConfigurationSheetTileLayoutMargin {
 }
 
 export function dataAwsccQuicksightThemeConfigurationSheetTileLayoutMarginToTerraform(struct?: DataAwsccQuicksightThemeConfigurationSheetTileLayoutMargin): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileLayoutGutterToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationSheetTileLayoutMarginToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationSheetTileLayoutMargin): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationSheetTileLayoutMarginOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationSheetTileLayoutMargin | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationSheetTileLayoutMargin | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // show - computed: true, optional: false, required: false
-  public get show() {
-    return this.getBooleanAttribute('show');
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileLayoutGutterToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationSheetTileLayout {
 }
@@ -443,7 +399,7 @@ export class DataAwsccQuicksightThemeConfigurationSheetTileLayoutOutputReference
   }
 
   // margin - computed: true, optional: false, required: false
-  private _margin = new DataAwsccQuicksightThemeConfigurationSheetTileLayoutMarginOutputReference(this, "margin");
+  private _margin = new DataAwsccQuicksightThemeConfigurationSheetTileLayoutGutterOutputReference(this, "margin");
   public get margin() {
     return this._margin;
   }
@@ -708,379 +664,61 @@ export interface DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontCon
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontSize {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyFontFamilies {
 }
@@ -1161,822 +799,131 @@ export interface DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontC
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontSize {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSize {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_configuration - computed: true, optional: false, required: false
-  private _fontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationOutputReference(this, "font_configuration");
-  public get fontConfiguration() {
-    return this._fontConfiguration;
-  }
-
-  // text_alignment - computed: true, optional: false, required: false
-  public get textAlignment() {
-    return this.getStringAttribute('text_alignment');
-  }
-
-  // text_transform - computed: true, optional: false, required: false
-  public get textTransform() {
-    return this.getStringAttribute('text_transform');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSize {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfiguration {
 }
@@ -2028,7 +975,7 @@ export class DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfi
   }
 
   // font_configuration - computed: true, optional: false, required: false
-  private _fontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationFontConfigurationOutputReference(this, "font_configuration");
+  private _fontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationOutputReference(this, "font_configuration");
   public get fontConfiguration() {
     return this._fontConfiguration;
   }
@@ -2099,13 +1046,13 @@ export class DataAwsccQuicksightThemeConfigurationTypographyOutputReference exte
   }
 
   // axis_title_font_configuration - computed: true, optional: false, required: false
-  private _axisTitleFontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyAxisTitleFontConfigurationOutputReference(this, "axis_title_font_configuration");
+  private _axisTitleFontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationOutputReference(this, "axis_title_font_configuration");
   public get axisTitleFontConfiguration() {
     return this._axisTitleFontConfiguration;
   }
 
   // data_label_font_configuration - computed: true, optional: false, required: false
-  private _dataLabelFontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyDataLabelFontConfigurationOutputReference(this, "data_label_font_configuration");
+  private _dataLabelFontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationOutputReference(this, "data_label_font_configuration");
   public get dataLabelFontConfiguration() {
     return this._dataLabelFontConfiguration;
   }
@@ -2117,19 +1064,19 @@ export class DataAwsccQuicksightThemeConfigurationTypographyOutputReference exte
   }
 
   // legend_title_font_configuration - computed: true, optional: false, required: false
-  private _legendTitleFontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyLegendTitleFontConfigurationOutputReference(this, "legend_title_font_configuration");
+  private _legendTitleFontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationOutputReference(this, "legend_title_font_configuration");
   public get legendTitleFontConfiguration() {
     return this._legendTitleFontConfiguration;
   }
 
   // legend_value_font_configuration - computed: true, optional: false, required: false
-  private _legendValueFontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyLegendValueFontConfigurationOutputReference(this, "legend_value_font_configuration");
+  private _legendValueFontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationOutputReference(this, "legend_value_font_configuration");
   public get legendValueFontConfiguration() {
     return this._legendValueFontConfiguration;
   }
 
   // visual_subtitle_font_configuration - computed: true, optional: false, required: false
-  private _visualSubtitleFontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyVisualSubtitleFontConfigurationOutputReference(this, "visual_subtitle_font_configuration");
+  private _visualSubtitleFontConfiguration = new DataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationOutputReference(this, "visual_subtitle_font_configuration");
   public get visualSubtitleFontConfiguration() {
     return this._visualSubtitleFontConfiguration;
   }
@@ -2506,2321 +1453,351 @@ export interface DataAwsccQuicksightThemeVersionConfigurationDataColorPalette {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationDataColorPaletteToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationDataColorPalette): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationDataColorPaletteToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationDataColorPaletteToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationDataColorPalette): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationDataColorPaletteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationDataColorPalette | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationDataColorPalette | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // colors - computed: true, optional: false, required: false
-  public get colors() {
-    return this.getListAttribute('colors');
-  }
-
-  // empty_fill_color - computed: true, optional: false, required: false
-  public get emptyFillColor() {
-    return this.getStringAttribute('empty_fill_color');
-  }
-
-  // min_max_gradient - computed: true, optional: false, required: false
-  public get minMaxGradient() {
-    return this.getListAttribute('min_max_gradient');
-  }
+  return dataAwsccQuicksightThemeConfigurationDataColorPaletteToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationSheetBackground {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetBackgroundToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetBackground): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetBackgroundToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetBackgroundToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetBackground): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationSheetBackgroundOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationSheetBackground | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationSheetBackground | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // color - computed: true, optional: false, required: false
-  public get color() {
-    return this.getStringAttribute('color');
-  }
-
-  // gradient - computed: true, optional: false, required: false
-  public get gradient() {
-    return this.getStringAttribute('gradient');
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetBackgroundToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationSheetTileBorder {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetTileBorderToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetTileBorder): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileBorderToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetTileBorderToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetTileBorder): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationSheetTileBorderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationSheetTileBorder | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationSheetTileBorder | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // color - computed: true, optional: false, required: false
-  public get color() {
-    return this.getStringAttribute('color');
-  }
-
-  // show - computed: true, optional: false, required: false
-  public get show() {
-    return this.getBooleanAttribute('show');
-  }
-
-  // width - computed: true, optional: false, required: false
-  public get width() {
-    return this.getStringAttribute('width');
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileBorderToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationSheetTile {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetTileToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetTile): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetTileToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetTile): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationSheetTileOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationSheetTile | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationSheetTile | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background_color - computed: true, optional: false, required: false
-  public get backgroundColor() {
-    return this.getStringAttribute('background_color');
-  }
-
-  // border - computed: true, optional: false, required: false
-  private _border = new DataAwsccQuicksightThemeVersionConfigurationSheetTileBorderOutputReference(this, "border");
-  public get border() {
-    return this._border;
-  }
-
-  // border_radius - computed: true, optional: false, required: false
-  public get borderRadius() {
-    return this.getStringAttribute('border_radius');
-  }
-
-  // padding - computed: true, optional: false, required: false
-  public get padding() {
-    return this.getStringAttribute('padding');
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutGutter {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutGutterToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutGutter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileLayoutGutterToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutGutterToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutGutter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutGutterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutGutter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutGutter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // show - computed: true, optional: false, required: false
-  public get show() {
-    return this.getBooleanAttribute('show');
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileLayoutGutterToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutMargin {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutMarginToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutMargin): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileLayoutGutterToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutMarginToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutMargin): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutMarginOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutMargin | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutMargin | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // show - computed: true, optional: false, required: false
-  public get show() {
-    return this.getBooleanAttribute('show');
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileLayoutGutterToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationSheetTileLayout {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetTileLayout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileLayoutToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheetTileLayout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationSheetTileLayout | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationSheetTileLayout | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // gutter - computed: true, optional: false, required: false
-  private _gutter = new DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutGutterOutputReference(this, "gutter");
-  public get gutter() {
-    return this._gutter;
-  }
-
-  // margin - computed: true, optional: false, required: false
-  private _margin = new DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutMarginOutputReference(this, "margin");
-  public get margin() {
-    return this._margin;
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetTileLayoutToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationSheet {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationSheetToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationSheet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationSheetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationSheet | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationSheet | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  private _background = new DataAwsccQuicksightThemeVersionConfigurationSheetBackgroundOutputReference(this, "background");
-  public get background() {
-    return this._background;
-  }
-
-  // tile - computed: true, optional: false, required: false
-  private _tile = new DataAwsccQuicksightThemeVersionConfigurationSheetTileOutputReference(this, "tile");
-  public get tile() {
-    return this._tile;
-  }
-
-  // tile_layout - computed: true, optional: false, required: false
-  private _tileLayout = new DataAwsccQuicksightThemeVersionConfigurationSheetTileLayoutOutputReference(this, "tile_layout");
-  public get tileLayout() {
-    return this._tileLayout;
-  }
+  return dataAwsccQuicksightThemeConfigurationSheetToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontSize {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontSize {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontSize {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyFontFamilies {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyFontFamiliesToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyFontFamilies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyFontFamiliesToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyFontFamiliesToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyFontFamilies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyFontFamiliesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyFontFamilies | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyFontFamilies | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyFontFamiliesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccQuicksightThemeVersionConfigurationTypographyFontFamiliesOutputReference {
-    return new DataAwsccQuicksightThemeVersionConfigurationTypographyFontFamiliesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyFontFamiliesToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontSize {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontSize {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSize {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_configuration - computed: true, optional: false, required: false
-  private _fontConfiguration = new DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationFontConfigurationOutputReference(this, "font_configuration");
-  public get fontConfiguration() {
-    return this._fontConfiguration;
-  }
-
-  // text_alignment - computed: true, optional: false, required: false
-  public get textAlignment() {
-    return this.getStringAttribute('text_alignment');
-  }
-
-  // text_transform - computed: true, optional: false, required: false
-  public get textTransform() {
-    return this.getStringAttribute('text_transform');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSize {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSizeToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSizeToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // absolute - computed: true, optional: false, required: false
-  public get absolute() {
-    return this.getStringAttribute('absolute');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontSizeToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeight {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeightToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeightToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeight): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeight | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeight | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationFontWeightToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_color - computed: true, optional: false, required: false
-  public get fontColor() {
-    return this.getStringAttribute('font_color');
-  }
-
-  // font_decoration - computed: true, optional: false, required: false
-  public get fontDecoration() {
-    return this.getStringAttribute('font_decoration');
-  }
-
-  // font_family - computed: true, optional: false, required: false
-  public get fontFamily() {
-    return this.getStringAttribute('font_family');
-  }
-
-  // font_size - computed: true, optional: false, required: false
-  private _fontSize = new DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontSizeOutputReference(this, "font_size");
-  public get fontSize() {
-    return this._fontSize;
-  }
-
-  // font_style - computed: true, optional: false, required: false
-  public get fontStyle() {
-    return this.getStringAttribute('font_style');
-  }
-
-  // font_weight - computed: true, optional: false, required: false
-  private _fontWeight = new DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationFontWeightOutputReference(this, "font_weight");
-  public get fontWeight() {
-    return this._fontWeight;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyAxisLabelFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfiguration {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // font_configuration - computed: true, optional: false, required: false
-  private _fontConfiguration = new DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationFontConfigurationOutputReference(this, "font_configuration");
-  public get fontConfiguration() {
-    return this._fontConfiguration;
-  }
-
-  // text_alignment - computed: true, optional: false, required: false
-  public get textAlignment() {
-    return this.getStringAttribute('text_alignment');
-  }
-
-  // text_transform - computed: true, optional: false, required: false
-  public get textTransform() {
-    return this.getStringAttribute('text_transform');
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyVisualTitleFontConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationTypography {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypography): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationTypographyToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationTypography): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationTypographyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationTypography | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationTypography | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // axis_label_font_configuration - computed: true, optional: false, required: false
-  private _axisLabelFontConfiguration = new DataAwsccQuicksightThemeVersionConfigurationTypographyAxisLabelFontConfigurationOutputReference(this, "axis_label_font_configuration");
-  public get axisLabelFontConfiguration() {
-    return this._axisLabelFontConfiguration;
-  }
-
-  // axis_title_font_configuration - computed: true, optional: false, required: false
-  private _axisTitleFontConfiguration = new DataAwsccQuicksightThemeVersionConfigurationTypographyAxisTitleFontConfigurationOutputReference(this, "axis_title_font_configuration");
-  public get axisTitleFontConfiguration() {
-    return this._axisTitleFontConfiguration;
-  }
-
-  // data_label_font_configuration - computed: true, optional: false, required: false
-  private _dataLabelFontConfiguration = new DataAwsccQuicksightThemeVersionConfigurationTypographyDataLabelFontConfigurationOutputReference(this, "data_label_font_configuration");
-  public get dataLabelFontConfiguration() {
-    return this._dataLabelFontConfiguration;
-  }
-
-  // font_families - computed: true, optional: false, required: false
-  private _fontFamilies = new DataAwsccQuicksightThemeVersionConfigurationTypographyFontFamiliesList(this, "font_families", false);
-  public get fontFamilies() {
-    return this._fontFamilies;
-  }
-
-  // legend_title_font_configuration - computed: true, optional: false, required: false
-  private _legendTitleFontConfiguration = new DataAwsccQuicksightThemeVersionConfigurationTypographyLegendTitleFontConfigurationOutputReference(this, "legend_title_font_configuration");
-  public get legendTitleFontConfiguration() {
-    return this._legendTitleFontConfiguration;
-  }
-
-  // legend_value_font_configuration - computed: true, optional: false, required: false
-  private _legendValueFontConfiguration = new DataAwsccQuicksightThemeVersionConfigurationTypographyLegendValueFontConfigurationOutputReference(this, "legend_value_font_configuration");
-  public get legendValueFontConfiguration() {
-    return this._legendValueFontConfiguration;
-  }
-
-  // visual_subtitle_font_configuration - computed: true, optional: false, required: false
-  private _visualSubtitleFontConfiguration = new DataAwsccQuicksightThemeVersionConfigurationTypographyVisualSubtitleFontConfigurationOutputReference(this, "visual_subtitle_font_configuration");
-  public get visualSubtitleFontConfiguration() {
-    return this._visualSubtitleFontConfiguration;
-  }
-
-  // visual_title_font_configuration - computed: true, optional: false, required: false
-  private _visualTitleFontConfiguration = new DataAwsccQuicksightThemeVersionConfigurationTypographyVisualTitleFontConfigurationOutputReference(this, "visual_title_font_configuration");
-  public get visualTitleFontConfiguration() {
-    return this._visualTitleFontConfiguration;
-  }
+  return dataAwsccQuicksightThemeConfigurationTypographyToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfigurationUiColorPalette {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationUiColorPaletteToTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationUiColorPalette): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationUiColorPaletteToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationUiColorPaletteToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfigurationUiColorPalette): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationUiColorPaletteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfigurationUiColorPalette | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfigurationUiColorPalette | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // accent - computed: true, optional: false, required: false
-  public get accent() {
-    return this.getStringAttribute('accent');
-  }
-
-  // accent_foreground - computed: true, optional: false, required: false
-  public get accentForeground() {
-    return this.getStringAttribute('accent_foreground');
-  }
-
-  // danger - computed: true, optional: false, required: false
-  public get danger() {
-    return this.getStringAttribute('danger');
-  }
-
-  // danger_foreground - computed: true, optional: false, required: false
-  public get dangerForeground() {
-    return this.getStringAttribute('danger_foreground');
-  }
-
-  // dimension - computed: true, optional: false, required: false
-  public get dimension() {
-    return this.getStringAttribute('dimension');
-  }
-
-  // dimension_foreground - computed: true, optional: false, required: false
-  public get dimensionForeground() {
-    return this.getStringAttribute('dimension_foreground');
-  }
-
-  // measure - computed: true, optional: false, required: false
-  public get measure() {
-    return this.getStringAttribute('measure');
-  }
-
-  // measure_foreground - computed: true, optional: false, required: false
-  public get measureForeground() {
-    return this.getStringAttribute('measure_foreground');
-  }
-
-  // primary_background - computed: true, optional: false, required: false
-  public get primaryBackground() {
-    return this.getStringAttribute('primary_background');
-  }
-
-  // primary_foreground - computed: true, optional: false, required: false
-  public get primaryForeground() {
-    return this.getStringAttribute('primary_foreground');
-  }
-
-  // secondary_background - computed: true, optional: false, required: false
-  public get secondaryBackground() {
-    return this.getStringAttribute('secondary_background');
-  }
-
-  // secondary_foreground - computed: true, optional: false, required: false
-  public get secondaryForeground() {
-    return this.getStringAttribute('secondary_foreground');
-  }
-
-  // success - computed: true, optional: false, required: false
-  public get success() {
-    return this.getStringAttribute('success');
-  }
-
-  // success_foreground - computed: true, optional: false, required: false
-  public get successForeground() {
-    return this.getStringAttribute('success_foreground');
-  }
-
-  // warning - computed: true, optional: false, required: false
-  public get warning() {
-    return this.getStringAttribute('warning');
-  }
-
-  // warning_foreground - computed: true, optional: false, required: false
-  public get warningForeground() {
-    return this.getStringAttribute('warning_foreground');
-  }
+  return dataAwsccQuicksightThemeConfigurationUiColorPaletteToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionConfiguration {
 }
 
 export function dataAwsccQuicksightThemeVersionConfigurationToTerraform(struct?: DataAwsccQuicksightThemeVersionConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightThemeConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightThemeVersionConfigurationToHclTerraform(struct?: DataAwsccQuicksightThemeVersionConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightThemeVersionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightThemeVersionConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightThemeVersionConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // data_color_palette - computed: true, optional: false, required: false
-  private _dataColorPalette = new DataAwsccQuicksightThemeVersionConfigurationDataColorPaletteOutputReference(this, "data_color_palette");
-  public get dataColorPalette() {
-    return this._dataColorPalette;
-  }
-
-  // sheet - computed: true, optional: false, required: false
-  private _sheet = new DataAwsccQuicksightThemeVersionConfigurationSheetOutputReference(this, "sheet");
-  public get sheet() {
-    return this._sheet;
-  }
-
-  // typography - computed: true, optional: false, required: false
-  private _typography = new DataAwsccQuicksightThemeVersionConfigurationTypographyOutputReference(this, "typography");
-  public get typography() {
-    return this._typography;
-  }
-
-  // ui_color_palette - computed: true, optional: false, required: false
-  private _uiColorPalette = new DataAwsccQuicksightThemeVersionConfigurationUiColorPaletteOutputReference(this, "ui_color_palette");
-  public get uiColorPalette() {
-    return this._uiColorPalette;
-  }
+  return dataAwsccQuicksightThemeConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightThemeVersionErrors {
 }
@@ -4962,7 +1939,7 @@ export class DataAwsccQuicksightThemeVersionOutputReference extends cdktn.Comple
   }
 
   // configuration - computed: true, optional: false, required: false
-  private _configuration = new DataAwsccQuicksightThemeVersionConfigurationOutputReference(this, "configuration");
+  private _configuration = new DataAwsccQuicksightThemeConfigurationOutputReference(this, "configuration");
   public get configuration() {
     return this._configuration;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkVpcAssociations.DataAwsccVpclatticeServiceNetworkVpcAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkvpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkvpcassociations"
 
 dataawsccvpclatticeservicenetworkvpcassociations.NewDataAwsccVpclatticeServiceNetworkVpcAssociations(scope Construct, id *string, config DataAwsccVpclatticeServiceNetworkVpcAssociationsConfig) DataAwsccVpclatticeServiceNetworkVpcAssociations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkVpcAssociations.DataAwsccVpclatticeServiceNetworkVpcAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkvpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkvpcassociations"
 
 dataawsccvpclatticeservicenetworkvpcassociations.DataAwsccVpclatticeServiceNetworkVpcAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkVpcAssociations.DataAwsccVpclatticeServiceNetworkVpcAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkvpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkvpcassociations"
 
 dataawsccvpclatticeservicenetworkvpcassociations.DataAwsccVpclatticeServiceNetworkVpcAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccvpclatticeservicenetworkvpcassociations.DataAwsccVpclatticeServiceNetwo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkVpcAssociations.DataAwsccVpclatticeServiceNetworkVpcAssociations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkvpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkvpcassociations"
 
 dataawsccvpclatticeservicenetworkvpcassociations.DataAwsccVpclatticeServiceNetworkVpcAssociations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccvpclatticeservicenetworkvpcassociations.DataAwsccVpclatticeServiceNetwo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkVpcAssociations.DataAwsccVpclatticeServiceNetworkVpcAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkvpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkvpcassociations"
 
 dataawsccvpclatticeservicenetworkvpcassociations.DataAwsccVpclatticeServiceNetworkVpcAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVpclatticeServiceNetworkVpcAssociations.DataAwsccVpclatticeServiceNetworkVpcAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvpclatticeservicenetworkvpcassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/vpclattice/v3/dataawsccvpclatticeservicenetworkvpcassociations"
 
 &dataawsccvpclatticeservicenetworkvpcassociations.DataAwsccVpclatticeServiceNetworkVpcAssociationsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatRooms.DataAwsccIvschatRooms.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatrooms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatrooms"
 
 dataawsccivschatrooms.NewDataAwsccIvschatRooms(scope Construct, id *string, config DataAwsccIvschatRoomsConfig) DataAwsccIvschatRooms
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIvschatRooms.DataAwsccIvschatRooms.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatrooms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatrooms"
 
 dataawsccivschatrooms.DataAwsccIvschatRooms_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIvschatRooms.DataAwsccIvschatRooms.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatrooms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatrooms"
 
 dataawsccivschatrooms.DataAwsccIvschatRooms_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccivschatrooms.DataAwsccIvschatRooms_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIvschatRooms.DataAwsccIvschatRooms.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatrooms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatrooms"
 
 dataawsccivschatrooms.DataAwsccIvschatRooms_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccivschatrooms.DataAwsccIvschatRooms_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIvschatRooms.DataAwsccIvschatRooms.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatrooms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatrooms"
 
 dataawsccivschatrooms.DataAwsccIvschatRooms_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvschatRooms.DataAwsccIvschatRoomsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivschatrooms"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivschat/v3/dataawsccivschatrooms"
 
 &dataawsccivschatrooms.DataAwsccIvschatRoomsConfig {
 	Connection: interface{},

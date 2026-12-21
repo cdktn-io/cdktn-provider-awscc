@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerAddressList.SesMailManagerAddressList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddresslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddresslist"
 
 sesmailmanageraddresslist.NewSesMailManagerAddressList(scope Construct, id *string, config SesMailManagerAddressListConfig) SesMailManagerAddressList
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesMailManagerAddressList.SesMailManagerAddressList.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddresslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddresslist"
 
 sesmailmanageraddresslist.SesMailManagerAddressList_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesMailManagerAddressList.SesMailManagerAddressList.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddresslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddresslist"
 
 sesmailmanageraddresslist.SesMailManagerAddressList_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ sesmailmanageraddresslist.SesMailManagerAddressList_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesMailManagerAddressList.SesMailManagerAddressList.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddresslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddresslist"
 
 sesmailmanageraddresslist.SesMailManagerAddressList_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ sesmailmanageraddresslist.SesMailManagerAddressList_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesMailManagerAddressList.SesMailManagerAddressList.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddresslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddresslist"
 
 sesmailmanageraddresslist.SesMailManagerAddressList_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -828,7 +828,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerAddressList.SesMailManagerAddressListConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddresslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddresslist"
 
 &sesmailmanageraddresslist.SesMailManagerAddressListConfig {
 	Connection: interface{},
@@ -958,7 +958,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesMailManagerAddressList.SesMailManagerAddressListTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddresslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddresslist"
 
 &sesmailmanageraddresslist.SesMailManagerAddressListTags {
 	Key: *string,
@@ -1006,7 +1006,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerAddressList.SesMailManagerAddressListTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddresslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddresslist"
 
 sesmailmanageraddresslist.NewSesMailManagerAddressListTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SesMailManagerAddressListTagsList
 ```
@@ -1166,7 +1166,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerAddressList.SesMailManagerAddressListTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesmailmanageraddresslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesmailmanageraddresslist"
 
 sesmailmanageraddresslist.NewSesMailManagerAddressListTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SesMailManagerAddressListTagsOutputReference
 ```

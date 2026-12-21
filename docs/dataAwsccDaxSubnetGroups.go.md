@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDaxSubnetGroups.DataAwsccDaxSubnetGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxsubnetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxsubnetgroups"
 
 dataawsccdaxsubnetgroups.NewDataAwsccDaxSubnetGroups(scope Construct, id *string, config DataAwsccDaxSubnetGroupsConfig) DataAwsccDaxSubnetGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDaxSubnetGroups.DataAwsccDaxSubnetGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxsubnetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxsubnetgroups"
 
 dataawsccdaxsubnetgroups.DataAwsccDaxSubnetGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDaxSubnetGroups.DataAwsccDaxSubnetGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxsubnetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxsubnetgroups"
 
 dataawsccdaxsubnetgroups.DataAwsccDaxSubnetGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdaxsubnetgroups.DataAwsccDaxSubnetGroups_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDaxSubnetGroups.DataAwsccDaxSubnetGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxsubnetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxsubnetgroups"
 
 dataawsccdaxsubnetgroups.DataAwsccDaxSubnetGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdaxsubnetgroups.DataAwsccDaxSubnetGroups_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDaxSubnetGroups.DataAwsccDaxSubnetGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxsubnetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxsubnetgroups"
 
 dataawsccdaxsubnetgroups.DataAwsccDaxSubnetGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDaxSubnetGroups.DataAwsccDaxSubnetGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdaxsubnetgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dax/v3/dataawsccdaxsubnetgroups"
 
 &dataawsccdaxsubnetgroups.DataAwsccDaxSubnetGroupsConfig {
 	Connection: interface{},

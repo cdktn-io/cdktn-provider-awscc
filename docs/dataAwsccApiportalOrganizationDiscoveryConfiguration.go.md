@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 dataawsccapiportalorganizationdiscoveryconfiguration.NewDataAwsccApiportalOrganizationDiscoveryConfiguration(scope Construct, id *string, config DataAwsccApiportalOrganizationDiscoveryConfigurationConfig) DataAwsccApiportalOrganizationDiscoveryConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 dataawsccapiportalorganizationdiscoveryconfiguration.DataAwsccApiportalOrganizationDiscoveryConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 dataawsccapiportalorganizationdiscoveryconfiguration.DataAwsccApiportalOrganizationDiscoveryConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapiportalorganizationdiscoveryconfiguration.DataAwsccApiportalOrganizat
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 dataawsccapiportalorganizationdiscoveryconfiguration.DataAwsccApiportalOrganizationDiscoveryConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapiportalorganizationdiscoveryconfiguration.DataAwsccApiportalOrganizat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 dataawsccapiportalorganizationdiscoveryconfiguration.DataAwsccApiportalOrganizationDiscoveryConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 &dataawsccapiportalorganizationdiscoveryconfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 &dataawsccapiportalorganizationdiscoveryconfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFilters {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersExclusionFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 &dataawsccapiportalorganizationdiscoveryconfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersExclusionFilters {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersInclusionFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 &dataawsccapiportalorganizationdiscoveryconfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersInclusionFilters {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 &dataawsccapiportalorganizationdiscoveryconfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationTags {
 
@@ -885,7 +885,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersExclusionFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 dataawsccapiportalorganizationdiscoveryconfiguration.NewDataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersExclusionFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersExclusionFiltersOutputReference
 ```
@@ -1167,7 +1167,7 @@ func InternalValue() DataAwsccApiportalOrganizationDiscoveryConfigurationDiscove
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersInclusionFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 dataawsccapiportalorganizationdiscoveryconfiguration.NewDataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersInclusionFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersInclusionFiltersOutputReference
 ```
@@ -1438,7 +1438,7 @@ func InternalValue() DataAwsccApiportalOrganizationDiscoveryConfigurationDiscove
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 dataawsccapiportalorganizationdiscoveryconfiguration.NewDataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApiportalOrganizationDiscoveryConfigurationDiscoveryFiltersOutputReference
 ```
@@ -1709,7 +1709,7 @@ func InternalValue() DataAwsccApiportalOrganizationDiscoveryConfigurationDiscove
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 dataawsccapiportalorganizationdiscoveryconfiguration.NewDataAwsccApiportalOrganizationDiscoveryConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApiportalOrganizationDiscoveryConfigurationTagsList
 ```
@@ -1858,7 +1858,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfiguration.DataAwsccApiportalOrganizationDiscoveryConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalorganizationdiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalorganizationdiscoveryconfiguration"
 
 dataawsccapiportalorganizationdiscoveryconfiguration.NewDataAwsccApiportalOrganizationDiscoveryConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApiportalOrganizationDiscoveryConfigurationTagsOutputReference
 ```

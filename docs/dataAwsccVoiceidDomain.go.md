@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVoiceidDomain.DataAwsccVoiceidDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomain"
 
 dataawsccvoiceiddomain.NewDataAwsccVoiceidDomain(scope Construct, id *string, config DataAwsccVoiceidDomainConfig) DataAwsccVoiceidDomain
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccVoiceidDomain.DataAwsccVoiceidDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomain"
 
 dataawsccvoiceiddomain.DataAwsccVoiceidDomain_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccVoiceidDomain.DataAwsccVoiceidDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomain"
 
 dataawsccvoiceiddomain.DataAwsccVoiceidDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccvoiceiddomain.DataAwsccVoiceidDomain_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccVoiceidDomain.DataAwsccVoiceidDomain.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomain"
 
 dataawsccvoiceiddomain.DataAwsccVoiceidDomain_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccvoiceiddomain.DataAwsccVoiceidDomain_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccVoiceidDomain.DataAwsccVoiceidDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomain"
 
 dataawsccvoiceiddomain.DataAwsccVoiceidDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVoiceidDomain.DataAwsccVoiceidDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomain"
 
 &dataawsccvoiceiddomain.DataAwsccVoiceidDomainConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVoiceidDomain.DataAwsccVoiceidDomainServerSideEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomain"
 
 &dataawsccvoiceiddomain.DataAwsccVoiceidDomainServerSideEncryptionConfiguration {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddom
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccVoiceidDomain.DataAwsccVoiceidDomainTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomain"
 
 &dataawsccvoiceiddomain.DataAwsccVoiceidDomainTags {
 
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddom
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVoiceidDomain.DataAwsccVoiceidDomainServerSideEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomain"
 
 dataawsccvoiceiddomain.NewDataAwsccVoiceidDomainServerSideEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccVoiceidDomainServerSideEncryptionConfigurationOutputReference
 ```
@@ -1086,7 +1086,7 @@ func InternalValue() DataAwsccVoiceidDomainServerSideEncryptionConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVoiceidDomain.DataAwsccVoiceidDomainTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomain"
 
 dataawsccvoiceiddomain.NewDataAwsccVoiceidDomainTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccVoiceidDomainTagsList
 ```
@@ -1235,7 +1235,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccVoiceidDomain.DataAwsccVoiceidDomainTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccvoiceiddomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/voiceid/v3/dataawsccvoiceiddomain"
 
 dataawsccvoiceiddomain.NewDataAwsccVoiceidDomainTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccVoiceidDomainTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMgnNetworkMigrationDefinitions.DataAwsccMgnNetworkMigrationDefinitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnnetworkmigrationdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnnetworkmigrationdefinitions"
 
 dataawsccmgnnetworkmigrationdefinitions.NewDataAwsccMgnNetworkMigrationDefinitions(scope Construct, id *string, config DataAwsccMgnNetworkMigrationDefinitionsConfig) DataAwsccMgnNetworkMigrationDefinitions
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMgnNetworkMigrationDefinitions.DataAwsccMgnNetworkMigrationDefinitions.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnnetworkmigrationdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnnetworkmigrationdefinitions"
 
 dataawsccmgnnetworkmigrationdefinitions.DataAwsccMgnNetworkMigrationDefinitions_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMgnNetworkMigrationDefinitions.DataAwsccMgnNetworkMigrationDefinitions.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnnetworkmigrationdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnnetworkmigrationdefinitions"
 
 dataawsccmgnnetworkmigrationdefinitions.DataAwsccMgnNetworkMigrationDefinitions_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmgnnetworkmigrationdefinitions.DataAwsccMgnNetworkMigrationDefinitions_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMgnNetworkMigrationDefinitions.DataAwsccMgnNetworkMigrationDefinitions.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnnetworkmigrationdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnnetworkmigrationdefinitions"
 
 dataawsccmgnnetworkmigrationdefinitions.DataAwsccMgnNetworkMigrationDefinitions_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmgnnetworkmigrationdefinitions.DataAwsccMgnNetworkMigrationDefinitions_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMgnNetworkMigrationDefinitions.DataAwsccMgnNetworkMigrationDefinitions.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnnetworkmigrationdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnnetworkmigrationdefinitions"
 
 dataawsccmgnnetworkmigrationdefinitions.DataAwsccMgnNetworkMigrationDefinitions_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMgnNetworkMigrationDefinitions.DataAwsccMgnNetworkMigrationDefinitionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnnetworkmigrationdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnnetworkmigrationdefinitions"
 
 &dataawsccmgnnetworkmigrationdefinitions.DataAwsccMgnNetworkMigrationDefinitionsConfig {
 	Connection: interface{},

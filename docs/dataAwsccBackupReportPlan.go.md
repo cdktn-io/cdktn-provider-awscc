@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 dataawsccbackupreportplan.NewDataAwsccBackupReportPlan(scope Construct, id *string, config DataAwsccBackupReportPlanConfig) DataAwsccBackupReportPlan
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlan.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 dataawsccbackupreportplan.DataAwsccBackupReportPlan_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlan.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 dataawsccbackupreportplan.DataAwsccBackupReportPlan_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbackupreportplan.DataAwsccBackupReportPlan_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlan.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 dataawsccbackupreportplan.DataAwsccBackupReportPlan_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbackupreportplan.DataAwsccBackupReportPlan_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlan.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 dataawsccbackupreportplan.DataAwsccBackupReportPlan_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlanConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 &dataawsccbackupreportplan.DataAwsccBackupReportPlanConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlanReportDeliveryChannel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 &dataawsccbackupreportplan.DataAwsccBackupReportPlanReportDeliveryChannel {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuprepo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlanReportPlanTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 &dataawsccbackupreportplan.DataAwsccBackupReportPlanReportPlanTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuprepo
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlanReportSetting.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 &dataawsccbackupreportplan.DataAwsccBackupReportPlanReportSetting {
 
@@ -850,7 +850,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackuprepo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlanReportDeliveryChannelOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 dataawsccbackupreportplan.NewDataAwsccBackupReportPlanReportDeliveryChannelOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBackupReportPlanReportDeliveryChannelOutputReference
 ```
@@ -1132,7 +1132,7 @@ func InternalValue() DataAwsccBackupReportPlanReportDeliveryChannel
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlanReportPlanTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 dataawsccbackupreportplan.NewDataAwsccBackupReportPlanReportPlanTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccBackupReportPlanReportPlanTagsList
 ```
@@ -1281,7 +1281,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlanReportPlanTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 dataawsccbackupreportplan.NewDataAwsccBackupReportPlanReportPlanTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccBackupReportPlanReportPlanTagsOutputReference
 ```
@@ -1570,7 +1570,7 @@ func InternalValue() DataAwsccBackupReportPlanReportPlanTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupReportPlan.DataAwsccBackupReportPlanReportSettingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbackupreportplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/dataawsccbackupreportplan"
 
 dataawsccbackupreportplan.NewDataAwsccBackupReportPlanReportSettingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccBackupReportPlanReportSettingOutputReference
 ```

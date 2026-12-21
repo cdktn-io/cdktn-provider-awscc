@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroups.DataAwsccCodeguruprofilerProfilingGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroups"
 
 dataawscccodeguruprofilerprofilinggroups.NewDataAwsccCodeguruprofilerProfilingGroups(scope Construct, id *string, config DataAwsccCodeguruprofilerProfilingGroupsConfig) DataAwsccCodeguruprofilerProfilingGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroups.DataAwsccCodeguruprofilerProfilingGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroups"
 
 dataawscccodeguruprofilerprofilinggroups.DataAwsccCodeguruprofilerProfilingGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroups.DataAwsccCodeguruprofilerProfilingGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroups"
 
 dataawscccodeguruprofilerprofilinggroups.DataAwsccCodeguruprofilerProfilingGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodeguruprofilerprofilinggroups.DataAwsccCodeguruprofilerProfilingGroup
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroups.DataAwsccCodeguruprofilerProfilingGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroups"
 
 dataawscccodeguruprofilerprofilinggroups.DataAwsccCodeguruprofilerProfilingGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodeguruprofilerprofilinggroups.DataAwsccCodeguruprofilerProfilingGroup
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroups.DataAwsccCodeguruprofilerProfilingGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroups"
 
 dataawscccodeguruprofilerprofilinggroups.DataAwsccCodeguruprofilerProfilingGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodeguruprofilerProfilingGroups.DataAwsccCodeguruprofilerProfilingGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeguruprofilerprofilinggroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeguruprofiler/v3/dataawscccodeguruprofilerprofilinggroups"
 
 &dataawscccodeguruprofilerprofilinggroups.DataAwsccCodeguruprofilerProfilingGroupsConfig {
 	Connection: interface{},

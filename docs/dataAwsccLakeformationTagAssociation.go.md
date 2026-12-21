@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 dataawscclakeformationtagassociation.NewDataAwsccLakeformationTagAssociation(scope Construct, id *string, config DataAwsccLakeformationTagAssociationConfig) DataAwsccLakeformationTagAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociation_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociation_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 &dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociationConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationLfTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 &dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociationLfTags {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationResource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 &dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociationResource {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationResourceDatabase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 &dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociationResourceDatabase {
 
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationResourceTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 &dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociationResourceTable {
 
@@ -839,7 +839,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformat
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationResourceTableWithColumns.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 &dataawscclakeformationtagassociation.DataAwsccLakeformationTagAssociationResourceTableWithColumns {
 
@@ -854,7 +854,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationLfTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 dataawscclakeformationtagassociation.NewDataAwsccLakeformationTagAssociationLfTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLakeformationTagAssociationLfTagsList
 ```
@@ -1003,7 +1003,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationLfTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 dataawscclakeformationtagassociation.NewDataAwsccLakeformationTagAssociationLfTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLakeformationTagAssociationLfTagsOutputReference
 ```
@@ -1303,7 +1303,7 @@ func InternalValue() DataAwsccLakeformationTagAssociationLfTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationResourceDatabaseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 dataawscclakeformationtagassociation.NewDataAwsccLakeformationTagAssociationResourceDatabaseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLakeformationTagAssociationResourceDatabaseOutputReference
 ```
@@ -1574,7 +1574,7 @@ func InternalValue() DataAwsccLakeformationTagAssociationResourceDatabase
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationResourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 dataawscclakeformationtagassociation.NewDataAwsccLakeformationTagAssociationResourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLakeformationTagAssociationResourceOutputReference
 ```
@@ -1867,7 +1867,7 @@ func InternalValue() DataAwsccLakeformationTagAssociationResource
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationResourceTableOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 dataawscclakeformationtagassociation.NewDataAwsccLakeformationTagAssociationResourceTableOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLakeformationTagAssociationResourceTableOutputReference
 ```
@@ -2160,7 +2160,7 @@ func InternalValue() DataAwsccLakeformationTagAssociationResourceTable
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLakeformationTagAssociation.DataAwsccLakeformationTagAssociationResourceTableWithColumnsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclakeformationtagassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/dataawscclakeformationtagassociation"
 
 dataawscclakeformationtagassociation.NewDataAwsccLakeformationTagAssociationResourceTableWithColumnsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLakeformationTagAssociationResourceTableWithColumnsOutputReference
 ```

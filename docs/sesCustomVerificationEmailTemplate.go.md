@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesCustomVerificationEmailTemplate.SesCustomVerificationEmailTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescustomverificationemailtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescustomverificationemailtemplate"
 
 sescustomverificationemailtemplate.NewSesCustomVerificationEmailTemplate(scope Construct, id *string, config SesCustomVerificationEmailTemplateConfig) SesCustomVerificationEmailTemplate
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesCustomVerificationEmailTemplate.SesCustomVerificationEmailTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescustomverificationemailtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescustomverificationemailtemplate"
 
 sescustomverificationemailtemplate.SesCustomVerificationEmailTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesCustomVerificationEmailTemplate.SesCustomVerificationEmailTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescustomverificationemailtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescustomverificationemailtemplate"
 
 sescustomverificationemailtemplate.SesCustomVerificationEmailTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ sescustomverificationemailtemplate.SesCustomVerificationEmailTemplate_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesCustomVerificationEmailTemplate.SesCustomVerificationEmailTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescustomverificationemailtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescustomverificationemailtemplate"
 
 sescustomverificationemailtemplate.SesCustomVerificationEmailTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ sescustomverificationemailtemplate.SesCustomVerificationEmailTemplate_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesCustomVerificationEmailTemplate.SesCustomVerificationEmailTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescustomverificationemailtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescustomverificationemailtemplate"
 
 sescustomverificationemailtemplate.SesCustomVerificationEmailTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -909,7 +909,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesCustomVerificationEmailTemplate.SesCustomVerificationEmailTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescustomverificationemailtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescustomverificationemailtemplate"
 
 &sescustomverificationemailtemplate.SesCustomVerificationEmailTemplateConfig {
 	Connection: interface{},
@@ -1125,7 +1125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesCustomVerificationEmailTemplate.SesCustomVerificationEmailTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescustomverificationemailtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescustomverificationemailtemplate"
 
 &sescustomverificationemailtemplate.SesCustomVerificationEmailTemplateTags {
 	Key: *string,
@@ -1177,7 +1177,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesCustomVerificationEmailTemplate.SesCustomVerificationEmailTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescustomverificationemailtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescustomverificationemailtemplate"
 
 sescustomverificationemailtemplate.NewSesCustomVerificationEmailTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SesCustomVerificationEmailTemplateTagsList
 ```
@@ -1337,7 +1337,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesCustomVerificationEmailTemplate.SesCustomVerificationEmailTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sescustomverificationemailtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sescustomverificationemailtemplate"
 
 sescustomverificationemailtemplate.NewSesCustomVerificationEmailTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SesCustomVerificationEmailTemplateTagsOutputReference
 ```

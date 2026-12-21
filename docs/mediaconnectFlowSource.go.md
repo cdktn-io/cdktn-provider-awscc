@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceA.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.NewMediaconnectFlowSourceA(scope Construct, id *string, config MediaconnectFlowSourceAConfig) MediaconnectFlowSourceA
 ```
@@ -606,7 +606,7 @@ func ResetWhitelistCidr()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceA.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.MediaconnectFlowSourceA_IsConstruct(x interface{}) *bool
 ```
@@ -638,7 +638,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceA.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.MediaconnectFlowSourceA_IsTerraformElement(x interface{}) *bool
 ```
@@ -652,7 +652,7 @@ mediaconnectflowsource.MediaconnectFlowSourceA_IsTerraformElement(x interface{})
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceA.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.MediaconnectFlowSourceA_IsTerraformResource(x interface{}) *bool
 ```
@@ -666,7 +666,7 @@ mediaconnectflowsource.MediaconnectFlowSourceA_IsTerraformResource(x interface{}
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceA.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.MediaconnectFlowSourceA_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1390,7 +1390,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceAConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 &mediaconnectflowsource.MediaconnectFlowSourceAConfig {
 	Connection: interface{},
@@ -1403,15 +1403,15 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsou
 	Description: *string,
 	FlowArn: *string,
 	Name: *string,
-	Decryption: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediaconnectFlowSource.MediaconnectFlowSourceDecryptionA,
+	Decryption: github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3.mediaconnectFlowSource.MediaconnectFlowSourceDecryptionA,
 	EntitlementArn: *string,
-	GatewayBridgeSource: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediaconnectFlowSource.MediaconnectFlowSourceGatewayBridgeSourceA,
+	GatewayBridgeSource: github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3.mediaconnectFlowSource.MediaconnectFlowSourceGatewayBridgeSourceA,
 	IngestPort: *f64,
 	MaxBitrate: *f64,
 	MaxLatency: *f64,
 	MinLatency: *f64,
 	Protocol: *string,
-	RtmpPushSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettings,
+	RtmpPushSettings: github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettings,
 	SenderControlPort: *f64,
 	SenderIpAddress: *string,
 	SourceListenerAddress: *string,
@@ -1818,7 +1818,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceDecryptionA.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 &mediaconnectflowsource.MediaconnectFlowSourceDecryptionA {
 	Algorithm: *string,
@@ -1994,11 +1994,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceGatewayBridgeSourceA.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 &mediaconnectflowsource.MediaconnectFlowSourceGatewayBridgeSourceA {
 	BridgeArn: *string,
-	VpcInterfaceAttachment: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediaconnectFlowSource.MediaconnectFlowSourceGatewayBridgeSourceVpcInterfaceAttachmentA,
+	VpcInterfaceAttachment: github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3.mediaconnectFlowSource.MediaconnectFlowSourceGatewayBridgeSourceVpcInterfaceAttachmentA,
 }
 ```
 
@@ -2044,7 +2044,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceGatewayBridgeSourceVpcInterfaceAttachmentA.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 &mediaconnectflowsource.MediaconnectFlowSourceGatewayBridgeSourceVpcInterfaceAttachmentA {
 	VpcInterfaceName: *string,
@@ -2078,7 +2078,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 &mediaconnectflowsource.MediaconnectFlowSourceRtmpPushDetails {
 
@@ -2091,10 +2091,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsou
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 &mediaconnectflowsource.MediaconnectFlowSourceRtmpPushSettings {
-	NamingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettingsNamingConfiguration,
+	NamingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettingsNamingConfiguration,
 }
 ```
 
@@ -2125,11 +2125,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettingsNamingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 &mediaconnectflowsource.MediaconnectFlowSourceRtmpPushSettingsNamingConfiguration {
 	Automatic: *string,
-	Manual: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManual,
+	Manual: github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManual,
 }
 ```
 
@@ -2177,7 +2177,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManual.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 &mediaconnectflowsource.MediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManual {
 	ApplicationName: *string,
@@ -2229,7 +2229,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceTagsA.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 &mediaconnectflowsource.MediaconnectFlowSourceTagsA {
 	Key: *string,
@@ -2277,7 +2277,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceDecryptionAOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.NewMediaconnectFlowSourceDecryptionAOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconnectFlowSourceDecryptionAOutputReference
 ```
@@ -2787,7 +2787,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceGatewayBridgeSourceAOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.NewMediaconnectFlowSourceGatewayBridgeSourceAOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconnectFlowSourceGatewayBridgeSourceAOutputReference
 ```
@@ -3107,7 +3107,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceGatewayBridgeSourceVpcInterfaceAttachmentAOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.NewMediaconnectFlowSourceGatewayBridgeSourceVpcInterfaceAttachmentAOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconnectFlowSourceGatewayBridgeSourceVpcInterfaceAttachmentAOutputReference
 ```
@@ -3385,7 +3385,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.NewMediaconnectFlowSourceRtmpPushDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconnectFlowSourceRtmpPushDetailsOutputReference
 ```
@@ -3656,7 +3656,7 @@ func InternalValue() MediaconnectFlowSourceRtmpPushDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManualOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.NewMediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManualOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManualOutputReference
 ```
@@ -3963,7 +3963,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettingsNamingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.NewMediaconnectFlowSourceRtmpPushSettingsNamingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconnectFlowSourceRtmpPushSettingsNamingConfigurationOutputReference
 ```
@@ -4283,7 +4283,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceRtmpPushSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.NewMediaconnectFlowSourceRtmpPushSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconnectFlowSourceRtmpPushSettingsOutputReference
 ```
@@ -4574,7 +4574,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceTagsAList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.NewMediaconnectFlowSourceTagsAList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediaconnectFlowSourceTagsAList
 ```
@@ -4734,7 +4734,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectFlowSource.MediaconnectFlowSourceTagsAOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectflowsource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectflowsource"
 
 mediaconnectflowsource.NewMediaconnectFlowSourceTagsAOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediaconnectFlowSourceTagsAOutputReference
 ```

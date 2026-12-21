@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConnector.ConfigConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 configconnector.NewConfigConnector(scope Construct, id *string, config ConfigConnectorConfig) ConfigConnector
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.configConnector.ConfigConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 configconnector.ConfigConnector_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.configConnector.ConfigConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 configconnector.ConfigConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ configconnector.ConfigConnector_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.configConnector.ConfigConnector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 configconnector.ConfigConnector_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ configconnector.ConfigConnector_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.configConnector.ConfigConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 configconnector.ConfigConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -845,7 +845,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConnector.ConfigConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 &configconnector.ConfigConnectorConfig {
 	Connection: interface{},
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ConnectorConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configConnector.ConfigConnectorConnectorConfiguration,
+	ConnectorConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configConnector.ConfigConnectorConnectorConfiguration,
 	Tags: interface{},
 }
 ```
@@ -979,11 +979,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConnector.ConfigConnectorConnectorConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 &configconnector.ConfigConnectorConnectorConfiguration {
-	Azure: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configConnector.ConfigConnectorConnectorConfigurationAzure,
-	Gcp: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.configConnector.ConfigConnectorConnectorConfigurationGcp,
+	Azure: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configConnector.ConfigConnectorConnectorConfigurationAzure,
+	Gcp: github.com/cdktn-io/cdktn-provider-awscc-go/config/v3.configConnector.ConfigConnectorConnectorConfigurationGcp,
 }
 ```
 
@@ -1029,7 +1029,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConnector.ConfigConnectorConnectorConfigurationAzure.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 &configconnector.ConfigConnectorConnectorConfigurationAzure {
 	ClientIdentifier: *string,
@@ -1079,7 +1079,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConnector.ConfigConnectorConnectorConfigurationGcp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 &configconnector.ConfigConnectorConnectorConfigurationGcp {
 	GcpOrganizationId: *string,
@@ -1147,7 +1147,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.configConnector.ConfigConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 &configconnector.ConfigConnectorTags {
 	Key: *string,
@@ -1203,7 +1203,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConnector.ConfigConnectorConnectorConfigurationAzureOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 configconnector.NewConfigConnectorConnectorConfigurationAzureOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigConnectorConnectorConfigurationAzureOutputReference
 ```
@@ -1510,7 +1510,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConnector.ConfigConnectorConnectorConfigurationGcpOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 configconnector.NewConfigConnectorConnectorConfigurationGcpOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigConnectorConnectorConfigurationGcpOutputReference
 ```
@@ -1846,7 +1846,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConnector.ConfigConnectorConnectorConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 configconnector.NewConfigConnectorConnectorConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConfigConnectorConnectorConfigurationOutputReference
 ```
@@ -2179,7 +2179,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConnector.ConfigConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 configconnector.NewConfigConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConfigConnectorTagsList
 ```
@@ -2339,7 +2339,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConnector.ConfigConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/configconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/configconnector"
 
 configconnector.NewConfigConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConfigConnectorTagsOutputReference
 ```

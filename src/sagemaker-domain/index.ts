@@ -103,120 +103,11 @@ export interface SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFi
 }
 
 export function sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfigToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_system_id: cdktn.stringToTerraform(struct!.fileSystemId),
-    file_system_path: cdktn.stringToTerraform(struct!.fileSystemPath),
-  }
+  return sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfigToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfigToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_system_id: {
-      value: cdktn.stringToHclTerraform(struct!.fileSystemId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_system_path: {
-      value: cdktn.stringToHclTerraform(struct!.fileSystemPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileSystemId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileSystemId = this._fileSystemId;
-    }
-    if (this._fileSystemPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileSystemPath = this._fileSystemPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fileSystemId = undefined;
-      this._fileSystemPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fileSystemId = value.fileSystemId;
-      this._fileSystemPath = value.fileSystemPath;
-    }
-  }
-
-  // file_system_id - computed: true, optional: true, required: false
-  private _fileSystemId?: string; 
-  public get fileSystemId() {
-    return this.getStringAttribute('file_system_id');
-  }
-  public set fileSystemId(value: string) {
-    this._fileSystemId = value;
-  }
-  public resetFileSystemId() {
-    this._fileSystemId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileSystemIdInput() {
-    return this._fileSystemId;
-  }
-
-  // file_system_path - computed: true, optional: true, required: false
-  private _fileSystemPath?: string; 
-  public get fileSystemPath() {
-    return this.getStringAttribute('file_system_path');
-  }
-  public set fileSystemPath(value: string) {
-    this._fileSystemPath = value;
-  }
-  public resetFileSystemPath() {
-    this._fileSystemPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileSystemPathInput() {
-    return this._fileSystemPath;
-  }
+  return sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfigToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig {
   /**
@@ -230,120 +121,11 @@ export interface SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLu
 }
 
 export function sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_system_id: cdktn.stringToTerraform(struct!.fileSystemId),
-    file_system_path: cdktn.stringToTerraform(struct!.fileSystemPath),
-  }
+  return sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfigToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_system_id: {
-      value: cdktn.stringToHclTerraform(struct!.fileSystemId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_system_path: {
-      value: cdktn.stringToHclTerraform(struct!.fileSystemPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileSystemId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileSystemId = this._fileSystemId;
-    }
-    if (this._fileSystemPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileSystemPath = this._fileSystemPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fileSystemId = undefined;
-      this._fileSystemPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fileSystemId = value.fileSystemId;
-      this._fileSystemPath = value.fileSystemPath;
-    }
-  }
-
-  // file_system_id - computed: true, optional: true, required: false
-  private _fileSystemId?: string; 
-  public get fileSystemId() {
-    return this.getStringAttribute('file_system_id');
-  }
-  public set fileSystemId(value: string) {
-    this._fileSystemId = value;
-  }
-  public resetFileSystemId() {
-    this._fileSystemId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileSystemIdInput() {
-    return this._fileSystemId;
-  }
-
-  // file_system_path - computed: true, optional: true, required: false
-  private _fileSystemPath?: string; 
-  public get fileSystemPath() {
-    return this.getStringAttribute('file_system_path');
-  }
-  public set fileSystemPath(value: string) {
-    this._fileSystemPath = value;
-  }
-  public resetFileSystemPath() {
-    this._fileSystemPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileSystemPathInput() {
-    return this._fileSystemPath;
-  }
+  return sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfigToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfig {
   /**
@@ -357,120 +139,11 @@ export interface SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3Fil
 }
 
 export function sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfigToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    mount_path: cdktn.stringToTerraform(struct!.mountPath),
-    s3_uri: cdktn.stringToTerraform(struct!.s3Uri),
-  }
+  return sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsS3FileSystemConfigToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfigToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    mount_path: {
-      value: cdktn.stringToHclTerraform(struct!.mountPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s3_uri: {
-      value: cdktn.stringToHclTerraform(struct!.s3Uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._mountPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mountPath = this._mountPath;
-    }
-    if (this._s3Uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Uri = this._s3Uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._mountPath = undefined;
-      this._s3Uri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._mountPath = value.mountPath;
-      this._s3Uri = value.s3Uri;
-    }
-  }
-
-  // mount_path - computed: true, optional: true, required: false
-  private _mountPath?: string; 
-  public get mountPath() {
-    return this.getStringAttribute('mount_path');
-  }
-  public set mountPath(value: string) {
-    this._mountPath = value;
-  }
-  public resetMountPath() {
-    this._mountPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mountPathInput() {
-    return this._mountPath;
-  }
-
-  // s3_uri - computed: true, optional: true, required: false
-  private _s3Uri?: string; 
-  public get s3Uri() {
-    return this.getStringAttribute('s3_uri');
-  }
-  public set s3Uri(value: string) {
-    this._s3Uri = value;
-  }
-  public resetS3Uri() {
-    this._s3Uri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3UriInput() {
-    return this._s3Uri;
-  }
+  return sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsS3FileSystemConfigToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigs {
   /**
@@ -488,171 +161,11 @@ export interface SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigs {
 }
 
 export function sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    efs_file_system_config: sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfigToTerraform(struct!.efsFileSystemConfig),
-    fsx_lustre_file_system_config: sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigToTerraform(struct!.fsxLustreFileSystemConfig),
-    s3_file_system_config: sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfigToTerraform(struct!.s3FileSystemConfig),
-  }
+  return sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    efs_file_system_config: {
-      value: sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfigToHclTerraform(struct!.efsFileSystemConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfig",
-    },
-    fsx_lustre_file_system_config: {
-      value: sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigToHclTerraform(struct!.fsxLustreFileSystemConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig",
-    },
-    s3_file_system_config: {
-      value: sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfigToHclTerraform(struct!.s3FileSystemConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfig",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._efsFileSystemConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.efsFileSystemConfig = this._efsFileSystemConfig?.internalValue;
-    }
-    if (this._fsxLustreFileSystemConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fsxLustreFileSystemConfig = this._fsxLustreFileSystemConfig?.internalValue;
-    }
-    if (this._s3FileSystemConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3FileSystemConfig = this._s3FileSystemConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._efsFileSystemConfig.internalValue = undefined;
-      this._fsxLustreFileSystemConfig.internalValue = undefined;
-      this._s3FileSystemConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._efsFileSystemConfig.internalValue = value.efsFileSystemConfig;
-      this._fsxLustreFileSystemConfig.internalValue = value.fsxLustreFileSystemConfig;
-      this._s3FileSystemConfig.internalValue = value.s3FileSystemConfig;
-    }
-  }
-
-  // efs_file_system_config - computed: true, optional: true, required: false
-  private _efsFileSystemConfig = new SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfigOutputReference(this, "efs_file_system_config");
-  public get efsFileSystemConfig() {
-    return this._efsFileSystemConfig;
-  }
-  public putEfsFileSystemConfig(value: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsEfsFileSystemConfig) {
-    this._efsFileSystemConfig.internalValue = value;
-  }
-  public resetEfsFileSystemConfig() {
-    this._efsFileSystemConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get efsFileSystemConfigInput() {
-    return this._efsFileSystemConfig.internalValue;
-  }
-
-  // fsx_lustre_file_system_config - computed: true, optional: true, required: false
-  private _fsxLustreFileSystemConfig = new SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigOutputReference(this, "fsx_lustre_file_system_config");
-  public get fsxLustreFileSystemConfig() {
-    return this._fsxLustreFileSystemConfig;
-  }
-  public putFsxLustreFileSystemConfig(value: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig) {
-    this._fsxLustreFileSystemConfig.internalValue = value;
-  }
-  public resetFsxLustreFileSystemConfig() {
-    this._fsxLustreFileSystemConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fsxLustreFileSystemConfigInput() {
-    return this._fsxLustreFileSystemConfig.internalValue;
-  }
-
-  // s3_file_system_config - computed: true, optional: true, required: false
-  private _s3FileSystemConfig = new SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfigOutputReference(this, "s3_file_system_config");
-  public get s3FileSystemConfig() {
-    return this._s3FileSystemConfig;
-  }
-  public putS3FileSystemConfig(value: SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsS3FileSystemConfig) {
-    this._s3FileSystemConfig.internalValue = value;
-  }
-  public resetS3FileSystemConfig() {
-    this._s3FileSystemConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3FileSystemConfigInput() {
-    return this._s3FileSystemConfig.internalValue;
-  }
-}
-
-export class SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsList extends cdktn.ComplexList {
-  public internalValue? : SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsOutputReference {
-    return new SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsCustomPosixUserConfig {
   /**
@@ -666,120 +179,11 @@ export interface SagemakerDomainDefaultSpaceSettingsCustomPosixUserConfig {
 }
 
 export function sagemakerDomainDefaultSpaceSettingsCustomPosixUserConfigToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsCustomPosixUserConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    gid: cdktn.numberToTerraform(struct!.gid),
-    uid: cdktn.numberToTerraform(struct!.uid),
-  }
+  return sagemakerDomainDefaultUserSettingsCustomPosixUserConfigToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsCustomPosixUserConfigToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsCustomPosixUserConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    gid: {
-      value: cdktn.numberToHclTerraform(struct!.gid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    uid: {
-      value: cdktn.numberToHclTerraform(struct!.uid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsCustomPosixUserConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsCustomPosixUserConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._gid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gid = this._gid;
-    }
-    if (this._uid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uid = this._uid;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsCustomPosixUserConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._gid = undefined;
-      this._uid = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._gid = value.gid;
-      this._uid = value.uid;
-    }
-  }
-
-  // gid - computed: true, optional: true, required: false
-  private _gid?: number; 
-  public get gid() {
-    return this.getNumberAttribute('gid');
-  }
-  public set gid(value: number) {
-    this._gid = value;
-  }
-  public resetGid() {
-    this._gid = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gidInput() {
-    return this._gid;
-  }
-
-  // uid - computed: true, optional: true, required: false
-  private _uid?: number; 
-  public get uid() {
-    return this.getNumberAttribute('uid');
-  }
-  public set uid(value: number) {
-    this._uid = value;
-  }
-  public resetUid() {
-    this._uid = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uidInput() {
-    return this._uid;
-  }
+  return sagemakerDomainDefaultUserSettingsCustomPosixUserConfigToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings {
   /**
@@ -809,178 +213,11 @@ export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLife
 }
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    idle_timeout_in_minutes: cdktn.numberToTerraform(struct!.idleTimeoutInMinutes),
-    lifecycle_management: cdktn.stringToTerraform(struct!.lifecycleManagement),
-    max_idle_timeout_in_minutes: cdktn.numberToTerraform(struct!.maxIdleTimeoutInMinutes),
-    min_idle_timeout_in_minutes: cdktn.numberToTerraform(struct!.minIdleTimeoutInMinutes),
-  }
+  return sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    idle_timeout_in_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.idleTimeoutInMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    lifecycle_management: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleManagement),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    max_idle_timeout_in_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.maxIdleTimeoutInMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_idle_timeout_in_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minIdleTimeoutInMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._idleTimeoutInMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.idleTimeoutInMinutes = this._idleTimeoutInMinutes;
-    }
-    if (this._lifecycleManagement !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleManagement = this._lifecycleManagement;
-    }
-    if (this._maxIdleTimeoutInMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxIdleTimeoutInMinutes = this._maxIdleTimeoutInMinutes;
-    }
-    if (this._minIdleTimeoutInMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minIdleTimeoutInMinutes = this._minIdleTimeoutInMinutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._idleTimeoutInMinutes = undefined;
-      this._lifecycleManagement = undefined;
-      this._maxIdleTimeoutInMinutes = undefined;
-      this._minIdleTimeoutInMinutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._idleTimeoutInMinutes = value.idleTimeoutInMinutes;
-      this._lifecycleManagement = value.lifecycleManagement;
-      this._maxIdleTimeoutInMinutes = value.maxIdleTimeoutInMinutes;
-      this._minIdleTimeoutInMinutes = value.minIdleTimeoutInMinutes;
-    }
-  }
-
-  // idle_timeout_in_minutes - computed: true, optional: true, required: false
-  private _idleTimeoutInMinutes?: number; 
-  public get idleTimeoutInMinutes() {
-    return this.getNumberAttribute('idle_timeout_in_minutes');
-  }
-  public set idleTimeoutInMinutes(value: number) {
-    this._idleTimeoutInMinutes = value;
-  }
-  public resetIdleTimeoutInMinutes() {
-    this._idleTimeoutInMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idleTimeoutInMinutesInput() {
-    return this._idleTimeoutInMinutes;
-  }
-
-  // lifecycle_management - computed: true, optional: true, required: false
-  private _lifecycleManagement?: string; 
-  public get lifecycleManagement() {
-    return this.getStringAttribute('lifecycle_management');
-  }
-  public set lifecycleManagement(value: string) {
-    this._lifecycleManagement = value;
-  }
-  public resetLifecycleManagement() {
-    this._lifecycleManagement = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleManagementInput() {
-    return this._lifecycleManagement;
-  }
-
-  // max_idle_timeout_in_minutes - computed: true, optional: true, required: false
-  private _maxIdleTimeoutInMinutes?: number; 
-  public get maxIdleTimeoutInMinutes() {
-    return this.getNumberAttribute('max_idle_timeout_in_minutes');
-  }
-  public set maxIdleTimeoutInMinutes(value: number) {
-    this._maxIdleTimeoutInMinutes = value;
-  }
-  public resetMaxIdleTimeoutInMinutes() {
-    this._maxIdleTimeoutInMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxIdleTimeoutInMinutesInput() {
-    return this._maxIdleTimeoutInMinutes;
-  }
-
-  // min_idle_timeout_in_minutes - computed: true, optional: true, required: false
-  private _minIdleTimeoutInMinutes?: number; 
-  public get minIdleTimeoutInMinutes() {
-    return this.getNumberAttribute('min_idle_timeout_in_minutes');
-  }
-  public set minIdleTimeoutInMinutes(value: number) {
-    this._minIdleTimeoutInMinutes = value;
-  }
-  public resetMinIdleTimeoutInMinutes() {
-    this._minIdleTimeoutInMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minIdleTimeoutInMinutesInput() {
-    return this._minIdleTimeoutInMinutes;
-  }
+  return sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement {
   /**
@@ -990,91 +227,11 @@ export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLife
 }
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    idle_settings: sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct!.idleSettings),
-  }
+  return sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    idle_settings: {
-      value: sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct!.idleSettings),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._idleSettings?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.idleSettings = this._idleSettings?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._idleSettings.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._idleSettings.internalValue = value.idleSettings;
-    }
-  }
-
-  // idle_settings - computed: true, optional: true, required: false
-  private _idleSettings = new SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsOutputReference(this, "idle_settings");
-  public get idleSettings() {
-    return this._idleSettings;
-  }
-  public putIdleSettings(value: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings) {
-    this._idleSettings.internalValue = value;
-  }
-  public resetIdleSettings() {
-    this._idleSettings.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idleSettingsInput() {
-    return this._idleSettings.internalValue;
-  }
+  return sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositories {
   /**
@@ -1086,113 +243,11 @@ export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRep
 }
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositoriesToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositories | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    repository_url: cdktn.stringToTerraform(struct!.repositoryUrl),
-  }
+  return sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCodeRepositoriesToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositoriesToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositories | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    repository_url: {
-      value: cdktn.stringToHclTerraform(struct!.repositoryUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositoriesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositories | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._repositoryUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.repositoryUrl = this._repositoryUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositories | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._repositoryUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._repositoryUrl = value.repositoryUrl;
-    }
-  }
-
-  // repository_url - computed: true, optional: true, required: false
-  private _repositoryUrl?: string; 
-  public get repositoryUrl() {
-    return this.getStringAttribute('repository_url');
-  }
-  public set repositoryUrl(value: string) {
-    this._repositoryUrl = value;
-  }
-  public resetRepositoryUrl() {
-    this._repositoryUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get repositoryUrlInput() {
-    return this._repositoryUrl;
-  }
-}
-
-export class SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositoriesList extends cdktn.ComplexList {
-  public internalValue? : SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositories[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositoriesOutputReference {
-    return new SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositoriesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCodeRepositoriesToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImages {
   /**
@@ -1216,171 +271,11 @@ export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomI
 }
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImagesToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    app_image_config_name: cdktn.stringToTerraform(struct!.appImageConfigName),
-    image_name: cdktn.stringToTerraform(struct!.imageName),
-    image_version_number: cdktn.numberToTerraform(struct!.imageVersionNumber),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImagesToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    app_image_config_name: {
-      value: cdktn.stringToHclTerraform(struct!.appImageConfigName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    image_name: {
-      value: cdktn.stringToHclTerraform(struct!.imageName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    image_version_number: {
-      value: cdktn.numberToHclTerraform(struct!.imageVersionNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImages | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appImageConfigName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appImageConfigName = this._appImageConfigName;
-    }
-    if (this._imageName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imageName = this._imageName;
-    }
-    if (this._imageVersionNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imageVersionNumber = this._imageVersionNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImages | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appImageConfigName = undefined;
-      this._imageName = undefined;
-      this._imageVersionNumber = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appImageConfigName = value.appImageConfigName;
-      this._imageName = value.imageName;
-      this._imageVersionNumber = value.imageVersionNumber;
-    }
-  }
-
-  // app_image_config_name - computed: true, optional: true, required: false
-  private _appImageConfigName?: string; 
-  public get appImageConfigName() {
-    return this.getStringAttribute('app_image_config_name');
-  }
-  public set appImageConfigName(value: string) {
-    this._appImageConfigName = value;
-  }
-  public resetAppImageConfigName() {
-    this._appImageConfigName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appImageConfigNameInput() {
-    return this._appImageConfigName;
-  }
-
-  // image_name - computed: true, optional: true, required: false
-  private _imageName?: string; 
-  public get imageName() {
-    return this.getStringAttribute('image_name');
-  }
-  public set imageName(value: string) {
-    this._imageName = value;
-  }
-  public resetImageName() {
-    this._imageName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageNameInput() {
-    return this._imageName;
-  }
-
-  // image_version_number - computed: true, optional: true, required: false
-  private _imageVersionNumber?: number; 
-  public get imageVersionNumber() {
-    return this.getNumberAttribute('image_version_number');
-  }
-  public set imageVersionNumber(value: number) {
-    this._imageVersionNumber = value;
-  }
-  public resetImageVersionNumber() {
-    this._imageVersionNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageVersionNumberInput() {
-    return this._imageVersionNumber;
-  }
-}
-
-export class SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImagesList extends cdktn.ComplexList {
-  public internalValue? : SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImages[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImagesOutputReference {
-    return new SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec {
   /**
@@ -1416,207 +311,11 @@ export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefault
 }
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    lifecycle_config_arn: cdktn.stringToTerraform(struct!.lifecycleConfigArn),
-    sage_maker_image_arn: cdktn.stringToTerraform(struct!.sageMakerImageArn),
-    sage_maker_image_version_arn: cdktn.stringToTerraform(struct!.sageMakerImageVersionArn),
-    training_plan_arn: cdktn.stringToTerraform(struct!.trainingPlanArn),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_version_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageVersionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    training_plan_arn: {
-      value: cdktn.stringToHclTerraform(struct!.trainingPlanArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._lifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArn = this._lifecycleConfigArn;
-    }
-    if (this._sageMakerImageArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageArn = this._sageMakerImageArn;
-    }
-    if (this._sageMakerImageVersionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageVersionArn = this._sageMakerImageVersionArn;
-    }
-    if (this._trainingPlanArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trainingPlanArn = this._trainingPlanArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceType = undefined;
-      this._lifecycleConfigArn = undefined;
-      this._sageMakerImageArn = undefined;
-      this._sageMakerImageVersionArn = undefined;
-      this._trainingPlanArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceType = value.instanceType;
-      this._lifecycleConfigArn = value.lifecycleConfigArn;
-      this._sageMakerImageArn = value.sageMakerImageArn;
-      this._sageMakerImageVersionArn = value.sageMakerImageVersionArn;
-      this._trainingPlanArn = value.trainingPlanArn;
-    }
-  }
-
-  // instance_type - computed: true, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // lifecycle_config_arn - computed: true, optional: true, required: false
-  private _lifecycleConfigArn?: string; 
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-  public set lifecycleConfigArn(value: string) {
-    this._lifecycleConfigArn = value;
-  }
-  public resetLifecycleConfigArn() {
-    this._lifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnInput() {
-    return this._lifecycleConfigArn;
-  }
-
-  // sage_maker_image_arn - computed: true, optional: true, required: false
-  private _sageMakerImageArn?: string; 
-  public get sageMakerImageArn() {
-    return this.getStringAttribute('sage_maker_image_arn');
-  }
-  public set sageMakerImageArn(value: string) {
-    this._sageMakerImageArn = value;
-  }
-  public resetSageMakerImageArn() {
-    this._sageMakerImageArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageArnInput() {
-    return this._sageMakerImageArn;
-  }
-
-  // sage_maker_image_version_arn - computed: true, optional: true, required: false
-  private _sageMakerImageVersionArn?: string; 
-  public get sageMakerImageVersionArn() {
-    return this.getStringAttribute('sage_maker_image_version_arn');
-  }
-  public set sageMakerImageVersionArn(value: string) {
-    this._sageMakerImageVersionArn = value;
-  }
-  public resetSageMakerImageVersionArn() {
-    this._sageMakerImageVersionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageVersionArnInput() {
-    return this._sageMakerImageVersionArn;
-  }
-
-  // training_plan_arn - computed: true, optional: true, required: false
-  private _trainingPlanArn?: string; 
-  public get trainingPlanArn() {
-    return this.getStringAttribute('training_plan_arn');
-  }
-  public set trainingPlanArn(value: string) {
-    this._trainingPlanArn = value;
-  }
-  public resetTrainingPlanArn() {
-    this._trainingPlanArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trainingPlanArnInput() {
-    return this._trainingPlanArn;
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettings {
   /**
@@ -1656,236 +355,11 @@ export interface SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettings {
 }
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    app_lifecycle_management: sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementToTerraform(struct!.appLifecycleManagement),
-    built_in_lifecycle_config_arn: cdktn.stringToTerraform(struct!.builtInLifecycleConfigArn),
-    code_repositories: cdktn.listMapper(sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositoriesToTerraform, false)(struct!.codeRepositories),
-    custom_images: cdktn.listMapper(sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImagesToTerraform, false)(struct!.customImages),
-    default_resource_spec: sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
-    lifecycle_config_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.lifecycleConfigArns),
-  }
+  return sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    app_lifecycle_management: {
-      value: sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementToHclTerraform(struct!.appLifecycleManagement),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement",
-    },
-    built_in_lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.builtInLifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    code_repositories: {
-      value: cdktn.listMapperHcl(sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositoriesToHclTerraform, false)(struct!.codeRepositories),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositoriesList",
-    },
-    custom_images: {
-      value: cdktn.listMapperHcl(sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImagesToHclTerraform, false)(struct!.customImages),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImagesList",
-    },
-    default_resource_spec: {
-      value: sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec",
-    },
-    lifecycle_config_arns: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.lifecycleConfigArns),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appLifecycleManagement?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appLifecycleManagement = this._appLifecycleManagement?.internalValue;
-    }
-    if (this._builtInLifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.builtInLifecycleConfigArn = this._builtInLifecycleConfigArn;
-    }
-    if (this._codeRepositories?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.codeRepositories = this._codeRepositories?.internalValue;
-    }
-    if (this._customImages?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customImages = this._customImages?.internalValue;
-    }
-    if (this._defaultResourceSpec?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultResourceSpec = this._defaultResourceSpec?.internalValue;
-    }
-    if (this._lifecycleConfigArns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArns = this._lifecycleConfigArns;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appLifecycleManagement.internalValue = undefined;
-      this._builtInLifecycleConfigArn = undefined;
-      this._codeRepositories.internalValue = undefined;
-      this._customImages.internalValue = undefined;
-      this._defaultResourceSpec.internalValue = undefined;
-      this._lifecycleConfigArns = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appLifecycleManagement.internalValue = value.appLifecycleManagement;
-      this._builtInLifecycleConfigArn = value.builtInLifecycleConfigArn;
-      this._codeRepositories.internalValue = value.codeRepositories;
-      this._customImages.internalValue = value.customImages;
-      this._defaultResourceSpec.internalValue = value.defaultResourceSpec;
-      this._lifecycleConfigArns = value.lifecycleConfigArns;
-    }
-  }
-
-  // app_lifecycle_management - computed: true, optional: true, required: false
-  private _appLifecycleManagement = new SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementOutputReference(this, "app_lifecycle_management");
-  public get appLifecycleManagement() {
-    return this._appLifecycleManagement;
-  }
-  public putAppLifecycleManagement(value: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement) {
-    this._appLifecycleManagement.internalValue = value;
-  }
-  public resetAppLifecycleManagement() {
-    this._appLifecycleManagement.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appLifecycleManagementInput() {
-    return this._appLifecycleManagement.internalValue;
-  }
-
-  // built_in_lifecycle_config_arn - computed: true, optional: true, required: false
-  private _builtInLifecycleConfigArn?: string; 
-  public get builtInLifecycleConfigArn() {
-    return this.getStringAttribute('built_in_lifecycle_config_arn');
-  }
-  public set builtInLifecycleConfigArn(value: string) {
-    this._builtInLifecycleConfigArn = value;
-  }
-  public resetBuiltInLifecycleConfigArn() {
-    this._builtInLifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get builtInLifecycleConfigArnInput() {
-    return this._builtInLifecycleConfigArn;
-  }
-
-  // code_repositories - computed: true, optional: true, required: false
-  private _codeRepositories = new SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositoriesList(this, "code_repositories", false);
-  public get codeRepositories() {
-    return this._codeRepositories;
-  }
-  public putCodeRepositories(value: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCodeRepositories[] | cdktn.IResolvable) {
-    this._codeRepositories.internalValue = value;
-  }
-  public resetCodeRepositories() {
-    this._codeRepositories.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get codeRepositoriesInput() {
-    return this._codeRepositories.internalValue;
-  }
-
-  // custom_images - computed: true, optional: true, required: false
-  private _customImages = new SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImagesList(this, "custom_images", false);
-  public get customImages() {
-    return this._customImages;
-  }
-  public putCustomImages(value: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsCustomImages[] | cdktn.IResolvable) {
-    this._customImages.internalValue = value;
-  }
-  public resetCustomImages() {
-    this._customImages.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customImagesInput() {
-    return this._customImages.internalValue;
-  }
-
-  // default_resource_spec - computed: true, optional: true, required: false
-  private _defaultResourceSpec = new SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
-  public get defaultResourceSpec() {
-    return this._defaultResourceSpec;
-  }
-  public putDefaultResourceSpec(value: SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec) {
-    this._defaultResourceSpec.internalValue = value;
-  }
-  public resetDefaultResourceSpec() {
-    this._defaultResourceSpec.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultResourceSpecInput() {
-    return this._defaultResourceSpec.internalValue;
-  }
-
-  // lifecycle_config_arns - computed: true, optional: true, required: false
-  private _lifecycleConfigArns?: string[]; 
-  public get lifecycleConfigArns() {
-    return this.getListAttribute('lifecycle_config_arns');
-  }
-  public set lifecycleConfigArns(value: string[]) {
-    this._lifecycleConfigArns = value;
-  }
-  public resetLifecycleConfigArns() {
-    this._lifecycleConfigArns = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnsInput() {
-    return this._lifecycleConfigArns;
-  }
+  return sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec {
   /**
@@ -1921,207 +395,11 @@ export interface SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefa
 }
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    lifecycle_config_arn: cdktn.stringToTerraform(struct!.lifecycleConfigArn),
-    sage_maker_image_arn: cdktn.stringToTerraform(struct!.sageMakerImageArn),
-    sage_maker_image_version_arn: cdktn.stringToTerraform(struct!.sageMakerImageVersionArn),
-    training_plan_arn: cdktn.stringToTerraform(struct!.trainingPlanArn),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_version_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageVersionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    training_plan_arn: {
-      value: cdktn.stringToHclTerraform(struct!.trainingPlanArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._lifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArn = this._lifecycleConfigArn;
-    }
-    if (this._sageMakerImageArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageArn = this._sageMakerImageArn;
-    }
-    if (this._sageMakerImageVersionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageVersionArn = this._sageMakerImageVersionArn;
-    }
-    if (this._trainingPlanArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trainingPlanArn = this._trainingPlanArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceType = undefined;
-      this._lifecycleConfigArn = undefined;
-      this._sageMakerImageArn = undefined;
-      this._sageMakerImageVersionArn = undefined;
-      this._trainingPlanArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceType = value.instanceType;
-      this._lifecycleConfigArn = value.lifecycleConfigArn;
-      this._sageMakerImageArn = value.sageMakerImageArn;
-      this._sageMakerImageVersionArn = value.sageMakerImageVersionArn;
-      this._trainingPlanArn = value.trainingPlanArn;
-    }
-  }
-
-  // instance_type - computed: true, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // lifecycle_config_arn - computed: true, optional: true, required: false
-  private _lifecycleConfigArn?: string; 
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-  public set lifecycleConfigArn(value: string) {
-    this._lifecycleConfigArn = value;
-  }
-  public resetLifecycleConfigArn() {
-    this._lifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnInput() {
-    return this._lifecycleConfigArn;
-  }
-
-  // sage_maker_image_arn - computed: true, optional: true, required: false
-  private _sageMakerImageArn?: string; 
-  public get sageMakerImageArn() {
-    return this.getStringAttribute('sage_maker_image_arn');
-  }
-  public set sageMakerImageArn(value: string) {
-    this._sageMakerImageArn = value;
-  }
-  public resetSageMakerImageArn() {
-    this._sageMakerImageArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageArnInput() {
-    return this._sageMakerImageArn;
-  }
-
-  // sage_maker_image_version_arn - computed: true, optional: true, required: false
-  private _sageMakerImageVersionArn?: string; 
-  public get sageMakerImageVersionArn() {
-    return this.getStringAttribute('sage_maker_image_version_arn');
-  }
-  public set sageMakerImageVersionArn(value: string) {
-    this._sageMakerImageVersionArn = value;
-  }
-  public resetSageMakerImageVersionArn() {
-    this._sageMakerImageVersionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageVersionArnInput() {
-    return this._sageMakerImageVersionArn;
-  }
-
-  // training_plan_arn - computed: true, optional: true, required: false
-  private _trainingPlanArn?: string; 
-  public get trainingPlanArn() {
-    return this.getStringAttribute('training_plan_arn');
-  }
-  public set trainingPlanArn(value: string) {
-    this._trainingPlanArn = value;
-  }
-  public resetTrainingPlanArn() {
-    this._trainingPlanArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trainingPlanArnInput() {
-    return this._trainingPlanArn;
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettings {
   /**
@@ -2137,120 +415,11 @@ export interface SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettings {
 }
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_resource_spec: sagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
-    lifecycle_config_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.lifecycleConfigArns),
-  }
+  return sagemakerDomainDefaultUserSettingsJupyterServerAppSettingsToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_resource_spec: {
-      value: sagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec",
-    },
-    lifecycle_config_arns: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.lifecycleConfigArns),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultResourceSpec?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultResourceSpec = this._defaultResourceSpec?.internalValue;
-    }
-    if (this._lifecycleConfigArns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArns = this._lifecycleConfigArns;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultResourceSpec.internalValue = undefined;
-      this._lifecycleConfigArns = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultResourceSpec.internalValue = value.defaultResourceSpec;
-      this._lifecycleConfigArns = value.lifecycleConfigArns;
-    }
-  }
-
-  // default_resource_spec - computed: true, optional: true, required: false
-  private _defaultResourceSpec = new SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
-  public get defaultResourceSpec() {
-    return this._defaultResourceSpec;
-  }
-  public putDefaultResourceSpec(value: SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec) {
-    this._defaultResourceSpec.internalValue = value;
-  }
-  public resetDefaultResourceSpec() {
-    this._defaultResourceSpec.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultResourceSpecInput() {
-    return this._defaultResourceSpec.internalValue;
-  }
-
-  // lifecycle_config_arns - computed: true, optional: true, required: false
-  private _lifecycleConfigArns?: string[]; 
-  public get lifecycleConfigArns() {
-    return this.getListAttribute('lifecycle_config_arns');
-  }
-  public set lifecycleConfigArns(value: string[]) {
-    this._lifecycleConfigArns = value;
-  }
-  public resetLifecycleConfigArns() {
-    this._lifecycleConfigArns = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnsInput() {
-    return this._lifecycleConfigArns;
-  }
+  return sagemakerDomainDefaultUserSettingsJupyterServerAppSettingsToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImages {
   /**
@@ -2274,171 +443,11 @@ export interface SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCust
 }
 
 export function sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImagesToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    app_image_config_name: cdktn.stringToTerraform(struct!.appImageConfigName),
-    image_name: cdktn.stringToTerraform(struct!.imageName),
-    image_version_number: cdktn.numberToTerraform(struct!.imageVersionNumber),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImagesToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    app_image_config_name: {
-      value: cdktn.stringToHclTerraform(struct!.appImageConfigName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    image_name: {
-      value: cdktn.stringToHclTerraform(struct!.imageName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    image_version_number: {
-      value: cdktn.numberToHclTerraform(struct!.imageVersionNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImages | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appImageConfigName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appImageConfigName = this._appImageConfigName;
-    }
-    if (this._imageName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imageName = this._imageName;
-    }
-    if (this._imageVersionNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imageVersionNumber = this._imageVersionNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImages | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appImageConfigName = undefined;
-      this._imageName = undefined;
-      this._imageVersionNumber = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appImageConfigName = value.appImageConfigName;
-      this._imageName = value.imageName;
-      this._imageVersionNumber = value.imageVersionNumber;
-    }
-  }
-
-  // app_image_config_name - computed: true, optional: true, required: false
-  private _appImageConfigName?: string; 
-  public get appImageConfigName() {
-    return this.getStringAttribute('app_image_config_name');
-  }
-  public set appImageConfigName(value: string) {
-    this._appImageConfigName = value;
-  }
-  public resetAppImageConfigName() {
-    this._appImageConfigName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appImageConfigNameInput() {
-    return this._appImageConfigName;
-  }
-
-  // image_name - computed: true, optional: true, required: false
-  private _imageName?: string; 
-  public get imageName() {
-    return this.getStringAttribute('image_name');
-  }
-  public set imageName(value: string) {
-    this._imageName = value;
-  }
-  public resetImageName() {
-    this._imageName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageNameInput() {
-    return this._imageName;
-  }
-
-  // image_version_number - computed: true, optional: true, required: false
-  private _imageVersionNumber?: number; 
-  public get imageVersionNumber() {
-    return this.getNumberAttribute('image_version_number');
-  }
-  public set imageVersionNumber(value: number) {
-    this._imageVersionNumber = value;
-  }
-  public resetImageVersionNumber() {
-    this._imageVersionNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageVersionNumberInput() {
-    return this._imageVersionNumber;
-  }
-}
-
-export class SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImagesList extends cdktn.ComplexList {
-  public internalValue? : SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImages[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImagesOutputReference {
-    return new SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec {
   /**
@@ -2474,207 +483,11 @@ export interface SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefa
 }
 
 export function sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    lifecycle_config_arn: cdktn.stringToTerraform(struct!.lifecycleConfigArn),
-    sage_maker_image_arn: cdktn.stringToTerraform(struct!.sageMakerImageArn),
-    sage_maker_image_version_arn: cdktn.stringToTerraform(struct!.sageMakerImageVersionArn),
-    training_plan_arn: cdktn.stringToTerraform(struct!.trainingPlanArn),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_version_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageVersionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    training_plan_arn: {
-      value: cdktn.stringToHclTerraform(struct!.trainingPlanArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._lifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArn = this._lifecycleConfigArn;
-    }
-    if (this._sageMakerImageArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageArn = this._sageMakerImageArn;
-    }
-    if (this._sageMakerImageVersionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageVersionArn = this._sageMakerImageVersionArn;
-    }
-    if (this._trainingPlanArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trainingPlanArn = this._trainingPlanArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceType = undefined;
-      this._lifecycleConfigArn = undefined;
-      this._sageMakerImageArn = undefined;
-      this._sageMakerImageVersionArn = undefined;
-      this._trainingPlanArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceType = value.instanceType;
-      this._lifecycleConfigArn = value.lifecycleConfigArn;
-      this._sageMakerImageArn = value.sageMakerImageArn;
-      this._sageMakerImageVersionArn = value.sageMakerImageVersionArn;
-      this._trainingPlanArn = value.trainingPlanArn;
-    }
-  }
-
-  // instance_type - computed: true, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // lifecycle_config_arn - computed: true, optional: true, required: false
-  private _lifecycleConfigArn?: string; 
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-  public set lifecycleConfigArn(value: string) {
-    this._lifecycleConfigArn = value;
-  }
-  public resetLifecycleConfigArn() {
-    this._lifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnInput() {
-    return this._lifecycleConfigArn;
-  }
-
-  // sage_maker_image_arn - computed: true, optional: true, required: false
-  private _sageMakerImageArn?: string; 
-  public get sageMakerImageArn() {
-    return this.getStringAttribute('sage_maker_image_arn');
-  }
-  public set sageMakerImageArn(value: string) {
-    this._sageMakerImageArn = value;
-  }
-  public resetSageMakerImageArn() {
-    this._sageMakerImageArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageArnInput() {
-    return this._sageMakerImageArn;
-  }
-
-  // sage_maker_image_version_arn - computed: true, optional: true, required: false
-  private _sageMakerImageVersionArn?: string; 
-  public get sageMakerImageVersionArn() {
-    return this.getStringAttribute('sage_maker_image_version_arn');
-  }
-  public set sageMakerImageVersionArn(value: string) {
-    this._sageMakerImageVersionArn = value;
-  }
-  public resetSageMakerImageVersionArn() {
-    this._sageMakerImageVersionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageVersionArnInput() {
-    return this._sageMakerImageVersionArn;
-  }
-
-  // training_plan_arn - computed: true, optional: true, required: false
-  private _trainingPlanArn?: string; 
-  public get trainingPlanArn() {
-    return this.getStringAttribute('training_plan_arn');
-  }
-  public set trainingPlanArn(value: string) {
-    this._trainingPlanArn = value;
-  }
-  public resetTrainingPlanArn() {
-    this._trainingPlanArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trainingPlanArnInput() {
-    return this._trainingPlanArn;
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettings {
   /**
@@ -2698,149 +511,11 @@ export interface SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettings {
 }
 
 export function sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    custom_images: cdktn.listMapper(sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImagesToTerraform, false)(struct!.customImages),
-    default_resource_spec: sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
-    lifecycle_config_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.lifecycleConfigArns),
-  }
+  return sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    custom_images: {
-      value: cdktn.listMapperHcl(sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImagesToHclTerraform, false)(struct!.customImages),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImagesList",
-    },
-    default_resource_spec: {
-      value: sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec",
-    },
-    lifecycle_config_arns: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.lifecycleConfigArns),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._customImages?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customImages = this._customImages?.internalValue;
-    }
-    if (this._defaultResourceSpec?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultResourceSpec = this._defaultResourceSpec?.internalValue;
-    }
-    if (this._lifecycleConfigArns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArns = this._lifecycleConfigArns;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._customImages.internalValue = undefined;
-      this._defaultResourceSpec.internalValue = undefined;
-      this._lifecycleConfigArns = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._customImages.internalValue = value.customImages;
-      this._defaultResourceSpec.internalValue = value.defaultResourceSpec;
-      this._lifecycleConfigArns = value.lifecycleConfigArns;
-    }
-  }
-
-  // custom_images - computed: true, optional: true, required: false
-  private _customImages = new SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImagesList(this, "custom_images", false);
-  public get customImages() {
-    return this._customImages;
-  }
-  public putCustomImages(value: SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsCustomImages[] | cdktn.IResolvable) {
-    this._customImages.internalValue = value;
-  }
-  public resetCustomImages() {
-    this._customImages.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customImagesInput() {
-    return this._customImages.internalValue;
-  }
-
-  // default_resource_spec - computed: true, optional: true, required: false
-  private _defaultResourceSpec = new SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
-  public get defaultResourceSpec() {
-    return this._defaultResourceSpec;
-  }
-  public putDefaultResourceSpec(value: SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec) {
-    this._defaultResourceSpec.internalValue = value;
-  }
-  public resetDefaultResourceSpec() {
-    this._defaultResourceSpec.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultResourceSpecInput() {
-    return this._defaultResourceSpec.internalValue;
-  }
-
-  // lifecycle_config_arns - computed: true, optional: true, required: false
-  private _lifecycleConfigArns?: string[]; 
-  public get lifecycleConfigArns() {
-    return this.getListAttribute('lifecycle_config_arns');
-  }
-  public set lifecycleConfigArns(value: string[]) {
-    this._lifecycleConfigArns = value;
-  }
-  public resetLifecycleConfigArns() {
-    this._lifecycleConfigArns = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnsInput() {
-    return this._lifecycleConfigArns;
-  }
+  return sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettings {
   /**
@@ -2858,120 +533,11 @@ export interface SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultE
 }
 
 export function sagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettingsToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_ebs_volume_size_in_gb: cdktn.numberToTerraform(struct!.defaultEbsVolumeSizeInGb),
-    maximum_ebs_volume_size_in_gb: cdktn.numberToTerraform(struct!.maximumEbsVolumeSizeInGb),
-  }
+  return sagemakerDomainDefaultUserSettingsSpaceStorageSettingsDefaultEbsStorageSettingsToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettingsToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_ebs_volume_size_in_gb: {
-      value: cdktn.numberToHclTerraform(struct!.defaultEbsVolumeSizeInGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    maximum_ebs_volume_size_in_gb: {
-      value: cdktn.numberToHclTerraform(struct!.maximumEbsVolumeSizeInGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultEbsVolumeSizeInGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultEbsVolumeSizeInGb = this._defaultEbsVolumeSizeInGb;
-    }
-    if (this._maximumEbsVolumeSizeInGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maximumEbsVolumeSizeInGb = this._maximumEbsVolumeSizeInGb;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultEbsVolumeSizeInGb = undefined;
-      this._maximumEbsVolumeSizeInGb = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultEbsVolumeSizeInGb = value.defaultEbsVolumeSizeInGb;
-      this._maximumEbsVolumeSizeInGb = value.maximumEbsVolumeSizeInGb;
-    }
-  }
-
-  // default_ebs_volume_size_in_gb - computed: true, optional: true, required: false
-  private _defaultEbsVolumeSizeInGb?: number; 
-  public get defaultEbsVolumeSizeInGb() {
-    return this.getNumberAttribute('default_ebs_volume_size_in_gb');
-  }
-  public set defaultEbsVolumeSizeInGb(value: number) {
-    this._defaultEbsVolumeSizeInGb = value;
-  }
-  public resetDefaultEbsVolumeSizeInGb() {
-    this._defaultEbsVolumeSizeInGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultEbsVolumeSizeInGbInput() {
-    return this._defaultEbsVolumeSizeInGb;
-  }
-
-  // maximum_ebs_volume_size_in_gb - computed: true, optional: true, required: false
-  private _maximumEbsVolumeSizeInGb?: number; 
-  public get maximumEbsVolumeSizeInGb() {
-    return this.getNumberAttribute('maximum_ebs_volume_size_in_gb');
-  }
-  public set maximumEbsVolumeSizeInGb(value: number) {
-    this._maximumEbsVolumeSizeInGb = value;
-  }
-  public resetMaximumEbsVolumeSizeInGb() {
-    this._maximumEbsVolumeSizeInGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maximumEbsVolumeSizeInGbInput() {
-    return this._maximumEbsVolumeSizeInGb;
-  }
+  return sagemakerDomainDefaultUserSettingsSpaceStorageSettingsDefaultEbsStorageSettingsToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettingsSpaceStorageSettings {
   /**
@@ -2983,91 +549,11 @@ export interface SagemakerDomainDefaultSpaceSettingsSpaceStorageSettings {
 }
 
 export function sagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsToTerraform(struct?: SagemakerDomainDefaultSpaceSettingsSpaceStorageSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_ebs_storage_settings: sagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettingsToTerraform(struct!.defaultEbsStorageSettings),
-  }
+  return sagemakerDomainDefaultUserSettingsSpaceStorageSettingsToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsToHclTerraform(struct?: SagemakerDomainDefaultSpaceSettingsSpaceStorageSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_ebs_storage_settings: {
-      value: sagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettingsToHclTerraform(struct!.defaultEbsStorageSettings),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettings",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultSpaceSettingsSpaceStorageSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultEbsStorageSettings?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultEbsStorageSettings = this._defaultEbsStorageSettings?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultSpaceSettingsSpaceStorageSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultEbsStorageSettings.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultEbsStorageSettings.internalValue = value.defaultEbsStorageSettings;
-    }
-  }
-
-  // default_ebs_storage_settings - computed: true, optional: true, required: false
-  private _defaultEbsStorageSettings = new SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettingsOutputReference(this, "default_ebs_storage_settings");
-  public get defaultEbsStorageSettings() {
-    return this._defaultEbsStorageSettings;
-  }
-  public putDefaultEbsStorageSettings(value: SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsDefaultEbsStorageSettings) {
-    this._defaultEbsStorageSettings.internalValue = value;
-  }
-  public resetDefaultEbsStorageSettings() {
-    this._defaultEbsStorageSettings.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultEbsStorageSettingsInput() {
-    return this._defaultEbsStorageSettings.internalValue;
-  }
+  return sagemakerDomainDefaultUserSettingsSpaceStorageSettingsToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultSpaceSettings {
   /**
@@ -3124,14 +610,14 @@ export function sagemakerDomainDefaultSpaceSettingsToTerraform(struct?: Sagemake
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    custom_file_system_configs: cdktn.listMapper(sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsToTerraform, false)(struct!.customFileSystemConfigs),
-    custom_posix_user_config: sagemakerDomainDefaultSpaceSettingsCustomPosixUserConfigToTerraform(struct!.customPosixUserConfig),
+    custom_file_system_configs: cdktn.listMapper(sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsToTerraform, false)(struct!.customFileSystemConfigs),
+    custom_posix_user_config: sagemakerDomainDefaultUserSettingsCustomPosixUserConfigToTerraform(struct!.customPosixUserConfig),
     execution_role: cdktn.stringToTerraform(struct!.executionRole),
-    jupyter_lab_app_settings: sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsToTerraform(struct!.jupyterLabAppSettings),
-    jupyter_server_app_settings: sagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsToTerraform(struct!.jupyterServerAppSettings),
-    kernel_gateway_app_settings: sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsToTerraform(struct!.kernelGatewayAppSettings),
+    jupyter_lab_app_settings: sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsToTerraform(struct!.jupyterLabAppSettings),
+    jupyter_server_app_settings: sagemakerDomainDefaultUserSettingsJupyterServerAppSettingsToTerraform(struct!.jupyterServerAppSettings),
+    kernel_gateway_app_settings: sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsToTerraform(struct!.kernelGatewayAppSettings),
     security_groups: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroups),
-    space_storage_settings: sagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsToTerraform(struct!.spaceStorageSettings),
+    space_storage_settings: sagemakerDomainDefaultUserSettingsSpaceStorageSettingsToTerraform(struct!.spaceStorageSettings),
   }
 }
 
@@ -3143,16 +629,16 @@ export function sagemakerDomainDefaultSpaceSettingsToHclTerraform(struct?: Sagem
   }
   const attrs = {
     custom_file_system_configs: {
-      value: cdktn.listMapperHcl(sagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsToHclTerraform, false)(struct!.customFileSystemConfigs),
+      value: cdktn.listMapperHcl(sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsToHclTerraform, false)(struct!.customFileSystemConfigs),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsList",
+      storageClassType: "SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsList",
     },
     custom_posix_user_config: {
-      value: sagemakerDomainDefaultSpaceSettingsCustomPosixUserConfigToHclTerraform(struct!.customPosixUserConfig),
+      value: sagemakerDomainDefaultUserSettingsCustomPosixUserConfigToHclTerraform(struct!.customPosixUserConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsCustomPosixUserConfig",
+      storageClassType: "SagemakerDomainDefaultUserSettingsCustomPosixUserConfig",
     },
     execution_role: {
       value: cdktn.stringToHclTerraform(struct!.executionRole),
@@ -3161,22 +647,22 @@ export function sagemakerDomainDefaultSpaceSettingsToHclTerraform(struct?: Sagem
       storageClassType: "string",
     },
     jupyter_lab_app_settings: {
-      value: sagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsToHclTerraform(struct!.jupyterLabAppSettings),
+      value: sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsToHclTerraform(struct!.jupyterLabAppSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettings",
+      storageClassType: "SagemakerDomainDefaultUserSettingsJupyterLabAppSettings",
     },
     jupyter_server_app_settings: {
-      value: sagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsToHclTerraform(struct!.jupyterServerAppSettings),
+      value: sagemakerDomainDefaultUserSettingsJupyterServerAppSettingsToHclTerraform(struct!.jupyterServerAppSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettings",
+      storageClassType: "SagemakerDomainDefaultUserSettingsJupyterServerAppSettings",
     },
     kernel_gateway_app_settings: {
-      value: sagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsToHclTerraform(struct!.kernelGatewayAppSettings),
+      value: sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsToHclTerraform(struct!.kernelGatewayAppSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettings",
+      storageClassType: "SagemakerDomainDefaultUserSettingsKernelGatewayAppSettings",
     },
     security_groups: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.securityGroups),
@@ -3185,10 +671,10 @@ export function sagemakerDomainDefaultSpaceSettingsToHclTerraform(struct?: Sagem
       storageClassType: "stringList",
     },
     space_storage_settings: {
-      value: sagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsToHclTerraform(struct!.spaceStorageSettings),
+      value: sagemakerDomainDefaultUserSettingsSpaceStorageSettingsToHclTerraform(struct!.spaceStorageSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDefaultSpaceSettingsSpaceStorageSettings",
+      storageClassType: "SagemakerDomainDefaultUserSettingsSpaceStorageSettings",
     },
   };
 
@@ -3281,7 +767,7 @@ export class SagemakerDomainDefaultSpaceSettingsOutputReference extends cdktn.Co
   }
 
   // custom_file_system_configs - computed: true, optional: true, required: false
-  private _customFileSystemConfigs = new SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigsList(this, "custom_file_system_configs", false);
+  private _customFileSystemConfigs = new SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsList(this, "custom_file_system_configs", false);
   public get customFileSystemConfigs() {
     return this._customFileSystemConfigs;
   }
@@ -3292,12 +778,12 @@ export class SagemakerDomainDefaultSpaceSettingsOutputReference extends cdktn.Co
     this._customFileSystemConfigs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customFileSystemConfigsInput() {
+  public get customFileSystemConfigsInput(): SagemakerDomainDefaultSpaceSettingsCustomFileSystemConfigs[] | cdktn.IResolvable | undefined {
     return this._customFileSystemConfigs.internalValue;
   }
 
   // custom_posix_user_config - computed: true, optional: true, required: false
-  private _customPosixUserConfig = new SagemakerDomainDefaultSpaceSettingsCustomPosixUserConfigOutputReference(this, "custom_posix_user_config");
+  private _customPosixUserConfig = new SagemakerDomainDefaultUserSettingsCustomPosixUserConfigOutputReference(this, "custom_posix_user_config");
   public get customPosixUserConfig() {
     return this._customPosixUserConfig;
   }
@@ -3308,7 +794,7 @@ export class SagemakerDomainDefaultSpaceSettingsOutputReference extends cdktn.Co
     this._customPosixUserConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customPosixUserConfigInput() {
+  public get customPosixUserConfigInput(): SagemakerDomainDefaultSpaceSettingsCustomPosixUserConfig | cdktn.IResolvable | undefined {
     return this._customPosixUserConfig.internalValue;
   }
 
@@ -3329,7 +815,7 @@ export class SagemakerDomainDefaultSpaceSettingsOutputReference extends cdktn.Co
   }
 
   // jupyter_lab_app_settings - computed: true, optional: true, required: false
-  private _jupyterLabAppSettings = new SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettingsOutputReference(this, "jupyter_lab_app_settings");
+  private _jupyterLabAppSettings = new SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsOutputReference(this, "jupyter_lab_app_settings");
   public get jupyterLabAppSettings() {
     return this._jupyterLabAppSettings;
   }
@@ -3340,12 +826,12 @@ export class SagemakerDomainDefaultSpaceSettingsOutputReference extends cdktn.Co
     this._jupyterLabAppSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get jupyterLabAppSettingsInput() {
+  public get jupyterLabAppSettingsInput(): SagemakerDomainDefaultSpaceSettingsJupyterLabAppSettings | cdktn.IResolvable | undefined {
     return this._jupyterLabAppSettings.internalValue;
   }
 
   // jupyter_server_app_settings - computed: true, optional: true, required: false
-  private _jupyterServerAppSettings = new SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettingsOutputReference(this, "jupyter_server_app_settings");
+  private _jupyterServerAppSettings = new SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsOutputReference(this, "jupyter_server_app_settings");
   public get jupyterServerAppSettings() {
     return this._jupyterServerAppSettings;
   }
@@ -3356,12 +842,12 @@ export class SagemakerDomainDefaultSpaceSettingsOutputReference extends cdktn.Co
     this._jupyterServerAppSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get jupyterServerAppSettingsInput() {
+  public get jupyterServerAppSettingsInput(): SagemakerDomainDefaultSpaceSettingsJupyterServerAppSettings | cdktn.IResolvable | undefined {
     return this._jupyterServerAppSettings.internalValue;
   }
 
   // kernel_gateway_app_settings - computed: true, optional: true, required: false
-  private _kernelGatewayAppSettings = new SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettingsOutputReference(this, "kernel_gateway_app_settings");
+  private _kernelGatewayAppSettings = new SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsOutputReference(this, "kernel_gateway_app_settings");
   public get kernelGatewayAppSettings() {
     return this._kernelGatewayAppSettings;
   }
@@ -3372,7 +858,7 @@ export class SagemakerDomainDefaultSpaceSettingsOutputReference extends cdktn.Co
     this._kernelGatewayAppSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get kernelGatewayAppSettingsInput() {
+  public get kernelGatewayAppSettingsInput(): SagemakerDomainDefaultSpaceSettingsKernelGatewayAppSettings | cdktn.IResolvable | undefined {
     return this._kernelGatewayAppSettings.internalValue;
   }
 
@@ -3393,7 +879,7 @@ export class SagemakerDomainDefaultSpaceSettingsOutputReference extends cdktn.Co
   }
 
   // space_storage_settings - computed: true, optional: true, required: false
-  private _spaceStorageSettings = new SagemakerDomainDefaultSpaceSettingsSpaceStorageSettingsOutputReference(this, "space_storage_settings");
+  private _spaceStorageSettings = new SagemakerDomainDefaultUserSettingsSpaceStorageSettingsOutputReference(this, "space_storage_settings");
   public get spaceStorageSettings() {
     return this._spaceStorageSettings;
   }
@@ -3404,7 +890,7 @@ export class SagemakerDomainDefaultSpaceSettingsOutputReference extends cdktn.Co
     this._spaceStorageSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get spaceStorageSettingsInput() {
+  public get spaceStorageSettingsInput(): SagemakerDomainDefaultSpaceSettingsSpaceStorageSettings | cdktn.IResolvable | undefined {
     return this._spaceStorageSettings.internalValue;
   }
 }
@@ -3725,171 +1211,11 @@ export interface SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomIm
 }
 
 export function sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImagesToTerraform(struct?: SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    app_image_config_name: cdktn.stringToTerraform(struct!.appImageConfigName),
-    image_name: cdktn.stringToTerraform(struct!.imageName),
-    image_version_number: cdktn.numberToTerraform(struct!.imageVersionNumber),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImagesToHclTerraform(struct?: SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    app_image_config_name: {
-      value: cdktn.stringToHclTerraform(struct!.appImageConfigName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    image_name: {
-      value: cdktn.stringToHclTerraform(struct!.imageName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    image_version_number: {
-      value: cdktn.numberToHclTerraform(struct!.imageVersionNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImages | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appImageConfigName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appImageConfigName = this._appImageConfigName;
-    }
-    if (this._imageName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imageName = this._imageName;
-    }
-    if (this._imageVersionNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imageVersionNumber = this._imageVersionNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImages | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appImageConfigName = undefined;
-      this._imageName = undefined;
-      this._imageVersionNumber = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appImageConfigName = value.appImageConfigName;
-      this._imageName = value.imageName;
-      this._imageVersionNumber = value.imageVersionNumber;
-    }
-  }
-
-  // app_image_config_name - computed: true, optional: true, required: false
-  private _appImageConfigName?: string; 
-  public get appImageConfigName() {
-    return this.getStringAttribute('app_image_config_name');
-  }
-  public set appImageConfigName(value: string) {
-    this._appImageConfigName = value;
-  }
-  public resetAppImageConfigName() {
-    this._appImageConfigName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appImageConfigNameInput() {
-    return this._appImageConfigName;
-  }
-
-  // image_name - computed: true, optional: true, required: false
-  private _imageName?: string; 
-  public get imageName() {
-    return this.getStringAttribute('image_name');
-  }
-  public set imageName(value: string) {
-    this._imageName = value;
-  }
-  public resetImageName() {
-    this._imageName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageNameInput() {
-    return this._imageName;
-  }
-
-  // image_version_number - computed: true, optional: true, required: false
-  private _imageVersionNumber?: number; 
-  public get imageVersionNumber() {
-    return this.getNumberAttribute('image_version_number');
-  }
-  public set imageVersionNumber(value: number) {
-    this._imageVersionNumber = value;
-  }
-  public resetImageVersionNumber() {
-    this._imageVersionNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageVersionNumberInput() {
-    return this._imageVersionNumber;
-  }
-}
-
-export class SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImagesList extends cdktn.ComplexList {
-  public internalValue? : SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImages[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImagesOutputReference {
-    return new SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpec {
   /**
@@ -3925,207 +1251,11 @@ export interface SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultR
 }
 
 export function sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    lifecycle_config_arn: cdktn.stringToTerraform(struct!.lifecycleConfigArn),
-    sage_maker_image_arn: cdktn.stringToTerraform(struct!.sageMakerImageArn),
-    sage_maker_image_version_arn: cdktn.stringToTerraform(struct!.sageMakerImageVersionArn),
-    training_plan_arn: cdktn.stringToTerraform(struct!.trainingPlanArn),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_version_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageVersionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    training_plan_arn: {
-      value: cdktn.stringToHclTerraform(struct!.trainingPlanArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._lifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArn = this._lifecycleConfigArn;
-    }
-    if (this._sageMakerImageArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageArn = this._sageMakerImageArn;
-    }
-    if (this._sageMakerImageVersionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageVersionArn = this._sageMakerImageVersionArn;
-    }
-    if (this._trainingPlanArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trainingPlanArn = this._trainingPlanArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceType = undefined;
-      this._lifecycleConfigArn = undefined;
-      this._sageMakerImageArn = undefined;
-      this._sageMakerImageVersionArn = undefined;
-      this._trainingPlanArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceType = value.instanceType;
-      this._lifecycleConfigArn = value.lifecycleConfigArn;
-      this._sageMakerImageArn = value.sageMakerImageArn;
-      this._sageMakerImageVersionArn = value.sageMakerImageVersionArn;
-      this._trainingPlanArn = value.trainingPlanArn;
-    }
-  }
-
-  // instance_type - computed: true, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // lifecycle_config_arn - computed: true, optional: true, required: false
-  private _lifecycleConfigArn?: string; 
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-  public set lifecycleConfigArn(value: string) {
-    this._lifecycleConfigArn = value;
-  }
-  public resetLifecycleConfigArn() {
-    this._lifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnInput() {
-    return this._lifecycleConfigArn;
-  }
-
-  // sage_maker_image_arn - computed: true, optional: true, required: false
-  private _sageMakerImageArn?: string; 
-  public get sageMakerImageArn() {
-    return this.getStringAttribute('sage_maker_image_arn');
-  }
-  public set sageMakerImageArn(value: string) {
-    this._sageMakerImageArn = value;
-  }
-  public resetSageMakerImageArn() {
-    this._sageMakerImageArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageArnInput() {
-    return this._sageMakerImageArn;
-  }
-
-  // sage_maker_image_version_arn - computed: true, optional: true, required: false
-  private _sageMakerImageVersionArn?: string; 
-  public get sageMakerImageVersionArn() {
-    return this.getStringAttribute('sage_maker_image_version_arn');
-  }
-  public set sageMakerImageVersionArn(value: string) {
-    this._sageMakerImageVersionArn = value;
-  }
-  public resetSageMakerImageVersionArn() {
-    this._sageMakerImageVersionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageVersionArnInput() {
-    return this._sageMakerImageVersionArn;
-  }
-
-  // training_plan_arn - computed: true, optional: true, required: false
-  private _trainingPlanArn?: string; 
-  public get trainingPlanArn() {
-    return this.getStringAttribute('training_plan_arn');
-  }
-  public set trainingPlanArn(value: string) {
-    this._trainingPlanArn = value;
-  }
-  public resetTrainingPlanArn() {
-    this._trainingPlanArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trainingPlanArnInput() {
-    return this._trainingPlanArn;
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultUserSettingsCodeEditorAppSettings {
   /**
@@ -4166,8 +1296,8 @@ export function sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsToTerrafo
   return {
     app_lifecycle_management: sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementToTerraform(struct!.appLifecycleManagement),
     built_in_lifecycle_config_arn: cdktn.stringToTerraform(struct!.builtInLifecycleConfigArn),
-    custom_images: cdktn.listMapper(sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImagesToTerraform, false)(struct!.customImages),
-    default_resource_spec: sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
+    custom_images: cdktn.listMapper(sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToTerraform, false)(struct!.customImages),
+    default_resource_spec: sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
     lifecycle_config_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.lifecycleConfigArns),
   }
 }
@@ -4192,16 +1322,16 @@ export function sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsToHclTerr
       storageClassType: "string",
     },
     custom_images: {
-      value: cdktn.listMapperHcl(sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImagesToHclTerraform, false)(struct!.customImages),
+      value: cdktn.listMapperHcl(sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToHclTerraform, false)(struct!.customImages),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImagesList",
+      storageClassType: "SagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesList",
     },
     default_resource_spec: {
-      value: sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
+      value: sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpec",
+      storageClassType: "SagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpec",
     },
     lifecycle_config_arns: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.lifecycleConfigArns),
@@ -4314,7 +1444,7 @@ export class SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsOutputRefere
   }
 
   // custom_images - computed: true, optional: true, required: false
-  private _customImages = new SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImagesList(this, "custom_images", false);
+  private _customImages = new SagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesList(this, "custom_images", false);
   public get customImages() {
     return this._customImages;
   }
@@ -4325,12 +1455,12 @@ export class SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsOutputRefere
     this._customImages.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customImagesInput() {
+  public get customImagesInput(): SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsCustomImages[] | cdktn.IResolvable | undefined {
     return this._customImages.internalValue;
   }
 
   // default_resource_spec - computed: true, optional: true, required: false
-  private _defaultResourceSpec = new SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
+  private _defaultResourceSpec = new SagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
   public get defaultResourceSpec() {
     return this._defaultResourceSpec;
   }
@@ -4341,7 +1471,7 @@ export class SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsOutputRefere
     this._defaultResourceSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultResourceSpecInput() {
+  public get defaultResourceSpecInput(): SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
     return this._defaultResourceSpec.internalValue;
   }
 
@@ -4500,120 +1630,11 @@ export interface SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLus
 }
 
 export function sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigToTerraform(struct?: SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_system_id: cdktn.stringToTerraform(struct!.fileSystemId),
-    file_system_path: cdktn.stringToTerraform(struct!.fileSystemPath),
-  }
+  return sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfigToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigToHclTerraform(struct?: SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_system_id: {
-      value: cdktn.stringToHclTerraform(struct!.fileSystemId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_system_path: {
-      value: cdktn.stringToHclTerraform(struct!.fileSystemPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileSystemId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileSystemId = this._fileSystemId;
-    }
-    if (this._fileSystemPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileSystemPath = this._fileSystemPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fileSystemId = undefined;
-      this._fileSystemPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fileSystemId = value.fileSystemId;
-      this._fileSystemPath = value.fileSystemPath;
-    }
-  }
-
-  // file_system_id - computed: true, optional: true, required: false
-  private _fileSystemId?: string; 
-  public get fileSystemId() {
-    return this.getStringAttribute('file_system_id');
-  }
-  public set fileSystemId(value: string) {
-    this._fileSystemId = value;
-  }
-  public resetFileSystemId() {
-    this._fileSystemId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileSystemIdInput() {
-    return this._fileSystemId;
-  }
-
-  // file_system_path - computed: true, optional: true, required: false
-  private _fileSystemPath?: string; 
-  public get fileSystemPath() {
-    return this.getStringAttribute('file_system_path');
-  }
-  public set fileSystemPath(value: string) {
-    this._fileSystemPath = value;
-  }
-  public resetFileSystemPath() {
-    this._fileSystemPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileSystemPathInput() {
-    return this._fileSystemPath;
-  }
+  return sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfigToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsS3FileSystemConfig {
   /**
@@ -4764,7 +1785,7 @@ export function sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsToTerra
   }
   return {
     efs_file_system_config: sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfigToTerraform(struct!.efsFileSystemConfig),
-    fsx_lustre_file_system_config: sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigToTerraform(struct!.fsxLustreFileSystemConfig),
+    fsx_lustre_file_system_config: sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfigToTerraform(struct!.fsxLustreFileSystemConfig),
     s3_file_system_config: sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsS3FileSystemConfigToTerraform(struct!.s3FileSystemConfig),
   }
 }
@@ -4783,10 +1804,10 @@ export function sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsToHclTe
       storageClassType: "SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfig",
     },
     fsx_lustre_file_system_config: {
-      value: sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigToHclTerraform(struct!.fsxLustreFileSystemConfig),
+      value: sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfigToHclTerraform(struct!.fsxLustreFileSystemConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig",
+      storageClassType: "SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfig",
     },
     s3_file_system_config: {
       value: sagemakerDomainDefaultUserSettingsCustomFileSystemConfigsS3FileSystemConfigToHclTerraform(struct!.s3FileSystemConfig),
@@ -4873,7 +1894,7 @@ export class SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsOutputRefe
   }
 
   // fsx_lustre_file_system_config - computed: true, optional: true, required: false
-  private _fsxLustreFileSystemConfig = new SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigOutputReference(this, "fsx_lustre_file_system_config");
+  private _fsxLustreFileSystemConfig = new SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsEfsFileSystemConfigOutputReference(this, "fsx_lustre_file_system_config");
   public get fsxLustreFileSystemConfig() {
     return this._fsxLustreFileSystemConfig;
   }
@@ -4884,7 +1905,7 @@ export class SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsOutputRefe
     this._fsxLustreFileSystemConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fsxLustreFileSystemConfigInput() {
+  public get fsxLustreFileSystemConfigInput(): SagemakerDomainDefaultUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig | cdktn.IResolvable | undefined {
     return this._fsxLustreFileSystemConfig.internalValue;
   }
 
@@ -5079,178 +2100,11 @@ export interface SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifec
 }
 
 export function sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct?: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    idle_timeout_in_minutes: cdktn.numberToTerraform(struct!.idleTimeoutInMinutes),
-    lifecycle_management: cdktn.stringToTerraform(struct!.lifecycleManagement),
-    max_idle_timeout_in_minutes: cdktn.numberToTerraform(struct!.maxIdleTimeoutInMinutes),
-    min_idle_timeout_in_minutes: cdktn.numberToTerraform(struct!.minIdleTimeoutInMinutes),
-  }
+  return sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct?: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    idle_timeout_in_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.idleTimeoutInMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    lifecycle_management: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleManagement),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    max_idle_timeout_in_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.maxIdleTimeoutInMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_idle_timeout_in_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minIdleTimeoutInMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._idleTimeoutInMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.idleTimeoutInMinutes = this._idleTimeoutInMinutes;
-    }
-    if (this._lifecycleManagement !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleManagement = this._lifecycleManagement;
-    }
-    if (this._maxIdleTimeoutInMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxIdleTimeoutInMinutes = this._maxIdleTimeoutInMinutes;
-    }
-    if (this._minIdleTimeoutInMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minIdleTimeoutInMinutes = this._minIdleTimeoutInMinutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._idleTimeoutInMinutes = undefined;
-      this._lifecycleManagement = undefined;
-      this._maxIdleTimeoutInMinutes = undefined;
-      this._minIdleTimeoutInMinutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._idleTimeoutInMinutes = value.idleTimeoutInMinutes;
-      this._lifecycleManagement = value.lifecycleManagement;
-      this._maxIdleTimeoutInMinutes = value.maxIdleTimeoutInMinutes;
-      this._minIdleTimeoutInMinutes = value.minIdleTimeoutInMinutes;
-    }
-  }
-
-  // idle_timeout_in_minutes - computed: true, optional: true, required: false
-  private _idleTimeoutInMinutes?: number; 
-  public get idleTimeoutInMinutes() {
-    return this.getNumberAttribute('idle_timeout_in_minutes');
-  }
-  public set idleTimeoutInMinutes(value: number) {
-    this._idleTimeoutInMinutes = value;
-  }
-  public resetIdleTimeoutInMinutes() {
-    this._idleTimeoutInMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idleTimeoutInMinutesInput() {
-    return this._idleTimeoutInMinutes;
-  }
-
-  // lifecycle_management - computed: true, optional: true, required: false
-  private _lifecycleManagement?: string; 
-  public get lifecycleManagement() {
-    return this.getStringAttribute('lifecycle_management');
-  }
-  public set lifecycleManagement(value: string) {
-    this._lifecycleManagement = value;
-  }
-  public resetLifecycleManagement() {
-    this._lifecycleManagement = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleManagementInput() {
-    return this._lifecycleManagement;
-  }
-
-  // max_idle_timeout_in_minutes - computed: true, optional: true, required: false
-  private _maxIdleTimeoutInMinutes?: number; 
-  public get maxIdleTimeoutInMinutes() {
-    return this.getNumberAttribute('max_idle_timeout_in_minutes');
-  }
-  public set maxIdleTimeoutInMinutes(value: number) {
-    this._maxIdleTimeoutInMinutes = value;
-  }
-  public resetMaxIdleTimeoutInMinutes() {
-    this._maxIdleTimeoutInMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxIdleTimeoutInMinutesInput() {
-    return this._maxIdleTimeoutInMinutes;
-  }
-
-  // min_idle_timeout_in_minutes - computed: true, optional: true, required: false
-  private _minIdleTimeoutInMinutes?: number; 
-  public get minIdleTimeoutInMinutes() {
-    return this.getNumberAttribute('min_idle_timeout_in_minutes');
-  }
-  public set minIdleTimeoutInMinutes(value: number) {
-    this._minIdleTimeoutInMinutes = value;
-  }
-  public resetMinIdleTimeoutInMinutes() {
-    this._minIdleTimeoutInMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minIdleTimeoutInMinutesInput() {
-    return this._minIdleTimeoutInMinutes;
-  }
+  return sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagement {
   /**
@@ -5260,91 +2114,11 @@ export interface SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifec
 }
 
 export function sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementToTerraform(struct?: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagement | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    idle_settings: sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct!.idleSettings),
-  }
+  return sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementToHclTerraform(struct?: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagement | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    idle_settings: {
-      value: sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct!.idleSettings),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagement | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._idleSettings?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.idleSettings = this._idleSettings?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagement | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._idleSettings.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._idleSettings.internalValue = value.idleSettings;
-    }
-  }
-
-  // idle_settings - computed: true, optional: true, required: false
-  private _idleSettings = new SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsOutputReference(this, "idle_settings");
-  public get idleSettings() {
-    return this._idleSettings;
-  }
-  public putIdleSettings(value: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings) {
-    this._idleSettings.internalValue = value;
-  }
-  public resetIdleSettings() {
-    this._idleSettings.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idleSettingsInput() {
-    return this._idleSettings.internalValue;
-  }
+  return sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCodeRepositories {
   /**
@@ -5486,171 +2260,11 @@ export interface SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomIm
 }
 
 export function sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImagesToTerraform(struct?: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    app_image_config_name: cdktn.stringToTerraform(struct!.appImageConfigName),
-    image_name: cdktn.stringToTerraform(struct!.imageName),
-    image_version_number: cdktn.numberToTerraform(struct!.imageVersionNumber),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImagesToHclTerraform(struct?: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    app_image_config_name: {
-      value: cdktn.stringToHclTerraform(struct!.appImageConfigName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    image_name: {
-      value: cdktn.stringToHclTerraform(struct!.imageName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    image_version_number: {
-      value: cdktn.numberToHclTerraform(struct!.imageVersionNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImages | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appImageConfigName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appImageConfigName = this._appImageConfigName;
-    }
-    if (this._imageName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imageName = this._imageName;
-    }
-    if (this._imageVersionNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imageVersionNumber = this._imageVersionNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImages | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appImageConfigName = undefined;
-      this._imageName = undefined;
-      this._imageVersionNumber = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appImageConfigName = value.appImageConfigName;
-      this._imageName = value.imageName;
-      this._imageVersionNumber = value.imageVersionNumber;
-    }
-  }
-
-  // app_image_config_name - computed: true, optional: true, required: false
-  private _appImageConfigName?: string; 
-  public get appImageConfigName() {
-    return this.getStringAttribute('app_image_config_name');
-  }
-  public set appImageConfigName(value: string) {
-    this._appImageConfigName = value;
-  }
-  public resetAppImageConfigName() {
-    this._appImageConfigName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appImageConfigNameInput() {
-    return this._appImageConfigName;
-  }
-
-  // image_name - computed: true, optional: true, required: false
-  private _imageName?: string; 
-  public get imageName() {
-    return this.getStringAttribute('image_name');
-  }
-  public set imageName(value: string) {
-    this._imageName = value;
-  }
-  public resetImageName() {
-    this._imageName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageNameInput() {
-    return this._imageName;
-  }
-
-  // image_version_number - computed: true, optional: true, required: false
-  private _imageVersionNumber?: number; 
-  public get imageVersionNumber() {
-    return this.getNumberAttribute('image_version_number');
-  }
-  public set imageVersionNumber(value: number) {
-    this._imageVersionNumber = value;
-  }
-  public resetImageVersionNumber() {
-    this._imageVersionNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageVersionNumberInput() {
-    return this._imageVersionNumber;
-  }
-}
-
-export class SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImagesList extends cdktn.ComplexList {
-  public internalValue? : SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImages[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImagesOutputReference {
-    return new SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpec {
   /**
@@ -5686,207 +2300,11 @@ export interface SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultR
 }
 
 export function sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    lifecycle_config_arn: cdktn.stringToTerraform(struct!.lifecycleConfigArn),
-    sage_maker_image_arn: cdktn.stringToTerraform(struct!.sageMakerImageArn),
-    sage_maker_image_version_arn: cdktn.stringToTerraform(struct!.sageMakerImageVersionArn),
-    training_plan_arn: cdktn.stringToTerraform(struct!.trainingPlanArn),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_version_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageVersionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    training_plan_arn: {
-      value: cdktn.stringToHclTerraform(struct!.trainingPlanArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._lifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArn = this._lifecycleConfigArn;
-    }
-    if (this._sageMakerImageArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageArn = this._sageMakerImageArn;
-    }
-    if (this._sageMakerImageVersionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageVersionArn = this._sageMakerImageVersionArn;
-    }
-    if (this._trainingPlanArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trainingPlanArn = this._trainingPlanArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceType = undefined;
-      this._lifecycleConfigArn = undefined;
-      this._sageMakerImageArn = undefined;
-      this._sageMakerImageVersionArn = undefined;
-      this._trainingPlanArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceType = value.instanceType;
-      this._lifecycleConfigArn = value.lifecycleConfigArn;
-      this._sageMakerImageArn = value.sageMakerImageArn;
-      this._sageMakerImageVersionArn = value.sageMakerImageVersionArn;
-      this._trainingPlanArn = value.trainingPlanArn;
-    }
-  }
-
-  // instance_type - computed: true, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // lifecycle_config_arn - computed: true, optional: true, required: false
-  private _lifecycleConfigArn?: string; 
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-  public set lifecycleConfigArn(value: string) {
-    this._lifecycleConfigArn = value;
-  }
-  public resetLifecycleConfigArn() {
-    this._lifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnInput() {
-    return this._lifecycleConfigArn;
-  }
-
-  // sage_maker_image_arn - computed: true, optional: true, required: false
-  private _sageMakerImageArn?: string; 
-  public get sageMakerImageArn() {
-    return this.getStringAttribute('sage_maker_image_arn');
-  }
-  public set sageMakerImageArn(value: string) {
-    this._sageMakerImageArn = value;
-  }
-  public resetSageMakerImageArn() {
-    this._sageMakerImageArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageArnInput() {
-    return this._sageMakerImageArn;
-  }
-
-  // sage_maker_image_version_arn - computed: true, optional: true, required: false
-  private _sageMakerImageVersionArn?: string; 
-  public get sageMakerImageVersionArn() {
-    return this.getStringAttribute('sage_maker_image_version_arn');
-  }
-  public set sageMakerImageVersionArn(value: string) {
-    this._sageMakerImageVersionArn = value;
-  }
-  public resetSageMakerImageVersionArn() {
-    this._sageMakerImageVersionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageVersionArnInput() {
-    return this._sageMakerImageVersionArn;
-  }
-
-  // training_plan_arn - computed: true, optional: true, required: false
-  private _trainingPlanArn?: string; 
-  public get trainingPlanArn() {
-    return this.getStringAttribute('training_plan_arn');
-  }
-  public set trainingPlanArn(value: string) {
-    this._trainingPlanArn = value;
-  }
-  public resetTrainingPlanArn() {
-    this._trainingPlanArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trainingPlanArnInput() {
-    return this._trainingPlanArn;
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultUserSettingsJupyterLabAppSettings {
   /**
@@ -5931,11 +2349,11 @@ export function sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsToTerrafo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    app_lifecycle_management: sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementToTerraform(struct!.appLifecycleManagement),
+    app_lifecycle_management: sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementToTerraform(struct!.appLifecycleManagement),
     built_in_lifecycle_config_arn: cdktn.stringToTerraform(struct!.builtInLifecycleConfigArn),
     code_repositories: cdktn.listMapper(sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCodeRepositoriesToTerraform, false)(struct!.codeRepositories),
-    custom_images: cdktn.listMapper(sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImagesToTerraform, false)(struct!.customImages),
-    default_resource_spec: sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
+    custom_images: cdktn.listMapper(sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToTerraform, false)(struct!.customImages),
+    default_resource_spec: sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
     lifecycle_config_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.lifecycleConfigArns),
   }
 }
@@ -5948,10 +2366,10 @@ export function sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsToHclTerr
   }
   const attrs = {
     app_lifecycle_management: {
-      value: sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementToHclTerraform(struct!.appLifecycleManagement),
+      value: sagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementToHclTerraform(struct!.appLifecycleManagement),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagement",
+      storageClassType: "SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagement",
     },
     built_in_lifecycle_config_arn: {
       value: cdktn.stringToHclTerraform(struct!.builtInLifecycleConfigArn),
@@ -5966,16 +2384,16 @@ export function sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsToHclTerr
       storageClassType: "SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCodeRepositoriesList",
     },
     custom_images: {
-      value: cdktn.listMapperHcl(sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImagesToHclTerraform, false)(struct!.customImages),
+      value: cdktn.listMapperHcl(sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToHclTerraform, false)(struct!.customImages),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImagesList",
+      storageClassType: "SagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesList",
     },
     default_resource_spec: {
-      value: sagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
+      value: sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpec",
+      storageClassType: "SagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpec",
     },
     lifecycle_config_arns: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.lifecycleConfigArns),
@@ -6062,7 +2480,7 @@ export class SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsOutputRefere
   }
 
   // app_lifecycle_management - computed: true, optional: true, required: false
-  private _appLifecycleManagement = new SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagementOutputReference(this, "app_lifecycle_management");
+  private _appLifecycleManagement = new SagemakerDomainDefaultUserSettingsCodeEditorAppSettingsAppLifecycleManagementOutputReference(this, "app_lifecycle_management");
   public get appLifecycleManagement() {
     return this._appLifecycleManagement;
   }
@@ -6073,7 +2491,7 @@ export class SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsOutputRefere
     this._appLifecycleManagement.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get appLifecycleManagementInput() {
+  public get appLifecycleManagementInput(): SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsAppLifecycleManagement | cdktn.IResolvable | undefined {
     return this._appLifecycleManagement.internalValue;
   }
 
@@ -6110,7 +2528,7 @@ export class SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsOutputRefere
   }
 
   // custom_images - computed: true, optional: true, required: false
-  private _customImages = new SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImagesList(this, "custom_images", false);
+  private _customImages = new SagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesList(this, "custom_images", false);
   public get customImages() {
     return this._customImages;
   }
@@ -6121,12 +2539,12 @@ export class SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsOutputRefere
     this._customImages.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customImagesInput() {
+  public get customImagesInput(): SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsCustomImages[] | cdktn.IResolvable | undefined {
     return this._customImages.internalValue;
   }
 
   // default_resource_spec - computed: true, optional: true, required: false
-  private _defaultResourceSpec = new SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
+  private _defaultResourceSpec = new SagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
   public get defaultResourceSpec() {
     return this._defaultResourceSpec;
   }
@@ -6137,7 +2555,7 @@ export class SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsOutputRefere
     this._defaultResourceSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultResourceSpecInput() {
+  public get defaultResourceSpecInput(): SagemakerDomainDefaultUserSettingsJupyterLabAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
     return this._defaultResourceSpec.internalValue;
   }
 
@@ -6191,207 +2609,11 @@ export interface SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefau
 }
 
 export function sagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    lifecycle_config_arn: cdktn.stringToTerraform(struct!.lifecycleConfigArn),
-    sage_maker_image_arn: cdktn.stringToTerraform(struct!.sageMakerImageArn),
-    sage_maker_image_version_arn: cdktn.stringToTerraform(struct!.sageMakerImageVersionArn),
-    training_plan_arn: cdktn.stringToTerraform(struct!.trainingPlanArn),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_version_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageVersionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    training_plan_arn: {
-      value: cdktn.stringToHclTerraform(struct!.trainingPlanArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._lifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArn = this._lifecycleConfigArn;
-    }
-    if (this._sageMakerImageArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageArn = this._sageMakerImageArn;
-    }
-    if (this._sageMakerImageVersionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageVersionArn = this._sageMakerImageVersionArn;
-    }
-    if (this._trainingPlanArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trainingPlanArn = this._trainingPlanArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceType = undefined;
-      this._lifecycleConfigArn = undefined;
-      this._sageMakerImageArn = undefined;
-      this._sageMakerImageVersionArn = undefined;
-      this._trainingPlanArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceType = value.instanceType;
-      this._lifecycleConfigArn = value.lifecycleConfigArn;
-      this._sageMakerImageArn = value.sageMakerImageArn;
-      this._sageMakerImageVersionArn = value.sageMakerImageVersionArn;
-      this._trainingPlanArn = value.trainingPlanArn;
-    }
-  }
-
-  // instance_type - computed: true, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // lifecycle_config_arn - computed: true, optional: true, required: false
-  private _lifecycleConfigArn?: string; 
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-  public set lifecycleConfigArn(value: string) {
-    this._lifecycleConfigArn = value;
-  }
-  public resetLifecycleConfigArn() {
-    this._lifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnInput() {
-    return this._lifecycleConfigArn;
-  }
-
-  // sage_maker_image_arn - computed: true, optional: true, required: false
-  private _sageMakerImageArn?: string; 
-  public get sageMakerImageArn() {
-    return this.getStringAttribute('sage_maker_image_arn');
-  }
-  public set sageMakerImageArn(value: string) {
-    this._sageMakerImageArn = value;
-  }
-  public resetSageMakerImageArn() {
-    this._sageMakerImageArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageArnInput() {
-    return this._sageMakerImageArn;
-  }
-
-  // sage_maker_image_version_arn - computed: true, optional: true, required: false
-  private _sageMakerImageVersionArn?: string; 
-  public get sageMakerImageVersionArn() {
-    return this.getStringAttribute('sage_maker_image_version_arn');
-  }
-  public set sageMakerImageVersionArn(value: string) {
-    this._sageMakerImageVersionArn = value;
-  }
-  public resetSageMakerImageVersionArn() {
-    this._sageMakerImageVersionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageVersionArnInput() {
-    return this._sageMakerImageVersionArn;
-  }
-
-  // training_plan_arn - computed: true, optional: true, required: false
-  private _trainingPlanArn?: string; 
-  public get trainingPlanArn() {
-    return this.getStringAttribute('training_plan_arn');
-  }
-  public set trainingPlanArn(value: string) {
-    this._trainingPlanArn = value;
-  }
-  public resetTrainingPlanArn() {
-    this._trainingPlanArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trainingPlanArnInput() {
-    return this._trainingPlanArn;
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultUserSettingsJupyterServerAppSettings {
   /**
@@ -6412,7 +2634,7 @@ export function sagemakerDomainDefaultUserSettingsJupyterServerAppSettingsToTerr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    default_resource_spec: sagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
+    default_resource_spec: sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
     lifecycle_config_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.lifecycleConfigArns),
   }
 }
@@ -6425,10 +2647,10 @@ export function sagemakerDomainDefaultUserSettingsJupyterServerAppSettingsToHclT
   }
   const attrs = {
     default_resource_spec: {
-      value: sagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
+      value: sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpec",
+      storageClassType: "SagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpec",
     },
     lifecycle_config_arns: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.lifecycleConfigArns),
@@ -6491,7 +2713,7 @@ export class SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsOutputRef
   }
 
   // default_resource_spec - computed: true, optional: true, required: false
-  private _defaultResourceSpec = new SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
+  private _defaultResourceSpec = new SagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
   public get defaultResourceSpec() {
     return this._defaultResourceSpec;
   }
@@ -6502,7 +2724,7 @@ export class SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsOutputRef
     this._defaultResourceSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultResourceSpecInput() {
+  public get defaultResourceSpecInput(): SagemakerDomainDefaultUserSettingsJupyterServerAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
     return this._defaultResourceSpec.internalValue;
   }
 
@@ -6544,171 +2766,11 @@ export interface SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCusto
 }
 
 export function sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImagesToTerraform(struct?: SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    app_image_config_name: cdktn.stringToTerraform(struct!.appImageConfigName),
-    image_name: cdktn.stringToTerraform(struct!.imageName),
-    image_version_number: cdktn.numberToTerraform(struct!.imageVersionNumber),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImagesToHclTerraform(struct?: SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    app_image_config_name: {
-      value: cdktn.stringToHclTerraform(struct!.appImageConfigName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    image_name: {
-      value: cdktn.stringToHclTerraform(struct!.imageName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    image_version_number: {
-      value: cdktn.numberToHclTerraform(struct!.imageVersionNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImages | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appImageConfigName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appImageConfigName = this._appImageConfigName;
-    }
-    if (this._imageName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imageName = this._imageName;
-    }
-    if (this._imageVersionNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imageVersionNumber = this._imageVersionNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImages | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appImageConfigName = undefined;
-      this._imageName = undefined;
-      this._imageVersionNumber = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appImageConfigName = value.appImageConfigName;
-      this._imageName = value.imageName;
-      this._imageVersionNumber = value.imageVersionNumber;
-    }
-  }
-
-  // app_image_config_name - computed: true, optional: true, required: false
-  private _appImageConfigName?: string; 
-  public get appImageConfigName() {
-    return this.getStringAttribute('app_image_config_name');
-  }
-  public set appImageConfigName(value: string) {
-    this._appImageConfigName = value;
-  }
-  public resetAppImageConfigName() {
-    this._appImageConfigName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appImageConfigNameInput() {
-    return this._appImageConfigName;
-  }
-
-  // image_name - computed: true, optional: true, required: false
-  private _imageName?: string; 
-  public get imageName() {
-    return this.getStringAttribute('image_name');
-  }
-  public set imageName(value: string) {
-    this._imageName = value;
-  }
-  public resetImageName() {
-    this._imageName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageNameInput() {
-    return this._imageName;
-  }
-
-  // image_version_number - computed: true, optional: true, required: false
-  private _imageVersionNumber?: number; 
-  public get imageVersionNumber() {
-    return this.getNumberAttribute('image_version_number');
-  }
-  public set imageVersionNumber(value: number) {
-    this._imageVersionNumber = value;
-  }
-  public resetImageVersionNumber() {
-    this._imageVersionNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageVersionNumberInput() {
-    return this._imageVersionNumber;
-  }
-}
-
-export class SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImagesList extends cdktn.ComplexList {
-  public internalValue? : SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImages[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImagesOutputReference {
-    return new SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpec {
   /**
@@ -6744,207 +2806,11 @@ export interface SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefau
 }
 
 export function sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    lifecycle_config_arn: cdktn.stringToTerraform(struct!.lifecycleConfigArn),
-    sage_maker_image_arn: cdktn.stringToTerraform(struct!.sageMakerImageArn),
-    sage_maker_image_version_arn: cdktn.stringToTerraform(struct!.sageMakerImageVersionArn),
-    training_plan_arn: cdktn.stringToTerraform(struct!.trainingPlanArn),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct);
 }
-
 
 export function sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_version_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageVersionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    training_plan_arn: {
-      value: cdktn.stringToHclTerraform(struct!.trainingPlanArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._lifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArn = this._lifecycleConfigArn;
-    }
-    if (this._sageMakerImageArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageArn = this._sageMakerImageArn;
-    }
-    if (this._sageMakerImageVersionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageVersionArn = this._sageMakerImageVersionArn;
-    }
-    if (this._trainingPlanArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trainingPlanArn = this._trainingPlanArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceType = undefined;
-      this._lifecycleConfigArn = undefined;
-      this._sageMakerImageArn = undefined;
-      this._sageMakerImageVersionArn = undefined;
-      this._trainingPlanArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceType = value.instanceType;
-      this._lifecycleConfigArn = value.lifecycleConfigArn;
-      this._sageMakerImageArn = value.sageMakerImageArn;
-      this._sageMakerImageVersionArn = value.sageMakerImageVersionArn;
-      this._trainingPlanArn = value.trainingPlanArn;
-    }
-  }
-
-  // instance_type - computed: true, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // lifecycle_config_arn - computed: true, optional: true, required: false
-  private _lifecycleConfigArn?: string; 
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-  public set lifecycleConfigArn(value: string) {
-    this._lifecycleConfigArn = value;
-  }
-  public resetLifecycleConfigArn() {
-    this._lifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnInput() {
-    return this._lifecycleConfigArn;
-  }
-
-  // sage_maker_image_arn - computed: true, optional: true, required: false
-  private _sageMakerImageArn?: string; 
-  public get sageMakerImageArn() {
-    return this.getStringAttribute('sage_maker_image_arn');
-  }
-  public set sageMakerImageArn(value: string) {
-    this._sageMakerImageArn = value;
-  }
-  public resetSageMakerImageArn() {
-    this._sageMakerImageArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageArnInput() {
-    return this._sageMakerImageArn;
-  }
-
-  // sage_maker_image_version_arn - computed: true, optional: true, required: false
-  private _sageMakerImageVersionArn?: string; 
-  public get sageMakerImageVersionArn() {
-    return this.getStringAttribute('sage_maker_image_version_arn');
-  }
-  public set sageMakerImageVersionArn(value: string) {
-    this._sageMakerImageVersionArn = value;
-  }
-  public resetSageMakerImageVersionArn() {
-    this._sageMakerImageVersionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageVersionArnInput() {
-    return this._sageMakerImageVersionArn;
-  }
-
-  // training_plan_arn - computed: true, optional: true, required: false
-  private _trainingPlanArn?: string; 
-  public get trainingPlanArn() {
-    return this.getStringAttribute('training_plan_arn');
-  }
-  public set trainingPlanArn(value: string) {
-    this._trainingPlanArn = value;
-  }
-  public resetTrainingPlanArn() {
-    this._trainingPlanArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trainingPlanArnInput() {
-    return this._trainingPlanArn;
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface SagemakerDomainDefaultUserSettingsKernelGatewayAppSettings {
   /**
@@ -6973,8 +2839,8 @@ export function sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsToTerr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    custom_images: cdktn.listMapper(sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImagesToTerraform, false)(struct!.customImages),
-    default_resource_spec: sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
+    custom_images: cdktn.listMapper(sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToTerraform, false)(struct!.customImages),
+    default_resource_spec: sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
     lifecycle_config_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.lifecycleConfigArns),
   }
 }
@@ -6987,16 +2853,16 @@ export function sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsToHclT
   }
   const attrs = {
     custom_images: {
-      value: cdktn.listMapperHcl(sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImagesToHclTerraform, false)(struct!.customImages),
+      value: cdktn.listMapperHcl(sagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesToHclTerraform, false)(struct!.customImages),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImagesList",
+      storageClassType: "SagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesList",
     },
     default_resource_spec: {
-      value: sagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
+      value: sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpec",
+      storageClassType: "SagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpec",
     },
     lifecycle_config_arns: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.lifecycleConfigArns),
@@ -7065,7 +2931,7 @@ export class SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsOutputRef
   }
 
   // custom_images - computed: true, optional: true, required: false
-  private _customImages = new SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImagesList(this, "custom_images", false);
+  private _customImages = new SagemakerDomainDefaultUserSettingsRSessionAppSettingsCustomImagesList(this, "custom_images", false);
   public get customImages() {
     return this._customImages;
   }
@@ -7076,12 +2942,12 @@ export class SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsOutputRef
     this._customImages.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customImagesInput() {
+  public get customImagesInput(): SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsCustomImages[] | cdktn.IResolvable | undefined {
     return this._customImages.internalValue;
   }
 
   // default_resource_spec - computed: true, optional: true, required: false
-  private _defaultResourceSpec = new SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
+  private _defaultResourceSpec = new SagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
   public get defaultResourceSpec() {
     return this._defaultResourceSpec;
   }
@@ -7092,7 +2958,7 @@ export class SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsOutputRef
     this._defaultResourceSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultResourceSpecInput() {
+  public get defaultResourceSpecInput(): SagemakerDomainDefaultUserSettingsKernelGatewayAppSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
     return this._defaultResourceSpec.internalValue;
   }
 
@@ -9320,207 +5186,11 @@ export interface SagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefa
 }
 
 export function sagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpecToTerraform(struct?: SagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    lifecycle_config_arn: cdktn.stringToTerraform(struct!.lifecycleConfigArn),
-    sage_maker_image_arn: cdktn.stringToTerraform(struct!.sageMakerImageArn),
-    sage_maker_image_version_arn: cdktn.stringToTerraform(struct!.sageMakerImageVersionArn),
-    training_plan_arn: cdktn.stringToTerraform(struct!.trainingPlanArn),
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct);
 }
-
 
 export function sagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpec | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sage_maker_image_version_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sageMakerImageVersionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    training_plan_arn: {
-      value: cdktn.stringToHclTerraform(struct!.trainingPlanArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._lifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArn = this._lifecycleConfigArn;
-    }
-    if (this._sageMakerImageArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageArn = this._sageMakerImageArn;
-    }
-    if (this._sageMakerImageVersionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sageMakerImageVersionArn = this._sageMakerImageVersionArn;
-    }
-    if (this._trainingPlanArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trainingPlanArn = this._trainingPlanArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpec | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceType = undefined;
-      this._lifecycleConfigArn = undefined;
-      this._sageMakerImageArn = undefined;
-      this._sageMakerImageVersionArn = undefined;
-      this._trainingPlanArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceType = value.instanceType;
-      this._lifecycleConfigArn = value.lifecycleConfigArn;
-      this._sageMakerImageArn = value.sageMakerImageArn;
-      this._sageMakerImageVersionArn = value.sageMakerImageVersionArn;
-      this._trainingPlanArn = value.trainingPlanArn;
-    }
-  }
-
-  // instance_type - computed: true, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // lifecycle_config_arn - computed: true, optional: true, required: false
-  private _lifecycleConfigArn?: string; 
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-  public set lifecycleConfigArn(value: string) {
-    this._lifecycleConfigArn = value;
-  }
-  public resetLifecycleConfigArn() {
-    this._lifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnInput() {
-    return this._lifecycleConfigArn;
-  }
-
-  // sage_maker_image_arn - computed: true, optional: true, required: false
-  private _sageMakerImageArn?: string; 
-  public get sageMakerImageArn() {
-    return this.getStringAttribute('sage_maker_image_arn');
-  }
-  public set sageMakerImageArn(value: string) {
-    this._sageMakerImageArn = value;
-  }
-  public resetSageMakerImageArn() {
-    this._sageMakerImageArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageArnInput() {
-    return this._sageMakerImageArn;
-  }
-
-  // sage_maker_image_version_arn - computed: true, optional: true, required: false
-  private _sageMakerImageVersionArn?: string; 
-  public get sageMakerImageVersionArn() {
-    return this.getStringAttribute('sage_maker_image_version_arn');
-  }
-  public set sageMakerImageVersionArn(value: string) {
-    this._sageMakerImageVersionArn = value;
-  }
-  public resetSageMakerImageVersionArn() {
-    this._sageMakerImageVersionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sageMakerImageVersionArnInput() {
-    return this._sageMakerImageVersionArn;
-  }
-
-  // training_plan_arn - computed: true, optional: true, required: false
-  private _trainingPlanArn?: string; 
-  public get trainingPlanArn() {
-    return this.getStringAttribute('training_plan_arn');
-  }
-  public set trainingPlanArn(value: string) {
-    this._trainingPlanArn = value;
-  }
-  public resetTrainingPlanArn() {
-    this._trainingPlanArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trainingPlanArnInput() {
-    return this._trainingPlanArn;
-  }
+  return sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface SagemakerDomainDomainSettingsRStudioServerProDomainSettings {
   /**
@@ -9553,7 +5223,7 @@ export function sagemakerDomainDomainSettingsRStudioServerProDomainSettingsToTer
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    default_resource_spec: sagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
+    default_resource_spec: sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
     domain_execution_role_arn: cdktn.stringToTerraform(struct!.domainExecutionRoleArn),
     r_studio_connect_url: cdktn.stringToTerraform(struct!.rStudioConnectUrl),
     r_studio_package_manager_url: cdktn.stringToTerraform(struct!.rStudioPackageManagerUrl),
@@ -9568,10 +5238,10 @@ export function sagemakerDomainDomainSettingsRStudioServerProDomainSettingsToHcl
   }
   const attrs = {
     default_resource_spec: {
-      value: sagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
+      value: sagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpec",
+      storageClassType: "SagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpec",
     },
     domain_execution_role_arn: {
       value: cdktn.stringToHclTerraform(struct!.domainExecutionRoleArn),
@@ -9658,7 +5328,7 @@ export class SagemakerDomainDomainSettingsRStudioServerProDomainSettingsOutputRe
   }
 
   // default_resource_spec - computed: true, optional: true, required: false
-  private _defaultResourceSpec = new SagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
+  private _defaultResourceSpec = new SagemakerDomainDefaultUserSettingsRSessionAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
   public get defaultResourceSpec() {
     return this._defaultResourceSpec;
   }
@@ -9669,7 +5339,7 @@ export class SagemakerDomainDomainSettingsRStudioServerProDomainSettingsOutputRe
     this._defaultResourceSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultResourceSpecInput() {
+  public get defaultResourceSpecInput(): SagemakerDomainDomainSettingsRStudioServerProDomainSettingsDefaultResourceSpec | cdktn.IResolvable | undefined {
     return this._defaultResourceSpec.internalValue;
   }
 

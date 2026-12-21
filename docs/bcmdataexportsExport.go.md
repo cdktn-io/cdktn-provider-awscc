@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExport.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.NewBcmdataexportsExport(scope Construct, id *string, config BcmdataexportsExportConfig) BcmdataexportsExport
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExport.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.BcmdataexportsExport_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExport.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.BcmdataexportsExport_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ bcmdataexportsexport.BcmdataexportsExport_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExport.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.BcmdataexportsExport_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ bcmdataexportsexport.BcmdataexportsExport_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExport.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.BcmdataexportsExport_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -823,7 +823,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 &bcmdataexportsexport.BcmdataexportsExportConfig {
 	Connection: interface{},
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexpor
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Export: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bcmdataexportsExport.BcmdataexportsExportExport,
+	Export: github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3.bcmdataexportsExport.BcmdataexportsExportExport,
 	Tags: interface{},
 }
 ```
@@ -953,13 +953,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExport.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 &bcmdataexportsexport.BcmdataexportsExportExport {
-	DataQuery: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bcmdataexportsExport.BcmdataexportsExportExportDataQuery,
-	DestinationConfigurations: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurations,
+	DataQuery: github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3.bcmdataexportsExport.BcmdataexportsExportExportDataQuery,
+	DestinationConfigurations: github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurations,
 	Name: *string,
-	RefreshCadence: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bcmdataexportsExport.BcmdataexportsExportExportRefreshCadence,
+	RefreshCadence: github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3.bcmdataexportsExport.BcmdataexportsExportExportRefreshCadence,
 	Description: *string,
 }
 ```
@@ -1041,7 +1041,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExportDataQuery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 &bcmdataexportsexport.BcmdataexportsExportExportDataQuery {
 	QueryStatement: *string,
@@ -1087,10 +1087,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 &bcmdataexportsexport.BcmdataexportsExportExportDestinationConfigurations {
-	S3Destination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurationsS3Destination,
+	S3Destination: github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurationsS3Destination,
 }
 ```
 
@@ -1119,11 +1119,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurationsS3Destination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 &bcmdataexportsexport.BcmdataexportsExportExportDestinationConfigurationsS3Destination {
 	S3Bucket: *string,
-	S3OutputConfigurations: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurationsS3DestinationS3OutputConfigurations,
+	S3OutputConfigurations: github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurationsS3DestinationS3OutputConfigurations,
 	S3Prefix: *string,
 	S3Region: *string,
 	S3BucketOwner: *string,
@@ -1207,7 +1207,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurationsS3DestinationS3OutputConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 &bcmdataexportsexport.BcmdataexportsExportExportDestinationConfigurationsS3DestinationS3OutputConfigurations {
 	Compression: *string,
@@ -1281,7 +1281,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExportRefreshCadence.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 &bcmdataexportsexport.BcmdataexportsExportExportRefreshCadence {
 	Frequency: *string,
@@ -1313,7 +1313,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 &bcmdataexportsexport.BcmdataexportsExportTags {
 	Key: *string,
@@ -1361,7 +1361,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExportDataQueryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.NewBcmdataexportsExportExportDataQueryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BcmdataexportsExportExportDataQueryOutputReference
 ```
@@ -1661,7 +1661,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.NewBcmdataexportsExportExportDestinationConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BcmdataexportsExportExportDestinationConfigurationsOutputReference
 ```
@@ -1945,7 +1945,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurationsS3DestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.NewBcmdataexportsExportExportDestinationConfigurationsS3DestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BcmdataexportsExportExportDestinationConfigurationsS3DestinationOutputReference
 ```
@@ -2324,7 +2324,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExportDestinationConfigurationsS3DestinationS3OutputConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.NewBcmdataexportsExportExportDestinationConfigurationsS3DestinationS3OutputConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BcmdataexportsExportExportDestinationConfigurationsS3DestinationS3OutputConfigurationsOutputReference
 ```
@@ -2661,7 +2661,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExportOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.NewBcmdataexportsExportExportOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BcmdataexportsExportExportOutputReference
 ```
@@ -3077,7 +3077,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportExportRefreshCadenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.NewBcmdataexportsExportExportRefreshCadenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BcmdataexportsExportExportRefreshCadenceOutputReference
 ```
@@ -3348,7 +3348,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.NewBcmdataexportsExportTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BcmdataexportsExportTagsList
 ```
@@ -3508,7 +3508,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bcmdataexportsExport.BcmdataexportsExportTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bcmdataexportsexport"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bcmdataexports/v3/bcmdataexportsexport"
 
 bcmdataexportsexport.NewBcmdataexportsExportTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BcmdataexportsExportTagsOutputReference
 ```

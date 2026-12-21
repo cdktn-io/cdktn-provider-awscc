@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatazoneGroupProfile.DataAwsccDatazoneGroupProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonegroupprofile"
 
 dataawsccdatazonegroupprofile.NewDataAwsccDatazoneGroupProfile(scope Construct, id *string, config DataAwsccDatazoneGroupProfileConfig) DataAwsccDatazoneGroupProfile
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDatazoneGroupProfile.DataAwsccDatazoneGroupProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonegroupprofile"
 
 dataawsccdatazonegroupprofile.DataAwsccDatazoneGroupProfile_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDatazoneGroupProfile.DataAwsccDatazoneGroupProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonegroupprofile"
 
 dataawsccdatazonegroupprofile.DataAwsccDatazoneGroupProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdatazonegroupprofile.DataAwsccDatazoneGroupProfile_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDatazoneGroupProfile.DataAwsccDatazoneGroupProfile.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonegroupprofile"
 
 dataawsccdatazonegroupprofile.DataAwsccDatazoneGroupProfile_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdatazonegroupprofile.DataAwsccDatazoneGroupProfile_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDatazoneGroupProfile.DataAwsccDatazoneGroupProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonegroupprofile"
 
 dataawsccdatazonegroupprofile.DataAwsccDatazoneGroupProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDatazoneGroupProfile.DataAwsccDatazoneGroupProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdatazonegroupprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/dataawsccdatazonegroupprofile"
 
 &dataawsccdatazonegroupprofile.DataAwsccDatazoneGroupProfileConfig {
 	Connection: interface{},

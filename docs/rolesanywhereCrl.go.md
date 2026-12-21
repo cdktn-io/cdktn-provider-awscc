@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rolesanywhereCrl.RolesanywhereCrl.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/rolesanywherecrl"
 
 rolesanywherecrl.NewRolesanywhereCrl(scope Construct, id *string, config RolesanywhereCrlConfig) RolesanywhereCrl
 ```
@@ -469,7 +469,7 @@ func ResetTrustAnchorArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rolesanywhereCrl.RolesanywhereCrl.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/rolesanywherecrl"
 
 rolesanywherecrl.RolesanywhereCrl_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rolesanywhereCrl.RolesanywhereCrl.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/rolesanywherecrl"
 
 rolesanywherecrl.RolesanywhereCrl_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ rolesanywherecrl.RolesanywhereCrl_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rolesanywhereCrl.RolesanywhereCrl.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/rolesanywherecrl"
 
 rolesanywherecrl.RolesanywhereCrl_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ rolesanywherecrl.RolesanywhereCrl_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rolesanywhereCrl.RolesanywhereCrl.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/rolesanywherecrl"
 
 rolesanywherecrl.RolesanywhereCrl_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -890,7 +890,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rolesanywhereCrl.RolesanywhereCrlConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/rolesanywherecrl"
 
 &rolesanywherecrl.RolesanywhereCrlConfig {
 	Connection: interface{},
@@ -1062,7 +1062,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rolesanywhereCrl.RolesanywhereCrlTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/rolesanywherecrl"
 
 &rolesanywherecrl.RolesanywhereCrlTags {
 	Key: *string,
@@ -1110,7 +1110,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rolesanywhereCrl.RolesanywhereCrlTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/rolesanywherecrl"
 
 rolesanywherecrl.NewRolesanywhereCrlTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RolesanywhereCrlTagsList
 ```
@@ -1270,7 +1270,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rolesanywhereCrl.RolesanywhereCrlTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rolesanywherecrl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/rolesanywherecrl"
 
 rolesanywherecrl.NewRolesanywhereCrlTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RolesanywhereCrlTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethod.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 apigatewaymethod.NewApigatewayMethod(scope Construct, id *string, config ApigatewayMethodConfig) ApigatewayMethod
 ```
@@ -531,7 +531,7 @@ func ResetRequestValidatorId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethod.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 apigatewaymethod.ApigatewayMethod_IsConstruct(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethod.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 apigatewaymethod.ApigatewayMethod_IsTerraformElement(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ apigatewaymethod.ApigatewayMethod_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethod.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 apigatewaymethod.ApigatewayMethod_IsTerraformResource(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ apigatewaymethod.ApigatewayMethod_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethod.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 apigatewaymethod.ApigatewayMethod_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1117,7 +1117,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethodConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 &apigatewaymethod.ApigatewayMethodConfig {
 	Connection: interface{},
@@ -1134,7 +1134,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
 	AuthorizationScopes: *[]*string,
 	AuthorizationType: *string,
 	AuthorizerId: *string,
-	Integration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayMethod.ApigatewayMethodIntegration,
+	Integration: github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3.apigatewayMethod.ApigatewayMethodIntegration,
 	MethodResponses: interface{},
 	OperationName: *string,
 	RequestModels: *map[string]*string,
@@ -1408,7 +1408,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethodIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 &apigatewaymethod.ApigatewayMethodIntegration {
 	CacheKeyParameters: *[]*string,
@@ -1650,7 +1650,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethodIntegrationIntegrationResponses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 &apigatewaymethod.ApigatewayMethodIntegrationIntegrationResponses {
 	ContentHandling: *string,
@@ -1738,7 +1738,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethodMethodResponses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 &apigatewaymethod.ApigatewayMethodMethodResponses {
 	ResponseModels: *map[string]*string,
@@ -1800,7 +1800,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethodIntegrationIntegrationResponsesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 apigatewaymethod.NewApigatewayMethodIntegrationIntegrationResponsesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigatewayMethodIntegrationIntegrationResponsesList
 ```
@@ -1960,7 +1960,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethodIntegrationIntegrationResponsesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 apigatewaymethod.NewApigatewayMethodIntegrationIntegrationResponsesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigatewayMethodIntegrationIntegrationResponsesOutputReference
 ```
@@ -2372,7 +2372,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethodIntegrationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 apigatewaymethod.NewApigatewayMethodIntegrationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApigatewayMethodIntegrationOutputReference
 ```
@@ -3098,7 +3098,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethodMethodResponsesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 apigatewaymethod.NewApigatewayMethodMethodResponsesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigatewayMethodMethodResponsesList
 ```
@@ -3258,7 +3258,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayMethod.ApigatewayMethodMethodResponsesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaymethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaymethod"
 
 apigatewaymethod.NewApigatewayMethodMethodResponsesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigatewayMethodMethodResponsesOutputReference
 ```

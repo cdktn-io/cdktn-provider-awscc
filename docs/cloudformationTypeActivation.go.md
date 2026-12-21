@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationTypeActivation.CloudformationTypeActivation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationtypeactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationtypeactivation"
 
 cloudformationtypeactivation.NewCloudformationTypeActivation(scope Construct, id *string, config CloudformationTypeActivationConfig) CloudformationTypeActivation
 ```
@@ -518,7 +518,7 @@ func ResetVersionBump()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudformationTypeActivation.CloudformationTypeActivation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationtypeactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationtypeactivation"
 
 cloudformationtypeactivation.CloudformationTypeActivation_IsConstruct(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudformationTypeActivation.CloudformationTypeActivation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationtypeactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationtypeactivation"
 
 cloudformationtypeactivation.CloudformationTypeActivation_IsTerraformElement(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ cloudformationtypeactivation.CloudformationTypeActivation_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudformationTypeActivation.CloudformationTypeActivation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationtypeactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationtypeactivation"
 
 cloudformationtypeactivation.CloudformationTypeActivation_IsTerraformResource(x interface{}) *bool
 ```
@@ -578,7 +578,7 @@ cloudformationtypeactivation.CloudformationTypeActivation_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudformationTypeActivation.CloudformationTypeActivation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationtypeactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationtypeactivation"
 
 cloudformationtypeactivation.CloudformationTypeActivation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1049,7 +1049,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudformationTypeActivation.CloudformationTypeActivationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationtypeactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationtypeactivation"
 
 &cloudformationtypeactivation.CloudformationTypeActivationConfig {
 	Connection: interface{},
@@ -1061,7 +1061,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationtypea
 	Provisioners: *[]interface{},
 	AutoUpdate: interface{},
 	ExecutionRoleArn: *string,
-	LoggingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudformationTypeActivation.CloudformationTypeActivationLoggingConfig,
+	LoggingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3.cloudformationTypeActivation.CloudformationTypeActivationLoggingConfig,
 	MajorVersion: *string,
 	PublicTypeArn: *string,
 	PublisherId: *string,
@@ -1321,7 +1321,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudformationTypeActivation.CloudformationTypeActivationLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationtypeactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationtypeactivation"
 
 &cloudformationtypeactivation.CloudformationTypeActivationLoggingConfig {
 	LogGroupName: *string,
@@ -1373,7 +1373,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationTypeActivation.CloudformationTypeActivationLoggingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationtypeactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationtypeactivation"
 
 cloudformationtypeactivation.NewCloudformationTypeActivationLoggingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudformationTypeActivationLoggingConfigOutputReference
 ```

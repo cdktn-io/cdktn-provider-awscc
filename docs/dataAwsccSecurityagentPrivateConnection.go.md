@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 dataawsccsecurityagentprivateconnection.NewDataAwsccSecurityagentPrivateConnection(scope Construct, id *string, config DataAwsccSecurityagentPrivateConnectionConfig) DataAwsccSecurityagentPrivateConnection
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 dataawsccsecurityagentprivateconnection.DataAwsccSecurityagentPrivateConnection_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 dataawsccsecurityagentprivateconnection.DataAwsccSecurityagentPrivateConnection_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsecurityagentprivateconnection.DataAwsccSecurityagentPrivateConnection_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnection.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 dataawsccsecurityagentprivateconnection.DataAwsccSecurityagentPrivateConnection_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsecurityagentprivateconnection.DataAwsccSecurityagentPrivateConnection_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 dataawsccsecurityagentprivateconnection.DataAwsccSecurityagentPrivateConnection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 &dataawsccsecurityagentprivateconnection.DataAwsccSecurityagentPrivateConnectionConfig {
 	Connection: interface{},
@@ -886,7 +886,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnectionMode.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 &dataawsccsecurityagentprivateconnection.DataAwsccSecurityagentPrivateConnectionMode {
 
@@ -899,7 +899,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnectionModeSelfManaged.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 &dataawsccsecurityagentprivateconnection.DataAwsccSecurityagentPrivateConnectionModeSelfManaged {
 
@@ -912,7 +912,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnectionModeServiceManaged.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 &dataawsccsecurityagentprivateconnection.DataAwsccSecurityagentPrivateConnectionModeServiceManaged {
 
@@ -925,7 +925,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnectionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 &dataawsccsecurityagentprivateconnection.DataAwsccSecurityagentPrivateConnectionTags {
 
@@ -940,7 +940,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityag
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnectionModeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 dataawsccsecurityagentprivateconnection.NewDataAwsccSecurityagentPrivateConnectionModeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSecurityagentPrivateConnectionModeOutputReference
 ```
@@ -1211,7 +1211,7 @@ func InternalValue() DataAwsccSecurityagentPrivateConnectionMode
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnectionModeSelfManagedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 dataawsccsecurityagentprivateconnection.NewDataAwsccSecurityagentPrivateConnectionModeSelfManagedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSecurityagentPrivateConnectionModeSelfManagedOutputReference
 ```
@@ -1471,7 +1471,7 @@ func InternalValue() DataAwsccSecurityagentPrivateConnectionModeSelfManaged
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnectionModeServiceManagedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 dataawsccsecurityagentprivateconnection.NewDataAwsccSecurityagentPrivateConnectionModeServiceManagedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSecurityagentPrivateConnectionModeServiceManagedOutputReference
 ```
@@ -1808,7 +1808,7 @@ func InternalValue() DataAwsccSecurityagentPrivateConnectionModeServiceManaged
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnectionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 dataawsccsecurityagentprivateconnection.NewDataAwsccSecurityagentPrivateConnectionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSecurityagentPrivateConnectionTagsList
 ```
@@ -1957,7 +1957,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityagentPrivateConnection.DataAwsccSecurityagentPrivateConnectionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsecurityagentprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityagent/v3/dataawsccsecurityagentprivateconnection"
 
 dataawsccsecurityagentprivateconnection.NewDataAwsccSecurityagentPrivateConnectionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSecurityagentPrivateConnectionTagsOutputReference
 ```

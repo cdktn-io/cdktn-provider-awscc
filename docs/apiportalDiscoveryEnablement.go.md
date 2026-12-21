@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalDiscoveryEnablement.ApiportalDiscoveryEnablement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryenablement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryenablement"
 
 apiportaldiscoveryenablement.NewApiportalDiscoveryEnablement(scope Construct, id *string, config ApiportalDiscoveryEnablementConfig) ApiportalDiscoveryEnablement
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apiportalDiscoveryEnablement.ApiportalDiscoveryEnablement.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryenablement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryenablement"
 
 apiportaldiscoveryenablement.ApiportalDiscoveryEnablement_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apiportalDiscoveryEnablement.ApiportalDiscoveryEnablement.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryenablement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryenablement"
 
 apiportaldiscoveryenablement.ApiportalDiscoveryEnablement_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ apiportaldiscoveryenablement.ApiportalDiscoveryEnablement_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apiportalDiscoveryEnablement.ApiportalDiscoveryEnablement.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryenablement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryenablement"
 
 apiportaldiscoveryenablement.ApiportalDiscoveryEnablement_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ apiportaldiscoveryenablement.ApiportalDiscoveryEnablement_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apiportalDiscoveryEnablement.ApiportalDiscoveryEnablement.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryenablement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryenablement"
 
 apiportaldiscoveryenablement.ApiportalDiscoveryEnablement_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -757,7 +757,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalDiscoveryEnablement.ApiportalDiscoveryEnablementConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryenablement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryenablement"
 
 &apiportaldiscoveryenablement.ApiportalDiscoveryEnablementConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolvercorenetworkendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolvercorenetworkendpoints"
 
 dataawsccroute53globalresolvercorenetworkendpoints.NewDataAwsccRoute53GlobalresolverCoreNetworkEndpoints(scope Construct, id *string, config DataAwsccRoute53GlobalresolverCoreNetworkEndpointsConfig) DataAwsccRoute53GlobalresolverCoreNetworkEndpoints
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpoints.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolvercorenetworkendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolvercorenetworkendpoints"
 
 dataawsccroute53globalresolvercorenetworkendpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpoints_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpoints.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolvercorenetworkendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolvercorenetworkendpoints"
 
 dataawsccroute53globalresolvercorenetworkendpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpoints_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53globalresolvercorenetworkendpoints.DataAwsccRoute53Globalresolve
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpoints.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolvercorenetworkendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolvercorenetworkendpoints"
 
 dataawsccroute53globalresolvercorenetworkendpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpoints_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53globalresolvercorenetworkendpoints.DataAwsccRoute53Globalresolve
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpoints.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolvercorenetworkendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolvercorenetworkendpoints"
 
 dataawsccroute53globalresolvercorenetworkendpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpoints_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpointsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53globalresolvercorenetworkendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dataawsccroute53globalresolvercorenetworkendpoints"
 
 &dataawsccroute53globalresolvercorenetworkendpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpointsConfig {
 	Connection: interface{},

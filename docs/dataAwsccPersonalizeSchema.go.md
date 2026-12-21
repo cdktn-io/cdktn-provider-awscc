@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPersonalizeSchema.DataAwsccPersonalizeSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizeschema"
 
 dataawsccpersonalizeschema.NewDataAwsccPersonalizeSchema(scope Construct, id *string, config DataAwsccPersonalizeSchemaConfig) DataAwsccPersonalizeSchema
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccPersonalizeSchema.DataAwsccPersonalizeSchema.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizeschema"
 
 dataawsccpersonalizeschema.DataAwsccPersonalizeSchema_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccPersonalizeSchema.DataAwsccPersonalizeSchema.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizeschema"
 
 dataawsccpersonalizeschema.DataAwsccPersonalizeSchema_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccpersonalizeschema.DataAwsccPersonalizeSchema_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccPersonalizeSchema.DataAwsccPersonalizeSchema.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizeschema"
 
 dataawsccpersonalizeschema.DataAwsccPersonalizeSchema_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccpersonalizeschema.DataAwsccPersonalizeSchema_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccPersonalizeSchema.DataAwsccPersonalizeSchema.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizeschema"
 
 dataawsccpersonalizeschema.DataAwsccPersonalizeSchema_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPersonalizeSchema.DataAwsccPersonalizeSchemaConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizeschema"
 
 &dataawsccpersonalizeschema.DataAwsccPersonalizeSchemaConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPersonalizeSchema.DataAwsccPersonalizeSchemaTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizeschema"
 
 &dataawsccpersonalizeschema.DataAwsccPersonalizeSchemaTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonaliz
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPersonalizeSchema.DataAwsccPersonalizeSchemaTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizeschema"
 
 dataawsccpersonalizeschema.NewDataAwsccPersonalizeSchemaTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccPersonalizeSchemaTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPersonalizeSchema.DataAwsccPersonalizeSchemaTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpersonalizeschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/dataawsccpersonalizeschema"
 
 dataawsccpersonalizeschema.NewDataAwsccPersonalizeSchemaTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccPersonalizeSchemaTagsOutputReference
 ```

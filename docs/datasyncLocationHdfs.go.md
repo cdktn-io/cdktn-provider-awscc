@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.NewDatasyncLocationHdfs(scope Construct, id *string, config DatasyncLocationHdfsConfig) DatasyncLocationHdfs
 ```
@@ -584,7 +584,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.DatasyncLocationHdfs_IsConstruct(x interface{}) *bool
 ```
@@ -616,7 +616,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.DatasyncLocationHdfs_IsTerraformElement(x interface{}) *bool
 ```
@@ -630,7 +630,7 @@ datasynclocationhdfs.DatasyncLocationHdfs_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfs.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.DatasyncLocationHdfs_IsTerraformResource(x interface{}) *bool
 ```
@@ -644,7 +644,7 @@ datasynclocationhdfs.DatasyncLocationHdfs_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.DatasyncLocationHdfs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1247,7 +1247,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsCmkSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 &datasynclocationhdfs.DatasyncLocationHdfsCmkSecretConfig {
 	KmsKeyArn: *string,
@@ -1283,7 +1283,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 &datasynclocationhdfs.DatasyncLocationHdfsConfig {
 	Connection: interface{},
@@ -1297,13 +1297,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdf
 	AuthenticationType: *string,
 	NameNodes: interface{},
 	BlockSize: *f64,
-	CmkSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationHdfs.DatasyncLocationHdfsCmkSecretConfig,
-	CustomSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationHdfs.DatasyncLocationHdfsCustomSecretConfig,
+	CmkSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationHdfs.DatasyncLocationHdfsCmkSecretConfig,
+	CustomSecretConfig: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationHdfs.DatasyncLocationHdfsCustomSecretConfig,
 	KerberosKeytab: *string,
 	KerberosKrb5Conf: *string,
 	KerberosPrincipal: *string,
 	KmsKeyProviderUri: *string,
-	QopConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datasyncLocationHdfs.DatasyncLocationHdfsQopConfiguration,
+	QopConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3.datasyncLocationHdfs.DatasyncLocationHdfsQopConfiguration,
 	ReplicationFactor: *f64,
 	SimpleUser: *string,
 	Subdirectory: *string,
@@ -1627,7 +1627,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsCustomSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 &datasynclocationhdfs.DatasyncLocationHdfsCustomSecretConfig {
 	SecretAccessRoleArn: *string,
@@ -1677,7 +1677,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsManagedSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 &datasynclocationhdfs.DatasyncLocationHdfsManagedSecretConfig {
 
@@ -1690,7 +1690,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsNameNodes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 &datasynclocationhdfs.DatasyncLocationHdfsNameNodes {
 	Hostname: *string,
@@ -1740,7 +1740,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsQopConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 &datasynclocationhdfs.DatasyncLocationHdfsQopConfiguration {
 	DataTransferProtection: *string,
@@ -1790,7 +1790,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 &datasynclocationhdfs.DatasyncLocationHdfsTags {
 	Key: *string,
@@ -1846,7 +1846,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsCmkSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.NewDatasyncLocationHdfsCmkSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationHdfsCmkSecretConfigOutputReference
 ```
@@ -2135,7 +2135,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsCustomSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.NewDatasyncLocationHdfsCustomSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationHdfsCustomSecretConfigOutputReference
 ```
@@ -2442,7 +2442,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsManagedSecretConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.NewDatasyncLocationHdfsManagedSecretConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationHdfsManagedSecretConfigOutputReference
 ```
@@ -2702,7 +2702,7 @@ func InternalValue() DatasyncLocationHdfsManagedSecretConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsNameNodesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.NewDatasyncLocationHdfsNameNodesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatasyncLocationHdfsNameNodesList
 ```
@@ -2862,7 +2862,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsNameNodesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.NewDatasyncLocationHdfsNameNodesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatasyncLocationHdfsNameNodesOutputReference
 ```
@@ -3173,7 +3173,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsQopConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.NewDatasyncLocationHdfsQopConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatasyncLocationHdfsQopConfigurationOutputReference
 ```
@@ -3480,7 +3480,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.NewDatasyncLocationHdfsTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatasyncLocationHdfsTagsList
 ```
@@ -3640,7 +3640,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncLocationHdfs.DatasyncLocationHdfsTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasynclocationhdfs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasynclocationhdfs"
 
 datasynclocationhdfs.NewDatasyncLocationHdfsTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatasyncLocationHdfsTagsOutputReference
 ```

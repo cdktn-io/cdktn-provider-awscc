@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEmrcontainersVirtualClusters.DataAwsccEmrcontainersVirtualClusters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrcontainersvirtualclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrcontainers/v3/dataawsccemrcontainersvirtualclusters"
 
 dataawsccemrcontainersvirtualclusters.NewDataAwsccEmrcontainersVirtualClusters(scope Construct, id *string, config DataAwsccEmrcontainersVirtualClustersConfig) DataAwsccEmrcontainersVirtualClusters
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEmrcontainersVirtualClusters.DataAwsccEmrcontainersVirtualClusters.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrcontainersvirtualclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrcontainers/v3/dataawsccemrcontainersvirtualclusters"
 
 dataawsccemrcontainersvirtualclusters.DataAwsccEmrcontainersVirtualClusters_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEmrcontainersVirtualClusters.DataAwsccEmrcontainersVirtualClusters.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrcontainersvirtualclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrcontainers/v3/dataawsccemrcontainersvirtualclusters"
 
 dataawsccemrcontainersvirtualclusters.DataAwsccEmrcontainersVirtualClusters_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccemrcontainersvirtualclusters.DataAwsccEmrcontainersVirtualClusters_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEmrcontainersVirtualClusters.DataAwsccEmrcontainersVirtualClusters.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrcontainersvirtualclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrcontainers/v3/dataawsccemrcontainersvirtualclusters"
 
 dataawsccemrcontainersvirtualclusters.DataAwsccEmrcontainersVirtualClusters_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccemrcontainersvirtualclusters.DataAwsccEmrcontainersVirtualClusters_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEmrcontainersVirtualClusters.DataAwsccEmrcontainersVirtualClusters.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrcontainersvirtualclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrcontainers/v3/dataawsccemrcontainersvirtualclusters"
 
 dataawsccemrcontainersvirtualclusters.DataAwsccEmrcontainersVirtualClusters_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEmrcontainersVirtualClusters.DataAwsccEmrcontainersVirtualClustersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrcontainersvirtualclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emrcontainers/v3/dataawsccemrcontainersvirtualclusters"
 
 &dataawsccemrcontainersvirtualclusters.DataAwsccEmrcontainersVirtualClustersConfig {
 	Connection: interface{},

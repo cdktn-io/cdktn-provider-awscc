@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessDeviceProfile.IotwirelessDeviceProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdeviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdeviceprofile"
 
 iotwirelessdeviceprofile.NewIotwirelessDeviceProfile(scope Construct, id *string, config IotwirelessDeviceProfileConfig) IotwirelessDeviceProfile
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotwirelessDeviceProfile.IotwirelessDeviceProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdeviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdeviceprofile"
 
 iotwirelessdeviceprofile.IotwirelessDeviceProfile_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotwirelessDeviceProfile.IotwirelessDeviceProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdeviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdeviceprofile"
 
 iotwirelessdeviceprofile.IotwirelessDeviceProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ iotwirelessdeviceprofile.IotwirelessDeviceProfile_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotwirelessDeviceProfile.IotwirelessDeviceProfile.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdeviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdeviceprofile"
 
 iotwirelessdeviceprofile.IotwirelessDeviceProfile_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ iotwirelessdeviceprofile.IotwirelessDeviceProfile_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotwirelessDeviceProfile.IotwirelessDeviceProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdeviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdeviceprofile"
 
 iotwirelessdeviceprofile.IotwirelessDeviceProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -870,7 +870,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessDeviceProfile.IotwirelessDeviceProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdeviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdeviceprofile"
 
 &iotwirelessdeviceprofile.IotwirelessDeviceProfileConfig {
 	Connection: interface{},
@@ -880,7 +880,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdevicepr
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	LoRaWan: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotwirelessDeviceProfile.IotwirelessDeviceProfileLoRaWan,
+	LoRaWan: github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3.iotwirelessDeviceProfile.IotwirelessDeviceProfileLoRaWan,
 	Name: *string,
 	Tags: interface{},
 }
@@ -1020,7 +1020,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessDeviceProfile.IotwirelessDeviceProfileLoRaWan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdeviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdeviceprofile"
 
 &iotwirelessdeviceprofile.IotwirelessDeviceProfileLoRaWan {
 	ClassBTimeout: *f64,
@@ -1304,7 +1304,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotwirelessDeviceProfile.IotwirelessDeviceProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdeviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdeviceprofile"
 
 &iotwirelessdeviceprofile.IotwirelessDeviceProfileTags {
 	Key: *string,
@@ -1352,7 +1352,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessDeviceProfile.IotwirelessDeviceProfileLoRaWanOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdeviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdeviceprofile"
 
 iotwirelessdeviceprofile.NewIotwirelessDeviceProfileLoRaWanOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotwirelessDeviceProfileLoRaWanOutputReference
 ```
@@ -2152,7 +2152,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessDeviceProfile.IotwirelessDeviceProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdeviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdeviceprofile"
 
 iotwirelessdeviceprofile.NewIotwirelessDeviceProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotwirelessDeviceProfileTagsList
 ```
@@ -2312,7 +2312,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessDeviceProfile.IotwirelessDeviceProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotwirelessdeviceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessdeviceprofile"
 
 iotwirelessdeviceprofile.NewIotwirelessDeviceProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotwirelessDeviceProfileTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 ecrsigningconfiguration.NewEcrSigningConfiguration(scope Construct, id *string, config EcrSigningConfigurationConfig) EcrSigningConfiguration
 ```
@@ -448,7 +448,7 @@ func PutRules(value interface{})
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 ecrsigningconfiguration.EcrSigningConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 ecrsigningconfiguration.EcrSigningConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ ecrsigningconfiguration.EcrSigningConfiguration_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 ecrsigningconfiguration.EcrSigningConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ ecrsigningconfiguration.EcrSigningConfiguration_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 ecrsigningconfiguration.EcrSigningConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -781,7 +781,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 &ecrsigningconfiguration.EcrSigningConfigurationConfig {
 	Connection: interface{},
@@ -899,7 +899,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfigurationRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 &ecrsigningconfiguration.EcrSigningConfigurationRules {
 	SigningProfileArn: *string,
@@ -951,7 +951,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfigurationRulesRepositoryFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 &ecrsigningconfiguration.EcrSigningConfigurationRulesRepositoryFilters {
 	Filter: *string,
@@ -1003,7 +1003,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfigurationRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 ecrsigningconfiguration.NewEcrSigningConfigurationRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcrSigningConfigurationRulesList
 ```
@@ -1163,7 +1163,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfigurationRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 ecrsigningconfiguration.NewEcrSigningConfigurationRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcrSigningConfigurationRulesOutputReference
 ```
@@ -1494,7 +1494,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfigurationRulesRepositoryFiltersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 ecrsigningconfiguration.NewEcrSigningConfigurationRulesRepositoryFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcrSigningConfigurationRulesRepositoryFiltersList
 ```
@@ -1654,7 +1654,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrSigningConfiguration.EcrSigningConfigurationRulesRepositoryFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrsigningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrsigningconfiguration"
 
 ecrsigningconfiguration.NewEcrSigningConfigurationRulesRepositoryFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcrSigningConfigurationRulesRepositoryFiltersOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.NewTransferConnector(scope Construct, id *string, config TransferConnectorConfig) TransferConnector
 ```
@@ -550,7 +550,7 @@ func ResetUrl()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.transferConnector.TransferConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.TransferConnector_IsConstruct(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.transferConnector.TransferConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.TransferConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ transferconnector.TransferConnector_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.transferConnector.TransferConnector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.TransferConnector_IsTerraformResource(x interface{}) *bool
 ```
@@ -610,7 +610,7 @@ transferconnector.TransferConnector_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.transferConnector.TransferConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.TransferConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1125,10 +1125,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transferConnector.TransferConnectorAs2Config.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 &transferconnector.TransferConnectorAs2Config {
-	AsyncMdnConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.transferConnector.TransferConnectorAs2ConfigAsyncMdnConfig,
+	AsyncMdnConfig: github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3.transferConnector.TransferConnectorAs2ConfigAsyncMdnConfig,
 	BasicAuthSecretId: *string,
 	Compression: *string,
 	EncryptionAlgorithm: *string,
@@ -1321,7 +1321,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transferConnector.TransferConnectorAs2ConfigAsyncMdnConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 &transferconnector.TransferConnectorAs2ConfigAsyncMdnConfig {
 	ServerIds: *[]*string,
@@ -1369,7 +1369,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transferConnector.TransferConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 &transferconnector.TransferConnectorConfig {
 	Connection: interface{},
@@ -1380,13 +1380,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	AccessRole: *string,
-	As2Config: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.transferConnector.TransferConnectorAs2Config,
-	EgressConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.transferConnector.TransferConnectorEgressConfig,
+	As2Config: github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3.transferConnector.TransferConnectorAs2Config,
+	EgressConfig: github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3.transferConnector.TransferConnectorEgressConfig,
 	EgressType: *string,
 	IpAddressType: *string,
 	LoggingRole: *string,
 	SecurityPolicyName: *string,
-	SftpConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.transferConnector.TransferConnectorSftpConfig,
+	SftpConfig: github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3.transferConnector.TransferConnectorSftpConfig,
 	Tags: interface{},
 	Url: *string,
 }
@@ -1633,10 +1633,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 &transferconnector.TransferConnectorEgressConfig {
-	VpcLattice: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.transferConnector.TransferConnectorEgressConfigVpcLattice,
+	VpcLattice: github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3.transferConnector.TransferConnectorEgressConfigVpcLattice,
 }
 ```
 
@@ -1665,7 +1665,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfigVpcLattice.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 &transferconnector.TransferConnectorEgressConfigVpcLattice {
 	PortNumber: *f64,
@@ -1715,7 +1715,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transferConnector.TransferConnectorSftpConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 &transferconnector.TransferConnectorSftpConfig {
 	MaxConcurrentConnections: *f64,
@@ -1799,7 +1799,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.transferConnector.TransferConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 &transferconnector.TransferConnectorTags {
 	Key: *string,
@@ -1851,7 +1851,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorAs2ConfigAsyncMdnConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.NewTransferConnectorAs2ConfigAsyncMdnConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TransferConnectorAs2ConfigAsyncMdnConfigOutputReference
 ```
@@ -2158,7 +2158,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorAs2ConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.NewTransferConnectorAs2ConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TransferConnectorAs2ConfigOutputReference
 ```
@@ -2739,7 +2739,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.NewTransferConnectorEgressConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TransferConnectorEgressConfigOutputReference
 ```
@@ -3030,7 +3030,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfigVpcLatticeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.NewTransferConnectorEgressConfigVpcLatticeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TransferConnectorEgressConfigVpcLatticeOutputReference
 ```
@@ -3337,7 +3337,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorSftpConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.NewTransferConnectorSftpConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TransferConnectorSftpConfigOutputReference
 ```
@@ -3702,7 +3702,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.NewTransferConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TransferConnectorTagsList
 ```
@@ -3862,7 +3862,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/transferconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/transferconnector"
 
 transferconnector.NewTransferConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TransferConnectorTagsOutputReference
 ```

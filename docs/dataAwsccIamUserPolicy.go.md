@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamUserPolicy.DataAwsccIamUserPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuserpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuserpolicy"
 
 dataawscciamuserpolicy.NewDataAwsccIamUserPolicy(scope Construct, id *string, config DataAwsccIamUserPolicyConfig) DataAwsccIamUserPolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIamUserPolicy.DataAwsccIamUserPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuserpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuserpolicy"
 
 dataawscciamuserpolicy.DataAwsccIamUserPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIamUserPolicy.DataAwsccIamUserPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuserpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuserpolicy"
 
 dataawscciamuserpolicy.DataAwsccIamUserPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciamuserpolicy.DataAwsccIamUserPolicy_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIamUserPolicy.DataAwsccIamUserPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuserpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuserpolicy"
 
 dataawscciamuserpolicy.DataAwsccIamUserPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciamuserpolicy.DataAwsccIamUserPolicy_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIamUserPolicy.DataAwsccIamUserPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuserpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuserpolicy"
 
 dataawscciamuserpolicy.DataAwsccIamUserPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamUserPolicy.DataAwsccIamUserPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuserpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuserpolicy"
 
 &dataawscciamuserpolicy.DataAwsccIamUserPolicyConfig {
 	Connection: interface{},

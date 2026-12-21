@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnect.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.NewDataAwsccConnectQuickConnect(scope Construct, id *string, config DataAwsccConnectQuickConnectConfig) DataAwsccConnectQuickConnect
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnect.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.DataAwsccConnectQuickConnect_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnect.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.DataAwsccConnectQuickConnect_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectquickconnect.DataAwsccConnectQuickConnect_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnect.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.DataAwsccConnectQuickConnect_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectquickconnect.DataAwsccConnectQuickConnect_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnect.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.DataAwsccConnectQuickConnect_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 &dataawsccconnectquickconnect.DataAwsccConnectQuickConnectConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectQuickConnectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 &dataawsccconnectquickconnect.DataAwsccConnectQuickConnectQuickConnectConfig {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectqui
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectQuickConnectConfigFlowConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 &dataawsccconnectquickconnect.DataAwsccConnectQuickConnectQuickConnectConfigFlowConfig {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectqui
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectQuickConnectConfigPhoneConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 &dataawsccconnectquickconnect.DataAwsccConnectQuickConnectQuickConnectConfigPhoneConfig {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectqui
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectQuickConnectConfigQueueConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 &dataawsccconnectquickconnect.DataAwsccConnectQuickConnectQuickConnectConfigQueueConfig {
 
@@ -872,7 +872,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectqui
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectQuickConnectConfigUserConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 &dataawsccconnectquickconnect.DataAwsccConnectQuickConnectQuickConnectConfigUserConfig {
 
@@ -885,7 +885,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectqui
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 &dataawsccconnectquickconnect.DataAwsccConnectQuickConnectTags {
 
@@ -900,7 +900,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectqui
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectQuickConnectConfigFlowConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.NewDataAwsccConnectQuickConnectQuickConnectConfigFlowConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectQuickConnectQuickConnectConfigFlowConfigOutputReference
 ```
@@ -1160,7 +1160,7 @@ func InternalValue() DataAwsccConnectQuickConnectQuickConnectConfigFlowConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectQuickConnectConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.NewDataAwsccConnectQuickConnectQuickConnectConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectQuickConnectQuickConnectConfigOutputReference
 ```
@@ -1464,7 +1464,7 @@ func InternalValue() DataAwsccConnectQuickConnectQuickConnectConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectQuickConnectConfigPhoneConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.NewDataAwsccConnectQuickConnectQuickConnectConfigPhoneConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectQuickConnectQuickConnectConfigPhoneConfigOutputReference
 ```
@@ -1724,7 +1724,7 @@ func InternalValue() DataAwsccConnectQuickConnectQuickConnectConfigPhoneConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectQuickConnectConfigQueueConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.NewDataAwsccConnectQuickConnectQuickConnectConfigQueueConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectQuickConnectQuickConnectConfigQueueConfigOutputReference
 ```
@@ -1995,7 +1995,7 @@ func InternalValue() DataAwsccConnectQuickConnectQuickConnectConfigQueueConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectQuickConnectConfigUserConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.NewDataAwsccConnectQuickConnectQuickConnectConfigUserConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectQuickConnectQuickConnectConfigUserConfigOutputReference
 ```
@@ -2266,7 +2266,7 @@ func InternalValue() DataAwsccConnectQuickConnectQuickConnectConfigUserConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.NewDataAwsccConnectQuickConnectTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConnectQuickConnectTagsList
 ```
@@ -2415,7 +2415,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectQuickConnect.DataAwsccConnectQuickConnectTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectquickconnect"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectquickconnect"
 
 dataawsccconnectquickconnect.NewDataAwsccConnectQuickConnectTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConnectQuickConnectTagsOutputReference
 ```

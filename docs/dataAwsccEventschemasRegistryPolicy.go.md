@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventschemasRegistryPolicy.DataAwsccEventschemasRegistryPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasregistrypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasregistrypolicy"
 
 dataawscceventschemasregistrypolicy.NewDataAwsccEventschemasRegistryPolicy(scope Construct, id *string, config DataAwsccEventschemasRegistryPolicyConfig) DataAwsccEventschemasRegistryPolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEventschemasRegistryPolicy.DataAwsccEventschemasRegistryPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasregistrypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasregistrypolicy"
 
 dataawscceventschemasregistrypolicy.DataAwsccEventschemasRegistryPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEventschemasRegistryPolicy.DataAwsccEventschemasRegistryPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasregistrypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasregistrypolicy"
 
 dataawscceventschemasregistrypolicy.DataAwsccEventschemasRegistryPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscceventschemasregistrypolicy.DataAwsccEventschemasRegistryPolicy_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEventschemasRegistryPolicy.DataAwsccEventschemasRegistryPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasregistrypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasregistrypolicy"
 
 dataawscceventschemasregistrypolicy.DataAwsccEventschemasRegistryPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscceventschemasregistrypolicy.DataAwsccEventschemasRegistryPolicy_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEventschemasRegistryPolicy.DataAwsccEventschemasRegistryPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasregistrypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasregistrypolicy"
 
 dataawscceventschemasregistrypolicy.DataAwsccEventschemasRegistryPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEventschemasRegistryPolicy.DataAwsccEventschemasRegistryPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasregistrypolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasregistrypolicy"
 
 &dataawscceventschemasregistrypolicy.DataAwsccEventschemasRegistryPolicyConfig {
 	Connection: interface{},

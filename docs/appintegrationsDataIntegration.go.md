@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 appintegrationsdataintegration.NewAppintegrationsDataIntegration(scope Construct, id *string, config AppintegrationsDataIntegrationConfig) AppintegrationsDataIntegration
 ```
@@ -509,7 +509,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 appintegrationsdataintegration.AppintegrationsDataIntegration_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 appintegrationsdataintegration.AppintegrationsDataIntegration_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ appintegrationsdataintegration.AppintegrationsDataIntegration_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 appintegrationsdataintegration.AppintegrationsDataIntegration_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ appintegrationsdataintegration.AppintegrationsDataIntegration_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 appintegrationsdataintegration.AppintegrationsDataIntegration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1007,7 +1007,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 &appintegrationsdataintegration.AppintegrationsDataIntegrationConfig {
 	Connection: interface{},
@@ -1021,9 +1021,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdata
 	Name: *string,
 	SourceUri: *string,
 	Description: *string,
-	FileConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appintegrationsDataIntegration.AppintegrationsDataIntegrationFileConfiguration,
+	FileConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3.appintegrationsDataIntegration.AppintegrationsDataIntegrationFileConfiguration,
 	ObjectConfiguration: interface{},
-	ScheduleConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appintegrationsDataIntegration.AppintegrationsDataIntegrationScheduleConfig,
+	ScheduleConfig: github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3.appintegrationsDataIntegration.AppintegrationsDataIntegrationScheduleConfig,
 	Tags: interface{},
 }
 ```
@@ -1237,7 +1237,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationFileConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 &appintegrationsdataintegration.AppintegrationsDataIntegrationFileConfiguration {
 	Filters: interface{},
@@ -1287,7 +1287,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationScheduleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 &appintegrationsdataintegration.AppintegrationsDataIntegrationScheduleConfig {
 	FirstExecutionFrom: *string,
@@ -1353,7 +1353,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 &appintegrationsdataintegration.AppintegrationsDataIntegrationTags {
 	Key: *string,
@@ -1405,7 +1405,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationFileConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 appintegrationsdataintegration.NewAppintegrationsDataIntegrationFileConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppintegrationsDataIntegrationFileConfigurationOutputReference
 ```
@@ -1712,7 +1712,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationScheduleConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 appintegrationsdataintegration.NewAppintegrationsDataIntegrationScheduleConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppintegrationsDataIntegrationScheduleConfigOutputReference
 ```
@@ -2048,7 +2048,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 appintegrationsdataintegration.NewAppintegrationsDataIntegrationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppintegrationsDataIntegrationTagsList
 ```
@@ -2208,7 +2208,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appintegrationsdataintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appintegrations/v3/appintegrationsdataintegration"
 
 appintegrationsdataintegration.NewAppintegrationsDataIntegrationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppintegrationsDataIntegrationTagsOutputReference
 ```

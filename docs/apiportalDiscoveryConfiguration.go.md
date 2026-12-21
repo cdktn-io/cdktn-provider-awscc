@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalDiscoveryConfiguration.ApiportalDiscoveryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryconfiguration"
 
 apiportaldiscoveryconfiguration.NewApiportalDiscoveryConfiguration(scope Construct, id *string, config ApiportalDiscoveryConfigurationConfig) ApiportalDiscoveryConfiguration
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apiportalDiscoveryConfiguration.ApiportalDiscoveryConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryconfiguration"
 
 apiportaldiscoveryconfiguration.ApiportalDiscoveryConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apiportalDiscoveryConfiguration.ApiportalDiscoveryConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryconfiguration"
 
 apiportaldiscoveryconfiguration.ApiportalDiscoveryConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ apiportaldiscoveryconfiguration.ApiportalDiscoveryConfiguration_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apiportalDiscoveryConfiguration.ApiportalDiscoveryConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryconfiguration"
 
 apiportaldiscoveryconfiguration.ApiportalDiscoveryConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ apiportaldiscoveryconfiguration.ApiportalDiscoveryConfiguration_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apiportalDiscoveryConfiguration.ApiportalDiscoveryConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryconfiguration"
 
 apiportaldiscoveryconfiguration.ApiportalDiscoveryConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalDiscoveryConfiguration.ApiportalDiscoveryConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryconfiguration"
 
 &apiportaldiscoveryconfiguration.ApiportalDiscoveryConfigurationConfig {
 	Connection: interface{},
@@ -1067,7 +1067,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalDiscoveryConfiguration.ApiportalDiscoveryConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryconfiguration"
 
 &apiportaldiscoveryconfiguration.ApiportalDiscoveryConfigurationTags {
 	Key: *string,
@@ -1115,7 +1115,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalDiscoveryConfiguration.ApiportalDiscoveryConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryconfiguration"
 
 apiportaldiscoveryconfiguration.NewApiportalDiscoveryConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApiportalDiscoveryConfigurationTagsList
 ```
@@ -1275,7 +1275,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalDiscoveryConfiguration.ApiportalDiscoveryConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportaldiscoveryconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportaldiscoveryconfiguration"
 
 apiportaldiscoveryconfiguration.NewApiportalDiscoveryConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApiportalDiscoveryConfigurationTagsOutputReference
 ```

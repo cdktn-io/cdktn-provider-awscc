@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessment(scope Construct, id *string, config DataAwsccAuditmanagerAssessmentConfig) DataAwsccAuditmanagerAssessment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessment_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessment_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentAssessmentReportsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 &dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessmentAssessmentReportsDestination {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentAwsAccount.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 &dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessmentAwsAccount {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 &dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessmentConfig {
 	Connection: interface{},
@@ -912,7 +912,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentDelegations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 &dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessmentDelegations {
 
@@ -925,7 +925,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentRoles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 &dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessmentRoles {
 
@@ -938,7 +938,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 &dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessmentScope {
 
@@ -951,7 +951,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentScopeAwsAccounts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 &dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessmentScopeAwsAccounts {
 
@@ -964,7 +964,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentScopeAwsServices.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 &dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessmentScopeAwsServices {
 
@@ -977,7 +977,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanag
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 &dataawsccauditmanagerassessment.DataAwsccAuditmanagerAssessmentTags {
 
@@ -992,7 +992,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanag
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentAssessmentReportsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentAssessmentReportsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAuditmanagerAssessmentAssessmentReportsDestinationOutputReference
 ```
@@ -1263,7 +1263,7 @@ func InternalValue() DataAwsccAuditmanagerAssessmentAssessmentReportsDestination
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentAwsAccountOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentAwsAccountOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAuditmanagerAssessmentAwsAccountOutputReference
 ```
@@ -1545,7 +1545,7 @@ func InternalValue() DataAwsccAuditmanagerAssessmentAwsAccount
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentDelegationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentDelegationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAuditmanagerAssessmentDelegationsList
 ```
@@ -1694,7 +1694,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentDelegationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentDelegationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAuditmanagerAssessmentDelegationsOutputReference
 ```
@@ -2082,7 +2082,7 @@ func InternalValue() DataAwsccAuditmanagerAssessmentDelegations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentRolesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentRolesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAuditmanagerAssessmentRolesList
 ```
@@ -2231,7 +2231,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentRolesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentRolesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAuditmanagerAssessmentRolesOutputReference
 ```
@@ -2520,7 +2520,7 @@ func InternalValue() DataAwsccAuditmanagerAssessmentRoles
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentScopeAwsAccountsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentScopeAwsAccountsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAuditmanagerAssessmentScopeAwsAccountsList
 ```
@@ -2669,7 +2669,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentScopeAwsAccountsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentScopeAwsAccountsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAuditmanagerAssessmentScopeAwsAccountsOutputReference
 ```
@@ -2969,7 +2969,7 @@ func InternalValue() DataAwsccAuditmanagerAssessmentScopeAwsAccounts
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentScopeAwsServicesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentScopeAwsServicesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAuditmanagerAssessmentScopeAwsServicesList
 ```
@@ -3118,7 +3118,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentScopeAwsServicesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentScopeAwsServicesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAuditmanagerAssessmentScopeAwsServicesOutputReference
 ```
@@ -3396,7 +3396,7 @@ func InternalValue() DataAwsccAuditmanagerAssessmentScopeAwsServices
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentScopeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentScopeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAuditmanagerAssessmentScopeOutputReference
 ```
@@ -3667,7 +3667,7 @@ func InternalValue() DataAwsccAuditmanagerAssessmentScope
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAuditmanagerAssessmentTagsList
 ```
@@ -3816,7 +3816,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAuditmanagerAssessment.DataAwsccAuditmanagerAssessmentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccauditmanagerassessment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/auditmanager/v3/dataawsccauditmanagerassessment"
 
 dataawsccauditmanagerassessment.NewDataAwsccAuditmanagerAssessmentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAuditmanagerAssessmentTagsOutputReference
 ```

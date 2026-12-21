@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContactMethod.LightsailContactMethod.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontactmethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontactmethod"
 
 lightsailcontactmethod.NewLightsailContactMethod(scope Construct, id *string, config LightsailContactMethodConfig) LightsailContactMethod
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lightsailContactMethod.LightsailContactMethod.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontactmethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontactmethod"
 
 lightsailcontactmethod.LightsailContactMethod_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lightsailContactMethod.LightsailContactMethod.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontactmethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontactmethod"
 
 lightsailcontactmethod.LightsailContactMethod_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ lightsailcontactmethod.LightsailContactMethod_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lightsailContactMethod.LightsailContactMethod.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontactmethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontactmethod"
 
 lightsailcontactmethod.LightsailContactMethod_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ lightsailcontactmethod.LightsailContactMethod_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lightsailContactMethod.LightsailContactMethod.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontactmethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontactmethod"
 
 lightsailcontactmethod.LightsailContactMethod_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -845,7 +845,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContactMethod.LightsailContactMethodConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontactmethod"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontactmethod"
 
 &lightsailcontactmethod.LightsailContactMethodConfig {
 	Connection: interface{},

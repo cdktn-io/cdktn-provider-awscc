@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesTemplates.DataAwsccSesTemplates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestemplates"
 
 dataawsccsestemplates.NewDataAwsccSesTemplates(scope Construct, id *string, config DataAwsccSesTemplatesConfig) DataAwsccSesTemplates
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesTemplates.DataAwsccSesTemplates.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestemplates"
 
 dataawsccsestemplates.DataAwsccSesTemplates_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesTemplates.DataAwsccSesTemplates.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestemplates"
 
 dataawsccsestemplates.DataAwsccSesTemplates_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsestemplates.DataAwsccSesTemplates_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesTemplates.DataAwsccSesTemplates.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestemplates"
 
 dataawsccsestemplates.DataAwsccSesTemplates_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsestemplates.DataAwsccSesTemplates_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesTemplates.DataAwsccSesTemplates.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestemplates"
 
 dataawsccsestemplates.DataAwsccSesTemplates_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesTemplates.DataAwsccSesTemplatesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsestemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsestemplates"
 
 &dataawsccsestemplates.DataAwsccSesTemplatesConfig {
 	Connection: interface{},

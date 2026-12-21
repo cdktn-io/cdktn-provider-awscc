@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlans.DataAwsccKendrarankingExecutionPlans.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplans"
 
 dataawscckendrarankingexecutionplans.NewDataAwsccKendrarankingExecutionPlans(scope Construct, id *string, config DataAwsccKendrarankingExecutionPlansConfig) DataAwsccKendrarankingExecutionPlans
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlans.DataAwsccKendrarankingExecutionPlans.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplans"
 
 dataawscckendrarankingexecutionplans.DataAwsccKendrarankingExecutionPlans_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlans.DataAwsccKendrarankingExecutionPlans.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplans"
 
 dataawscckendrarankingexecutionplans.DataAwsccKendrarankingExecutionPlans_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckendrarankingexecutionplans.DataAwsccKendrarankingExecutionPlans_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlans.DataAwsccKendrarankingExecutionPlans.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplans"
 
 dataawscckendrarankingexecutionplans.DataAwsccKendrarankingExecutionPlans_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckendrarankingexecutionplans.DataAwsccKendrarankingExecutionPlans_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlans.DataAwsccKendrarankingExecutionPlans.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplans"
 
 dataawscckendrarankingexecutionplans.DataAwsccKendrarankingExecutionPlans_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendrarankingExecutionPlans.DataAwsccKendrarankingExecutionPlansConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrarankingexecutionplans"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/dataawscckendrarankingexecutionplans"
 
 &dataawscckendrarankingexecutionplans.DataAwsccKendrarankingExecutionPlansConfig {
 	Connection: interface{},

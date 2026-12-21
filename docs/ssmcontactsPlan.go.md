@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 ssmcontactsplan.NewSsmcontactsPlan(scope Construct, id *string, config SsmcontactsPlanConfig) SsmcontactsPlan
 ```
@@ -469,7 +469,7 @@ func ResetStages()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlan.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 ssmcontactsplan.SsmcontactsPlan_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlan.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 ssmcontactsplan.SsmcontactsPlan_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ssmcontactsplan.SsmcontactsPlan_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlan.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 ssmcontactsplan.SsmcontactsPlan_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ ssmcontactsplan.SsmcontactsPlan_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlan.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 ssmcontactsplan.SsmcontactsPlan_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -846,7 +846,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlanConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 &ssmcontactsplan.SsmcontactsPlanConfig {
 	Connection: interface{},
@@ -996,7 +996,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlanStages.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 &ssmcontactsplan.SsmcontactsPlanStages {
 	DurationInMinutes: *f64,
@@ -1046,11 +1046,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlanStagesTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 &ssmcontactsplan.SsmcontactsPlanStagesTargets {
-	ChannelTargetInfo: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmcontactsPlan.SsmcontactsPlanStagesTargetsChannelTargetInfo,
-	ContactTargetInfo: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmcontactsPlan.SsmcontactsPlanStagesTargetsContactTargetInfo,
+	ChannelTargetInfo: github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3.ssmcontactsPlan.SsmcontactsPlanStagesTargetsChannelTargetInfo,
+	ContactTargetInfo: github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3.ssmcontactsPlan.SsmcontactsPlanStagesTargetsContactTargetInfo,
 }
 ```
 
@@ -1096,7 +1096,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlanStagesTargetsChannelTargetInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 &ssmcontactsplan.SsmcontactsPlanStagesTargetsChannelTargetInfo {
 	ChannelId: *string,
@@ -1146,7 +1146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlanStagesTargetsContactTargetInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 &ssmcontactsplan.SsmcontactsPlanStagesTargetsContactTargetInfo {
 	ContactId: *string,
@@ -1198,7 +1198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlanStagesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 ssmcontactsplan.NewSsmcontactsPlanStagesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmcontactsPlanStagesList
 ```
@@ -1358,7 +1358,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlanStagesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 ssmcontactsplan.NewSsmcontactsPlanStagesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmcontactsPlanStagesOutputReference
 ```
@@ -1696,7 +1696,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlanStagesTargetsChannelTargetInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 ssmcontactsplan.NewSsmcontactsPlanStagesTargetsChannelTargetInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmcontactsPlanStagesTargetsChannelTargetInfoOutputReference
 ```
@@ -2003,7 +2003,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlanStagesTargetsContactTargetInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 ssmcontactsplan.NewSsmcontactsPlanStagesTargetsContactTargetInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmcontactsPlanStagesTargetsContactTargetInfoOutputReference
 ```
@@ -2310,7 +2310,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlanStagesTargetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 ssmcontactsplan.NewSsmcontactsPlanStagesTargetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmcontactsPlanStagesTargetsList
 ```
@@ -2470,7 +2470,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmcontactsPlan.SsmcontactsPlanStagesTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmcontactsplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmcontacts/v3/ssmcontactsplan"
 
 ssmcontactsplan.NewSsmcontactsPlanStagesTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmcontactsPlanStagesTargetsOutputReference
 ```

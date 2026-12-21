@@ -544,60 +544,11 @@ export interface DataAwsccBedrockFlowVersionDefinitionNodesConfigurationKnowledg
 }
 
 export function dataAwsccBedrockFlowVersionDefinitionNodesConfigurationKnowledgeBaseGuardrailConfigurationToTerraform(struct?: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationKnowledgeBaseGuardrailConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockFlowVersionDefinitionNodesConfigurationPromptGuardrailConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockFlowVersionDefinitionNodesConfigurationKnowledgeBaseGuardrailConfigurationToHclTerraform(struct?: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationKnowledgeBaseGuardrailConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockFlowVersionDefinitionNodesConfigurationKnowledgeBaseGuardrailConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockFlowVersionDefinitionNodesConfigurationKnowledgeBaseGuardrailConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationKnowledgeBaseGuardrailConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // guardrail_identifier - computed: true, optional: false, required: false
-  public get guardrailIdentifier() {
-    return this.getStringAttribute('guardrail_identifier');
-  }
-
-  // guardrail_version - computed: true, optional: false, required: false
-  public get guardrailVersion() {
-    return this.getStringAttribute('guardrail_version');
-  }
+  return dataAwsccBedrockFlowVersionDefinitionNodesConfigurationPromptGuardrailConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccBedrockFlowVersionDefinitionNodesConfigurationKnowledgeBase {
 }
@@ -649,7 +600,7 @@ export class DataAwsccBedrockFlowVersionDefinitionNodesConfigurationKnowledgeBas
   }
 
   // guardrail_configuration - computed: true, optional: false, required: false
-  private _guardrailConfiguration = new DataAwsccBedrockFlowVersionDefinitionNodesConfigurationKnowledgeBaseGuardrailConfigurationOutputReference(this, "guardrail_configuration");
+  private _guardrailConfiguration = new DataAwsccBedrockFlowVersionDefinitionNodesConfigurationPromptGuardrailConfigurationOutputReference(this, "guardrail_configuration");
   public get guardrailConfiguration() {
     return this._guardrailConfiguration;
   }
@@ -1401,165 +1352,31 @@ export interface DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrieva
 }
 
 export function dataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationS3ToTerraform(struct?: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationS3): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockFlowVersionDefinitionNodesConfigurationStorageServiceConfigurationS3ToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationS3ToHclTerraform(struct?: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationS3): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationS3OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationS3 | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationS3 | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
+  return dataAwsccBedrockFlowVersionDefinitionNodesConfigurationStorageServiceConfigurationS3ToHclTerraform(struct);
 }
 export interface DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfiguration {
 }
 
 export function dataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationToTerraform(struct?: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockFlowVersionDefinitionNodesConfigurationStorageServiceConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationToHclTerraform(struct?: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // s3 - computed: true, optional: false, required: false
-  private _s3 = new DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationS3OutputReference(this, "s3");
-  public get s3() {
-    return this._s3;
-  }
+  return dataAwsccBedrockFlowVersionDefinitionNodesConfigurationStorageServiceConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrieval {
 }
 
 export function dataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalToTerraform(struct?: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrieval): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockFlowVersionDefinitionNodesConfigurationStorageToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalToHclTerraform(struct?: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrieval): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrieval | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrieval | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // service_configuration - computed: true, optional: false, required: false
-  private _serviceConfiguration = new DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalServiceConfigurationOutputReference(this, "service_configuration");
-  public get serviceConfiguration() {
-    return this._serviceConfiguration;
-  }
+  return dataAwsccBedrockFlowVersionDefinitionNodesConfigurationStorageToHclTerraform(struct);
 }
 export interface DataAwsccBedrockFlowVersionDefinitionNodesConfigurationStorageServiceConfigurationS3 {
 }
@@ -1837,7 +1654,7 @@ export class DataAwsccBedrockFlowVersionDefinitionNodesConfigurationOutputRefere
   }
 
   // retrieval - computed: true, optional: false, required: false
-  private _retrieval = new DataAwsccBedrockFlowVersionDefinitionNodesConfigurationRetrievalOutputReference(this, "retrieval");
+  private _retrieval = new DataAwsccBedrockFlowVersionDefinitionNodesConfigurationStorageOutputReference(this, "retrieval");
   public get retrieval() {
     return this._retrieval;
   }

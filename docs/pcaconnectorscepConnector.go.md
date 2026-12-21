@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 pcaconnectorscepconnector.NewPcaconnectorscepConnector(scope Construct, id *string, config PcaconnectorscepConnectorConfig) PcaconnectorscepConnector
 ```
@@ -469,7 +469,7 @@ func ResetVpcEndpointId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 pcaconnectorscepconnector.PcaconnectorscepConnector_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 pcaconnectorscepconnector.PcaconnectorscepConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ pcaconnectorscepconnector.PcaconnectorscepConnector_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 pcaconnectorscepconnector.PcaconnectorscepConnector_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ pcaconnectorscepconnector.PcaconnectorscepConnector_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 pcaconnectorscepconnector.PcaconnectorscepConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 &pcaconnectorscepconnector.PcaconnectorscepConnectorConfig {
 	Connection: interface{},
@@ -912,7 +912,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepcon
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	CertificateAuthorityArn: *string,
-	MobileDeviceManagement: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.pcaconnectorscepConnector.PcaconnectorscepConnectorMobileDeviceManagement,
+	MobileDeviceManagement: github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3.pcaconnectorscepConnector.PcaconnectorscepConnectorMobileDeviceManagement,
 	Tags: *map[string]*string,
 	VpcEndpointId: *string,
 }
@@ -1059,10 +1059,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnectorMobileDeviceManagement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 &pcaconnectorscepconnector.PcaconnectorscepConnectorMobileDeviceManagement {
-	Intune: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.pcaconnectorscepConnector.PcaconnectorscepConnectorMobileDeviceManagementIntune,
+	Intune: github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3.pcaconnectorscepConnector.PcaconnectorscepConnectorMobileDeviceManagementIntune,
 }
 ```
 
@@ -1091,7 +1091,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnectorMobileDeviceManagementIntune.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 &pcaconnectorscepconnector.PcaconnectorscepConnectorMobileDeviceManagementIntune {
 	AzureApplicationId: *string,
@@ -1137,7 +1137,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnectorOpenIdConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 &pcaconnectorscepconnector.PcaconnectorscepConnectorOpenIdConfiguration {
 
@@ -1152,7 +1152,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepcon
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnectorMobileDeviceManagementIntuneOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 pcaconnectorscepconnector.NewPcaconnectorscepConnectorMobileDeviceManagementIntuneOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PcaconnectorscepConnectorMobileDeviceManagementIntuneOutputReference
 ```
@@ -1459,7 +1459,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnectorMobileDeviceManagementOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 pcaconnectorscepconnector.NewPcaconnectorscepConnectorMobileDeviceManagementOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PcaconnectorscepConnectorMobileDeviceManagementOutputReference
 ```
@@ -1750,7 +1750,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcaconnectorscepConnector.PcaconnectorscepConnectorOpenIdConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectorscepconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/pcaconnectorscepconnector"
 
 pcaconnectorscepconnector.NewPcaconnectorscepConnectorOpenIdConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PcaconnectorscepConnectorOpenIdConfigurationOutputReference
 ```

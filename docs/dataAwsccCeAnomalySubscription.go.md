@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 dataawsccceanomalysubscription.NewDataAwsccCeAnomalySubscription(scope Construct, id *string, config DataAwsccCeAnomalySubscriptionConfig) DataAwsccCeAnomalySubscription
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 dataawsccceanomalysubscription.DataAwsccCeAnomalySubscription_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 dataawsccceanomalysubscription.DataAwsccCeAnomalySubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccceanomalysubscription.DataAwsccCeAnomalySubscription_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscription.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 dataawsccceanomalysubscription.DataAwsccCeAnomalySubscription_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccceanomalysubscription.DataAwsccCeAnomalySubscription_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 dataawsccceanomalysubscription.DataAwsccCeAnomalySubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 &dataawsccceanomalysubscription.DataAwsccCeAnomalySubscriptionConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscriptionResourceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 &dataawsccceanomalysubscription.DataAwsccCeAnomalySubscriptionResourceTags {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalys
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscriptionSubscribers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 &dataawsccceanomalysubscription.DataAwsccCeAnomalySubscriptionSubscribers {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalys
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscriptionResourceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 dataawsccceanomalysubscription.NewDataAwsccCeAnomalySubscriptionResourceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCeAnomalySubscriptionResourceTagsList
 ```
@@ -1019,7 +1019,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscriptionResourceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 dataawsccceanomalysubscription.NewDataAwsccCeAnomalySubscriptionResourceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCeAnomalySubscriptionResourceTagsOutputReference
 ```
@@ -1308,7 +1308,7 @@ func InternalValue() DataAwsccCeAnomalySubscriptionResourceTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscriptionSubscribersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 dataawsccceanomalysubscription.NewDataAwsccCeAnomalySubscriptionSubscribersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCeAnomalySubscriptionSubscribersList
 ```
@@ -1457,7 +1457,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeAnomalySubscription.DataAwsccCeAnomalySubscriptionSubscribersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccceanomalysubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawsccceanomalysubscription"
 
 dataawsccceanomalysubscription.NewDataAwsccCeAnomalySubscriptionSubscribersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCeAnomalySubscriptionSubscribersOutputReference
 ```

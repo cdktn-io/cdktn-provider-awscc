@@ -49,120 +49,11 @@ export interface BillingBillingViewDataFilterExpressionDimensions {
 }
 
 export function billingBillingViewDataFilterExpressionDimensionsToTerraform(struct?: BillingBillingViewDataFilterExpressionDimensions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return billingBillingViewDataFilterExpressionTagsToTerraform(struct);
 }
-
 
 export function billingBillingViewDataFilterExpressionDimensionsToHclTerraform(struct?: BillingBillingViewDataFilterExpressionDimensions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BillingBillingViewDataFilterExpressionDimensionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BillingBillingViewDataFilterExpressionDimensions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BillingBillingViewDataFilterExpressionDimensions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+  return billingBillingViewDataFilterExpressionTagsToHclTerraform(struct);
 }
 export interface BillingBillingViewDataFilterExpressionTags {
   /**
@@ -443,7 +334,7 @@ export function billingBillingViewDataFilterExpressionToTerraform(struct?: Billi
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    dimensions: billingBillingViewDataFilterExpressionDimensionsToTerraform(struct!.dimensions),
+    dimensions: billingBillingViewDataFilterExpressionTagsToTerraform(struct!.dimensions),
     tags: billingBillingViewDataFilterExpressionTagsToTerraform(struct!.tags),
     time_range: billingBillingViewDataFilterExpressionTimeRangeToTerraform(struct!.timeRange),
   }
@@ -457,10 +348,10 @@ export function billingBillingViewDataFilterExpressionToHclTerraform(struct?: Bi
   }
   const attrs = {
     dimensions: {
-      value: billingBillingViewDataFilterExpressionDimensionsToHclTerraform(struct!.dimensions),
+      value: billingBillingViewDataFilterExpressionTagsToHclTerraform(struct!.dimensions),
       isBlock: true,
       type: "struct",
-      storageClassType: "BillingBillingViewDataFilterExpressionDimensions",
+      storageClassType: "BillingBillingViewDataFilterExpressionTags",
     },
     tags: {
       value: billingBillingViewDataFilterExpressionTagsToHclTerraform(struct!.tags),
@@ -535,7 +426,7 @@ export class BillingBillingViewDataFilterExpressionOutputReference extends cdktn
   }
 
   // dimensions - computed: true, optional: true, required: false
-  private _dimensions = new BillingBillingViewDataFilterExpressionDimensionsOutputReference(this, "dimensions");
+  private _dimensions = new BillingBillingViewDataFilterExpressionTagsOutputReference(this, "dimensions");
   public get dimensions() {
     return this._dimensions;
   }
@@ -546,7 +437,7 @@ export class BillingBillingViewDataFilterExpressionOutputReference extends cdktn
     this._dimensions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dimensionsInput() {
+  public get dimensionsInput(): BillingBillingViewDataFilterExpressionDimensions | cdktn.IResolvable | undefined {
     return this._dimensions.internalValue;
   }
 

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceOptOutLists.DataAwsccSmsvoiceOptOutLists.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceoptoutlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceoptoutlists"
 
 dataawsccsmsvoiceoptoutlists.NewDataAwsccSmsvoiceOptOutLists(scope Construct, id *string, config DataAwsccSmsvoiceOptOutListsConfig) DataAwsccSmsvoiceOptOutLists
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSmsvoiceOptOutLists.DataAwsccSmsvoiceOptOutLists.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceoptoutlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceoptoutlists"
 
 dataawsccsmsvoiceoptoutlists.DataAwsccSmsvoiceOptOutLists_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSmsvoiceOptOutLists.DataAwsccSmsvoiceOptOutLists.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceoptoutlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceoptoutlists"
 
 dataawsccsmsvoiceoptoutlists.DataAwsccSmsvoiceOptOutLists_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsmsvoiceoptoutlists.DataAwsccSmsvoiceOptOutLists_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSmsvoiceOptOutLists.DataAwsccSmsvoiceOptOutLists.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceoptoutlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceoptoutlists"
 
 dataawsccsmsvoiceoptoutlists.DataAwsccSmsvoiceOptOutLists_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsmsvoiceoptoutlists.DataAwsccSmsvoiceOptOutLists_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSmsvoiceOptOutLists.DataAwsccSmsvoiceOptOutLists.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceoptoutlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceoptoutlists"
 
 dataawsccsmsvoiceoptoutlists.DataAwsccSmsvoiceOptOutLists_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSmsvoiceOptOutLists.DataAwsccSmsvoiceOptOutListsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoiceoptoutlists"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoiceoptoutlists"
 
 &dataawsccsmsvoiceoptoutlists.DataAwsccSmsvoiceOptOutListsConfig {
 	Connection: interface{},

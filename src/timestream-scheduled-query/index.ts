@@ -1382,171 +1382,11 @@ export interface TimestreamScheduledQueryTargetConfigurationTimestreamConfigurat
 }
 
 export function timestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappingsToTerraform(struct?: TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    measure_value_type: cdktn.stringToTerraform(struct!.measureValueType),
-    source_column: cdktn.stringToTerraform(struct!.sourceColumn),
-    target_multi_measure_attribute_name: cdktn.stringToTerraform(struct!.targetMultiMeasureAttributeName),
-  }
+  return timestreamScheduledQueryTargetConfigurationTimestreamConfigurationMixedMeasureMappingsMultiMeasureAttributeMappingsToTerraform(struct);
 }
-
 
 export function timestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappingsToHclTerraform(struct?: TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    measure_value_type: {
-      value: cdktn.stringToHclTerraform(struct!.measureValueType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source_column: {
-      value: cdktn.stringToHclTerraform(struct!.sourceColumn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_multi_measure_attribute_name: {
-      value: cdktn.stringToHclTerraform(struct!.targetMultiMeasureAttributeName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._measureValueType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.measureValueType = this._measureValueType;
-    }
-    if (this._sourceColumn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourceColumn = this._sourceColumn;
-    }
-    if (this._targetMultiMeasureAttributeName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetMultiMeasureAttributeName = this._targetMultiMeasureAttributeName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._measureValueType = undefined;
-      this._sourceColumn = undefined;
-      this._targetMultiMeasureAttributeName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._measureValueType = value.measureValueType;
-      this._sourceColumn = value.sourceColumn;
-      this._targetMultiMeasureAttributeName = value.targetMultiMeasureAttributeName;
-    }
-  }
-
-  // measure_value_type - computed: true, optional: true, required: false
-  private _measureValueType?: string; 
-  public get measureValueType() {
-    return this.getStringAttribute('measure_value_type');
-  }
-  public set measureValueType(value: string) {
-    this._measureValueType = value;
-  }
-  public resetMeasureValueType() {
-    this._measureValueType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get measureValueTypeInput() {
-    return this._measureValueType;
-  }
-
-  // source_column - computed: true, optional: true, required: false
-  private _sourceColumn?: string; 
-  public get sourceColumn() {
-    return this.getStringAttribute('source_column');
-  }
-  public set sourceColumn(value: string) {
-    this._sourceColumn = value;
-  }
-  public resetSourceColumn() {
-    this._sourceColumn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceColumnInput() {
-    return this._sourceColumn;
-  }
-
-  // target_multi_measure_attribute_name - computed: true, optional: true, required: false
-  private _targetMultiMeasureAttributeName?: string; 
-  public get targetMultiMeasureAttributeName() {
-    return this.getStringAttribute('target_multi_measure_attribute_name');
-  }
-  public set targetMultiMeasureAttributeName(value: string) {
-    this._targetMultiMeasureAttributeName = value;
-  }
-  public resetTargetMultiMeasureAttributeName() {
-    this._targetMultiMeasureAttributeName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetMultiMeasureAttributeNameInput() {
-    return this._targetMultiMeasureAttributeName;
-  }
-}
-
-export class TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappingsList extends cdktn.ComplexList {
-  public internalValue? : TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference {
-    return new TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return timestreamScheduledQueryTargetConfigurationTimestreamConfigurationMixedMeasureMappingsMultiMeasureAttributeMappingsToHclTerraform(struct);
 }
 export interface TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappings {
   /**
@@ -1569,7 +1409,7 @@ export function timestreamScheduledQueryTargetConfigurationTimestreamConfigurati
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    multi_measure_attribute_mappings: cdktn.listMapper(timestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappingsToTerraform, false)(struct!.multiMeasureAttributeMappings),
+    multi_measure_attribute_mappings: cdktn.listMapper(timestreamScheduledQueryTargetConfigurationTimestreamConfigurationMixedMeasureMappingsMultiMeasureAttributeMappingsToTerraform, false)(struct!.multiMeasureAttributeMappings),
     target_multi_measure_name: cdktn.stringToTerraform(struct!.targetMultiMeasureName),
   }
 }
@@ -1582,10 +1422,10 @@ export function timestreamScheduledQueryTargetConfigurationTimestreamConfigurati
   }
   const attrs = {
     multi_measure_attribute_mappings: {
-      value: cdktn.listMapperHcl(timestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappingsToHclTerraform, false)(struct!.multiMeasureAttributeMappings),
+      value: cdktn.listMapperHcl(timestreamScheduledQueryTargetConfigurationTimestreamConfigurationMixedMeasureMappingsMultiMeasureAttributeMappingsToHclTerraform, false)(struct!.multiMeasureAttributeMappings),
       isBlock: true,
       type: "list",
-      storageClassType: "TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappingsList",
+      storageClassType: "TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMixedMeasureMappingsMultiMeasureAttributeMappingsList",
     },
     target_multi_measure_name: {
       value: cdktn.stringToHclTerraform(struct!.targetMultiMeasureName),
@@ -1648,7 +1488,7 @@ export class TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationM
   }
 
   // multi_measure_attribute_mappings - computed: true, optional: true, required: false
-  private _multiMeasureAttributeMappings = new TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappingsList(this, "multi_measure_attribute_mappings", false);
+  private _multiMeasureAttributeMappings = new TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMixedMeasureMappingsMultiMeasureAttributeMappingsList(this, "multi_measure_attribute_mappings", false);
   public get multiMeasureAttributeMappings() {
     return this._multiMeasureAttributeMappings;
   }
@@ -1659,7 +1499,7 @@ export class TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationM
     this._multiMeasureAttributeMappings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get multiMeasureAttributeMappingsInput() {
+  public get multiMeasureAttributeMappingsInput(): TimestreamScheduledQueryTargetConfigurationTimestreamConfigurationMultiMeasureMappingsMultiMeasureAttributeMappings[] | cdktn.IResolvable | undefined {
     return this._multiMeasureAttributeMappings.internalValue;
   }
 

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Ipam.Ec2Ipam.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 ec2ipam.NewEc2Ipam(scope Construct, id *string, config Ec2IpamConfig) Ec2Ipam
 ```
@@ -523,7 +523,7 @@ func ResetTier()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2Ipam.Ec2Ipam.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 ec2ipam.Ec2Ipam_IsConstruct(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2Ipam.Ec2Ipam.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 ec2ipam.Ec2Ipam_IsTerraformElement(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ ec2ipam.Ec2Ipam_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2Ipam.Ec2Ipam.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 ec2ipam.Ec2Ipam_IsTerraformResource(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ ec2ipam.Ec2Ipam_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2Ipam.Ec2Ipam.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 ec2ipam.Ec2Ipam_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1065,7 +1065,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Ipam.Ec2IpamConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 &ec2ipam.Ec2IpamConfig {
 	Connection: interface{},
@@ -1277,7 +1277,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Ipam.Ec2IpamDefaultResourceDiscoveryOrganizationalUnitExclusions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 &ec2ipam.Ec2IpamDefaultResourceDiscoveryOrganizationalUnitExclusions {
 	OrganizationsEntityPath: *string,
@@ -1313,7 +1313,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Ipam.Ec2IpamOperatingRegions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 &ec2ipam.Ec2IpamOperatingRegions {
 	RegionName: *string,
@@ -1347,7 +1347,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2Ipam.Ec2IpamTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 &ec2ipam.Ec2IpamTags {
 	Key: *string,
@@ -1403,7 +1403,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Ipam.Ec2IpamDefaultResourceDiscoveryOrganizationalUnitExclusionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 ec2ipam.NewEc2IpamDefaultResourceDiscoveryOrganizationalUnitExclusionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2IpamDefaultResourceDiscoveryOrganizationalUnitExclusionsList
 ```
@@ -1563,7 +1563,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Ipam.Ec2IpamDefaultResourceDiscoveryOrganizationalUnitExclusionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 ec2ipam.NewEc2IpamDefaultResourceDiscoveryOrganizationalUnitExclusionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2IpamDefaultResourceDiscoveryOrganizationalUnitExclusionsOutputReference
 ```
@@ -1859,7 +1859,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Ipam.Ec2IpamOperatingRegionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 ec2ipam.NewEc2IpamOperatingRegionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2IpamOperatingRegionsList
 ```
@@ -2019,7 +2019,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Ipam.Ec2IpamOperatingRegionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 ec2ipam.NewEc2IpamOperatingRegionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2IpamOperatingRegionsOutputReference
 ```
@@ -2315,7 +2315,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Ipam.Ec2IpamTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 ec2ipam.NewEc2IpamTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2IpamTagsList
 ```
@@ -2475,7 +2475,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Ipam.Ec2IpamTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipam"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipam"
 
 ec2ipam.NewEc2IpamTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2IpamTagsOutputReference
 ```

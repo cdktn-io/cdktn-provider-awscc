@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 dataawsccopensearchmemoryspace.NewDataAwsccOpensearchmemorySpace(scope Construct, id *string, config DataAwsccOpensearchmemorySpaceConfig) DataAwsccOpensearchmemorySpace
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 dataawsccopensearchmemoryspace.DataAwsccOpensearchmemorySpace_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 dataawsccopensearchmemoryspace.DataAwsccOpensearchmemorySpace_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccopensearchmemoryspace.DataAwsccOpensearchmemorySpace_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpace.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 dataawsccopensearchmemoryspace.DataAwsccOpensearchmemorySpace_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccopensearchmemoryspace.DataAwsccOpensearchmemorySpace_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 dataawsccopensearchmemoryspace.DataAwsccOpensearchmemorySpace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 &dataawsccopensearchmemoryspace.DataAwsccOpensearchmemorySpaceConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpaceEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 &dataawsccopensearchmemoryspace.DataAwsccOpensearchmemorySpaceEncryptionConfiguration {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearch
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpaceMemoryStrategies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 &dataawsccopensearchmemoryspace.DataAwsccOpensearchmemorySpaceMemoryStrategies {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearch
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpaceMemoryStrategiesConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 &dataawsccopensearchmemoryspace.DataAwsccOpensearchmemorySpaceMemoryStrategiesConfiguration {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearch
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 &dataawsccopensearchmemoryspace.DataAwsccOpensearchmemorySpaceTags {
 
@@ -918,7 +918,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearch
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpaceEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 dataawsccopensearchmemoryspace.NewDataAwsccOpensearchmemorySpaceEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccOpensearchmemorySpaceEncryptionConfigurationOutputReference
 ```
@@ -1178,7 +1178,7 @@ func InternalValue() DataAwsccOpensearchmemorySpaceEncryptionConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpaceMemoryStrategiesConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 dataawsccopensearchmemoryspace.NewDataAwsccOpensearchmemorySpaceMemoryStrategiesConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccOpensearchmemorySpaceMemoryStrategiesConfigurationOutputReference
 ```
@@ -1504,7 +1504,7 @@ func InternalValue() DataAwsccOpensearchmemorySpaceMemoryStrategiesConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpaceMemoryStrategiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 dataawsccopensearchmemoryspace.NewDataAwsccOpensearchmemorySpaceMemoryStrategiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccOpensearchmemorySpaceMemoryStrategiesList
 ```
@@ -1653,7 +1653,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpaceMemoryStrategiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 dataawsccopensearchmemoryspace.NewDataAwsccOpensearchmemorySpaceMemoryStrategiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccOpensearchmemorySpaceMemoryStrategiesOutputReference
 ```
@@ -1964,7 +1964,7 @@ func InternalValue() DataAwsccOpensearchmemorySpaceMemoryStrategies
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 dataawsccopensearchmemoryspace.NewDataAwsccOpensearchmemorySpaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccOpensearchmemorySpaceTagsList
 ```
@@ -2113,7 +2113,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchmemorySpace.DataAwsccOpensearchmemorySpaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopensearchmemoryspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchmemory/v3/dataawsccopensearchmemoryspace"
 
 dataawsccopensearchmemoryspace.NewDataAwsccOpensearchmemorySpaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccOpensearchmemorySpaceTagsOutputReference
 ```

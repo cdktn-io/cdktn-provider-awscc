@@ -26,389 +26,61 @@ export interface DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAut
 }
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToHclTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // disable_scale_in - computed: true, optional: false, required: false
-  public get disableScaleIn() {
-    return this.getBooleanAttribute('disable_scale_in');
-  }
-
-  // scale_in_cooldown - computed: true, optional: false, required: false
-  public get scaleInCooldown() {
-    return this.getNumberAttribute('scale_in_cooldown');
-  }
-
-  // scale_out_cooldown - computed: true, optional: false, required: false
-  public get scaleOutCooldown() {
-    return this.getNumberAttribute('scale_out_cooldown');
-  }
-
-  // target_value - computed: true, optional: false, required: false
-  public get targetValue() {
-    return this.getNumberAttribute('target_value');
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy {
 }
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyToTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyToTerraform(struct);
 }
-
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyToHclTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // target_tracking_scaling_policy_configuration - computed: true, optional: false, required: false
-  private _targetTrackingScalingPolicyConfiguration = new DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationOutputReference(this, "target_tracking_scaling_policy_configuration");
-  public get targetTrackingScalingPolicyConfiguration() {
-    return this._targetTrackingScalingPolicyConfiguration;
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyToHclTerraform(struct);
 }
 export interface DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScaling {
 }
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingToTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScaling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingToTerraform(struct);
 }
-
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingToHclTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScaling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScaling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScaling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // auto_scaling_disabled - computed: true, optional: false, required: false
-  public get autoScalingDisabled() {
-    return this.getBooleanAttribute('auto_scaling_disabled');
-  }
-
-  // maximum_units - computed: true, optional: false, required: false
-  public get maximumUnits() {
-    return this.getNumberAttribute('maximum_units');
-  }
-
-  // minimum_units - computed: true, optional: false, required: false
-  public get minimumUnits() {
-    return this.getNumberAttribute('minimum_units');
-  }
-
-  // scaling_policy - computed: true, optional: false, required: false
-  private _scalingPolicy = new DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyOutputReference(this, "scaling_policy");
-  public get scalingPolicy() {
-    return this._scalingPolicy;
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingToHclTerraform(struct);
 }
 export interface DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration {
 }
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToHclTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // disable_scale_in - computed: true, optional: false, required: false
-  public get disableScaleIn() {
-    return this.getBooleanAttribute('disable_scale_in');
-  }
-
-  // scale_in_cooldown - computed: true, optional: false, required: false
-  public get scaleInCooldown() {
-    return this.getNumberAttribute('scale_in_cooldown');
-  }
-
-  // scale_out_cooldown - computed: true, optional: false, required: false
-  public get scaleOutCooldown() {
-    return this.getNumberAttribute('scale_out_cooldown');
-  }
-
-  // target_value - computed: true, optional: false, required: false
-  public get targetValue() {
-    return this.getNumberAttribute('target_value');
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy {
 }
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyToTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyToTerraform(struct);
 }
-
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyToHclTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // target_tracking_scaling_policy_configuration - computed: true, optional: false, required: false
-  private _targetTrackingScalingPolicyConfiguration = new DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationOutputReference(this, "target_tracking_scaling_policy_configuration");
-  public get targetTrackingScalingPolicyConfiguration() {
-    return this._targetTrackingScalingPolicyConfiguration;
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyToHclTerraform(struct);
 }
 export interface DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling {
 }
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingToTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingToTerraform(struct);
 }
-
 
 export function dataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingToHclTerraform(struct?: DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // auto_scaling_disabled - computed: true, optional: false, required: false
-  public get autoScalingDisabled() {
-    return this.getBooleanAttribute('auto_scaling_disabled');
-  }
-
-  // maximum_units - computed: true, optional: false, required: false
-  public get maximumUnits() {
-    return this.getNumberAttribute('maximum_units');
-  }
-
-  // minimum_units - computed: true, optional: false, required: false
-  public get minimumUnits() {
-    return this.getNumberAttribute('minimum_units');
-  }
-
-  // scaling_policy - computed: true, optional: false, required: false
-  private _scalingPolicy = new DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyOutputReference(this, "scaling_policy");
-  public get scalingPolicy() {
-    return this._scalingPolicy;
-  }
+  return dataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingToHclTerraform(struct);
 }
 export interface DataAwsccCassandraTableAutoScalingSpecifications {
 }
@@ -460,13 +132,13 @@ export class DataAwsccCassandraTableAutoScalingSpecificationsOutputReference ext
   }
 
   // read_capacity_auto_scaling - computed: true, optional: false, required: false
-  private _readCapacityAutoScaling = new DataAwsccCassandraTableAutoScalingSpecificationsReadCapacityAutoScalingOutputReference(this, "read_capacity_auto_scaling");
+  private _readCapacityAutoScaling = new DataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingOutputReference(this, "read_capacity_auto_scaling");
   public get readCapacityAutoScaling() {
     return this._readCapacityAutoScaling;
   }
 
   // write_capacity_auto_scaling - computed: true, optional: false, required: false
-  private _writeCapacityAutoScaling = new DataAwsccCassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingOutputReference(this, "write_capacity_auto_scaling");
+  private _writeCapacityAutoScaling = new DataAwsccCassandraTableReplicaSpecificationsReadCapacityAutoScalingOutputReference(this, "write_capacity_auto_scaling");
   public get writeCapacityAutoScaling() {
     return this._writeCapacityAutoScaling;
   }
@@ -594,81 +266,11 @@ export interface DataAwsccCassandraTableCdcSpecificationTags {
 }
 
 export function dataAwsccCassandraTableCdcSpecificationTagsToTerraform(struct?: DataAwsccCassandraTableCdcSpecificationTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCassandraTableTagsToTerraform(struct);
 }
-
 
 export function dataAwsccCassandraTableCdcSpecificationTagsToHclTerraform(struct?: DataAwsccCassandraTableCdcSpecificationTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCassandraTableCdcSpecificationTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCassandraTableCdcSpecificationTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCassandraTableCdcSpecificationTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccCassandraTableCdcSpecificationTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCassandraTableCdcSpecificationTagsOutputReference {
-    return new DataAwsccCassandraTableCdcSpecificationTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCassandraTableTagsToHclTerraform(struct);
 }
 export interface DataAwsccCassandraTableCdcSpecification {
 }
@@ -725,7 +327,7 @@ export class DataAwsccCassandraTableCdcSpecificationOutputReference extends cdkt
   }
 
   // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccCassandraTableCdcSpecificationTagsList(this, "tags", false);
+  private _tags = new DataAwsccCassandraTableTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedworkload"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedworkload"
 
 wellarchitectedworkload.NewWellarchitectedWorkload(scope Construct, id *string, config WellarchitectedWorkloadConfig) WellarchitectedWorkload
 ```
@@ -545,7 +545,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedworkload"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedworkload"
 
 wellarchitectedworkload.WellarchitectedWorkload_IsConstruct(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedworkload"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedworkload"
 
 wellarchitectedworkload.WellarchitectedWorkload_IsTerraformElement(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ wellarchitectedworkload.WellarchitectedWorkload_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedworkload"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedworkload"
 
 wellarchitectedworkload.WellarchitectedWorkload_IsTerraformResource(x interface{}) *bool
 ```
@@ -605,7 +605,7 @@ wellarchitectedworkload.WellarchitectedWorkload_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedworkload"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedworkload"
 
 wellarchitectedworkload.WellarchitectedWorkload_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1230,7 +1230,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedworkload"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedworkload"
 
 &wellarchitectedworkload.WellarchitectedWorkloadConfig {
 	Connection: interface{},
@@ -1247,7 +1247,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedwork
 	AccountIds: *[]*string,
 	ArchitecturalDesign: *string,
 	AwsRegions: *[]*string,
-	DiscoveryConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wellarchitectedWorkload.WellarchitectedWorkloadDiscoveryConfig,
+	DiscoveryConfig: github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3.wellarchitectedWorkload.WellarchitectedWorkloadDiscoveryConfig,
 	Industry: *string,
 	IndustryType: *string,
 	NonAwsRegions: *[]*string,
@@ -1590,7 +1590,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadDiscoveryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedworkload"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedworkload"
 
 &wellarchitectedworkload.WellarchitectedWorkloadDiscoveryConfig {
 	TrustedAdvisorIntegrationStatus: *string,
@@ -1640,7 +1640,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedworkload"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedworkload"
 
 &wellarchitectedworkload.WellarchitectedWorkloadTags {
 	Key: *string,
@@ -1688,7 +1688,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadDiscoveryConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedworkload"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedworkload"
 
 wellarchitectedworkload.NewWellarchitectedWorkloadDiscoveryConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WellarchitectedWorkloadDiscoveryConfigOutputReference
 ```
@@ -1995,7 +1995,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedworkload"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedworkload"
 
 wellarchitectedworkload.NewWellarchitectedWorkloadTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WellarchitectedWorkloadTagsList
 ```
@@ -2155,7 +2155,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedworkload"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedworkload"
 
 wellarchitectedworkload.NewWellarchitectedWorkloadTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WellarchitectedWorkloadTagsOutputReference
 ```

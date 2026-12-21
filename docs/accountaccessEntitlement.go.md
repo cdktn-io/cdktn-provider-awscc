@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 accountaccessentitlement.NewAccountaccessEntitlement(scope Construct, id *string, config AccountaccessEntitlementConfig) AccountaccessEntitlement
 ```
@@ -448,7 +448,7 @@ func PutEntitlement(value AccountaccessEntitlementEntitlement)
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlement.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 accountaccessentitlement.AccountaccessEntitlement_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlement.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 accountaccessentitlement.AccountaccessEntitlement_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ accountaccessentitlement.AccountaccessEntitlement_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlement.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 accountaccessentitlement.AccountaccessEntitlement_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ accountaccessentitlement.AccountaccessEntitlement_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlement.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 accountaccessentitlement.AccountaccessEntitlement_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -814,7 +814,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlementConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 &accountaccessentitlement.AccountaccessEntitlementConfig {
 	Connection: interface{},
@@ -825,7 +825,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitl
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ApplicationArn: *string,
-	Entitlement: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.accountaccessEntitlement.AccountaccessEntitlementEntitlement,
+	Entitlement: github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3.accountaccessEntitlement.AccountaccessEntitlementEntitlement,
 }
 ```
 
@@ -948,10 +948,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlementEntitlement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 &accountaccessentitlement.AccountaccessEntitlementEntitlement {
-	PrincipalRole: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRole,
+	PrincipalRole: github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRole,
 }
 ```
 
@@ -980,10 +980,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRole.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 &accountaccessentitlement.AccountaccessEntitlementEntitlementPrincipalRole {
-	Principal: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRolePrincipal,
+	Principal: github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRolePrincipal,
 	RoleArn: *string,
 }
 ```
@@ -1028,10 +1028,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRolePrincipal.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 &accountaccessentitlement.AccountaccessEntitlementEntitlementPrincipalRolePrincipal {
-	IdentityCenter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenter,
+	IdentityCenter: github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenter,
 }
 ```
 
@@ -1060,7 +1060,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 &accountaccessentitlement.AccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenter {
 	GroupId: *string,
@@ -1112,7 +1112,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlementEntitlementOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 accountaccessentitlement.NewAccountaccessEntitlementEntitlementOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AccountaccessEntitlementEntitlementOutputReference
 ```
@@ -1396,7 +1396,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRoleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 accountaccessentitlement.NewAccountaccessEntitlementEntitlementPrincipalRoleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AccountaccessEntitlementEntitlementPrincipalRoleOutputReference
 ```
@@ -1713,7 +1713,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 accountaccessentitlement.NewAccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenterOutputReference
 ```
@@ -2020,7 +2020,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.accountaccessEntitlement.AccountaccessEntitlementEntitlementPrincipalRolePrincipalOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/accountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/accountaccessentitlement"
 
 accountaccessentitlement.NewAccountaccessEntitlementEntitlementPrincipalRolePrincipalOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AccountaccessEntitlementEntitlementPrincipalRolePrincipalOutputReference
 ```

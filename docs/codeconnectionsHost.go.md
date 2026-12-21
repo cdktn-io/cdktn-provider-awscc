@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHost.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/codeconnectionshost"
 
 codeconnectionshost.NewCodeconnectionsHost(scope Construct, id *string, config CodeconnectionsHostConfig) CodeconnectionsHost
 ```
@@ -475,7 +475,7 @@ func ResetVpcConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHost.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/codeconnectionshost"
 
 codeconnectionshost.CodeconnectionsHost_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHost.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/codeconnectionshost"
 
 codeconnectionshost.CodeconnectionsHost_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ codeconnectionshost.CodeconnectionsHost_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHost.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/codeconnectionshost"
 
 codeconnectionshost.CodeconnectionsHost_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ codeconnectionshost.CodeconnectionsHost_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHost.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/codeconnectionshost"
 
 codeconnectionshost.CodeconnectionsHost_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -918,7 +918,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/codeconnectionshost"
 
 &codeconnectionshost.CodeconnectionsHostConfig {
 	Connection: interface{},
@@ -932,7 +932,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost
 	ProviderEndpoint: *string,
 	ProviderType: *string,
 	Tags: interface{},
-	VpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.codeconnectionsHost.CodeconnectionsHostVpcConfiguration,
+	VpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3.codeconnectionsHost.CodeconnectionsHostVpcConfiguration,
 }
 ```
 
@@ -1100,7 +1100,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/codeconnectionshost"
 
 &codeconnectionshost.CodeconnectionsHostTags {
 	Key: *string,
@@ -1150,7 +1150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostVpcConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/codeconnectionshost"
 
 &codeconnectionshost.CodeconnectionsHostVpcConfiguration {
 	SecurityGroupIds: *[]*string,
@@ -1234,7 +1234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/codeconnectionshost"
 
 codeconnectionshost.NewCodeconnectionsHostTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CodeconnectionsHostTagsList
 ```
@@ -1394,7 +1394,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/codeconnectionshost"
 
 codeconnectionshost.NewCodeconnectionsHostTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CodeconnectionsHostTagsOutputReference
 ```
@@ -1719,7 +1719,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostVpcConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codeconnectionshost"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeconnections/v3/codeconnectionshost"
 
 codeconnectionshost.NewCodeconnectionsHostVpcConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CodeconnectionsHostVpcConfigurationOutputReference
 ```

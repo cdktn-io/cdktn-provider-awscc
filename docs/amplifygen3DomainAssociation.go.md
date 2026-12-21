@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 amplifygen3domainassociation.NewAmplifygen3DomainAssociation(scope Construct, id *string, config Amplifygen3DomainAssociationConfig) Amplifygen3DomainAssociation
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 amplifygen3domainassociation.Amplifygen3DomainAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 amplifygen3domainassociation.Amplifygen3DomainAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ amplifygen3domainassociation.Amplifygen3DomainAssociation_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 amplifygen3domainassociation.Amplifygen3DomainAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ amplifygen3domainassociation.Amplifygen3DomainAssociation_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 amplifygen3domainassociation.Amplifygen3DomainAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -900,7 +900,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 &amplifygen3domainassociation.Amplifygen3DomainAssociationConfig {
 	Connection: interface{},
@@ -913,7 +913,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainas
 	AppName: *string,
 	DnsManagementType: *string,
 	DomainName: *string,
-	Routing: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRouting,
+	Routing: github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRouting,
 	Tags: interface{},
 }
 ```
@@ -1084,11 +1084,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRouting.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 &amplifygen3domainassociation.Amplifygen3DomainAssociationRouting {
-	Alias: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingAlias,
-	Redirect: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingRedirect,
+	Alias: github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingAlias,
+	Redirect: github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingRedirect,
 }
 ```
 
@@ -1134,7 +1134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 &amplifygen3domainassociation.Amplifygen3DomainAssociationRoutingAlias {
 	AliasArn: *string,
@@ -1168,7 +1168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingRedirect.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 &amplifygen3domainassociation.Amplifygen3DomainAssociationRoutingRedirect {
 	StatusCode: *string,
@@ -1218,7 +1218,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 &amplifygen3domainassociation.Amplifygen3DomainAssociationTags {
 	Key: *string,
@@ -1270,7 +1270,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingAliasOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 amplifygen3domainassociation.NewAmplifygen3DomainAssociationRoutingAliasOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Amplifygen3DomainAssociationRoutingAliasOutputReference
 ```
@@ -1548,7 +1548,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 amplifygen3domainassociation.NewAmplifygen3DomainAssociationRoutingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Amplifygen3DomainAssociationRoutingOutputReference
 ```
@@ -1881,7 +1881,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingRedirectOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 amplifygen3domainassociation.NewAmplifygen3DomainAssociationRoutingRedirectOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Amplifygen3DomainAssociationRoutingRedirectOutputReference
 ```
@@ -2188,7 +2188,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 amplifygen3domainassociation.NewAmplifygen3DomainAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Amplifygen3DomainAssociationTagsList
 ```
@@ -2348,7 +2348,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/amplifygen3domainassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/amplifygen3domainassociation"
 
 amplifygen3domainassociation.NewAmplifygen3DomainAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Amplifygen3DomainAssociationTagsOutputReference
 ```

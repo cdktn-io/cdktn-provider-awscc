@@ -531,91 +531,11 @@ export interface DatasyncLocationFsxOntapProtocolSmbMountOptions {
 }
 
 export function datasyncLocationFsxOntapProtocolSmbMountOptionsToTerraform(struct?: DatasyncLocationFsxOntapProtocolSmbMountOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+  return datasyncLocationFsxOntapProtocolNfsMountOptionsToTerraform(struct);
 }
-
 
 export function datasyncLocationFsxOntapProtocolSmbMountOptionsToHclTerraform(struct?: DatasyncLocationFsxOntapProtocolSmbMountOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatasyncLocationFsxOntapProtocolSmbMountOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DatasyncLocationFsxOntapProtocolSmbMountOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatasyncLocationFsxOntapProtocolSmbMountOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._version = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._version = value.version;
-    }
-  }
-
-  // version - computed: true, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+  return datasyncLocationFsxOntapProtocolNfsMountOptionsToHclTerraform(struct);
 }
 export interface DatasyncLocationFsxOntapProtocolSmb {
   /**
@@ -665,7 +585,7 @@ export function datasyncLocationFsxOntapProtocolSmbToTerraform(struct?: Datasync
     cmk_secret_config: datasyncLocationFsxOntapProtocolSmbCmkSecretConfigToTerraform(struct!.cmkSecretConfig),
     custom_secret_config: datasyncLocationFsxOntapProtocolSmbCustomSecretConfigToTerraform(struct!.customSecretConfig),
     domain: cdktn.stringToTerraform(struct!.domain),
-    mount_options: datasyncLocationFsxOntapProtocolSmbMountOptionsToTerraform(struct!.mountOptions),
+    mount_options: datasyncLocationFsxOntapProtocolNfsMountOptionsToTerraform(struct!.mountOptions),
     password: cdktn.stringToTerraform(struct!.password),
     user: cdktn.stringToTerraform(struct!.user),
   }
@@ -697,10 +617,10 @@ export function datasyncLocationFsxOntapProtocolSmbToHclTerraform(struct?: Datas
       storageClassType: "string",
     },
     mount_options: {
-      value: datasyncLocationFsxOntapProtocolSmbMountOptionsToHclTerraform(struct!.mountOptions),
+      value: datasyncLocationFsxOntapProtocolNfsMountOptionsToHclTerraform(struct!.mountOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "DatasyncLocationFsxOntapProtocolSmbMountOptions",
+      storageClassType: "DatasyncLocationFsxOntapProtocolNfsMountOptions",
     },
     password: {
       value: cdktn.stringToHclTerraform(struct!.password),
@@ -847,7 +767,7 @@ export class DatasyncLocationFsxOntapProtocolSmbOutputReference extends cdktn.Co
   }
 
   // mount_options - computed: true, optional: true, required: false
-  private _mountOptions = new DatasyncLocationFsxOntapProtocolSmbMountOptionsOutputReference(this, "mount_options");
+  private _mountOptions = new DatasyncLocationFsxOntapProtocolNfsMountOptionsOutputReference(this, "mount_options");
   public get mountOptions() {
     return this._mountOptions;
   }
@@ -858,7 +778,7 @@ export class DatasyncLocationFsxOntapProtocolSmbOutputReference extends cdktn.Co
     this._mountOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mountOptionsInput() {
+  public get mountOptionsInput(): DatasyncLocationFsxOntapProtocolSmbMountOptions | cdktn.IResolvable | undefined {
     return this._mountOptions.internalValue;
   }
 

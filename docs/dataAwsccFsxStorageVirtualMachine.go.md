@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachine.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 dataawsccfsxstoragevirtualmachine.NewDataAwsccFsxStorageVirtualMachine(scope Construct, id *string, config DataAwsccFsxStorageVirtualMachineConfig) DataAwsccFsxStorageVirtualMachine
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachine.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 dataawsccfsxstoragevirtualmachine.DataAwsccFsxStorageVirtualMachine_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachine.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 dataawsccfsxstoragevirtualmachine.DataAwsccFsxStorageVirtualMachine_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccfsxstoragevirtualmachine.DataAwsccFsxStorageVirtualMachine_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachine.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 dataawsccfsxstoragevirtualmachine.DataAwsccFsxStorageVirtualMachine_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccfsxstoragevirtualmachine.DataAwsccFsxStorageVirtualMachine_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachine.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 dataawsccfsxstoragevirtualmachine.DataAwsccFsxStorageVirtualMachine_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachineActiveDirectoryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 &dataawsccfsxstoragevirtualmachine.DataAwsccFsxStorageVirtualMachineActiveDirectoryConfiguration {
 
@@ -734,7 +734,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstorage
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 &dataawsccfsxstoragevirtualmachine.DataAwsccFsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfiguration {
 
@@ -747,7 +747,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstorage
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachineConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 &dataawsccfsxstoragevirtualmachine.DataAwsccFsxStorageVirtualMachineConfig {
 	Connection: interface{},
@@ -868,7 +868,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachineTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 &dataawsccfsxstoragevirtualmachine.DataAwsccFsxStorageVirtualMachineTags {
 
@@ -883,7 +883,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstorage
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachineActiveDirectoryConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 dataawsccfsxstoragevirtualmachine.NewDataAwsccFsxStorageVirtualMachineActiveDirectoryConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccFsxStorageVirtualMachineActiveDirectoryConfigurationOutputReference
 ```
@@ -1154,7 +1154,7 @@ func InternalValue() DataAwsccFsxStorageVirtualMachineActiveDirectoryConfigurati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 dataawsccfsxstoragevirtualmachine.NewDataAwsccFsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccFsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfigurationOutputReference
 ```
@@ -1480,7 +1480,7 @@ func InternalValue() DataAwsccFsxStorageVirtualMachineActiveDirectoryConfigurati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachineTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 dataawsccfsxstoragevirtualmachine.NewDataAwsccFsxStorageVirtualMachineTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccFsxStorageVirtualMachineTagsList
 ```
@@ -1629,7 +1629,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachine.DataAwsccFsxStorageVirtualMachineTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxstoragevirtualmachine"
 
 dataawsccfsxstoragevirtualmachine.NewDataAwsccFsxStorageVirtualMachineTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccFsxStorageVirtualMachineTagsOutputReference
 ```

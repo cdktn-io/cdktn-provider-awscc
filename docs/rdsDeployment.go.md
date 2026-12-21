@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeployment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 rdsdeployment.NewRdsDeployment(scope Construct, id *string, config RdsDeploymentConfig) RdsDeployment
 ```
@@ -518,7 +518,7 @@ func ResetUpgradeTargetStorageConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rdsDeployment.RdsDeployment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 rdsdeployment.RdsDeployment_IsConstruct(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rdsDeployment.RdsDeployment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 rdsdeployment.RdsDeployment_IsTerraformElement(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ rdsdeployment.RdsDeployment_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rdsDeployment.RdsDeployment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 rdsdeployment.RdsDeployment_IsTerraformResource(x interface{}) *bool
 ```
@@ -578,7 +578,7 @@ rdsdeployment.RdsDeployment_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rdsDeployment.RdsDeployment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 rdsdeployment.RdsDeployment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1159,7 +1159,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 &rdsdeployment.RdsDeploymentConfig {
 	Connection: interface{},
@@ -1453,7 +1453,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentSwitchoverDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 &rdsdeployment.RdsDeploymentSwitchoverDetails {
 
@@ -1466,7 +1466,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 &rdsdeployment.RdsDeploymentTags {
 	Key: *string,
@@ -1516,7 +1516,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTasks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 &rdsdeployment.RdsDeploymentTasks {
 
@@ -1531,7 +1531,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentSwitchoverDetailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 rdsdeployment.NewRdsDeploymentSwitchoverDetailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsDeploymentSwitchoverDetailsList
 ```
@@ -1680,7 +1680,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentSwitchoverDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 rdsdeployment.NewRdsDeploymentSwitchoverDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsDeploymentSwitchoverDetailsOutputReference
 ```
@@ -1980,7 +1980,7 @@ func InternalValue() RdsDeploymentSwitchoverDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 rdsdeployment.NewRdsDeploymentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsDeploymentTagsList
 ```
@@ -2140,7 +2140,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 rdsdeployment.NewRdsDeploymentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsDeploymentTagsOutputReference
 ```
@@ -2465,7 +2465,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTasksList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 rdsdeployment.NewRdsDeploymentTasksList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsDeploymentTasksList
 ```
@@ -2614,7 +2614,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTasksOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdeployment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 
 rdsdeployment.NewRdsDeploymentTasksOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsDeploymentTasksOutputReference
 ```

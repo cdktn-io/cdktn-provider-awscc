@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpcGatewayAttachment.Ec2VpcGatewayAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcgatewayattachment"
 
 ec2vpcgatewayattachment.NewEc2VpcGatewayAttachment(scope Construct, id *string, config Ec2VpcGatewayAttachmentConfig) Ec2VpcGatewayAttachment
 ```
@@ -449,7 +449,7 @@ func ResetVpnGatewayId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2VpcGatewayAttachment.Ec2VpcGatewayAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcgatewayattachment"
 
 ec2vpcgatewayattachment.Ec2VpcGatewayAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2VpcGatewayAttachment.Ec2VpcGatewayAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcgatewayattachment"
 
 ec2vpcgatewayattachment.Ec2VpcGatewayAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ec2vpcgatewayattachment.Ec2VpcGatewayAttachment_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2VpcGatewayAttachment.Ec2VpcGatewayAttachment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcgatewayattachment"
 
 ec2vpcgatewayattachment.Ec2VpcGatewayAttachment_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ ec2vpcgatewayattachment.Ec2VpcGatewayAttachment_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2VpcGatewayAttachment.Ec2VpcGatewayAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcgatewayattachment"
 
 ec2vpcgatewayattachment.Ec2VpcGatewayAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -826,7 +826,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpcGatewayAttachment.Ec2VpcGatewayAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcgatewayattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcgatewayattachment"
 
 &ec2vpcgatewayattachment.Ec2VpcGatewayAttachmentConfig {
 	Connection: interface{},

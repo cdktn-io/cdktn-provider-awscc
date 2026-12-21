@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 dataawsccconnecttestcase.NewDataAwsccConnectTestCase(scope Construct, id *string, config DataAwsccConnectTestCaseConfig) DataAwsccConnectTestCase
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCase.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 dataawsccconnecttestcase.DataAwsccConnectTestCase_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCase.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 dataawsccconnecttestcase.DataAwsccConnectTestCase_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnecttestcase.DataAwsccConnectTestCase_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCase.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 dataawsccconnecttestcase.DataAwsccConnectTestCase_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnecttestcase.DataAwsccConnectTestCase_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCase.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 dataawsccconnecttestcase.DataAwsccConnectTestCase_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 &dataawsccconnecttestcase.DataAwsccConnectTestCaseConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCaseEntryPoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 &dataawsccconnecttestcase.DataAwsccConnectTestCaseEntryPoint {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttes
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCaseEntryPointChatEntryPointParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 &dataawsccconnecttestcase.DataAwsccConnectTestCaseEntryPointChatEntryPointParameters {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttes
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCaseEntryPointVoiceCallEntryPointParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 &dataawsccconnecttestcase.DataAwsccConnectTestCaseEntryPointVoiceCallEntryPointParameters {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttes
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCaseTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 &dataawsccconnecttestcase.DataAwsccConnectTestCaseTags {
 
@@ -918,7 +918,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCaseEntryPointChatEntryPointParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 dataawsccconnecttestcase.NewDataAwsccConnectTestCaseEntryPointChatEntryPointParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectTestCaseEntryPointChatEntryPointParametersOutputReference
 ```
@@ -1178,7 +1178,7 @@ func InternalValue() DataAwsccConnectTestCaseEntryPointChatEntryPointParameters
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCaseEntryPointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 dataawsccconnecttestcase.NewDataAwsccConnectTestCaseEntryPointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectTestCaseEntryPointOutputReference
 ```
@@ -1460,7 +1460,7 @@ func InternalValue() DataAwsccConnectTestCaseEntryPoint
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCaseEntryPointVoiceCallEntryPointParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 dataawsccconnecttestcase.NewDataAwsccConnectTestCaseEntryPointVoiceCallEntryPointParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConnectTestCaseEntryPointVoiceCallEntryPointParametersOutputReference
 ```
@@ -1742,7 +1742,7 @@ func InternalValue() DataAwsccConnectTestCaseEntryPointVoiceCallEntryPointParame
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCaseTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 dataawsccconnecttestcase.NewDataAwsccConnectTestCaseTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConnectTestCaseTagsList
 ```
@@ -1891,7 +1891,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectTestCase.DataAwsccConnectTestCaseTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnecttestcase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnecttestcase"
 
 dataawsccconnecttestcase.NewDataAwsccConnectTestCaseTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConnectTestCaseTagsOutputReference
 ```

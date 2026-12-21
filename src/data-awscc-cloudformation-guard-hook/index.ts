@@ -198,60 +198,11 @@ export interface DataAwsccCloudformationGuardHookStackFiltersStackRoles {
 }
 
 export function dataAwsccCloudformationGuardHookStackFiltersStackRolesToTerraform(struct?: DataAwsccCloudformationGuardHookStackFiltersStackRoles): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCloudformationGuardHookStackFiltersStackNamesToTerraform(struct);
 }
-
 
 export function dataAwsccCloudformationGuardHookStackFiltersStackRolesToHclTerraform(struct?: DataAwsccCloudformationGuardHookStackFiltersStackRoles): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCloudformationGuardHookStackFiltersStackRolesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCloudformationGuardHookStackFiltersStackRoles | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCloudformationGuardHookStackFiltersStackRoles | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // exclude - computed: true, optional: false, required: false
-  public get exclude() {
-    return cdktn.Fn.tolist(this.getListAttribute('exclude'));
-  }
-
-  // include - computed: true, optional: false, required: false
-  public get include() {
-    return cdktn.Fn.tolist(this.getListAttribute('include'));
-  }
+  return dataAwsccCloudformationGuardHookStackFiltersStackNamesToHclTerraform(struct);
 }
 export interface DataAwsccCloudformationGuardHookStackFilters {
 }
@@ -314,7 +265,7 @@ export class DataAwsccCloudformationGuardHookStackFiltersOutputReference extends
   }
 
   // stack_roles - computed: true, optional: false, required: false
-  private _stackRoles = new DataAwsccCloudformationGuardHookStackFiltersStackRolesOutputReference(this, "stack_roles");
+  private _stackRoles = new DataAwsccCloudformationGuardHookStackFiltersStackNamesOutputReference(this, "stack_roles");
   public get stackRoles() {
     return this._stackRoles;
   }

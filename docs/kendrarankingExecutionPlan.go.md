@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendrarankingExecutionPlan.KendrarankingExecutionPlan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/kendrarankingexecutionplan"
 
 kendrarankingexecutionplan.NewKendrarankingExecutionPlan(scope Construct, id *string, config KendrarankingExecutionPlanConfig) KendrarankingExecutionPlan
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.kendrarankingExecutionPlan.KendrarankingExecutionPlan.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/kendrarankingexecutionplan"
 
 kendrarankingexecutionplan.KendrarankingExecutionPlan_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.kendrarankingExecutionPlan.KendrarankingExecutionPlan.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/kendrarankingexecutionplan"
 
 kendrarankingexecutionplan.KendrarankingExecutionPlan_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ kendrarankingexecutionplan.KendrarankingExecutionPlan_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.kendrarankingExecutionPlan.KendrarankingExecutionPlan.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/kendrarankingexecutionplan"
 
 kendrarankingexecutionplan.KendrarankingExecutionPlan_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ kendrarankingexecutionplan.KendrarankingExecutionPlan_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.kendrarankingExecutionPlan.KendrarankingExecutionPlan.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/kendrarankingexecutionplan"
 
 kendrarankingexecutionplan.KendrarankingExecutionPlan_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -892,7 +892,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kendrarankingExecutionPlan.KendrarankingExecutionPlanCapacityUnits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/kendrarankingexecutionplan"
 
 &kendrarankingexecutionplan.KendrarankingExecutionPlanCapacityUnits {
 	RescoreCapacityUnits: *f64,
@@ -924,7 +924,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kendrarankingExecutionPlan.KendrarankingExecutionPlanConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/kendrarankingexecutionplan"
 
 &kendrarankingexecutionplan.KendrarankingExecutionPlanConfig {
 	Connection: interface{},
@@ -935,7 +935,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecut
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	CapacityUnits: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kendrarankingExecutionPlan.KendrarankingExecutionPlanCapacityUnits,
+	CapacityUnits: github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3.kendrarankingExecutionPlan.KendrarankingExecutionPlanCapacityUnits,
 	Description: *string,
 	Tags: interface{},
 }
@@ -1090,7 +1090,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kendrarankingExecutionPlan.KendrarankingExecutionPlanTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/kendrarankingexecutionplan"
 
 &kendrarankingexecutionplan.KendrarankingExecutionPlanTags {
 	Key: *string,
@@ -1142,7 +1142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendrarankingExecutionPlan.KendrarankingExecutionPlanCapacityUnitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/kendrarankingexecutionplan"
 
 kendrarankingexecutionplan.NewKendrarankingExecutionPlanCapacityUnitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KendrarankingExecutionPlanCapacityUnitsOutputReference
 ```
@@ -1420,7 +1420,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendrarankingExecutionPlan.KendrarankingExecutionPlanTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/kendrarankingexecutionplan"
 
 kendrarankingexecutionplan.NewKendrarankingExecutionPlanTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KendrarankingExecutionPlanTagsList
 ```
@@ -1580,7 +1580,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendrarankingExecutionPlan.KendrarankingExecutionPlanTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kendrarankingexecutionplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendraranking/v3/kendrarankingexecutionplan"
 
 kendrarankingexecutionplan.NewKendrarankingExecutionPlanTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KendrarankingExecutionPlanTagsOutputReference
 ```

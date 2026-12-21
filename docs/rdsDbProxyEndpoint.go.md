@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbProxyEndpoint.RdsDbProxyEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbproxyendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbproxyendpoint"
 
 rdsdbproxyendpoint.NewRdsDbProxyEndpoint(scope Construct, id *string, config RdsDbProxyEndpointConfig) RdsDbProxyEndpoint
 ```
@@ -476,7 +476,7 @@ func ResetVpcSecurityGroupIds()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rdsDbProxyEndpoint.RdsDbProxyEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbproxyendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbproxyendpoint"
 
 rdsdbproxyendpoint.RdsDbProxyEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rdsDbProxyEndpoint.RdsDbProxyEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbproxyendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbproxyendpoint"
 
 rdsdbproxyendpoint.RdsDbProxyEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ rdsdbproxyendpoint.RdsDbProxyEndpoint_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rdsDbProxyEndpoint.RdsDbProxyEndpoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbproxyendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbproxyendpoint"
 
 rdsdbproxyendpoint.RdsDbProxyEndpoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ rdsdbproxyendpoint.RdsDbProxyEndpoint_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rdsDbProxyEndpoint.RdsDbProxyEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbproxyendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbproxyendpoint"
 
 rdsdbproxyendpoint.RdsDbProxyEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -974,7 +974,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbProxyEndpoint.RdsDbProxyEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbproxyendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbproxyendpoint"
 
 &rdsdbproxyendpoint.RdsDbProxyEndpointConfig {
 	Connection: interface{},
@@ -1194,7 +1194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbProxyEndpoint.RdsDbProxyEndpointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbproxyendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbproxyendpoint"
 
 &rdsdbproxyendpoint.RdsDbProxyEndpointTags {
 	Key: *string,
@@ -1242,7 +1242,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbProxyEndpoint.RdsDbProxyEndpointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbproxyendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbproxyendpoint"
 
 rdsdbproxyendpoint.NewRdsDbProxyEndpointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsDbProxyEndpointTagsList
 ```
@@ -1402,7 +1402,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbProxyEndpoint.RdsDbProxyEndpointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbproxyendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbproxyendpoint"
 
 rdsdbproxyendpoint.NewRdsDbProxyEndpointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsDbProxyEndpointTagsOutputReference
 ```

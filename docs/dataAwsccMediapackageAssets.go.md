@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackageAssets.DataAwsccMediapackageAssets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackageassets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackageassets"
 
 dataawsccmediapackageassets.NewDataAwsccMediapackageAssets(scope Construct, id *string, config DataAwsccMediapackageAssetsConfig) DataAwsccMediapackageAssets
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediapackageAssets.DataAwsccMediapackageAssets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackageassets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackageassets"
 
 dataawsccmediapackageassets.DataAwsccMediapackageAssets_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediapackageAssets.DataAwsccMediapackageAssets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackageassets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackageassets"
 
 dataawsccmediapackageassets.DataAwsccMediapackageAssets_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediapackageassets.DataAwsccMediapackageAssets_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediapackageAssets.DataAwsccMediapackageAssets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackageassets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackageassets"
 
 dataawsccmediapackageassets.DataAwsccMediapackageAssets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediapackageassets.DataAwsccMediapackageAssets_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediapackageAssets.DataAwsccMediapackageAssets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackageassets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackageassets"
 
 dataawsccmediapackageassets.DataAwsccMediapackageAssets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediapackageAssets.DataAwsccMediapackageAssetsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediapackageassets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/dataawsccmediapackageassets"
 
 &dataawsccmediapackageassets.DataAwsccMediapackageAssetsConfig {
 	Connection: interface{},

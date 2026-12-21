@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeartifactDomain.DataAwsccCodeartifactDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeartifactdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeartifact/v3/dataawscccodeartifactdomain"
 
 dataawscccodeartifactdomain.NewDataAwsccCodeartifactDomain(scope Construct, id *string, config DataAwsccCodeartifactDomainConfig) DataAwsccCodeartifactDomain
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodeartifactDomain.DataAwsccCodeartifactDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeartifactdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeartifact/v3/dataawscccodeartifactdomain"
 
 dataawscccodeartifactdomain.DataAwsccCodeartifactDomain_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodeartifactDomain.DataAwsccCodeartifactDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeartifactdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeartifact/v3/dataawscccodeartifactdomain"
 
 dataawscccodeartifactdomain.DataAwsccCodeartifactDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodeartifactdomain.DataAwsccCodeartifactDomain_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodeartifactDomain.DataAwsccCodeartifactDomain.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeartifactdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeartifact/v3/dataawscccodeartifactdomain"
 
 dataawscccodeartifactdomain.DataAwsccCodeartifactDomain_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodeartifactdomain.DataAwsccCodeartifactDomain_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodeartifactDomain.DataAwsccCodeartifactDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeartifactdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeartifact/v3/dataawscccodeartifactdomain"
 
 dataawscccodeartifactdomain.DataAwsccCodeartifactDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodeartifactDomain.DataAwsccCodeartifactDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeartifactdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeartifact/v3/dataawscccodeartifactdomain"
 
 &dataawscccodeartifactdomain.DataAwsccCodeartifactDomainConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodeartifactDomain.DataAwsccCodeartifactDomainTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeartifactdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeartifact/v3/dataawscccodeartifactdomain"
 
 &dataawscccodeartifactdomain.DataAwsccCodeartifactDomainTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeartifa
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeartifactDomain.DataAwsccCodeartifactDomainTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeartifactdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeartifact/v3/dataawscccodeartifactdomain"
 
 dataawscccodeartifactdomain.NewDataAwsccCodeartifactDomainTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCodeartifactDomainTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeartifactDomain.DataAwsccCodeartifactDomainTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodeartifactdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codeartifact/v3/dataawscccodeartifactdomain"
 
 dataawscccodeartifactdomain.NewDataAwsccCodeartifactDomainTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCodeartifactDomainTagsOutputReference
 ```

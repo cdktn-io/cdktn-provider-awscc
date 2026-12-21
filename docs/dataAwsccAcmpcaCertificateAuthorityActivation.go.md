@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorityActivation.DataAwsccAcmpcaCertificateAuthorityActivation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorityactivation"
 
 dataawsccacmpcacertificateauthorityactivation.NewDataAwsccAcmpcaCertificateAuthorityActivation(scope Construct, id *string, config DataAwsccAcmpcaCertificateAuthorityActivationConfig) DataAwsccAcmpcaCertificateAuthorityActivation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorityActivation.DataAwsccAcmpcaCertificateAuthorityActivation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorityactivation"
 
 dataawsccacmpcacertificateauthorityactivation.DataAwsccAcmpcaCertificateAuthorityActivation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorityActivation.DataAwsccAcmpcaCertificateAuthorityActivation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorityactivation"
 
 dataawsccacmpcacertificateauthorityactivation.DataAwsccAcmpcaCertificateAuthorityActivation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccacmpcacertificateauthorityactivation.DataAwsccAcmpcaCertificateAuthorit
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorityActivation.DataAwsccAcmpcaCertificateAuthorityActivation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorityactivation"
 
 dataawsccacmpcacertificateauthorityactivation.DataAwsccAcmpcaCertificateAuthorityActivation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccacmpcacertificateauthorityactivation.DataAwsccAcmpcaCertificateAuthorit
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorityActivation.DataAwsccAcmpcaCertificateAuthorityActivation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorityactivation"
 
 dataawsccacmpcacertificateauthorityactivation.DataAwsccAcmpcaCertificateAuthorityActivation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorityActivation.DataAwsccAcmpcaCertificateAuthorityActivationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorityactivation"
 
 &dataawsccacmpcacertificateauthorityactivation.DataAwsccAcmpcaCertificateAuthorityActivationConfig {
 	Connection: interface{},

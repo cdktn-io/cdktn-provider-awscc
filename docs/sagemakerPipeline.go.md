@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipeline.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 sagemakerpipeline.NewSagemakerPipeline(scope Construct, id *string, config SagemakerPipelineConfig) SagemakerPipeline
 ```
@@ -502,7 +502,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipeline.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 sagemakerpipeline.SagemakerPipeline_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipeline.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 sagemakerpipeline.SagemakerPipeline_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ sagemakerpipeline.SagemakerPipeline_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipeline.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 sagemakerpipeline.SagemakerPipeline_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ sagemakerpipeline.SagemakerPipeline_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipeline.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 sagemakerpipeline.SagemakerPipeline_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -956,7 +956,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipelineConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 &sagemakerpipeline.SagemakerPipelineConfig {
 	Connection: interface{},
@@ -966,10 +966,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	PipelineDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerPipeline.SagemakerPipelinePipelineDefinition,
+	PipelineDefinition: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerPipeline.SagemakerPipelinePipelineDefinition,
 	PipelineName: *string,
 	RoleArn: *string,
-	ParallelismConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerPipeline.SagemakerPipelineParallelismConfiguration,
+	ParallelismConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerPipeline.SagemakerPipelineParallelismConfiguration,
 	PipelineDescription: *string,
 	PipelineDisplayName: *string,
 	Tags: interface{},
@@ -1164,7 +1164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipelineParallelismConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 &sagemakerpipeline.SagemakerPipelineParallelismConfiguration {
 	MaxParallelExecutionSteps: *f64,
@@ -1198,11 +1198,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipelinePipelineDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 &sagemakerpipeline.SagemakerPipelinePipelineDefinition {
 	PipelineDefinitionBody: *string,
-	PipelineDefinitionS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerPipeline.SagemakerPipelinePipelineDefinitionPipelineDefinitionS3Location,
+	PipelineDefinitionS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerPipeline.SagemakerPipelinePipelineDefinitionPipelineDefinitionS3Location,
 }
 ```
 
@@ -1246,7 +1246,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipelinePipelineDefinitionPipelineDefinitionS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 &sagemakerpipeline.SagemakerPipelinePipelineDefinitionPipelineDefinitionS3Location {
 	Bucket: *string,
@@ -1330,7 +1330,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipelineTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 &sagemakerpipeline.SagemakerPipelineTags {
 	Key: *string,
@@ -1378,7 +1378,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipelineParallelismConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 sagemakerpipeline.NewSagemakerPipelineParallelismConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerPipelineParallelismConfigurationOutputReference
 ```
@@ -1656,7 +1656,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipelinePipelineDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 sagemakerpipeline.NewSagemakerPipelinePipelineDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerPipelinePipelineDefinitionOutputReference
 ```
@@ -1976,7 +1976,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipelinePipelineDefinitionPipelineDefinitionS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 sagemakerpipeline.NewSagemakerPipelinePipelineDefinitionPipelineDefinitionS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerPipelinePipelineDefinitionPipelineDefinitionS3LocationOutputReference
 ```
@@ -2341,7 +2341,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipelineTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 sagemakerpipeline.NewSagemakerPipelineTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerPipelineTagsList
 ```
@@ -2501,7 +2501,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerPipeline.SagemakerPipelineTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpipeline"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpipeline"
 
 sagemakerpipeline.NewSagemakerPipelineTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerPipelineTagsOutputReference
 ```

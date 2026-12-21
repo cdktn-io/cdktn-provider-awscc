@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNimblestudioStudios.DataAwsccNimblestudioStudios.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostudios"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostudios"
 
 dataawsccnimblestudiostudios.NewDataAwsccNimblestudioStudios(scope Construct, id *string, config DataAwsccNimblestudioStudiosConfig) DataAwsccNimblestudioStudios
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNimblestudioStudios.DataAwsccNimblestudioStudios.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostudios"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostudios"
 
 dataawsccnimblestudiostudios.DataAwsccNimblestudioStudios_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNimblestudioStudios.DataAwsccNimblestudioStudios.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostudios"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostudios"
 
 dataawsccnimblestudiostudios.DataAwsccNimblestudioStudios_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnimblestudiostudios.DataAwsccNimblestudioStudios_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNimblestudioStudios.DataAwsccNimblestudioStudios.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostudios"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostudios"
 
 dataawsccnimblestudiostudios.DataAwsccNimblestudioStudios_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnimblestudiostudios.DataAwsccNimblestudioStudios_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNimblestudioStudios.DataAwsccNimblestudioStudios.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostudios"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostudios"
 
 dataawsccnimblestudiostudios.DataAwsccNimblestudioStudios_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNimblestudioStudios.DataAwsccNimblestudioStudiosConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostudios"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostudios"
 
 &dataawsccnimblestudiostudios.DataAwsccNimblestudioStudiosConfig {
 	Connection: interface{},

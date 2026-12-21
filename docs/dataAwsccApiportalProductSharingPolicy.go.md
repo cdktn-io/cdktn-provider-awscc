@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductsharingpolicy"
 
 dataawsccapiportalproductsharingpolicy.NewDataAwsccApiportalProductSharingPolicy(scope Construct, id *string, config DataAwsccApiportalProductSharingPolicyConfig) DataAwsccApiportalProductSharingPolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductsharingpolicy"
 
 dataawsccapiportalproductsharingpolicy.DataAwsccApiportalProductSharingPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductsharingpolicy"
 
 dataawsccapiportalproductsharingpolicy.DataAwsccApiportalProductSharingPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapiportalproductsharingpolicy.DataAwsccApiportalProductSharingPolicy_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductsharingpolicy"
 
 dataawsccapiportalproductsharingpolicy.DataAwsccApiportalProductSharingPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapiportalproductsharingpolicy.DataAwsccApiportalProductSharingPolicy_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductsharingpolicy"
 
 dataawsccapiportalproductsharingpolicy.DataAwsccApiportalProductSharingPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductsharingpolicy"
 
 &dataawsccapiportalproductsharingpolicy.DataAwsccApiportalProductSharingPolicyConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductsharingpolicy"
 
 &dataawsccapiportalproductsharingpolicy.DataAwsccApiportalProductSharingPolicyTags {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductsharingpolicy"
 
 dataawsccapiportalproductsharingpolicy.NewDataAwsccApiportalProductSharingPolicyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApiportalProductSharingPolicyTagsList
 ```
@@ -940,7 +940,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductsharingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductsharingpolicy"
 
 dataawsccapiportalproductsharingpolicy.NewDataAwsccApiportalProductSharingPolicyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApiportalProductSharingPolicyTagsOutputReference
 ```

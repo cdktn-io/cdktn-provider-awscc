@@ -172,120 +172,11 @@ export interface B2BiCapabilityConfigurationEdiOutputLocation {
 }
 
 export function b2BiCapabilityConfigurationEdiOutputLocationToTerraform(struct?: B2BiCapabilityConfigurationEdiOutputLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    key: cdktn.stringToTerraform(struct!.key),
-  }
+  return b2BiCapabilityConfigurationEdiInputLocationToTerraform(struct);
 }
-
 
 export function b2BiCapabilityConfigurationEdiOutputLocationToHclTerraform(struct?: B2BiCapabilityConfigurationEdiOutputLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class B2BiCapabilityConfigurationEdiOutputLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): B2BiCapabilityConfigurationEdiOutputLocation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: B2BiCapabilityConfigurationEdiOutputLocation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketName = undefined;
-      this._key = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketName = value.bucketName;
-      this._key = value.key;
-    }
-  }
-
-  // bucket_name - computed: true, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
+  return b2BiCapabilityConfigurationEdiInputLocationToHclTerraform(struct);
 }
 export interface B2BiCapabilityConfigurationEdiTypeX12Details {
   /**
@@ -539,7 +430,7 @@ export function b2BiCapabilityConfigurationEdiToTerraform(struct?: B2BiCapabilit
   return {
     capability_direction: cdktn.stringToTerraform(struct!.capabilityDirection),
     input_location: b2BiCapabilityConfigurationEdiInputLocationToTerraform(struct!.inputLocation),
-    output_location: b2BiCapabilityConfigurationEdiOutputLocationToTerraform(struct!.outputLocation),
+    output_location: b2BiCapabilityConfigurationEdiInputLocationToTerraform(struct!.outputLocation),
     transformer_id: cdktn.stringToTerraform(struct!.transformerId),
     type: b2BiCapabilityConfigurationEdiTypeToTerraform(struct!.type),
   }
@@ -565,10 +456,10 @@ export function b2BiCapabilityConfigurationEdiToHclTerraform(struct?: B2BiCapabi
       storageClassType: "B2BiCapabilityConfigurationEdiInputLocation",
     },
     output_location: {
-      value: b2BiCapabilityConfigurationEdiOutputLocationToHclTerraform(struct!.outputLocation),
+      value: b2BiCapabilityConfigurationEdiInputLocationToHclTerraform(struct!.outputLocation),
       isBlock: true,
       type: "struct",
-      storageClassType: "B2BiCapabilityConfigurationEdiOutputLocation",
+      storageClassType: "B2BiCapabilityConfigurationEdiInputLocation",
     },
     transformer_id: {
       value: cdktn.stringToHclTerraform(struct!.transformerId),
@@ -687,7 +578,7 @@ export class B2BiCapabilityConfigurationEdiOutputReference extends cdktn.Complex
   }
 
   // output_location - computed: true, optional: true, required: false
-  private _outputLocation = new B2BiCapabilityConfigurationEdiOutputLocationOutputReference(this, "output_location");
+  private _outputLocation = new B2BiCapabilityConfigurationEdiInputLocationOutputReference(this, "output_location");
   public get outputLocation() {
     return this._outputLocation;
   }
@@ -698,7 +589,7 @@ export class B2BiCapabilityConfigurationEdiOutputReference extends cdktn.Complex
     this._outputLocation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get outputLocationInput() {
+  public get outputLocationInput(): B2BiCapabilityConfigurationEdiOutputLocation | cdktn.IResolvable | undefined {
     return this._outputLocation.internalValue;
   }
 

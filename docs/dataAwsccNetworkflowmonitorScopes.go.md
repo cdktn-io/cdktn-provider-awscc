@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScopes.DataAwsccNetworkflowmonitorScopes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscopes"
 
 dataawsccnetworkflowmonitorscopes.NewDataAwsccNetworkflowmonitorScopes(scope Construct, id *string, config DataAwsccNetworkflowmonitorScopesConfig) DataAwsccNetworkflowmonitorScopes
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScopes.DataAwsccNetworkflowmonitorScopes.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscopes"
 
 dataawsccnetworkflowmonitorscopes.DataAwsccNetworkflowmonitorScopes_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScopes.DataAwsccNetworkflowmonitorScopes.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscopes"
 
 dataawsccnetworkflowmonitorscopes.DataAwsccNetworkflowmonitorScopes_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnetworkflowmonitorscopes.DataAwsccNetworkflowmonitorScopes_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScopes.DataAwsccNetworkflowmonitorScopes.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscopes"
 
 dataawsccnetworkflowmonitorscopes.DataAwsccNetworkflowmonitorScopes_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnetworkflowmonitorscopes.DataAwsccNetworkflowmonitorScopes_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScopes.DataAwsccNetworkflowmonitorScopes.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscopes"
 
 dataawsccnetworkflowmonitorscopes.DataAwsccNetworkflowmonitorScopes_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScopes.DataAwsccNetworkflowmonitorScopesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnetworkflowmonitorscopes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkflowmonitor/v3/dataawsccnetworkflowmonitorscopes"
 
 &dataawsccnetworkflowmonitorscopes.DataAwsccNetworkflowmonitorScopesConfig {
 	Connection: interface{},

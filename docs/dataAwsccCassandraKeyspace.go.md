@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspace.DataAwsccCassandraKeyspace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspace"
 
 dataawscccassandrakeyspace.NewDataAwsccCassandraKeyspace(scope Construct, id *string, config DataAwsccCassandraKeyspaceConfig) DataAwsccCassandraKeyspace
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspace.DataAwsccCassandraKeyspace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspace"
 
 dataawscccassandrakeyspace.DataAwsccCassandraKeyspace_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspace.DataAwsccCassandraKeyspace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspace"
 
 dataawscccassandrakeyspace.DataAwsccCassandraKeyspace_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccassandrakeyspace.DataAwsccCassandraKeyspace_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspace.DataAwsccCassandraKeyspace.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspace"
 
 dataawscccassandrakeyspace.DataAwsccCassandraKeyspace_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccassandrakeyspace.DataAwsccCassandraKeyspace_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspace.DataAwsccCassandraKeyspace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspace"
 
 dataawscccassandrakeyspace.DataAwsccCassandraKeyspace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspace.DataAwsccCassandraKeyspaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspace"
 
 &dataawscccassandrakeyspace.DataAwsccCassandraKeyspaceConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspace.DataAwsccCassandraKeyspaceReplicationSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspace"
 
 &dataawscccassandrakeyspace.DataAwsccCassandraKeyspaceReplicationSpecification {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrak
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspace.DataAwsccCassandraKeyspaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspace"
 
 &dataawscccassandrakeyspace.DataAwsccCassandraKeyspaceTags {
 
@@ -815,7 +815,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrak
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspace.DataAwsccCassandraKeyspaceReplicationSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspace"
 
 dataawscccassandrakeyspace.NewDataAwsccCassandraKeyspaceReplicationSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCassandraKeyspaceReplicationSpecificationOutputReference
 ```
@@ -1086,7 +1086,7 @@ func InternalValue() DataAwsccCassandraKeyspaceReplicationSpecification
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspace.DataAwsccCassandraKeyspaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspace"
 
 dataawscccassandrakeyspace.NewDataAwsccCassandraKeyspaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCassandraKeyspaceTagsList
 ```
@@ -1235,7 +1235,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCassandraKeyspace.DataAwsccCassandraKeyspaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandrakeyspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandrakeyspace"
 
 dataawscccassandrakeyspace.NewDataAwsccCassandraKeyspaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCassandraKeyspaceTagsOutputReference
 ```

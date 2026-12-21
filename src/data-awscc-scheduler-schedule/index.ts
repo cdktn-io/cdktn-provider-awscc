@@ -686,60 +686,11 @@ export interface DataAwsccSchedulerScheduleTargetEventBridgePutEventsV2Parameter
 }
 
 export function dataAwsccSchedulerScheduleTargetEventBridgePutEventsV2ParametersToTerraform(struct?: DataAwsccSchedulerScheduleTargetEventBridgePutEventsV2Parameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSchedulerScheduleTargetEventBridgeParametersToTerraform(struct);
 }
-
 
 export function dataAwsccSchedulerScheduleTargetEventBridgePutEventsV2ParametersToHclTerraform(struct?: DataAwsccSchedulerScheduleTargetEventBridgePutEventsV2Parameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSchedulerScheduleTargetEventBridgePutEventsV2ParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSchedulerScheduleTargetEventBridgePutEventsV2Parameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSchedulerScheduleTargetEventBridgePutEventsV2Parameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // detail_type - computed: true, optional: false, required: false
-  public get detailType() {
-    return this.getStringAttribute('detail_type');
-  }
-
-  // source - computed: true, optional: false, required: false
-  public get source() {
-    return this.getStringAttribute('source');
-  }
+  return dataAwsccSchedulerScheduleTargetEventBridgeParametersToHclTerraform(struct);
 }
 export interface DataAwsccSchedulerScheduleTargetEventBridgePutRawEventsParameters {
 }
@@ -1171,7 +1122,7 @@ export class DataAwsccSchedulerScheduleTargetOutputReference extends cdktn.Compl
   }
 
   // event_bridge_put_events_v2_parameters - computed: true, optional: false, required: false
-  private _eventBridgePutEventsV2Parameters = new DataAwsccSchedulerScheduleTargetEventBridgePutEventsV2ParametersOutputReference(this, "event_bridge_put_events_v2_parameters");
+  private _eventBridgePutEventsV2Parameters = new DataAwsccSchedulerScheduleTargetEventBridgeParametersOutputReference(this, "event_bridge_put_events_v2_parameters");
   public get eventBridgePutEventsV2Parameters() {
     return this._eventBridgePutEventsV2Parameters;
   }

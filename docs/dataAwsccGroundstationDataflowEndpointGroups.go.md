@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGroundstationDataflowEndpointGroups.DataAwsccGroundstationDataflowEndpointGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgroundstationdataflowendpointgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/dataawsccgroundstationdataflowendpointgroups"
 
 dataawsccgroundstationdataflowendpointgroups.NewDataAwsccGroundstationDataflowEndpointGroups(scope Construct, id *string, config DataAwsccGroundstationDataflowEndpointGroupsConfig) DataAwsccGroundstationDataflowEndpointGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGroundstationDataflowEndpointGroups.DataAwsccGroundstationDataflowEndpointGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgroundstationdataflowendpointgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/dataawsccgroundstationdataflowendpointgroups"
 
 dataawsccgroundstationdataflowendpointgroups.DataAwsccGroundstationDataflowEndpointGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGroundstationDataflowEndpointGroups.DataAwsccGroundstationDataflowEndpointGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgroundstationdataflowendpointgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/dataawsccgroundstationdataflowendpointgroups"
 
 dataawsccgroundstationdataflowendpointgroups.DataAwsccGroundstationDataflowEndpointGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgroundstationdataflowendpointgroups.DataAwsccGroundstationDataflowEndpo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGroundstationDataflowEndpointGroups.DataAwsccGroundstationDataflowEndpointGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgroundstationdataflowendpointgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/dataawsccgroundstationdataflowendpointgroups"
 
 dataawsccgroundstationdataflowendpointgroups.DataAwsccGroundstationDataflowEndpointGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgroundstationdataflowendpointgroups.DataAwsccGroundstationDataflowEndpo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGroundstationDataflowEndpointGroups.DataAwsccGroundstationDataflowEndpointGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgroundstationdataflowendpointgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/dataawsccgroundstationdataflowendpointgroups"
 
 dataawsccgroundstationdataflowendpointgroups.DataAwsccGroundstationDataflowEndpointGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGroundstationDataflowEndpointGroups.DataAwsccGroundstationDataflowEndpointGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgroundstationdataflowendpointgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/groundstation/v3/dataawsccgroundstationdataflowendpointgroups"
 
 &dataawsccgroundstationdataflowendpointgroups.DataAwsccGroundstationDataflowEndpointGroupsConfig {
 	Connection: interface{},

@@ -83,120 +83,11 @@ export interface ConnectRoutingProfileManualAssignmentQueueConfigsQueueReference
 }
 
 export function connectRoutingProfileManualAssignmentQueueConfigsQueueReferenceToTerraform(struct?: ConnectRoutingProfileManualAssignmentQueueConfigsQueueReference | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    channel: cdktn.stringToTerraform(struct!.channel),
-    queue_arn: cdktn.stringToTerraform(struct!.queueArn),
-  }
+  return connectRoutingProfileQueueConfigsQueueReferenceToTerraform(struct);
 }
-
 
 export function connectRoutingProfileManualAssignmentQueueConfigsQueueReferenceToHclTerraform(struct?: ConnectRoutingProfileManualAssignmentQueueConfigsQueueReference | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    channel: {
-      value: cdktn.stringToHclTerraform(struct!.channel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    queue_arn: {
-      value: cdktn.stringToHclTerraform(struct!.queueArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectRoutingProfileManualAssignmentQueueConfigsQueueReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectRoutingProfileManualAssignmentQueueConfigsQueueReference | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._channel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.channel = this._channel;
-    }
-    if (this._queueArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.queueArn = this._queueArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectRoutingProfileManualAssignmentQueueConfigsQueueReference | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._channel = undefined;
-      this._queueArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._channel = value.channel;
-      this._queueArn = value.queueArn;
-    }
-  }
-
-  // channel - computed: true, optional: true, required: false
-  private _channel?: string; 
-  public get channel() {
-    return this.getStringAttribute('channel');
-  }
-  public set channel(value: string) {
-    this._channel = value;
-  }
-  public resetChannel() {
-    this._channel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get channelInput() {
-    return this._channel;
-  }
-
-  // queue_arn - computed: true, optional: true, required: false
-  private _queueArn?: string; 
-  public get queueArn() {
-    return this.getStringAttribute('queue_arn');
-  }
-  public set queueArn(value: string) {
-    this._queueArn = value;
-  }
-  public resetQueueArn() {
-    this._queueArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queueArnInput() {
-    return this._queueArn;
-  }
+  return connectRoutingProfileQueueConfigsQueueReferenceToHclTerraform(struct);
 }
 export interface ConnectRoutingProfileManualAssignmentQueueConfigs {
   /**
@@ -213,7 +104,7 @@ export function connectRoutingProfileManualAssignmentQueueConfigsToTerraform(str
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    queue_reference: connectRoutingProfileManualAssignmentQueueConfigsQueueReferenceToTerraform(struct!.queueReference),
+    queue_reference: connectRoutingProfileQueueConfigsQueueReferenceToTerraform(struct!.queueReference),
   }
 }
 
@@ -225,10 +116,10 @@ export function connectRoutingProfileManualAssignmentQueueConfigsToHclTerraform(
   }
   const attrs = {
     queue_reference: {
-      value: connectRoutingProfileManualAssignmentQueueConfigsQueueReferenceToHclTerraform(struct!.queueReference),
+      value: connectRoutingProfileQueueConfigsQueueReferenceToHclTerraform(struct!.queueReference),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectRoutingProfileManualAssignmentQueueConfigsQueueReference",
+      storageClassType: "ConnectRoutingProfileQueueConfigsQueueReference",
     },
   };
 
@@ -281,7 +172,7 @@ export class ConnectRoutingProfileManualAssignmentQueueConfigsOutputReference ex
   }
 
   // queue_reference - computed: true, optional: true, required: false
-  private _queueReference = new ConnectRoutingProfileManualAssignmentQueueConfigsQueueReferenceOutputReference(this, "queue_reference");
+  private _queueReference = new ConnectRoutingProfileQueueConfigsQueueReferenceOutputReference(this, "queue_reference");
   public get queueReference() {
     return this._queueReference;
   }
@@ -292,7 +183,7 @@ export class ConnectRoutingProfileManualAssignmentQueueConfigsOutputReference ex
     this._queueReference.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get queueReferenceInput() {
+  public get queueReferenceInput(): ConnectRoutingProfileManualAssignmentQueueConfigsQueueReference | cdktn.IResolvable | undefined {
     return this._queueReference.internalValue;
   }
 }

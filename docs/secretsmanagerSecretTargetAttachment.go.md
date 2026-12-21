@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.secretsmanagerSecretTargetAttachment.SecretsmanagerSecretTargetAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/secretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/secretsmanagersecrettargetattachment"
 
 secretsmanagersecrettargetattachment.NewSecretsmanagerSecretTargetAttachment(scope Construct, id *string, config SecretsmanagerSecretTargetAttachmentConfig) SecretsmanagerSecretTargetAttachment
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.secretsmanagerSecretTargetAttachment.SecretsmanagerSecretTargetAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/secretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/secretsmanagersecrettargetattachment"
 
 secretsmanagersecrettargetattachment.SecretsmanagerSecretTargetAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.secretsmanagerSecretTargetAttachment.SecretsmanagerSecretTargetAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/secretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/secretsmanagersecrettargetattachment"
 
 secretsmanagersecrettargetattachment.SecretsmanagerSecretTargetAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ secretsmanagersecrettargetattachment.SecretsmanagerSecretTargetAttachment_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.secretsmanagerSecretTargetAttachment.SecretsmanagerSecretTargetAttachment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/secretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/secretsmanagersecrettargetattachment"
 
 secretsmanagersecrettargetattachment.SecretsmanagerSecretTargetAttachment_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ secretsmanagersecrettargetattachment.SecretsmanagerSecretTargetAttachment_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.secretsmanagerSecretTargetAttachment.SecretsmanagerSecretTargetAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/secretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/secretsmanagersecrettargetattachment"
 
 secretsmanagersecrettargetattachment.SecretsmanagerSecretTargetAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -812,7 +812,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.secretsmanagerSecretTargetAttachment.SecretsmanagerSecretTargetAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/secretsmanagersecrettargetattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/secretsmanager/v3/secretsmanagersecrettargetattachment"
 
 &secretsmanagersecrettargetattachment.SecretsmanagerSecretTargetAttachmentConfig {
 	Connection: interface{},

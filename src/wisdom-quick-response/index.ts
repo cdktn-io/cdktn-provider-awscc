@@ -235,55 +235,11 @@ export interface WisdomQuickResponseContentsPlainText {
 }
 
 export function wisdomQuickResponseContentsPlainTextToTerraform(struct?: WisdomQuickResponseContentsPlainText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return wisdomQuickResponseContentsMarkdownToTerraform(struct);
 }
-
 
 export function wisdomQuickResponseContentsPlainTextToHclTerraform(struct?: WisdomQuickResponseContentsPlainText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class WisdomQuickResponseContentsPlainTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): WisdomQuickResponseContentsPlainText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: WisdomQuickResponseContentsPlainText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content - computed: true, optional: false, required: false
-  public get content() {
-    return this.getStringAttribute('content');
-  }
+  return wisdomQuickResponseContentsMarkdownToHclTerraform(struct);
 }
 export interface WisdomQuickResponseContents {
 }
@@ -341,7 +297,7 @@ export class WisdomQuickResponseContentsOutputReference extends cdktn.ComplexObj
   }
 
   // plain_text - computed: true, optional: false, required: false
-  private _plainText = new WisdomQuickResponseContentsPlainTextOutputReference(this, "plain_text");
+  private _plainText = new WisdomQuickResponseContentsMarkdownOutputReference(this, "plain_text");
   public get plainText() {
     return this._plainText;
   }

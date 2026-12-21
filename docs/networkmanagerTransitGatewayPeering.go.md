@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerTransitGatewayPeering.NetworkmanagerTransitGatewayPeering.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagertransitgatewaypeering"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagertransitgatewaypeering"
 
 networkmanagertransitgatewaypeering.NewNetworkmanagerTransitGatewayPeering(scope Construct, id *string, config NetworkmanagerTransitGatewayPeeringConfig) NetworkmanagerTransitGatewayPeering
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networkmanagerTransitGatewayPeering.NetworkmanagerTransitGatewayPeering.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagertransitgatewaypeering"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagertransitgatewaypeering"
 
 networkmanagertransitgatewaypeering.NetworkmanagerTransitGatewayPeering_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networkmanagerTransitGatewayPeering.NetworkmanagerTransitGatewayPeering.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagertransitgatewaypeering"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagertransitgatewaypeering"
 
 networkmanagertransitgatewaypeering.NetworkmanagerTransitGatewayPeering_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ networkmanagertransitgatewaypeering.NetworkmanagerTransitGatewayPeering_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networkmanagerTransitGatewayPeering.NetworkmanagerTransitGatewayPeering.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagertransitgatewaypeering"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagertransitgatewaypeering"
 
 networkmanagertransitgatewaypeering.NetworkmanagerTransitGatewayPeering_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ networkmanagertransitgatewaypeering.NetworkmanagerTransitGatewayPeering_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networkmanagerTransitGatewayPeering.NetworkmanagerTransitGatewayPeering.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagertransitgatewaypeering"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagertransitgatewaypeering"
 
 networkmanagertransitgatewaypeering.NetworkmanagerTransitGatewayPeering_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -931,7 +931,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerTransitGatewayPeering.NetworkmanagerTransitGatewayPeeringConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagertransitgatewaypeering"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagertransitgatewaypeering"
 
 &networkmanagertransitgatewaypeering.NetworkmanagerTransitGatewayPeeringConfig {
 	Connection: interface{},
@@ -1081,7 +1081,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerTransitGatewayPeering.NetworkmanagerTransitGatewayPeeringTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagertransitgatewaypeering"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagertransitgatewaypeering"
 
 &networkmanagertransitgatewaypeering.NetworkmanagerTransitGatewayPeeringTags {
 	Key: *string,
@@ -1137,7 +1137,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerTransitGatewayPeering.NetworkmanagerTransitGatewayPeeringTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagertransitgatewaypeering"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagertransitgatewaypeering"
 
 networkmanagertransitgatewaypeering.NewNetworkmanagerTransitGatewayPeeringTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NetworkmanagerTransitGatewayPeeringTagsList
 ```
@@ -1297,7 +1297,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerTransitGatewayPeering.NetworkmanagerTransitGatewayPeeringTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagertransitgatewaypeering"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagertransitgatewaypeering"
 
 networkmanagertransitgatewaypeering.NewNetworkmanagerTransitGatewayPeeringTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NetworkmanagerTransitGatewayPeeringTagsOutputReference
 ```

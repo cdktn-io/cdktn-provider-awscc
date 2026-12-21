@@ -406,91 +406,11 @@ export interface SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJo
 }
 
 export function sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResourceToTerraform(struct?: SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_uri: cdktn.stringToTerraform(struct!.s3Uri),
-  }
+  return sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigStatisticsResourceToTerraform(struct);
 }
-
 
 export function sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResourceToHclTerraform(struct?: SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_uri: {
-      value: cdktn.stringToHclTerraform(struct!.s3Uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3Uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Uri = this._s3Uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._s3Uri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._s3Uri = value.s3Uri;
-    }
-  }
-
-  // s3_uri - computed: true, optional: true, required: false
-  private _s3Uri?: string; 
-  public get s3Uri() {
-    return this.getStringAttribute('s3_uri');
-  }
-  public set s3Uri(value: string) {
-    this._s3Uri = value;
-  }
-  public resetS3Uri() {
-    this._s3Uri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3UriInput() {
-    return this._s3Uri;
-  }
+  return sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigStatisticsResourceToHclTerraform(struct);
 }
 export interface SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigStatisticsResource {
   /**
@@ -609,7 +529,7 @@ export function sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJob
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    constraints_resource: sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResourceToTerraform(struct!.constraintsResource),
+    constraints_resource: sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigStatisticsResourceToTerraform(struct!.constraintsResource),
     statistics_resource: sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigStatisticsResourceToTerraform(struct!.statisticsResource),
   }
 }
@@ -622,10 +542,10 @@ export function sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJob
   }
   const attrs = {
     constraints_resource: {
-      value: sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResourceToHclTerraform(struct!.constraintsResource),
+      value: sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigStatisticsResourceToHclTerraform(struct!.constraintsResource),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResource",
+      storageClassType: "SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigStatisticsResource",
     },
     statistics_resource: {
       value: sagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigStatisticsResourceToHclTerraform(struct!.statisticsResource),
@@ -688,7 +608,7 @@ export class SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDef
   }
 
   // constraints_resource - computed: true, optional: true, required: false
-  private _constraintsResource = new SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResourceOutputReference(this, "constraints_resource");
+  private _constraintsResource = new SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigStatisticsResourceOutputReference(this, "constraints_resource");
   public get constraintsResource() {
     return this._constraintsResource;
   }
@@ -699,7 +619,7 @@ export class SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDef
     this._constraintsResource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get constraintsResourceInput() {
+  public get constraintsResourceInput(): SagemakerMonitoringScheduleMonitoringScheduleConfigMonitoringJobDefinitionBaselineConfigConstraintsResource | cdktn.IResolvable | undefined {
     return this._constraintsResource.internalValue;
   }
 

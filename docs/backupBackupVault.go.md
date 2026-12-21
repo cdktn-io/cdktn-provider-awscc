@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupBackupVault.BackupBackupVault.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backupbackupvault"
 
 backupbackupvault.NewBackupBackupVault(scope Construct, id *string, config BackupBackupVaultConfig) BackupBackupVault
 ```
@@ -496,7 +496,7 @@ func ResetNotifications()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.backupBackupVault.BackupBackupVault.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backupbackupvault"
 
 backupbackupvault.BackupBackupVault_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.backupBackupVault.BackupBackupVault.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backupbackupvault"
 
 backupbackupvault.BackupBackupVault_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ backupbackupvault.BackupBackupVault_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.backupBackupVault.BackupBackupVault.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backupbackupvault"
 
 backupbackupvault.BackupBackupVault_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ backupbackupvault.BackupBackupVault_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.backupBackupVault.BackupBackupVault.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backupbackupvault"
 
 backupbackupvault.BackupBackupVault_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -939,7 +939,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.backupBackupVault.BackupBackupVaultConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backupbackupvault"
 
 &backupbackupvault.BackupBackupVaultConfig {
 	Connection: interface{},
@@ -953,8 +953,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupbackupvault"
 	AccessPolicy: *string,
 	BackupVaultTags: *map[string]*string,
 	EncryptionKeyArn: *string,
-	LockConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.backupBackupVault.BackupBackupVaultLockConfiguration,
-	Notifications: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.backupBackupVault.BackupBackupVaultNotifications,
+	LockConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3.backupBackupVault.BackupBackupVaultLockConfiguration,
+	Notifications: github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3.backupBackupVault.BackupBackupVaultNotifications,
 }
 ```
 
@@ -1125,7 +1125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.backupBackupVault.BackupBackupVaultLockConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backupbackupvault"
 
 &backupbackupvault.BackupBackupVaultLockConfiguration {
 	ChangeableForDays: *f64,
@@ -1185,7 +1185,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.backupBackupVault.BackupBackupVaultNotifications.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backupbackupvault"
 
 &backupbackupvault.BackupBackupVaultNotifications {
 	BackupVaultEvents: *[]*string,
@@ -1233,7 +1233,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupBackupVault.BackupBackupVaultLockConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backupbackupvault"
 
 backupbackupvault.NewBackupBackupVaultLockConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BackupBackupVaultLockConfigurationOutputReference
 ```
@@ -1569,7 +1569,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupBackupVault.BackupBackupVaultNotificationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupbackupvault"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backup/v3/backupbackupvault"
 
 backupbackupvault.NewBackupBackupVaultNotificationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BackupBackupVaultNotificationsOutputReference
 ```

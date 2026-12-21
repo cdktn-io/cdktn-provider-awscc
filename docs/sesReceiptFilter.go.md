@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptfilter"
 
 sesreceiptfilter.NewSesReceiptFilter(scope Construct, id *string, config SesReceiptFilterConfig) SesReceiptFilter
 ```
@@ -448,7 +448,7 @@ func PutFilter(value SesReceiptFilterFilter)
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptfilter"
 
 sesreceiptfilter.SesReceiptFilter_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptfilter"
 
 sesreceiptfilter.SesReceiptFilter_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ sesreceiptfilter.SesReceiptFilter_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilter.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptfilter"
 
 sesreceiptfilter.SesReceiptFilter_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ sesreceiptfilter.SesReceiptFilter_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptfilter"
 
 sesreceiptfilter.SesReceiptFilter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -781,7 +781,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptfilter"
 
 &sesreceiptfilter.SesReceiptFilterConfig {
 	Connection: interface{},
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptfilter"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesReceiptFilter.SesReceiptFilterFilter,
+	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesReceiptFilter.SesReceiptFilterFilter,
 }
 ```
 
@@ -899,10 +899,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilterFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptfilter"
 
 &sesreceiptfilter.SesReceiptFilterFilter {
-	IpFilter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesReceiptFilter.SesReceiptFilterFilterIpFilter,
+	IpFilter: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesReceiptFilter.SesReceiptFilterFilterIpFilter,
 	Name: *string,
 }
 ```
@@ -949,7 +949,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilterFilterIpFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptfilter"
 
 &sesreceiptfilter.SesReceiptFilterFilterIpFilter {
 	Cidr: *string,
@@ -1001,7 +1001,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilterFilterIpFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptfilter"
 
 sesreceiptfilter.NewSesReceiptFilterFilterIpFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesReceiptFilterFilterIpFilterOutputReference
 ```
@@ -1294,7 +1294,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilterFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptfilter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptfilter"
 
 sesreceiptfilter.NewSesReceiptFilterFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesReceiptFilterFilterOutputReference
 ```

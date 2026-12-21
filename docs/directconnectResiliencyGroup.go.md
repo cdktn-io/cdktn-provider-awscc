@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectResiliencyGroup.DirectconnectResiliencyGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectresiliencygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectresiliencygroup"
 
 directconnectresiliencygroup.NewDirectconnectResiliencyGroup(scope Construct, id *string, config DirectconnectResiliencyGroupConfig) DirectconnectResiliencyGroup
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.directconnectResiliencyGroup.DirectconnectResiliencyGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectresiliencygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectresiliencygroup"
 
 directconnectresiliencygroup.DirectconnectResiliencyGroup_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.directconnectResiliencyGroup.DirectconnectResiliencyGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectresiliencygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectresiliencygroup"
 
 directconnectresiliencygroup.DirectconnectResiliencyGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ directconnectresiliencygroup.DirectconnectResiliencyGroup_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.directconnectResiliencyGroup.DirectconnectResiliencyGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectresiliencygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectresiliencygroup"
 
 directconnectresiliencygroup.DirectconnectResiliencyGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ directconnectresiliencygroup.DirectconnectResiliencyGroup_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.directconnectResiliencyGroup.DirectconnectResiliencyGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectresiliencygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectresiliencygroup"
 
 directconnectresiliencygroup.DirectconnectResiliencyGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -879,7 +879,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directconnectResiliencyGroup.DirectconnectResiliencyGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectresiliencygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectresiliencygroup"
 
 &directconnectresiliencygroup.DirectconnectResiliencyGroupConfig {
 	Connection: interface{},
@@ -1047,7 +1047,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directconnectResiliencyGroup.DirectconnectResiliencyGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectresiliencygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectresiliencygroup"
 
 &directconnectresiliencygroup.DirectconnectResiliencyGroupTags {
 	Key: *string,
@@ -1103,7 +1103,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectResiliencyGroup.DirectconnectResiliencyGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectresiliencygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectresiliencygroup"
 
 directconnectresiliencygroup.NewDirectconnectResiliencyGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DirectconnectResiliencyGroupTagsList
 ```
@@ -1263,7 +1263,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectResiliencyGroup.DirectconnectResiliencyGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectresiliencygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectresiliencygroup"
 
 directconnectresiliencygroup.NewDirectconnectResiliencyGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DirectconnectResiliencyGroupTagsOutputReference
 ```

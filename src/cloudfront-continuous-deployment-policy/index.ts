@@ -422,120 +422,11 @@ export interface CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyC
 }
 
 export function cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfigToTerraform(struct?: CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header: cdktn.stringToTerraform(struct!.header),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleHeaderPolicyConfigToTerraform(struct);
 }
-
 
 export function cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfigToHclTerraform(struct?: CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header: {
-      value: cdktn.stringToHclTerraform(struct!.header),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._header !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.header = this._header;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._header = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._header = value.header;
-      this._value = value.value;
-    }
-  }
-
-  // header - computed: true, optional: true, required: false
-  private _header?: string; 
-  public get header() {
-    return this.getStringAttribute('header');
-  }
-  public set header(value: string) {
-    this._header = value;
-  }
-  public resetHeader() {
-    this._header = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerInput() {
-    return this._header;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleHeaderPolicyConfigToHclTerraform(struct);
 }
 export interface CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfig {
   /**
@@ -553,120 +444,11 @@ export interface CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyC
 }
 
 export function cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfigToTerraform(struct?: CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    idle_ttl: cdktn.numberToTerraform(struct!.idleTtl),
-    maximum_ttl: cdktn.numberToTerraform(struct!.maximumTtl),
-  }
+  return cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleWeightPolicyConfigSessionStickinessConfigToTerraform(struct);
 }
-
 
 export function cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfigToHclTerraform(struct?: CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    idle_ttl: {
-      value: cdktn.numberToHclTerraform(struct!.idleTtl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    maximum_ttl: {
-      value: cdktn.numberToHclTerraform(struct!.maximumTtl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._idleTtl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.idleTtl = this._idleTtl;
-    }
-    if (this._maximumTtl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maximumTtl = this._maximumTtl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._idleTtl = undefined;
-      this._maximumTtl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._idleTtl = value.idleTtl;
-      this._maximumTtl = value.maximumTtl;
-    }
-  }
-
-  // idle_ttl - computed: true, optional: true, required: false
-  private _idleTtl?: number; 
-  public get idleTtl() {
-    return this.getNumberAttribute('idle_ttl');
-  }
-  public set idleTtl(value: number) {
-    this._idleTtl = value;
-  }
-  public resetIdleTtl() {
-    this._idleTtl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idleTtlInput() {
-    return this._idleTtl;
-  }
-
-  // maximum_ttl - computed: true, optional: true, required: false
-  private _maximumTtl?: number; 
-  public get maximumTtl() {
-    return this.getNumberAttribute('maximum_ttl');
-  }
-  public set maximumTtl(value: number) {
-    this._maximumTtl = value;
-  }
-  public resetMaximumTtl() {
-    this._maximumTtl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maximumTtlInput() {
-    return this._maximumTtl;
-  }
+  return cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleWeightPolicyConfigSessionStickinessConfigToHclTerraform(struct);
 }
 export interface CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfig {
   /**
@@ -684,120 +466,11 @@ export interface CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyC
 }
 
 export function cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigToTerraform(struct?: CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    session_stickiness_config: cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfigToTerraform(struct!.sessionStickinessConfig),
-    weight: cdktn.numberToTerraform(struct!.weight),
-  }
+  return cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleWeightPolicyConfigToTerraform(struct);
 }
-
 
 export function cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigToHclTerraform(struct?: CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    session_stickiness_config: {
-      value: cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfigToHclTerraform(struct!.sessionStickinessConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfig",
-    },
-    weight: {
-      value: cdktn.numberToHclTerraform(struct!.weight),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sessionStickinessConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sessionStickinessConfig = this._sessionStickinessConfig?.internalValue;
-    }
-    if (this._weight !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.weight = this._weight;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._sessionStickinessConfig.internalValue = undefined;
-      this._weight = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._sessionStickinessConfig.internalValue = value.sessionStickinessConfig;
-      this._weight = value.weight;
-    }
-  }
-
-  // session_stickiness_config - computed: true, optional: true, required: false
-  private _sessionStickinessConfig = new CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfigOutputReference(this, "session_stickiness_config");
-  public get sessionStickinessConfig() {
-    return this._sessionStickinessConfig;
-  }
-  public putSessionStickinessConfig(value: CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigSessionStickinessConfig) {
-    this._sessionStickinessConfig.internalValue = value;
-  }
-  public resetSessionStickinessConfig() {
-    this._sessionStickinessConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sessionStickinessConfigInput() {
-    return this._sessionStickinessConfig.internalValue;
-  }
-
-  // weight - computed: true, optional: true, required: false
-  private _weight?: number; 
-  public get weight() {
-    return this.getNumberAttribute('weight');
-  }
-  public set weight(value: number) {
-    this._weight = value;
-  }
-  public resetWeight() {
-    this._weight = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get weightInput() {
-    return this._weight;
-  }
+  return cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleWeightPolicyConfigToHclTerraform(struct);
 }
 export interface CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfig {
   /**
@@ -826,8 +499,8 @@ export function cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyCo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    single_header_config: cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfigToTerraform(struct!.singleHeaderConfig),
-    single_weight_config: cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigToTerraform(struct!.singleWeightConfig),
+    single_header_config: cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleHeaderPolicyConfigToTerraform(struct!.singleHeaderConfig),
+    single_weight_config: cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleWeightPolicyConfigToTerraform(struct!.singleWeightConfig),
     type: cdktn.stringToTerraform(struct!.type),
   }
 }
@@ -840,16 +513,16 @@ export function cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyCo
   }
   const attrs = {
     single_header_config: {
-      value: cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfigToHclTerraform(struct!.singleHeaderConfig),
+      value: cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleHeaderPolicyConfigToHclTerraform(struct!.singleHeaderConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfig",
+      storageClassType: "CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleHeaderPolicyConfig",
     },
     single_weight_config: {
-      value: cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigToHclTerraform(struct!.singleWeightConfig),
+      value: cloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleWeightPolicyConfigToHclTerraform(struct!.singleWeightConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfig",
+      storageClassType: "CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleWeightPolicyConfig",
     },
     type: {
       value: cdktn.stringToHclTerraform(struct!.type),
@@ -918,7 +591,7 @@ export class CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfi
   }
 
   // single_header_config - computed: true, optional: true, required: false
-  private _singleHeaderConfig = new CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfigOutputReference(this, "single_header_config");
+  private _singleHeaderConfig = new CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleHeaderPolicyConfigOutputReference(this, "single_header_config");
   public get singleHeaderConfig() {
     return this._singleHeaderConfig;
   }
@@ -929,12 +602,12 @@ export class CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfi
     this._singleHeaderConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get singleHeaderConfigInput() {
+  public get singleHeaderConfigInput(): CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleHeaderConfig | cdktn.IResolvable | undefined {
     return this._singleHeaderConfig.internalValue;
   }
 
   // single_weight_config - computed: true, optional: true, required: false
-  private _singleWeightConfig = new CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfigOutputReference(this, "single_weight_config");
+  private _singleWeightConfig = new CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigSingleWeightPolicyConfigOutputReference(this, "single_weight_config");
   public get singleWeightConfig() {
     return this._singleWeightConfig;
   }
@@ -945,7 +618,7 @@ export class CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfi
     this._singleWeightConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get singleWeightConfigInput() {
+  public get singleWeightConfigInput(): CloudfrontContinuousDeploymentPolicyContinuousDeploymentPolicyConfigTrafficConfigSingleWeightConfig | cdktn.IResolvable | undefined {
     return this._singleWeightConfig.internalValue;
   }
 

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPermission.DataAwsccQbusinessPermission.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinesspermission"
 
 dataawsccqbusinesspermission.NewDataAwsccQbusinessPermission(scope Construct, id *string, config DataAwsccQbusinessPermissionConfig) DataAwsccQbusinessPermission
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccQbusinessPermission.DataAwsccQbusinessPermission.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinesspermission"
 
 dataawsccqbusinesspermission.DataAwsccQbusinessPermission_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccQbusinessPermission.DataAwsccQbusinessPermission.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinesspermission"
 
 dataawsccqbusinesspermission.DataAwsccQbusinessPermission_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccqbusinesspermission.DataAwsccQbusinessPermission_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccQbusinessPermission.DataAwsccQbusinessPermission.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinesspermission"
 
 dataawsccqbusinesspermission.DataAwsccQbusinessPermission_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccqbusinesspermission.DataAwsccQbusinessPermission_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccQbusinessPermission.DataAwsccQbusinessPermission.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinesspermission"
 
 dataawsccqbusinesspermission.DataAwsccQbusinessPermission_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessPermission.DataAwsccQbusinessPermissionConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinesspermission"
 
 &dataawsccqbusinesspermission.DataAwsccQbusinessPermissionConditions {
 
@@ -690,7 +690,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessPermission.DataAwsccQbusinessPermissionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinesspermission"
 
 &dataawsccqbusinesspermission.DataAwsccQbusinessPermissionConfig {
 	Connection: interface{},
@@ -813,7 +813,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPermission.DataAwsccQbusinessPermissionConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinesspermission"
 
 dataawsccqbusinesspermission.NewDataAwsccQbusinessPermissionConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccQbusinessPermissionConditionsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessPermission.DataAwsccQbusinessPermissionConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinesspermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinesspermission"
 
 dataawsccqbusinesspermission.NewDataAwsccQbusinessPermissionConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccQbusinessPermissionConditionsOutputReference
 ```

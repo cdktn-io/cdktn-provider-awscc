@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheck.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.NewEc2ApplicationStatusCheck(scope Construct, id *string, config Ec2ApplicationStatusCheckConfig) Ec2ApplicationStatusCheck
 ```
@@ -552,7 +552,7 @@ func ResetTimeout()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheck.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.Ec2ApplicationStatusCheck_IsConstruct(x interface{}) *bool
 ```
@@ -584,7 +584,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheck.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.Ec2ApplicationStatusCheck_IsTerraformElement(x interface{}) *bool
 ```
@@ -598,7 +598,7 @@ ec2applicationstatuscheck.Ec2ApplicationStatusCheck_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheck.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.Ec2ApplicationStatusCheck_IsTerraformResource(x interface{}) *bool
 ```
@@ -612,7 +612,7 @@ ec2applicationstatuscheck.Ec2ApplicationStatusCheck_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheck.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.Ec2ApplicationStatusCheck_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1215,7 +1215,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 &ec2applicationstatuscheck.Ec2ApplicationStatusCheckConfig {
 	Connection: interface{},
@@ -1557,11 +1557,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckHealthCheckPaths.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 &ec2applicationstatuscheck.Ec2ApplicationStatusCheckHealthCheckPaths {
 	Destinations: interface{},
-	Source: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckHealthCheckPathsSource,
+	Source: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckHealthCheckPathsSource,
 }
 ```
 
@@ -1603,7 +1603,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckHealthCheckPathsDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 &ec2applicationstatuscheck.Ec2ApplicationStatusCheckHealthCheckPathsDestinations {
 	SecurityGroupId: *string,
@@ -1649,7 +1649,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckHealthCheckPathsSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 &ec2applicationstatuscheck.Ec2ApplicationStatusCheckHealthCheckPathsSource {
 	SecurityGroupId: *string,
@@ -1695,7 +1695,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 &ec2applicationstatuscheck.Ec2ApplicationStatusCheckTags {
 	Key: *string,
@@ -1743,7 +1743,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckHealthCheckPathsDestinationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.NewEc2ApplicationStatusCheckHealthCheckPathsDestinationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2ApplicationStatusCheckHealthCheckPathsDestinationsList
 ```
@@ -1903,7 +1903,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckHealthCheckPathsDestinationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.NewEc2ApplicationStatusCheckHealthCheckPathsDestinationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2ApplicationStatusCheckHealthCheckPathsDestinationsOutputReference
 ```
@@ -2228,7 +2228,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckHealthCheckPathsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.NewEc2ApplicationStatusCheckHealthCheckPathsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2ApplicationStatusCheckHealthCheckPathsList
 ```
@@ -2388,7 +2388,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckHealthCheckPathsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.NewEc2ApplicationStatusCheckHealthCheckPathsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2ApplicationStatusCheckHealthCheckPathsOutputReference
 ```
@@ -2739,7 +2739,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckHealthCheckPathsSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.NewEc2ApplicationStatusCheckHealthCheckPathsSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2ApplicationStatusCheckHealthCheckPathsSourceOutputReference
 ```
@@ -3046,7 +3046,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.NewEc2ApplicationStatusCheckTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2ApplicationStatusCheckTagsList
 ```
@@ -3206,7 +3206,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2ApplicationStatusCheck.Ec2ApplicationStatusCheckTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2applicationstatuscheck"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2applicationstatuscheck"
 
 ec2applicationstatuscheck.NewEc2ApplicationStatusCheckTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2ApplicationStatusCheckTagsOutputReference
 ```

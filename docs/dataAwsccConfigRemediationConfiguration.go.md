@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigRemediationConfiguration.DataAwsccConfigRemediationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigremediationconfiguration"
 
 dataawsccconfigremediationconfiguration.NewDataAwsccConfigRemediationConfiguration(scope Construct, id *string, config DataAwsccConfigRemediationConfigurationConfig) DataAwsccConfigRemediationConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConfigRemediationConfiguration.DataAwsccConfigRemediationConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigremediationconfiguration"
 
 dataawsccconfigremediationconfiguration.DataAwsccConfigRemediationConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConfigRemediationConfiguration.DataAwsccConfigRemediationConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigremediationconfiguration"
 
 dataawsccconfigremediationconfiguration.DataAwsccConfigRemediationConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconfigremediationconfiguration.DataAwsccConfigRemediationConfiguration_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConfigRemediationConfiguration.DataAwsccConfigRemediationConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigremediationconfiguration"
 
 dataawsccconfigremediationconfiguration.DataAwsccConfigRemediationConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconfigremediationconfiguration.DataAwsccConfigRemediationConfiguration_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConfigRemediationConfiguration.DataAwsccConfigRemediationConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigremediationconfiguration"
 
 dataawsccconfigremediationconfiguration.DataAwsccConfigRemediationConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigRemediationConfiguration.DataAwsccConfigRemediationConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigremediationconfiguration"
 
 &dataawsccconfigremediationconfiguration.DataAwsccConfigRemediationConfigurationConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigRemediationConfiguration.DataAwsccConfigRemediationConfigurationExecutionControls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigremediationconfiguration"
 
 &dataawsccconfigremediationconfiguration.DataAwsccConfigRemediationConfigurationExecutionControls {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigreme
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigRemediationConfiguration.DataAwsccConfigRemediationConfigurationExecutionControlsSsmControls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigremediationconfiguration"
 
 &dataawsccconfigremediationconfiguration.DataAwsccConfigRemediationConfigurationExecutionControlsSsmControls {
 
@@ -881,7 +881,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigreme
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigRemediationConfiguration.DataAwsccConfigRemediationConfigurationExecutionControlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigremediationconfiguration"
 
 dataawsccconfigremediationconfiguration.NewDataAwsccConfigRemediationConfigurationExecutionControlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConfigRemediationConfigurationExecutionControlsOutputReference
 ```
@@ -1141,7 +1141,7 @@ func InternalValue() DataAwsccConfigRemediationConfigurationExecutionControls
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigRemediationConfiguration.DataAwsccConfigRemediationConfigurationExecutionControlsSsmControlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigremediationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigremediationconfiguration"
 
 dataawsccconfigremediationconfiguration.NewDataAwsccConfigRemediationConfigurationExecutionControlsSsmControlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccConfigRemediationConfigurationExecutionControlsSsmControlsOutputReference
 ```

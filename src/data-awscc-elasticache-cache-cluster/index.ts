@@ -26,60 +26,11 @@ export interface DataAwsccElasticacheCacheClusterConfigurationEndpoint {
 }
 
 export function dataAwsccElasticacheCacheClusterConfigurationEndpointToTerraform(struct?: DataAwsccElasticacheCacheClusterConfigurationEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccElasticacheCacheClusterRedisEndpointToTerraform(struct);
 }
-
 
 export function dataAwsccElasticacheCacheClusterConfigurationEndpointToHclTerraform(struct?: DataAwsccElasticacheCacheClusterConfigurationEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccElasticacheCacheClusterConfigurationEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccElasticacheCacheClusterConfigurationEndpoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccElasticacheCacheClusterConfigurationEndpoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // address - computed: true, optional: false, required: false
-  public get address() {
-    return this.getStringAttribute('address');
-  }
-
-  // port - computed: true, optional: false, required: false
-  public get port() {
-    return this.getStringAttribute('port');
-  }
+  return dataAwsccElasticacheCacheClusterRedisEndpointToHclTerraform(struct);
 }
 export interface DataAwsccElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsCloudwatchLogsDetails {
 }
@@ -575,7 +526,7 @@ export class DataAwsccElasticacheCacheCluster extends cdktn.TerraformDataSource 
   }
 
   // configuration_endpoint - computed: true, optional: false, required: false
-  private _configurationEndpoint = new DataAwsccElasticacheCacheClusterConfigurationEndpointOutputReference(this, "configuration_endpoint");
+  private _configurationEndpoint = new DataAwsccElasticacheCacheClusterRedisEndpointOutputReference(this, "configuration_endpoint");
   public get configurationEndpoint() {
     return this._configurationEndpoint;
   }

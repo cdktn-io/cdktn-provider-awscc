@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganizations.DataAwsccCloudwatchDomainForOrganizations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchdomainfororganizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchdomainfororganizations"
 
 dataawscccloudwatchdomainfororganizations.NewDataAwsccCloudwatchDomainForOrganizations(scope Construct, id *string, config DataAwsccCloudwatchDomainForOrganizationsConfig) DataAwsccCloudwatchDomainForOrganizations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganizations.DataAwsccCloudwatchDomainForOrganizations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchdomainfororganizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchdomainfororganizations"
 
 dataawscccloudwatchdomainfororganizations.DataAwsccCloudwatchDomainForOrganizations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganizations.DataAwsccCloudwatchDomainForOrganizations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchdomainfororganizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchdomainfororganizations"
 
 dataawscccloudwatchdomainfororganizations.DataAwsccCloudwatchDomainForOrganizations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudwatchdomainfororganizations.DataAwsccCloudwatchDomainForOrganizati
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganizations.DataAwsccCloudwatchDomainForOrganizations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchdomainfororganizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchdomainfororganizations"
 
 dataawscccloudwatchdomainfororganizations.DataAwsccCloudwatchDomainForOrganizations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudwatchdomainfororganizations.DataAwsccCloudwatchDomainForOrganizati
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganizations.DataAwsccCloudwatchDomainForOrganizations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchdomainfororganizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchdomainfororganizations"
 
 dataawscccloudwatchdomainfororganizations.DataAwsccCloudwatchDomainForOrganizations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganizations.DataAwsccCloudwatchDomainForOrganizationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchdomainfororganizations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchdomainfororganizations"
 
 &dataawscccloudwatchdomainfororganizations.DataAwsccCloudwatchDomainForOrganizationsConfig {
 	Connection: interface{},

@@ -367,171 +367,11 @@ export interface PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParamet
 }
 
 export function personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRangesToTerraform(struct?: PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRanges | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_value: cdktn.numberToTerraform(struct!.maxValue),
-    min_value: cdktn.numberToTerraform(struct!.minValue),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesIntegerHyperParameterRangesToTerraform(struct);
 }
-
 
 export function personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRangesToHclTerraform(struct?: PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRanges | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_value: {
-      value: cdktn.numberToHclTerraform(struct!.maxValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_value: {
-      value: cdktn.numberToHclTerraform(struct!.minValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRangesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRanges | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxValue = this._maxValue;
-    }
-    if (this._minValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minValue = this._minValue;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRanges | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxValue = undefined;
-      this._minValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxValue = value.maxValue;
-      this._minValue = value.minValue;
-      this._name = value.name;
-    }
-  }
-
-  // max_value - computed: true, optional: true, required: false
-  private _maxValue?: number; 
-  public get maxValue() {
-    return this.getNumberAttribute('max_value');
-  }
-  public set maxValue(value: number) {
-    this._maxValue = value;
-  }
-  public resetMaxValue() {
-    this._maxValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxValueInput() {
-    return this._maxValue;
-  }
-
-  // min_value - computed: true, optional: true, required: false
-  private _minValue?: number; 
-  public get minValue() {
-    return this.getNumberAttribute('min_value');
-  }
-  public set minValue(value: number) {
-    this._minValue = value;
-  }
-  public resetMinValue() {
-    this._minValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minValueInput() {
-    return this._minValue;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRangesList extends cdktn.ComplexList {
-  public internalValue? : PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRanges[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRangesOutputReference {
-    return new PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRangesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesIntegerHyperParameterRangesToHclTerraform(struct);
 }
 export interface PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesIntegerHyperParameterRanges {
   /**
@@ -749,7 +589,7 @@ export function personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParamete
   }
   return {
     categorical_hyper_parameter_ranges: cdktn.listMapper(personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesCategoricalHyperParameterRangesToTerraform, false)(struct!.categoricalHyperParameterRanges),
-    continuous_hyper_parameter_ranges: cdktn.listMapper(personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRangesToTerraform, false)(struct!.continuousHyperParameterRanges),
+    continuous_hyper_parameter_ranges: cdktn.listMapper(personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesIntegerHyperParameterRangesToTerraform, false)(struct!.continuousHyperParameterRanges),
     integer_hyper_parameter_ranges: cdktn.listMapper(personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesIntegerHyperParameterRangesToTerraform, false)(struct!.integerHyperParameterRanges),
   }
 }
@@ -768,10 +608,10 @@ export function personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParamete
       storageClassType: "PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesCategoricalHyperParameterRangesList",
     },
     continuous_hyper_parameter_ranges: {
-      value: cdktn.listMapperHcl(personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRangesToHclTerraform, false)(struct!.continuousHyperParameterRanges),
+      value: cdktn.listMapperHcl(personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesIntegerHyperParameterRangesToHclTerraform, false)(struct!.continuousHyperParameterRanges),
       isBlock: true,
       type: "list",
-      storageClassType: "PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRangesList",
+      storageClassType: "PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesIntegerHyperParameterRangesList",
     },
     integer_hyper_parameter_ranges: {
       value: cdktn.listMapperHcl(personalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesIntegerHyperParameterRangesToHclTerraform, false)(struct!.integerHyperParameterRanges),
@@ -856,7 +696,7 @@ export class PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRa
   }
 
   // continuous_hyper_parameter_ranges - computed: true, optional: true, required: false
-  private _continuousHyperParameterRanges = new PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRangesList(this, "continuous_hyper_parameter_ranges", false);
+  private _continuousHyperParameterRanges = new PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesIntegerHyperParameterRangesList(this, "continuous_hyper_parameter_ranges", false);
   public get continuousHyperParameterRanges() {
     return this._continuousHyperParameterRanges;
   }
@@ -867,7 +707,7 @@ export class PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRa
     this._continuousHyperParameterRanges.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get continuousHyperParameterRangesInput() {
+  public get continuousHyperParameterRangesInput(): PersonalizeSolutionSolutionConfigHpoConfigAlgorithmHyperParameterRangesContinuousHyperParameterRanges[] | cdktn.IResolvable | undefined {
     return this._continuousHyperParameterRanges.internalValue;
   }
 

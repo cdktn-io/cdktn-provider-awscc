@@ -516,91 +516,11 @@ export interface CasesCaseRuleRuleHiddenConditionsNotEqualToOperandOne {
 }
 
 export function casesCaseRuleRuleHiddenConditionsNotEqualToOperandOneToTerraform(struct?: CasesCaseRuleRuleHiddenConditionsNotEqualToOperandOne | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    field_id: cdktn.stringToTerraform(struct!.fieldId),
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandOneToTerraform(struct);
 }
-
 
 export function casesCaseRuleRuleHiddenConditionsNotEqualToOperandOneToHclTerraform(struct?: CasesCaseRuleRuleHiddenConditionsNotEqualToOperandOne | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    field_id: {
-      value: cdktn.stringToHclTerraform(struct!.fieldId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesCaseRuleRuleHiddenConditionsNotEqualToOperandOneOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesCaseRuleRuleHiddenConditionsNotEqualToOperandOne | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fieldId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fieldId = this._fieldId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesCaseRuleRuleHiddenConditionsNotEqualToOperandOne | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fieldId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fieldId = value.fieldId;
-    }
-  }
-
-  // field_id - computed: true, optional: true, required: false
-  private _fieldId?: string; 
-  public get fieldId() {
-    return this.getStringAttribute('field_id');
-  }
-  public set fieldId(value: string) {
-    this._fieldId = value;
-  }
-  public resetFieldId() {
-    this._fieldId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldIdInput() {
-    return this._fieldId;
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandOneToHclTerraform(struct);
 }
 export interface CasesCaseRuleRuleHiddenConditionsNotEqualToOperandTwo {
   /**
@@ -630,178 +550,11 @@ export interface CasesCaseRuleRuleHiddenConditionsNotEqualToOperandTwo {
 }
 
 export function casesCaseRuleRuleHiddenConditionsNotEqualToOperandTwoToTerraform(struct?: CasesCaseRuleRuleHiddenConditionsNotEqualToOperandTwo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boolean_value: cdktn.booleanToTerraform(struct!.booleanValue),
-    double_value: cdktn.numberToTerraform(struct!.doubleValue),
-    empty_value: cdktn.stringToTerraform(struct!.emptyValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandTwoToTerraform(struct);
 }
-
 
 export function casesCaseRuleRuleHiddenConditionsNotEqualToOperandTwoToHclTerraform(struct?: CasesCaseRuleRuleHiddenConditionsNotEqualToOperandTwo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boolean_value: {
-      value: cdktn.booleanToHclTerraform(struct!.booleanValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    double_value: {
-      value: cdktn.numberToHclTerraform(struct!.doubleValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    empty_value: {
-      value: cdktn.stringToHclTerraform(struct!.emptyValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesCaseRuleRuleHiddenConditionsNotEqualToOperandTwoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesCaseRuleRuleHiddenConditionsNotEqualToOperandTwo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._booleanValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.booleanValue = this._booleanValue;
-    }
-    if (this._doubleValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.doubleValue = this._doubleValue;
-    }
-    if (this._emptyValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.emptyValue = this._emptyValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesCaseRuleRuleHiddenConditionsNotEqualToOperandTwo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._booleanValue = undefined;
-      this._doubleValue = undefined;
-      this._emptyValue = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._booleanValue = value.booleanValue;
-      this._doubleValue = value.doubleValue;
-      this._emptyValue = value.emptyValue;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // boolean_value - computed: true, optional: true, required: false
-  private _booleanValue?: boolean | cdktn.IResolvable; 
-  public get booleanValue() {
-    return this.getBooleanAttribute('boolean_value');
-  }
-  public set booleanValue(value: boolean | cdktn.IResolvable) {
-    this._booleanValue = value;
-  }
-  public resetBooleanValue() {
-    this._booleanValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get booleanValueInput() {
-    return this._booleanValue;
-  }
-
-  // double_value - computed: true, optional: true, required: false
-  private _doubleValue?: number; 
-  public get doubleValue() {
-    return this.getNumberAttribute('double_value');
-  }
-  public set doubleValue(value: number) {
-    this._doubleValue = value;
-  }
-  public resetDoubleValue() {
-    this._doubleValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get doubleValueInput() {
-    return this._doubleValue;
-  }
-
-  // empty_value - computed: true, optional: true, required: false
-  private _emptyValue?: string; 
-  public get emptyValue() {
-    return this.getStringAttribute('empty_value');
-  }
-  public set emptyValue(value: string) {
-    this._emptyValue = value;
-  }
-  public resetEmptyValue() {
-    this._emptyValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get emptyValueInput() {
-    return this._emptyValue;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandTwoToHclTerraform(struct);
 }
 export interface CasesCaseRuleRuleHiddenConditionsNotEqualTo {
   /**
@@ -825,149 +578,11 @@ export interface CasesCaseRuleRuleHiddenConditionsNotEqualTo {
 }
 
 export function casesCaseRuleRuleHiddenConditionsNotEqualToToTerraform(struct?: CasesCaseRuleRuleHiddenConditionsNotEqualTo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operand_one: casesCaseRuleRuleHiddenConditionsNotEqualToOperandOneToTerraform(struct!.operandOne),
-    operand_two: casesCaseRuleRuleHiddenConditionsNotEqualToOperandTwoToTerraform(struct!.operandTwo),
-    result: cdktn.booleanToTerraform(struct!.result),
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToToTerraform(struct);
 }
-
 
 export function casesCaseRuleRuleHiddenConditionsNotEqualToToHclTerraform(struct?: CasesCaseRuleRuleHiddenConditionsNotEqualTo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operand_one: {
-      value: casesCaseRuleRuleHiddenConditionsNotEqualToOperandOneToHclTerraform(struct!.operandOne),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CasesCaseRuleRuleHiddenConditionsNotEqualToOperandOne",
-    },
-    operand_two: {
-      value: casesCaseRuleRuleHiddenConditionsNotEqualToOperandTwoToHclTerraform(struct!.operandTwo),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CasesCaseRuleRuleHiddenConditionsNotEqualToOperandTwo",
-    },
-    result: {
-      value: cdktn.booleanToHclTerraform(struct!.result),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesCaseRuleRuleHiddenConditionsNotEqualToOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesCaseRuleRuleHiddenConditionsNotEqualTo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operandOne?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operandOne = this._operandOne?.internalValue;
-    }
-    if (this._operandTwo?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operandTwo = this._operandTwo?.internalValue;
-    }
-    if (this._result !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.result = this._result;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesCaseRuleRuleHiddenConditionsNotEqualTo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operandOne.internalValue = undefined;
-      this._operandTwo.internalValue = undefined;
-      this._result = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operandOne.internalValue = value.operandOne;
-      this._operandTwo.internalValue = value.operandTwo;
-      this._result = value.result;
-    }
-  }
-
-  // operand_one - computed: true, optional: true, required: false
-  private _operandOne = new CasesCaseRuleRuleHiddenConditionsNotEqualToOperandOneOutputReference(this, "operand_one");
-  public get operandOne() {
-    return this._operandOne;
-  }
-  public putOperandOne(value: CasesCaseRuleRuleHiddenConditionsNotEqualToOperandOne) {
-    this._operandOne.internalValue = value;
-  }
-  public resetOperandOne() {
-    this._operandOne.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operandOneInput() {
-    return this._operandOne.internalValue;
-  }
-
-  // operand_two - computed: true, optional: true, required: false
-  private _operandTwo = new CasesCaseRuleRuleHiddenConditionsNotEqualToOperandTwoOutputReference(this, "operand_two");
-  public get operandTwo() {
-    return this._operandTwo;
-  }
-  public putOperandTwo(value: CasesCaseRuleRuleHiddenConditionsNotEqualToOperandTwo) {
-    this._operandTwo.internalValue = value;
-  }
-  public resetOperandTwo() {
-    this._operandTwo.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operandTwoInput() {
-    return this._operandTwo.internalValue;
-  }
-
-  // result - computed: true, optional: true, required: false
-  private _result?: boolean | cdktn.IResolvable; 
-  public get result() {
-    return this.getBooleanAttribute('result');
-  }
-  public set result(value: boolean | cdktn.IResolvable) {
-    this._result = value;
-  }
-  public resetResult() {
-    this._result = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultInput() {
-    return this._result;
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToToHclTerraform(struct);
 }
 export interface CasesCaseRuleRuleHiddenConditions {
   /**
@@ -991,7 +606,7 @@ export function casesCaseRuleRuleHiddenConditionsToTerraform(struct?: CasesCaseR
   }
   return {
     equal_to: casesCaseRuleRuleHiddenConditionsEqualToToTerraform(struct!.equalTo),
-    not_equal_to: casesCaseRuleRuleHiddenConditionsNotEqualToToTerraform(struct!.notEqualTo),
+    not_equal_to: casesCaseRuleRuleHiddenConditionsEqualToToTerraform(struct!.notEqualTo),
   }
 }
 
@@ -1009,10 +624,10 @@ export function casesCaseRuleRuleHiddenConditionsToHclTerraform(struct?: CasesCa
       storageClassType: "CasesCaseRuleRuleHiddenConditionsEqualTo",
     },
     not_equal_to: {
-      value: casesCaseRuleRuleHiddenConditionsNotEqualToToHclTerraform(struct!.notEqualTo),
+      value: casesCaseRuleRuleHiddenConditionsEqualToToHclTerraform(struct!.notEqualTo),
       isBlock: true,
       type: "struct",
-      storageClassType: "CasesCaseRuleRuleHiddenConditionsNotEqualTo",
+      storageClassType: "CasesCaseRuleRuleHiddenConditionsEqualTo",
     },
   };
 
@@ -1087,7 +702,7 @@ export class CasesCaseRuleRuleHiddenConditionsOutputReference extends cdktn.Comp
   }
 
   // not_equal_to - computed: true, optional: true, required: false
-  private _notEqualTo = new CasesCaseRuleRuleHiddenConditionsNotEqualToOutputReference(this, "not_equal_to");
+  private _notEqualTo = new CasesCaseRuleRuleHiddenConditionsEqualToOutputReference(this, "not_equal_to");
   public get notEqualTo() {
     return this._notEqualTo;
   }
@@ -1098,7 +713,7 @@ export class CasesCaseRuleRuleHiddenConditionsOutputReference extends cdktn.Comp
     this._notEqualTo.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get notEqualToInput() {
+  public get notEqualToInput(): CasesCaseRuleRuleHiddenConditionsNotEqualTo | cdktn.IResolvable | undefined {
     return this._notEqualTo.internalValue;
   }
 }
@@ -1263,91 +878,11 @@ export interface CasesCaseRuleRuleRequiredConditionsEqualToOperandOne {
 }
 
 export function casesCaseRuleRuleRequiredConditionsEqualToOperandOneToTerraform(struct?: CasesCaseRuleRuleRequiredConditionsEqualToOperandOne | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    field_id: cdktn.stringToTerraform(struct!.fieldId),
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandOneToTerraform(struct);
 }
-
 
 export function casesCaseRuleRuleRequiredConditionsEqualToOperandOneToHclTerraform(struct?: CasesCaseRuleRuleRequiredConditionsEqualToOperandOne | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    field_id: {
-      value: cdktn.stringToHclTerraform(struct!.fieldId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesCaseRuleRuleRequiredConditionsEqualToOperandOneOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesCaseRuleRuleRequiredConditionsEqualToOperandOne | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fieldId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fieldId = this._fieldId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesCaseRuleRuleRequiredConditionsEqualToOperandOne | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fieldId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fieldId = value.fieldId;
-    }
-  }
-
-  // field_id - computed: true, optional: true, required: false
-  private _fieldId?: string; 
-  public get fieldId() {
-    return this.getStringAttribute('field_id');
-  }
-  public set fieldId(value: string) {
-    this._fieldId = value;
-  }
-  public resetFieldId() {
-    this._fieldId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldIdInput() {
-    return this._fieldId;
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandOneToHclTerraform(struct);
 }
 export interface CasesCaseRuleRuleRequiredConditionsEqualToOperandTwo {
   /**
@@ -1377,178 +912,11 @@ export interface CasesCaseRuleRuleRequiredConditionsEqualToOperandTwo {
 }
 
 export function casesCaseRuleRuleRequiredConditionsEqualToOperandTwoToTerraform(struct?: CasesCaseRuleRuleRequiredConditionsEqualToOperandTwo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boolean_value: cdktn.booleanToTerraform(struct!.booleanValue),
-    double_value: cdktn.numberToTerraform(struct!.doubleValue),
-    empty_value: cdktn.stringToTerraform(struct!.emptyValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandTwoToTerraform(struct);
 }
-
 
 export function casesCaseRuleRuleRequiredConditionsEqualToOperandTwoToHclTerraform(struct?: CasesCaseRuleRuleRequiredConditionsEqualToOperandTwo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boolean_value: {
-      value: cdktn.booleanToHclTerraform(struct!.booleanValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    double_value: {
-      value: cdktn.numberToHclTerraform(struct!.doubleValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    empty_value: {
-      value: cdktn.stringToHclTerraform(struct!.emptyValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesCaseRuleRuleRequiredConditionsEqualToOperandTwoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesCaseRuleRuleRequiredConditionsEqualToOperandTwo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._booleanValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.booleanValue = this._booleanValue;
-    }
-    if (this._doubleValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.doubleValue = this._doubleValue;
-    }
-    if (this._emptyValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.emptyValue = this._emptyValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesCaseRuleRuleRequiredConditionsEqualToOperandTwo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._booleanValue = undefined;
-      this._doubleValue = undefined;
-      this._emptyValue = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._booleanValue = value.booleanValue;
-      this._doubleValue = value.doubleValue;
-      this._emptyValue = value.emptyValue;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // boolean_value - computed: true, optional: true, required: false
-  private _booleanValue?: boolean | cdktn.IResolvable; 
-  public get booleanValue() {
-    return this.getBooleanAttribute('boolean_value');
-  }
-  public set booleanValue(value: boolean | cdktn.IResolvable) {
-    this._booleanValue = value;
-  }
-  public resetBooleanValue() {
-    this._booleanValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get booleanValueInput() {
-    return this._booleanValue;
-  }
-
-  // double_value - computed: true, optional: true, required: false
-  private _doubleValue?: number; 
-  public get doubleValue() {
-    return this.getNumberAttribute('double_value');
-  }
-  public set doubleValue(value: number) {
-    this._doubleValue = value;
-  }
-  public resetDoubleValue() {
-    this._doubleValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get doubleValueInput() {
-    return this._doubleValue;
-  }
-
-  // empty_value - computed: true, optional: true, required: false
-  private _emptyValue?: string; 
-  public get emptyValue() {
-    return this.getStringAttribute('empty_value');
-  }
-  public set emptyValue(value: string) {
-    this._emptyValue = value;
-  }
-  public resetEmptyValue() {
-    this._emptyValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get emptyValueInput() {
-    return this._emptyValue;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandTwoToHclTerraform(struct);
 }
 export interface CasesCaseRuleRuleRequiredConditionsEqualTo {
   /**
@@ -1572,149 +940,11 @@ export interface CasesCaseRuleRuleRequiredConditionsEqualTo {
 }
 
 export function casesCaseRuleRuleRequiredConditionsEqualToToTerraform(struct?: CasesCaseRuleRuleRequiredConditionsEqualTo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operand_one: casesCaseRuleRuleRequiredConditionsEqualToOperandOneToTerraform(struct!.operandOne),
-    operand_two: casesCaseRuleRuleRequiredConditionsEqualToOperandTwoToTerraform(struct!.operandTwo),
-    result: cdktn.booleanToTerraform(struct!.result),
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToToTerraform(struct);
 }
-
 
 export function casesCaseRuleRuleRequiredConditionsEqualToToHclTerraform(struct?: CasesCaseRuleRuleRequiredConditionsEqualTo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operand_one: {
-      value: casesCaseRuleRuleRequiredConditionsEqualToOperandOneToHclTerraform(struct!.operandOne),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CasesCaseRuleRuleRequiredConditionsEqualToOperandOne",
-    },
-    operand_two: {
-      value: casesCaseRuleRuleRequiredConditionsEqualToOperandTwoToHclTerraform(struct!.operandTwo),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CasesCaseRuleRuleRequiredConditionsEqualToOperandTwo",
-    },
-    result: {
-      value: cdktn.booleanToHclTerraform(struct!.result),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesCaseRuleRuleRequiredConditionsEqualToOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesCaseRuleRuleRequiredConditionsEqualTo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operandOne?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operandOne = this._operandOne?.internalValue;
-    }
-    if (this._operandTwo?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operandTwo = this._operandTwo?.internalValue;
-    }
-    if (this._result !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.result = this._result;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesCaseRuleRuleRequiredConditionsEqualTo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operandOne.internalValue = undefined;
-      this._operandTwo.internalValue = undefined;
-      this._result = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operandOne.internalValue = value.operandOne;
-      this._operandTwo.internalValue = value.operandTwo;
-      this._result = value.result;
-    }
-  }
-
-  // operand_one - computed: true, optional: true, required: false
-  private _operandOne = new CasesCaseRuleRuleRequiredConditionsEqualToOperandOneOutputReference(this, "operand_one");
-  public get operandOne() {
-    return this._operandOne;
-  }
-  public putOperandOne(value: CasesCaseRuleRuleRequiredConditionsEqualToOperandOne) {
-    this._operandOne.internalValue = value;
-  }
-  public resetOperandOne() {
-    this._operandOne.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operandOneInput() {
-    return this._operandOne.internalValue;
-  }
-
-  // operand_two - computed: true, optional: true, required: false
-  private _operandTwo = new CasesCaseRuleRuleRequiredConditionsEqualToOperandTwoOutputReference(this, "operand_two");
-  public get operandTwo() {
-    return this._operandTwo;
-  }
-  public putOperandTwo(value: CasesCaseRuleRuleRequiredConditionsEqualToOperandTwo) {
-    this._operandTwo.internalValue = value;
-  }
-  public resetOperandTwo() {
-    this._operandTwo.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operandTwoInput() {
-    return this._operandTwo.internalValue;
-  }
-
-  // result - computed: true, optional: true, required: false
-  private _result?: boolean | cdktn.IResolvable; 
-  public get result() {
-    return this.getBooleanAttribute('result');
-  }
-  public set result(value: boolean | cdktn.IResolvable) {
-    this._result = value;
-  }
-  public resetResult() {
-    this._result = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultInput() {
-    return this._result;
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToToHclTerraform(struct);
 }
 export interface CasesCaseRuleRuleRequiredConditionsNotEqualToOperandOne {
   /**
@@ -1726,91 +956,11 @@ export interface CasesCaseRuleRuleRequiredConditionsNotEqualToOperandOne {
 }
 
 export function casesCaseRuleRuleRequiredConditionsNotEqualToOperandOneToTerraform(struct?: CasesCaseRuleRuleRequiredConditionsNotEqualToOperandOne | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    field_id: cdktn.stringToTerraform(struct!.fieldId),
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandOneToTerraform(struct);
 }
-
 
 export function casesCaseRuleRuleRequiredConditionsNotEqualToOperandOneToHclTerraform(struct?: CasesCaseRuleRuleRequiredConditionsNotEqualToOperandOne | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    field_id: {
-      value: cdktn.stringToHclTerraform(struct!.fieldId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesCaseRuleRuleRequiredConditionsNotEqualToOperandOneOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesCaseRuleRuleRequiredConditionsNotEqualToOperandOne | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fieldId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fieldId = this._fieldId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesCaseRuleRuleRequiredConditionsNotEqualToOperandOne | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fieldId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fieldId = value.fieldId;
-    }
-  }
-
-  // field_id - computed: true, optional: true, required: false
-  private _fieldId?: string; 
-  public get fieldId() {
-    return this.getStringAttribute('field_id');
-  }
-  public set fieldId(value: string) {
-    this._fieldId = value;
-  }
-  public resetFieldId() {
-    this._fieldId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldIdInput() {
-    return this._fieldId;
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandOneToHclTerraform(struct);
 }
 export interface CasesCaseRuleRuleRequiredConditionsNotEqualToOperandTwo {
   /**
@@ -1840,178 +990,11 @@ export interface CasesCaseRuleRuleRequiredConditionsNotEqualToOperandTwo {
 }
 
 export function casesCaseRuleRuleRequiredConditionsNotEqualToOperandTwoToTerraform(struct?: CasesCaseRuleRuleRequiredConditionsNotEqualToOperandTwo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boolean_value: cdktn.booleanToTerraform(struct!.booleanValue),
-    double_value: cdktn.numberToTerraform(struct!.doubleValue),
-    empty_value: cdktn.stringToTerraform(struct!.emptyValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandTwoToTerraform(struct);
 }
-
 
 export function casesCaseRuleRuleRequiredConditionsNotEqualToOperandTwoToHclTerraform(struct?: CasesCaseRuleRuleRequiredConditionsNotEqualToOperandTwo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boolean_value: {
-      value: cdktn.booleanToHclTerraform(struct!.booleanValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    double_value: {
-      value: cdktn.numberToHclTerraform(struct!.doubleValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    empty_value: {
-      value: cdktn.stringToHclTerraform(struct!.emptyValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesCaseRuleRuleRequiredConditionsNotEqualToOperandTwoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesCaseRuleRuleRequiredConditionsNotEqualToOperandTwo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._booleanValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.booleanValue = this._booleanValue;
-    }
-    if (this._doubleValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.doubleValue = this._doubleValue;
-    }
-    if (this._emptyValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.emptyValue = this._emptyValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesCaseRuleRuleRequiredConditionsNotEqualToOperandTwo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._booleanValue = undefined;
-      this._doubleValue = undefined;
-      this._emptyValue = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._booleanValue = value.booleanValue;
-      this._doubleValue = value.doubleValue;
-      this._emptyValue = value.emptyValue;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // boolean_value - computed: true, optional: true, required: false
-  private _booleanValue?: boolean | cdktn.IResolvable; 
-  public get booleanValue() {
-    return this.getBooleanAttribute('boolean_value');
-  }
-  public set booleanValue(value: boolean | cdktn.IResolvable) {
-    this._booleanValue = value;
-  }
-  public resetBooleanValue() {
-    this._booleanValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get booleanValueInput() {
-    return this._booleanValue;
-  }
-
-  // double_value - computed: true, optional: true, required: false
-  private _doubleValue?: number; 
-  public get doubleValue() {
-    return this.getNumberAttribute('double_value');
-  }
-  public set doubleValue(value: number) {
-    this._doubleValue = value;
-  }
-  public resetDoubleValue() {
-    this._doubleValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get doubleValueInput() {
-    return this._doubleValue;
-  }
-
-  // empty_value - computed: true, optional: true, required: false
-  private _emptyValue?: string; 
-  public get emptyValue() {
-    return this.getStringAttribute('empty_value');
-  }
-  public set emptyValue(value: string) {
-    this._emptyValue = value;
-  }
-  public resetEmptyValue() {
-    this._emptyValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get emptyValueInput() {
-    return this._emptyValue;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToOperandTwoToHclTerraform(struct);
 }
 export interface CasesCaseRuleRuleRequiredConditionsNotEqualTo {
   /**
@@ -2035,149 +1018,11 @@ export interface CasesCaseRuleRuleRequiredConditionsNotEqualTo {
 }
 
 export function casesCaseRuleRuleRequiredConditionsNotEqualToToTerraform(struct?: CasesCaseRuleRuleRequiredConditionsNotEqualTo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operand_one: casesCaseRuleRuleRequiredConditionsNotEqualToOperandOneToTerraform(struct!.operandOne),
-    operand_two: casesCaseRuleRuleRequiredConditionsNotEqualToOperandTwoToTerraform(struct!.operandTwo),
-    result: cdktn.booleanToTerraform(struct!.result),
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToToTerraform(struct);
 }
-
 
 export function casesCaseRuleRuleRequiredConditionsNotEqualToToHclTerraform(struct?: CasesCaseRuleRuleRequiredConditionsNotEqualTo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operand_one: {
-      value: casesCaseRuleRuleRequiredConditionsNotEqualToOperandOneToHclTerraform(struct!.operandOne),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CasesCaseRuleRuleRequiredConditionsNotEqualToOperandOne",
-    },
-    operand_two: {
-      value: casesCaseRuleRuleRequiredConditionsNotEqualToOperandTwoToHclTerraform(struct!.operandTwo),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CasesCaseRuleRuleRequiredConditionsNotEqualToOperandTwo",
-    },
-    result: {
-      value: cdktn.booleanToHclTerraform(struct!.result),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesCaseRuleRuleRequiredConditionsNotEqualToOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesCaseRuleRuleRequiredConditionsNotEqualTo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operandOne?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operandOne = this._operandOne?.internalValue;
-    }
-    if (this._operandTwo?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operandTwo = this._operandTwo?.internalValue;
-    }
-    if (this._result !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.result = this._result;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesCaseRuleRuleRequiredConditionsNotEqualTo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operandOne.internalValue = undefined;
-      this._operandTwo.internalValue = undefined;
-      this._result = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operandOne.internalValue = value.operandOne;
-      this._operandTwo.internalValue = value.operandTwo;
-      this._result = value.result;
-    }
-  }
-
-  // operand_one - computed: true, optional: true, required: false
-  private _operandOne = new CasesCaseRuleRuleRequiredConditionsNotEqualToOperandOneOutputReference(this, "operand_one");
-  public get operandOne() {
-    return this._operandOne;
-  }
-  public putOperandOne(value: CasesCaseRuleRuleRequiredConditionsNotEqualToOperandOne) {
-    this._operandOne.internalValue = value;
-  }
-  public resetOperandOne() {
-    this._operandOne.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operandOneInput() {
-    return this._operandOne.internalValue;
-  }
-
-  // operand_two - computed: true, optional: true, required: false
-  private _operandTwo = new CasesCaseRuleRuleRequiredConditionsNotEqualToOperandTwoOutputReference(this, "operand_two");
-  public get operandTwo() {
-    return this._operandTwo;
-  }
-  public putOperandTwo(value: CasesCaseRuleRuleRequiredConditionsNotEqualToOperandTwo) {
-    this._operandTwo.internalValue = value;
-  }
-  public resetOperandTwo() {
-    this._operandTwo.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operandTwoInput() {
-    return this._operandTwo.internalValue;
-  }
-
-  // result - computed: true, optional: true, required: false
-  private _result?: boolean | cdktn.IResolvable; 
-  public get result() {
-    return this.getBooleanAttribute('result');
-  }
-  public set result(value: boolean | cdktn.IResolvable) {
-    this._result = value;
-  }
-  public resetResult() {
-    this._result = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultInput() {
-    return this._result;
-  }
+  return casesCaseRuleRuleHiddenConditionsEqualToToHclTerraform(struct);
 }
 export interface CasesCaseRuleRuleRequiredConditions {
   /**
@@ -2195,142 +1040,11 @@ export interface CasesCaseRuleRuleRequiredConditions {
 }
 
 export function casesCaseRuleRuleRequiredConditionsToTerraform(struct?: CasesCaseRuleRuleRequiredConditions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    equal_to: casesCaseRuleRuleRequiredConditionsEqualToToTerraform(struct!.equalTo),
-    not_equal_to: casesCaseRuleRuleRequiredConditionsNotEqualToToTerraform(struct!.notEqualTo),
-  }
+  return casesCaseRuleRuleHiddenConditionsToTerraform(struct);
 }
-
 
 export function casesCaseRuleRuleRequiredConditionsToHclTerraform(struct?: CasesCaseRuleRuleRequiredConditions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    equal_to: {
-      value: casesCaseRuleRuleRequiredConditionsEqualToToHclTerraform(struct!.equalTo),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CasesCaseRuleRuleRequiredConditionsEqualTo",
-    },
-    not_equal_to: {
-      value: casesCaseRuleRuleRequiredConditionsNotEqualToToHclTerraform(struct!.notEqualTo),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CasesCaseRuleRuleRequiredConditionsNotEqualTo",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesCaseRuleRuleRequiredConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CasesCaseRuleRuleRequiredConditions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._equalTo?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.equalTo = this._equalTo?.internalValue;
-    }
-    if (this._notEqualTo?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.notEqualTo = this._notEqualTo?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesCaseRuleRuleRequiredConditions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._equalTo.internalValue = undefined;
-      this._notEqualTo.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._equalTo.internalValue = value.equalTo;
-      this._notEqualTo.internalValue = value.notEqualTo;
-    }
-  }
-
-  // equal_to - computed: true, optional: true, required: false
-  private _equalTo = new CasesCaseRuleRuleRequiredConditionsEqualToOutputReference(this, "equal_to");
-  public get equalTo() {
-    return this._equalTo;
-  }
-  public putEqualTo(value: CasesCaseRuleRuleRequiredConditionsEqualTo) {
-    this._equalTo.internalValue = value;
-  }
-  public resetEqualTo() {
-    this._equalTo.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get equalToInput() {
-    return this._equalTo.internalValue;
-  }
-
-  // not_equal_to - computed: true, optional: true, required: false
-  private _notEqualTo = new CasesCaseRuleRuleRequiredConditionsNotEqualToOutputReference(this, "not_equal_to");
-  public get notEqualTo() {
-    return this._notEqualTo;
-  }
-  public putNotEqualTo(value: CasesCaseRuleRuleRequiredConditionsNotEqualTo) {
-    this._notEqualTo.internalValue = value;
-  }
-  public resetNotEqualTo() {
-    this._notEqualTo.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get notEqualToInput() {
-    return this._notEqualTo.internalValue;
-  }
-}
-
-export class CasesCaseRuleRuleRequiredConditionsList extends cdktn.ComplexList {
-  public internalValue? : CasesCaseRuleRuleRequiredConditions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CasesCaseRuleRuleRequiredConditionsOutputReference {
-    return new CasesCaseRuleRuleRequiredConditionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return casesCaseRuleRuleHiddenConditionsToHclTerraform(struct);
 }
 export interface CasesCaseRuleRuleRequired {
   /**
@@ -2348,120 +1062,11 @@ export interface CasesCaseRuleRuleRequired {
 }
 
 export function casesCaseRuleRuleRequiredToTerraform(struct?: CasesCaseRuleRuleRequired | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    conditions: cdktn.listMapper(casesCaseRuleRuleRequiredConditionsToTerraform, false)(struct!.conditions),
-    default_value: cdktn.booleanToTerraform(struct!.defaultValue),
-  }
+  return casesCaseRuleRuleHiddenToTerraform(struct);
 }
-
 
 export function casesCaseRuleRuleRequiredToHclTerraform(struct?: CasesCaseRuleRuleRequired | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    conditions: {
-      value: cdktn.listMapperHcl(casesCaseRuleRuleRequiredConditionsToHclTerraform, false)(struct!.conditions),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CasesCaseRuleRuleRequiredConditionsList",
-    },
-    default_value: {
-      value: cdktn.booleanToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesCaseRuleRuleRequiredOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesCaseRuleRuleRequired | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._conditions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditions = this._conditions?.internalValue;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesCaseRuleRuleRequired | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._conditions.internalValue = undefined;
-      this._defaultValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._conditions.internalValue = value.conditions;
-      this._defaultValue = value.defaultValue;
-    }
-  }
-
-  // conditions - computed: true, optional: true, required: false
-  private _conditions = new CasesCaseRuleRuleRequiredConditionsList(this, "conditions", false);
-  public get conditions() {
-    return this._conditions;
-  }
-  public putConditions(value: CasesCaseRuleRuleRequiredConditions[] | cdktn.IResolvable) {
-    this._conditions.internalValue = value;
-  }
-  public resetConditions() {
-    this._conditions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionsInput() {
-    return this._conditions.internalValue;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: boolean | cdktn.IResolvable; 
-  public get defaultValue() {
-    return this.getBooleanAttribute('default_value');
-  }
-  public set defaultValue(value: boolean | cdktn.IResolvable) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
+  return casesCaseRuleRuleHiddenToHclTerraform(struct);
 }
 export interface CasesCaseRuleRule {
   /**
@@ -2485,7 +1090,7 @@ export function casesCaseRuleRuleToTerraform(struct?: CasesCaseRuleRule | cdktn.
   }
   return {
     hidden: casesCaseRuleRuleHiddenToTerraform(struct!.hidden),
-    required: casesCaseRuleRuleRequiredToTerraform(struct!.required),
+    required: casesCaseRuleRuleHiddenToTerraform(struct!.required),
   }
 }
 
@@ -2503,10 +1108,10 @@ export function casesCaseRuleRuleToHclTerraform(struct?: CasesCaseRuleRule | cdk
       storageClassType: "CasesCaseRuleRuleHidden",
     },
     required: {
-      value: casesCaseRuleRuleRequiredToHclTerraform(struct!.required),
+      value: casesCaseRuleRuleHiddenToHclTerraform(struct!.required),
       isBlock: true,
       type: "struct",
-      storageClassType: "CasesCaseRuleRuleRequired",
+      storageClassType: "CasesCaseRuleRuleHidden",
     },
   };
 
@@ -2579,7 +1184,7 @@ export class CasesCaseRuleRuleOutputReference extends cdktn.ComplexObject {
   }
 
   // required - computed: true, optional: true, required: false
-  private _required = new CasesCaseRuleRuleRequiredOutputReference(this, "required");
+  private _required = new CasesCaseRuleRuleHiddenOutputReference(this, "required");
   public get required() {
     return this._required;
   }
@@ -2590,7 +1195,7 @@ export class CasesCaseRuleRuleOutputReference extends cdktn.ComplexObject {
     this._required.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
+  public get requiredInput(): CasesCaseRuleRuleRequired | cdktn.IResolvable | undefined {
     return this._required.internalValue;
   }
 }

@@ -26,70 +26,11 @@ export interface DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInli
 }
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValueToTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToTerraform(struct);
 }
-
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValueToHclTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // date_value - computed: true, optional: false, required: false
-  public get dateValue() {
-    return this.getStringAttribute('date_value');
-  }
-
-  // long_value - computed: true, optional: false, required: false
-  public get longValue() {
-    return this.getNumberAttribute('long_value');
-  }
-
-  // string_list_value - computed: true, optional: false, required: false
-  public get stringListValue() {
-    return this.getListAttribute('string_list_value');
-  }
-
-  // string_value - computed: true, optional: false, required: false
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToHclTerraform(struct);
 }
 export interface DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsCondition {
 }
@@ -151,7 +92,7 @@ export class DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineCo
   }
 
   // value - computed: true, optional: false, required: false
-  private _value = new DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValueOutputReference(this, "value");
+  private _value = new DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueOutputReference(this, "value");
   public get value() {
     return this._value;
   }
@@ -381,339 +322,51 @@ export interface DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPost
 }
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValueToTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToTerraform(struct);
 }
-
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValueToHclTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // date_value - computed: true, optional: false, required: false
-  public get dateValue() {
-    return this.getStringAttribute('date_value');
-  }
-
-  // long_value - computed: true, optional: false, required: false
-  public get longValue() {
-    return this.getNumberAttribute('long_value');
-  }
-
-  // string_list_value - computed: true, optional: false, required: false
-  public get stringListValue() {
-    return this.getListAttribute('string_list_value');
-  }
-
-  // string_value - computed: true, optional: false, required: false
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToHclTerraform(struct);
 }
 export interface DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition {
 }
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionToTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionToTerraform(struct);
 }
-
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionToHclTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // operator - computed: true, optional: false, required: false
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-
-  // value - computed: true, optional: false, required: false
-  private _value = new DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionToHclTerraform(struct);
 }
 export interface DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration {
 }
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationToTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationToHclTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // invocation_condition - computed: true, optional: false, required: false
-  private _invocationCondition = new DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionOutputReference(this, "invocation_condition");
-  public get invocationCondition() {
-    return this._invocationCondition;
-  }
-
-  // lambda_arn - computed: true, optional: false, required: false
-  public get lambdaArn() {
-    return this.getStringAttribute('lambda_arn');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // s3_bucket_name - computed: true, optional: false, required: false
-  public get s3BucketName() {
-    return this.getStringAttribute('s3_bucket_name');
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue {
 }
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValueToTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToTerraform(struct);
 }
-
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValueToHclTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // date_value - computed: true, optional: false, required: false
-  public get dateValue() {
-    return this.getStringAttribute('date_value');
-  }
-
-  // long_value - computed: true, optional: false, required: false
-  public get longValue() {
-    return this.getNumberAttribute('long_value');
-  }
-
-  // string_list_value - computed: true, optional: false, required: false
-  public get stringListValue() {
-    return this.getListAttribute('string_list_value');
-  }
-
-  // string_value - computed: true, optional: false, required: false
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToHclTerraform(struct);
 }
 export interface DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition {
 }
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionToTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionToTerraform(struct);
 }
-
 
 export function dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionToHclTerraform(struct?: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // operator - computed: true, optional: false, required: false
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-
-  // value - computed: true, optional: false, required: false
-  private _value = new DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
+  return dataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionToHclTerraform(struct);
 }
 export interface DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfiguration {
 }
@@ -765,7 +418,7 @@ export class DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtra
   }
 
   // invocation_condition - computed: true, optional: false, required: false
-  private _invocationCondition = new DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionOutputReference(this, "invocation_condition");
+  private _invocationCondition = new DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionOutputReference(this, "invocation_condition");
   public get invocationCondition() {
     return this._invocationCondition;
   }
@@ -841,7 +494,7 @@ export class DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationOutputRe
   }
 
   // post_extraction_hook_configuration - computed: true, optional: false, required: false
-  private _postExtractionHookConfiguration = new DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationOutputReference(this, "post_extraction_hook_configuration");
+  private _postExtractionHookConfiguration = new DataAwsccQbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationOutputReference(this, "post_extraction_hook_configuration");
   public get postExtractionHookConfiguration() {
     return this._postExtractionHookConfiguration;
   }

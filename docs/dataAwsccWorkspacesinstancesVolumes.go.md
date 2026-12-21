@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspacesinstancesVolumes.DataAwsccWorkspacesinstancesVolumes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesinstancesvolumes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/dataawsccworkspacesinstancesvolumes"
 
 dataawsccworkspacesinstancesvolumes.NewDataAwsccWorkspacesinstancesVolumes(scope Construct, id *string, config DataAwsccWorkspacesinstancesVolumesConfig) DataAwsccWorkspacesinstancesVolumes
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWorkspacesinstancesVolumes.DataAwsccWorkspacesinstancesVolumes.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesinstancesvolumes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/dataawsccworkspacesinstancesvolumes"
 
 dataawsccworkspacesinstancesvolumes.DataAwsccWorkspacesinstancesVolumes_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWorkspacesinstancesVolumes.DataAwsccWorkspacesinstancesVolumes.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesinstancesvolumes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/dataawsccworkspacesinstancesvolumes"
 
 dataawsccworkspacesinstancesvolumes.DataAwsccWorkspacesinstancesVolumes_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccworkspacesinstancesvolumes.DataAwsccWorkspacesinstancesVolumes_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWorkspacesinstancesVolumes.DataAwsccWorkspacesinstancesVolumes.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesinstancesvolumes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/dataawsccworkspacesinstancesvolumes"
 
 dataawsccworkspacesinstancesvolumes.DataAwsccWorkspacesinstancesVolumes_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccworkspacesinstancesvolumes.DataAwsccWorkspacesinstancesVolumes_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWorkspacesinstancesVolumes.DataAwsccWorkspacesinstancesVolumes.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesinstancesvolumes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/dataawsccworkspacesinstancesvolumes"
 
 dataawsccworkspacesinstancesvolumes.DataAwsccWorkspacesinstancesVolumes_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWorkspacesinstancesVolumes.DataAwsccWorkspacesinstancesVolumesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccworkspacesinstancesvolumes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspacesinstances/v3/dataawsccworkspacesinstancesvolumes"
 
 &dataawsccworkspacesinstancesvolumes.DataAwsccWorkspacesinstancesVolumesConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderWorkflow.DataAwsccImagebuilderWorkflow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderworkflow"
 
 dataawsccimagebuilderworkflow.NewDataAwsccImagebuilderWorkflow(scope Construct, id *string, config DataAwsccImagebuilderWorkflowConfig) DataAwsccImagebuilderWorkflow
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccImagebuilderWorkflow.DataAwsccImagebuilderWorkflow.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderworkflow"
 
 dataawsccimagebuilderworkflow.DataAwsccImagebuilderWorkflow_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccImagebuilderWorkflow.DataAwsccImagebuilderWorkflow.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderworkflow"
 
 dataawsccimagebuilderworkflow.DataAwsccImagebuilderWorkflow_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccimagebuilderworkflow.DataAwsccImagebuilderWorkflow_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccImagebuilderWorkflow.DataAwsccImagebuilderWorkflow.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderworkflow"
 
 dataawsccimagebuilderworkflow.DataAwsccImagebuilderWorkflow_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccimagebuilderworkflow.DataAwsccImagebuilderWorkflow_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccImagebuilderWorkflow.DataAwsccImagebuilderWorkflow.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderworkflow"
 
 dataawsccimagebuilderworkflow.DataAwsccImagebuilderWorkflow_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderWorkflow.DataAwsccImagebuilderWorkflowConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderworkflow"
 
 &dataawsccimagebuilderworkflow.DataAwsccImagebuilderWorkflowConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccImagebuilderWorkflow.DataAwsccImagebuilderWorkflowLatestVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderworkflow"
 
 &dataawsccimagebuilderworkflow.DataAwsccImagebuilderWorkflowLatestVersion {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuild
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccImagebuilderWorkflow.DataAwsccImagebuilderWorkflowLatestVersionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccimagebuilderworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/dataawsccimagebuilderworkflow"
 
 dataawsccimagebuilderworkflow.NewDataAwsccImagebuilderWorkflowLatestVersionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccImagebuilderWorkflowLatestVersionOutputReference
 ```

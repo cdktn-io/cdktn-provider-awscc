@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchNotificationConstraint.DataAwsccServicecatalogLaunchNotificationConstraint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchnotificationconstraint"
 
 dataawsccservicecataloglaunchnotificationconstraint.NewDataAwsccServicecatalogLaunchNotificationConstraint(scope Construct, id *string, config DataAwsccServicecatalogLaunchNotificationConstraintConfig) DataAwsccServicecatalogLaunchNotificationConstraint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchNotificationConstraint.DataAwsccServicecatalogLaunchNotificationConstraint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchnotificationconstraint"
 
 dataawsccservicecataloglaunchnotificationconstraint.DataAwsccServicecatalogLaunchNotificationConstraint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchNotificationConstraint.DataAwsccServicecatalogLaunchNotificationConstraint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchnotificationconstraint"
 
 dataawsccservicecataloglaunchnotificationconstraint.DataAwsccServicecatalogLaunchNotificationConstraint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicecataloglaunchnotificationconstraint.DataAwsccServicecatalogLaunc
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchNotificationConstraint.DataAwsccServicecatalogLaunchNotificationConstraint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchnotificationconstraint"
 
 dataawsccservicecataloglaunchnotificationconstraint.DataAwsccServicecatalogLaunchNotificationConstraint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicecataloglaunchnotificationconstraint.DataAwsccServicecatalogLaunc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchNotificationConstraint.DataAwsccServicecatalogLaunchNotificationConstraint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchnotificationconstraint"
 
 dataawsccservicecataloglaunchnotificationconstraint.DataAwsccServicecatalogLaunchNotificationConstraint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicecatalogLaunchNotificationConstraint.DataAwsccServicecatalogLaunchNotificationConstraintConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicecataloglaunchnotificationconstraint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalog/v3/dataawsccservicecataloglaunchnotificationconstraint"
 
 &dataawsccservicecataloglaunchnotificationconstraint.DataAwsccServicecatalogLaunchNotificationConstraintConfig {
 	Connection: interface{},

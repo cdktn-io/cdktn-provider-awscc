@@ -944,91 +944,11 @@ export interface CleanroomsMembershipPaymentConfigurationMachineLearningModelInf
 }
 
 export function cleanroomsMembershipPaymentConfigurationMachineLearningModelInferenceToTerraform(struct?: CleanroomsMembershipPaymentConfigurationMachineLearningModelInference | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_responsible: cdktn.booleanToTerraform(struct!.isResponsible),
-  }
+  return cleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct);
 }
-
 
 export function cleanroomsMembershipPaymentConfigurationMachineLearningModelInferenceToHclTerraform(struct?: CleanroomsMembershipPaymentConfigurationMachineLearningModelInference | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_responsible: {
-      value: cdktn.booleanToHclTerraform(struct!.isResponsible),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsMembershipPaymentConfigurationMachineLearningModelInferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CleanroomsMembershipPaymentConfigurationMachineLearningModelInference | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isResponsible !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isResponsible = this._isResponsible;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsMembershipPaymentConfigurationMachineLearningModelInference | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._isResponsible = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._isResponsible = value.isResponsible;
-    }
-  }
-
-  // is_responsible - computed: true, optional: true, required: false
-  private _isResponsible?: boolean | cdktn.IResolvable; 
-  public get isResponsible() {
-    return this.getBooleanAttribute('is_responsible');
-  }
-  public set isResponsible(value: boolean | cdktn.IResolvable) {
-    this._isResponsible = value;
-  }
-  public resetIsResponsible() {
-    this._isResponsible = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isResponsibleInput() {
-    return this._isResponsible;
-  }
+  return cleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct);
 }
 export interface CleanroomsMembershipPaymentConfigurationMachineLearningModelTraining {
   /**
@@ -1038,91 +958,11 @@ export interface CleanroomsMembershipPaymentConfigurationMachineLearningModelTra
 }
 
 export function cleanroomsMembershipPaymentConfigurationMachineLearningModelTrainingToTerraform(struct?: CleanroomsMembershipPaymentConfigurationMachineLearningModelTraining | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_responsible: cdktn.booleanToTerraform(struct!.isResponsible),
-  }
+  return cleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct);
 }
-
 
 export function cleanroomsMembershipPaymentConfigurationMachineLearningModelTrainingToHclTerraform(struct?: CleanroomsMembershipPaymentConfigurationMachineLearningModelTraining | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_responsible: {
-      value: cdktn.booleanToHclTerraform(struct!.isResponsible),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsMembershipPaymentConfigurationMachineLearningModelTrainingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CleanroomsMembershipPaymentConfigurationMachineLearningModelTraining | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isResponsible !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isResponsible = this._isResponsible;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsMembershipPaymentConfigurationMachineLearningModelTraining | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._isResponsible = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._isResponsible = value.isResponsible;
-    }
-  }
-
-  // is_responsible - computed: true, optional: true, required: false
-  private _isResponsible?: boolean | cdktn.IResolvable; 
-  public get isResponsible() {
-    return this.getBooleanAttribute('is_responsible');
-  }
-  public set isResponsible(value: boolean | cdktn.IResolvable) {
-    this._isResponsible = value;
-  }
-  public resetIsResponsible() {
-    this._isResponsible = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isResponsibleInput() {
-    return this._isResponsible;
-  }
+  return cleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct);
 }
 export interface CleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration {
   /**
@@ -1132,91 +972,11 @@ export interface CleanroomsMembershipPaymentConfigurationMachineLearningSyntheti
 }
 
 export function cleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGenerationToTerraform(struct?: CleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_responsible: cdktn.booleanToTerraform(struct!.isResponsible),
-  }
+  return cleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct);
 }
-
 
 export function cleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGenerationToHclTerraform(struct?: CleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_responsible: {
-      value: cdktn.booleanToHclTerraform(struct!.isResponsible),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGenerationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isResponsible !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isResponsible = this._isResponsible;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._isResponsible = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._isResponsible = value.isResponsible;
-    }
-  }
-
-  // is_responsible - computed: true, optional: true, required: false
-  private _isResponsible?: boolean | cdktn.IResolvable; 
-  public get isResponsible() {
-    return this.getBooleanAttribute('is_responsible');
-  }
-  public set isResponsible(value: boolean | cdktn.IResolvable) {
-    this._isResponsible = value;
-  }
-  public resetIsResponsible() {
-    this._isResponsible = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isResponsibleInput() {
-    return this._isResponsible;
-  }
+  return cleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct);
 }
 export interface CleanroomsMembershipPaymentConfigurationMachineLearning {
   /**
@@ -1239,9 +999,9 @@ export function cleanroomsMembershipPaymentConfigurationMachineLearningToTerrafo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    model_inference: cleanroomsMembershipPaymentConfigurationMachineLearningModelInferenceToTerraform(struct!.modelInference),
-    model_training: cleanroomsMembershipPaymentConfigurationMachineLearningModelTrainingToTerraform(struct!.modelTraining),
-    synthetic_data_generation: cleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGenerationToTerraform(struct!.syntheticDataGeneration),
+    model_inference: cleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct!.modelInference),
+    model_training: cleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct!.modelTraining),
+    synthetic_data_generation: cleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct!.syntheticDataGeneration),
   }
 }
 
@@ -1253,22 +1013,22 @@ export function cleanroomsMembershipPaymentConfigurationMachineLearningToHclTerr
   }
   const attrs = {
     model_inference: {
-      value: cleanroomsMembershipPaymentConfigurationMachineLearningModelInferenceToHclTerraform(struct!.modelInference),
+      value: cleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct!.modelInference),
       isBlock: true,
       type: "struct",
-      storageClassType: "CleanroomsMembershipPaymentConfigurationMachineLearningModelInference",
+      storageClassType: "CleanroomsMembershipPaymentConfigurationJobCompute",
     },
     model_training: {
-      value: cleanroomsMembershipPaymentConfigurationMachineLearningModelTrainingToHclTerraform(struct!.modelTraining),
+      value: cleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct!.modelTraining),
       isBlock: true,
       type: "struct",
-      storageClassType: "CleanroomsMembershipPaymentConfigurationMachineLearningModelTraining",
+      storageClassType: "CleanroomsMembershipPaymentConfigurationJobCompute",
     },
     synthetic_data_generation: {
-      value: cleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGenerationToHclTerraform(struct!.syntheticDataGeneration),
+      value: cleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct!.syntheticDataGeneration),
       isBlock: true,
       type: "struct",
-      storageClassType: "CleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration",
+      storageClassType: "CleanroomsMembershipPaymentConfigurationJobCompute",
     },
   };
 
@@ -1331,7 +1091,7 @@ export class CleanroomsMembershipPaymentConfigurationMachineLearningOutputRefere
   }
 
   // model_inference - computed: true, optional: true, required: false
-  private _modelInference = new CleanroomsMembershipPaymentConfigurationMachineLearningModelInferenceOutputReference(this, "model_inference");
+  private _modelInference = new CleanroomsMembershipPaymentConfigurationJobComputeOutputReference(this, "model_inference");
   public get modelInference() {
     return this._modelInference;
   }
@@ -1342,12 +1102,12 @@ export class CleanroomsMembershipPaymentConfigurationMachineLearningOutputRefere
     this._modelInference.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modelInferenceInput() {
+  public get modelInferenceInput(): CleanroomsMembershipPaymentConfigurationMachineLearningModelInference | cdktn.IResolvable | undefined {
     return this._modelInference.internalValue;
   }
 
   // model_training - computed: true, optional: true, required: false
-  private _modelTraining = new CleanroomsMembershipPaymentConfigurationMachineLearningModelTrainingOutputReference(this, "model_training");
+  private _modelTraining = new CleanroomsMembershipPaymentConfigurationJobComputeOutputReference(this, "model_training");
   public get modelTraining() {
     return this._modelTraining;
   }
@@ -1358,12 +1118,12 @@ export class CleanroomsMembershipPaymentConfigurationMachineLearningOutputRefere
     this._modelTraining.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modelTrainingInput() {
+  public get modelTrainingInput(): CleanroomsMembershipPaymentConfigurationMachineLearningModelTraining | cdktn.IResolvable | undefined {
     return this._modelTraining.internalValue;
   }
 
   // synthetic_data_generation - computed: true, optional: true, required: false
-  private _syntheticDataGeneration = new CleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGenerationOutputReference(this, "synthetic_data_generation");
+  private _syntheticDataGeneration = new CleanroomsMembershipPaymentConfigurationJobComputeOutputReference(this, "synthetic_data_generation");
   public get syntheticDataGeneration() {
     return this._syntheticDataGeneration;
   }
@@ -1374,7 +1134,7 @@ export class CleanroomsMembershipPaymentConfigurationMachineLearningOutputRefere
     this._syntheticDataGeneration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get syntheticDataGenerationInput() {
+  public get syntheticDataGenerationInput(): CleanroomsMembershipPaymentConfigurationMachineLearningSyntheticDataGeneration | cdktn.IResolvable | undefined {
     return this._syntheticDataGeneration.internalValue;
   }
 }
@@ -1386,91 +1146,11 @@ export interface CleanroomsMembershipPaymentConfigurationQueryCompute {
 }
 
 export function cleanroomsMembershipPaymentConfigurationQueryComputeToTerraform(struct?: CleanroomsMembershipPaymentConfigurationQueryCompute | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_responsible: cdktn.booleanToTerraform(struct!.isResponsible),
-  }
+  return cleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct);
 }
-
 
 export function cleanroomsMembershipPaymentConfigurationQueryComputeToHclTerraform(struct?: CleanroomsMembershipPaymentConfigurationQueryCompute | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_responsible: {
-      value: cdktn.booleanToHclTerraform(struct!.isResponsible),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsMembershipPaymentConfigurationQueryComputeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CleanroomsMembershipPaymentConfigurationQueryCompute | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isResponsible !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isResponsible = this._isResponsible;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsMembershipPaymentConfigurationQueryCompute | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._isResponsible = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._isResponsible = value.isResponsible;
-    }
-  }
-
-  // is_responsible - computed: true, optional: true, required: false
-  private _isResponsible?: boolean | cdktn.IResolvable; 
-  public get isResponsible() {
-    return this.getBooleanAttribute('is_responsible');
-  }
-  public set isResponsible(value: boolean | cdktn.IResolvable) {
-    this._isResponsible = value;
-  }
-  public resetIsResponsible() {
-    this._isResponsible = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isResponsibleInput() {
-    return this._isResponsible;
-  }
+  return cleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct);
 }
 export interface CleanroomsMembershipPaymentConfiguration {
   /**
@@ -1495,7 +1175,7 @@ export function cleanroomsMembershipPaymentConfigurationToTerraform(struct?: Cle
   return {
     job_compute: cleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct!.jobCompute),
     machine_learning: cleanroomsMembershipPaymentConfigurationMachineLearningToTerraform(struct!.machineLearning),
-    query_compute: cleanroomsMembershipPaymentConfigurationQueryComputeToTerraform(struct!.queryCompute),
+    query_compute: cleanroomsMembershipPaymentConfigurationJobComputeToTerraform(struct!.queryCompute),
   }
 }
 
@@ -1519,10 +1199,10 @@ export function cleanroomsMembershipPaymentConfigurationToHclTerraform(struct?: 
       storageClassType: "CleanroomsMembershipPaymentConfigurationMachineLearning",
     },
     query_compute: {
-      value: cleanroomsMembershipPaymentConfigurationQueryComputeToHclTerraform(struct!.queryCompute),
+      value: cleanroomsMembershipPaymentConfigurationJobComputeToHclTerraform(struct!.queryCompute),
       isBlock: true,
       type: "struct",
-      storageClassType: "CleanroomsMembershipPaymentConfigurationQueryCompute",
+      storageClassType: "CleanroomsMembershipPaymentConfigurationJobCompute",
     },
   };
 
@@ -1617,7 +1297,7 @@ export class CleanroomsMembershipPaymentConfigurationOutputReference extends cdk
   }
 
   // query_compute - computed: true, optional: true, required: false
-  private _queryCompute = new CleanroomsMembershipPaymentConfigurationQueryComputeOutputReference(this, "query_compute");
+  private _queryCompute = new CleanroomsMembershipPaymentConfigurationJobComputeOutputReference(this, "query_compute");
   public get queryCompute() {
     return this._queryCompute;
   }
@@ -1628,7 +1308,7 @@ export class CleanroomsMembershipPaymentConfigurationOutputReference extends cdk
     this._queryCompute.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get queryComputeInput() {
+  public get queryComputeInput(): CleanroomsMembershipPaymentConfigurationQueryCompute | cdktn.IResolvable | undefined {
     return this._queryCompute.internalValue;
   }
 }

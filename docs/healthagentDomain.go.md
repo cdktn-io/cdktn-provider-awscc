@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdomain"
 
 healthagentdomain.NewHealthagentDomain(scope Construct, id *string, config HealthagentDomainConfig) HealthagentDomain
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdomain"
 
 healthagentdomain.HealthagentDomain_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdomain"
 
 healthagentdomain.HealthagentDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ healthagentdomain.HealthagentDomain_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomain.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdomain"
 
 healthagentdomain.HealthagentDomain_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ healthagentdomain.HealthagentDomain_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdomain"
 
 healthagentdomain.HealthagentDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -854,7 +854,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdomain"
 
 &healthagentdomain.HealthagentDomainConfig {
 	Connection: interface{},
@@ -988,7 +988,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainEncryptionContext.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdomain"
 
 &healthagentdomain.HealthagentDomainEncryptionContext {
 
@@ -1001,7 +1001,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdomain"
 
 &healthagentdomain.HealthagentDomainTags {
 	Key: *string,
@@ -1049,7 +1049,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainEncryptionContextOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdomain"
 
 healthagentdomain.NewHealthagentDomainEncryptionContextOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) HealthagentDomainEncryptionContextOutputReference
 ```
@@ -1309,7 +1309,7 @@ func InternalValue() HealthagentDomainEncryptionContext
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdomain"
 
 healthagentdomain.NewHealthagentDomainTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) HealthagentDomainTagsList
 ```
@@ -1469,7 +1469,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/healthagentdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdomain"
 
 healthagentdomain.NewHealthagentDomainTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) HealthagentDomainTagsOutputReference
 ```

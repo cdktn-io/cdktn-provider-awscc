@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerGrant.LicensemanagerGrant.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagergrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagergrant"
 
 licensemanagergrant.NewLicensemanagerGrant(scope Construct, id *string, config LicensemanagerGrantConfig) LicensemanagerGrant
 ```
@@ -497,7 +497,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.licensemanagerGrant.LicensemanagerGrant.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagergrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagergrant"
 
 licensemanagergrant.LicensemanagerGrant_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.licensemanagerGrant.LicensemanagerGrant.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagergrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagergrant"
 
 licensemanagergrant.LicensemanagerGrant_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ licensemanagergrant.LicensemanagerGrant_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.licensemanagerGrant.LicensemanagerGrant.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagergrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagergrant"
 
 licensemanagergrant.LicensemanagerGrant_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ licensemanagergrant.LicensemanagerGrant_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.licensemanagerGrant.LicensemanagerGrant.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagergrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagergrant"
 
 licensemanagergrant.LicensemanagerGrant_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -973,7 +973,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerGrant.LicensemanagerGrantConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagergrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagergrant"
 
 &licensemanagergrant.LicensemanagerGrantConfig {
 	Connection: interface{},
@@ -1181,7 +1181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.licensemanagerGrant.LicensemanagerGrantTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagergrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagergrant"
 
 &licensemanagergrant.LicensemanagerGrantTags {
 	Key: *string,
@@ -1233,7 +1233,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerGrant.LicensemanagerGrantTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagergrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagergrant"
 
 licensemanagergrant.NewLicensemanagerGrantTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LicensemanagerGrantTagsList
 ```
@@ -1393,7 +1393,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.licensemanagerGrant.LicensemanagerGrantTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/licensemanagergrant"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/licensemanager/v3/licensemanagergrant"
 
 licensemanagergrant.NewLicensemanagerGrantTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LicensemanagerGrantTagsOutputReference
 ```

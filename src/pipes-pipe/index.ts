@@ -81,149 +81,11 @@ export interface PipesPipeEnrichmentParametersHttpParameters {
 }
 
 export function pipesPipeEnrichmentParametersHttpParametersToTerraform(struct?: PipesPipeEnrichmentParametersHttpParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_parameters: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.headerParameters),
-    path_parameter_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.pathParameterValues),
-    query_string_parameters: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.queryStringParameters),
-  }
+  return pipesPipeTargetParametersHttpParametersToTerraform(struct);
 }
-
 
 export function pipesPipeEnrichmentParametersHttpParametersToHclTerraform(struct?: PipesPipeEnrichmentParametersHttpParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_parameters: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.headerParameters),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    path_parameter_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.pathParameterValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    query_string_parameters: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.queryStringParameters),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeEnrichmentParametersHttpParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PipesPipeEnrichmentParametersHttpParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerParameters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerParameters = this._headerParameters;
-    }
-    if (this._pathParameterValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pathParameterValues = this._pathParameterValues;
-    }
-    if (this._queryStringParameters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.queryStringParameters = this._queryStringParameters;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeEnrichmentParametersHttpParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerParameters = undefined;
-      this._pathParameterValues = undefined;
-      this._queryStringParameters = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerParameters = value.headerParameters;
-      this._pathParameterValues = value.pathParameterValues;
-      this._queryStringParameters = value.queryStringParameters;
-    }
-  }
-
-  // header_parameters - computed: true, optional: true, required: false
-  private _headerParameters?: { [key: string]: string }; 
-  public get headerParameters() {
-    return this.getStringMapAttribute('header_parameters');
-  }
-  public set headerParameters(value: { [key: string]: string }) {
-    this._headerParameters = value;
-  }
-  public resetHeaderParameters() {
-    this._headerParameters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerParametersInput() {
-    return this._headerParameters;
-  }
-
-  // path_parameter_values - computed: true, optional: true, required: false
-  private _pathParameterValues?: string[]; 
-  public get pathParameterValues() {
-    return this.getListAttribute('path_parameter_values');
-  }
-  public set pathParameterValues(value: string[]) {
-    this._pathParameterValues = value;
-  }
-  public resetPathParameterValues() {
-    this._pathParameterValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathParameterValuesInput() {
-    return this._pathParameterValues;
-  }
-
-  // query_string_parameters - computed: true, optional: true, required: false
-  private _queryStringParameters?: { [key: string]: string }; 
-  public get queryStringParameters() {
-    return this.getStringMapAttribute('query_string_parameters');
-  }
-  public set queryStringParameters(value: { [key: string]: string }) {
-    this._queryStringParameters = value;
-  }
-  public resetQueryStringParameters() {
-    this._queryStringParameters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryStringParametersInput() {
-    return this._queryStringParameters;
-  }
+  return pipesPipeTargetParametersHttpParametersToHclTerraform(struct);
 }
 export interface PipesPipeEnrichmentParameters {
   /**
@@ -242,7 +104,7 @@ export function pipesPipeEnrichmentParametersToTerraform(struct?: PipesPipeEnric
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    http_parameters: pipesPipeEnrichmentParametersHttpParametersToTerraform(struct!.httpParameters),
+    http_parameters: pipesPipeTargetParametersHttpParametersToTerraform(struct!.httpParameters),
     input_template: cdktn.stringToTerraform(struct!.inputTemplate),
   }
 }
@@ -255,10 +117,10 @@ export function pipesPipeEnrichmentParametersToHclTerraform(struct?: PipesPipeEn
   }
   const attrs = {
     http_parameters: {
-      value: pipesPipeEnrichmentParametersHttpParametersToHclTerraform(struct!.httpParameters),
+      value: pipesPipeTargetParametersHttpParametersToHclTerraform(struct!.httpParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "PipesPipeEnrichmentParametersHttpParameters",
+      storageClassType: "PipesPipeTargetParametersHttpParameters",
     },
     input_template: {
       value: cdktn.stringToHclTerraform(struct!.inputTemplate),
@@ -321,7 +183,7 @@ export class PipesPipeEnrichmentParametersOutputReference extends cdktn.ComplexO
   }
 
   // http_parameters - computed: true, optional: true, required: false
-  private _httpParameters = new PipesPipeEnrichmentParametersHttpParametersOutputReference(this, "http_parameters");
+  private _httpParameters = new PipesPipeTargetParametersHttpParametersOutputReference(this, "http_parameters");
   public get httpParameters() {
     return this._httpParameters;
   }
@@ -332,7 +194,7 @@ export class PipesPipeEnrichmentParametersOutputReference extends cdktn.ComplexO
     this._httpParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get httpParametersInput() {
+  public get httpParametersInput(): PipesPipeEnrichmentParametersHttpParameters | cdktn.IResolvable | undefined {
     return this._httpParameters.internalValue;
   }
 
@@ -1256,91 +1118,11 @@ export interface PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConf
 }
 
 export function pipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfigToTerraform(struct?: PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-  }
+  return pipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigToTerraform(struct);
 }
-
 
 export function pipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfigToHclTerraform(struct?: PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arn = value.arn;
-    }
-  }
-
-  // arn - computed: true, optional: true, required: false
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  public resetArn() {
-    this._arn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
+  return pipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigToHclTerraform(struct);
 }
 export interface PipesPipeSourceParametersDynamoDbStreamParameters {
   /**
@@ -1384,7 +1166,7 @@ export function pipesPipeSourceParametersDynamoDbStreamParametersToTerraform(str
   }
   return {
     batch_size: cdktn.numberToTerraform(struct!.batchSize),
-    dead_letter_config: pipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfigToTerraform(struct!.deadLetterConfig),
+    dead_letter_config: pipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigToTerraform(struct!.deadLetterConfig),
     maximum_batching_window_in_seconds: cdktn.numberToTerraform(struct!.maximumBatchingWindowInSeconds),
     maximum_record_age_in_seconds: cdktn.numberToTerraform(struct!.maximumRecordAgeInSeconds),
     maximum_retry_attempts: cdktn.numberToTerraform(struct!.maximumRetryAttempts),
@@ -1408,10 +1190,10 @@ export function pipesPipeSourceParametersDynamoDbStreamParametersToHclTerraform(
       storageClassType: "number",
     },
     dead_letter_config: {
-      value: pipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfigToHclTerraform(struct!.deadLetterConfig),
+      value: pipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigToHclTerraform(struct!.deadLetterConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig",
+      storageClassType: "PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig",
     },
     maximum_batching_window_in_seconds: {
       value: cdktn.numberToHclTerraform(struct!.maximumBatchingWindowInSeconds),
@@ -1556,7 +1338,7 @@ export class PipesPipeSourceParametersDynamoDbStreamParametersOutputReference ex
   }
 
   // dead_letter_config - computed: true, optional: true, required: false
-  private _deadLetterConfig = new PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfigOutputReference(this, "dead_letter_config");
+  private _deadLetterConfig = new PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference(this, "dead_letter_config");
   public get deadLetterConfig() {
     return this._deadLetterConfig;
   }
@@ -1567,7 +1349,7 @@ export class PipesPipeSourceParametersDynamoDbStreamParametersOutputReference ex
     this._deadLetterConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deadLetterConfigInput() {
+  public get deadLetterConfigInput(): PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig | cdktn.IResolvable | undefined {
     return this._deadLetterConfig.internalValue;
   }
 
@@ -2729,91 +2511,11 @@ export interface PipesPipeSourceParametersRabbitMqBrokerParametersCredentials {
 }
 
 export function pipesPipeSourceParametersRabbitMqBrokerParametersCredentialsToTerraform(struct?: PipesPipeSourceParametersRabbitMqBrokerParametersCredentials | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    basic_auth: cdktn.stringToTerraform(struct!.basicAuth),
-  }
+  return pipesPipeSourceParametersActiveMqBrokerParametersCredentialsToTerraform(struct);
 }
-
 
 export function pipesPipeSourceParametersRabbitMqBrokerParametersCredentialsToHclTerraform(struct?: PipesPipeSourceParametersRabbitMqBrokerParametersCredentials | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    basic_auth: {
-      value: cdktn.stringToHclTerraform(struct!.basicAuth),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeSourceParametersRabbitMqBrokerParametersCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PipesPipeSourceParametersRabbitMqBrokerParametersCredentials | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._basicAuth !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.basicAuth = this._basicAuth;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeSourceParametersRabbitMqBrokerParametersCredentials | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._basicAuth = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._basicAuth = value.basicAuth;
-    }
-  }
-
-  // basic_auth - computed: true, optional: true, required: false
-  private _basicAuth?: string; 
-  public get basicAuth() {
-    return this.getStringAttribute('basic_auth');
-  }
-  public set basicAuth(value: string) {
-    this._basicAuth = value;
-  }
-  public resetBasicAuth() {
-    this._basicAuth = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get basicAuthInput() {
-    return this._basicAuth;
-  }
+  return pipesPipeSourceParametersActiveMqBrokerParametersCredentialsToHclTerraform(struct);
 }
 export interface PipesPipeSourceParametersRabbitMqBrokerParameters {
   /**
@@ -2845,7 +2547,7 @@ export function pipesPipeSourceParametersRabbitMqBrokerParametersToTerraform(str
   }
   return {
     batch_size: cdktn.numberToTerraform(struct!.batchSize),
-    credentials: pipesPipeSourceParametersRabbitMqBrokerParametersCredentialsToTerraform(struct!.credentials),
+    credentials: pipesPipeSourceParametersActiveMqBrokerParametersCredentialsToTerraform(struct!.credentials),
     maximum_batching_window_in_seconds: cdktn.numberToTerraform(struct!.maximumBatchingWindowInSeconds),
     queue_name: cdktn.stringToTerraform(struct!.queueName),
     virtual_host: cdktn.stringToTerraform(struct!.virtualHost),
@@ -2866,10 +2568,10 @@ export function pipesPipeSourceParametersRabbitMqBrokerParametersToHclTerraform(
       storageClassType: "number",
     },
     credentials: {
-      value: pipesPipeSourceParametersRabbitMqBrokerParametersCredentialsToHclTerraform(struct!.credentials),
+      value: pipesPipeSourceParametersActiveMqBrokerParametersCredentialsToHclTerraform(struct!.credentials),
       isBlock: true,
       type: "struct",
-      storageClassType: "PipesPipeSourceParametersRabbitMqBrokerParametersCredentials",
+      storageClassType: "PipesPipeSourceParametersActiveMqBrokerParametersCredentials",
     },
     maximum_batching_window_in_seconds: {
       value: cdktn.numberToHclTerraform(struct!.maximumBatchingWindowInSeconds),
@@ -2978,7 +2680,7 @@ export class PipesPipeSourceParametersRabbitMqBrokerParametersOutputReference ex
   }
 
   // credentials - computed: true, optional: true, required: false
-  private _credentials = new PipesPipeSourceParametersRabbitMqBrokerParametersCredentialsOutputReference(this, "credentials");
+  private _credentials = new PipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference(this, "credentials");
   public get credentials() {
     return this._credentials;
   }
@@ -2989,7 +2691,7 @@ export class PipesPipeSourceParametersRabbitMqBrokerParametersOutputReference ex
     this._credentials.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get credentialsInput() {
+  public get credentialsInput(): PipesPipeSourceParametersRabbitMqBrokerParametersCredentials | cdktn.IResolvable | undefined {
     return this._credentials.internalValue;
   }
 
@@ -5880,142 +5582,11 @@ export interface PipesPipeTargetParametersEcsTaskParametersOverridesContainerOve
 }
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentToTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironment | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToTerraform(struct);
 }
-
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentToHclTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironment | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironment | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironment | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentList extends cdktn.ComplexList {
-  public internalValue? : PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironment[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentOutputReference {
-    return new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToHclTerraform(struct);
 }
 export interface PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFiles {
   /**
@@ -6029,142 +5600,11 @@ export interface PipesPipeTargetParametersEcsTaskParametersOverridesContainerOve
 }
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFilesToTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFiles | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsToTerraform(struct);
 }
-
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFilesToHclTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFiles | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFilesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFiles | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFiles | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFilesList extends cdktn.ComplexList {
-  public internalValue? : PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFiles[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFilesOutputReference {
-    return new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFilesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsToHclTerraform(struct);
 }
 export interface PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirements {
   /**
@@ -6178,142 +5618,11 @@ export interface PipesPipeTargetParametersEcsTaskParametersOverridesContainerOve
 }
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirementsToTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirements | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsToTerraform(struct);
 }
-
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirementsToHclTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirements | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirementsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirements | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirements | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirementsList extends cdktn.ComplexList {
-  public internalValue? : PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirements[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirementsOutputReference {
-    return new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirementsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsToHclTerraform(struct);
 }
 export interface PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides {
   /**
@@ -6358,12 +5667,12 @@ export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOver
   return {
     command: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.command),
     cpu: cdktn.numberToTerraform(struct!.cpu),
-    environment: cdktn.listMapper(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentToTerraform, false)(struct!.environment),
-    environment_files: cdktn.listMapper(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFilesToTerraform, false)(struct!.environmentFiles),
+    environment: cdktn.listMapper(pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToTerraform, false)(struct!.environment),
+    environment_files: cdktn.listMapper(pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsToTerraform, false)(struct!.environmentFiles),
     memory: cdktn.numberToTerraform(struct!.memory),
     memory_reservation: cdktn.numberToTerraform(struct!.memoryReservation),
     name: cdktn.stringToTerraform(struct!.name),
-    resource_requirements: cdktn.listMapper(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirementsToTerraform, false)(struct!.resourceRequirements),
+    resource_requirements: cdktn.listMapper(pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsToTerraform, false)(struct!.resourceRequirements),
   }
 }
 
@@ -6387,16 +5696,16 @@ export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOver
       storageClassType: "number",
     },
     environment: {
-      value: cdktn.listMapperHcl(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentToHclTerraform, false)(struct!.environment),
+      value: cdktn.listMapperHcl(pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToHclTerraform, false)(struct!.environment),
       isBlock: true,
       type: "list",
-      storageClassType: "PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentList",
+      storageClassType: "PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList",
     },
     environment_files: {
-      value: cdktn.listMapperHcl(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFilesToHclTerraform, false)(struct!.environmentFiles),
+      value: cdktn.listMapperHcl(pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsToHclTerraform, false)(struct!.environmentFiles),
       isBlock: true,
       type: "list",
-      storageClassType: "PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFilesList",
+      storageClassType: "PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList",
     },
     memory: {
       value: cdktn.numberToHclTerraform(struct!.memory),
@@ -6417,10 +5726,10 @@ export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOver
       storageClassType: "string",
     },
     resource_requirements: {
-      value: cdktn.listMapperHcl(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirementsToHclTerraform, false)(struct!.resourceRequirements),
+      value: cdktn.listMapperHcl(pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsToHclTerraform, false)(struct!.resourceRequirements),
       isBlock: true,
       type: "list",
-      storageClassType: "PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirementsList",
+      storageClassType: "PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList",
     },
   };
 
@@ -6547,7 +5856,7 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrid
   }
 
   // environment - computed: true, optional: true, required: false
-  private _environment = new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentList(this, "environment", false);
+  private _environment = new PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList(this, "environment", false);
   public get environment() {
     return this._environment;
   }
@@ -6558,12 +5867,12 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrid
     this._environment.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get environmentInput() {
+  public get environmentInput(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironment[] | cdktn.IResolvable | undefined {
     return this._environment.internalValue;
   }
 
   // environment_files - computed: true, optional: true, required: false
-  private _environmentFiles = new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFilesList(this, "environment_files", false);
+  private _environmentFiles = new PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList(this, "environment_files", false);
   public get environmentFiles() {
     return this._environmentFiles;
   }
@@ -6574,7 +5883,7 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrid
     this._environmentFiles.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get environmentFilesInput() {
+  public get environmentFilesInput(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFiles[] | cdktn.IResolvable | undefined {
     return this._environmentFiles.internalValue;
   }
 
@@ -6627,7 +5936,7 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrid
   }
 
   // resource_requirements - computed: true, optional: true, required: false
-  private _resourceRequirements = new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirementsList(this, "resource_requirements", false);
+  private _resourceRequirements = new PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList(this, "resource_requirements", false);
   public get resourceRequirements() {
     return this._resourceRequirements;
   }
@@ -6638,7 +5947,7 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrid
     this._resourceRequirements.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceRequirementsInput() {
+  public get resourceRequirementsInput(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirements[] | cdktn.IResolvable | undefined {
     return this._resourceRequirements.internalValue;
   }
 }
@@ -9055,142 +8364,11 @@ export interface PipesPipeTargetParametersSageMakerPipelineParametersPipelinePar
 }
 
 export function pipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStructToTerraform(struct?: PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToTerraform(struct);
 }
-
 
 export function pipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStructToHclTerraform(struct?: PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStructList extends cdktn.ComplexList {
-  public internalValue? : PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStructOutputReference {
-    return new PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToHclTerraform(struct);
 }
 export interface PipesPipeTargetParametersSageMakerPipelineParameters {
   /**
@@ -9205,7 +8383,7 @@ export function pipesPipeTargetParametersSageMakerPipelineParametersToTerraform(
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    pipeline_parameter_list: cdktn.listMapper(pipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStructToTerraform, false)(struct!.pipelineParameterList),
+    pipeline_parameter_list: cdktn.listMapper(pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToTerraform, false)(struct!.pipelineParameterList),
   }
 }
 
@@ -9217,10 +8395,10 @@ export function pipesPipeTargetParametersSageMakerPipelineParametersToHclTerrafo
   }
   const attrs = {
     pipeline_parameter_list: {
-      value: cdktn.listMapperHcl(pipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStructToHclTerraform, false)(struct!.pipelineParameterList),
+      value: cdktn.listMapperHcl(pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToHclTerraform, false)(struct!.pipelineParameterList),
       isBlock: true,
       type: "list",
-      storageClassType: "PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStructList",
+      storageClassType: "PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList",
     },
   };
 
@@ -9271,7 +8449,7 @@ export class PipesPipeTargetParametersSageMakerPipelineParametersOutputReference
   }
 
   // pipeline_parameter_list - computed: true, optional: true, required: false
-  private _pipelineParameterList = new PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStructList(this, "pipeline_parameter_list", false);
+  private _pipelineParameterList = new PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList(this, "pipeline_parameter_list", false);
   public get pipelineParameterList() {
     return this._pipelineParameterList;
   }
@@ -9282,7 +8460,7 @@ export class PipesPipeTargetParametersSageMakerPipelineParametersOutputReference
     this._pipelineParameterList.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pipelineParameterListInput() {
+  public get pipelineParameterListInput(): PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStruct[] | cdktn.IResolvable | undefined {
     return this._pipelineParameterList.internalValue;
   }
 }
@@ -9421,91 +8599,11 @@ export interface PipesPipeTargetParametersStepFunctionStateMachineParameters {
 }
 
 export function pipesPipeTargetParametersStepFunctionStateMachineParametersToTerraform(struct?: PipesPipeTargetParametersStepFunctionStateMachineParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    invocation_type: cdktn.stringToTerraform(struct!.invocationType),
-  }
+  return pipesPipeTargetParametersLambdaFunctionParametersToTerraform(struct);
 }
-
 
 export function pipesPipeTargetParametersStepFunctionStateMachineParametersToHclTerraform(struct?: PipesPipeTargetParametersStepFunctionStateMachineParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    invocation_type: {
-      value: cdktn.stringToHclTerraform(struct!.invocationType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeTargetParametersStepFunctionStateMachineParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PipesPipeTargetParametersStepFunctionStateMachineParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._invocationType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invocationType = this._invocationType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeTargetParametersStepFunctionStateMachineParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._invocationType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._invocationType = value.invocationType;
-    }
-  }
-
-  // invocation_type - computed: true, optional: true, required: false
-  private _invocationType?: string; 
-  public get invocationType() {
-    return this.getStringAttribute('invocation_type');
-  }
-  public set invocationType(value: string) {
-    this._invocationType = value;
-  }
-  public resetInvocationType() {
-    this._invocationType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invocationTypeInput() {
-    return this._invocationType;
-  }
+  return pipesPipeTargetParametersLambdaFunctionParametersToHclTerraform(struct);
 }
 export interface PipesPipeTargetParametersTimestreamParametersDimensionMappings {
   /**
@@ -10599,7 +9697,7 @@ export function pipesPipeTargetParametersToTerraform(struct?: PipesPipeTargetPar
     redshift_data_parameters: pipesPipeTargetParametersRedshiftDataParametersToTerraform(struct!.redshiftDataParameters),
     sage_maker_pipeline_parameters: pipesPipeTargetParametersSageMakerPipelineParametersToTerraform(struct!.sageMakerPipelineParameters),
     sqs_queue_parameters: pipesPipeTargetParametersSqsQueueParametersToTerraform(struct!.sqsQueueParameters),
-    step_function_state_machine_parameters: pipesPipeTargetParametersStepFunctionStateMachineParametersToTerraform(struct!.stepFunctionStateMachineParameters),
+    step_function_state_machine_parameters: pipesPipeTargetParametersLambdaFunctionParametersToTerraform(struct!.stepFunctionStateMachineParameters),
     timestream_parameters: pipesPipeTargetParametersTimestreamParametersToTerraform(struct!.timestreamParameters),
   }
 }
@@ -10678,10 +9776,10 @@ export function pipesPipeTargetParametersToHclTerraform(struct?: PipesPipeTarget
       storageClassType: "PipesPipeTargetParametersSqsQueueParameters",
     },
     step_function_state_machine_parameters: {
-      value: pipesPipeTargetParametersStepFunctionStateMachineParametersToHclTerraform(struct!.stepFunctionStateMachineParameters),
+      value: pipesPipeTargetParametersLambdaFunctionParametersToHclTerraform(struct!.stepFunctionStateMachineParameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "PipesPipeTargetParametersStepFunctionStateMachineParameters",
+      storageClassType: "PipesPipeTargetParametersLambdaFunctionParameters",
     },
     timestream_parameters: {
       value: pipesPipeTargetParametersTimestreamParametersToHclTerraform(struct!.timestreamParameters),
@@ -10986,7 +10084,7 @@ export class PipesPipeTargetParametersOutputReference extends cdktn.ComplexObjec
   }
 
   // step_function_state_machine_parameters - computed: true, optional: true, required: false
-  private _stepFunctionStateMachineParameters = new PipesPipeTargetParametersStepFunctionStateMachineParametersOutputReference(this, "step_function_state_machine_parameters");
+  private _stepFunctionStateMachineParameters = new PipesPipeTargetParametersLambdaFunctionParametersOutputReference(this, "step_function_state_machine_parameters");
   public get stepFunctionStateMachineParameters() {
     return this._stepFunctionStateMachineParameters;
   }
@@ -10997,7 +10095,7 @@ export class PipesPipeTargetParametersOutputReference extends cdktn.ComplexObjec
     this._stepFunctionStateMachineParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stepFunctionStateMachineParametersInput() {
+  public get stepFunctionStateMachineParametersInput(): PipesPipeTargetParametersStepFunctionStateMachineParameters | cdktn.IResolvable | undefined {
     return this._stepFunctionStateMachineParameters.internalValue;
   }
 

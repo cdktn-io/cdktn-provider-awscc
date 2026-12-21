@@ -596,120 +596,11 @@ export interface CodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZone
 }
 
 export function codedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZoneToTerraform(struct?: CodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZone | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return codedeployDeploymentConfigMinimumHealthyHostsToTerraform(struct);
 }
-
 
 export function codedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZoneToHclTerraform(struct?: CodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZone | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZoneOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZone | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZone | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return codedeployDeploymentConfigMinimumHealthyHostsToHclTerraform(struct);
 }
 export interface CodedeployDeploymentConfigZonalConfig {
   /**
@@ -733,7 +624,7 @@ export function codedeployDeploymentConfigZonalConfigToTerraform(struct?: Codede
   }
   return {
     first_zone_monitor_duration_in_seconds: cdktn.numberToTerraform(struct!.firstZoneMonitorDurationInSeconds),
-    minimum_healthy_hosts_per_zone: codedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZoneToTerraform(struct!.minimumHealthyHostsPerZone),
+    minimum_healthy_hosts_per_zone: codedeployDeploymentConfigMinimumHealthyHostsToTerraform(struct!.minimumHealthyHostsPerZone),
     monitor_duration_in_seconds: cdktn.numberToTerraform(struct!.monitorDurationInSeconds),
   }
 }
@@ -752,10 +643,10 @@ export function codedeployDeploymentConfigZonalConfigToHclTerraform(struct?: Cod
       storageClassType: "number",
     },
     minimum_healthy_hosts_per_zone: {
-      value: codedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZoneToHclTerraform(struct!.minimumHealthyHostsPerZone),
+      value: codedeployDeploymentConfigMinimumHealthyHostsToHclTerraform(struct!.minimumHealthyHostsPerZone),
       isBlock: true,
       type: "struct",
-      storageClassType: "CodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZone",
+      storageClassType: "CodedeployDeploymentConfigMinimumHealthyHosts",
     },
     monitor_duration_in_seconds: {
       value: cdktn.numberToHclTerraform(struct!.monitorDurationInSeconds),
@@ -840,7 +731,7 @@ export class CodedeployDeploymentConfigZonalConfigOutputReference extends cdktn.
   }
 
   // minimum_healthy_hosts_per_zone - computed: true, optional: true, required: false
-  private _minimumHealthyHostsPerZone = new CodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZoneOutputReference(this, "minimum_healthy_hosts_per_zone");
+  private _minimumHealthyHostsPerZone = new CodedeployDeploymentConfigMinimumHealthyHostsOutputReference(this, "minimum_healthy_hosts_per_zone");
   public get minimumHealthyHostsPerZone() {
     return this._minimumHealthyHostsPerZone;
   }
@@ -851,7 +742,7 @@ export class CodedeployDeploymentConfigZonalConfigOutputReference extends cdktn.
     this._minimumHealthyHostsPerZone.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get minimumHealthyHostsPerZoneInput() {
+  public get minimumHealthyHostsPerZoneInput(): CodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZone | cdktn.IResolvable | undefined {
     return this._minimumHealthyHostsPerZone.internalValue;
   }
 

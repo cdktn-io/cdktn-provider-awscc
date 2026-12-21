@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbMultiRegionClusters.DataAwsccMemorydbMultiRegionClusters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbmultiregionclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbmultiregionclusters"
 
 dataawsccmemorydbmultiregionclusters.NewDataAwsccMemorydbMultiRegionClusters(scope Construct, id *string, config DataAwsccMemorydbMultiRegionClustersConfig) DataAwsccMemorydbMultiRegionClusters
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMemorydbMultiRegionClusters.DataAwsccMemorydbMultiRegionClusters.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbmultiregionclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbmultiregionclusters"
 
 dataawsccmemorydbmultiregionclusters.DataAwsccMemorydbMultiRegionClusters_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMemorydbMultiRegionClusters.DataAwsccMemorydbMultiRegionClusters.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbmultiregionclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbmultiregionclusters"
 
 dataawsccmemorydbmultiregionclusters.DataAwsccMemorydbMultiRegionClusters_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmemorydbmultiregionclusters.DataAwsccMemorydbMultiRegionClusters_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMemorydbMultiRegionClusters.DataAwsccMemorydbMultiRegionClusters.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbmultiregionclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbmultiregionclusters"
 
 dataawsccmemorydbmultiregionclusters.DataAwsccMemorydbMultiRegionClusters_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmemorydbmultiregionclusters.DataAwsccMemorydbMultiRegionClusters_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMemorydbMultiRegionClusters.DataAwsccMemorydbMultiRegionClusters.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbmultiregionclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbmultiregionclusters"
 
 dataawsccmemorydbmultiregionclusters.DataAwsccMemorydbMultiRegionClusters_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMemorydbMultiRegionClusters.DataAwsccMemorydbMultiRegionClustersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmemorydbmultiregionclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemorydbmultiregionclusters"
 
 &dataawsccmemorydbmultiregionclusters.DataAwsccMemorydbMultiRegionClustersConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconvertQueue.MediaconvertQueue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertqueue"
 
 mediaconvertqueue.NewMediaconvertQueue(scope Construct, id *string, config MediaconvertQueueConfig) MediaconvertQueue
 ```
@@ -484,7 +484,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediaconvertQueue.MediaconvertQueue.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertqueue"
 
 mediaconvertqueue.MediaconvertQueue_IsConstruct(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediaconvertQueue.MediaconvertQueue.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertqueue"
 
 mediaconvertqueue.MediaconvertQueue_IsTerraformElement(x interface{}) *bool
 ```
@@ -530,7 +530,7 @@ mediaconvertqueue.MediaconvertQueue_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediaconvertQueue.MediaconvertQueue.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertqueue"
 
 mediaconvertqueue.MediaconvertQueue_IsTerraformResource(x interface{}) *bool
 ```
@@ -544,7 +544,7 @@ mediaconvertqueue.MediaconvertQueue_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediaconvertQueue.MediaconvertQueue.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertqueue"
 
 mediaconvertqueue.MediaconvertQueue_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -949,7 +949,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconvertQueue.MediaconvertQueueConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconvertqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconvert/v3/mediaconvertqueue"
 
 &mediaconvertqueue.MediaconvertQueueConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessCells.DataAwsccRoute53RecoveryreadinessCells.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinesscells"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinesscells"
 
 dataawsccroute53recoveryreadinesscells.NewDataAwsccRoute53RecoveryreadinessCells(scope Construct, id *string, config DataAwsccRoute53RecoveryreadinessCellsConfig) DataAwsccRoute53RecoveryreadinessCells
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessCells.DataAwsccRoute53RecoveryreadinessCells.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinesscells"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinesscells"
 
 dataawsccroute53recoveryreadinesscells.DataAwsccRoute53RecoveryreadinessCells_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessCells.DataAwsccRoute53RecoveryreadinessCells.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinesscells"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinesscells"
 
 dataawsccroute53recoveryreadinesscells.DataAwsccRoute53RecoveryreadinessCells_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53recoveryreadinesscells.DataAwsccRoute53RecoveryreadinessCells_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessCells.DataAwsccRoute53RecoveryreadinessCells.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinesscells"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinesscells"
 
 dataawsccroute53recoveryreadinesscells.DataAwsccRoute53RecoveryreadinessCells_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53recoveryreadinesscells.DataAwsccRoute53RecoveryreadinessCells_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessCells.DataAwsccRoute53RecoveryreadinessCells.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinesscells"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinesscells"
 
 dataawsccroute53recoveryreadinesscells.DataAwsccRoute53RecoveryreadinessCells_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessCells.DataAwsccRoute53RecoveryreadinessCellsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinesscells"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinesscells"
 
 &dataawsccroute53recoveryreadinesscells.DataAwsccRoute53RecoveryreadinessCellsConfig {
 	Connection: interface{},

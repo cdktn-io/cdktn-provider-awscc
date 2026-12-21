@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 iamsamlprovider.NewIamSamlProvider(scope Construct, id *string, config IamSamlProviderConfig) IamSamlProvider
 ```
@@ -510,7 +510,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProvider.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 iamsamlprovider.IamSamlProvider_IsConstruct(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProvider.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 iamsamlprovider.IamSamlProvider_IsTerraformElement(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ iamsamlprovider.IamSamlProvider_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProvider.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 iamsamlprovider.IamSamlProvider_IsTerraformResource(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ iamsamlprovider.IamSamlProvider_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProvider.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 iamsamlprovider.IamSamlProvider_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -986,7 +986,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProviderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 &iamsamlprovider.IamSamlProviderConfig {
 	Connection: interface{},
@@ -1192,7 +1192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProviderPrivateKeyListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 &iamsamlprovider.IamSamlProviderPrivateKeyListStruct {
 	KeyId: *string,
@@ -1242,7 +1242,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProviderTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 &iamsamlprovider.IamSamlProviderTags {
 	Key: *string,
@@ -1298,7 +1298,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProviderPrivateKeyListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 iamsamlprovider.NewIamSamlProviderPrivateKeyListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IamSamlProviderPrivateKeyListStructList
 ```
@@ -1458,7 +1458,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProviderPrivateKeyListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 iamsamlprovider.NewIamSamlProviderPrivateKeyListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IamSamlProviderPrivateKeyListStructOutputReference
 ```
@@ -1783,7 +1783,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProviderTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 iamsamlprovider.NewIamSamlProviderTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IamSamlProviderTagsList
 ```
@@ -1943,7 +1943,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamSamlProvider.IamSamlProviderTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamsamlprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamsamlprovider"
 
 iamsamlprovider.NewIamSamlProviderTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IamSamlProviderTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrequestergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrequestergateway"
 
 rtbfabricrequestergateway.NewRtbfabricRequesterGateway(scope Construct, id *string, config RtbfabricRequesterGatewayConfig) RtbfabricRequesterGateway
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrequestergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrequestergateway"
 
 rtbfabricrequestergateway.RtbfabricRequesterGateway_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrequestergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrequestergateway"
 
 rtbfabricrequestergateway.RtbfabricRequesterGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ rtbfabricrequestergateway.RtbfabricRequesterGateway_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrequestergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrequestergateway"
 
 rtbfabricrequestergateway.RtbfabricRequesterGateway_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ rtbfabricrequestergateway.RtbfabricRequesterGateway_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrequestergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrequestergateway"
 
 rtbfabricrequestergateway.RtbfabricRequesterGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -960,7 +960,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrequestergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrequestergateway"
 
 &rtbfabricrequestergateway.RtbfabricRequesterGatewayConfig {
 	Connection: interface{},
@@ -1138,7 +1138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrequestergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrequestergateway"
 
 &rtbfabricrequestergateway.RtbfabricRequesterGatewayTags {
 	Key: *string,
@@ -1194,7 +1194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrequestergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrequestergateway"
 
 rtbfabricrequestergateway.NewRtbfabricRequesterGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RtbfabricRequesterGatewayTagsList
 ```
@@ -1354,7 +1354,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabricrequestergateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabricrequestergateway"
 
 rtbfabricrequestergateway.NewRtbfabricRequesterGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RtbfabricRequesterGatewayTagsOutputReference
 ```

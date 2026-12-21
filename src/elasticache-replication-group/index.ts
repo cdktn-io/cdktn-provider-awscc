@@ -259,60 +259,11 @@ export interface ElasticacheReplicationGroupConfigurationEndPoint {
 }
 
 export function elasticacheReplicationGroupConfigurationEndPointToTerraform(struct?: ElasticacheReplicationGroupConfigurationEndPoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return elasticacheReplicationGroupReaderEndPointToTerraform(struct);
 }
-
 
 export function elasticacheReplicationGroupConfigurationEndPointToHclTerraform(struct?: ElasticacheReplicationGroupConfigurationEndPoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class ElasticacheReplicationGroupConfigurationEndPointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ElasticacheReplicationGroupConfigurationEndPoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ElasticacheReplicationGroupConfigurationEndPoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // address - computed: true, optional: false, required: false
-  public get address() {
-    return this.getStringAttribute('address');
-  }
-
-  // port - computed: true, optional: false, required: false
-  public get port() {
-    return this.getStringAttribute('port');
-  }
+  return elasticacheReplicationGroupReaderEndPointToHclTerraform(struct);
 }
 export interface ElasticacheReplicationGroupLogDeliveryConfigurationsDestinationDetailsCloudwatchLogsDetails {
   /**
@@ -1122,60 +1073,11 @@ export interface ElasticacheReplicationGroupPrimaryEndPoint {
 }
 
 export function elasticacheReplicationGroupPrimaryEndPointToTerraform(struct?: ElasticacheReplicationGroupPrimaryEndPoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return elasticacheReplicationGroupReaderEndPointToTerraform(struct);
 }
-
 
 export function elasticacheReplicationGroupPrimaryEndPointToHclTerraform(struct?: ElasticacheReplicationGroupPrimaryEndPoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class ElasticacheReplicationGroupPrimaryEndPointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ElasticacheReplicationGroupPrimaryEndPoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ElasticacheReplicationGroupPrimaryEndPoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // address - computed: true, optional: false, required: false
-  public get address() {
-    return this.getStringAttribute('address');
-  }
-
-  // port - computed: true, optional: false, required: false
-  public get port() {
-    return this.getStringAttribute('port');
-  }
+  return elasticacheReplicationGroupReaderEndPointToHclTerraform(struct);
 }
 export interface ElasticacheReplicationGroupReadEndPoint {
 }
@@ -1701,7 +1603,7 @@ export class ElasticacheReplicationGroup extends cdktn.TerraformResource {
   }
 
   // configuration_end_point - computed: true, optional: false, required: false
-  private _configurationEndPoint = new ElasticacheReplicationGroupConfigurationEndPointOutputReference(this, "configuration_end_point");
+  private _configurationEndPoint = new ElasticacheReplicationGroupReaderEndPointOutputReference(this, "configuration_end_point");
   public get configurationEndPoint() {
     return this._configurationEndPoint;
   }
@@ -2005,7 +1907,7 @@ export class ElasticacheReplicationGroup extends cdktn.TerraformResource {
   }
 
   // primary_end_point - computed: true, optional: false, required: false
-  private _primaryEndPoint = new ElasticacheReplicationGroupPrimaryEndPointOutputReference(this, "primary_end_point");
+  private _primaryEndPoint = new ElasticacheReplicationGroupReaderEndPointOutputReference(this, "primary_end_point");
   public get primaryEndPoint() {
     return this._primaryEndPoint;
   }

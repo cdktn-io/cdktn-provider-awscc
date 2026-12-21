@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pricingplanmanagerSubscription.PricingplanmanagerSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pricingplanmanagersubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pricingplanmanager/v3/pricingplanmanagersubscription"
 
 pricingplanmanagersubscription.NewPricingplanmanagerSubscription(scope Construct, id *string, config PricingplanmanagerSubscriptionConfig) PricingplanmanagerSubscription
 ```
@@ -442,7 +442,7 @@ func ResetUsageLevel()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.pricingplanmanagerSubscription.PricingplanmanagerSubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pricingplanmanagersubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pricingplanmanager/v3/pricingplanmanagersubscription"
 
 pricingplanmanagersubscription.PricingplanmanagerSubscription_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.pricingplanmanagerSubscription.PricingplanmanagerSubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pricingplanmanagersubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pricingplanmanager/v3/pricingplanmanagersubscription"
 
 pricingplanmanagersubscription.PricingplanmanagerSubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ pricingplanmanagersubscription.PricingplanmanagerSubscription_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.pricingplanmanagerSubscription.PricingplanmanagerSubscription.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pricingplanmanagersubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pricingplanmanager/v3/pricingplanmanagersubscription"
 
 pricingplanmanagersubscription.PricingplanmanagerSubscription_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ pricingplanmanagersubscription.PricingplanmanagerSubscription_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.pricingplanmanagerSubscription.PricingplanmanagerSubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pricingplanmanagersubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pricingplanmanager/v3/pricingplanmanagersubscription"
 
 pricingplanmanagersubscription.PricingplanmanagerSubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -896,7 +896,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pricingplanmanagerSubscription.PricingplanmanagerSubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pricingplanmanagersubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pricingplanmanager/v3/pricingplanmanagersubscription"
 
 &pricingplanmanagersubscription.PricingplanmanagerSubscriptionConfig {
 	Connection: interface{},

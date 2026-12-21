@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectDirectConnectGatewayAssociation.DirectconnectDirectConnectGatewayAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgatewayassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgatewayassociation"
 
 directconnectdirectconnectgatewayassociation.NewDirectconnectDirectConnectGatewayAssociation(scope Construct, id *string, config DirectconnectDirectConnectGatewayAssociationConfig) DirectconnectDirectConnectGatewayAssociation
 ```
@@ -449,7 +449,7 @@ func ResetAllowedPrefixesToDirectConnectGateway()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.directconnectDirectConnectGatewayAssociation.DirectconnectDirectConnectGatewayAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgatewayassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgatewayassociation"
 
 directconnectdirectconnectgatewayassociation.DirectconnectDirectConnectGatewayAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.directconnectDirectConnectGatewayAssociation.DirectconnectDirectConnectGatewayAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgatewayassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgatewayassociation"
 
 directconnectdirectconnectgatewayassociation.DirectconnectDirectConnectGatewayAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ directconnectdirectconnectgatewayassociation.DirectconnectDirectConnectGatewayAs
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.directconnectDirectConnectGatewayAssociation.DirectconnectDirectConnectGatewayAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgatewayassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgatewayassociation"
 
 directconnectdirectconnectgatewayassociation.DirectconnectDirectConnectGatewayAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ directconnectdirectconnectgatewayassociation.DirectconnectDirectConnectGatewayAs
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.directconnectDirectConnectGatewayAssociation.DirectconnectDirectConnectGatewayAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgatewayassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgatewayassociation"
 
 directconnectdirectconnectgatewayassociation.DirectconnectDirectConnectGatewayAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -848,7 +848,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directconnectDirectConnectGatewayAssociation.DirectconnectDirectConnectGatewayAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgatewayassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgatewayassociation"
 
 &directconnectdirectconnectgatewayassociation.DirectconnectDirectConnectGatewayAssociationConfig {
 	Connection: interface{},

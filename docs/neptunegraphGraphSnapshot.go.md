@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptunegraphGraphSnapshot.NeptunegraphGraphSnapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraphsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraphsnapshot"
 
 neptunegraphgraphsnapshot.NewNeptunegraphGraphSnapshot(scope Construct, id *string, config NeptunegraphGraphSnapshotConfig) NeptunegraphGraphSnapshot
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.neptunegraphGraphSnapshot.NeptunegraphGraphSnapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraphsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraphsnapshot"
 
 neptunegraphgraphsnapshot.NeptunegraphGraphSnapshot_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.neptunegraphGraphSnapshot.NeptunegraphGraphSnapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraphsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraphsnapshot"
 
 neptunegraphgraphsnapshot.NeptunegraphGraphSnapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ neptunegraphgraphsnapshot.NeptunegraphGraphSnapshot_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.neptunegraphGraphSnapshot.NeptunegraphGraphSnapshot.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraphsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraphsnapshot"
 
 neptunegraphgraphsnapshot.NeptunegraphGraphSnapshot_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ neptunegraphgraphsnapshot.NeptunegraphGraphSnapshot_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.neptunegraphGraphSnapshot.NeptunegraphGraphSnapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraphsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraphsnapshot"
 
 neptunegraphgraphsnapshot.NeptunegraphGraphSnapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -876,7 +876,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptunegraphGraphSnapshot.NeptunegraphGraphSnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraphsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraphsnapshot"
 
 &neptunegraphgraphsnapshot.NeptunegraphGraphSnapshotConfig {
 	Connection: interface{},
@@ -1026,7 +1026,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptunegraphGraphSnapshot.NeptunegraphGraphSnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraphsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraphsnapshot"
 
 &neptunegraphgraphsnapshot.NeptunegraphGraphSnapshotTags {
 	Key: *string,
@@ -1078,7 +1078,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptunegraphGraphSnapshot.NeptunegraphGraphSnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraphsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraphsnapshot"
 
 neptunegraphgraphsnapshot.NewNeptunegraphGraphSnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NeptunegraphGraphSnapshotTagsList
 ```
@@ -1238,7 +1238,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptunegraphGraphSnapshot.NeptunegraphGraphSnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunegraphgraphsnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptunegraph/v3/neptunegraphgraphsnapshot"
 
 neptunegraphgraphsnapshot.NewNeptunegraphGraphSnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NeptunegraphGraphSnapshotTagsOutputReference
 ```

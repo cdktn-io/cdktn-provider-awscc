@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayVirtualInterface.DataAwsccEc2LocalGatewayVirtualInterface.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayvirtualinterface"
 
 dataawsccec2localgatewayvirtualinterface.NewDataAwsccEc2LocalGatewayVirtualInterface(scope Construct, id *string, config DataAwsccEc2LocalGatewayVirtualInterfaceConfig) DataAwsccEc2LocalGatewayVirtualInterface
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayVirtualInterface.DataAwsccEc2LocalGatewayVirtualInterface.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayvirtualinterface"
 
 dataawsccec2localgatewayvirtualinterface.DataAwsccEc2LocalGatewayVirtualInterface_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayVirtualInterface.DataAwsccEc2LocalGatewayVirtualInterface.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayvirtualinterface"
 
 dataawsccec2localgatewayvirtualinterface.DataAwsccEc2LocalGatewayVirtualInterface_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2localgatewayvirtualinterface.DataAwsccEc2LocalGatewayVirtualInterfac
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayVirtualInterface.DataAwsccEc2LocalGatewayVirtualInterface.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayvirtualinterface"
 
 dataawsccec2localgatewayvirtualinterface.DataAwsccEc2LocalGatewayVirtualInterface_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2localgatewayvirtualinterface.DataAwsccEc2LocalGatewayVirtualInterfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayVirtualInterface.DataAwsccEc2LocalGatewayVirtualInterface.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayvirtualinterface"
 
 dataawsccec2localgatewayvirtualinterface.DataAwsccEc2LocalGatewayVirtualInterface_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayVirtualInterface.DataAwsccEc2LocalGatewayVirtualInterfaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayvirtualinterface"
 
 &dataawsccec2localgatewayvirtualinterface.DataAwsccEc2LocalGatewayVirtualInterfaceConfig {
 	Connection: interface{},
@@ -886,7 +886,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayVirtualInterface.DataAwsccEc2LocalGatewayVirtualInterfaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayvirtualinterface"
 
 &dataawsccec2localgatewayvirtualinterface.DataAwsccEc2LocalGatewayVirtualInterfaceTags {
 
@@ -901,7 +901,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localga
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayVirtualInterface.DataAwsccEc2LocalGatewayVirtualInterfaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayvirtualinterface"
 
 dataawsccec2localgatewayvirtualinterface.NewDataAwsccEc2LocalGatewayVirtualInterfaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2LocalGatewayVirtualInterfaceTagsList
 ```
@@ -1050,7 +1050,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayVirtualInterface.DataAwsccEc2LocalGatewayVirtualInterfaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2localgatewayvirtualinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2localgatewayvirtualinterface"
 
 dataawsccec2localgatewayvirtualinterface.NewDataAwsccEc2LocalGatewayVirtualInterfaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2LocalGatewayVirtualInterfaceTagsOutputReference
 ```

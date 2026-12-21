@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueWorkflow.DataAwsccGlueWorkflow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueworkflow"
 
 dataawsccglueworkflow.NewDataAwsccGlueWorkflow(scope Construct, id *string, config DataAwsccGlueWorkflowConfig) DataAwsccGlueWorkflow
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueWorkflow.DataAwsccGlueWorkflow.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueworkflow"
 
 dataawsccglueworkflow.DataAwsccGlueWorkflow_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueWorkflow.DataAwsccGlueWorkflow.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueworkflow"
 
 dataawsccglueworkflow.DataAwsccGlueWorkflow_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccglueworkflow.DataAwsccGlueWorkflow_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueWorkflow.DataAwsccGlueWorkflow.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueworkflow"
 
 dataawsccglueworkflow.DataAwsccGlueWorkflow_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccglueworkflow.DataAwsccGlueWorkflow_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueWorkflow.DataAwsccGlueWorkflow.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueworkflow"
 
 dataawsccglueworkflow.DataAwsccGlueWorkflow_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueWorkflow.DataAwsccGlueWorkflowConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglueworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccglueworkflow"
 
 &dataawsccglueworkflow.DataAwsccGlueWorkflowConfig {
 	Connection: interface{},

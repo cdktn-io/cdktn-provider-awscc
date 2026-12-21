@@ -255,120 +255,11 @@ export interface ConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionC
 }
 
 export function connectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfigToTerraform(struct?: ConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_type: cdktn.stringToTerraform(struct!.encryptionType),
-    key_id: cdktn.stringToTerraform(struct!.keyId),
-  }
+  return connectInstanceStorageConfigS3ConfigEncryptionConfigToTerraform(struct);
 }
-
 
 export function connectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfigToHclTerraform(struct?: ConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_type: {
-      value: cdktn.stringToHclTerraform(struct!.encryptionType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_id: {
-      value: cdktn.stringToHclTerraform(struct!.keyId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionType = this._encryptionType;
-    }
-    if (this._keyId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyId = this._keyId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionType = undefined;
-      this._keyId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionType = value.encryptionType;
-      this._keyId = value.keyId;
-    }
-  }
-
-  // encryption_type - computed: true, optional: true, required: false
-  private _encryptionType?: string; 
-  public get encryptionType() {
-    return this.getStringAttribute('encryption_type');
-  }
-  public set encryptionType(value: string) {
-    this._encryptionType = value;
-  }
-  public resetEncryptionType() {
-    this._encryptionType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionTypeInput() {
-    return this._encryptionType;
-  }
-
-  // key_id - computed: true, optional: true, required: false
-  private _keyId?: string; 
-  public get keyId() {
-    return this.getStringAttribute('key_id');
-  }
-  public set keyId(value: string) {
-    this._keyId = value;
-  }
-  public resetKeyId() {
-    this._keyId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyIdInput() {
-    return this._keyId;
-  }
+  return connectInstanceStorageConfigS3ConfigEncryptionConfigToHclTerraform(struct);
 }
 export interface ConnectInstanceStorageConfigKinesisVideoStreamConfig {
   /**
@@ -395,7 +286,7 @@ export function connectInstanceStorageConfigKinesisVideoStreamConfigToTerraform(
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    encryption_config: connectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfigToTerraform(struct!.encryptionConfig),
+    encryption_config: connectInstanceStorageConfigS3ConfigEncryptionConfigToTerraform(struct!.encryptionConfig),
     prefix: cdktn.stringToTerraform(struct!.prefix),
     retention_period_hours: cdktn.numberToTerraform(struct!.retentionPeriodHours),
   }
@@ -409,10 +300,10 @@ export function connectInstanceStorageConfigKinesisVideoStreamConfigToHclTerrafo
   }
   const attrs = {
     encryption_config: {
-      value: connectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfigToHclTerraform(struct!.encryptionConfig),
+      value: connectInstanceStorageConfigS3ConfigEncryptionConfigToHclTerraform(struct!.encryptionConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfig",
+      storageClassType: "ConnectInstanceStorageConfigS3ConfigEncryptionConfig",
     },
     prefix: {
       value: cdktn.stringToHclTerraform(struct!.prefix),
@@ -487,7 +378,7 @@ export class ConnectInstanceStorageConfigKinesisVideoStreamConfigOutputReference
   }
 
   // encryption_config - computed: true, optional: true, required: false
-  private _encryptionConfig = new ConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfigOutputReference(this, "encryption_config");
+  private _encryptionConfig = new ConnectInstanceStorageConfigS3ConfigEncryptionConfigOutputReference(this, "encryption_config");
   public get encryptionConfig() {
     return this._encryptionConfig;
   }
@@ -498,7 +389,7 @@ export class ConnectInstanceStorageConfigKinesisVideoStreamConfigOutputReference
     this._encryptionConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionConfigInput() {
+  public get encryptionConfigInput(): ConnectInstanceStorageConfigKinesisVideoStreamConfigEncryptionConfig | cdktn.IResolvable | undefined {
     return this._encryptionConfig.internalValue;
   }
 

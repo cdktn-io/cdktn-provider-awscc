@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.NewDataAwsccQbusinessApplication(scope Construct, id *string, config DataAwsccQbusinessApplicationConfig) DataAwsccQbusinessApplication
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.DataAwsccQbusinessApplication_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.DataAwsccQbusinessApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccqbusinessapplication.DataAwsccQbusinessApplication_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplication.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.DataAwsccQbusinessApplication_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccqbusinessapplication.DataAwsccQbusinessApplication_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.DataAwsccQbusinessApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -842,7 +842,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationAttachmentsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 &dataawsccqbusinessapplication.DataAwsccQbusinessApplicationAttachmentsConfiguration {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationAutoSubscriptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 &dataawsccqbusinessapplication.DataAwsccQbusinessApplicationAutoSubscriptionConfiguration {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 &dataawsccqbusinessapplication.DataAwsccQbusinessApplicationConfig {
 	Connection: interface{},
@@ -989,7 +989,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 &dataawsccqbusinessapplication.DataAwsccQbusinessApplicationEncryptionConfiguration {
 
@@ -1002,7 +1002,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationPersonalizationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 &dataawsccqbusinessapplication.DataAwsccQbusinessApplicationPersonalizationConfiguration {
 
@@ -1015,7 +1015,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationQAppsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 &dataawsccqbusinessapplication.DataAwsccQbusinessApplicationQAppsConfiguration {
 
@@ -1028,7 +1028,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationQuickSightConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 &dataawsccqbusinessapplication.DataAwsccQbusinessApplicationQuickSightConfiguration {
 
@@ -1041,7 +1041,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 &dataawsccqbusinessapplication.DataAwsccQbusinessApplicationTags {
 
@@ -1056,7 +1056,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessa
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationAttachmentsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.NewDataAwsccQbusinessApplicationAttachmentsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessApplicationAttachmentsConfigurationOutputReference
 ```
@@ -1316,7 +1316,7 @@ func InternalValue() DataAwsccQbusinessApplicationAttachmentsConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationAutoSubscriptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.NewDataAwsccQbusinessApplicationAutoSubscriptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessApplicationAutoSubscriptionConfigurationOutputReference
 ```
@@ -1587,7 +1587,7 @@ func InternalValue() DataAwsccQbusinessApplicationAutoSubscriptionConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.NewDataAwsccQbusinessApplicationEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessApplicationEncryptionConfigurationOutputReference
 ```
@@ -1847,7 +1847,7 @@ func InternalValue() DataAwsccQbusinessApplicationEncryptionConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationPersonalizationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.NewDataAwsccQbusinessApplicationPersonalizationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessApplicationPersonalizationConfigurationOutputReference
 ```
@@ -2107,7 +2107,7 @@ func InternalValue() DataAwsccQbusinessApplicationPersonalizationConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationQAppsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.NewDataAwsccQbusinessApplicationQAppsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessApplicationQAppsConfigurationOutputReference
 ```
@@ -2367,7 +2367,7 @@ func InternalValue() DataAwsccQbusinessApplicationQAppsConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationQuickSightConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.NewDataAwsccQbusinessApplicationQuickSightConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccQbusinessApplicationQuickSightConfigurationOutputReference
 ```
@@ -2627,7 +2627,7 @@ func InternalValue() DataAwsccQbusinessApplicationQuickSightConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.NewDataAwsccQbusinessApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccQbusinessApplicationTagsList
 ```
@@ -2776,7 +2776,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQbusinessApplication.DataAwsccQbusinessApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccqbusinessapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/dataawsccqbusinessapplication"
 
 dataawsccqbusinessapplication.NewDataAwsccQbusinessApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccQbusinessApplicationTagsOutputReference
 ```

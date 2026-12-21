@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAlias.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotrolealias"
 
 dataawscciotrolealias.NewDataAwsccIotRoleAlias(scope Construct, id *string, config DataAwsccIotRoleAliasConfig) DataAwsccIotRoleAlias
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAlias.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotrolealias"
 
 dataawscciotrolealias.DataAwsccIotRoleAlias_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAlias.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotrolealias"
 
 dataawscciotrolealias.DataAwsccIotRoleAlias_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotrolealias.DataAwsccIotRoleAlias_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAlias.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotrolealias"
 
 dataawscciotrolealias.DataAwsccIotRoleAlias_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotrolealias.DataAwsccIotRoleAlias_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAlias.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotrolealias"
 
 dataawscciotrolealias.DataAwsccIotRoleAlias_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAliasConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotrolealias"
 
 &dataawscciotrolealias.DataAwsccIotRoleAliasConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAliasTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotrolealias"
 
 &dataawscciotrolealias.DataAwsccIotRoleAliasTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotroleali
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAliasTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotrolealias"
 
 dataawscciotrolealias.NewDataAwsccIotRoleAliasTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotRoleAliasTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAliasTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotrolealias"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotrolealias"
 
 dataawscciotrolealias.NewDataAwsccIotRoleAliasTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotRoleAliasTagsOutputReference
 ```

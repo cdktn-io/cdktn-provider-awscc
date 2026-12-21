@@ -793,142 +793,11 @@ export interface PcsClusterSlurmConfigurationCgroupCustomSettings {
 }
 
 export function pcsClusterSlurmConfigurationCgroupCustomSettingsToTerraform(struct?: PcsClusterSlurmConfigurationCgroupCustomSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-    parameter_value: cdktn.stringToTerraform(struct!.parameterValue),
-  }
+  return pcsClusterSlurmConfigurationSlurmCustomSettingsToTerraform(struct);
 }
-
 
 export function pcsClusterSlurmConfigurationCgroupCustomSettingsToHclTerraform(struct?: PcsClusterSlurmConfigurationCgroupCustomSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: cdktn.stringToHclTerraform(struct!.parameterValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PcsClusterSlurmConfigurationCgroupCustomSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PcsClusterSlurmConfigurationCgroupCustomSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    if (this._parameterValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PcsClusterSlurmConfigurationCgroupCustomSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameterName = undefined;
-      this._parameterValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameterName = value.parameterName;
-      this._parameterValue = value.parameterValue;
-    }
-  }
-
-  // parameter_name - computed: true, optional: true, required: false
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  public resetParameterName() {
-    this._parameterName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-
-  // parameter_value - computed: true, optional: true, required: false
-  private _parameterValue?: string; 
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-  public set parameterValue(value: string) {
-    this._parameterValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue;
-  }
-}
-
-export class PcsClusterSlurmConfigurationCgroupCustomSettingsList extends cdktn.ComplexList {
-  public internalValue? : PcsClusterSlurmConfigurationCgroupCustomSettings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PcsClusterSlurmConfigurationCgroupCustomSettingsOutputReference {
-    return new PcsClusterSlurmConfigurationCgroupCustomSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return pcsClusterSlurmConfigurationSlurmCustomSettingsToHclTerraform(struct);
 }
 export interface PcsClusterSlurmConfigurationJwtAuthJwtKey {
   /**
@@ -946,120 +815,11 @@ export interface PcsClusterSlurmConfigurationJwtAuthJwtKey {
 }
 
 export function pcsClusterSlurmConfigurationJwtAuthJwtKeyToTerraform(struct?: PcsClusterSlurmConfigurationJwtAuthJwtKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+  return pcsClusterSlurmConfigurationAuthKeyToTerraform(struct);
 }
-
 
 export function pcsClusterSlurmConfigurationJwtAuthJwtKeyToHclTerraform(struct?: PcsClusterSlurmConfigurationJwtAuthJwtKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PcsClusterSlurmConfigurationJwtAuthJwtKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PcsClusterSlurmConfigurationJwtAuthJwtKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PcsClusterSlurmConfigurationJwtAuthJwtKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._secretArn = undefined;
-      this._secretVersion = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._secretArn = value.secretArn;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
-
-  // secret_version - computed: true, optional: true, required: false
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  public resetSecretVersion() {
-    this._secretVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+  return pcsClusterSlurmConfigurationAuthKeyToHclTerraform(struct);
 }
 export interface PcsClusterSlurmConfigurationJwtAuth {
   /**
@@ -1076,7 +836,7 @@ export function pcsClusterSlurmConfigurationJwtAuthToTerraform(struct?: PcsClust
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    jwt_key: pcsClusterSlurmConfigurationJwtAuthJwtKeyToTerraform(struct!.jwtKey),
+    jwt_key: pcsClusterSlurmConfigurationAuthKeyToTerraform(struct!.jwtKey),
   }
 }
 
@@ -1088,10 +848,10 @@ export function pcsClusterSlurmConfigurationJwtAuthToHclTerraform(struct?: PcsCl
   }
   const attrs = {
     jwt_key: {
-      value: pcsClusterSlurmConfigurationJwtAuthJwtKeyToHclTerraform(struct!.jwtKey),
+      value: pcsClusterSlurmConfigurationAuthKeyToHclTerraform(struct!.jwtKey),
       isBlock: true,
       type: "struct",
-      storageClassType: "PcsClusterSlurmConfigurationJwtAuthJwtKey",
+      storageClassType: "PcsClusterSlurmConfigurationAuthKey",
     },
   };
 
@@ -1142,7 +902,7 @@ export class PcsClusterSlurmConfigurationJwtAuthOutputReference extends cdktn.Co
   }
 
   // jwt_key - computed: true, optional: true, required: false
-  private _jwtKey = new PcsClusterSlurmConfigurationJwtAuthJwtKeyOutputReference(this, "jwt_key");
+  private _jwtKey = new PcsClusterSlurmConfigurationAuthKeyOutputReference(this, "jwt_key");
   public get jwtKey() {
     return this._jwtKey;
   }
@@ -1153,7 +913,7 @@ export class PcsClusterSlurmConfigurationJwtAuthOutputReference extends cdktn.Co
     this._jwtKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get jwtKeyInput() {
+  public get jwtKeyInput(): PcsClusterSlurmConfigurationJwtAuthJwtKey | cdktn.IResolvable | undefined {
     return this._jwtKey.internalValue;
   }
 }
@@ -1422,142 +1182,11 @@ export interface PcsClusterSlurmConfigurationSlurmdbdCustomSettings {
 }
 
 export function pcsClusterSlurmConfigurationSlurmdbdCustomSettingsToTerraform(struct?: PcsClusterSlurmConfigurationSlurmdbdCustomSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-    parameter_value: cdktn.stringToTerraform(struct!.parameterValue),
-  }
+  return pcsClusterSlurmConfigurationSlurmCustomSettingsToTerraform(struct);
 }
-
 
 export function pcsClusterSlurmConfigurationSlurmdbdCustomSettingsToHclTerraform(struct?: PcsClusterSlurmConfigurationSlurmdbdCustomSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: cdktn.stringToHclTerraform(struct!.parameterValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PcsClusterSlurmConfigurationSlurmdbdCustomSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PcsClusterSlurmConfigurationSlurmdbdCustomSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    if (this._parameterValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PcsClusterSlurmConfigurationSlurmdbdCustomSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameterName = undefined;
-      this._parameterValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameterName = value.parameterName;
-      this._parameterValue = value.parameterValue;
-    }
-  }
-
-  // parameter_name - computed: true, optional: true, required: false
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  public resetParameterName() {
-    this._parameterName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-
-  // parameter_value - computed: true, optional: true, required: false
-  private _parameterValue?: string; 
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-  public set parameterValue(value: string) {
-    this._parameterValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue;
-  }
-}
-
-export class PcsClusterSlurmConfigurationSlurmdbdCustomSettingsList extends cdktn.ComplexList {
-  public internalValue? : PcsClusterSlurmConfigurationSlurmdbdCustomSettings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PcsClusterSlurmConfigurationSlurmdbdCustomSettingsOutputReference {
-    return new PcsClusterSlurmConfigurationSlurmdbdCustomSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return pcsClusterSlurmConfigurationSlurmCustomSettingsToHclTerraform(struct);
 }
 export interface PcsClusterSlurmConfiguration {
   /**
@@ -1618,12 +1247,12 @@ export function pcsClusterSlurmConfigurationToTerraform(struct?: PcsClusterSlurm
   return {
     accounting: pcsClusterSlurmConfigurationAccountingToTerraform(struct!.accounting),
     auth_key: pcsClusterSlurmConfigurationAuthKeyToTerraform(struct!.authKey),
-    cgroup_custom_settings: cdktn.listMapper(pcsClusterSlurmConfigurationCgroupCustomSettingsToTerraform, false)(struct!.cgroupCustomSettings),
+    cgroup_custom_settings: cdktn.listMapper(pcsClusterSlurmConfigurationSlurmCustomSettingsToTerraform, false)(struct!.cgroupCustomSettings),
     jwt_auth: pcsClusterSlurmConfigurationJwtAuthToTerraform(struct!.jwtAuth),
     scale_down_idle_time_in_seconds: cdktn.numberToTerraform(struct!.scaleDownIdleTimeInSeconds),
     slurm_custom_settings: cdktn.listMapper(pcsClusterSlurmConfigurationSlurmCustomSettingsToTerraform, false)(struct!.slurmCustomSettings),
     slurm_rest: pcsClusterSlurmConfigurationSlurmRestToTerraform(struct!.slurmRest),
-    slurmdbd_custom_settings: cdktn.listMapper(pcsClusterSlurmConfigurationSlurmdbdCustomSettingsToTerraform, false)(struct!.slurmdbdCustomSettings),
+    slurmdbd_custom_settings: cdktn.listMapper(pcsClusterSlurmConfigurationSlurmCustomSettingsToTerraform, false)(struct!.slurmdbdCustomSettings),
   }
 }
 
@@ -1647,10 +1276,10 @@ export function pcsClusterSlurmConfigurationToHclTerraform(struct?: PcsClusterSl
       storageClassType: "PcsClusterSlurmConfigurationAuthKey",
     },
     cgroup_custom_settings: {
-      value: cdktn.listMapperHcl(pcsClusterSlurmConfigurationCgroupCustomSettingsToHclTerraform, false)(struct!.cgroupCustomSettings),
+      value: cdktn.listMapperHcl(pcsClusterSlurmConfigurationSlurmCustomSettingsToHclTerraform, false)(struct!.cgroupCustomSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "PcsClusterSlurmConfigurationCgroupCustomSettingsList",
+      storageClassType: "PcsClusterSlurmConfigurationSlurmCustomSettingsList",
     },
     jwt_auth: {
       value: pcsClusterSlurmConfigurationJwtAuthToHclTerraform(struct!.jwtAuth),
@@ -1677,10 +1306,10 @@ export function pcsClusterSlurmConfigurationToHclTerraform(struct?: PcsClusterSl
       storageClassType: "PcsClusterSlurmConfigurationSlurmRest",
     },
     slurmdbd_custom_settings: {
-      value: cdktn.listMapperHcl(pcsClusterSlurmConfigurationSlurmdbdCustomSettingsToHclTerraform, false)(struct!.slurmdbdCustomSettings),
+      value: cdktn.listMapperHcl(pcsClusterSlurmConfigurationSlurmCustomSettingsToHclTerraform, false)(struct!.slurmdbdCustomSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "PcsClusterSlurmConfigurationSlurmdbdCustomSettingsList",
+      storageClassType: "PcsClusterSlurmConfigurationSlurmCustomSettingsList",
     },
   };
 
@@ -1805,7 +1434,7 @@ export class PcsClusterSlurmConfigurationOutputReference extends cdktn.ComplexOb
   }
 
   // cgroup_custom_settings - computed: true, optional: true, required: false
-  private _cgroupCustomSettings = new PcsClusterSlurmConfigurationCgroupCustomSettingsList(this, "cgroup_custom_settings", false);
+  private _cgroupCustomSettings = new PcsClusterSlurmConfigurationSlurmCustomSettingsList(this, "cgroup_custom_settings", false);
   public get cgroupCustomSettings() {
     return this._cgroupCustomSettings;
   }
@@ -1816,7 +1445,7 @@ export class PcsClusterSlurmConfigurationOutputReference extends cdktn.ComplexOb
     this._cgroupCustomSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cgroupCustomSettingsInput() {
+  public get cgroupCustomSettingsInput(): PcsClusterSlurmConfigurationCgroupCustomSettings[] | cdktn.IResolvable | undefined {
     return this._cgroupCustomSettings.internalValue;
   }
 
@@ -1885,7 +1514,7 @@ export class PcsClusterSlurmConfigurationOutputReference extends cdktn.ComplexOb
   }
 
   // slurmdbd_custom_settings - computed: true, optional: true, required: false
-  private _slurmdbdCustomSettings = new PcsClusterSlurmConfigurationSlurmdbdCustomSettingsList(this, "slurmdbd_custom_settings", false);
+  private _slurmdbdCustomSettings = new PcsClusterSlurmConfigurationSlurmCustomSettingsList(this, "slurmdbd_custom_settings", false);
   public get slurmdbdCustomSettings() {
     return this._slurmdbdCustomSettings;
   }
@@ -1896,7 +1525,7 @@ export class PcsClusterSlurmConfigurationOutputReference extends cdktn.ComplexOb
     this._slurmdbdCustomSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get slurmdbdCustomSettingsInput() {
+  public get slurmdbdCustomSettingsInput(): PcsClusterSlurmConfigurationSlurmdbdCustomSettings[] | cdktn.IResolvable | undefined {
     return this._slurmdbdCustomSettings.internalValue;
   }
 }

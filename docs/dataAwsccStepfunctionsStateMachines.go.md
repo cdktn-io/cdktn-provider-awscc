@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStepfunctionsStateMachines.DataAwsccStepfunctionsStateMachines.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsstatemachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsstatemachines"
 
 dataawsccstepfunctionsstatemachines.NewDataAwsccStepfunctionsStateMachines(scope Construct, id *string, config DataAwsccStepfunctionsStateMachinesConfig) DataAwsccStepfunctionsStateMachines
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccStepfunctionsStateMachines.DataAwsccStepfunctionsStateMachines.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsstatemachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsstatemachines"
 
 dataawsccstepfunctionsstatemachines.DataAwsccStepfunctionsStateMachines_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccStepfunctionsStateMachines.DataAwsccStepfunctionsStateMachines.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsstatemachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsstatemachines"
 
 dataawsccstepfunctionsstatemachines.DataAwsccStepfunctionsStateMachines_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccstepfunctionsstatemachines.DataAwsccStepfunctionsStateMachines_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccStepfunctionsStateMachines.DataAwsccStepfunctionsStateMachines.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsstatemachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsstatemachines"
 
 dataawsccstepfunctionsstatemachines.DataAwsccStepfunctionsStateMachines_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccstepfunctionsstatemachines.DataAwsccStepfunctionsStateMachines_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccStepfunctionsStateMachines.DataAwsccStepfunctionsStateMachines.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsstatemachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsstatemachines"
 
 dataawsccstepfunctionsstatemachines.DataAwsccStepfunctionsStateMachines_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccStepfunctionsStateMachines.DataAwsccStepfunctionsStateMachinesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsstatemachines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsstatemachines"
 
 &dataawsccstepfunctionsstatemachines.DataAwsccStepfunctionsStateMachinesConfig {
 	Connection: interface{},

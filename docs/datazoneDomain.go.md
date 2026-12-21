@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDomain.DatazoneDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonedomain"
 
 datazonedomain.NewDatazoneDomain(scope Construct, id *string, config DatazoneDomainConfig) DatazoneDomain
 ```
@@ -510,7 +510,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datazoneDomain.DatazoneDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonedomain"
 
 datazonedomain.DatazoneDomain_IsConstruct(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datazoneDomain.DatazoneDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonedomain"
 
 datazonedomain.DatazoneDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ datazonedomain.DatazoneDomain_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datazoneDomain.DatazoneDomain.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonedomain"
 
 datazonedomain.DatazoneDomain_IsTerraformResource(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ datazonedomain.DatazoneDomain_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datazoneDomain.DatazoneDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonedomain"
 
 datazonedomain.DatazoneDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1074,7 +1074,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneDomain.DatazoneDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonedomain"
 
 &datazonedomain.DatazoneDomainConfig {
 	Connection: interface{},
@@ -1090,7 +1090,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
 	DomainVersion: *string,
 	KmsKeyIdentifier: *string,
 	ServiceRole: *string,
-	SingleSignOn: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.datazoneDomain.DatazoneDomainSingleSignOn,
+	SingleSignOn: github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3.datazoneDomain.DatazoneDomainSingleSignOn,
 	Tags: interface{},
 }
 ```
@@ -1306,7 +1306,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneDomain.DatazoneDomainSingleSignOn.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonedomain"
 
 &datazonedomain.DatazoneDomainSingleSignOn {
 	IdcInstanceArn: *string,
@@ -1372,7 +1372,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneDomain.DatazoneDomainTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonedomain"
 
 &datazonedomain.DatazoneDomainTags {
 	Key: *string,
@@ -1424,7 +1424,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDomain.DatazoneDomainSingleSignOnOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonedomain"
 
 datazonedomain.NewDatazoneDomainSingleSignOnOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneDomainSingleSignOnOutputReference
 ```
@@ -1760,7 +1760,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDomain.DatazoneDomainTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonedomain"
 
 datazonedomain.NewDatazoneDomainTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatazoneDomainTagsList
 ```
@@ -1920,7 +1920,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDomain.DatazoneDomainTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazonedomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazonedomain"
 
 datazonedomain.NewDatazoneDomainTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatazoneDomainTagsOutputReference
 ```

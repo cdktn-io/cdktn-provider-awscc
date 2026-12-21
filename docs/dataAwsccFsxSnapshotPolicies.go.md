@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxSnapshotPolicies.DataAwsccFsxSnapshotPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxsnapshotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxsnapshotpolicies"
 
 dataawsccfsxsnapshotpolicies.NewDataAwsccFsxSnapshotPolicies(scope Construct, id *string, config DataAwsccFsxSnapshotPoliciesConfig) DataAwsccFsxSnapshotPolicies
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccFsxSnapshotPolicies.DataAwsccFsxSnapshotPolicies.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxsnapshotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxsnapshotpolicies"
 
 dataawsccfsxsnapshotpolicies.DataAwsccFsxSnapshotPolicies_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccFsxSnapshotPolicies.DataAwsccFsxSnapshotPolicies.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxsnapshotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxsnapshotpolicies"
 
 dataawsccfsxsnapshotpolicies.DataAwsccFsxSnapshotPolicies_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccfsxsnapshotpolicies.DataAwsccFsxSnapshotPolicies_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccFsxSnapshotPolicies.DataAwsccFsxSnapshotPolicies.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxsnapshotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxsnapshotpolicies"
 
 dataawsccfsxsnapshotpolicies.DataAwsccFsxSnapshotPolicies_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccfsxsnapshotpolicies.DataAwsccFsxSnapshotPolicies_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccFsxSnapshotPolicies.DataAwsccFsxSnapshotPolicies.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxsnapshotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxsnapshotpolicies"
 
 dataawsccfsxsnapshotpolicies.DataAwsccFsxSnapshotPolicies_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFsxSnapshotPolicies.DataAwsccFsxSnapshotPoliciesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfsxsnapshotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/dataawsccfsxsnapshotpolicies"
 
 &dataawsccfsxsnapshotpolicies.DataAwsccFsxSnapshotPoliciesConfig {
 	Connection: interface{},

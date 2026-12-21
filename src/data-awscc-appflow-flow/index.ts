@@ -26,65 +26,11 @@ export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnect
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-
-  // bucket_prefix - computed: true, optional: false, required: false
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-
-  // fail_on_first_error - computed: true, optional: false, required: false
-  public get failOnFirstError() {
-    return this.getBooleanAttribute('fail_on_first_error');
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesCustomConnector {
 }
@@ -147,7 +93,7 @@ export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPr
   }
 
   // error_handling_config - computed: true, optional: false, required: false
-  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigOutputReference(this, "error_handling_config");
+  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference(this, "error_handling_config");
   public get errorHandlingConfig() {
     return this._errorHandlingConfig;
   }
@@ -166,179 +112,31 @@ export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnect
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeErrorHandlingConfigToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeErrorHandlingConfigToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-
-  // bucket_prefix - computed: true, optional: false, required: false
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-
-  // fail_on_first_error - computed: true, optional: false, required: false
-  public get failOnFirstError() {
-    return this.getBooleanAttribute('fail_on_first_error');
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridge {
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridge | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridge | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // error_handling_config - computed: true, optional: false, required: false
-  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeErrorHandlingConfigOutputReference(this, "error_handling_config");
-  public get errorHandlingConfig() {
-    return this._errorHandlingConfig;
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesLookoutMetrics {
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesLookoutMetricsToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesLookoutMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesLookoutMetricsToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesLookoutMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesLookoutMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesLookoutMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesLookoutMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfig {
 }
@@ -468,65 +266,11 @@ export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnect
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshiftErrorHandlingConfigToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshiftErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshiftErrorHandlingConfigToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshiftErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshiftErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshiftErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshiftErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-
-  // bucket_prefix - computed: true, optional: false, required: false
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-
-  // fail_on_first_error - computed: true, optional: false, required: false
-  public get failOnFirstError() {
-    return this.getBooleanAttribute('fail_on_first_error');
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshift {
 }
@@ -583,7 +327,7 @@ export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPr
   }
 
   // error_handling_config - computed: true, optional: false, required: false
-  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshiftErrorHandlingConfigOutputReference(this, "error_handling_config");
+  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference(this, "error_handling_config");
   public get errorHandlingConfig() {
     return this._errorHandlingConfig;
   }
@@ -861,65 +605,11 @@ export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnect
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSalesforceErrorHandlingConfigToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSalesforceErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSalesforceErrorHandlingConfigToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSalesforceErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSalesforceErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSalesforceErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSalesforceErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-
-  // bucket_prefix - computed: true, optional: false, required: false
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-
-  // fail_on_first_error - computed: true, optional: false, required: false
-  public get failOnFirstError() {
-    return this.getBooleanAttribute('fail_on_first_error');
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSalesforce {
 }
@@ -976,7 +666,7 @@ export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPr
   }
 
   // error_handling_config - computed: true, optional: false, required: false
-  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSalesforceErrorHandlingConfigOutputReference(this, "error_handling_config");
+  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference(this, "error_handling_config");
   public get errorHandlingConfig() {
     return this._errorHandlingConfig;
   }
@@ -1000,65 +690,11 @@ export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnect
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSapoDataErrorHandlingConfigToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSapoDataErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSapoDataErrorHandlingConfigToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSapoDataErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSapoDataErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSapoDataErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSapoDataErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-
-  // bucket_prefix - computed: true, optional: false, required: false
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-
-  // fail_on_first_error - computed: true, optional: false, required: false
-  public get failOnFirstError() {
-    return this.getBooleanAttribute('fail_on_first_error');
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSapoDataSuccessResponseHandlingConfig {
 }
@@ -1169,7 +805,7 @@ export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPr
   }
 
   // error_handling_config - computed: true, optional: false, required: false
-  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSapoDataErrorHandlingConfigOutputReference(this, "error_handling_config");
+  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference(this, "error_handling_config");
   public get errorHandlingConfig() {
     return this._errorHandlingConfig;
   }
@@ -1199,258 +835,41 @@ export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnect
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeErrorHandlingConfigToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeErrorHandlingConfigToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-
-  // bucket_prefix - computed: true, optional: false, required: false
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-
-  // fail_on_first_error - computed: true, optional: false, required: false
-  public get failOnFirstError() {
-    return this.getBooleanAttribute('fail_on_first_error');
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflake {
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflake): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshiftToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflake): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflake | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflake | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_prefix - computed: true, optional: false, required: false
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-
-  // error_handling_config - computed: true, optional: false, required: false
-  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeErrorHandlingConfigOutputReference(this, "error_handling_config");
-  public get errorHandlingConfig() {
-    return this._errorHandlingConfig;
-  }
-
-  // intermediate_bucket_name - computed: true, optional: false, required: false
-  public get intermediateBucketName() {
-    return this.getStringAttribute('intermediate_bucket_name');
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshiftToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigAggregationConfig {
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigAggregationConfigToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigAggregationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesS3S3OutputFormatConfigAggregationConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigAggregationConfigToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigAggregationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigAggregationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigAggregationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigAggregationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // aggregation_type - computed: true, optional: false, required: false
-  public get aggregationType() {
-    return this.getStringAttribute('aggregation_type');
-  }
-
-  // target_file_size - computed: true, optional: false, required: false
-  public get targetFileSize() {
-    return this.getNumberAttribute('target_file_size');
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesS3S3OutputFormatConfigAggregationConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigPrefixConfig {
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigPrefixConfigToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigPrefixConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesS3S3OutputFormatConfigPrefixConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigPrefixConfigToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigPrefixConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigPrefixConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigPrefixConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigPrefixConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // path_prefix_hierarchy - computed: true, optional: false, required: false
-  public get pathPrefixHierarchy() {
-    return this.getListAttribute('path_prefix_hierarchy');
-  }
-
-  // prefix_format - computed: true, optional: false, required: false
-  public get prefixFormat() {
-    return this.getStringAttribute('prefix_format');
-  }
-
-  // prefix_type - computed: true, optional: false, required: false
-  public get prefixType() {
-    return this.getStringAttribute('prefix_type');
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesS3S3OutputFormatConfigPrefixConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfig {
 }
@@ -1502,7 +921,7 @@ export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPr
   }
 
   // aggregation_config - computed: true, optional: false, required: false
-  private _aggregationConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigAggregationConfigOutputReference(this, "aggregation_config");
+  private _aggregationConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesS3S3OutputFormatConfigAggregationConfigOutputReference(this, "aggregation_config");
   public get aggregationConfig() {
     return this._aggregationConfig;
   }
@@ -1513,7 +932,7 @@ export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPr
   }
 
   // prefix_config - computed: true, optional: false, required: false
-  private _prefixConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesUpsolverS3OutputFormatConfigPrefixConfigOutputReference(this, "prefix_config");
+  private _prefixConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesS3S3OutputFormatConfigPrefixConfigOutputReference(this, "prefix_config");
   public get prefixConfig() {
     return this._prefixConfig;
   }
@@ -1587,65 +1006,11 @@ export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnect
 }
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesZendeskErrorHandlingConfigToTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesZendeskErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesZendeskErrorHandlingConfigToHclTerraform(struct?: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesZendeskErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesZendeskErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesZendeskErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesZendeskErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-
-  // bucket_prefix - computed: true, optional: false, required: false
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-
-  // fail_on_first_error - computed: true, optional: false, required: false
-  public get failOnFirstError() {
-    return this.getBooleanAttribute('fail_on_first_error');
-  }
+  return dataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesZendesk {
 }
@@ -1697,7 +1062,7 @@ export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPr
   }
 
   // error_handling_config - computed: true, optional: false, required: false
-  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesZendeskErrorHandlingConfigOutputReference(this, "error_handling_config");
+  private _errorHandlingConfig = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference(this, "error_handling_config");
   public get errorHandlingConfig() {
     return this._errorHandlingConfig;
   }
@@ -1773,13 +1138,13 @@ export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPr
   }
 
   // event_bridge - computed: true, optional: false, required: false
-  private _eventBridge = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesEventBridgeOutputReference(this, "event_bridge");
+  private _eventBridge = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesMarketoOutputReference(this, "event_bridge");
   public get eventBridge() {
     return this._eventBridge;
   }
 
   // lookout_metrics - computed: true, optional: false, required: false
-  private _lookoutMetrics = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesLookoutMetricsOutputReference(this, "lookout_metrics");
+  private _lookoutMetrics = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "lookout_metrics");
   public get lookoutMetrics() {
     return this._lookoutMetrics;
   }
@@ -1815,7 +1180,7 @@ export class DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPr
   }
 
   // snowflake - computed: true, optional: false, required: false
-  private _snowflake = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesSnowflakeOutputReference(this, "snowflake");
+  private _snowflake = new DataAwsccAppflowFlowDestinationFlowConfigListDestinationConnectorPropertiesRedshiftOutputReference(this, "snowflake");
   public get snowflake() {
     return this._snowflake;
   }
@@ -2100,55 +1465,11 @@ export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesAm
 }
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeToTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeToHclTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesCustomConnectorDataTransferApi {
 }
@@ -2279,325 +1600,61 @@ export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDa
 }
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogToTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogToHclTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace {
 }
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceToTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceToHclTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics {
 }
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsToTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsToHclTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus {
 }
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusToTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusToHclTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo {
 }
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoToTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoToHclTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesPardot {
 }
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesPardotToTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesPardot): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesPardotToHclTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesPardot): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesPardotOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesPardot | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesPardot | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesS3S3InputFormatConfig {
 }
@@ -2965,109 +2022,21 @@ export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSe
 }
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowToTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowToHclTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular {
 }
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSingularToTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSingularToHclTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSingularOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlack {
 }
@@ -3127,55 +2096,11 @@ export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesTr
 }
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroToTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroToHclTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesVeeva {
 }
@@ -3255,55 +2180,11 @@ export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesZe
 }
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskToTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskToHclTerraform(struct?: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object - computed: true, optional: false, required: false
-  public get object() {
-    return this.getStringAttribute('object');
-  }
+  return dataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowSourceFlowConfigSourceConnectorProperties {
 }
@@ -3355,7 +2236,7 @@ export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesOutput
   }
 
   // amplitude - computed: true, optional: false, required: false
-  private _amplitude = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeOutputReference(this, "amplitude");
+  private _amplitude = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "amplitude");
   public get amplitude() {
     return this._amplitude;
   }
@@ -3367,37 +2248,37 @@ export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesOutput
   }
 
   // datadog - computed: true, optional: false, required: false
-  private _datadog = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogOutputReference(this, "datadog");
+  private _datadog = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "datadog");
   public get datadog() {
     return this._datadog;
   }
 
   // dynatrace - computed: true, optional: false, required: false
-  private _dynatrace = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceOutputReference(this, "dynatrace");
+  private _dynatrace = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "dynatrace");
   public get dynatrace() {
     return this._dynatrace;
   }
 
   // google_analytics - computed: true, optional: false, required: false
-  private _googleAnalytics = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsOutputReference(this, "google_analytics");
+  private _googleAnalytics = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "google_analytics");
   public get googleAnalytics() {
     return this._googleAnalytics;
   }
 
   // infor_nexus - computed: true, optional: false, required: false
-  private _inforNexus = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusOutputReference(this, "infor_nexus");
+  private _inforNexus = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "infor_nexus");
   public get inforNexus() {
     return this._inforNexus;
   }
 
   // marketo - computed: true, optional: false, required: false
-  private _marketo = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoOutputReference(this, "marketo");
+  private _marketo = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "marketo");
   public get marketo() {
     return this._marketo;
   }
 
   // pardot - computed: true, optional: false, required: false
-  private _pardot = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesPardotOutputReference(this, "pardot");
+  private _pardot = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "pardot");
   public get pardot() {
     return this._pardot;
   }
@@ -3421,13 +2302,13 @@ export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesOutput
   }
 
   // service_now - computed: true, optional: false, required: false
-  private _serviceNow = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowOutputReference(this, "service_now");
+  private _serviceNow = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "service_now");
   public get serviceNow() {
     return this._serviceNow;
   }
 
   // singular - computed: true, optional: false, required: false
-  private _singular = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSingularOutputReference(this, "singular");
+  private _singular = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "singular");
   public get singular() {
     return this._singular;
   }
@@ -3439,7 +2320,7 @@ export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesOutput
   }
 
   // trendmicro - computed: true, optional: false, required: false
-  private _trendmicro = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroOutputReference(this, "trendmicro");
+  private _trendmicro = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "trendmicro");
   public get trendmicro() {
     return this._trendmicro;
   }
@@ -3451,7 +2332,7 @@ export class DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesOutput
   }
 
   // zendesk - computed: true, optional: false, required: false
-  private _zendesk = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskOutputReference(this, "zendesk");
+  private _zendesk = new DataAwsccAppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "zendesk");
   public get zendesk() {
     return this._zendesk;
   }
@@ -3750,81 +2631,11 @@ export interface DataAwsccAppflowFlowTasksTaskProperties {
 }
 
 export function dataAwsccAppflowFlowTasksTaskPropertiesToTerraform(struct?: DataAwsccAppflowFlowTasksTaskProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppflowFlowTagsToTerraform(struct);
 }
-
 
 export function dataAwsccAppflowFlowTasksTaskPropertiesToHclTerraform(struct?: DataAwsccAppflowFlowTasksTaskProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppflowFlowTasksTaskPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccAppflowFlowTasksTaskProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppflowFlowTasksTaskProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccAppflowFlowTasksTaskPropertiesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccAppflowFlowTasksTaskPropertiesOutputReference {
-    return new DataAwsccAppflowFlowTasksTaskPropertiesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccAppflowFlowTagsToHclTerraform(struct);
 }
 export interface DataAwsccAppflowFlowTasks {
 }
@@ -3894,7 +2705,7 @@ export class DataAwsccAppflowFlowTasksOutputReference extends cdktn.ComplexObjec
   }
 
   // task_properties - computed: true, optional: false, required: false
-  private _taskProperties = new DataAwsccAppflowFlowTasksTaskPropertiesList(this, "task_properties", false);
+  private _taskProperties = new DataAwsccAppflowFlowTagsList(this, "task_properties", false);
   public get taskProperties() {
     return this._taskProperties;
   }

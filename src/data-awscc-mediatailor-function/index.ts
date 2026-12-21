@@ -26,65 +26,11 @@ export interface DataAwsccMediatailorFunctionAwsServiceRequestConfigurationCache
 }
 
 export function dataAwsccMediatailorFunctionAwsServiceRequestConfigurationCacheToTerraform(struct?: DataAwsccMediatailorFunctionAwsServiceRequestConfigurationCache): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediatailorFunctionHttpRequestConfigurationCacheToTerraform(struct);
 }
-
 
 export function dataAwsccMediatailorFunctionAwsServiceRequestConfigurationCacheToHclTerraform(struct?: DataAwsccMediatailorFunctionAwsServiceRequestConfigurationCache): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediatailorFunctionAwsServiceRequestConfigurationCacheOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediatailorFunctionAwsServiceRequestConfigurationCache | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediatailorFunctionAwsServiceRequestConfigurationCache | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // ttl_maximum_seconds - computed: true, optional: false, required: false
-  public get ttlMaximumSeconds() {
-    return this.getNumberAttribute('ttl_maximum_seconds');
-  }
-
-  // ttl_minimum_seconds - computed: true, optional: false, required: false
-  public get ttlMinimumSeconds() {
-    return this.getNumberAttribute('ttl_minimum_seconds');
-  }
+  return dataAwsccMediatailorFunctionHttpRequestConfigurationCacheToHclTerraform(struct);
 }
 export interface DataAwsccMediatailorFunctionAwsServiceRequestConfiguration {
 }
@@ -141,7 +87,7 @@ export class DataAwsccMediatailorFunctionAwsServiceRequestConfigurationOutputRef
   }
 
   // cache - computed: true, optional: false, required: false
-  private _cache = new DataAwsccMediatailorFunctionAwsServiceRequestConfigurationCacheOutputReference(this, "cache");
+  private _cache = new DataAwsccMediatailorFunctionHttpRequestConfigurationCacheOutputReference(this, "cache");
   public get cache() {
     return this._cache;
   }
@@ -569,86 +515,11 @@ export interface DataAwsccMediatailorFunctionSequentialExecutorConfigurationFunc
 }
 
 export function dataAwsccMediatailorFunctionSequentialExecutorConfigurationFunctionListStructToTerraform(struct?: DataAwsccMediatailorFunctionSequentialExecutorConfigurationFunctionListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediatailorFunctionConcurrentExecutorConfigurationFunctionListStructToTerraform(struct);
 }
-
 
 export function dataAwsccMediatailorFunctionSequentialExecutorConfigurationFunctionListStructToHclTerraform(struct?: DataAwsccMediatailorFunctionSequentialExecutorConfigurationFunctionListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediatailorFunctionSequentialExecutorConfigurationFunctionListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccMediatailorFunctionSequentialExecutorConfigurationFunctionListStruct | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediatailorFunctionSequentialExecutorConfigurationFunctionListStruct | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // alias - computed: true, optional: false, required: false
-  public get alias() {
-    return this.getStringAttribute('alias');
-  }
-
-  // function_id - computed: true, optional: false, required: false
-  public get functionId() {
-    return this.getStringAttribute('function_id');
-  }
-
-  // run_condition - computed: true, optional: false, required: false
-  public get runCondition() {
-    return this.getStringAttribute('run_condition');
-  }
-}
-
-export class DataAwsccMediatailorFunctionSequentialExecutorConfigurationFunctionListStructList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccMediatailorFunctionSequentialExecutorConfigurationFunctionListStructOutputReference {
-    return new DataAwsccMediatailorFunctionSequentialExecutorConfigurationFunctionListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccMediatailorFunctionConcurrentExecutorConfigurationFunctionListStructToHclTerraform(struct);
 }
 export interface DataAwsccMediatailorFunctionSequentialExecutorConfiguration {
 }
@@ -700,7 +571,7 @@ export class DataAwsccMediatailorFunctionSequentialExecutorConfigurationOutputRe
   }
 
   // function_list - computed: true, optional: false, required: false
-  private _functionList = new DataAwsccMediatailorFunctionSequentialExecutorConfigurationFunctionListStructList(this, "function_list", false);
+  private _functionList = new DataAwsccMediatailorFunctionConcurrentExecutorConfigurationFunctionListStructList(this, "function_list", false);
   public get functionList() {
     return this._functionList;
   }
@@ -805,157 +676,21 @@ export interface DataAwsccMediatailorFunctionVastRequestConfigurationCache {
 }
 
 export function dataAwsccMediatailorFunctionVastRequestConfigurationCacheToTerraform(struct?: DataAwsccMediatailorFunctionVastRequestConfigurationCache): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediatailorFunctionHttpRequestConfigurationCacheToTerraform(struct);
 }
-
 
 export function dataAwsccMediatailorFunctionVastRequestConfigurationCacheToHclTerraform(struct?: DataAwsccMediatailorFunctionVastRequestConfigurationCache): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediatailorFunctionVastRequestConfigurationCacheOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediatailorFunctionVastRequestConfigurationCache | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediatailorFunctionVastRequestConfigurationCache | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // ttl_maximum_seconds - computed: true, optional: false, required: false
-  public get ttlMaximumSeconds() {
-    return this.getNumberAttribute('ttl_maximum_seconds');
-  }
-
-  // ttl_minimum_seconds - computed: true, optional: false, required: false
-  public get ttlMinimumSeconds() {
-    return this.getNumberAttribute('ttl_minimum_seconds');
-  }
+  return dataAwsccMediatailorFunctionHttpRequestConfigurationCacheToHclTerraform(struct);
 }
 export interface DataAwsccMediatailorFunctionVastRequestConfiguration {
 }
 
 export function dataAwsccMediatailorFunctionVastRequestConfigurationToTerraform(struct?: DataAwsccMediatailorFunctionVastRequestConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediatailorFunctionHttpRequestConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccMediatailorFunctionVastRequestConfigurationToHclTerraform(struct?: DataAwsccMediatailorFunctionVastRequestConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediatailorFunctionVastRequestConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediatailorFunctionVastRequestConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediatailorFunctionVastRequestConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // body - computed: true, optional: false, required: false
-  public get body() {
-    return this.getStringAttribute('body');
-  }
-
-  // cache - computed: true, optional: false, required: false
-  private _cache = new DataAwsccMediatailorFunctionVastRequestConfigurationCacheOutputReference(this, "cache");
-  public get cache() {
-    return this._cache;
-  }
-
-  // headers - computed: true, optional: false, required: false
-  private _headers = new cdktn.StringMap(this, "headers");
-  public get headers() {
-    return this._headers;
-  }
-
-  // method_type - computed: true, optional: false, required: false
-  public get methodType() {
-    return this.getStringAttribute('method_type');
-  }
-
-  // output - computed: true, optional: false, required: false
-  private _output = new cdktn.StringMap(this, "output");
-  public get output() {
-    return this._output;
-  }
-
-  // request_timeout_milliseconds - computed: true, optional: false, required: false
-  public get requestTimeoutMilliseconds() {
-    return this.getNumberAttribute('request_timeout_milliseconds');
-  }
-
-  // runtime - computed: true, optional: false, required: false
-  public get runtime() {
-    return this.getStringAttribute('runtime');
-  }
-
-  // url - computed: true, optional: false, required: false
-  public get url() {
-    return this.getStringAttribute('url');
-  }
+  return dataAwsccMediatailorFunctionHttpRequestConfigurationToHclTerraform(struct);
 }
 
 /**
@@ -1086,7 +821,7 @@ export class DataAwsccMediatailorFunction extends cdktn.TerraformDataSource {
   }
 
   // vast_request_configuration - computed: true, optional: false, required: false
-  private _vastRequestConfiguration = new DataAwsccMediatailorFunctionVastRequestConfigurationOutputReference(this, "vast_request_configuration");
+  private _vastRequestConfiguration = new DataAwsccMediatailorFunctionHttpRequestConfigurationOutputReference(this, "vast_request_configuration");
   public get vastRequestConfiguration() {
     return this._vastRequestConfiguration;
   }

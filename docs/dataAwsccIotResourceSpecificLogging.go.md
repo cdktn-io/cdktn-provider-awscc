@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotResourceSpecificLogging.DataAwsccIotResourceSpecificLogging.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotresourcespecificlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotresourcespecificlogging"
 
 dataawscciotresourcespecificlogging.NewDataAwsccIotResourceSpecificLogging(scope Construct, id *string, config DataAwsccIotResourceSpecificLoggingConfig) DataAwsccIotResourceSpecificLogging
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotResourceSpecificLogging.DataAwsccIotResourceSpecificLogging.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotresourcespecificlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotresourcespecificlogging"
 
 dataawscciotresourcespecificlogging.DataAwsccIotResourceSpecificLogging_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotResourceSpecificLogging.DataAwsccIotResourceSpecificLogging.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotresourcespecificlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotresourcespecificlogging"
 
 dataawscciotresourcespecificlogging.DataAwsccIotResourceSpecificLogging_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotresourcespecificlogging.DataAwsccIotResourceSpecificLogging_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotResourceSpecificLogging.DataAwsccIotResourceSpecificLogging.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotresourcespecificlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotresourcespecificlogging"
 
 dataawscciotresourcespecificlogging.DataAwsccIotResourceSpecificLogging_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotresourcespecificlogging.DataAwsccIotResourceSpecificLogging_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotResourceSpecificLogging.DataAwsccIotResourceSpecificLogging.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotresourcespecificlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotresourcespecificlogging"
 
 dataawscciotresourcespecificlogging.DataAwsccIotResourceSpecificLogging_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotResourceSpecificLogging.DataAwsccIotResourceSpecificLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotresourcespecificlogging"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotresourcespecificlogging"
 
 &dataawscciotresourcespecificlogging.DataAwsccIotResourceSpecificLoggingConfig {
 	Connection: interface{},

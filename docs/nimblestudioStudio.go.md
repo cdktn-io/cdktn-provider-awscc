@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudio.NimblestudioStudio.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudio"
 
 nimblestudiostudio.NewNimblestudioStudio(scope Construct, id *string, config NimblestudioStudioConfig) NimblestudioStudio
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.nimblestudioStudio.NimblestudioStudio.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudio"
 
 nimblestudiostudio.NimblestudioStudio_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.nimblestudioStudio.NimblestudioStudio.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudio"
 
 nimblestudiostudio.NimblestudioStudio_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ nimblestudiostudio.NimblestudioStudio_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.nimblestudioStudio.NimblestudioStudio.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudio"
 
 nimblestudiostudio.NimblestudioStudio_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ nimblestudiostudio.NimblestudioStudio_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.nimblestudioStudio.NimblestudioStudio.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudio"
 
 nimblestudiostudio.NimblestudioStudio_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -938,7 +938,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.nimblestudioStudio.NimblestudioStudioConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudio"
 
 &nimblestudiostudio.NimblestudioStudioConfig {
 	Connection: interface{},
@@ -952,7 +952,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudio"
 	DisplayName: *string,
 	StudioName: *string,
 	UserRoleArn: *string,
-	StudioEncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.nimblestudioStudio.NimblestudioStudioStudioEncryptionConfiguration,
+	StudioEncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3.nimblestudioStudio.NimblestudioStudioStudioEncryptionConfiguration,
 	Tags: *map[string]*string,
 }
 ```
@@ -1124,7 +1124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.nimblestudioStudio.NimblestudioStudioStudioEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudio"
 
 &nimblestudiostudio.NimblestudioStudioStudioEncryptionConfiguration {
 	KeyArn: *string,
@@ -1172,7 +1172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.nimblestudioStudio.NimblestudioStudioStudioEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/nimblestudiostudio"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/nimblestudiostudio"
 
 nimblestudiostudio.NewNimblestudioStudioStudioEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) NimblestudioStudioStudioEncryptionConfigurationOutputReference
 ```

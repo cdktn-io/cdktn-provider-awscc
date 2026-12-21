@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBuckets.DataAwsccS3TablesTableBuckets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebuckets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebuckets"
 
 dataawsccs3tablestablebuckets.NewDataAwsccS3TablesTableBuckets(scope Construct, id *string, config DataAwsccS3TablesTableBucketsConfig) DataAwsccS3TablesTableBuckets
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBuckets.DataAwsccS3TablesTableBuckets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebuckets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebuckets"
 
 dataawsccs3tablestablebuckets.DataAwsccS3TablesTableBuckets_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBuckets.DataAwsccS3TablesTableBuckets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebuckets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebuckets"
 
 dataawsccs3tablestablebuckets.DataAwsccS3TablesTableBuckets_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3tablestablebuckets.DataAwsccS3TablesTableBuckets_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBuckets.DataAwsccS3TablesTableBuckets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebuckets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebuckets"
 
 dataawsccs3tablestablebuckets.DataAwsccS3TablesTableBuckets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3tablestablebuckets.DataAwsccS3TablesTableBuckets_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBuckets.DataAwsccS3TablesTableBuckets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebuckets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebuckets"
 
 dataawsccs3tablestablebuckets.DataAwsccS3TablesTableBuckets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesTableBuckets.DataAwsccS3TablesTableBucketsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablestablebuckets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablestablebuckets"
 
 &dataawsccs3tablestablebuckets.DataAwsccS3TablesTableBucketsConfig {
 	Connection: interface{},

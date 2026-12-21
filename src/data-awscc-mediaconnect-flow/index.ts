@@ -288,81 +288,11 @@ export interface DataAwsccMediaconnectFlowMediaStreamsTags {
 }
 
 export function dataAwsccMediaconnectFlowMediaStreamsTagsToTerraform(struct?: DataAwsccMediaconnectFlowMediaStreamsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediaconnectFlowTagsToTerraform(struct);
 }
-
 
 export function dataAwsccMediaconnectFlowMediaStreamsTagsToHclTerraform(struct?: DataAwsccMediaconnectFlowMediaStreamsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediaconnectFlowMediaStreamsTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccMediaconnectFlowMediaStreamsTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediaconnectFlowMediaStreamsTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccMediaconnectFlowMediaStreamsTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccMediaconnectFlowMediaStreamsTagsOutputReference {
-    return new DataAwsccMediaconnectFlowMediaStreamsTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccMediaconnectFlowTagsToHclTerraform(struct);
 }
 export interface DataAwsccMediaconnectFlowMediaStreams {
 }
@@ -452,7 +382,7 @@ export class DataAwsccMediaconnectFlowMediaStreamsOutputReference extends cdktn.
   }
 
   // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccMediaconnectFlowMediaStreamsTagsList(this, "tags", false);
+  private _tags = new DataAwsccMediaconnectFlowTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -1297,81 +1227,11 @@ export interface DataAwsccMediaconnectFlowSourceTags {
 }
 
 export function dataAwsccMediaconnectFlowSourceTagsToTerraform(struct?: DataAwsccMediaconnectFlowSourceTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediaconnectFlowTagsToTerraform(struct);
 }
-
 
 export function dataAwsccMediaconnectFlowSourceTagsToHclTerraform(struct?: DataAwsccMediaconnectFlowSourceTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediaconnectFlowSourceTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccMediaconnectFlowSourceTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediaconnectFlowSourceTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccMediaconnectFlowSourceTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccMediaconnectFlowSourceTagsOutputReference {
-    return new DataAwsccMediaconnectFlowSourceTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccMediaconnectFlowTagsToHclTerraform(struct);
 }
 export interface DataAwsccMediaconnectFlowSource {
 }
@@ -1543,7 +1403,7 @@ export class DataAwsccMediaconnectFlowSourceOutputReference extends cdktn.Comple
   }
 
   // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccMediaconnectFlowSourceTagsList(this, "tags", false);
+  private _tags = new DataAwsccMediaconnectFlowTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -1821,119 +1681,21 @@ export interface DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringS
 }
 
 export function dataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFramesToTerraform(struct?: DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFrames): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToTerraform(struct);
 }
-
 
 export function dataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFramesToHclTerraform(struct?: DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFrames): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFramesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFrames | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFrames | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // threshold_seconds - computed: true, optional: false, required: false
-  public get thresholdSeconds() {
-    return this.getNumberAttribute('threshold_seconds');
-  }
+  return dataAwsccMediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToHclTerraform(struct);
 }
 export interface DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames {
 }
 
 export function dataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFramesToTerraform(struct?: DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToTerraform(struct);
 }
-
 
 export function dataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFramesToHclTerraform(struct?: DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFramesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // threshold_seconds - computed: true, optional: false, required: false
-  public get thresholdSeconds() {
-    return this.getNumberAttribute('threshold_seconds');
-  }
+  return dataAwsccMediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToHclTerraform(struct);
 }
 export interface DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettings {
 }
@@ -1987,13 +1749,13 @@ export class DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSetti
   }
 
   // black_frames - computed: true, optional: false, required: false
-  private _blackFrames = new DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFramesOutputReference(this, "black_frames");
+  private _blackFrames = new DataAwsccMediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioOutputReference(this, "black_frames");
   public get blackFrames() {
     return this._blackFrames;
   }
 
   // frozen_frames - computed: true, optional: false, required: false
-  private _frozenFrames = new DataAwsccMediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFramesOutputReference(this, "frozen_frames");
+  private _frozenFrames = new DataAwsccMediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioOutputReference(this, "frozen_frames");
   public get frozenFrames() {
     return this._frozenFrames;
   }
@@ -2172,81 +1934,11 @@ export interface DataAwsccMediaconnectFlowVpcInterfacesTags {
 }
 
 export function dataAwsccMediaconnectFlowVpcInterfacesTagsToTerraform(struct?: DataAwsccMediaconnectFlowVpcInterfacesTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediaconnectFlowTagsToTerraform(struct);
 }
-
 
 export function dataAwsccMediaconnectFlowVpcInterfacesTagsToHclTerraform(struct?: DataAwsccMediaconnectFlowVpcInterfacesTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediaconnectFlowVpcInterfacesTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccMediaconnectFlowVpcInterfacesTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediaconnectFlowVpcInterfacesTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccMediaconnectFlowVpcInterfacesTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccMediaconnectFlowVpcInterfacesTagsOutputReference {
-    return new DataAwsccMediaconnectFlowVpcInterfacesTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccMediaconnectFlowTagsToHclTerraform(struct);
 }
 export interface DataAwsccMediaconnectFlowVpcInterfaces {
 }
@@ -2330,7 +2022,7 @@ export class DataAwsccMediaconnectFlowVpcInterfacesOutputReference extends cdktn
   }
 
   // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccMediaconnectFlowVpcInterfacesTagsList(this, "tags", false);
+  private _tags = new DataAwsccMediaconnectFlowTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }

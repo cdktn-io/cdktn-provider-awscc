@@ -377,81 +377,11 @@ export interface DataAwsccCloudformationStackSetStackInstancesGroupParameterOver
 }
 
 export function dataAwsccCloudformationStackSetStackInstancesGroupParameterOverridesToTerraform(struct?: DataAwsccCloudformationStackSetStackInstancesGroupParameterOverrides): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCloudformationStackSetParametersToTerraform(struct);
 }
-
 
 export function dataAwsccCloudformationStackSetStackInstancesGroupParameterOverridesToHclTerraform(struct?: DataAwsccCloudformationStackSetStackInstancesGroupParameterOverrides): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCloudformationStackSetStackInstancesGroupParameterOverridesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCloudformationStackSetStackInstancesGroupParameterOverrides | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCloudformationStackSetStackInstancesGroupParameterOverrides | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // parameter_key - computed: true, optional: false, required: false
-  public get parameterKey() {
-    return this.getStringAttribute('parameter_key');
-  }
-
-  // parameter_value - computed: true, optional: false, required: false
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-}
-
-export class DataAwsccCloudformationStackSetStackInstancesGroupParameterOverridesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCloudformationStackSetStackInstancesGroupParameterOverridesOutputReference {
-    return new DataAwsccCloudformationStackSetStackInstancesGroupParameterOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCloudformationStackSetParametersToHclTerraform(struct);
 }
 export interface DataAwsccCloudformationStackSetStackInstancesGroup {
 }
@@ -511,7 +441,7 @@ export class DataAwsccCloudformationStackSetStackInstancesGroupOutputReference e
   }
 
   // parameter_overrides - computed: true, optional: false, required: false
-  private _parameterOverrides = new DataAwsccCloudformationStackSetStackInstancesGroupParameterOverridesList(this, "parameter_overrides", true);
+  private _parameterOverrides = new DataAwsccCloudformationStackSetParametersList(this, "parameter_overrides", true);
   public get parameterOverrides() {
     return this._parameterOverrides;
   }

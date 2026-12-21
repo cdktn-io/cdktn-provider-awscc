@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 dataawsccsesmultiregionendpoint.NewDataAwsccSesMultiRegionEndpoint(scope Construct, id *string, config DataAwsccSesMultiRegionEndpointConfig) DataAwsccSesMultiRegionEndpoint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 dataawsccsesmultiregionendpoint.DataAwsccSesMultiRegionEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 dataawsccsesmultiregionendpoint.DataAwsccSesMultiRegionEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesmultiregionendpoint.DataAwsccSesMultiRegionEndpoint_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpoint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 dataawsccsesmultiregionendpoint.DataAwsccSesMultiRegionEndpoint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesmultiregionendpoint.DataAwsccSesMultiRegionEndpoint_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 dataawsccsesmultiregionendpoint.DataAwsccSesMultiRegionEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 &dataawsccsesmultiregionendpoint.DataAwsccSesMultiRegionEndpointConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpointDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 &dataawsccsesmultiregionendpoint.DataAwsccSesMultiRegionEndpointDetails {
 
@@ -789,7 +789,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultire
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpointDetailsRouteDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 &dataawsccsesmultiregionendpoint.DataAwsccSesMultiRegionEndpointDetailsRouteDetails {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultire
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 &dataawsccsesmultiregionendpoint.DataAwsccSesMultiRegionEndpointTags {
 
@@ -817,7 +817,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultire
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpointDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 dataawsccsesmultiregionendpoint.NewDataAwsccSesMultiRegionEndpointDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesMultiRegionEndpointDetailsOutputReference
 ```
@@ -1077,7 +1077,7 @@ func InternalValue() DataAwsccSesMultiRegionEndpointDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpointDetailsRouteDetailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 dataawsccsesmultiregionendpoint.NewDataAwsccSesMultiRegionEndpointDetailsRouteDetailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSesMultiRegionEndpointDetailsRouteDetailsList
 ```
@@ -1226,7 +1226,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpointDetailsRouteDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 dataawsccsesmultiregionendpoint.NewDataAwsccSesMultiRegionEndpointDetailsRouteDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSesMultiRegionEndpointDetailsRouteDetailsOutputReference
 ```
@@ -1504,7 +1504,7 @@ func InternalValue() DataAwsccSesMultiRegionEndpointDetailsRouteDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 dataawsccsesmultiregionendpoint.NewDataAwsccSesMultiRegionEndpointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSesMultiRegionEndpointTagsList
 ```
@@ -1653,7 +1653,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMultiRegionEndpoint.DataAwsccSesMultiRegionEndpointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesmultiregionendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesmultiregionendpoint"
 
 dataawsccsesmultiregionendpoint.NewDataAwsccSesMultiRegionEndpointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSesMultiRegionEndpointTagsOutputReference
 ```

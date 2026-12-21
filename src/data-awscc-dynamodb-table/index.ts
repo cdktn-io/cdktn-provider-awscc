@@ -165,376 +165,61 @@ export interface DataAwsccDynamodbTableGlobalSecondaryIndexesContributorInsights
 }
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesContributorInsightsSpecificationToTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesContributorInsightsSpecification): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDynamodbTableContributorInsightsSpecificationToTerraform(struct);
 }
-
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesContributorInsightsSpecificationToHclTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesContributorInsightsSpecification): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDynamodbTableGlobalSecondaryIndexesContributorInsightsSpecificationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDynamodbTableGlobalSecondaryIndexesContributorInsightsSpecification | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDynamodbTableGlobalSecondaryIndexesContributorInsightsSpecification | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-
-  // mode - computed: true, optional: false, required: false
-  public get mode() {
-    return this.getStringAttribute('mode');
-  }
+  return dataAwsccDynamodbTableContributorInsightsSpecificationToHclTerraform(struct);
 }
 export interface DataAwsccDynamodbTableGlobalSecondaryIndexesKeySchema {
 }
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesKeySchemaToTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesKeySchema): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDynamodbTableLocalSecondaryIndexesKeySchemaToTerraform(struct);
 }
-
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesKeySchemaToHclTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesKeySchema): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDynamodbTableGlobalSecondaryIndexesKeySchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDynamodbTableGlobalSecondaryIndexesKeySchema | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDynamodbTableGlobalSecondaryIndexesKeySchema | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // attribute_name - computed: true, optional: false, required: false
-  public get attributeName() {
-    return this.getStringAttribute('attribute_name');
-  }
-
-  // key_type - computed: true, optional: false, required: false
-  public get keyType() {
-    return this.getStringAttribute('key_type');
-  }
-}
-
-export class DataAwsccDynamodbTableGlobalSecondaryIndexesKeySchemaList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDynamodbTableGlobalSecondaryIndexesKeySchemaOutputReference {
-    return new DataAwsccDynamodbTableGlobalSecondaryIndexesKeySchemaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDynamodbTableLocalSecondaryIndexesKeySchemaToHclTerraform(struct);
 }
 export interface DataAwsccDynamodbTableGlobalSecondaryIndexesOnDemandThroughput {
 }
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesOnDemandThroughputToTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesOnDemandThroughput): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDynamodbTableOnDemandThroughputToTerraform(struct);
 }
-
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesOnDemandThroughputToHclTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesOnDemandThroughput): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDynamodbTableGlobalSecondaryIndexesOnDemandThroughputOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDynamodbTableGlobalSecondaryIndexesOnDemandThroughput | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDynamodbTableGlobalSecondaryIndexesOnDemandThroughput | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max_read_request_units - computed: true, optional: false, required: false
-  public get maxReadRequestUnits() {
-    return this.getNumberAttribute('max_read_request_units');
-  }
-
-  // max_write_request_units - computed: true, optional: false, required: false
-  public get maxWriteRequestUnits() {
-    return this.getNumberAttribute('max_write_request_units');
-  }
+  return dataAwsccDynamodbTableOnDemandThroughputToHclTerraform(struct);
 }
 export interface DataAwsccDynamodbTableGlobalSecondaryIndexesProjection {
 }
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesProjectionToTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesProjection): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDynamodbTableVectorIndexesProjectionToTerraform(struct);
 }
-
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesProjectionToHclTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesProjection): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDynamodbTableGlobalSecondaryIndexesProjectionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDynamodbTableGlobalSecondaryIndexesProjection | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDynamodbTableGlobalSecondaryIndexesProjection | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // non_key_attributes - computed: true, optional: false, required: false
-  public get nonKeyAttributes() {
-    return this.getListAttribute('non_key_attributes');
-  }
-
-  // projection_type - computed: true, optional: false, required: false
-  public get projectionType() {
-    return this.getStringAttribute('projection_type');
-  }
+  return dataAwsccDynamodbTableVectorIndexesProjectionToHclTerraform(struct);
 }
 export interface DataAwsccDynamodbTableGlobalSecondaryIndexesProvisionedThroughput {
 }
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesProvisionedThroughputToTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesProvisionedThroughput): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDynamodbTableProvisionedThroughputToTerraform(struct);
 }
-
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesProvisionedThroughputToHclTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesProvisionedThroughput): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDynamodbTableGlobalSecondaryIndexesProvisionedThroughputOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDynamodbTableGlobalSecondaryIndexesProvisionedThroughput | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDynamodbTableGlobalSecondaryIndexesProvisionedThroughput | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // read_capacity_units - computed: true, optional: false, required: false
-  public get readCapacityUnits() {
-    return this.getNumberAttribute('read_capacity_units');
-  }
-
-  // write_capacity_units - computed: true, optional: false, required: false
-  public get writeCapacityUnits() {
-    return this.getNumberAttribute('write_capacity_units');
-  }
+  return dataAwsccDynamodbTableProvisionedThroughputToHclTerraform(struct);
 }
 export interface DataAwsccDynamodbTableGlobalSecondaryIndexesWarmThroughput {
 }
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesWarmThroughputToTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesWarmThroughput): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDynamodbTableWarmThroughputToTerraform(struct);
 }
-
 
 export function dataAwsccDynamodbTableGlobalSecondaryIndexesWarmThroughputToHclTerraform(struct?: DataAwsccDynamodbTableGlobalSecondaryIndexesWarmThroughput): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDynamodbTableGlobalSecondaryIndexesWarmThroughputOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDynamodbTableGlobalSecondaryIndexesWarmThroughput | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDynamodbTableGlobalSecondaryIndexesWarmThroughput | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // read_units_per_second - computed: true, optional: false, required: false
-  public get readUnitsPerSecond() {
-    return this.getNumberAttribute('read_units_per_second');
-  }
-
-  // write_units_per_second - computed: true, optional: false, required: false
-  public get writeUnitsPerSecond() {
-    return this.getNumberAttribute('write_units_per_second');
-  }
+  return dataAwsccDynamodbTableWarmThroughputToHclTerraform(struct);
 }
 export interface DataAwsccDynamodbTableGlobalSecondaryIndexes {
 }
@@ -588,7 +273,7 @@ export class DataAwsccDynamodbTableGlobalSecondaryIndexesOutputReference extends
   }
 
   // contributor_insights_specification - computed: true, optional: false, required: false
-  private _contributorInsightsSpecification = new DataAwsccDynamodbTableGlobalSecondaryIndexesContributorInsightsSpecificationOutputReference(this, "contributor_insights_specification");
+  private _contributorInsightsSpecification = new DataAwsccDynamodbTableContributorInsightsSpecificationOutputReference(this, "contributor_insights_specification");
   public get contributorInsightsSpecification() {
     return this._contributorInsightsSpecification;
   }
@@ -599,31 +284,31 @@ export class DataAwsccDynamodbTableGlobalSecondaryIndexesOutputReference extends
   }
 
   // key_schema - computed: true, optional: false, required: false
-  private _keySchema = new DataAwsccDynamodbTableGlobalSecondaryIndexesKeySchemaList(this, "key_schema", false);
+  private _keySchema = new DataAwsccDynamodbTableLocalSecondaryIndexesKeySchemaList(this, "key_schema", false);
   public get keySchema() {
     return this._keySchema;
   }
 
   // on_demand_throughput - computed: true, optional: false, required: false
-  private _onDemandThroughput = new DataAwsccDynamodbTableGlobalSecondaryIndexesOnDemandThroughputOutputReference(this, "on_demand_throughput");
+  private _onDemandThroughput = new DataAwsccDynamodbTableOnDemandThroughputOutputReference(this, "on_demand_throughput");
   public get onDemandThroughput() {
     return this._onDemandThroughput;
   }
 
   // projection - computed: true, optional: false, required: false
-  private _projection = new DataAwsccDynamodbTableGlobalSecondaryIndexesProjectionOutputReference(this, "projection");
+  private _projection = new DataAwsccDynamodbTableVectorIndexesProjectionOutputReference(this, "projection");
   public get projection() {
     return this._projection;
   }
 
   // provisioned_throughput - computed: true, optional: false, required: false
-  private _provisionedThroughput = new DataAwsccDynamodbTableGlobalSecondaryIndexesProvisionedThroughputOutputReference(this, "provisioned_throughput");
+  private _provisionedThroughput = new DataAwsccDynamodbTableProvisionedThroughputOutputReference(this, "provisioned_throughput");
   public get provisionedThroughput() {
     return this._provisionedThroughput;
   }
 
   // warm_throughput - computed: true, optional: false, required: false
-  private _warmThroughput = new DataAwsccDynamodbTableGlobalSecondaryIndexesWarmThroughputOutputReference(this, "warm_throughput");
+  private _warmThroughput = new DataAwsccDynamodbTableWarmThroughputOutputReference(this, "warm_throughput");
   public get warmThroughput() {
     return this._warmThroughput;
   }
@@ -1039,60 +724,11 @@ export interface DataAwsccDynamodbTableLocalSecondaryIndexesProjection {
 }
 
 export function dataAwsccDynamodbTableLocalSecondaryIndexesProjectionToTerraform(struct?: DataAwsccDynamodbTableLocalSecondaryIndexesProjection): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDynamodbTableVectorIndexesProjectionToTerraform(struct);
 }
-
 
 export function dataAwsccDynamodbTableLocalSecondaryIndexesProjectionToHclTerraform(struct?: DataAwsccDynamodbTableLocalSecondaryIndexesProjection): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDynamodbTableLocalSecondaryIndexesProjectionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDynamodbTableLocalSecondaryIndexesProjection | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDynamodbTableLocalSecondaryIndexesProjection | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // non_key_attributes - computed: true, optional: false, required: false
-  public get nonKeyAttributes() {
-    return this.getListAttribute('non_key_attributes');
-  }
-
-  // projection_type - computed: true, optional: false, required: false
-  public get projectionType() {
-    return this.getStringAttribute('projection_type');
-  }
+  return dataAwsccDynamodbTableVectorIndexesProjectionToHclTerraform(struct);
 }
 export interface DataAwsccDynamodbTableLocalSecondaryIndexes {
 }
@@ -1157,7 +793,7 @@ export class DataAwsccDynamodbTableLocalSecondaryIndexesOutputReference extends 
   }
 
   // projection - computed: true, optional: false, required: false
-  private _projection = new DataAwsccDynamodbTableLocalSecondaryIndexesProjectionOutputReference(this, "projection");
+  private _projection = new DataAwsccDynamodbTableVectorIndexesProjectionOutputReference(this, "projection");
   public get projection() {
     return this._projection;
   }
@@ -1480,55 +1116,11 @@ export interface DataAwsccDynamodbTableStreamSpecificationResourcePolicy {
 }
 
 export function dataAwsccDynamodbTableStreamSpecificationResourcePolicyToTerraform(struct?: DataAwsccDynamodbTableStreamSpecificationResourcePolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDynamodbTableResourcePolicyToTerraform(struct);
 }
-
 
 export function dataAwsccDynamodbTableStreamSpecificationResourcePolicyToHclTerraform(struct?: DataAwsccDynamodbTableStreamSpecificationResourcePolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDynamodbTableStreamSpecificationResourcePolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDynamodbTableStreamSpecificationResourcePolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDynamodbTableStreamSpecificationResourcePolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // policy_document - computed: true, optional: false, required: false
-  public get policyDocument() {
-    return this.getStringAttribute('policy_document');
-  }
+  return dataAwsccDynamodbTableResourcePolicyToHclTerraform(struct);
 }
 export interface DataAwsccDynamodbTableStreamSpecificationTags {
 }
@@ -1660,7 +1252,7 @@ export class DataAwsccDynamodbTableStreamSpecificationOutputReference extends cd
   }
 
   // resource_policy - computed: true, optional: false, required: false
-  private _resourcePolicy = new DataAwsccDynamodbTableStreamSpecificationResourcePolicyOutputReference(this, "resource_policy");
+  private _resourcePolicy = new DataAwsccDynamodbTableResourcePolicyOutputReference(this, "resource_policy");
   public get resourcePolicy() {
     return this._resourcePolicy;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeDatasetGroup.PersonalizeDatasetGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedatasetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedatasetgroup"
 
 personalizedatasetgroup.NewPersonalizeDatasetGroup(scope Construct, id *string, config PersonalizeDatasetGroupConfig) PersonalizeDatasetGroup
 ```
@@ -476,7 +476,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.personalizeDatasetGroup.PersonalizeDatasetGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedatasetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedatasetgroup"
 
 personalizedatasetgroup.PersonalizeDatasetGroup_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.personalizeDatasetGroup.PersonalizeDatasetGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedatasetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedatasetgroup"
 
 personalizedatasetgroup.PersonalizeDatasetGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ personalizedatasetgroup.PersonalizeDatasetGroup_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.personalizeDatasetGroup.PersonalizeDatasetGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedatasetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedatasetgroup"
 
 personalizedatasetgroup.PersonalizeDatasetGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ personalizedatasetgroup.PersonalizeDatasetGroup_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.personalizeDatasetGroup.PersonalizeDatasetGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedatasetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedatasetgroup"
 
 personalizedatasetgroup.PersonalizeDatasetGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -897,7 +897,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeDatasetGroup.PersonalizeDatasetGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedatasetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedatasetgroup"
 
 &personalizedatasetgroup.PersonalizeDatasetGroupConfig {
 	Connection: interface{},
@@ -1081,7 +1081,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeDatasetGroup.PersonalizeDatasetGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedatasetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedatasetgroup"
 
 &personalizedatasetgroup.PersonalizeDatasetGroupTags {
 	Key: *string,
@@ -1129,7 +1129,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeDatasetGroup.PersonalizeDatasetGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedatasetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedatasetgroup"
 
 personalizedatasetgroup.NewPersonalizeDatasetGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PersonalizeDatasetGroupTagsList
 ```
@@ -1289,7 +1289,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeDatasetGroup.PersonalizeDatasetGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizedatasetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizedatasetgroup"
 
 personalizedatasetgroup.NewPersonalizeDatasetGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PersonalizeDatasetGroupTagsOutputReference
 ```

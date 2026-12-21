@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 dataawsccappconfigconfigurationprofile.NewDataAwsccAppconfigConfigurationProfile(scope Construct, id *string, config DataAwsccAppconfigConfigurationProfileConfig) DataAwsccAppconfigConfigurationProfile
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 dataawsccappconfigconfigurationprofile.DataAwsccAppconfigConfigurationProfile_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 dataawsccappconfigconfigurationprofile.DataAwsccAppconfigConfigurationProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappconfigconfigurationprofile.DataAwsccAppconfigConfigurationProfile_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfile.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 dataawsccappconfigconfigurationprofile.DataAwsccAppconfigConfigurationProfile_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappconfigconfigurationprofile.DataAwsccAppconfigConfigurationProfile_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 dataawsccappconfigconfigurationprofile.DataAwsccAppconfigConfigurationProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 &dataawsccappconfigconfigurationprofile.DataAwsccAppconfigConfigurationProfileConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 &dataawsccappconfigconfigurationprofile.DataAwsccAppconfigConfigurationProfileTags {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfileValidators.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 &dataawsccappconfigconfigurationprofile.DataAwsccAppconfigConfigurationProfileValidators {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 dataawsccappconfigconfigurationprofile.NewDataAwsccAppconfigConfigurationProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAppconfigConfigurationProfileTagsList
 ```
@@ -1052,7 +1052,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 dataawsccappconfigconfigurationprofile.NewDataAwsccAppconfigConfigurationProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAppconfigConfigurationProfileTagsOutputReference
 ```
@@ -1341,7 +1341,7 @@ func InternalValue() DataAwsccAppconfigConfigurationProfileTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfileValidatorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 dataawsccappconfigconfigurationprofile.NewDataAwsccAppconfigConfigurationProfileValidatorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccAppconfigConfigurationProfileValidatorsList
 ```
@@ -1490,7 +1490,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigConfigurationProfile.DataAwsccAppconfigConfigurationProfileValidatorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappconfigconfigurationprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appconfig/v3/dataawsccappconfigconfigurationprofile"
 
 dataawsccappconfigconfigurationprofile.NewDataAwsccAppconfigConfigurationProfileValidatorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccAppconfigConfigurationProfileValidatorsOutputReference
 ```

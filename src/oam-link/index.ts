@@ -43,91 +43,11 @@ export interface OamLinkLinkConfigurationLogGroupConfiguration {
 }
 
 export function oamLinkLinkConfigurationLogGroupConfigurationToTerraform(struct?: OamLinkLinkConfigurationLogGroupConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filter: cdktn.stringToTerraform(struct!.filter),
-  }
+  return oamLinkLinkConfigurationMetricConfigurationToTerraform(struct);
 }
-
 
 export function oamLinkLinkConfigurationLogGroupConfigurationToHclTerraform(struct?: OamLinkLinkConfigurationLogGroupConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filter: {
-      value: cdktn.stringToHclTerraform(struct!.filter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OamLinkLinkConfigurationLogGroupConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): OamLinkLinkConfigurationLogGroupConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filter = this._filter;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OamLinkLinkConfigurationLogGroupConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._filter = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._filter = value.filter;
-    }
-  }
-
-  // filter - computed: true, optional: true, required: false
-  private _filter?: string; 
-  public get filter() {
-    return this.getStringAttribute('filter');
-  }
-  public set filter(value: string) {
-    this._filter = value;
-  }
-  public resetFilter() {
-    this._filter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterInput() {
-    return this._filter;
-  }
+  return oamLinkLinkConfigurationMetricConfigurationToHclTerraform(struct);
 }
 export interface OamLinkLinkConfigurationMetricConfiguration {
   /**
@@ -240,7 +160,7 @@ export function oamLinkLinkConfigurationToTerraform(struct?: OamLinkLinkConfigur
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    log_group_configuration: oamLinkLinkConfigurationLogGroupConfigurationToTerraform(struct!.logGroupConfiguration),
+    log_group_configuration: oamLinkLinkConfigurationMetricConfigurationToTerraform(struct!.logGroupConfiguration),
     metric_configuration: oamLinkLinkConfigurationMetricConfigurationToTerraform(struct!.metricConfiguration),
   }
 }
@@ -253,10 +173,10 @@ export function oamLinkLinkConfigurationToHclTerraform(struct?: OamLinkLinkConfi
   }
   const attrs = {
     log_group_configuration: {
-      value: oamLinkLinkConfigurationLogGroupConfigurationToHclTerraform(struct!.logGroupConfiguration),
+      value: oamLinkLinkConfigurationMetricConfigurationToHclTerraform(struct!.logGroupConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "OamLinkLinkConfigurationLogGroupConfiguration",
+      storageClassType: "OamLinkLinkConfigurationMetricConfiguration",
     },
     metric_configuration: {
       value: oamLinkLinkConfigurationMetricConfigurationToHclTerraform(struct!.metricConfiguration),
@@ -319,7 +239,7 @@ export class OamLinkLinkConfigurationOutputReference extends cdktn.ComplexObject
   }
 
   // log_group_configuration - computed: true, optional: true, required: false
-  private _logGroupConfiguration = new OamLinkLinkConfigurationLogGroupConfigurationOutputReference(this, "log_group_configuration");
+  private _logGroupConfiguration = new OamLinkLinkConfigurationMetricConfigurationOutputReference(this, "log_group_configuration");
   public get logGroupConfiguration() {
     return this._logGroupConfiguration;
   }
@@ -330,7 +250,7 @@ export class OamLinkLinkConfigurationOutputReference extends cdktn.ComplexObject
     this._logGroupConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get logGroupConfigurationInput() {
+  public get logGroupConfigurationInput(): OamLinkLinkConfigurationLogGroupConfiguration | cdktn.IResolvable | undefined {
     return this._logGroupConfiguration.internalValue;
   }
 

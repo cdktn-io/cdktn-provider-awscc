@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcaconnectoradDirectoryRegistration.PcaconnectoradDirectoryRegistration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoraddirectoryregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoraddirectoryregistration"
 
 pcaconnectoraddirectoryregistration.NewPcaconnectoradDirectoryRegistration(scope Construct, id *string, config PcaconnectoradDirectoryRegistrationConfig) PcaconnectoradDirectoryRegistration
 ```
@@ -442,7 +442,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.pcaconnectoradDirectoryRegistration.PcaconnectoradDirectoryRegistration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoraddirectoryregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoraddirectoryregistration"
 
 pcaconnectoraddirectoryregistration.PcaconnectoradDirectoryRegistration_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.pcaconnectoradDirectoryRegistration.PcaconnectoradDirectoryRegistration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoraddirectoryregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoraddirectoryregistration"
 
 pcaconnectoraddirectoryregistration.PcaconnectoradDirectoryRegistration_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ pcaconnectoraddirectoryregistration.PcaconnectoradDirectoryRegistration_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.pcaconnectoradDirectoryRegistration.PcaconnectoradDirectoryRegistration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoraddirectoryregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoraddirectoryregistration"
 
 pcaconnectoraddirectoryregistration.PcaconnectoradDirectoryRegistration_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ pcaconnectoraddirectoryregistration.PcaconnectoradDirectoryRegistration_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.pcaconnectoradDirectoryRegistration.PcaconnectoradDirectoryRegistration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoraddirectoryregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoraddirectoryregistration"
 
 pcaconnectoraddirectoryregistration.PcaconnectoradDirectoryRegistration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -797,7 +797,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcaconnectoradDirectoryRegistration.PcaconnectoradDirectoryRegistrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoraddirectoryregistration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoraddirectoryregistration"
 
 &pcaconnectoraddirectoryregistration.PcaconnectoradDirectoryRegistrationConfig {
 	Connection: interface{},

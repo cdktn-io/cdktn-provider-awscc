@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fmsProtocolsList.FmsProtocolsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsprotocolslist"
 
 fmsprotocolslist.NewFmsProtocolsList(scope Construct, id *string, config FmsProtocolsListConfig) FmsProtocolsList
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.fmsProtocolsList.FmsProtocolsList.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsprotocolslist"
 
 fmsprotocolslist.FmsProtocolsList_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.fmsProtocolsList.FmsProtocolsList.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsprotocolslist"
 
 fmsprotocolslist.FmsProtocolsList_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ fmsprotocolslist.FmsProtocolsList_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.fmsProtocolsList.FmsProtocolsList.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsprotocolslist"
 
 fmsprotocolslist.FmsProtocolsList_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ fmsprotocolslist.FmsProtocolsList_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.fmsProtocolsList.FmsProtocolsList.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsprotocolslist"
 
 fmsprotocolslist.FmsProtocolsList_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -865,7 +865,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.fmsProtocolsList.FmsProtocolsListConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsprotocolslist"
 
 &fmsprotocolslist.FmsProtocolsListConfig {
 	Connection: interface{},
@@ -1015,7 +1015,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.fmsProtocolsList.FmsProtocolsListTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsprotocolslist"
 
 &fmsprotocolslist.FmsProtocolsListTags {
 	Key: *string,
@@ -1067,7 +1067,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fmsProtocolsList.FmsProtocolsListTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsprotocolslist"
 
 fmsprotocolslist.NewFmsProtocolsListTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) FmsProtocolsListTagsList
 ```
@@ -1227,7 +1227,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fmsProtocolsList.FmsProtocolsListTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/fmsprotocolslist"
 
 fmsprotocolslist.NewFmsProtocolsListTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) FmsProtocolsListTagsOutputReference
 ```

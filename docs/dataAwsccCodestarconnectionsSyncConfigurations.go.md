@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfigurations.DataAwsccCodestarconnectionsSyncConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfigurations"
 
 dataawscccodestarconnectionssyncconfigurations.NewDataAwsccCodestarconnectionsSyncConfigurations(scope Construct, id *string, config DataAwsccCodestarconnectionsSyncConfigurationsConfig) DataAwsccCodestarconnectionsSyncConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfigurations.DataAwsccCodestarconnectionsSyncConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfigurations"
 
 dataawscccodestarconnectionssyncconfigurations.DataAwsccCodestarconnectionsSyncConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfigurations.DataAwsccCodestarconnectionsSyncConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfigurations"
 
 dataawscccodestarconnectionssyncconfigurations.DataAwsccCodestarconnectionsSyncConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodestarconnectionssyncconfigurations.DataAwsccCodestarconnectionsSyncC
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfigurations.DataAwsccCodestarconnectionsSyncConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfigurations"
 
 dataawscccodestarconnectionssyncconfigurations.DataAwsccCodestarconnectionsSyncConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodestarconnectionssyncconfigurations.DataAwsccCodestarconnectionsSyncC
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfigurations.DataAwsccCodestarconnectionsSyncConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfigurations"
 
 dataawscccodestarconnectionssyncconfigurations.DataAwsccCodestarconnectionsSyncConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsSyncConfigurations.DataAwsccCodestarconnectionsSyncConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodestarconnectionssyncconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/dataawscccodestarconnectionssyncconfigurations"
 
 &dataawscccodestarconnectionssyncconfigurations.DataAwsccCodestarconnectionsSyncConfigurationsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamPrefixListResolverTarget.Ec2IpamPrefixListResolverTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamprefixlistresolvertarget"
 
 ec2ipamprefixlistresolvertarget.NewEc2IpamPrefixListResolverTarget(scope Construct, id *string, config Ec2IpamPrefixListResolverTargetConfig) Ec2IpamPrefixListResolverTarget
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2IpamPrefixListResolverTarget.Ec2IpamPrefixListResolverTarget.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamprefixlistresolvertarget"
 
 ec2ipamprefixlistresolvertarget.Ec2IpamPrefixListResolverTarget_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2IpamPrefixListResolverTarget.Ec2IpamPrefixListResolverTarget.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamprefixlistresolvertarget"
 
 ec2ipamprefixlistresolvertarget.Ec2IpamPrefixListResolverTarget_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ ec2ipamprefixlistresolvertarget.Ec2IpamPrefixListResolverTarget_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2IpamPrefixListResolverTarget.Ec2IpamPrefixListResolverTarget.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamprefixlistresolvertarget"
 
 ec2ipamprefixlistresolvertarget.Ec2IpamPrefixListResolverTarget_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ ec2ipamprefixlistresolvertarget.Ec2IpamPrefixListResolverTarget_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2IpamPrefixListResolverTarget.Ec2IpamPrefixListResolverTarget.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamprefixlistresolvertarget"
 
 ec2ipamprefixlistresolvertarget.Ec2IpamPrefixListResolverTarget_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -916,7 +916,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2IpamPrefixListResolverTarget.Ec2IpamPrefixListResolverTargetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamprefixlistresolvertarget"
 
 &ec2ipamprefixlistresolvertarget.Ec2IpamPrefixListResolverTargetConfig {
 	Connection: interface{},
@@ -1114,7 +1114,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2IpamPrefixListResolverTarget.Ec2IpamPrefixListResolverTargetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamprefixlistresolvertarget"
 
 &ec2ipamprefixlistresolvertarget.Ec2IpamPrefixListResolverTargetTags {
 	Key: *string,
@@ -1170,7 +1170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamPrefixListResolverTarget.Ec2IpamPrefixListResolverTargetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamprefixlistresolvertarget"
 
 ec2ipamprefixlistresolvertarget.NewEc2IpamPrefixListResolverTargetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2IpamPrefixListResolverTargetTagsList
 ```
@@ -1330,7 +1330,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamPrefixListResolverTarget.Ec2IpamPrefixListResolverTargetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamprefixlistresolvertarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamprefixlistresolvertarget"
 
 ec2ipamprefixlistresolvertarget.NewEc2IpamPrefixListResolverTargetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2IpamPrefixListResolverTargetTagsOutputReference
 ```

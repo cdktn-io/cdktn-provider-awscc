@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferWebApps.DataAwsccTransferWebApps.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapps"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapps"
 
 dataawscctransferwebapps.NewDataAwsccTransferWebApps(scope Construct, id *string, config DataAwsccTransferWebAppsConfig) DataAwsccTransferWebApps
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccTransferWebApps.DataAwsccTransferWebApps.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapps"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapps"
 
 dataawscctransferwebapps.DataAwsccTransferWebApps_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccTransferWebApps.DataAwsccTransferWebApps.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapps"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapps"
 
 dataawscctransferwebapps.DataAwsccTransferWebApps_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscctransferwebapps.DataAwsccTransferWebApps_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccTransferWebApps.DataAwsccTransferWebApps.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapps"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapps"
 
 dataawscctransferwebapps.DataAwsccTransferWebApps_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscctransferwebapps.DataAwsccTransferWebApps_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccTransferWebApps.DataAwsccTransferWebApps.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapps"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapps"
 
 dataawscctransferwebapps.DataAwsccTransferWebApps_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferWebApps.DataAwsccTransferWebAppsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapps"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapps"
 
 &dataawscctransferwebapps.DataAwsccTransferWebAppsConfig {
 	Connection: interface{},

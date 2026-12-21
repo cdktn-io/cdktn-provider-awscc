@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlySegment.DataAwsccEvidentlySegment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlysegment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlysegment"
 
 dataawsccevidentlysegment.NewDataAwsccEvidentlySegment(scope Construct, id *string, config DataAwsccEvidentlySegmentConfig) DataAwsccEvidentlySegment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEvidentlySegment.DataAwsccEvidentlySegment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlysegment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlysegment"
 
 dataawsccevidentlysegment.DataAwsccEvidentlySegment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEvidentlySegment.DataAwsccEvidentlySegment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlysegment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlysegment"
 
 dataawsccevidentlysegment.DataAwsccEvidentlySegment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccevidentlysegment.DataAwsccEvidentlySegment_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEvidentlySegment.DataAwsccEvidentlySegment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlysegment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlysegment"
 
 dataawsccevidentlysegment.DataAwsccEvidentlySegment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccevidentlysegment.DataAwsccEvidentlySegment_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEvidentlySegment.DataAwsccEvidentlySegment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlysegment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlysegment"
 
 dataawsccevidentlysegment.DataAwsccEvidentlySegment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEvidentlySegment.DataAwsccEvidentlySegmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlysegment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlysegment"
 
 &dataawsccevidentlysegment.DataAwsccEvidentlySegmentConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEvidentlySegment.DataAwsccEvidentlySegmentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlysegment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlysegment"
 
 &dataawsccevidentlysegment.DataAwsccEvidentlySegmentTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlys
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlySegment.DataAwsccEvidentlySegmentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlysegment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlysegment"
 
 dataawsccevidentlysegment.NewDataAwsccEvidentlySegmentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEvidentlySegmentTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlySegment.DataAwsccEvidentlySegmentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlysegment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlysegment"
 
 dataawsccevidentlysegment.NewDataAwsccEvidentlySegmentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEvidentlySegmentTagsOutputReference
 ```

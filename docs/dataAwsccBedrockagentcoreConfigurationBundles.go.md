@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreConfigurationBundles.DataAwsccBedrockagentcoreConfigurationBundles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreconfigurationbundles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreconfigurationbundles"
 
 dataawsccbedrockagentcoreconfigurationbundles.NewDataAwsccBedrockagentcoreConfigurationBundles(scope Construct, id *string, config DataAwsccBedrockagentcoreConfigurationBundlesConfig) DataAwsccBedrockagentcoreConfigurationBundles
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreConfigurationBundles.DataAwsccBedrockagentcoreConfigurationBundles.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreconfigurationbundles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreconfigurationbundles"
 
 dataawsccbedrockagentcoreconfigurationbundles.DataAwsccBedrockagentcoreConfigurationBundles_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreConfigurationBundles.DataAwsccBedrockagentcoreConfigurationBundles.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreconfigurationbundles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreconfigurationbundles"
 
 dataawsccbedrockagentcoreconfigurationbundles.DataAwsccBedrockagentcoreConfigurationBundles_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbedrockagentcoreconfigurationbundles.DataAwsccBedrockagentcoreConfigura
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreConfigurationBundles.DataAwsccBedrockagentcoreConfigurationBundles.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreconfigurationbundles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreconfigurationbundles"
 
 dataawsccbedrockagentcoreconfigurationbundles.DataAwsccBedrockagentcoreConfigurationBundles_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbedrockagentcoreconfigurationbundles.DataAwsccBedrockagentcoreConfigura
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreConfigurationBundles.DataAwsccBedrockagentcoreConfigurationBundles.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreconfigurationbundles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreconfigurationbundles"
 
 dataawsccbedrockagentcoreconfigurationbundles.DataAwsccBedrockagentcoreConfigurationBundles_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreConfigurationBundles.DataAwsccBedrockagentcoreConfigurationBundlesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockagentcoreconfigurationbundles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrockagentcore/v3/dataawsccbedrockagentcoreconfigurationbundles"
 
 &dataawsccbedrockagentcoreconfigurationbundles.DataAwsccBedrockagentcoreConfigurationBundlesConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStack.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStack(scope Construct, id *string, config AppstreamStackConfig) AppstreamStack
 ```
@@ -658,7 +658,7 @@ func ResetUserSettings()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appstreamStack.AppstreamStack.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.AppstreamStack_IsConstruct(x interface{}) *bool
 ```
@@ -690,7 +690,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appstreamStack.AppstreamStack.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.AppstreamStack_IsTerraformElement(x interface{}) *bool
 ```
@@ -704,7 +704,7 @@ appstreamstack.AppstreamStack_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appstreamStack.AppstreamStack.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.AppstreamStack_IsTerraformResource(x interface{}) *bool
 ```
@@ -718,7 +718,7 @@ appstreamstack.AppstreamStack_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appstreamStack.AppstreamStack.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.AppstreamStack_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1332,7 +1332,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAccessEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 &appstreamstack.AppstreamStackAccessEndpoints {
 	EndpointType: *string,
@@ -1382,7 +1382,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAgentAccessConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 &appstreamstack.AppstreamStackAgentAccessConfig {
 	KmsKeyArn: *string,
@@ -1538,7 +1538,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAgentAccessConfigSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 &appstreamstack.AppstreamStackAgentAccessConfigSettings {
 	AgentAction: *string,
@@ -1590,7 +1590,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackApplicationSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 &appstreamstack.AppstreamStackApplicationSettings {
 	Enabled: interface{},
@@ -1642,7 +1642,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 &appstreamstack.AppstreamStackConfig {
 	Connection: interface{},
@@ -1653,10 +1653,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	AccessEndpoints: interface{},
-	AgentAccessConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamStack.AppstreamStackAgentAccessConfig,
-	ApplicationSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamStack.AppstreamStackApplicationSettings,
+	AgentAccessConfig: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamStack.AppstreamStackAgentAccessConfig,
+	ApplicationSettings: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamStack.AppstreamStackApplicationSettings,
 	AttributesToDelete: *[]*string,
-	ContentRedirection: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamStack.AppstreamStackContentRedirection,
+	ContentRedirection: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamStack.AppstreamStackContentRedirection,
 	DeleteStorageConnectors: interface{},
 	Description: *string,
 	DisplayName: *string,
@@ -1666,7 +1666,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
 	RedirectUrl: *string,
 	StorageConnectorAuthentication: *string,
 	StorageConnectors: interface{},
-	StreamingExperienceSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamStack.AppstreamStackStreamingExperienceSettings,
+	StreamingExperienceSettings: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamStack.AppstreamStackStreamingExperienceSettings,
 	Tags: interface{},
 	UserSettings: interface{},
 }
@@ -2026,10 +2026,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackContentRedirection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 &appstreamstack.AppstreamStackContentRedirection {
-	HostToClient: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamStack.AppstreamStackContentRedirectionHostToClient,
+	HostToClient: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamStack.AppstreamStackContentRedirectionHostToClient,
 }
 ```
 
@@ -2060,7 +2060,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackContentRedirectionHostToClient.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 &appstreamstack.AppstreamStackContentRedirectionHostToClient {
 	AllowedUrls: *[]*string,
@@ -2126,7 +2126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackStorageConnectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 &appstreamstack.AppstreamStackStorageConnectors {
 	ConnectorType: *string,
@@ -2192,7 +2192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackStreamingExperienceSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 &appstreamstack.AppstreamStackStreamingExperienceSettings {
 	PreferredProtocol: *string,
@@ -2226,7 +2226,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 &appstreamstack.AppstreamStackTags {
 	Key: *string,
@@ -2276,7 +2276,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackUserSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 &appstreamstack.AppstreamStackUserSettings {
 	Action: *string,
@@ -2346,7 +2346,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAccessEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackAccessEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppstreamStackAccessEndpointsList
 ```
@@ -2506,7 +2506,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAccessEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackAccessEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppstreamStackAccessEndpointsOutputReference
 ```
@@ -2831,7 +2831,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAgentAccessConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackAgentAccessConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamStackAgentAccessConfigOutputReference
 ```
@@ -3325,7 +3325,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAgentAccessConfigSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackAgentAccessConfigSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppstreamStackAgentAccessConfigSettingsList
 ```
@@ -3485,7 +3485,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAgentAccessConfigSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackAgentAccessConfigSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppstreamStackAgentAccessConfigSettingsOutputReference
 ```
@@ -3810,7 +3810,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackApplicationSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackApplicationSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamStackApplicationSettingsOutputReference
 ```
@@ -4117,7 +4117,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackContentRedirectionHostToClientOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackContentRedirectionHostToClientOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamStackContentRedirectionHostToClientOutputReference
 ```
@@ -4453,7 +4453,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackContentRedirectionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackContentRedirectionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamStackContentRedirectionOutputReference
 ```
@@ -4744,7 +4744,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackStorageConnectorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackStorageConnectorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppstreamStackStorageConnectorsList
 ```
@@ -4904,7 +4904,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackStorageConnectorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackStorageConnectorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppstreamStackStorageConnectorsOutputReference
 ```
@@ -5258,7 +5258,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackStreamingExperienceSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackStreamingExperienceSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamStackStreamingExperienceSettingsOutputReference
 ```
@@ -5536,7 +5536,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppstreamStackTagsList
 ```
@@ -5696,7 +5696,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppstreamStackTagsOutputReference
 ```
@@ -6021,7 +6021,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackUserSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackUserSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppstreamStackUserSettingsList
 ```
@@ -6181,7 +6181,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackUserSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamstack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamstack"
 
 appstreamstack.NewAppstreamStackUserSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppstreamStackUserSettingsOutputReference
 ```

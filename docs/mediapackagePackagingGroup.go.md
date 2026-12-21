@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 mediapackagepackaginggroup.NewMediapackagePackagingGroup(scope Construct, id *string, config MediapackagePackagingGroupConfig) MediapackagePackagingGroup
 ```
@@ -495,7 +495,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 mediapackagepackaginggroup.MediapackagePackagingGroup_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 mediapackagepackaginggroup.MediapackagePackagingGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ mediapackagepackaginggroup.MediapackagePackagingGroup_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 mediapackagepackaginggroup.MediapackagePackagingGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ mediapackagepackaginggroup.MediapackagePackagingGroup_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 mediapackagepackaginggroup.MediapackagePackagingGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -905,7 +905,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroupAuthorization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 &mediapackagepackaginggroup.MediapackagePackagingGroupAuthorization {
 	CdnIdentifierSecret: *string,
@@ -955,7 +955,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 &mediapackagepackaginggroup.MediapackagePackagingGroupConfig {
 	Connection: interface{},
@@ -966,8 +966,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackagi
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	PackagingGroupId: *string,
-	Authorization: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediapackagePackagingGroup.MediapackagePackagingGroupAuthorization,
-	EgressAccessLogs: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediapackagePackagingGroup.MediapackagePackagingGroupEgressAccessLogs,
+	Authorization: github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3.mediapackagePackagingGroup.MediapackagePackagingGroupAuthorization,
+	EgressAccessLogs: github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3.mediapackagePackagingGroup.MediapackagePackagingGroupEgressAccessLogs,
 	Tags: interface{},
 }
 ```
@@ -1121,7 +1121,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroupEgressAccessLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 &mediapackagepackaginggroup.MediapackagePackagingGroupEgressAccessLogs {
 	LogGroupName: *string,
@@ -1157,7 +1157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 &mediapackagepackaginggroup.MediapackagePackagingGroupTags {
 	Key: *string,
@@ -1205,7 +1205,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroupAuthorizationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 mediapackagepackaginggroup.NewMediapackagePackagingGroupAuthorizationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediapackagePackagingGroupAuthorizationOutputReference
 ```
@@ -1512,7 +1512,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroupEgressAccessLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 mediapackagepackaginggroup.NewMediapackagePackagingGroupEgressAccessLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediapackagePackagingGroupEgressAccessLogsOutputReference
 ```
@@ -1790,7 +1790,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 mediapackagepackaginggroup.NewMediapackagePackagingGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediapackagePackagingGroupTagsList
 ```
@@ -1950,7 +1950,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackagePackagingGroup.MediapackagePackagingGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagepackaginggroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackagepackaginggroup"
 
 mediapackagepackaginggroup.NewMediapackagePackagingGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediapackagePackagingGroupTagsOutputReference
 ```

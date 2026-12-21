@@ -1137,120 +1137,11 @@ export interface RedshiftserverlessWorkgroupWorkgroupPricePerformanceTarget {
 }
 
 export function redshiftserverlessWorkgroupWorkgroupPricePerformanceTargetToTerraform(struct?: RedshiftserverlessWorkgroupWorkgroupPricePerformanceTarget | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    level: cdktn.numberToTerraform(struct!.level),
-    status: cdktn.stringToTerraform(struct!.status),
-  }
+  return redshiftserverlessWorkgroupPricePerformanceTargetToTerraform(struct);
 }
-
 
 export function redshiftserverlessWorkgroupWorkgroupPricePerformanceTargetToHclTerraform(struct?: RedshiftserverlessWorkgroupWorkgroupPricePerformanceTarget | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    level: {
-      value: cdktn.numberToHclTerraform(struct!.level),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    status: {
-      value: cdktn.stringToHclTerraform(struct!.status),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class RedshiftserverlessWorkgroupWorkgroupPricePerformanceTargetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): RedshiftserverlessWorkgroupWorkgroupPricePerformanceTarget | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._level !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.level = this._level;
-    }
-    if (this._status !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.status = this._status;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: RedshiftserverlessWorkgroupWorkgroupPricePerformanceTarget | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._level = undefined;
-      this._status = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._level = value.level;
-      this._status = value.status;
-    }
-  }
-
-  // level - computed: true, optional: true, required: false
-  private _level?: number; 
-  public get level() {
-    return this.getNumberAttribute('level');
-  }
-  public set level(value: number) {
-    this._level = value;
-  }
-  public resetLevel() {
-    this._level = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get levelInput() {
-    return this._level;
-  }
-
-  // status - computed: true, optional: true, required: false
-  private _status?: string; 
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-  public set status(value: string) {
-    this._status = value;
-  }
-  public resetStatus() {
-    this._status = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusInput() {
-    return this._status;
-  }
+  return redshiftserverlessWorkgroupPricePerformanceTargetToHclTerraform(struct);
 }
 export interface RedshiftserverlessWorkgroupWorkgroup {
   /**
@@ -1270,7 +1161,7 @@ export function redshiftserverlessWorkgroupWorkgroupToTerraform(struct?: Redshif
   }
   return {
     endpoint: redshiftserverlessWorkgroupWorkgroupEndpointToTerraform(struct!.endpoint),
-    price_performance_target: redshiftserverlessWorkgroupWorkgroupPricePerformanceTargetToTerraform(struct!.pricePerformanceTarget),
+    price_performance_target: redshiftserverlessWorkgroupPricePerformanceTargetToTerraform(struct!.pricePerformanceTarget),
   }
 }
 
@@ -1288,10 +1179,10 @@ export function redshiftserverlessWorkgroupWorkgroupToHclTerraform(struct?: Reds
       storageClassType: "RedshiftserverlessWorkgroupWorkgroupEndpoint",
     },
     price_performance_target: {
-      value: redshiftserverlessWorkgroupWorkgroupPricePerformanceTargetToHclTerraform(struct!.pricePerformanceTarget),
+      value: redshiftserverlessWorkgroupPricePerformanceTargetToHclTerraform(struct!.pricePerformanceTarget),
       isBlock: true,
       type: "struct",
-      storageClassType: "RedshiftserverlessWorkgroupWorkgroupPricePerformanceTarget",
+      storageClassType: "RedshiftserverlessWorkgroupPricePerformanceTarget",
     },
   };
 
@@ -1395,7 +1286,7 @@ export class RedshiftserverlessWorkgroupWorkgroupOutputReference extends cdktn.C
   }
 
   // price_performance_target - computed: true, optional: true, required: false
-  private _pricePerformanceTarget = new RedshiftserverlessWorkgroupWorkgroupPricePerformanceTargetOutputReference(this, "price_performance_target");
+  private _pricePerformanceTarget = new RedshiftserverlessWorkgroupPricePerformanceTargetOutputReference(this, "price_performance_target");
   public get pricePerformanceTarget() {
     return this._pricePerformanceTarget;
   }
@@ -1406,7 +1297,7 @@ export class RedshiftserverlessWorkgroupWorkgroupOutputReference extends cdktn.C
     this._pricePerformanceTarget.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pricePerformanceTargetInput() {
+  public get pricePerformanceTargetInput(): RedshiftserverlessWorkgroupWorkgroupPricePerformanceTarget | cdktn.IResolvable | undefined {
     return this._pricePerformanceTarget.internalValue;
   }
 

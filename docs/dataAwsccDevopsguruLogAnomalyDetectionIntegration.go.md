@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsguruLogAnomalyDetectionIntegration.DataAwsccDevopsguruLogAnomalyDetectionIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsguruloganomalydetectionintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsguruloganomalydetectionintegration"
 
 dataawsccdevopsguruloganomalydetectionintegration.NewDataAwsccDevopsguruLogAnomalyDetectionIntegration(scope Construct, id *string, config DataAwsccDevopsguruLogAnomalyDetectionIntegrationConfig) DataAwsccDevopsguruLogAnomalyDetectionIntegration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDevopsguruLogAnomalyDetectionIntegration.DataAwsccDevopsguruLogAnomalyDetectionIntegration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsguruloganomalydetectionintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsguruloganomalydetectionintegration"
 
 dataawsccdevopsguruloganomalydetectionintegration.DataAwsccDevopsguruLogAnomalyDetectionIntegration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDevopsguruLogAnomalyDetectionIntegration.DataAwsccDevopsguruLogAnomalyDetectionIntegration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsguruloganomalydetectionintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsguruloganomalydetectionintegration"
 
 dataawsccdevopsguruloganomalydetectionintegration.DataAwsccDevopsguruLogAnomalyDetectionIntegration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdevopsguruloganomalydetectionintegration.DataAwsccDevopsguruLogAnomalyD
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDevopsguruLogAnomalyDetectionIntegration.DataAwsccDevopsguruLogAnomalyDetectionIntegration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsguruloganomalydetectionintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsguruloganomalydetectionintegration"
 
 dataawsccdevopsguruloganomalydetectionintegration.DataAwsccDevopsguruLogAnomalyDetectionIntegration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdevopsguruloganomalydetectionintegration.DataAwsccDevopsguruLogAnomalyD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDevopsguruLogAnomalyDetectionIntegration.DataAwsccDevopsguruLogAnomalyDetectionIntegration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsguruloganomalydetectionintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsguruloganomalydetectionintegration"
 
 dataawsccdevopsguruloganomalydetectionintegration.DataAwsccDevopsguruLogAnomalyDetectionIntegration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -633,7 +633,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsguruLogAnomalyDetectionIntegration.DataAwsccDevopsguruLogAnomalyDetectionIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsguruloganomalydetectionintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsguruloganomalydetectionintegration"
 
 &dataawsccdevopsguruloganomalydetectionintegration.DataAwsccDevopsguruLogAnomalyDetectionIntegrationConfig {
 	Connection: interface{},

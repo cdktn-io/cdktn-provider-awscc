@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayPolicyTableAssociation.DataAwsccEc2TransitGatewayPolicyTableAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaypolicytableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaypolicytableassociation"
 
 dataawsccec2transitgatewaypolicytableassociation.NewDataAwsccEc2TransitGatewayPolicyTableAssociation(scope Construct, id *string, config DataAwsccEc2TransitGatewayPolicyTableAssociationConfig) DataAwsccEc2TransitGatewayPolicyTableAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayPolicyTableAssociation.DataAwsccEc2TransitGatewayPolicyTableAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaypolicytableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaypolicytableassociation"
 
 dataawsccec2transitgatewaypolicytableassociation.DataAwsccEc2TransitGatewayPolicyTableAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayPolicyTableAssociation.DataAwsccEc2TransitGatewayPolicyTableAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaypolicytableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaypolicytableassociation"
 
 dataawsccec2transitgatewaypolicytableassociation.DataAwsccEc2TransitGatewayPolicyTableAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2transitgatewaypolicytableassociation.DataAwsccEc2TransitGatewayPolic
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayPolicyTableAssociation.DataAwsccEc2TransitGatewayPolicyTableAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaypolicytableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaypolicytableassociation"
 
 dataawsccec2transitgatewaypolicytableassociation.DataAwsccEc2TransitGatewayPolicyTableAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2transitgatewaypolicytableassociation.DataAwsccEc2TransitGatewayPolic
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayPolicyTableAssociation.DataAwsccEc2TransitGatewayPolicyTableAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaypolicytableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaypolicytableassociation"
 
 dataawsccec2transitgatewaypolicytableassociation.DataAwsccEc2TransitGatewayPolicyTableAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayPolicyTableAssociation.DataAwsccEc2TransitGatewayPolicyTableAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaypolicytableassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaypolicytableassociation"
 
 &dataawsccec2transitgatewaypolicytableassociation.DataAwsccEc2TransitGatewayPolicyTableAssociationConfig {
 	Connection: interface{},

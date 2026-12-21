@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermit.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.NewSupportauthzSupportPermit(scope Construct, id *string, config SupportauthzSupportPermitConfig) SupportauthzSupportPermit
 ```
@@ -495,7 +495,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermit.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.SupportauthzSupportPermit_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermit.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.SupportauthzSupportPermit_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ supportauthzsupportpermit.SupportauthzSupportPermit_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermit.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.SupportauthzSupportPermit_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ supportauthzsupportpermit.SupportauthzSupportPermit_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermit.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.SupportauthzSupportPermit_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -971,7 +971,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 &supportauthzsupportpermit.SupportauthzSupportPermitConfig {
 	Connection: interface{},
@@ -982,8 +982,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupport
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	Permit: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.supportauthzSupportPermit.SupportauthzSupportPermitPermit,
-	SigningKeyInfo: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.supportauthzSupportPermit.SupportauthzSupportPermitSigningKeyInfo,
+	Permit: github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3.supportauthzSupportPermit.SupportauthzSupportPermitPermit,
+	SigningKeyInfo: github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3.supportauthzSupportPermit.SupportauthzSupportPermitSigningKeyInfo,
 	Description: *string,
 	SupportCaseDisplayId: *string,
 	Tags: interface{},
@@ -1171,11 +1171,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermit.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 &supportauthzsupportpermit.SupportauthzSupportPermitPermit {
-	Actions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.supportauthzSupportPermit.SupportauthzSupportPermitPermitActions,
-	Resources: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.supportauthzSupportPermit.SupportauthzSupportPermitPermitResources,
+	Actions: github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3.supportauthzSupportPermit.SupportauthzSupportPermitPermitActions,
+	Resources: github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3.supportauthzSupportPermit.SupportauthzSupportPermitPermitResources,
 	Conditions: interface{},
 }
 ```
@@ -1237,7 +1237,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitActions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 &supportauthzsupportpermit.SupportauthzSupportPermitPermitActions {
 	Actions: *[]*string,
@@ -1287,7 +1287,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 &supportauthzsupportpermit.SupportauthzSupportPermitPermitConditions {
 	AllowAfter: *string,
@@ -1337,7 +1337,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 &supportauthzsupportpermit.SupportauthzSupportPermitPermitResources {
 	AllResourcesInRegion: *string,
@@ -1387,7 +1387,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitSigningKeyInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 &supportauthzsupportpermit.SupportauthzSupportPermitSigningKeyInfo {
 	KmsKey: *string,
@@ -1421,7 +1421,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 &supportauthzsupportpermit.SupportauthzSupportPermitTags {
 	Key: *string,
@@ -1475,7 +1475,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitActionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.NewSupportauthzSupportPermitPermitActionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SupportauthzSupportPermitPermitActionsOutputReference
 ```
@@ -1782,7 +1782,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.NewSupportauthzSupportPermitPermitConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SupportauthzSupportPermitPermitConditionsList
 ```
@@ -1942,7 +1942,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.NewSupportauthzSupportPermitPermitConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SupportauthzSupportPermitPermitConditionsOutputReference
 ```
@@ -2267,7 +2267,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.NewSupportauthzSupportPermitPermitOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SupportauthzSupportPermitPermitOutputReference
 ```
@@ -2628,7 +2628,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.NewSupportauthzSupportPermitPermitResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SupportauthzSupportPermitPermitResourcesOutputReference
 ```
@@ -2935,7 +2935,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitSigningKeyInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.NewSupportauthzSupportPermitSigningKeyInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SupportauthzSupportPermitSigningKeyInfoOutputReference
 ```
@@ -3206,7 +3206,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.NewSupportauthzSupportPermitTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SupportauthzSupportPermitTagsList
 ```
@@ -3366,7 +3366,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportauthzsupportpermit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportauthz/v3/supportauthzsupportpermit"
 
 supportauthzsupportpermit.NewSupportauthzSupportPermitTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SupportauthzSupportPermitTagsOutputReference
 ```

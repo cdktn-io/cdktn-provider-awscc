@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStream.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 dataawscciotstream.NewDataAwsccIotStream(scope Construct, id *string, config DataAwsccIotStreamConfig) DataAwsccIotStream
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStream.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 dataawscciotstream.DataAwsccIotStream_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStream.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 dataawscciotstream.DataAwsccIotStream_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotstream.DataAwsccIotStream_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStream.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 dataawscciotstream.DataAwsccIotStream_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotstream.DataAwsccIotStream_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStream.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 dataawscciotstream.DataAwsccIotStream_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStreamConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 &dataawscciotstream.DataAwsccIotStreamConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStreamFiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 &dataawscciotstream.DataAwsccIotStreamFiles {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStreamFilesS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 &dataawscciotstream.DataAwsccIotStreamFilesS3Location {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStreamTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 &dataawscciotstream.DataAwsccIotStreamTags {
 
@@ -883,7 +883,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStreamFilesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 dataawscciotstream.NewDataAwsccIotStreamFilesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotStreamFilesList
 ```
@@ -1032,7 +1032,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStreamFilesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 dataawscciotstream.NewDataAwsccIotStreamFilesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotStreamFilesOutputReference
 ```
@@ -1321,7 +1321,7 @@ func InternalValue() DataAwsccIotStreamFiles
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStreamFilesS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 dataawscciotstream.NewDataAwsccIotStreamFilesS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotStreamFilesS3LocationOutputReference
 ```
@@ -1603,7 +1603,7 @@ func InternalValue() DataAwsccIotStreamFilesS3Location
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStreamTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 dataawscciotstream.NewDataAwsccIotStreamTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotStreamTagsList
 ```
@@ -1752,7 +1752,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotStream.DataAwsccIotStreamTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotstream"
 
 dataawscciotstream.NewDataAwsccIotStreamTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotStreamTagsOutputReference
 ```

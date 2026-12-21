@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandard.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubstandard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubstandard"
 
 securityhubstandard.NewSecurityhubStandard(scope Construct, id *string, config SecurityhubStandardConfig) SecurityhubStandard
 ```
@@ -455,7 +455,7 @@ func ResetDisabledStandardsControls()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandard.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubstandard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubstandard"
 
 securityhubstandard.SecurityhubStandard_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandard.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubstandard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubstandard"
 
 securityhubstandard.SecurityhubStandard_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ securityhubstandard.SecurityhubStandard_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandard.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubstandard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubstandard"
 
 securityhubstandard.SecurityhubStandard_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ securityhubstandard.SecurityhubStandard_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandard.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubstandard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubstandard"
 
 securityhubstandard.SecurityhubStandard_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -810,7 +810,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandardConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubstandard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubstandard"
 
 &securityhubstandard.SecurityhubStandardConfig {
 	Connection: interface{},
@@ -946,7 +946,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandardDisabledStandardsControls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubstandard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubstandard"
 
 &securityhubstandard.SecurityhubStandardDisabledStandardsControls {
 	Reason: *string,
@@ -1000,7 +1000,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandardDisabledStandardsControlsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubstandard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubstandard"
 
 securityhubstandard.NewSecurityhubStandardDisabledStandardsControlsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SecurityhubStandardDisabledStandardsControlsList
 ```
@@ -1160,7 +1160,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandardDisabledStandardsControlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubstandard"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubstandard"
 
 securityhubstandard.NewSecurityhubStandardDisabledStandardsControlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SecurityhubStandardDisabledStandardsControlsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCassandraTypes.DataAwsccCassandraTypes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandratypes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandratypes"
 
 dataawscccassandratypes.NewDataAwsccCassandraTypes(scope Construct, id *string, config DataAwsccCassandraTypesConfig) DataAwsccCassandraTypes
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCassandraTypes.DataAwsccCassandraTypes.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandratypes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandratypes"
 
 dataawscccassandratypes.DataAwsccCassandraTypes_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCassandraTypes.DataAwsccCassandraTypes.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandratypes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandratypes"
 
 dataawscccassandratypes.DataAwsccCassandraTypes_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccassandratypes.DataAwsccCassandraTypes_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCassandraTypes.DataAwsccCassandraTypes.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandratypes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandratypes"
 
 dataawscccassandratypes.DataAwsccCassandraTypes_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccassandratypes.DataAwsccCassandraTypes_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCassandraTypes.DataAwsccCassandraTypes.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandratypes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandratypes"
 
 dataawscccassandratypes.DataAwsccCassandraTypes_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCassandraTypes.DataAwsccCassandraTypesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccassandratypes"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cassandra/v3/dataawscccassandratypes"
 
 &dataawscccassandratypes.DataAwsccCassandraTypesConfig {
 	Connection: interface{},

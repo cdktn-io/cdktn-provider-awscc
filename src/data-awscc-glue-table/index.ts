@@ -774,86 +774,11 @@ export interface DataAwsccGlueTableTableInputStorageDescriptorColumns {
 }
 
 export function dataAwsccGlueTableTableInputStorageDescriptorColumnsToTerraform(struct?: DataAwsccGlueTableTableInputStorageDescriptorColumns): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGlueTableTableInputPartitionKeysToTerraform(struct);
 }
-
 
 export function dataAwsccGlueTableTableInputStorageDescriptorColumnsToHclTerraform(struct?: DataAwsccGlueTableTableInputStorageDescriptorColumns): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGlueTableTableInputStorageDescriptorColumnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccGlueTableTableInputStorageDescriptorColumns | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGlueTableTableInputStorageDescriptorColumns | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // comment - computed: true, optional: false, required: false
-  public get comment() {
-    return this.getStringAttribute('comment');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-}
-
-export class DataAwsccGlueTableTableInputStorageDescriptorColumnsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccGlueTableTableInputStorageDescriptorColumnsOutputReference {
-    return new DataAwsccGlueTableTableInputStorageDescriptorColumnsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccGlueTableTableInputPartitionKeysToHclTerraform(struct);
 }
 export interface DataAwsccGlueTableTableInputStorageDescriptorSchemaReferenceSchemaId {
 }
@@ -1247,7 +1172,7 @@ export class DataAwsccGlueTableTableInputStorageDescriptorOutputReference extend
   }
 
   // columns - computed: true, optional: false, required: false
-  private _columns = new DataAwsccGlueTableTableInputStorageDescriptorColumnsList(this, "columns", false);
+  private _columns = new DataAwsccGlueTableTableInputPartitionKeysList(this, "columns", false);
   public get columns() {
     return this._columns;
   }

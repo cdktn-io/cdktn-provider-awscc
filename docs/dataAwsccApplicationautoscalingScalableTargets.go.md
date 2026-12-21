@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTargets.DataAwsccApplicationautoscalingScalableTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletargets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletargets"
 
 dataawsccapplicationautoscalingscalabletargets.NewDataAwsccApplicationautoscalingScalableTargets(scope Construct, id *string, config DataAwsccApplicationautoscalingScalableTargetsConfig) DataAwsccApplicationautoscalingScalableTargets
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTargets.DataAwsccApplicationautoscalingScalableTargets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletargets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletargets"
 
 dataawsccapplicationautoscalingscalabletargets.DataAwsccApplicationautoscalingScalableTargets_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTargets.DataAwsccApplicationautoscalingScalableTargets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletargets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletargets"
 
 dataawsccapplicationautoscalingscalabletargets.DataAwsccApplicationautoscalingScalableTargets_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapplicationautoscalingscalabletargets.DataAwsccApplicationautoscalingSc
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTargets.DataAwsccApplicationautoscalingScalableTargets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletargets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletargets"
 
 dataawsccapplicationautoscalingscalabletargets.DataAwsccApplicationautoscalingScalableTargets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapplicationautoscalingscalabletargets.DataAwsccApplicationautoscalingSc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTargets.DataAwsccApplicationautoscalingScalableTargets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletargets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletargets"
 
 dataawsccapplicationautoscalingscalabletargets.DataAwsccApplicationautoscalingScalableTargets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTargets.DataAwsccApplicationautoscalingScalableTargetsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletargets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletargets"
 
 &dataawsccapplicationautoscalingscalabletargets.DataAwsccApplicationautoscalingScalableTargetsConfig {
 	Connection: interface{},

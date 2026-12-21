@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayBasePathMapping.ApigatewayBasePathMapping.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaybasepathmapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaybasepathmapping"
 
 apigatewaybasepathmapping.NewApigatewayBasePathMapping(scope Construct, id *string, config ApigatewayBasePathMappingConfig) ApigatewayBasePathMapping
 ```
@@ -456,7 +456,7 @@ func ResetStage()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayBasePathMapping.ApigatewayBasePathMapping.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaybasepathmapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaybasepathmapping"
 
 apigatewaybasepathmapping.ApigatewayBasePathMapping_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayBasePathMapping.ApigatewayBasePathMapping.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaybasepathmapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaybasepathmapping"
 
 apigatewaybasepathmapping.ApigatewayBasePathMapping_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ apigatewaybasepathmapping.ApigatewayBasePathMapping_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayBasePathMapping.ApigatewayBasePathMapping.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaybasepathmapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaybasepathmapping"
 
 apigatewaybasepathmapping.ApigatewayBasePathMapping_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ apigatewaybasepathmapping.ApigatewayBasePathMapping_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayBasePathMapping.ApigatewayBasePathMapping.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaybasepathmapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaybasepathmapping"
 
 apigatewaybasepathmapping.ApigatewayBasePathMapping_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -844,7 +844,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayBasePathMapping.ApigatewayBasePathMappingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewaybasepathmapping"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewaybasepathmapping"
 
 &apigatewaybasepathmapping.ApigatewayBasePathMappingConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbClusterEndpoint.RdsDbClusterEndpointA.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterendpoint"
 
 rdsdbclusterendpoint.NewRdsDbClusterEndpointA(scope Construct, id *string, config RdsDbClusterEndpointAConfig) RdsDbClusterEndpointA
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rdsDbClusterEndpoint.RdsDbClusterEndpointA.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterendpoint"
 
 rdsdbclusterendpoint.RdsDbClusterEndpointA_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rdsDbClusterEndpoint.RdsDbClusterEndpointA.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterendpoint"
 
 rdsdbclusterendpoint.RdsDbClusterEndpointA_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ rdsdbclusterendpoint.RdsDbClusterEndpointA_IsTerraformElement(x interface{}) *bo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rdsDbClusterEndpoint.RdsDbClusterEndpointA.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterendpoint"
 
 rdsdbclusterendpoint.RdsDbClusterEndpointA_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ rdsdbclusterendpoint.RdsDbClusterEndpointA_IsTerraformResource(x interface{}) *b
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rdsDbClusterEndpoint.RdsDbClusterEndpointA.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterendpoint"
 
 rdsdbclusterendpoint.RdsDbClusterEndpointA_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -956,7 +956,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbClusterEndpoint.RdsDbClusterEndpointAConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterendpoint"
 
 &rdsdbclusterendpoint.RdsDbClusterEndpointAConfig {
 	Connection: interface{},
@@ -1160,7 +1160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbClusterEndpoint.RdsDbClusterEndpointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterendpoint"
 
 &rdsdbclusterendpoint.RdsDbClusterEndpointTags {
 	Key: *string,
@@ -1212,7 +1212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbClusterEndpoint.RdsDbClusterEndpointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterendpoint"
 
 rdsdbclusterendpoint.NewRdsDbClusterEndpointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsDbClusterEndpointTagsList
 ```
@@ -1372,7 +1372,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbClusterEndpoint.RdsDbClusterEndpointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbclusterendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbclusterendpoint"
 
 rdsdbclusterendpoint.NewRdsDbClusterEndpointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsDbClusterEndpointTagsOutputReference
 ```

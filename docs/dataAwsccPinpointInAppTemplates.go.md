@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPinpointInAppTemplates.DataAwsccPinpointInAppTemplates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpinpointinapptemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pinpoint/v3/dataawsccpinpointinapptemplates"
 
 dataawsccpinpointinapptemplates.NewDataAwsccPinpointInAppTemplates(scope Construct, id *string, config DataAwsccPinpointInAppTemplatesConfig) DataAwsccPinpointInAppTemplates
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccPinpointInAppTemplates.DataAwsccPinpointInAppTemplates.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpinpointinapptemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pinpoint/v3/dataawsccpinpointinapptemplates"
 
 dataawsccpinpointinapptemplates.DataAwsccPinpointInAppTemplates_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccPinpointInAppTemplates.DataAwsccPinpointInAppTemplates.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpinpointinapptemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pinpoint/v3/dataawsccpinpointinapptemplates"
 
 dataawsccpinpointinapptemplates.DataAwsccPinpointInAppTemplates_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccpinpointinapptemplates.DataAwsccPinpointInAppTemplates_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccPinpointInAppTemplates.DataAwsccPinpointInAppTemplates.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpinpointinapptemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pinpoint/v3/dataawsccpinpointinapptemplates"
 
 dataawsccpinpointinapptemplates.DataAwsccPinpointInAppTemplates_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccpinpointinapptemplates.DataAwsccPinpointInAppTemplates_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccPinpointInAppTemplates.DataAwsccPinpointInAppTemplates.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpinpointinapptemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pinpoint/v3/dataawsccpinpointinapptemplates"
 
 dataawsccpinpointinapptemplates.DataAwsccPinpointInAppTemplates_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPinpointInAppTemplates.DataAwsccPinpointInAppTemplatesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpinpointinapptemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pinpoint/v3/dataawsccpinpointinapptemplates"
 
 &dataawsccpinpointinapptemplates.DataAwsccPinpointInAppTemplatesConfig {
 	Connection: interface{},

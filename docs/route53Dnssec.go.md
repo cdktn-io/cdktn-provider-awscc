@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53Dnssec.Route53Dnssec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53dnssec"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53dnssec"
 
 route53dnssec.NewRoute53Dnssec(scope Construct, id *string, config Route53DnssecConfig) Route53Dnssec
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.route53Dnssec.Route53Dnssec.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53dnssec"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53dnssec"
 
 route53dnssec.Route53Dnssec_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.route53Dnssec.Route53Dnssec.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53dnssec"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53dnssec"
 
 route53dnssec.Route53Dnssec_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ route53dnssec.Route53Dnssec_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.route53Dnssec.Route53Dnssec.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53dnssec"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53dnssec"
 
 route53dnssec.Route53Dnssec_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ route53dnssec.Route53Dnssec_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.route53Dnssec.Route53Dnssec.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53dnssec"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53dnssec"
 
 route53dnssec.Route53Dnssec_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -757,7 +757,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53Dnssec.Route53DnssecConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53dnssec"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/route53dnssec"
 
 &route53dnssec.Route53DnssecConfig {
 	Connection: interface{},

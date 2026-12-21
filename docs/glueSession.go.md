@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSession.GlueSession.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 gluesession.NewGlueSession(scope Construct, id *string, config GlueSessionConfig) GlueSession
 ```
@@ -558,7 +558,7 @@ func ResetWorkerType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.glueSession.GlueSession.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 gluesession.GlueSession_IsConstruct(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.glueSession.GlueSession.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 gluesession.GlueSession_IsTerraformElement(x interface{}) *bool
 ```
@@ -604,7 +604,7 @@ gluesession.GlueSession_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.glueSession.GlueSession.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 gluesession.GlueSession_IsTerraformResource(x interface{}) *bool
 ```
@@ -618,7 +618,7 @@ gluesession.GlueSession_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.glueSession.GlueSession.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 gluesession.GlueSession_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1232,7 +1232,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueSession.GlueSessionCommand.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 &gluesession.GlueSessionCommand {
 	Name: *string,
@@ -1282,7 +1282,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueSession.GlueSessionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 &gluesession.GlueSessionConfig {
 	Connection: interface{},
@@ -1292,10 +1292,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Command: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueSession.GlueSessionCommand,
+	Command: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueSession.GlueSessionCommand,
 	Role: *string,
 	SessionId: *string,
-	Connections: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueSession.GlueSessionConnections,
+	Connections: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueSession.GlueSessionConnections,
 	DefaultArguments: *map[string]*string,
 	Description: *string,
 	GlueVersion: *string,
@@ -1626,7 +1626,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueSession.GlueSessionConnections.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 &gluesession.GlueSessionConnections {
 	Connections: *[]*string,
@@ -1660,7 +1660,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueSession.GlueSessionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 &gluesession.GlueSessionTags {
 	Key: *string,
@@ -1712,7 +1712,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSession.GlueSessionCommandOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 gluesession.NewGlueSessionCommandOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueSessionCommandOutputReference
 ```
@@ -2019,7 +2019,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSession.GlueSessionConnectionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 gluesession.NewGlueSessionConnectionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueSessionConnectionsOutputReference
 ```
@@ -2297,7 +2297,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSession.GlueSessionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 gluesession.NewGlueSessionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GlueSessionTagsList
 ```
@@ -2457,7 +2457,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSession.GlueSessionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gluesession"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/gluesession"
 
 gluesession.NewGlueSessionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GlueSessionTagsOutputReference
 ```

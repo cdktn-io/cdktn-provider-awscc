@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 redshiftserverlessnamespace.NewRedshiftserverlessNamespace(scope Construct, id *string, config RedshiftserverlessNamespaceConfig) RedshiftserverlessNamespace
 ```
@@ -566,7 +566,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 redshiftserverlessnamespace.RedshiftserverlessNamespace_IsConstruct(x interface{}) *bool
 ```
@@ -598,7 +598,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 redshiftserverlessnamespace.RedshiftserverlessNamespace_IsTerraformElement(x interface{}) *bool
 ```
@@ -612,7 +612,7 @@ redshiftserverlessnamespace.RedshiftserverlessNamespace_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 redshiftserverlessnamespace.RedshiftserverlessNamespace_IsTerraformResource(x interface{}) *bool
 ```
@@ -626,7 +626,7 @@ redshiftserverlessnamespace.RedshiftserverlessNamespace_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 redshiftserverlessnamespace.RedshiftserverlessNamespace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1229,7 +1229,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 &redshiftserverlessnamespace.RedshiftserverlessNamespaceConfig {
 	Connection: interface{},
@@ -1607,7 +1607,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespaceNamespace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 &redshiftserverlessnamespace.RedshiftserverlessNamespaceNamespace {
 
@@ -1620,7 +1620,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessn
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespaceSnapshotCopyConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 &redshiftserverlessnamespace.RedshiftserverlessNamespaceSnapshotCopyConfigurations {
 	DestinationKmsKeyId: *string,
@@ -1680,7 +1680,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 &redshiftserverlessnamespace.RedshiftserverlessNamespaceTags {
 	Key: *string,
@@ -1728,7 +1728,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespaceNamespaceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 redshiftserverlessnamespace.NewRedshiftserverlessNamespaceNamespaceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RedshiftserverlessNamespaceNamespaceOutputReference
 ```
@@ -2120,7 +2120,7 @@ func InternalValue() RedshiftserverlessNamespaceNamespace
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespaceSnapshotCopyConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 redshiftserverlessnamespace.NewRedshiftserverlessNamespaceSnapshotCopyConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedshiftserverlessNamespaceSnapshotCopyConfigurationsList
 ```
@@ -2280,7 +2280,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespaceSnapshotCopyConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 redshiftserverlessnamespace.NewRedshiftserverlessNamespaceSnapshotCopyConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedshiftserverlessNamespaceSnapshotCopyConfigurationsOutputReference
 ```
@@ -2634,7 +2634,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 redshiftserverlessnamespace.NewRedshiftserverlessNamespaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedshiftserverlessNamespaceTagsList
 ```
@@ -2794,7 +2794,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessNamespace.RedshiftserverlessNamespaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftserverlessnamespace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshiftserverless/v3/redshiftserverlessnamespace"
 
 redshiftserverlessnamespace.NewRedshiftserverlessNamespaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedshiftserverlessNamespaceTagsOutputReference
 ```

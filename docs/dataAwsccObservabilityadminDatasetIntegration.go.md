@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccObservabilityadminDatasetIntegration.DataAwsccObservabilityadminDatasetIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmindatasetintegration"
 
 dataawsccobservabilityadmindatasetintegration.NewDataAwsccObservabilityadminDatasetIntegration(scope Construct, id *string, config DataAwsccObservabilityadminDatasetIntegrationConfig) DataAwsccObservabilityadminDatasetIntegration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccObservabilityadminDatasetIntegration.DataAwsccObservabilityadminDatasetIntegration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmindatasetintegration"
 
 dataawsccobservabilityadmindatasetintegration.DataAwsccObservabilityadminDatasetIntegration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccObservabilityadminDatasetIntegration.DataAwsccObservabilityadminDatasetIntegration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmindatasetintegration"
 
 dataawsccobservabilityadmindatasetintegration.DataAwsccObservabilityadminDatasetIntegration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccobservabilityadmindatasetintegration.DataAwsccObservabilityadminDataset
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccObservabilityadminDatasetIntegration.DataAwsccObservabilityadminDatasetIntegration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmindatasetintegration"
 
 dataawsccobservabilityadmindatasetintegration.DataAwsccObservabilityadminDatasetIntegration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccobservabilityadmindatasetintegration.DataAwsccObservabilityadminDataset
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccObservabilityadminDatasetIntegration.DataAwsccObservabilityadminDatasetIntegration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmindatasetintegration"
 
 dataawsccobservabilityadmindatasetintegration.DataAwsccObservabilityadminDatasetIntegration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccObservabilityadminDatasetIntegration.DataAwsccObservabilityadminDatasetIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmindatasetintegration"
 
 &dataawsccobservabilityadmindatasetintegration.DataAwsccObservabilityadminDatasetIntegrationConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccObservabilityadminDatasetIntegration.DataAwsccObservabilityadminDatasetIntegrationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmindatasetintegration"
 
 &dataawsccobservabilityadmindatasetintegration.DataAwsccObservabilityadminDatasetIntegrationTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabil
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccObservabilityadminDatasetIntegration.DataAwsccObservabilityadminDatasetIntegrationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmindatasetintegration"
 
 dataawsccobservabilityadmindatasetintegration.NewDataAwsccObservabilityadminDatasetIntegrationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccObservabilityadminDatasetIntegrationTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccObservabilityadminDatasetIntegration.DataAwsccObservabilityadminDatasetIntegrationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccobservabilityadmindatasetintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/observabilityadmin/v3/dataawsccobservabilityadmindatasetintegration"
 
 dataawsccobservabilityadmindatasetintegration.NewDataAwsccObservabilityadminDatasetIntegrationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccObservabilityadminDatasetIntegrationTagsOutputReference
 ```

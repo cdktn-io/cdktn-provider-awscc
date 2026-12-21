@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 mediatailorlivesource.NewMediatailorLiveSource(scope Construct, id *string, config MediatailorLiveSourceConfig) MediatailorLiveSource
 ```
@@ -468,7 +468,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSource.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 mediatailorlivesource.MediatailorLiveSource_IsConstruct(x interface{}) *bool
 ```
@@ -500,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSource.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 mediatailorlivesource.MediatailorLiveSource_IsTerraformElement(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ mediatailorlivesource.MediatailorLiveSource_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSource.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 mediatailorlivesource.MediatailorLiveSource_IsTerraformResource(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ mediatailorlivesource.MediatailorLiveSource_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSource.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 mediatailorlivesource.MediatailorLiveSource_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -867,7 +867,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSourceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 &mediatailorlivesource.MediatailorLiveSourceConfig {
 	Connection: interface{},
@@ -1029,7 +1029,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSourceHttpPackageConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 &mediatailorlivesource.MediatailorLiveSourceHttpPackageConfigurations {
 	Path: *string,
@@ -1095,7 +1095,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSourceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 &mediatailorlivesource.MediatailorLiveSourceTags {
 	Key: *string,
@@ -1143,7 +1143,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSourceHttpPackageConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 mediatailorlivesource.NewMediatailorLiveSourceHttpPackageConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediatailorLiveSourceHttpPackageConfigurationsList
 ```
@@ -1303,7 +1303,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSourceHttpPackageConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 mediatailorlivesource.NewMediatailorLiveSourceHttpPackageConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediatailorLiveSourceHttpPackageConfigurationsOutputReference
 ```
@@ -1636,7 +1636,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSourceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 mediatailorlivesource.NewMediatailorLiveSourceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediatailorLiveSourceTagsList
 ```
@@ -1796,7 +1796,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorLiveSource.MediatailorLiveSourceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorlivesource"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorlivesource"
 
 mediatailorlivesource.NewMediatailorLiveSourceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediatailorLiveSourceTagsOutputReference
 ```

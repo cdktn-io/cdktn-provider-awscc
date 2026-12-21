@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddress.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 dataawsccconnectemailaddress.NewDataAwsccConnectEmailAddress(scope Construct, id *string, config DataAwsccConnectEmailAddressConfig) DataAwsccConnectEmailAddress
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddress.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 dataawsccconnectemailaddress.DataAwsccConnectEmailAddress_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddress.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 dataawsccconnectemailaddress.DataAwsccConnectEmailAddress_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectemailaddress.DataAwsccConnectEmailAddress_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddress.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 dataawsccconnectemailaddress.DataAwsccConnectEmailAddress_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectemailaddress.DataAwsccConnectEmailAddress_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddress.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 dataawsccconnectemailaddress.DataAwsccConnectEmailAddress_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressAliasConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 &dataawsccconnectemailaddress.DataAwsccConnectEmailAddressAliasConfigurations {
 
@@ -712,7 +712,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectema
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 &dataawsccconnectemailaddress.DataAwsccConnectEmailAddressConfig {
 	Connection: interface{},
@@ -833,7 +833,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 &dataawsccconnectemailaddress.DataAwsccConnectEmailAddressTags {
 
@@ -848,7 +848,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectema
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressAliasConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 dataawsccconnectemailaddress.NewDataAwsccConnectEmailAddressAliasConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConnectEmailAddressAliasConfigurationsList
 ```
@@ -997,7 +997,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressAliasConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 dataawsccconnectemailaddress.NewDataAwsccConnectEmailAddressAliasConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConnectEmailAddressAliasConfigurationsOutputReference
 ```
@@ -1275,7 +1275,7 @@ func InternalValue() DataAwsccConnectEmailAddressAliasConfigurations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 dataawsccconnectemailaddress.NewDataAwsccConnectEmailAddressTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConnectEmailAddressTagsList
 ```
@@ -1424,7 +1424,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectemailaddress"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectemailaddress"
 
 dataawsccconnectemailaddress.NewDataAwsccConnectEmailAddressTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConnectEmailAddressTagsOutputReference
 ```

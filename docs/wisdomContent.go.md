@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomContent.WisdomContent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontent"
 
 wisdomcontent.NewWisdomContent(scope Construct, id *string, config WisdomContentConfig) WisdomContent
 ```
@@ -483,7 +483,7 @@ func ResetUploadId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wisdomContent.WisdomContent.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontent"
 
 wisdomcontent.WisdomContent_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wisdomContent.WisdomContent.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontent"
 
 wisdomcontent.WisdomContent_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ wisdomcontent.WisdomContent_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wisdomContent.WisdomContent.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontent"
 
 wisdomcontent.WisdomContent_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ wisdomcontent.WisdomContent_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wisdomContent.WisdomContent.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontent"
 
 wisdomcontent.WisdomContent_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1014,7 +1014,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomContent.WisdomContentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontent"
 
 &wisdomcontent.WisdomContentConfig {
 	Connection: interface{},
@@ -1228,7 +1228,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomContent.WisdomContentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontent"
 
 &wisdomcontent.WisdomContentTags {
 	Key: *string,
@@ -1276,7 +1276,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomContent.WisdomContentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontent"
 
 wisdomcontent.NewWisdomContentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomContentTagsList
 ```
@@ -1436,7 +1436,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomContent.WisdomContentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomcontent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomcontent"
 
 wisdomcontent.NewWisdomContentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomContentTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.guarddutyThreatIntelSet.GuarddutyThreatIntelSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutythreatintelset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutythreatintelset"
 
 guarddutythreatintelset.NewGuarddutyThreatIntelSet(scope Construct, id *string, config GuarddutyThreatIntelSetConfig) GuarddutyThreatIntelSet
 ```
@@ -483,7 +483,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.guarddutyThreatIntelSet.GuarddutyThreatIntelSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutythreatintelset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutythreatintelset"
 
 guarddutythreatintelset.GuarddutyThreatIntelSet_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.guarddutyThreatIntelSet.GuarddutyThreatIntelSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutythreatintelset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutythreatintelset"
 
 guarddutythreatintelset.GuarddutyThreatIntelSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ guarddutythreatintelset.GuarddutyThreatIntelSet_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.guarddutyThreatIntelSet.GuarddutyThreatIntelSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutythreatintelset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutythreatintelset"
 
 guarddutythreatintelset.GuarddutyThreatIntelSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ guarddutythreatintelset.GuarddutyThreatIntelSet_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.guarddutyThreatIntelSet.GuarddutyThreatIntelSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutythreatintelset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutythreatintelset"
 
 guarddutythreatintelset.GuarddutyThreatIntelSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -948,7 +948,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.guarddutyThreatIntelSet.GuarddutyThreatIntelSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutythreatintelset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutythreatintelset"
 
 &guarddutythreatintelset.GuarddutyThreatIntelSetConfig {
 	Connection: interface{},
@@ -1148,7 +1148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.guarddutyThreatIntelSet.GuarddutyThreatIntelSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutythreatintelset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutythreatintelset"
 
 &guarddutythreatintelset.GuarddutyThreatIntelSetTags {
 	Key: *string,
@@ -1196,7 +1196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.guarddutyThreatIntelSet.GuarddutyThreatIntelSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutythreatintelset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutythreatintelset"
 
 guarddutythreatintelset.NewGuarddutyThreatIntelSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GuarddutyThreatIntelSetTagsList
 ```
@@ -1356,7 +1356,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.guarddutyThreatIntelSet.GuarddutyThreatIntelSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/guarddutythreatintelset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/guardduty/v3/guarddutythreatintelset"
 
 guarddutythreatintelset.NewGuarddutyThreatIntelSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GuarddutyThreatIntelSetTagsOutputReference
 ```

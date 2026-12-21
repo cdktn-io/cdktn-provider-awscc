@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityhubHubV2.SecurityhubHubV2.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubhubv2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubhubv2"
 
 securityhubhubv2.NewSecurityhubHubV2(scope Construct, id *string, config SecurityhubHubV2Config) SecurityhubHubV2
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.securityhubHubV2.SecurityhubHubV2.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubhubv2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubhubv2"
 
 securityhubhubv2.SecurityhubHubV2_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.securityhubHubV2.SecurityhubHubV2.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubhubv2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubhubv2"
 
 securityhubhubv2.SecurityhubHubV2_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ securityhubhubv2.SecurityhubHubV2_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.securityhubHubV2.SecurityhubHubV2.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubhubv2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubhubv2"
 
 securityhubhubv2.SecurityhubHubV2_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ securityhubhubv2.SecurityhubHubV2_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.securityhubHubV2.SecurityhubHubV2.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubhubv2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubhubv2"
 
 securityhubhubv2.SecurityhubHubV2_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -828,7 +828,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securityhubHubV2.SecurityhubHubV2Config.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubhubv2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubhubv2"
 
 &securityhubhubv2.SecurityhubHubV2Config {
 	Connection: interface{},
@@ -838,7 +838,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubhubv2"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	NetworkScanning: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.securityhubHubV2.SecurityhubHubV2NetworkScanning,
+	NetworkScanning: github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3.securityhubHubV2.SecurityhubHubV2NetworkScanning,
 	Tags: *map[string]*string,
 }
 ```
@@ -966,7 +966,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securityhubHubV2.SecurityhubHubV2NetworkScanning.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubhubv2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubhubv2"
 
 &securityhubhubv2.SecurityhubHubV2NetworkScanning {
 	Status: *string,
@@ -1002,7 +1002,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityhubHubV2.SecurityhubHubV2NetworkScanningOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhubhubv2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhubhubv2"
 
 securityhubhubv2.NewSecurityhubHubV2NetworkScanningOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SecurityhubHubV2NetworkScanningOutputReference
 ```

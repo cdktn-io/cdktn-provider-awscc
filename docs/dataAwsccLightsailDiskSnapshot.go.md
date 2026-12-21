@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDiskSnapshot.DataAwsccLightsailDiskSnapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildisksnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildisksnapshot"
 
 dataawscclightsaildisksnapshot.NewDataAwsccLightsailDiskSnapshot(scope Construct, id *string, config DataAwsccLightsailDiskSnapshotConfig) DataAwsccLightsailDiskSnapshot
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLightsailDiskSnapshot.DataAwsccLightsailDiskSnapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildisksnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildisksnapshot"
 
 dataawscclightsaildisksnapshot.DataAwsccLightsailDiskSnapshot_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLightsailDiskSnapshot.DataAwsccLightsailDiskSnapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildisksnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildisksnapshot"
 
 dataawscclightsaildisksnapshot.DataAwsccLightsailDiskSnapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclightsaildisksnapshot.DataAwsccLightsailDiskSnapshot_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLightsailDiskSnapshot.DataAwsccLightsailDiskSnapshot.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildisksnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildisksnapshot"
 
 dataawscclightsaildisksnapshot.DataAwsccLightsailDiskSnapshot_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclightsaildisksnapshot.DataAwsccLightsailDiskSnapshot_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLightsailDiskSnapshot.DataAwsccLightsailDiskSnapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildisksnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildisksnapshot"
 
 dataawscclightsaildisksnapshot.DataAwsccLightsailDiskSnapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailDiskSnapshot.DataAwsccLightsailDiskSnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildisksnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildisksnapshot"
 
 &dataawscclightsaildisksnapshot.DataAwsccLightsailDiskSnapshotConfig {
 	Connection: interface{},
@@ -886,7 +886,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailDiskSnapshot.DataAwsccLightsailDiskSnapshotLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildisksnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildisksnapshot"
 
 &dataawscclightsaildisksnapshot.DataAwsccLightsailDiskSnapshotLocation {
 
@@ -899,7 +899,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaild
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLightsailDiskSnapshot.DataAwsccLightsailDiskSnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildisksnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildisksnapshot"
 
 &dataawscclightsaildisksnapshot.DataAwsccLightsailDiskSnapshotTags {
 
@@ -914,7 +914,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaild
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDiskSnapshot.DataAwsccLightsailDiskSnapshotLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildisksnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildisksnapshot"
 
 dataawscclightsaildisksnapshot.NewDataAwsccLightsailDiskSnapshotLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLightsailDiskSnapshotLocationOutputReference
 ```
@@ -1185,7 +1185,7 @@ func InternalValue() DataAwsccLightsailDiskSnapshotLocation
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDiskSnapshot.DataAwsccLightsailDiskSnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildisksnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildisksnapshot"
 
 dataawscclightsaildisksnapshot.NewDataAwsccLightsailDiskSnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLightsailDiskSnapshotTagsList
 ```
@@ -1334,7 +1334,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDiskSnapshot.DataAwsccLightsailDiskSnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclightsaildisksnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/dataawscclightsaildisksnapshot"
 
 dataawscclightsaildisksnapshot.NewDataAwsccLightsailDiskSnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLightsailDiskSnapshotTagsOutputReference
 ```

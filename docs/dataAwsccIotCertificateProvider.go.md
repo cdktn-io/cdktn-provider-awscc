@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotCertificateProvider.DataAwsccIotCertificateProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcertificateprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcertificateprovider"
 
 dataawscciotcertificateprovider.NewDataAwsccIotCertificateProvider(scope Construct, id *string, config DataAwsccIotCertificateProviderConfig) DataAwsccIotCertificateProvider
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotCertificateProvider.DataAwsccIotCertificateProvider.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcertificateprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcertificateprovider"
 
 dataawscciotcertificateprovider.DataAwsccIotCertificateProvider_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotCertificateProvider.DataAwsccIotCertificateProvider.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcertificateprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcertificateprovider"
 
 dataawscciotcertificateprovider.DataAwsccIotCertificateProvider_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotcertificateprovider.DataAwsccIotCertificateProvider_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotCertificateProvider.DataAwsccIotCertificateProvider.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcertificateprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcertificateprovider"
 
 dataawscciotcertificateprovider.DataAwsccIotCertificateProvider_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotcertificateprovider.DataAwsccIotCertificateProvider_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotCertificateProvider.DataAwsccIotCertificateProvider.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcertificateprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcertificateprovider"
 
 dataawscciotcertificateprovider.DataAwsccIotCertificateProvider_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotCertificateProvider.DataAwsccIotCertificateProviderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcertificateprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcertificateprovider"
 
 &dataawscciotcertificateprovider.DataAwsccIotCertificateProviderConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotCertificateProvider.DataAwsccIotCertificateProviderTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcertificateprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcertificateprovider"
 
 &dataawscciotcertificateprovider.DataAwsccIotCertificateProviderTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcertifi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotCertificateProvider.DataAwsccIotCertificateProviderTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcertificateprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcertificateprovider"
 
 dataawscciotcertificateprovider.NewDataAwsccIotCertificateProviderTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotCertificateProviderTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotCertificateProvider.DataAwsccIotCertificateProviderTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotcertificateprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotcertificateprovider"
 
 dataawscciotcertificateprovider.NewDataAwsccIotCertificateProviderTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotCertificateProviderTagsOutputReference
 ```

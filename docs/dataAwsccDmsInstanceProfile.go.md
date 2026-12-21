@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsInstanceProfile.DataAwsccDmsInstanceProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsinstanceprofile"
 
 dataawsccdmsinstanceprofile.NewDataAwsccDmsInstanceProfile(scope Construct, id *string, config DataAwsccDmsInstanceProfileConfig) DataAwsccDmsInstanceProfile
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDmsInstanceProfile.DataAwsccDmsInstanceProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsinstanceprofile"
 
 dataawsccdmsinstanceprofile.DataAwsccDmsInstanceProfile_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDmsInstanceProfile.DataAwsccDmsInstanceProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsinstanceprofile"
 
 dataawsccdmsinstanceprofile.DataAwsccDmsInstanceProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdmsinstanceprofile.DataAwsccDmsInstanceProfile_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDmsInstanceProfile.DataAwsccDmsInstanceProfile.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsinstanceprofile"
 
 dataawsccdmsinstanceprofile.DataAwsccDmsInstanceProfile_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdmsinstanceprofile.DataAwsccDmsInstanceProfile_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDmsInstanceProfile.DataAwsccDmsInstanceProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsinstanceprofile"
 
 dataawsccdmsinstanceprofile.DataAwsccDmsInstanceProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDmsInstanceProfile.DataAwsccDmsInstanceProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsinstanceprofile"
 
 &dataawsccdmsinstanceprofile.DataAwsccDmsInstanceProfileConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDmsInstanceProfile.DataAwsccDmsInstanceProfileTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsinstanceprofile"
 
 &dataawsccdmsinstanceprofile.DataAwsccDmsInstanceProfileTags {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsinstanc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsInstanceProfile.DataAwsccDmsInstanceProfileTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsinstanceprofile"
 
 dataawsccdmsinstanceprofile.NewDataAwsccDmsInstanceProfileTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDmsInstanceProfileTagsList
 ```
@@ -1039,7 +1039,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsInstanceProfile.DataAwsccDmsInstanceProfileTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdmsinstanceprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dataawsccdmsinstanceprofile"
 
 dataawsccdmsinstanceprofile.NewDataAwsccDmsInstanceProfileTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDmsInstanceProfileTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotStream.IotStream.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 iotstream.NewIotStream(scope Construct, id *string, config IotStreamConfig) IotStream
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotStream.IotStream.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 iotstream.IotStream_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotStream.IotStream.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 iotstream.IotStream_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ iotstream.IotStream_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotStream.IotStream.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 iotstream.IotStream_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ iotstream.IotStream_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotStream.IotStream.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 iotstream.IotStream_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -929,7 +929,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotStream.IotStreamConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 &iotstream.IotStreamConfig {
 	Connection: interface{},
@@ -1111,11 +1111,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotStream.IotStreamFiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 &iotstream.IotStreamFiles {
 	FileId: *f64,
-	S3Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotStream.IotStreamFilesS3Location,
+	S3Location: github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3.iotStream.IotStreamFilesS3Location,
 }
 ```
 
@@ -1161,7 +1161,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotStream.IotStreamFilesS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 &iotstream.IotStreamFilesS3Location {
 	Bucket: *string,
@@ -1227,7 +1227,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotStream.IotStreamTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 &iotstream.IotStreamTags {
 	Key: *string,
@@ -1279,7 +1279,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotStream.IotStreamFilesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 iotstream.NewIotStreamFilesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotStreamFilesList
 ```
@@ -1439,7 +1439,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotStream.IotStreamFilesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 iotstream.NewIotStreamFilesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotStreamFilesOutputReference
 ```
@@ -1777,7 +1777,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotStream.IotStreamFilesS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 iotstream.NewIotStreamFilesS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotStreamFilesS3LocationOutputReference
 ```
@@ -2113,7 +2113,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotStream.IotStreamTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 iotstream.NewIotStreamTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotStreamTagsList
 ```
@@ -2273,7 +2273,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotStream.IotStreamTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/iotstream"
 
 iotstream.NewIotStreamTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotStreamTagsOutputReference
 ```

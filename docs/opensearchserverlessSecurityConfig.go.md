@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 opensearchserverlesssecurityconfig.NewOpensearchserverlessSecurityConfig(scope Construct, id *string, config OpensearchserverlessSecurityConfigConfig) OpensearchserverlessSecurityConfig
 ```
@@ -516,7 +516,7 @@ func ResetType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 opensearchserverlesssecurityconfig.OpensearchserverlessSecurityConfig_IsConstruct(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 opensearchserverlesssecurityconfig.OpensearchserverlessSecurityConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ opensearchserverlesssecurityconfig.OpensearchserverlessSecurityConfig_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 opensearchserverlesssecurityconfig.OpensearchserverlessSecurityConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ opensearchserverlesssecurityconfig.OpensearchserverlessSecurityConfig_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 opensearchserverlesssecurityconfig.OpensearchserverlessSecurityConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -959,7 +959,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 &opensearchserverlesssecurityconfig.OpensearchserverlessSecurityConfigConfig {
 	Connection: interface{},
@@ -970,10 +970,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverles
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Description: *string,
-	IamFederationOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigIamFederationOptions,
-	IamIdentityCenterOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigIamIdentityCenterOptions,
+	IamFederationOptions: github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigIamFederationOptions,
+	IamIdentityCenterOptions: github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigIamIdentityCenterOptions,
 	Name: *string,
-	SamlOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigSamlOptions,
+	SamlOptions: github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigSamlOptions,
 	Type: *string,
 }
 ```
@@ -1157,7 +1157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigIamFederationOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 &opensearchserverlesssecurityconfig.OpensearchserverlessSecurityConfigIamFederationOptions {
 	GroupAttribute: *string,
@@ -1207,7 +1207,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigIamIdentityCenterOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 &opensearchserverlesssecurityconfig.OpensearchserverlessSecurityConfigIamIdentityCenterOptions {
 	GroupAttribute: *string,
@@ -1273,7 +1273,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigSamlOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 &opensearchserverlesssecurityconfig.OpensearchserverlessSecurityConfigSamlOptions {
 	GroupAttribute: *string,
@@ -1373,7 +1373,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigIamFederationOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 opensearchserverlesssecurityconfig.NewOpensearchserverlessSecurityConfigIamFederationOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OpensearchserverlessSecurityConfigIamFederationOptionsOutputReference
 ```
@@ -1680,7 +1680,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigIamIdentityCenterOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 opensearchserverlesssecurityconfig.NewOpensearchserverlessSecurityConfigIamIdentityCenterOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OpensearchserverlessSecurityConfigIamIdentityCenterOptionsOutputReference
 ```
@@ -2049,7 +2049,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessSecurityConfig.OpensearchserverlessSecurityConfigSamlOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesssecurityconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesssecurityconfig"
 
 opensearchserverlesssecurityconfig.NewOpensearchserverlessSecurityConfigSamlOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OpensearchserverlessSecurityConfigSamlOptionsOutputReference
 ```

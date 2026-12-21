@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayGatewayResponse.DataAwsccApigatewayGatewayResponse.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaygatewayresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaygatewayresponse"
 
 dataawsccapigatewaygatewayresponse.NewDataAwsccApigatewayGatewayResponse(scope Construct, id *string, config DataAwsccApigatewayGatewayResponseConfig) DataAwsccApigatewayGatewayResponse
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApigatewayGatewayResponse.DataAwsccApigatewayGatewayResponse.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaygatewayresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaygatewayresponse"
 
 dataawsccapigatewaygatewayresponse.DataAwsccApigatewayGatewayResponse_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApigatewayGatewayResponse.DataAwsccApigatewayGatewayResponse.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaygatewayresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaygatewayresponse"
 
 dataawsccapigatewaygatewayresponse.DataAwsccApigatewayGatewayResponse_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapigatewaygatewayresponse.DataAwsccApigatewayGatewayResponse_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApigatewayGatewayResponse.DataAwsccApigatewayGatewayResponse.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaygatewayresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaygatewayresponse"
 
 dataawsccapigatewaygatewayresponse.DataAwsccApigatewayGatewayResponse_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapigatewaygatewayresponse.DataAwsccApigatewayGatewayResponse_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApigatewayGatewayResponse.DataAwsccApigatewayGatewayResponse.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaygatewayresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaygatewayresponse"
 
 dataawsccapigatewaygatewayresponse.DataAwsccApigatewayGatewayResponse_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApigatewayGatewayResponse.DataAwsccApigatewayGatewayResponseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapigatewaygatewayresponse"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/dataawsccapigatewaygatewayresponse"
 
 &dataawsccapigatewaygatewayresponse.DataAwsccApigatewayGatewayResponseConfig {
 	Connection: interface{},

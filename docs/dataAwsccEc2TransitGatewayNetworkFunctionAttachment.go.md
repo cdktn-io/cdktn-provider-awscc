@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayNetworkFunctionAttachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaynetworkfunctionattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaynetworkfunctionattachment"
 
 dataawsccec2transitgatewaynetworkfunctionattachment.NewDataAwsccEc2TransitGatewayNetworkFunctionAttachment(scope Construct, id *string, config DataAwsccEc2TransitGatewayNetworkFunctionAttachmentConfig) DataAwsccEc2TransitGatewayNetworkFunctionAttachment
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayNetworkFunctionAttachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaynetworkfunctionattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaynetworkfunctionattachment"
 
 dataawsccec2transitgatewaynetworkfunctionattachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayNetworkFunctionAttachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaynetworkfunctionattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaynetworkfunctionattachment"
 
 dataawsccec2transitgatewaynetworkfunctionattachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2transitgatewaynetworkfunctionattachment.DataAwsccEc2TransitGatewayNe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayNetworkFunctionAttachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachment.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaynetworkfunctionattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaynetworkfunctionattachment"
 
 dataawsccec2transitgatewaynetworkfunctionattachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachment_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2transitgatewaynetworkfunctionattachment.DataAwsccEc2TransitGatewayNe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayNetworkFunctionAttachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaynetworkfunctionattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaynetworkfunctionattachment"
 
 dataawsccec2transitgatewaynetworkfunctionattachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayNetworkFunctionAttachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaynetworkfunctionattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaynetworkfunctionattachment"
 
 &dataawsccec2transitgatewaynetworkfunctionattachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachmentConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayNetworkFunctionAttachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachmentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaynetworkfunctionattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaynetworkfunctionattachment"
 
 &dataawsccec2transitgatewaynetworkfunctionattachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachmentTags {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transit
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayNetworkFunctionAttachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachmentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaynetworkfunctionattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaynetworkfunctionattachment"
 
 dataawsccec2transitgatewaynetworkfunctionattachment.NewDataAwsccEc2TransitGatewayNetworkFunctionAttachmentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2TransitGatewayNetworkFunctionAttachmentTagsList
 ```
@@ -1006,7 +1006,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayNetworkFunctionAttachment.DataAwsccEc2TransitGatewayNetworkFunctionAttachmentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2transitgatewaynetworkfunctionattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2transitgatewaynetworkfunctionattachment"
 
 dataawsccec2transitgatewaynetworkfunctionattachment.NewDataAwsccEc2TransitGatewayNetworkFunctionAttachmentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2TransitGatewayNetworkFunctionAttachmentTagsOutputReference
 ```

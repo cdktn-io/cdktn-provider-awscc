@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImage(scope Construct, id *string, config ImagebuilderImageConfig) ImagebuilderImage
 ```
@@ -604,7 +604,7 @@ func ResetWorkflows()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImage.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.ImagebuilderImage_IsConstruct(x interface{}) *bool
 ```
@@ -636,7 +636,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImage.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.ImagebuilderImage_IsTerraformElement(x interface{}) *bool
 ```
@@ -650,7 +650,7 @@ imagebuilderimage.ImagebuilderImage_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImage.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.ImagebuilderImage_IsTerraformResource(x interface{}) *bool
 ```
@@ -664,7 +664,7 @@ imagebuilderimage.ImagebuilderImage_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImage.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.ImagebuilderImage_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1245,7 +1245,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 &imagebuilderimage.ImagebuilderImageConfig {
 	Connection: interface{},
@@ -1256,16 +1256,16 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ContainerRecipeArn: *string,
-	DeletionSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderImage.ImagebuilderImageDeletionSettings,
+	DeletionSettings: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderImage.ImagebuilderImageDeletionSettings,
 	DistributionConfigurationArn: *string,
 	EnhancedImageMetadataEnabled: interface{},
 	ExecutionRole: *string,
-	ImagePipelineExecutionSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderImage.ImagebuilderImageImagePipelineExecutionSettings,
+	ImagePipelineExecutionSettings: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderImage.ImagebuilderImageImagePipelineExecutionSettings,
 	ImageRecipeArn: *string,
-	ImageScanningConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderImage.ImagebuilderImageImageScanningConfiguration,
-	ImageTestsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderImage.ImagebuilderImageImageTestsConfiguration,
+	ImageScanningConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderImage.ImagebuilderImageImageScanningConfiguration,
+	ImageTestsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderImage.ImagebuilderImageImageTestsConfiguration,
 	InfrastructureConfigurationArn: *string,
-	LoggingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderImage.ImagebuilderImageLoggingConfiguration,
+	LoggingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderImage.ImagebuilderImageLoggingConfiguration,
 	Tags: *map[string]*string,
 	Workflows: interface{},
 }
@@ -1555,7 +1555,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageDeletionSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 &imagebuilderimage.ImagebuilderImageDeletionSettings {
 	ExecutionRole: *string,
@@ -1589,7 +1589,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageImagePipelineExecutionSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 &imagebuilderimage.ImagebuilderImageImagePipelineExecutionSettings {
 	DeploymentId: *string,
@@ -1639,13 +1639,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageImageScanningConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 &imagebuilderimage.ImagebuilderImageImageScanningConfiguration {
-	EcrConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderImage.ImagebuilderImageImageScanningConfigurationEcrConfiguration,
+	EcrConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderImage.ImagebuilderImageImageScanningConfigurationEcrConfiguration,
 	ImageScanningEnabled: interface{},
 	ImageScanningTypes: *[]*string,
-	ScanResultCondition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.imagebuilderImage.ImagebuilderImageImageScanningConfigurationScanResultCondition,
+	ScanResultCondition: github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3.imagebuilderImage.ImagebuilderImageImageScanningConfigurationScanResultCondition,
 }
 ```
 
@@ -1725,7 +1725,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageImageScanningConfigurationEcrConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 &imagebuilderimage.ImagebuilderImageImageScanningConfigurationEcrConfiguration {
 	ContainerTags: *[]*string,
@@ -1779,7 +1779,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageImageScanningConfigurationScanResultCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 &imagebuilderimage.ImagebuilderImageImageScanningConfigurationScanResultCondition {
 	FixAvailable: interface{},
@@ -1833,7 +1833,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageImageTestsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 &imagebuilderimage.ImagebuilderImageImageTestsConfiguration {
 	ImageTestsEnabled: interface{},
@@ -1883,7 +1883,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageLatestVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 &imagebuilderimage.ImagebuilderImageLatestVersion {
 
@@ -1896,7 +1896,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 &imagebuilderimage.ImagebuilderImageLoggingConfiguration {
 	LogGroupName: *string,
@@ -1930,7 +1930,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageWorkflows.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 &imagebuilderimage.ImagebuilderImageWorkflows {
 	OnFailure: *string,
@@ -2012,7 +2012,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageWorkflowsParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 &imagebuilderimage.ImagebuilderImageWorkflowsParameters {
 	Name: *string,
@@ -2060,7 +2060,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageDeletionSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageDeletionSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderImageDeletionSettingsOutputReference
 ```
@@ -2338,7 +2338,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageImagePipelineExecutionSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageImagePipelineExecutionSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderImageImagePipelineExecutionSettingsOutputReference
 ```
@@ -2645,7 +2645,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageImageScanningConfigurationEcrConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageImageScanningConfigurationEcrConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderImageImageScanningConfigurationEcrConfigurationOutputReference
 ```
@@ -2952,7 +2952,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageImageScanningConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageImageScanningConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderImageImageScanningConfigurationOutputReference
 ```
@@ -3343,7 +3343,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageImageScanningConfigurationScanResultConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageImageScanningConfigurationScanResultConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderImageImageScanningConfigurationScanResultConditionOutputReference
 ```
@@ -3650,7 +3650,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageImageTestsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageImageTestsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderImageImageTestsConfigurationOutputReference
 ```
@@ -3957,7 +3957,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageLatestVersionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageLatestVersionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderImageLatestVersionOutputReference
 ```
@@ -4250,7 +4250,7 @@ func InternalValue() ImagebuilderImageLatestVersion
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageLoggingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageLoggingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ImagebuilderImageLoggingConfigurationOutputReference
 ```
@@ -4528,7 +4528,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageWorkflowsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageWorkflowsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ImagebuilderImageWorkflowsList
 ```
@@ -4688,7 +4688,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageWorkflowsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageWorkflowsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ImagebuilderImageWorkflowsOutputReference
 ```
@@ -5084,7 +5084,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageWorkflowsParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageWorkflowsParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ImagebuilderImageWorkflowsParametersList
 ```
@@ -5244,7 +5244,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderImage.ImagebuilderImageWorkflowsParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/imagebuilderimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/imagebuilder/v3/imagebuilderimage"
 
 imagebuilderimage.NewImagebuilderImageWorkflowsParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ImagebuilderImageWorkflowsParametersOutputReference
 ```

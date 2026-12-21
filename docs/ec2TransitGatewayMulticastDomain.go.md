@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymulticastdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymulticastdomain"
 
 ec2transitgatewaymulticastdomain.NewEc2TransitGatewayMulticastDomain(scope Construct, id *string, config Ec2TransitGatewayMulticastDomainConfig) Ec2TransitGatewayMulticastDomain
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymulticastdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymulticastdomain"
 
 ec2transitgatewaymulticastdomain.Ec2TransitGatewayMulticastDomain_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymulticastdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymulticastdomain"
 
 ec2transitgatewaymulticastdomain.Ec2TransitGatewayMulticastDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ ec2transitgatewaymulticastdomain.Ec2TransitGatewayMulticastDomain_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomain.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymulticastdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymulticastdomain"
 
 ec2transitgatewaymulticastdomain.Ec2TransitGatewayMulticastDomain_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ ec2transitgatewaymulticastdomain.Ec2TransitGatewayMulticastDomain_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymulticastdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymulticastdomain"
 
 ec2transitgatewaymulticastdomain.Ec2TransitGatewayMulticastDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -885,7 +885,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymulticastdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymulticastdomain"
 
 &ec2transitgatewaymulticastdomain.Ec2TransitGatewayMulticastDomainConfig {
 	Connection: interface{},
@@ -896,7 +896,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymu
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	TransitGatewayId: *string,
-	Options: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomainOptions,
+	Options: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomainOptions,
 	Tags: interface{},
 }
 ```
@@ -1035,7 +1035,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomainOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymulticastdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymulticastdomain"
 
 &ec2transitgatewaymulticastdomain.Ec2TransitGatewayMulticastDomainOptions {
 	AutoAcceptSharedAssociations: *string,
@@ -1105,7 +1105,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomainTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymulticastdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymulticastdomain"
 
 &ec2transitgatewaymulticastdomain.Ec2TransitGatewayMulticastDomainTags {
 	Key: *string,
@@ -1159,7 +1159,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomainOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymulticastdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymulticastdomain"
 
 ec2transitgatewaymulticastdomain.NewEc2TransitGatewayMulticastDomainOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2TransitGatewayMulticastDomainOptionsOutputReference
 ```
@@ -1495,7 +1495,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomainTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymulticastdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymulticastdomain"
 
 ec2transitgatewaymulticastdomain.NewEc2TransitGatewayMulticastDomainTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2TransitGatewayMulticastDomainTagsList
 ```
@@ -1655,7 +1655,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayMulticastDomain.Ec2TransitGatewayMulticastDomainTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymulticastdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymulticastdomain"
 
 ec2transitgatewaymulticastdomain.NewEc2TransitGatewayMulticastDomainTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2TransitGatewayMulticastDomainTagsOutputReference
 ```

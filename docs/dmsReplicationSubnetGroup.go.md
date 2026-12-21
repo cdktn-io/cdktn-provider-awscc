@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsReplicationSubnetGroup.DmsReplicationSubnetGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationsubnetgroup"
 
 dmsreplicationsubnetgroup.NewDmsReplicationSubnetGroup(scope Construct, id *string, config DmsReplicationSubnetGroupConfig) DmsReplicationSubnetGroup
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dmsReplicationSubnetGroup.DmsReplicationSubnetGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationsubnetgroup"
 
 dmsreplicationsubnetgroup.DmsReplicationSubnetGroup_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dmsReplicationSubnetGroup.DmsReplicationSubnetGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationsubnetgroup"
 
 dmsreplicationsubnetgroup.DmsReplicationSubnetGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ dmsreplicationsubnetgroup.DmsReplicationSubnetGroup_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.dmsReplicationSubnetGroup.DmsReplicationSubnetGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationsubnetgroup"
 
 dmsreplicationsubnetgroup.DmsReplicationSubnetGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ dmsreplicationsubnetgroup.DmsReplicationSubnetGroup_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dmsReplicationSubnetGroup.DmsReplicationSubnetGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationsubnetgroup"
 
 dmsreplicationsubnetgroup.DmsReplicationSubnetGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -850,7 +850,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsReplicationSubnetGroup.DmsReplicationSubnetGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationsubnetgroup"
 
 &dmsreplicationsubnetgroup.DmsReplicationSubnetGroupConfig {
 	Connection: interface{},
@@ -1016,7 +1016,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dmsReplicationSubnetGroup.DmsReplicationSubnetGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationsubnetgroup"
 
 &dmsreplicationsubnetgroup.DmsReplicationSubnetGroupTags {
 	Key: *string,
@@ -1064,7 +1064,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsReplicationSubnetGroup.DmsReplicationSubnetGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationsubnetgroup"
 
 dmsreplicationsubnetgroup.NewDmsReplicationSubnetGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DmsReplicationSubnetGroupTagsList
 ```
@@ -1224,7 +1224,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsReplicationSubnetGroup.DmsReplicationSubnetGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dmsreplicationsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dms/v3/dmsreplicationsubnetgroup"
 
 dmsreplicationsubnetgroup.NewDmsReplicationSubnetGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DmsReplicationSubnetGroupTagsOutputReference
 ```

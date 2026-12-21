@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VpcEndpointConnectionNotification.DataAwsccEc2VpcEndpointConnectionNotification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcendpointconnectionnotification"
 
 dataawsccec2vpcendpointconnectionnotification.NewDataAwsccEc2VpcEndpointConnectionNotification(scope Construct, id *string, config DataAwsccEc2VpcEndpointConnectionNotificationConfig) DataAwsccEc2VpcEndpointConnectionNotification
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2VpcEndpointConnectionNotification.DataAwsccEc2VpcEndpointConnectionNotification.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcendpointconnectionnotification"
 
 dataawsccec2vpcendpointconnectionnotification.DataAwsccEc2VpcEndpointConnectionNotification_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2VpcEndpointConnectionNotification.DataAwsccEc2VpcEndpointConnectionNotification.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcendpointconnectionnotification"
 
 dataawsccec2vpcendpointconnectionnotification.DataAwsccEc2VpcEndpointConnectionNotification_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2vpcendpointconnectionnotification.DataAwsccEc2VpcEndpointConnectionN
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2VpcEndpointConnectionNotification.DataAwsccEc2VpcEndpointConnectionNotification.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcendpointconnectionnotification"
 
 dataawsccec2vpcendpointconnectionnotification.DataAwsccEc2VpcEndpointConnectionNotification_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2vpcendpointconnectionnotification.DataAwsccEc2VpcEndpointConnectionN
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2VpcEndpointConnectionNotification.DataAwsccEc2VpcEndpointConnectionNotification.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcendpointconnectionnotification"
 
 dataawsccec2vpcendpointconnectionnotification.DataAwsccEc2VpcEndpointConnectionNotification_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2VpcEndpointConnectionNotification.DataAwsccEc2VpcEndpointConnectionNotificationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2vpcendpointconnectionnotification"
 
 &dataawsccec2vpcendpointconnectionnotification.DataAwsccEc2VpcEndpointConnectionNotificationConfig {
 	Connection: interface{},

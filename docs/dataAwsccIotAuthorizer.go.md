@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotAuthorizer.DataAwsccIotAuthorizer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotauthorizer"
 
 dataawscciotauthorizer.NewDataAwsccIotAuthorizer(scope Construct, id *string, config DataAwsccIotAuthorizerConfig) DataAwsccIotAuthorizer
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotAuthorizer.DataAwsccIotAuthorizer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotauthorizer"
 
 dataawscciotauthorizer.DataAwsccIotAuthorizer_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotAuthorizer.DataAwsccIotAuthorizer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotauthorizer"
 
 dataawscciotauthorizer.DataAwsccIotAuthorizer_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotauthorizer.DataAwsccIotAuthorizer_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotAuthorizer.DataAwsccIotAuthorizer.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotauthorizer"
 
 dataawscciotauthorizer.DataAwsccIotAuthorizer_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotauthorizer.DataAwsccIotAuthorizer_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotAuthorizer.DataAwsccIotAuthorizer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotauthorizer"
 
 dataawscciotauthorizer.DataAwsccIotAuthorizer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotAuthorizer.DataAwsccIotAuthorizerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotauthorizer"
 
 &dataawscciotauthorizer.DataAwsccIotAuthorizerConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotAuthorizer.DataAwsccIotAuthorizerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotauthorizer"
 
 &dataawscciotauthorizer.DataAwsccIotAuthorizerTags {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotauthori
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotAuthorizer.DataAwsccIotAuthorizerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotauthorizer"
 
 dataawscciotauthorizer.NewDataAwsccIotAuthorizerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotAuthorizerTagsList
 ```
@@ -1006,7 +1006,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotAuthorizer.DataAwsccIotAuthorizerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotauthorizer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotauthorizer"
 
 dataawscciotauthorizer.NewDataAwsccIotAuthorizerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotAuthorizerTagsOutputReference
 ```

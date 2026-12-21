@@ -511,60 +511,11 @@ export interface DataAwsccAppsyncDataSourceOpenSearchServiceConfig {
 }
 
 export function dataAwsccAppsyncDataSourceOpenSearchServiceConfigToTerraform(struct?: DataAwsccAppsyncDataSourceOpenSearchServiceConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppsyncDataSourceElasticsearchConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppsyncDataSourceOpenSearchServiceConfigToHclTerraform(struct?: DataAwsccAppsyncDataSourceOpenSearchServiceConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppsyncDataSourceOpenSearchServiceConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppsyncDataSourceOpenSearchServiceConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppsyncDataSourceOpenSearchServiceConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // aws_region - computed: true, optional: false, required: false
-  public get awsRegion() {
-    return this.getStringAttribute('aws_region');
-  }
-
-  // endpoint - computed: true, optional: false, required: false
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
+  return dataAwsccAppsyncDataSourceElasticsearchConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppsyncDataSourceRelationalDatabaseConfigRdsHttpEndpointConfig {
 }
@@ -828,7 +779,7 @@ export class DataAwsccAppsyncDataSource extends cdktn.TerraformDataSource {
   }
 
   // open_search_service_config - computed: true, optional: false, required: false
-  private _openSearchServiceConfig = new DataAwsccAppsyncDataSourceOpenSearchServiceConfigOutputReference(this, "open_search_service_config");
+  private _openSearchServiceConfig = new DataAwsccAppsyncDataSourceElasticsearchConfigOutputReference(this, "open_search_service_config");
   public get openSearchServiceConfig() {
     return this._openSearchServiceConfig;
   }

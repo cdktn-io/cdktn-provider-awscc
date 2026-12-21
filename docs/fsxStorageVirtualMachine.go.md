@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachine.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 fsxstoragevirtualmachine.NewFsxStorageVirtualMachine(scope Construct, id *string, config FsxStorageVirtualMachineConfig) FsxStorageVirtualMachine
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachine.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 fsxstoragevirtualmachine.FsxStorageVirtualMachine_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachine.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 fsxstoragevirtualmachine.FsxStorageVirtualMachine_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ fsxstoragevirtualmachine.FsxStorageVirtualMachine_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachine.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 fsxstoragevirtualmachine.FsxStorageVirtualMachine_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ fsxstoragevirtualmachine.FsxStorageVirtualMachine_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachine.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 fsxstoragevirtualmachine.FsxStorageVirtualMachine_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -954,11 +954,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 &fsxstoragevirtualmachine.FsxStorageVirtualMachineActiveDirectoryConfiguration {
 	NetBiosName: *string,
-	SelfManagedActiveDirectoryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfiguration,
+	SelfManagedActiveDirectoryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfiguration,
 }
 ```
 
@@ -1006,7 +1006,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 &fsxstoragevirtualmachine.FsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfiguration {
 	DnsIps: *[]*string,
@@ -1148,7 +1148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 &fsxstoragevirtualmachine.FsxStorageVirtualMachineConfig {
 	Connection: interface{},
@@ -1160,7 +1160,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualma
 	Provisioners: *[]interface{},
 	FileSystemId: *string,
 	Name: *string,
-	ActiveDirectoryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfiguration,
+	ActiveDirectoryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfiguration,
 	RootVolumeSecurityStyle: *string,
 	SvmAdminPassword: *string,
 	Tags: interface{},
@@ -1346,7 +1346,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 &fsxstoragevirtualmachine.FsxStorageVirtualMachineTags {
 	Key: *string,
@@ -1394,7 +1394,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 fsxstoragevirtualmachine.NewFsxStorageVirtualMachineActiveDirectoryConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) FsxStorageVirtualMachineActiveDirectoryConfigurationOutputReference
 ```
@@ -1714,7 +1714,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 fsxstoragevirtualmachine.NewFsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) FsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfigurationOutputReference
 ```
@@ -2166,7 +2166,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 fsxstoragevirtualmachine.NewFsxStorageVirtualMachineTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) FsxStorageVirtualMachineTagsList
 ```
@@ -2326,7 +2326,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/fsxstoragevirtualmachine"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fsx/v3/fsxstoragevirtualmachine"
 
 fsxstoragevirtualmachine.NewFsxStorageVirtualMachineTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) FsxStorageVirtualMachineTagsOutputReference
 ```

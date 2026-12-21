@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPollyLexicon.DataAwsccPollyLexicon.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpollylexicon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/polly/v3/dataawsccpollylexicon"
 
 dataawsccpollylexicon.NewDataAwsccPollyLexicon(scope Construct, id *string, config DataAwsccPollyLexiconConfig) DataAwsccPollyLexicon
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccPollyLexicon.DataAwsccPollyLexicon.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpollylexicon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/polly/v3/dataawsccpollylexicon"
 
 dataawsccpollylexicon.DataAwsccPollyLexicon_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccPollyLexicon.DataAwsccPollyLexicon.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpollylexicon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/polly/v3/dataawsccpollylexicon"
 
 dataawsccpollylexicon.DataAwsccPollyLexicon_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccpollylexicon.DataAwsccPollyLexicon_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccPollyLexicon.DataAwsccPollyLexicon.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpollylexicon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/polly/v3/dataawsccpollylexicon"
 
 dataawsccpollylexicon.DataAwsccPollyLexicon_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccpollylexicon.DataAwsccPollyLexicon_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccPollyLexicon.DataAwsccPollyLexicon.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpollylexicon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/polly/v3/dataawsccpollylexicon"
 
 dataawsccpollylexicon.DataAwsccPollyLexicon_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPollyLexicon.DataAwsccPollyLexiconConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpollylexicon"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/polly/v3/dataawsccpollylexicon"
 
 &dataawsccpollylexicon.DataAwsccPollyLexiconConfig {
 	Connection: interface{},

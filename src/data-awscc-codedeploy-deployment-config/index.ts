@@ -269,60 +269,11 @@ export interface DataAwsccCodedeployDeploymentConfigZonalConfigMinimumHealthyHos
 }
 
 export function dataAwsccCodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZoneToTerraform(struct?: DataAwsccCodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZone): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodedeployDeploymentConfigMinimumHealthyHostsToTerraform(struct);
 }
-
 
 export function dataAwsccCodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZoneToHclTerraform(struct?: DataAwsccCodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZone): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZoneOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZone | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZone | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
+  return dataAwsccCodedeployDeploymentConfigMinimumHealthyHostsToHclTerraform(struct);
 }
 export interface DataAwsccCodedeployDeploymentConfigZonalConfig {
 }
@@ -379,7 +330,7 @@ export class DataAwsccCodedeployDeploymentConfigZonalConfigOutputReference exten
   }
 
   // minimum_healthy_hosts_per_zone - computed: true, optional: false, required: false
-  private _minimumHealthyHostsPerZone = new DataAwsccCodedeployDeploymentConfigZonalConfigMinimumHealthyHostsPerZoneOutputReference(this, "minimum_healthy_hosts_per_zone");
+  private _minimumHealthyHostsPerZone = new DataAwsccCodedeployDeploymentConfigMinimumHealthyHostsOutputReference(this, "minimum_healthy_hosts_per_zone");
   public get minimumHealthyHostsPerZone() {
     return this._minimumHealthyHostsPerZone;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEfsFileSystems.DataAwsccEfsFileSystems.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsfilesystems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsfilesystems"
 
 dataawsccefsfilesystems.NewDataAwsccEfsFileSystems(scope Construct, id *string, config DataAwsccEfsFileSystemsConfig) DataAwsccEfsFileSystems
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEfsFileSystems.DataAwsccEfsFileSystems.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsfilesystems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsfilesystems"
 
 dataawsccefsfilesystems.DataAwsccEfsFileSystems_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEfsFileSystems.DataAwsccEfsFileSystems.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsfilesystems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsfilesystems"
 
 dataawsccefsfilesystems.DataAwsccEfsFileSystems_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccefsfilesystems.DataAwsccEfsFileSystems_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEfsFileSystems.DataAwsccEfsFileSystems.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsfilesystems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsfilesystems"
 
 dataawsccefsfilesystems.DataAwsccEfsFileSystems_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccefsfilesystems.DataAwsccEfsFileSystems_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEfsFileSystems.DataAwsccEfsFileSystems.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsfilesystems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsfilesystems"
 
 dataawsccefsfilesystems.DataAwsccEfsFileSystems_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEfsFileSystems.DataAwsccEfsFileSystemsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsfilesystems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsfilesystems"
 
 &dataawsccefsfilesystems.DataAwsccEfsFileSystemsConfig {
 	Connection: interface{},

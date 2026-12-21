@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraThesaurus.DataAwsccKendraThesaurus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrathesaurus"
 
 dataawscckendrathesaurus.NewDataAwsccKendraThesaurus(scope Construct, id *string, config DataAwsccKendraThesaurusConfig) DataAwsccKendraThesaurus
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKendraThesaurus.DataAwsccKendraThesaurus.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrathesaurus"
 
 dataawscckendrathesaurus.DataAwsccKendraThesaurus_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKendraThesaurus.DataAwsccKendraThesaurus.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrathesaurus"
 
 dataawscckendrathesaurus.DataAwsccKendraThesaurus_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckendrathesaurus.DataAwsccKendraThesaurus_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKendraThesaurus.DataAwsccKendraThesaurus.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrathesaurus"
 
 dataawscckendrathesaurus.DataAwsccKendraThesaurus_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckendrathesaurus.DataAwsccKendraThesaurus_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKendraThesaurus.DataAwsccKendraThesaurus.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrathesaurus"
 
 dataawscckendrathesaurus.DataAwsccKendraThesaurus_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraThesaurus.DataAwsccKendraThesaurusConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrathesaurus"
 
 &dataawscckendrathesaurus.DataAwsccKendraThesaurusConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraThesaurus.DataAwsccKendraThesaurusSourceS3Path.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrathesaurus"
 
 &dataawscckendrathesaurus.DataAwsccKendraThesaurusSourceS3Path {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathes
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraThesaurus.DataAwsccKendraThesaurusTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrathesaurus"
 
 &dataawscckendrathesaurus.DataAwsccKendraThesaurusTags {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraThesaurus.DataAwsccKendraThesaurusSourceS3PathOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrathesaurus"
 
 dataawscckendrathesaurus.NewDataAwsccKendraThesaurusSourceS3PathOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccKendraThesaurusSourceS3PathOutputReference
 ```
@@ -1130,7 +1130,7 @@ func InternalValue() DataAwsccKendraThesaurusSourceS3Path
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraThesaurus.DataAwsccKendraThesaurusTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrathesaurus"
 
 dataawscckendrathesaurus.NewDataAwsccKendraThesaurusTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccKendraThesaurusTagsList
 ```
@@ -1279,7 +1279,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraThesaurus.DataAwsccKendraThesaurusTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrathesaurus"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrathesaurus"
 
 dataawscckendrathesaurus.NewDataAwsccKendraThesaurusTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccKendraThesaurusTagsOutputReference
 ```

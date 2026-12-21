@@ -496,149 +496,11 @@ export interface MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerCl
 }
 
 export function mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertionToTerraform(struct?: MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audience: cdktn.stringToTerraform(struct!.audience),
-    signing_algorithm: cdktn.stringToTerraform(struct!.signingAlgorithm),
-    token_request_secret_arn: cdktn.stringToTerraform(struct!.tokenRequestSecretArn),
-  }
+  return mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearerToTerraform(struct);
 }
-
 
 export function mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertionToHclTerraform(struct?: MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audience: {
-      value: cdktn.stringToHclTerraform(struct!.audience),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    signing_algorithm: {
-      value: cdktn.stringToHclTerraform(struct!.signingAlgorithm),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_request_secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.tokenRequestSecretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audience !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audience = this._audience;
-    }
-    if (this._signingAlgorithm !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.signingAlgorithm = this._signingAlgorithm;
-    }
-    if (this._tokenRequestSecretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenRequestSecretArn = this._tokenRequestSecretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._audience = undefined;
-      this._signingAlgorithm = undefined;
-      this._tokenRequestSecretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._audience = value.audience;
-      this._signingAlgorithm = value.signingAlgorithm;
-      this._tokenRequestSecretArn = value.tokenRequestSecretArn;
-    }
-  }
-
-  // audience - computed: true, optional: true, required: false
-  private _audience?: string; 
-  public get audience() {
-    return this.getStringAttribute('audience');
-  }
-  public set audience(value: string) {
-    this._audience = value;
-  }
-  public resetAudience() {
-    this._audience = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audienceInput() {
-    return this._audience;
-  }
-
-  // signing_algorithm - computed: true, optional: true, required: false
-  private _signingAlgorithm?: string; 
-  public get signingAlgorithm() {
-    return this.getStringAttribute('signing_algorithm');
-  }
-  public set signingAlgorithm(value: string) {
-    this._signingAlgorithm = value;
-  }
-  public resetSigningAlgorithm() {
-    this._signingAlgorithm = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get signingAlgorithmInput() {
-    return this._signingAlgorithm;
-  }
-
-  // token_request_secret_arn - computed: true, optional: true, required: false
-  private _tokenRequestSecretArn?: string; 
-  public get tokenRequestSecretArn() {
-    return this.getStringAttribute('token_request_secret_arn');
-  }
-  public set tokenRequestSecretArn(value: string) {
-    this._tokenRequestSecretArn = value;
-  }
-  public resetTokenRequestSecretArn() {
-    this._tokenRequestSecretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenRequestSecretArnInput() {
-    return this._tokenRequestSecretArn;
-  }
+  return mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearerToHclTerraform(struct);
 }
 export interface MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearer {
   /**
@@ -858,7 +720,7 @@ export function mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerToT
   }
   return {
     client_credentials: mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsToTerraform(struct!.clientCredentials),
-    client_credentials_assertion: mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertionToTerraform(struct!.clientCredentialsAssertion),
+    client_credentials_assertion: mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearerToTerraform(struct!.clientCredentialsAssertion),
     iam_jwt_bearer: mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearerToTerraform(struct!.iamJwtBearer),
     scope: cdktn.stringToTerraform(struct!.scope),
     token_endpoint_authentication_method: cdktn.stringToTerraform(struct!.tokenEndpointAuthenticationMethod),
@@ -881,10 +743,10 @@ export function mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerToH
       storageClassType: "MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentials",
     },
     client_credentials_assertion: {
-      value: mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertionToHclTerraform(struct!.clientCredentialsAssertion),
+      value: mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearerToHclTerraform(struct!.clientCredentialsAssertion),
       isBlock: true,
       type: "struct",
-      storageClassType: "MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertion",
+      storageClassType: "MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearer",
     },
     iam_jwt_bearer: {
       value: mskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearerToHclTerraform(struct!.iamJwtBearer),
@@ -1017,7 +879,7 @@ export class MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerOutput
   }
 
   // client_credentials_assertion - computed: true, optional: true, required: false
-  private _clientCredentialsAssertion = new MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertionOutputReference(this, "client_credentials_assertion");
+  private _clientCredentialsAssertion = new MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearerOutputReference(this, "client_credentials_assertion");
   public get clientCredentialsAssertion() {
     return this._clientCredentialsAssertion;
   }
@@ -1028,7 +890,7 @@ export class MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerOutput
     this._clientCredentialsAssertion.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientCredentialsAssertionInput() {
+  public get clientCredentialsAssertionInput(): MskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertion | cdktn.IResolvable | undefined {
     return this._clientCredentialsAssertion.internalValue;
   }
 
@@ -2958,91 +2820,11 @@ export interface MskReplicatorReplicationInfoListTopicReplicationTopicNameConfig
 }
 
 export function mskReplicatorReplicationInfoListTopicReplicationTopicNameConfigurationToTerraform(struct?: MskReplicatorReplicationInfoListTopicReplicationTopicNameConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return mskReplicatorReplicationInfoListTopicReplicationStartingPositionToTerraform(struct);
 }
-
 
 export function mskReplicatorReplicationInfoListTopicReplicationTopicNameConfigurationToHclTerraform(struct?: MskReplicatorReplicationInfoListTopicReplicationTopicNameConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskReplicatorReplicationInfoListTopicReplicationTopicNameConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskReplicatorReplicationInfoListTopicReplicationTopicNameConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskReplicatorReplicationInfoListTopicReplicationTopicNameConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return mskReplicatorReplicationInfoListTopicReplicationStartingPositionToHclTerraform(struct);
 }
 export interface MskReplicatorReplicationInfoListTopicReplication {
   /**
@@ -3099,7 +2881,7 @@ export function mskReplicatorReplicationInfoListTopicReplicationToTerraform(stru
     copy_topic_configurations: cdktn.booleanToTerraform(struct!.copyTopicConfigurations),
     detect_and_copy_new_topics: cdktn.booleanToTerraform(struct!.detectAndCopyNewTopics),
     starting_position: mskReplicatorReplicationInfoListTopicReplicationStartingPositionToTerraform(struct!.startingPosition),
-    topic_name_configuration: mskReplicatorReplicationInfoListTopicReplicationTopicNameConfigurationToTerraform(struct!.topicNameConfiguration),
+    topic_name_configuration: mskReplicatorReplicationInfoListTopicReplicationStartingPositionToTerraform(struct!.topicNameConfiguration),
     topics_to_exclude: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.topicsToExclude),
     topics_to_replicate: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.topicsToReplicate),
   }
@@ -3137,10 +2919,10 @@ export function mskReplicatorReplicationInfoListTopicReplicationToHclTerraform(s
       storageClassType: "MskReplicatorReplicationInfoListTopicReplicationStartingPosition",
     },
     topic_name_configuration: {
-      value: mskReplicatorReplicationInfoListTopicReplicationTopicNameConfigurationToHclTerraform(struct!.topicNameConfiguration),
+      value: mskReplicatorReplicationInfoListTopicReplicationStartingPositionToHclTerraform(struct!.topicNameConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "MskReplicatorReplicationInfoListTopicReplicationTopicNameConfiguration",
+      storageClassType: "MskReplicatorReplicationInfoListTopicReplicationStartingPosition",
     },
     topics_to_exclude: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.topicsToExclude),
@@ -3303,7 +3085,7 @@ export class MskReplicatorReplicationInfoListTopicReplicationOutputReference ext
   }
 
   // topic_name_configuration - computed: true, optional: true, required: false
-  private _topicNameConfiguration = new MskReplicatorReplicationInfoListTopicReplicationTopicNameConfigurationOutputReference(this, "topic_name_configuration");
+  private _topicNameConfiguration = new MskReplicatorReplicationInfoListTopicReplicationStartingPositionOutputReference(this, "topic_name_configuration");
   public get topicNameConfiguration() {
     return this._topicNameConfiguration;
   }
@@ -3314,7 +3096,7 @@ export class MskReplicatorReplicationInfoListTopicReplicationOutputReference ext
     this._topicNameConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get topicNameConfigurationInput() {
+  public get topicNameConfigurationInput(): MskReplicatorReplicationInfoListTopicReplicationTopicNameConfiguration | cdktn.IResolvable | undefined {
     return this._topicNameConfiguration.internalValue;
   }
 

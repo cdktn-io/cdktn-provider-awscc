@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorAccelerator.DataAwsccGlobalacceleratorAccelerator.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratoraccelerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratoraccelerator"
 
 dataawsccglobalacceleratoraccelerator.NewDataAwsccGlobalacceleratorAccelerator(scope Construct, id *string, config DataAwsccGlobalacceleratorAcceleratorConfig) DataAwsccGlobalacceleratorAccelerator
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorAccelerator.DataAwsccGlobalacceleratorAccelerator.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratoraccelerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratoraccelerator"
 
 dataawsccglobalacceleratoraccelerator.DataAwsccGlobalacceleratorAccelerator_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorAccelerator.DataAwsccGlobalacceleratorAccelerator.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratoraccelerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratoraccelerator"
 
 dataawsccglobalacceleratoraccelerator.DataAwsccGlobalacceleratorAccelerator_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccglobalacceleratoraccelerator.DataAwsccGlobalacceleratorAccelerator_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorAccelerator.DataAwsccGlobalacceleratorAccelerator.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratoraccelerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratoraccelerator"
 
 dataawsccglobalacceleratoraccelerator.DataAwsccGlobalacceleratorAccelerator_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccglobalacceleratoraccelerator.DataAwsccGlobalacceleratorAccelerator_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorAccelerator.DataAwsccGlobalacceleratorAccelerator.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratoraccelerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratoraccelerator"
 
 dataawsccglobalacceleratoraccelerator.DataAwsccGlobalacceleratorAccelerator_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorAccelerator.DataAwsccGlobalacceleratorAcceleratorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratoraccelerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratoraccelerator"
 
 &dataawsccglobalacceleratoraccelerator.DataAwsccGlobalacceleratorAcceleratorConfig {
 	Connection: interface{},
@@ -886,7 +886,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorAccelerator.DataAwsccGlobalacceleratorAcceleratorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratoraccelerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratoraccelerator"
 
 &dataawsccglobalacceleratoraccelerator.DataAwsccGlobalacceleratorAcceleratorTags {
 
@@ -901,7 +901,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacce
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorAccelerator.DataAwsccGlobalacceleratorAcceleratorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratoraccelerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratoraccelerator"
 
 dataawsccglobalacceleratoraccelerator.NewDataAwsccGlobalacceleratorAcceleratorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccGlobalacceleratorAcceleratorTagsList
 ```
@@ -1050,7 +1050,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorAccelerator.DataAwsccGlobalacceleratorAcceleratorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratoraccelerator"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratoraccelerator"
 
 dataawsccglobalacceleratoraccelerator.NewDataAwsccGlobalacceleratorAcceleratorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccGlobalacceleratorAcceleratorTagsOutputReference
 ```

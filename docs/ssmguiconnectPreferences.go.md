@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferences.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 ssmguiconnectpreferences.NewSsmguiconnectPreferences(scope Construct, id *string, config SsmguiconnectPreferencesConfig) SsmguiconnectPreferences
 ```
@@ -455,7 +455,7 @@ func ResetConnectionRecordingPreferences()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferences.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 ssmguiconnectpreferences.SsmguiconnectPreferences_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferences.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 ssmguiconnectpreferences.SsmguiconnectPreferences_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ ssmguiconnectpreferences.SsmguiconnectPreferences_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferences.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 ssmguiconnectpreferences.SsmguiconnectPreferences_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ssmguiconnectpreferences.SsmguiconnectPreferences_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferences.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 ssmguiconnectpreferences.SsmguiconnectPreferences_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -788,7 +788,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferencesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 &ssmguiconnectpreferences.SsmguiconnectPreferencesConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectprefer
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ConnectionRecordingPreferences: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmguiconnectPreferences.SsmguiconnectPreferencesConnectionRecordingPreferences,
+	ConnectionRecordingPreferences: github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3.ssmguiconnectPreferences.SsmguiconnectPreferencesConnectionRecordingPreferences,
 }
 ```
 
@@ -908,11 +908,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferencesConnectionRecordingPreferences.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 &ssmguiconnectpreferences.SsmguiconnectPreferencesConnectionRecordingPreferences {
 	KmsKeyArn: *string,
-	RecordingDestinations: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmguiconnectPreferences.SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinations,
+	RecordingDestinations: github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3.ssmguiconnectPreferences.SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinations,
 }
 ```
 
@@ -960,7 +960,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 &ssmguiconnectpreferences.SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinations {
 	S3Buckets: interface{},
@@ -994,7 +994,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinationsS3Buckets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 &ssmguiconnectpreferences.SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinationsS3Buckets {
 	BucketName: *string,
@@ -1046,7 +1046,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferencesConnectionRecordingPreferencesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 ssmguiconnectpreferences.NewSsmguiconnectPreferencesConnectionRecordingPreferencesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmguiconnectPreferencesConnectionRecordingPreferencesOutputReference
 ```
@@ -1366,7 +1366,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 ssmguiconnectpreferences.NewSsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinationsOutputReference
 ```
@@ -1657,7 +1657,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinationsS3BucketsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 ssmguiconnectpreferences.NewSsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinationsS3BucketsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinationsS3BucketsList
 ```
@@ -1817,7 +1817,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmguiconnectPreferences.SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinationsS3BucketsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmguiconnectpreferences"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmguiconnect/v3/ssmguiconnectpreferences"
 
 ssmguiconnectpreferences.NewSsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinationsS3BucketsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmguiconnectPreferencesConnectionRecordingPreferencesRecordingDestinationsS3BucketsOutputReference
 ```

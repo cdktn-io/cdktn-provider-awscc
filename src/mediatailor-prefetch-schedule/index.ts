@@ -390,142 +390,11 @@ export interface MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurr
 }
 
 export function mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteriaToTerraform(struct?: MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteria | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dynamic_variable: cdktn.stringToTerraform(struct!.dynamicVariable),
-    operator: cdktn.stringToTerraform(struct!.operator),
-  }
+  return mediatailorPrefetchScheduleConsumptionAvailMatchingCriteriaToTerraform(struct);
 }
-
 
 export function mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteriaToHclTerraform(struct?: MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteria | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dynamic_variable: {
-      value: cdktn.stringToHclTerraform(struct!.dynamicVariable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteriaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteria | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dynamicVariable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dynamicVariable = this._dynamicVariable;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteria | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dynamicVariable = undefined;
-      this._operator = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dynamicVariable = value.dynamicVariable;
-      this._operator = value.operator;
-    }
-  }
-
-  // dynamic_variable - computed: true, optional: true, required: false
-  private _dynamicVariable?: string; 
-  public get dynamicVariable() {
-    return this.getStringAttribute('dynamic_variable');
-  }
-  public set dynamicVariable(value: string) {
-    this._dynamicVariable = value;
-  }
-  public resetDynamicVariable() {
-    this._dynamicVariable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dynamicVariableInput() {
-    return this._dynamicVariable;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-}
-
-export class MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteriaList extends cdktn.ComplexList {
-  public internalValue? : MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteria[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteriaOutputReference {
-    return new MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteriaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mediatailorPrefetchScheduleConsumptionAvailMatchingCriteriaToHclTerraform(struct);
 }
 export interface MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumption {
   /**
@@ -548,7 +417,7 @@ export function mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurri
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    avail_matching_criteria: cdktn.listMapper(mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteriaToTerraform, false)(struct!.availMatchingCriteria),
+    avail_matching_criteria: cdktn.listMapper(mediatailorPrefetchScheduleConsumptionAvailMatchingCriteriaToTerraform, false)(struct!.availMatchingCriteria),
     retrieved_ad_expiration_seconds: cdktn.numberToTerraform(struct!.retrievedAdExpirationSeconds),
   }
 }
@@ -561,10 +430,10 @@ export function mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurri
   }
   const attrs = {
     avail_matching_criteria: {
-      value: cdktn.listMapperHcl(mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteriaToHclTerraform, false)(struct!.availMatchingCriteria),
+      value: cdktn.listMapperHcl(mediatailorPrefetchScheduleConsumptionAvailMatchingCriteriaToHclTerraform, false)(struct!.availMatchingCriteria),
       isBlock: true,
       type: "list",
-      storageClassType: "MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteriaList",
+      storageClassType: "MediatailorPrefetchScheduleConsumptionAvailMatchingCriteriaList",
     },
     retrieved_ad_expiration_seconds: {
       value: cdktn.numberToHclTerraform(struct!.retrievedAdExpirationSeconds),
@@ -627,7 +496,7 @@ export class MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringC
   }
 
   // avail_matching_criteria - computed: true, optional: true, required: false
-  private _availMatchingCriteria = new MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteriaList(this, "avail_matching_criteria", false);
+  private _availMatchingCriteria = new MediatailorPrefetchScheduleConsumptionAvailMatchingCriteriaList(this, "avail_matching_criteria", false);
   public get availMatchingCriteria() {
     return this._availMatchingCriteria;
   }
@@ -638,7 +507,7 @@ export class MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringC
     this._availMatchingCriteria.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get availMatchingCriteriaInput() {
+  public get availMatchingCriteriaInput(): MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringConsumptionAvailMatchingCriteria[] | cdktn.IResolvable | undefined {
     return this._availMatchingCriteria.internalValue;
   }
 
@@ -668,91 +537,11 @@ export interface MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurr
 }
 
 export function mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindowToTerraform(struct?: MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    retrieval_window_duration_seconds: cdktn.numberToTerraform(struct!.retrievalWindowDurationSeconds),
-  }
+  return mediatailorPrefetchScheduleRetrievalTrafficShapingRetrievalWindowToTerraform(struct);
 }
-
 
 export function mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindowToHclTerraform(struct?: MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    retrieval_window_duration_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.retrievalWindowDurationSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindow | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._retrievalWindowDurationSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.retrievalWindowDurationSeconds = this._retrievalWindowDurationSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindow | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._retrievalWindowDurationSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._retrievalWindowDurationSeconds = value.retrievalWindowDurationSeconds;
-    }
-  }
-
-  // retrieval_window_duration_seconds - computed: true, optional: true, required: false
-  private _retrievalWindowDurationSeconds?: number; 
-  public get retrievalWindowDurationSeconds() {
-    return this.getNumberAttribute('retrieval_window_duration_seconds');
-  }
-  public set retrievalWindowDurationSeconds(value: number) {
-    this._retrievalWindowDurationSeconds = value;
-  }
-  public resetRetrievalWindowDurationSeconds() {
-    this._retrievalWindowDurationSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get retrievalWindowDurationSecondsInput() {
-    return this._retrievalWindowDurationSeconds;
-  }
+  return mediatailorPrefetchScheduleRetrievalTrafficShapingRetrievalWindowToHclTerraform(struct);
 }
 export interface MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfiguration {
   /**
@@ -770,120 +559,11 @@ export interface MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurr
 }
 
 export function mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfigurationToTerraform(struct?: MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    peak_concurrent_users: cdktn.numberToTerraform(struct!.peakConcurrentUsers),
-    peak_tps: cdktn.numberToTerraform(struct!.peakTps),
-  }
+  return mediatailorPrefetchScheduleRetrievalTrafficShapingTpsConfigurationToTerraform(struct);
 }
-
 
 export function mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfigurationToHclTerraform(struct?: MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    peak_concurrent_users: {
-      value: cdktn.numberToHclTerraform(struct!.peakConcurrentUsers),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    peak_tps: {
-      value: cdktn.numberToHclTerraform(struct!.peakTps),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._peakConcurrentUsers !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.peakConcurrentUsers = this._peakConcurrentUsers;
-    }
-    if (this._peakTps !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.peakTps = this._peakTps;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._peakConcurrentUsers = undefined;
-      this._peakTps = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._peakConcurrentUsers = value.peakConcurrentUsers;
-      this._peakTps = value.peakTps;
-    }
-  }
-
-  // peak_concurrent_users - computed: true, optional: true, required: false
-  private _peakConcurrentUsers?: number; 
-  public get peakConcurrentUsers() {
-    return this.getNumberAttribute('peak_concurrent_users');
-  }
-  public set peakConcurrentUsers(value: number) {
-    this._peakConcurrentUsers = value;
-  }
-  public resetPeakConcurrentUsers() {
-    this._peakConcurrentUsers = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get peakConcurrentUsersInput() {
-    return this._peakConcurrentUsers;
-  }
-
-  // peak_tps - computed: true, optional: true, required: false
-  private _peakTps?: number; 
-  public get peakTps() {
-    return this.getNumberAttribute('peak_tps');
-  }
-  public set peakTps(value: number) {
-    this._peakTps = value;
-  }
-  public resetPeakTps() {
-    this._peakTps = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get peakTpsInput() {
-    return this._peakTps;
-  }
+  return mediatailorPrefetchScheduleRetrievalTrafficShapingTpsConfigurationToHclTerraform(struct);
 }
 export interface MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrieval {
   /**
@@ -922,8 +602,8 @@ export function mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurri
   return {
     delay_after_avail_end_seconds: cdktn.numberToTerraform(struct!.delayAfterAvailEndSeconds),
     dynamic_variables: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.dynamicVariables),
-    traffic_shaping_retrieval_window: mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindowToTerraform(struct!.trafficShapingRetrievalWindow),
-    traffic_shaping_tps_configuration: mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfigurationToTerraform(struct!.trafficShapingTpsConfiguration),
+    traffic_shaping_retrieval_window: mediatailorPrefetchScheduleRetrievalTrafficShapingRetrievalWindowToTerraform(struct!.trafficShapingRetrievalWindow),
+    traffic_shaping_tps_configuration: mediatailorPrefetchScheduleRetrievalTrafficShapingTpsConfigurationToTerraform(struct!.trafficShapingTpsConfiguration),
     traffic_shaping_type: cdktn.stringToTerraform(struct!.trafficShapingType),
   }
 }
@@ -948,16 +628,16 @@ export function mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurri
       storageClassType: "stringMap",
     },
     traffic_shaping_retrieval_window: {
-      value: mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindowToHclTerraform(struct!.trafficShapingRetrievalWindow),
+      value: mediatailorPrefetchScheduleRetrievalTrafficShapingRetrievalWindowToHclTerraform(struct!.trafficShapingRetrievalWindow),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindow",
+      storageClassType: "MediatailorPrefetchScheduleRetrievalTrafficShapingRetrievalWindow",
     },
     traffic_shaping_tps_configuration: {
-      value: mediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfigurationToHclTerraform(struct!.trafficShapingTpsConfiguration),
+      value: mediatailorPrefetchScheduleRetrievalTrafficShapingTpsConfigurationToHclTerraform(struct!.trafficShapingTpsConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfiguration",
+      storageClassType: "MediatailorPrefetchScheduleRetrievalTrafficShapingTpsConfiguration",
     },
     traffic_shaping_type: {
       value: cdktn.stringToHclTerraform(struct!.trafficShapingType),
@@ -1070,7 +750,7 @@ export class MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringR
   }
 
   // traffic_shaping_retrieval_window - computed: true, optional: true, required: false
-  private _trafficShapingRetrievalWindow = new MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindowOutputReference(this, "traffic_shaping_retrieval_window");
+  private _trafficShapingRetrievalWindow = new MediatailorPrefetchScheduleRetrievalTrafficShapingRetrievalWindowOutputReference(this, "traffic_shaping_retrieval_window");
   public get trafficShapingRetrievalWindow() {
     return this._trafficShapingRetrievalWindow;
   }
@@ -1081,12 +761,12 @@ export class MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringR
     this._trafficShapingRetrievalWindow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get trafficShapingRetrievalWindowInput() {
+  public get trafficShapingRetrievalWindowInput(): MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingRetrievalWindow | cdktn.IResolvable | undefined {
     return this._trafficShapingRetrievalWindow.internalValue;
   }
 
   // traffic_shaping_tps_configuration - computed: true, optional: true, required: false
-  private _trafficShapingTpsConfiguration = new MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfigurationOutputReference(this, "traffic_shaping_tps_configuration");
+  private _trafficShapingTpsConfiguration = new MediatailorPrefetchScheduleRetrievalTrafficShapingTpsConfigurationOutputReference(this, "traffic_shaping_tps_configuration");
   public get trafficShapingTpsConfiguration() {
     return this._trafficShapingTpsConfiguration;
   }
@@ -1097,7 +777,7 @@ export class MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringR
     this._trafficShapingTpsConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get trafficShapingTpsConfigurationInput() {
+  public get trafficShapingTpsConfigurationInput(): MediatailorPrefetchScheduleRecurringPrefetchConfigurationRecurringRetrievalTrafficShapingTpsConfiguration | cdktn.IResolvable | undefined {
     return this._trafficShapingTpsConfiguration.internalValue;
   }
 

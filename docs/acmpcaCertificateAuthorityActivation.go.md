@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.acmpcaCertificateAuthorityActivation.AcmpcaCertificateAuthorityActivation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcacertificateauthorityactivation"
 
 acmpcacertificateauthorityactivation.NewAcmpcaCertificateAuthorityActivation(scope Construct, id *string, config AcmpcaCertificateAuthorityActivationConfig) AcmpcaCertificateAuthorityActivation
 ```
@@ -449,7 +449,7 @@ func ResetStatus()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.acmpcaCertificateAuthorityActivation.AcmpcaCertificateAuthorityActivation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcacertificateauthorityactivation"
 
 acmpcacertificateauthorityactivation.AcmpcaCertificateAuthorityActivation_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.acmpcaCertificateAuthorityActivation.AcmpcaCertificateAuthorityActivation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcacertificateauthorityactivation"
 
 acmpcacertificateauthorityactivation.AcmpcaCertificateAuthorityActivation_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ acmpcacertificateauthorityactivation.AcmpcaCertificateAuthorityActivation_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.acmpcaCertificateAuthorityActivation.AcmpcaCertificateAuthorityActivation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcacertificateauthorityactivation"
 
 acmpcacertificateauthorityactivation.AcmpcaCertificateAuthorityActivation_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ acmpcacertificateauthorityactivation.AcmpcaCertificateAuthorityActivation_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.acmpcaCertificateAuthorityActivation.AcmpcaCertificateAuthorityActivation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcacertificateauthorityactivation"
 
 acmpcacertificateauthorityactivation.AcmpcaCertificateAuthorityActivation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -848,7 +848,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.acmpcaCertificateAuthorityActivation.AcmpcaCertificateAuthorityActivationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/acmpcacertificateauthorityactivation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/acmpcacertificateauthorityactivation"
 
 &acmpcacertificateauthorityactivation.AcmpcaCertificateAuthorityActivationConfig {
 	Connection: interface{},

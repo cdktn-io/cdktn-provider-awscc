@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 dataawsccopsworkscmserver.NewDataAwsccOpsworkscmServer(scope Construct, id *string, config DataAwsccOpsworkscmServerConfig) DataAwsccOpsworkscmServer
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 dataawsccopsworkscmserver.DataAwsccOpsworkscmServer_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 dataawsccopsworkscmserver.DataAwsccOpsworkscmServer_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccopsworkscmserver.DataAwsccOpsworkscmServer_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServer.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 dataawsccopsworkscmserver.DataAwsccOpsworkscmServer_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccopsworkscmserver.DataAwsccOpsworkscmServer_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 dataawsccopsworkscmserver.DataAwsccOpsworkscmServer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -886,7 +886,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 &dataawsccopsworkscmserver.DataAwsccOpsworkscmServerConfig {
 	Connection: interface{},
@@ -1007,7 +1007,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServerEngineAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 &dataawsccopsworkscmserver.DataAwsccOpsworkscmServerEngineAttributes {
 
@@ -1020,7 +1020,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscm
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 &dataawsccopsworkscmserver.DataAwsccOpsworkscmServerTags {
 
@@ -1035,7 +1035,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscm
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServerEngineAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 dataawsccopsworkscmserver.NewDataAwsccOpsworkscmServerEngineAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccOpsworkscmServerEngineAttributesList
 ```
@@ -1184,7 +1184,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServerEngineAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 dataawsccopsworkscmserver.NewDataAwsccOpsworkscmServerEngineAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccOpsworkscmServerEngineAttributesOutputReference
 ```
@@ -1473,7 +1473,7 @@ func InternalValue() DataAwsccOpsworkscmServerEngineAttributes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 dataawsccopsworkscmserver.NewDataAwsccOpsworkscmServerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccOpsworkscmServerTagsList
 ```
@@ -1622,7 +1622,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpsworkscmServer.DataAwsccOpsworkscmServerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccopsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/dataawsccopsworkscmserver"
 
 dataawsccopsworkscmserver.NewDataAwsccOpsworkscmServerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccOpsworkscmServerTagsOutputReference
 ```

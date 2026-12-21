@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductDisplayOrders.DataAwsccApiportalProductDisplayOrders.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductdisplayorders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductdisplayorders"
 
 dataawsccapiportalproductdisplayorders.NewDataAwsccApiportalProductDisplayOrders(scope Construct, id *string, config DataAwsccApiportalProductDisplayOrdersConfig) DataAwsccApiportalProductDisplayOrders
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApiportalProductDisplayOrders.DataAwsccApiportalProductDisplayOrders.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductdisplayorders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductdisplayorders"
 
 dataawsccapiportalproductdisplayorders.DataAwsccApiportalProductDisplayOrders_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApiportalProductDisplayOrders.DataAwsccApiportalProductDisplayOrders.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductdisplayorders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductdisplayorders"
 
 dataawsccapiportalproductdisplayorders.DataAwsccApiportalProductDisplayOrders_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapiportalproductdisplayorders.DataAwsccApiportalProductDisplayOrders_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApiportalProductDisplayOrders.DataAwsccApiportalProductDisplayOrders.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductdisplayorders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductdisplayorders"
 
 dataawsccapiportalproductdisplayorders.DataAwsccApiportalProductDisplayOrders_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapiportalproductdisplayorders.DataAwsccApiportalProductDisplayOrders_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApiportalProductDisplayOrders.DataAwsccApiportalProductDisplayOrders.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductdisplayorders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductdisplayorders"
 
 dataawsccapiportalproductdisplayorders.DataAwsccApiportalProductDisplayOrders_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApiportalProductDisplayOrders.DataAwsccApiportalProductDisplayOrdersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapiportalproductdisplayorders"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/dataawsccapiportalproductdisplayorders"
 
 &dataawsccapiportalproductdisplayorders.DataAwsccApiportalProductDisplayOrdersConfig {
 	Connection: interface{},

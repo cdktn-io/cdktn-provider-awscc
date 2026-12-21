@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmquicksetupConfigurationManagers.DataAwsccSsmquicksetupConfigurationManagers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmquicksetupconfigurationmanagers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/dataawsccssmquicksetupconfigurationmanagers"
 
 dataawsccssmquicksetupconfigurationmanagers.NewDataAwsccSsmquicksetupConfigurationManagers(scope Construct, id *string, config DataAwsccSsmquicksetupConfigurationManagersConfig) DataAwsccSsmquicksetupConfigurationManagers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsmquicksetupConfigurationManagers.DataAwsccSsmquicksetupConfigurationManagers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmquicksetupconfigurationmanagers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/dataawsccssmquicksetupconfigurationmanagers"
 
 dataawsccssmquicksetupconfigurationmanagers.DataAwsccSsmquicksetupConfigurationManagers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsmquicksetupConfigurationManagers.DataAwsccSsmquicksetupConfigurationManagers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmquicksetupconfigurationmanagers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/dataawsccssmquicksetupconfigurationmanagers"
 
 dataawsccssmquicksetupconfigurationmanagers.DataAwsccSsmquicksetupConfigurationManagers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssmquicksetupconfigurationmanagers.DataAwsccSsmquicksetupConfigurationM
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsmquicksetupConfigurationManagers.DataAwsccSsmquicksetupConfigurationManagers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmquicksetupconfigurationmanagers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/dataawsccssmquicksetupconfigurationmanagers"
 
 dataawsccssmquicksetupconfigurationmanagers.DataAwsccSsmquicksetupConfigurationManagers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssmquicksetupconfigurationmanagers.DataAwsccSsmquicksetupConfigurationM
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsmquicksetupConfigurationManagers.DataAwsccSsmquicksetupConfigurationManagers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmquicksetupconfigurationmanagers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/dataawsccssmquicksetupconfigurationmanagers"
 
 dataawsccssmquicksetupconfigurationmanagers.DataAwsccSsmquicksetupConfigurationManagers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmquicksetupConfigurationManagers.DataAwsccSsmquicksetupConfigurationManagersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmquicksetupconfigurationmanagers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/dataawsccssmquicksetupconfigurationmanagers"
 
 &dataawsccssmquicksetupconfigurationmanagers.DataAwsccSsmquicksetupConfigurationManagersConfig {
 	Connection: interface{},

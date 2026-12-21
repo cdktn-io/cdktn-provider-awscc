@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManager.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 ssmquicksetupconfigurationmanager.NewSsmquicksetupConfigurationManager(scope Construct, id *string, config SsmquicksetupConfigurationManagerConfig) SsmquicksetupConfigurationManager
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManager.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 ssmquicksetupconfigurationmanager.SsmquicksetupConfigurationManager_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManager.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 ssmquicksetupconfigurationmanager.SsmquicksetupConfigurationManager_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ssmquicksetupconfigurationmanager.SsmquicksetupConfigurationManager_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManager.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 ssmquicksetupconfigurationmanager.SsmquicksetupConfigurationManager_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ ssmquicksetupconfigurationmanager.SsmquicksetupConfigurationManager_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManager.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 ssmquicksetupconfigurationmanager.SsmquicksetupConfigurationManager_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManagerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 &ssmquicksetupconfigurationmanager.SsmquicksetupConfigurationManagerConfig {
 	Connection: interface{},
@@ -1059,7 +1059,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManagerConfigurationDefinitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 &ssmquicksetupconfigurationmanager.SsmquicksetupConfigurationManagerConfigurationDefinitions {
 	Parameters: *map[string]*string,
@@ -1164,7 +1164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManagerStatusSummaries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 &ssmquicksetupconfigurationmanager.SsmquicksetupConfigurationManagerStatusSummaries {
 
@@ -1179,7 +1179,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManagerConfigurationDefinitionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 ssmquicksetupconfigurationmanager.NewSsmquicksetupConfigurationManagerConfigurationDefinitionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmquicksetupConfigurationManagerConfigurationDefinitionsList
 ```
@@ -1339,7 +1339,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManagerConfigurationDefinitionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 ssmquicksetupconfigurationmanager.NewSsmquicksetupConfigurationManagerConfigurationDefinitionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmquicksetupConfigurationManagerConfigurationDefinitionsOutputReference
 ```
@@ -1766,7 +1766,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManagerStatusSummariesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 ssmquicksetupconfigurationmanager.NewSsmquicksetupConfigurationManagerStatusSummariesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmquicksetupConfigurationManagerStatusSummariesList
 ```
@@ -1915,7 +1915,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmquicksetupConfigurationManager.SsmquicksetupConfigurationManagerStatusSummariesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmquicksetupconfigurationmanager"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssmquicksetup/v3/ssmquicksetupconfigurationmanager"
 
 ssmquicksetupconfigurationmanager.NewSsmquicksetupConfigurationManagerStatusSummariesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmquicksetupConfigurationManagerStatusSummariesOutputReference
 ```

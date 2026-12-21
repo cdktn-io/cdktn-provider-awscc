@@ -450,151 +450,21 @@ export interface DataAwsccAppsyncApiEventConfigDefaultPublishAuthModes {
 }
 
 export function dataAwsccAppsyncApiEventConfigDefaultPublishAuthModesToTerraform(struct?: DataAwsccAppsyncApiEventConfigDefaultPublishAuthModes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppsyncApiEventConfigConnectionAuthModesToTerraform(struct);
 }
-
 
 export function dataAwsccAppsyncApiEventConfigDefaultPublishAuthModesToHclTerraform(struct?: DataAwsccAppsyncApiEventConfigDefaultPublishAuthModes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppsyncApiEventConfigDefaultPublishAuthModesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccAppsyncApiEventConfigDefaultPublishAuthModes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppsyncApiEventConfigDefaultPublishAuthModes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // auth_type - computed: true, optional: false, required: false
-  public get authType() {
-    return this.getStringAttribute('auth_type');
-  }
-}
-
-export class DataAwsccAppsyncApiEventConfigDefaultPublishAuthModesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccAppsyncApiEventConfigDefaultPublishAuthModesOutputReference {
-    return new DataAwsccAppsyncApiEventConfigDefaultPublishAuthModesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccAppsyncApiEventConfigConnectionAuthModesToHclTerraform(struct);
 }
 export interface DataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModes {
 }
 
 export function dataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModesToTerraform(struct?: DataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppsyncApiEventConfigConnectionAuthModesToTerraform(struct);
 }
-
 
 export function dataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModesToHclTerraform(struct?: DataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // auth_type - computed: true, optional: false, required: false
-  public get authType() {
-    return this.getStringAttribute('auth_type');
-  }
-}
-
-export class DataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModesOutputReference {
-    return new DataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccAppsyncApiEventConfigConnectionAuthModesToHclTerraform(struct);
 }
 export interface DataAwsccAppsyncApiEventConfigLogConfig {
 }
@@ -717,13 +587,13 @@ export class DataAwsccAppsyncApiEventConfigOutputReference extends cdktn.Complex
   }
 
   // default_publish_auth_modes - computed: true, optional: false, required: false
-  private _defaultPublishAuthModes = new DataAwsccAppsyncApiEventConfigDefaultPublishAuthModesList(this, "default_publish_auth_modes", false);
+  private _defaultPublishAuthModes = new DataAwsccAppsyncApiEventConfigConnectionAuthModesList(this, "default_publish_auth_modes", false);
   public get defaultPublishAuthModes() {
     return this._defaultPublishAuthModes;
   }
 
   // default_subscribe_auth_modes - computed: true, optional: false, required: false
-  private _defaultSubscribeAuthModes = new DataAwsccAppsyncApiEventConfigDefaultSubscribeAuthModesList(this, "default_subscribe_auth_modes", false);
+  private _defaultSubscribeAuthModes = new DataAwsccAppsyncApiEventConfigConnectionAuthModesList(this, "default_subscribe_auth_modes", false);
   public get defaultSubscribeAuthModes() {
     return this._defaultSubscribeAuthModes;
   }

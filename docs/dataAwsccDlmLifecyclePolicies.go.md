@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDlmLifecyclePolicies.DataAwsccDlmLifecyclePolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdlmlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dlm/v3/dataawsccdlmlifecyclepolicies"
 
 dataawsccdlmlifecyclepolicies.NewDataAwsccDlmLifecyclePolicies(scope Construct, id *string, config DataAwsccDlmLifecyclePoliciesConfig) DataAwsccDlmLifecyclePolicies
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDlmLifecyclePolicies.DataAwsccDlmLifecyclePolicies.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdlmlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dlm/v3/dataawsccdlmlifecyclepolicies"
 
 dataawsccdlmlifecyclepolicies.DataAwsccDlmLifecyclePolicies_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDlmLifecyclePolicies.DataAwsccDlmLifecyclePolicies.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdlmlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dlm/v3/dataawsccdlmlifecyclepolicies"
 
 dataawsccdlmlifecyclepolicies.DataAwsccDlmLifecyclePolicies_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdlmlifecyclepolicies.DataAwsccDlmLifecyclePolicies_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDlmLifecyclePolicies.DataAwsccDlmLifecyclePolicies.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdlmlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dlm/v3/dataawsccdlmlifecyclepolicies"
 
 dataawsccdlmlifecyclepolicies.DataAwsccDlmLifecyclePolicies_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdlmlifecyclepolicies.DataAwsccDlmLifecyclePolicies_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDlmLifecyclePolicies.DataAwsccDlmLifecyclePolicies.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdlmlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dlm/v3/dataawsccdlmlifecyclepolicies"
 
 dataawsccdlmlifecyclepolicies.DataAwsccDlmLifecyclePolicies_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDlmLifecyclePolicies.DataAwsccDlmLifecyclePoliciesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdlmlifecyclepolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dlm/v3/dataawsccdlmlifecyclepolicies"
 
 &dataawsccdlmlifecyclepolicies.DataAwsccDlmLifecyclePoliciesConfig {
 	Connection: interface{},

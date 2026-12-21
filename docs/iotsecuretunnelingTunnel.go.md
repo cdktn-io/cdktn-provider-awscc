@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 iotsecuretunnelingtunnel.NewIotsecuretunnelingTunnel(scope Construct, id *string, config IotsecuretunnelingTunnelConfig) IotsecuretunnelingTunnel
 ```
@@ -502,7 +502,7 @@ func ResetTimeoutConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 iotsecuretunnelingtunnel.IotsecuretunnelingTunnel_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 iotsecuretunnelingtunnel.IotsecuretunnelingTunnel_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ iotsecuretunnelingtunnel.IotsecuretunnelingTunnel_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnel.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 iotsecuretunnelingtunnel.IotsecuretunnelingTunnel_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ iotsecuretunnelingtunnel.IotsecuretunnelingTunnel_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 iotsecuretunnelingtunnel.IotsecuretunnelingTunnel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -923,7 +923,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 &iotsecuretunnelingtunnel.IotsecuretunnelingTunnelConfig {
 	Connection: interface{},
@@ -934,9 +934,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingt
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Description: *string,
-	DestinationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelDestinationConfig,
+	DestinationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelDestinationConfig,
 	Tags: interface{},
-	TimeoutConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTimeoutConfig,
+	TimeoutConfig: github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTimeoutConfig,
 }
 ```
 
@@ -1089,7 +1089,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelDestinationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 &iotsecuretunnelingtunnel.IotsecuretunnelingTunnelDestinationConfig {
 	Services: *[]*string,
@@ -1139,7 +1139,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 &iotsecuretunnelingtunnel.IotsecuretunnelingTunnelTags {
 	Key: *string,
@@ -1189,7 +1189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTimeoutConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 &iotsecuretunnelingtunnel.IotsecuretunnelingTunnelTimeoutConfig {
 	MaxLifetimeTimeoutMinutes: *f64,
@@ -1225,7 +1225,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelDestinationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 iotsecuretunnelingtunnel.NewIotsecuretunnelingTunnelDestinationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotsecuretunnelingTunnelDestinationConfigOutputReference
 ```
@@ -1532,7 +1532,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 iotsecuretunnelingtunnel.NewIotsecuretunnelingTunnelTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IotsecuretunnelingTunnelTagsList
 ```
@@ -1692,7 +1692,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 iotsecuretunnelingtunnel.NewIotsecuretunnelingTunnelTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IotsecuretunnelingTunnelTagsOutputReference
 ```
@@ -2017,7 +2017,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTimeoutConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iotsecuretunnelingtunnel"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotsecuretunneling/v3/iotsecuretunnelingtunnel"
 
 iotsecuretunnelingtunnel.NewIotsecuretunnelingTunnelTimeoutConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IotsecuretunnelingTunnelTimeoutConfigOutputReference
 ```

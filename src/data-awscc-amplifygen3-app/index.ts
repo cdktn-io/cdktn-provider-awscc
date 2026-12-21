@@ -139,190 +139,31 @@ export interface DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConf
 }
 
 export function dataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigToTerraform(struct?: DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigCloudwatchLogsConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // log_group_arn - computed: true, optional: false, required: false
-  public get logGroupArn() {
-    return this.getStringAttribute('log_group_arn');
-  }
-
-  // sampling_rate - computed: true, optional: false, required: false
-  public get samplingRate() {
-    return this.getNumberAttribute('sampling_rate');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigCloudwatchLogsConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigS3Config {
 }
 
 export function dataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigS3ConfigToTerraform(struct?: DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigS3Config): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigS3ConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigS3ConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigS3Config): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigS3ConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigS3Config | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigS3Config | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: false, required: false
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-
-  // sampling_rate - computed: true, optional: false, required: false
-  public get samplingRate() {
-    return this.getNumberAttribute('sampling_rate');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigS3ConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfig {
 }
 
 export function dataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigToTerraform(struct?: DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cloudwatch_logs_config - computed: true, optional: false, required: false
-  private _cloudwatchLogsConfig = new DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigOutputReference(this, "cloudwatch_logs_config");
-  public get cloudwatchLogsConfig() {
-    return this._cloudwatchLogsConfig;
-  }
-
-  // s3_config - computed: true, optional: false, required: false
-  private _s3Config = new DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigS3ConfigOutputReference(this, "s3_config");
-  public get s3Config() {
-    return this._s3Config;
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppPreviewEnvironmentBackend {
 }
@@ -385,7 +226,7 @@ export class DataAwsccAmplifygen3AppPreviewEnvironmentBackendOutputReference ext
   }
 
   // database_log_config - computed: true, optional: false, required: false
-  private _databaseLogConfig = new DataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseLogConfigOutputReference(this, "database_log_config");
+  private _databaseLogConfig = new DataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigOutputReference(this, "database_log_config");
   public get databaseLogConfig() {
     return this._databaseLogConfig;
   }
@@ -1476,1397 +1317,211 @@ export interface DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabase {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabase): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabase): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabase | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabase | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // backup_retention_days - computed: true, optional: false, required: false
-  public get backupRetentionDays() {
-    return this.getNumberAttribute('backup_retention_days');
-  }
-
-  // max_backend_capacity_units - computed: true, optional: false, required: false
-  public get maxBackendCapacityUnits() {
-    return this.getNumberAttribute('max_backend_capacity_units');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentBackendDatabaseToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigCloudwatchLogsConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // log_group_arn - computed: true, optional: false, required: false
-  public get logGroupArn() {
-    return this.getStringAttribute('log_group_arn');
-  }
-
-  // sampling_rate - computed: true, optional: false, required: false
-  public get samplingRate() {
-    return this.getNumberAttribute('sampling_rate');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigCloudwatchLogsConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigS3Config {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigS3ConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigS3Config): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigS3ConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigS3ConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigS3Config): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigS3ConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigS3Config | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigS3Config | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: false, required: false
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-
-  // sampling_rate - computed: true, optional: false, required: false
-  public get samplingRate() {
-    return this.getNumberAttribute('sampling_rate');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigS3ConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfig {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cloudwatch_logs_config - computed: true, optional: false, required: false
-  private _cloudwatchLogsConfig = new DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigOutputReference(this, "cloudwatch_logs_config");
-  public get cloudwatchLogsConfig() {
-    return this._cloudwatchLogsConfig;
-  }
-
-  // s3_config - computed: true, optional: false, required: false
-  private _s3Config = new DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigS3ConfigOutputReference(this, "s3_config");
-  public get s3Config() {
-    return this._s3Config;
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentBackend {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentBackendToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentBackend): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentBackendToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentBackendToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentBackend): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentBackendOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentBackend | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentBackend | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // auth - computed: true, optional: false, required: false
-  public get auth() {
-    return this.getStringAttribute('auth');
-  }
-
-  // database - computed: true, optional: false, required: false
-  private _database = new DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseOutputReference(this, "database");
-  public get database() {
-    return this._database;
-  }
-
-  // database_log_config - computed: true, optional: false, required: false
-  private _databaseLogConfig = new DataAwsccAmplifygen3AppProductionEnvironmentBackendDatabaseLogConfigOutputReference(this, "database_log_config");
-  public get databaseLogConfig() {
-    return this._databaseLogConfig;
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentBackendToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariables {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariablesToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariables): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentEnvironmentVariablesToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariablesToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariables): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariablesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariables | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariables | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // comment - computed: true, optional: false, required: false
-  public get comment() {
-    return this.getStringAttribute('comment');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // scope - computed: true, optional: false, required: false
-  public get scope() {
-    return this.getStringAttribute('scope');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariablesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariablesOutputReference {
-    return new DataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariablesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentEnvironmentVariablesToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigPresetConfig {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigPresetConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigPresetConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentGradualRolloutConfigPresetConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigPresetConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigPresetConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigPresetConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigPresetConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigPresetConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // preset - computed: true, optional: false, required: false
-  public get preset() {
-    return this.getStringAttribute('preset');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentGradualRolloutConfigPresetConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfig {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentGradualRolloutConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // preset_config - computed: true, optional: false, required: false
-  private _presetConfig = new DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigPresetConfigOutputReference(this, "preset_config");
-  public get presetConfig() {
-    return this._presetConfig;
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentGradualRolloutConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentNetworkConfig {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentNetworkConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentNetworkConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentNetworkConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentNetworkConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentNetworkConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentNetworkConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentNetworkConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentNetworkConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // build_network_connector_arn - computed: true, optional: false, required: false
-  public get buildNetworkConnectorArn() {
-    return this.getStringAttribute('build_network_connector_arn');
-  }
-
-  // compute_network_connector_arn - computed: true, optional: false, required: false
-  public get computeNetworkConnectorArn() {
-    return this.getStringAttribute('compute_network_connector_arn');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentNetworkConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentSourceConfigGitSource {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentSourceConfigGitSourceToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentSourceConfigGitSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentSourceConfigGitSourceToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentSourceConfigGitSourceToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentSourceConfigGitSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentSourceConfigGitSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentSourceConfigGitSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentSourceConfigGitSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // branch_match_patterns - computed: true, optional: false, required: false
-  public get branchMatchPatterns() {
-    return this.getListAttribute('branch_match_patterns');
-  }
-
-  // deployment_trigger_events - computed: true, optional: false, required: false
-  public get deploymentTriggerEvents() {
-    return cdktn.Fn.tolist(this.getListAttribute('deployment_trigger_events'));
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentSourceConfigGitSourceToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentSourceConfig {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentSourceConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentSourceConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentSourceConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentSourceConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentSourceConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentSourceConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentSourceConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentSourceConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // git_source - computed: true, optional: false, required: false
-  private _gitSource = new DataAwsccAmplifygen3AppProductionEnvironmentSourceConfigGitSourceOutputReference(this, "git_source");
-  public get gitSource() {
-    return this._gitSource;
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentSourceConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsCloudwatchLogsConfig {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsCloudwatchLogsConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsCloudwatchLogsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWafLogConfigsCloudwatchLogsConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsCloudwatchLogsConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsCloudwatchLogsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsCloudwatchLogsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsCloudwatchLogsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsCloudwatchLogsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // log_group_arn - computed: true, optional: false, required: false
-  public get logGroupArn() {
-    return this.getStringAttribute('log_group_arn');
-  }
-
-  // sampling_rate - computed: true, optional: false, required: false
-  public get samplingRate() {
-    return this.getNumberAttribute('sampling_rate');
-  }
-
-  // scope - computed: true, optional: false, required: false
-  public get scope() {
-    return this.getStringAttribute('scope');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWafLogConfigsCloudwatchLogsConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsS3Config {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsS3ConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsS3Config): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWafLogConfigsS3ConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsS3ConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsS3Config): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsS3ConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsS3Config | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsS3Config | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: false, required: false
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-
-  // sampling_rate - computed: true, optional: false, required: false
-  public get samplingRate() {
-    return this.getNumberAttribute('sampling_rate');
-  }
-
-  // scope - computed: true, optional: false, required: false
-  public get scope() {
-    return this.getStringAttribute('scope');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWafLogConfigsS3ConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigs {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWafLogConfigsToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cloudwatch_logs_config - computed: true, optional: false, required: false
-  private _cloudwatchLogsConfig = new DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsCloudwatchLogsConfigOutputReference(this, "cloudwatch_logs_config");
-  public get cloudwatchLogsConfig() {
-    return this._cloudwatchLogsConfig;
-  }
-
-  // s3_config - computed: true, optional: false, required: false
-  private _s3Config = new DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsS3ConfigOutputReference(this, "s3_config");
-  public get s3Config() {
-    return this._s3Config;
-  }
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsOutputReference {
-    return new DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWafLogConfigsToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigCloudwatchLogsConfig {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigCloudwatchLogsConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigCloudwatchLogsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigCloudwatchLogsConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigCloudwatchLogsConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigCloudwatchLogsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigCloudwatchLogsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigCloudwatchLogsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigCloudwatchLogsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // log_group_arn - computed: true, optional: false, required: false
-  public get logGroupArn() {
-    return this.getStringAttribute('log_group_arn');
-  }
-
-  // sampling_rate - computed: true, optional: false, required: false
-  public get samplingRate() {
-    return this.getNumberAttribute('sampling_rate');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigCloudwatchLogsConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigS3Config {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigS3ConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigS3Config): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigS3ConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigS3ConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigS3Config): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigS3ConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigS3Config | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigS3Config | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: false, required: false
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-
-  // sampling_rate - computed: true, optional: false, required: false
-  public get samplingRate() {
-    return this.getNumberAttribute('sampling_rate');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigS3ConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfig {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cloudwatch_logs_config - computed: true, optional: false, required: false
-  private _cloudwatchLogsConfig = new DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigCloudwatchLogsConfigOutputReference(this, "cloudwatch_logs_config");
-  public get cloudwatchLogsConfig() {
-    return this._cloudwatchLogsConfig;
-  }
-
-  // s3_config - computed: true, optional: false, required: false
-  private _s3Config = new DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigS3ConfigOutputReference(this, "s3_config");
-  public get s3Config() {
-    return this._s3Config;
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebAccessLogConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentWebEnvironmentAliasConfig {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebEnvironmentAliasConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWebEnvironmentAliasConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebEnvironmentAliasConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebEnvironmentAliasConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWebEnvironmentAliasConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentWebEnvironmentAliasConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentWebEnvironmentAliasConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentWebEnvironmentAliasConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // routing_mode - computed: true, optional: false, required: false
-  public get routingMode() {
-    return this.getStringAttribute('routing_mode');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebEnvironmentAliasConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentWebSkewProtectionConfig {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebSkewProtectionConfigToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWebSkewProtectionConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebSkewProtectionConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebSkewProtectionConfigToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWebSkewProtectionConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentWebSkewProtectionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentWebSkewProtectionConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentWebSkewProtectionConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cookie_max_age_seconds - computed: true, optional: false, required: false
-  public get cookieMaxAgeSeconds() {
-    return this.getNumberAttribute('cookie_max_age_seconds');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebSkewProtectionConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironmentWeb {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWeb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentWebToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironmentWeb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentWebOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironmentWeb | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironmentWeb | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // access_log_config - computed: true, optional: false, required: false
-  private _accessLogConfig = new DataAwsccAmplifygen3AppProductionEnvironmentWebAccessLogConfigOutputReference(this, "access_log_config");
-  public get accessLogConfig() {
-    return this._accessLogConfig;
-  }
-
-  // environment_alias_config - computed: true, optional: false, required: false
-  private _environmentAliasConfig = new DataAwsccAmplifygen3AppProductionEnvironmentWebEnvironmentAliasConfigOutputReference(this, "environment_alias_config");
-  public get environmentAliasConfig() {
-    return this._environmentAliasConfig;
-  }
-
-  // skew_protection_config - computed: true, optional: false, required: false
-  private _skewProtectionConfig = new DataAwsccAmplifygen3AppProductionEnvironmentWebSkewProtectionConfigOutputReference(this, "skew_protection_config");
-  public get skewProtectionConfig() {
-    return this._skewProtectionConfig;
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentWebToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppProductionEnvironment {
 }
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentToTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifygen3AppProductionEnvironmentToHclTerraform(struct?: DataAwsccAmplifygen3AppProductionEnvironment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifygen3AppProductionEnvironmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifygen3AppProductionEnvironment | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifygen3AppProductionEnvironment | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // backend - computed: true, optional: false, required: false
-  private _backend = new DataAwsccAmplifygen3AppProductionEnvironmentBackendOutputReference(this, "backend");
-  public get backend() {
-    return this._backend;
-  }
-
-  // created_at - computed: true, optional: false, required: false
-  public get createdAt() {
-    return this.getStringAttribute('created_at');
-  }
-
-  // environment_arn - computed: true, optional: false, required: false
-  public get environmentArn() {
-    return this.getStringAttribute('environment_arn');
-  }
-
-  // environment_name - computed: true, optional: false, required: false
-  public get environmentName() {
-    return this.getStringAttribute('environment_name');
-  }
-
-  // environment_role_arn - computed: true, optional: false, required: false
-  public get environmentRoleArn() {
-    return this.getStringAttribute('environment_role_arn');
-  }
-
-  // environment_role_permission_mode - computed: true, optional: false, required: false
-  public get environmentRolePermissionMode() {
-    return this.getStringAttribute('environment_role_permission_mode');
-  }
-
-  // environment_variables - computed: true, optional: false, required: false
-  private _environmentVariables = new DataAwsccAmplifygen3AppProductionEnvironmentEnvironmentVariablesList(this, "environment_variables", false);
-  public get environmentVariables() {
-    return this._environmentVariables;
-  }
-
-  // gradual_rollout_config - computed: true, optional: false, required: false
-  private _gradualRolloutConfig = new DataAwsccAmplifygen3AppProductionEnvironmentGradualRolloutConfigOutputReference(this, "gradual_rollout_config");
-  public get gradualRolloutConfig() {
-    return this._gradualRolloutConfig;
-  }
-
-  // network_config - computed: true, optional: false, required: false
-  private _networkConfig = new DataAwsccAmplifygen3AppProductionEnvironmentNetworkConfigOutputReference(this, "network_config");
-  public get networkConfig() {
-    return this._networkConfig;
-  }
-
-  // source_config - computed: true, optional: false, required: false
-  private _sourceConfig = new DataAwsccAmplifygen3AppProductionEnvironmentSourceConfigOutputReference(this, "source_config");
-  public get sourceConfig() {
-    return this._sourceConfig;
-  }
-
-  // waf_log_configs - computed: true, optional: false, required: false
-  private _wafLogConfigs = new DataAwsccAmplifygen3AppProductionEnvironmentWafLogConfigsList(this, "waf_log_configs", false);
-  public get wafLogConfigs() {
-    return this._wafLogConfigs;
-  }
-
-  // web - computed: true, optional: false, required: false
-  private _web = new DataAwsccAmplifygen3AppProductionEnvironmentWebOutputReference(this, "web");
-  public get web() {
-    return this._web;
-  }
+  return dataAwsccAmplifygen3AppPreviewEnvironmentToHclTerraform(struct);
 }
 export interface DataAwsccAmplifygen3AppSourceConfigGitHubSource {
 }
@@ -3356,7 +2011,7 @@ export class DataAwsccAmplifygen3App extends cdktn.TerraformDataSource {
   }
 
   // production_environment - computed: true, optional: false, required: false
-  private _productionEnvironment = new DataAwsccAmplifygen3AppProductionEnvironmentOutputReference(this, "production_environment");
+  private _productionEnvironment = new DataAwsccAmplifygen3AppPreviewEnvironmentOutputReference(this, "production_environment");
   public get productionEnvironment() {
     return this._productionEnvironment;
   }

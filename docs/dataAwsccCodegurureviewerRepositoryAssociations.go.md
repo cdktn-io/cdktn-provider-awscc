@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociations.DataAwsccCodegurureviewerRepositoryAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociations"
 
 dataawscccodegurureviewerrepositoryassociations.NewDataAwsccCodegurureviewerRepositoryAssociations(scope Construct, id *string, config DataAwsccCodegurureviewerRepositoryAssociationsConfig) DataAwsccCodegurureviewerRepositoryAssociations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociations.DataAwsccCodegurureviewerRepositoryAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociations"
 
 dataawscccodegurureviewerrepositoryassociations.DataAwsccCodegurureviewerRepositoryAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociations.DataAwsccCodegurureviewerRepositoryAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociations"
 
 dataawscccodegurureviewerrepositoryassociations.DataAwsccCodegurureviewerRepositoryAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccodegurureviewerrepositoryassociations.DataAwsccCodegurureviewerReposit
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociations.DataAwsccCodegurureviewerRepositoryAssociations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociations"
 
 dataawscccodegurureviewerrepositoryassociations.DataAwsccCodegurureviewerRepositoryAssociations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccodegurureviewerrepositoryassociations.DataAwsccCodegurureviewerReposit
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociations.DataAwsccCodegurureviewerRepositoryAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociations"
 
 dataawscccodegurureviewerrepositoryassociations.DataAwsccCodegurureviewerRepositoryAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCodegurureviewerRepositoryAssociations.DataAwsccCodegurureviewerRepositoryAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccodegurureviewerrepositoryassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codegurureviewer/v3/dataawscccodegurureviewerrepositoryassociations"
 
 &dataawscccodegurureviewerrepositoryassociations.DataAwsccCodegurureviewerRepositoryAssociationsConfig {
 	Connection: interface{},

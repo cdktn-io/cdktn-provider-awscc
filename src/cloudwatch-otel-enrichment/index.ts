@@ -194,142 +194,11 @@ export interface CloudwatchOtelEnrichmentIncludeFilters {
 }
 
 export function cloudwatchOtelEnrichmentIncludeFiltersToTerraform(struct?: CloudwatchOtelEnrichmentIncludeFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metric_names: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.metricNames),
-    namespace: cdktn.stringToTerraform(struct!.namespace),
-  }
+  return cloudwatchOtelEnrichmentExcludeFiltersToTerraform(struct);
 }
-
 
 export function cloudwatchOtelEnrichmentIncludeFiltersToHclTerraform(struct?: CloudwatchOtelEnrichmentIncludeFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metric_names: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.metricNames),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    namespace: {
-      value: cdktn.stringToHclTerraform(struct!.namespace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchOtelEnrichmentIncludeFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchOtelEnrichmentIncludeFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metricNames !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metricNames = this._metricNames;
-    }
-    if (this._namespace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespace = this._namespace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchOtelEnrichmentIncludeFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._metricNames = undefined;
-      this._namespace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._metricNames = value.metricNames;
-      this._namespace = value.namespace;
-    }
-  }
-
-  // metric_names - computed: true, optional: true, required: false
-  private _metricNames?: string[]; 
-  public get metricNames() {
-    return cdktn.Fn.tolist(this.getListAttribute('metric_names'));
-  }
-  public set metricNames(value: string[]) {
-    this._metricNames = value;
-  }
-  public resetMetricNames() {
-    this._metricNames = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metricNamesInput() {
-    return this._metricNames;
-  }
-
-  // namespace - computed: true, optional: true, required: false
-  private _namespace?: string; 
-  public get namespace() {
-    return this.getStringAttribute('namespace');
-  }
-  public set namespace(value: string) {
-    this._namespace = value;
-  }
-  public resetNamespace() {
-    this._namespace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespaceInput() {
-    return this._namespace;
-  }
-}
-
-export class CloudwatchOtelEnrichmentIncludeFiltersList extends cdktn.ComplexList {
-  public internalValue? : CloudwatchOtelEnrichmentIncludeFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchOtelEnrichmentIncludeFiltersOutputReference {
-    return new CloudwatchOtelEnrichmentIncludeFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchOtelEnrichmentExcludeFiltersToHclTerraform(struct);
 }
 
 /**
@@ -418,7 +287,7 @@ export class CloudwatchOtelEnrichment extends cdktn.TerraformResource {
   }
 
   // include_filters - computed: true, optional: true, required: false
-  private _includeFilters = new CloudwatchOtelEnrichmentIncludeFiltersList(this, "include_filters", true);
+  private _includeFilters = new CloudwatchOtelEnrichmentExcludeFiltersList(this, "include_filters", true);
   public get includeFilters() {
     return this._includeFilters;
   }
@@ -429,7 +298,7 @@ export class CloudwatchOtelEnrichment extends cdktn.TerraformResource {
     this._includeFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get includeFiltersInput() {
+  public get includeFiltersInput(): CloudwatchOtelEnrichmentIncludeFilters[] | cdktn.IResolvable | undefined {
     return this._includeFilters.internalValue;
   }
 
@@ -445,7 +314,7 @@ export class CloudwatchOtelEnrichment extends cdktn.TerraformResource {
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
       exclude_filters: cdktn.listMapper(cloudwatchOtelEnrichmentExcludeFiltersToTerraform, false)(this._excludeFilters.internalValue),
-      include_filters: cdktn.listMapper(cloudwatchOtelEnrichmentIncludeFiltersToTerraform, false)(this._includeFilters.internalValue),
+      include_filters: cdktn.listMapper(cloudwatchOtelEnrichmentExcludeFiltersToTerraform, false)(this._includeFilters.internalValue),
     };
   }
 
@@ -458,10 +327,10 @@ export class CloudwatchOtelEnrichment extends cdktn.TerraformResource {
         storageClassType: "CloudwatchOtelEnrichmentExcludeFiltersList",
       },
       include_filters: {
-        value: cdktn.listMapperHcl(cloudwatchOtelEnrichmentIncludeFiltersToHclTerraform, false)(this._includeFilters.internalValue),
+        value: cdktn.listMapperHcl(cloudwatchOtelEnrichmentExcludeFiltersToHclTerraform, false)(this._includeFilters.internalValue),
         isBlock: true,
         type: "set",
-        storageClassType: "CloudwatchOtelEnrichmentIncludeFiltersList",
+        storageClassType: "CloudwatchOtelEnrichmentExcludeFiltersList",
       },
     };
 

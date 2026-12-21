@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 batchschedulingpolicy.NewBatchSchedulingPolicy(scope Construct, id *string, config BatchSchedulingPolicyConfig) BatchSchedulingPolicy
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 batchschedulingpolicy.BatchSchedulingPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 batchschedulingpolicy.BatchSchedulingPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ batchschedulingpolicy.BatchSchedulingPolicy_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 batchschedulingpolicy.BatchSchedulingPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ batchschedulingpolicy.BatchSchedulingPolicy_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 batchschedulingpolicy.BatchSchedulingPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -888,7 +888,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 &batchschedulingpolicy.BatchSchedulingPolicyConfig {
 	Connection: interface{},
@@ -898,9 +898,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpoli
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	FairsharePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchSchedulingPolicy.BatchSchedulingPolicyFairsharePolicy,
+	FairsharePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchSchedulingPolicy.BatchSchedulingPolicyFairsharePolicy,
 	Name: *string,
-	QuotaSharePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.batchSchedulingPolicy.BatchSchedulingPolicyQuotaSharePolicy,
+	QuotaSharePolicy: github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3.batchSchedulingPolicy.BatchSchedulingPolicyQuotaSharePolicy,
 	Tags: *map[string]*string,
 }
 ```
@@ -1054,7 +1054,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicyFairsharePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 &batchschedulingpolicy.BatchSchedulingPolicyFairsharePolicy {
 	ComputeReservation: *f64,
@@ -1116,7 +1116,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicyFairsharePolicyShareDistribution.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 &batchschedulingpolicy.BatchSchedulingPolicyFairsharePolicyShareDistribution {
 	ShareIdentifier: *string,
@@ -1162,7 +1162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicyQuotaSharePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 &batchschedulingpolicy.BatchSchedulingPolicyQuotaSharePolicy {
 	IdleResourceAssignmentStrategy: *string,
@@ -1196,7 +1196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicyFairsharePolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 batchschedulingpolicy.NewBatchSchedulingPolicyFairsharePolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchSchedulingPolicyFairsharePolicyOutputReference
 ```
@@ -1545,7 +1545,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicyFairsharePolicyShareDistributionList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 batchschedulingpolicy.NewBatchSchedulingPolicyFairsharePolicyShareDistributionList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BatchSchedulingPolicyFairsharePolicyShareDistributionList
 ```
@@ -1705,7 +1705,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicyFairsharePolicyShareDistributionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 batchschedulingpolicy.NewBatchSchedulingPolicyFairsharePolicyShareDistributionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BatchSchedulingPolicyFairsharePolicyShareDistributionOutputReference
 ```
@@ -2030,7 +2030,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchSchedulingPolicy.BatchSchedulingPolicyQuotaSharePolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchschedulingpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchschedulingpolicy"
 
 batchschedulingpolicy.NewBatchSchedulingPolicyQuotaSharePolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BatchSchedulingPolicyQuotaSharePolicyOutputReference
 ```

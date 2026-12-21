@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccessanalyzerArchiveRule.DataAwsccAccessanalyzerArchiveRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccessanalyzerarchiverule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accessanalyzer/v3/dataawsccaccessanalyzerarchiverule"
 
 dataawsccaccessanalyzerarchiverule.NewDataAwsccAccessanalyzerArchiveRule(scope Construct, id *string, config DataAwsccAccessanalyzerArchiveRuleConfig) DataAwsccAccessanalyzerArchiveRule
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAccessanalyzerArchiveRule.DataAwsccAccessanalyzerArchiveRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccessanalyzerarchiverule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accessanalyzer/v3/dataawsccaccessanalyzerarchiverule"
 
 dataawsccaccessanalyzerarchiverule.DataAwsccAccessanalyzerArchiveRule_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAccessanalyzerArchiveRule.DataAwsccAccessanalyzerArchiveRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccessanalyzerarchiverule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accessanalyzer/v3/dataawsccaccessanalyzerarchiverule"
 
 dataawsccaccessanalyzerarchiverule.DataAwsccAccessanalyzerArchiveRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccaccessanalyzerarchiverule.DataAwsccAccessanalyzerArchiveRule_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAccessanalyzerArchiveRule.DataAwsccAccessanalyzerArchiveRule.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccessanalyzerarchiverule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accessanalyzer/v3/dataawsccaccessanalyzerarchiverule"
 
 dataawsccaccessanalyzerarchiverule.DataAwsccAccessanalyzerArchiveRule_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccaccessanalyzerarchiverule.DataAwsccAccessanalyzerArchiveRule_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAccessanalyzerArchiveRule.DataAwsccAccessanalyzerArchiveRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccessanalyzerarchiverule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accessanalyzer/v3/dataawsccaccessanalyzerarchiverule"
 
 dataawsccaccessanalyzerarchiverule.DataAwsccAccessanalyzerArchiveRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccessanalyzerArchiveRule.DataAwsccAccessanalyzerArchiveRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccessanalyzerarchiverule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accessanalyzer/v3/dataawsccaccessanalyzerarchiverule"
 
 &dataawsccaccessanalyzerarchiverule.DataAwsccAccessanalyzerArchiveRuleConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccessanalyzerArchiveRule.DataAwsccAccessanalyzerArchiveRuleFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccessanalyzerarchiverule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accessanalyzer/v3/dataawsccaccessanalyzerarchiverule"
 
 &dataawsccaccessanalyzerarchiverule.DataAwsccAccessanalyzerArchiveRuleFilter {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccessanal
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccessanalyzerArchiveRule.DataAwsccAccessanalyzerArchiveRuleFilterMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccessanalyzerarchiverule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accessanalyzer/v3/dataawsccaccessanalyzerarchiverule"
 
 dataawsccaccessanalyzerarchiverule.NewDataAwsccAccessanalyzerArchiveRuleFilterMap(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAccessanalyzerArchiveRuleFilterMap
 ```
@@ -960,7 +960,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccessanalyzerArchiveRule.DataAwsccAccessanalyzerArchiveRuleFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccessanalyzerarchiverule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accessanalyzer/v3/dataawsccaccessanalyzerarchiverule"
 
 dataawsccaccessanalyzerarchiverule.NewDataAwsccAccessanalyzerArchiveRuleFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) DataAwsccAccessanalyzerArchiveRuleFilterOutputReference
 ```

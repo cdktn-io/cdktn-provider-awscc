@@ -166,88 +166,11 @@ export interface SmsvoicePoolMandatoryKeywordsStop {
 }
 
 export function smsvoicePoolMandatoryKeywordsStopToTerraform(struct?: SmsvoicePoolMandatoryKeywordsStop | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    message: cdktn.stringToTerraform(struct!.message),
-  }
+  return smsvoicePoolMandatoryKeywordsHelpToTerraform(struct);
 }
-
 
 export function smsvoicePoolMandatoryKeywordsStopToHclTerraform(struct?: SmsvoicePoolMandatoryKeywordsStop | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    message: {
-      value: cdktn.stringToHclTerraform(struct!.message),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SmsvoicePoolMandatoryKeywordsStopOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SmsvoicePoolMandatoryKeywordsStop | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._message !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.message = this._message;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SmsvoicePoolMandatoryKeywordsStop | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._message = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._message = value.message;
-    }
-  }
-
-  // message - computed: false, optional: false, required: true
-  private _message?: string; 
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-  public set message(value: string) {
-    this._message = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageInput() {
-    return this._message;
-  }
+  return smsvoicePoolMandatoryKeywordsHelpToHclTerraform(struct);
 }
 export interface SmsvoicePoolMandatoryKeywords {
   /**
@@ -271,7 +194,7 @@ export function smsvoicePoolMandatoryKeywordsToTerraform(struct?: SmsvoicePoolMa
   }
   return {
     help: smsvoicePoolMandatoryKeywordsHelpToTerraform(struct!.help),
-    stop: smsvoicePoolMandatoryKeywordsStopToTerraform(struct!.stop),
+    stop: smsvoicePoolMandatoryKeywordsHelpToTerraform(struct!.stop),
   }
 }
 
@@ -289,10 +212,10 @@ export function smsvoicePoolMandatoryKeywordsToHclTerraform(struct?: SmsvoicePoo
       storageClassType: "SmsvoicePoolMandatoryKeywordsHelp",
     },
     stop: {
-      value: smsvoicePoolMandatoryKeywordsStopToHclTerraform(struct!.stop),
+      value: smsvoicePoolMandatoryKeywordsHelpToHclTerraform(struct!.stop),
       isBlock: true,
       type: "struct",
-      storageClassType: "SmsvoicePoolMandatoryKeywordsStop",
+      storageClassType: "SmsvoicePoolMandatoryKeywordsHelp",
     },
   };
 
@@ -362,7 +285,7 @@ export class SmsvoicePoolMandatoryKeywordsOutputReference extends cdktn.ComplexO
   }
 
   // stop - computed: false, optional: false, required: true
-  private _stop = new SmsvoicePoolMandatoryKeywordsStopOutputReference(this, "stop");
+  private _stop = new SmsvoicePoolMandatoryKeywordsHelpOutputReference(this, "stop");
   public get stop() {
     return this._stop;
   }
@@ -370,7 +293,7 @@ export class SmsvoicePoolMandatoryKeywordsOutputReference extends cdktn.ComplexO
     this._stop.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get stopInput() {
+  public get stopInput(): SmsvoicePoolMandatoryKeywordsStop | cdktn.IResolvable | undefined {
     return this._stop.internalValue;
   }
 }

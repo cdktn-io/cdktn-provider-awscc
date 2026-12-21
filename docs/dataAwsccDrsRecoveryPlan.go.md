@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlan.DataAwsccDrsRecoveryPlan.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrsrecoveryplan"
 
 dataawsccdrsrecoveryplan.NewDataAwsccDrsRecoveryPlan(scope Construct, id *string, config DataAwsccDrsRecoveryPlanConfig) DataAwsccDrsRecoveryPlan
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlan.DataAwsccDrsRecoveryPlan.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrsrecoveryplan"
 
 dataawsccdrsrecoveryplan.DataAwsccDrsRecoveryPlan_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlan.DataAwsccDrsRecoveryPlan.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrsrecoveryplan"
 
 dataawsccdrsrecoveryplan.DataAwsccDrsRecoveryPlan_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdrsrecoveryplan.DataAwsccDrsRecoveryPlan_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlan.DataAwsccDrsRecoveryPlan.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrsrecoveryplan"
 
 dataawsccdrsrecoveryplan.DataAwsccDrsRecoveryPlan_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdrsrecoveryplan.DataAwsccDrsRecoveryPlan_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlan.DataAwsccDrsRecoveryPlan.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrsrecoveryplan"
 
 dataawsccdrsrecoveryplan.DataAwsccDrsRecoveryPlan_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlan.DataAwsccDrsRecoveryPlanConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrsrecoveryplan"
 
 &dataawsccdrsrecoveryplan.DataAwsccDrsRecoveryPlanConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlan.DataAwsccDrsRecoveryPlanTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrsrecoveryplan"
 
 &dataawsccdrsrecoveryplan.DataAwsccDrsRecoveryPlanTags {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrsrecover
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlan.DataAwsccDrsRecoveryPlanTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrsrecoveryplan"
 
 dataawsccdrsrecoveryplan.NewDataAwsccDrsRecoveryPlanTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDrsRecoveryPlanTagsList
 ```
@@ -995,7 +995,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlan.DataAwsccDrsRecoveryPlanTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrsrecoveryplan"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrsrecoveryplan"
 
 dataawsccdrsrecoveryplan.NewDataAwsccDrsRecoveryPlanTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDrsRecoveryPlanTagsOutputReference
 ```

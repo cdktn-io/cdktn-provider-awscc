@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersion(scope Construct, id *string, config Greengrassv2ComponentVersionConfig) Greengrassv2ComponentVersion
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.Greengrassv2ComponentVersion_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.Greengrassv2ComponentVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ greengrassv2componentversion.Greengrassv2ComponentVersion_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.Greengrassv2ComponentVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ greengrassv2componentversion.Greengrassv2ComponentVersion_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.Greengrassv2ComponentVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -868,7 +868,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 &greengrassv2componentversion.Greengrassv2ComponentVersionConfig {
 	Connection: interface{},
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2compone
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	InlineRecipe: *string,
-	LambdaFunction: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunction,
+	LambdaFunction: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunction,
 	Tags: *map[string]*string,
 }
 ```
@@ -1012,11 +1012,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 &greengrassv2componentversion.Greengrassv2ComponentVersionLambdaFunction {
 	ComponentDependencies: interface{},
-	ComponentLambdaParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParameters,
+	ComponentLambdaParameters: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParameters,
 	ComponentName: *string,
 	ComponentPlatforms: interface{},
 	ComponentVersion: *string,
@@ -1114,7 +1114,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentDependencies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 &greengrassv2componentversion.Greengrassv2ComponentVersionLambdaFunctionComponentDependencies {
 	DependencyType: *string,
@@ -1160,14 +1160,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 &greengrassv2componentversion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParameters {
 	EnvironmentVariables: *map[string]*string,
 	EventSources: interface{},
 	ExecArgs: *[]*string,
 	InputPayloadEncodingType: *string,
-	LinuxProcessParams: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParams,
+	LinuxProcessParams: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParams,
 	MaxIdleTimeInSeconds: *f64,
 	MaxInstancesCount: *f64,
 	MaxQueueSize: *f64,
@@ -1332,7 +1332,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersEventSources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 &greengrassv2componentversion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersEventSources {
 	Topic: *string,
@@ -1378,10 +1378,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParams.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 &greengrassv2componentversion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParams {
-	ContainerParams: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParams,
+	ContainerParams: github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParams,
 	IsolationMode: *string,
 }
 ```
@@ -1424,7 +1424,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParams.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 &greengrassv2componentversion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParams {
 	Devices: interface{},
@@ -1498,7 +1498,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsDevices.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 &greengrassv2componentversion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsDevices {
 	AddGroupOwner: interface{},
@@ -1558,7 +1558,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsVolumes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 &greengrassv2componentversion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsVolumes {
 	AddGroupOwner: interface{},
@@ -1632,7 +1632,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentPlatforms.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 &greengrassv2componentversion.Greengrassv2ComponentVersionLambdaFunctionComponentPlatforms {
 	Attributes: *map[string]*string,
@@ -1680,7 +1680,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentDependenciesMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentDependenciesMap(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2ComponentVersionLambdaFunctionComponentDependenciesMap
 ```
@@ -1827,7 +1827,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentDependenciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentDependenciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) Greengrassv2ComponentVersionLambdaFunctionComponentDependenciesOutputReference
 ```
@@ -2143,7 +2143,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersEventSourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersEventSourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersEventSourcesList
 ```
@@ -2303,7 +2303,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersEventSourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersEventSourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersEventSourcesOutputReference
 ```
@@ -2628,7 +2628,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsDevicesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsDevicesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsDevicesList
 ```
@@ -2788,7 +2788,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsDevicesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsDevicesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsDevicesOutputReference
 ```
@@ -3142,7 +3142,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsOutputReference
 ```
@@ -3533,7 +3533,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsVolumesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsVolumesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsVolumesList
 ```
@@ -3693,7 +3693,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsVolumesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsVolumesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsContainerParamsVolumesOutputReference
 ```
@@ -4076,7 +4076,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersLinuxProcessParamsOutputReference
 ```
@@ -4396,7 +4396,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2ComponentVersionLambdaFunctionComponentLambdaParametersOutputReference
 ```
@@ -4990,7 +4990,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentPlatformsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentPlatformsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Greengrassv2ComponentVersionLambdaFunctionComponentPlatformsList
 ```
@@ -5150,7 +5150,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionComponentPlatformsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionComponentPlatformsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Greengrassv2ComponentVersionLambdaFunctionComponentPlatformsOutputReference
 ```
@@ -5475,7 +5475,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.greengrassv2ComponentVersion.Greengrassv2ComponentVersionLambdaFunctionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/greengrassv2componentversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/greengrassv2componentversion"
 
 greengrassv2componentversion.NewGreengrassv2ComponentVersionLambdaFunctionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Greengrassv2ComponentVersionLambdaFunctionOutputReference
 ```

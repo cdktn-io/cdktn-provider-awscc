@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudhsmCluster.DataAwsccCloudhsmCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmcluster"
 
 dataawscccloudhsmcluster.NewDataAwsccCloudhsmCluster(scope Construct, id *string, config DataAwsccCloudhsmClusterConfig) DataAwsccCloudhsmCluster
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudhsmCluster.DataAwsccCloudhsmCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmcluster"
 
 dataawscccloudhsmcluster.DataAwsccCloudhsmCluster_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudhsmCluster.DataAwsccCloudhsmCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmcluster"
 
 dataawscccloudhsmcluster.DataAwsccCloudhsmCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudhsmcluster.DataAwsccCloudhsmCluster_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudhsmCluster.DataAwsccCloudhsmCluster.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmcluster"
 
 dataawscccloudhsmcluster.DataAwsccCloudhsmCluster_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudhsmcluster.DataAwsccCloudhsmCluster_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudhsmCluster.DataAwsccCloudhsmCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmcluster"
 
 dataawscccloudhsmcluster.DataAwsccCloudhsmCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -765,7 +765,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudhsmCluster.DataAwsccCloudhsmClusterBackupRetentionPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmcluster"
 
 &dataawscccloudhsmcluster.DataAwsccCloudhsmClusterBackupRetentionPolicy {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcl
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudhsmCluster.DataAwsccCloudhsmClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmcluster"
 
 &dataawscccloudhsmcluster.DataAwsccCloudhsmClusterConfig {
 	Connection: interface{},
@@ -899,7 +899,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudhsmCluster.DataAwsccCloudhsmClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmcluster"
 
 &dataawscccloudhsmcluster.DataAwsccCloudhsmClusterTags {
 
@@ -914,7 +914,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcl
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudhsmCluster.DataAwsccCloudhsmClusterBackupRetentionPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmcluster"
 
 dataawscccloudhsmcluster.NewDataAwsccCloudhsmClusterBackupRetentionPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccCloudhsmClusterBackupRetentionPolicyOutputReference
 ```
@@ -1185,7 +1185,7 @@ func InternalValue() DataAwsccCloudhsmClusterBackupRetentionPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudhsmCluster.DataAwsccCloudhsmClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmcluster"
 
 dataawscccloudhsmcluster.NewDataAwsccCloudhsmClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCloudhsmClusterTagsList
 ```
@@ -1334,7 +1334,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudhsmCluster.DataAwsccCloudhsmClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmcluster"
 
 dataawscccloudhsmcluster.NewDataAwsccCloudhsmClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCloudhsmClusterTagsOutputReference
 ```

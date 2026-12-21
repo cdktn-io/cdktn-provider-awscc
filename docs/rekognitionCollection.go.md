@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rekognitionCollection.RekognitionCollection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitioncollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitioncollection"
 
 rekognitioncollection.NewRekognitionCollection(scope Construct, id *string, config RekognitionCollectionConfig) RekognitionCollection
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rekognitionCollection.RekognitionCollection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitioncollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitioncollection"
 
 rekognitioncollection.RekognitionCollection_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rekognitionCollection.RekognitionCollection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitioncollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitioncollection"
 
 rekognitioncollection.RekognitionCollection_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ rekognitioncollection.RekognitionCollection_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rekognitionCollection.RekognitionCollection.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitioncollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitioncollection"
 
 rekognitioncollection.RekognitionCollection_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ rekognitioncollection.RekognitionCollection_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rekognitionCollection.RekognitionCollection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitioncollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitioncollection"
 
 rekognitioncollection.RekognitionCollection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -810,7 +810,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rekognitionCollection.RekognitionCollectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitioncollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitioncollection"
 
 &rekognitioncollection.RekognitionCollectionConfig {
 	Connection: interface{},
@@ -944,7 +944,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rekognitionCollection.RekognitionCollectionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitioncollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitioncollection"
 
 &rekognitioncollection.RekognitionCollectionTags {
 	Key: *string,
@@ -1000,7 +1000,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rekognitionCollection.RekognitionCollectionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitioncollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitioncollection"
 
 rekognitioncollection.NewRekognitionCollectionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RekognitionCollectionTagsList
 ```
@@ -1160,7 +1160,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rekognitionCollection.RekognitionCollectionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rekognitioncollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rekognition/v3/rekognitioncollection"
 
 rekognitioncollection.NewRekognitionCollectionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RekognitionCollectionTagsOutputReference
 ```

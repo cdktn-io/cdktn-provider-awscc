@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codestarconnectionsRepositoryLink.CodestarconnectionsRepositoryLink.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/codestarconnectionsrepositorylink"
 
 codestarconnectionsrepositorylink.NewCodestarconnectionsRepositoryLink(scope Construct, id *string, config CodestarconnectionsRepositoryLinkConfig) CodestarconnectionsRepositoryLink
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.codestarconnectionsRepositoryLink.CodestarconnectionsRepositoryLink.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/codestarconnectionsrepositorylink"
 
 codestarconnectionsrepositorylink.CodestarconnectionsRepositoryLink_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.codestarconnectionsRepositoryLink.CodestarconnectionsRepositoryLink.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/codestarconnectionsrepositorylink"
 
 codestarconnectionsrepositorylink.CodestarconnectionsRepositoryLink_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ codestarconnectionsrepositorylink.CodestarconnectionsRepositoryLink_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.codestarconnectionsRepositoryLink.CodestarconnectionsRepositoryLink.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/codestarconnectionsrepositorylink"
 
 codestarconnectionsrepositorylink.CodestarconnectionsRepositoryLink_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ codestarconnectionsrepositorylink.CodestarconnectionsRepositoryLink_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.codestarconnectionsRepositoryLink.CodestarconnectionsRepositoryLink.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/codestarconnectionsrepositorylink"
 
 codestarconnectionsrepositorylink.CodestarconnectionsRepositoryLink_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -905,7 +905,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codestarconnectionsRepositoryLink.CodestarconnectionsRepositoryLinkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/codestarconnectionsrepositorylink"
 
 &codestarconnectionsrepositorylink.CodestarconnectionsRepositoryLinkConfig {
 	Connection: interface{},
@@ -1091,7 +1091,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codestarconnectionsRepositoryLink.CodestarconnectionsRepositoryLinkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/codestarconnectionsrepositorylink"
 
 &codestarconnectionsrepositorylink.CodestarconnectionsRepositoryLinkTags {
 	Key: *string,
@@ -1147,7 +1147,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codestarconnectionsRepositoryLink.CodestarconnectionsRepositoryLinkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/codestarconnectionsrepositorylink"
 
 codestarconnectionsrepositorylink.NewCodestarconnectionsRepositoryLinkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CodestarconnectionsRepositoryLinkTagsList
 ```
@@ -1307,7 +1307,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codestarconnectionsRepositoryLink.CodestarconnectionsRepositoryLinkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codestarconnectionsrepositorylink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codestarconnections/v3/codestarconnectionsrepositorylink"
 
 codestarconnectionsrepositorylink.NewCodestarconnectionsRepositoryLinkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CodestarconnectionsRepositoryLinkTagsOutputReference
 ```

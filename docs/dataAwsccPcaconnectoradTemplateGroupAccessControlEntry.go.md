@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradTemplateGroupAccessControlEntry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntry.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
 
 dataawsccpcaconnectoradtemplategroupaccesscontrolentry.NewDataAwsccPcaconnectoradTemplateGroupAccessControlEntry(scope Construct, id *string, config DataAwsccPcaconnectoradTemplateGroupAccessControlEntryConfig) DataAwsccPcaconnectoradTemplateGroupAccessControlEntry
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradTemplateGroupAccessControlEntry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntry.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
 
 dataawsccpcaconnectoradtemplategroupaccesscontrolentry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntry_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradTemplateGroupAccessControlEntry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntry.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
 
 dataawsccpcaconnectoradtemplategroupaccesscontrolentry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntry_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccpcaconnectoradtemplategroupaccesscontrolentry.DataAwsccPcaconnectoradTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradTemplateGroupAccessControlEntry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntry.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
 
 dataawsccpcaconnectoradtemplategroupaccesscontrolentry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntry_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccpcaconnectoradtemplategroupaccesscontrolentry.DataAwsccPcaconnectoradTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradTemplateGroupAccessControlEntry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntry.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
 
 dataawsccpcaconnectoradtemplategroupaccesscontrolentry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntry_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradTemplateGroupAccessControlEntry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntryAccessRights.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
 
 &dataawsccpcaconnectoradtemplategroupaccesscontrolentry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntryAccessRights {
 
@@ -679,7 +679,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnect
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradTemplateGroupAccessControlEntry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
 
 &dataawsccpcaconnectoradtemplategroupaccesscontrolentry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntryConfig {
 	Connection: interface{},
@@ -802,7 +802,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradTemplateGroupAccessControlEntry.DataAwsccPcaconnectoradTemplateGroupAccessControlEntryAccessRightsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/dataawsccpcaconnectoradtemplategroupaccesscontrolentry"
 
 dataawsccpcaconnectoradtemplategroupaccesscontrolentry.NewDataAwsccPcaconnectoradTemplateGroupAccessControlEntryAccessRightsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccPcaconnectoradTemplateGroupAccessControlEntryAccessRightsOutputReference
 ```

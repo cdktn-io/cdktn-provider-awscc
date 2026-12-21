@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueue(scope Construct, id *string, config GameliftGameSessionQueueConfig) GameliftGameSessionQueue
 ```
@@ -576,7 +576,7 @@ func ResetTimeoutInSeconds()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueue.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.GameliftGameSessionQueue_IsConstruct(x interface{}) *bool
 ```
@@ -608,7 +608,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueue.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.GameliftGameSessionQueue_IsTerraformElement(x interface{}) *bool
 ```
@@ -622,7 +622,7 @@ gameliftgamesessionqueue.GameliftGameSessionQueue_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueue.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.GameliftGameSessionQueue_IsTerraformResource(x interface{}) *bool
 ```
@@ -636,7 +636,7 @@ gameliftgamesessionqueue.GameliftGameSessionQueue_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueue.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.GameliftGameSessionQueue_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1107,7 +1107,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 &gameliftgamesessionqueue.GameliftGameSessionQueueConfig {
 	Connection: interface{},
@@ -1120,11 +1120,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesession
 	Name: *string,
 	CustomEventData: *string,
 	Destinations: interface{},
-	FilterConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftGameSessionQueue.GameliftGameSessionQueueFilterConfiguration,
-	LogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftGameSessionQueue.GameliftGameSessionQueueLogConfiguration,
+	FilterConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftGameSessionQueue.GameliftGameSessionQueueFilterConfiguration,
+	LogConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftGameSessionQueue.GameliftGameSessionQueueLogConfiguration,
 	NotificationTarget: *string,
 	PlayerLatencyPolicies: interface{},
-	PriorityConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftGameSessionQueue.GameliftGameSessionQueuePriorityConfiguration,
+	PriorityConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftGameSessionQueue.GameliftGameSessionQueuePriorityConfiguration,
 	Tags: interface{},
 	TimeoutInSeconds: *f64,
 }
@@ -1369,7 +1369,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 &gameliftgamesessionqueue.GameliftGameSessionQueueDestinations {
 	DestinationArn: *string,
@@ -1401,7 +1401,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueFilterConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 &gameliftgamesessionqueue.GameliftGameSessionQueueFilterConfiguration {
 	AllowedLocations: *[]*string,
@@ -1435,7 +1435,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueLogConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 &gameliftgamesessionqueue.GameliftGameSessionQueueLogConfiguration {
 	DeliveryDestinations: interface{},
@@ -1471,7 +1471,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueLogConfigurationDeliveryDestinations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 &gameliftgamesessionqueue.GameliftGameSessionQueueLogConfigurationDeliveryDestinations {
 	DestinationArn: *string,
@@ -1523,7 +1523,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueuePlayerLatencyPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 &gameliftgamesessionqueue.GameliftGameSessionQueuePlayerLatencyPolicies {
 	MaximumIndividualPlayerLatencyMilliseconds: *f64,
@@ -1575,7 +1575,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueuePriorityConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 &gameliftgamesessionqueue.GameliftGameSessionQueuePriorityConfiguration {
 	LocationOrder: *[]*string,
@@ -1625,7 +1625,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 &gameliftgamesessionqueue.GameliftGameSessionQueueTags {
 	Key: *string,
@@ -1679,7 +1679,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueDestinationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueueDestinationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftGameSessionQueueDestinationsList
 ```
@@ -1839,7 +1839,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueDestinationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueueDestinationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftGameSessionQueueDestinationsOutputReference
 ```
@@ -2135,7 +2135,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueFilterConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueueFilterConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftGameSessionQueueFilterConfigurationOutputReference
 ```
@@ -2413,7 +2413,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueLogConfigurationDeliveryDestinationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueueLogConfigurationDeliveryDestinationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftGameSessionQueueLogConfigurationDeliveryDestinationsList
 ```
@@ -2573,7 +2573,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueLogConfigurationDeliveryDestinationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueueLogConfigurationDeliveryDestinationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftGameSessionQueueLogConfigurationDeliveryDestinationsOutputReference
 ```
@@ -2898,7 +2898,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueLogConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueueLogConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftGameSessionQueueLogConfigurationOutputReference
 ```
@@ -3189,7 +3189,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueuePlayerLatencyPoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueuePlayerLatencyPoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftGameSessionQueuePlayerLatencyPoliciesList
 ```
@@ -3349,7 +3349,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueuePlayerLatencyPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueuePlayerLatencyPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftGameSessionQueuePlayerLatencyPoliciesOutputReference
 ```
@@ -3674,7 +3674,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueuePriorityConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueuePriorityConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftGameSessionQueuePriorityConfigurationOutputReference
 ```
@@ -3981,7 +3981,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueueTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftGameSessionQueueTagsList
 ```
@@ -4141,7 +4141,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameSessionQueue.GameliftGameSessionQueueTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgamesessionqueue"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgamesessionqueue"
 
 gameliftgamesessionqueue.NewGameliftGameSessionQueueTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftGameSessionQueueTagsOutputReference
 ```

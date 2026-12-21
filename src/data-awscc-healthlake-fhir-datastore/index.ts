@@ -26,55 +26,11 @@ export interface DataAwsccHealthlakeFhirDatastoreAnalyticsConfiguration {
 }
 
 export function dataAwsccHealthlakeFhirDatastoreAnalyticsConfigurationToTerraform(struct?: DataAwsccHealthlakeFhirDatastoreAnalyticsConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccHealthlakeFhirDatastoreNlpConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccHealthlakeFhirDatastoreAnalyticsConfigurationToHclTerraform(struct?: DataAwsccHealthlakeFhirDatastoreAnalyticsConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccHealthlakeFhirDatastoreAnalyticsConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccHealthlakeFhirDatastoreAnalyticsConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccHealthlakeFhirDatastoreAnalyticsConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccHealthlakeFhirDatastoreNlpConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccHealthlakeFhirDatastoreCreatedAt {
 }
@@ -620,7 +576,7 @@ export class DataAwsccHealthlakeFhirDatastore extends cdktn.TerraformDataSource 
   // ==========
 
   // analytics_configuration - computed: true, optional: false, required: false
-  private _analyticsConfiguration = new DataAwsccHealthlakeFhirDatastoreAnalyticsConfigurationOutputReference(this, "analytics_configuration");
+  private _analyticsConfiguration = new DataAwsccHealthlakeFhirDatastoreNlpConfigurationOutputReference(this, "analytics_configuration");
   public get analyticsConfiguration() {
     return this._analyticsConfiguration;
   }

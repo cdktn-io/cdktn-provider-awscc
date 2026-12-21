@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerModelBiasJobDefinitions.DataAwsccSagemakerModelBiasJobDefinitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermodelbiasjobdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermodelbiasjobdefinitions"
 
 dataawsccsagemakermodelbiasjobdefinitions.NewDataAwsccSagemakerModelBiasJobDefinitions(scope Construct, id *string, config DataAwsccSagemakerModelBiasJobDefinitionsConfig) DataAwsccSagemakerModelBiasJobDefinitions
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSagemakerModelBiasJobDefinitions.DataAwsccSagemakerModelBiasJobDefinitions.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermodelbiasjobdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermodelbiasjobdefinitions"
 
 dataawsccsagemakermodelbiasjobdefinitions.DataAwsccSagemakerModelBiasJobDefinitions_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSagemakerModelBiasJobDefinitions.DataAwsccSagemakerModelBiasJobDefinitions.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermodelbiasjobdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermodelbiasjobdefinitions"
 
 dataawsccsagemakermodelbiasjobdefinitions.DataAwsccSagemakerModelBiasJobDefinitions_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsagemakermodelbiasjobdefinitions.DataAwsccSagemakerModelBiasJobDefiniti
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSagemakerModelBiasJobDefinitions.DataAwsccSagemakerModelBiasJobDefinitions.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermodelbiasjobdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermodelbiasjobdefinitions"
 
 dataawsccsagemakermodelbiasjobdefinitions.DataAwsccSagemakerModelBiasJobDefinitions_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsagemakermodelbiasjobdefinitions.DataAwsccSagemakerModelBiasJobDefiniti
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSagemakerModelBiasJobDefinitions.DataAwsccSagemakerModelBiasJobDefinitions.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermodelbiasjobdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermodelbiasjobdefinitions"
 
 dataawsccsagemakermodelbiasjobdefinitions.DataAwsccSagemakerModelBiasJobDefinitions_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSagemakerModelBiasJobDefinitions.DataAwsccSagemakerModelBiasJobDefinitionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermodelbiasjobdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermodelbiasjobdefinitions"
 
 &dataawsccsagemakermodelbiasjobdefinitions.DataAwsccSagemakerModelBiasJobDefinitionsConfig {
 	Connection: interface{},

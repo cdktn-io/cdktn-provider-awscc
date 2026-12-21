@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccShieldProactiveEngagements.DataAwsccShieldProactiveEngagements.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldproactiveengagements"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldproactiveengagements"
 
 dataawsccshieldproactiveengagements.NewDataAwsccShieldProactiveEngagements(scope Construct, id *string, config DataAwsccShieldProactiveEngagementsConfig) DataAwsccShieldProactiveEngagements
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccShieldProactiveEngagements.DataAwsccShieldProactiveEngagements.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldproactiveengagements"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldproactiveengagements"
 
 dataawsccshieldproactiveengagements.DataAwsccShieldProactiveEngagements_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccShieldProactiveEngagements.DataAwsccShieldProactiveEngagements.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldproactiveengagements"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldproactiveengagements"
 
 dataawsccshieldproactiveengagements.DataAwsccShieldProactiveEngagements_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccshieldproactiveengagements.DataAwsccShieldProactiveEngagements_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccShieldProactiveEngagements.DataAwsccShieldProactiveEngagements.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldproactiveengagements"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldproactiveengagements"
 
 dataawsccshieldproactiveengagements.DataAwsccShieldProactiveEngagements_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccshieldproactiveengagements.DataAwsccShieldProactiveEngagements_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccShieldProactiveEngagements.DataAwsccShieldProactiveEngagements.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldproactiveengagements"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldproactiveengagements"
 
 dataawsccshieldproactiveengagements.DataAwsccShieldProactiveEngagements_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccShieldProactiveEngagements.DataAwsccShieldProactiveEngagementsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccshieldproactiveengagements"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/shield/v3/dataawsccshieldproactiveengagements"
 
 &dataawsccshieldproactiveengagements.DataAwsccShieldProactiveEngagementsConfig {
 	Connection: interface{},

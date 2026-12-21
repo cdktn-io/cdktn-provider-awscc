@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationTag.LakeformationTag.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationtag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationtag"
 
 lakeformationtag.NewLakeformationTag(scope Construct, id *string, config LakeformationTagConfig) LakeformationTag
 ```
@@ -442,7 +442,7 @@ func ResetCatalogId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lakeformationTag.LakeformationTag.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationtag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationtag"
 
 lakeformationtag.LakeformationTag_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lakeformationTag.LakeformationTag.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationtag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationtag"
 
 lakeformationtag.LakeformationTag_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ lakeformationtag.LakeformationTag_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lakeformationTag.LakeformationTag.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationtag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationtag"
 
 lakeformationtag.LakeformationTag_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ lakeformationtag.LakeformationTag_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lakeformationTag.LakeformationTag.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationtag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationtag"
 
 lakeformationtag.LakeformationTag_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -808,7 +808,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lakeformationTag.LakeformationTagConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lakeformationtag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lakeformation/v3/lakeformationtag"
 
 &lakeformationtag.LakeformationTagConfig {
 	Connection: interface{},

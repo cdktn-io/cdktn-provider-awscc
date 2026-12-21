@@ -77,120 +77,11 @@ export interface IotSecurityProfileAdditionalMetricsToRetainV2MetricDimension {
 }
 
 export function iotSecurityProfileAdditionalMetricsToRetainV2MetricDimensionToTerraform(struct?: IotSecurityProfileAdditionalMetricsToRetainV2MetricDimension | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dimension_name: cdktn.stringToTerraform(struct!.dimensionName),
-    operator: cdktn.stringToTerraform(struct!.operator),
-  }
+  return iotSecurityProfileBehaviorsMetricDimensionToTerraform(struct);
 }
-
 
 export function iotSecurityProfileAdditionalMetricsToRetainV2MetricDimensionToHclTerraform(struct?: IotSecurityProfileAdditionalMetricsToRetainV2MetricDimension | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dimension_name: {
-      value: cdktn.stringToHclTerraform(struct!.dimensionName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotSecurityProfileAdditionalMetricsToRetainV2MetricDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotSecurityProfileAdditionalMetricsToRetainV2MetricDimension | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dimensionName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimensionName = this._dimensionName;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotSecurityProfileAdditionalMetricsToRetainV2MetricDimension | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dimensionName = undefined;
-      this._operator = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dimensionName = value.dimensionName;
-      this._operator = value.operator;
-    }
-  }
-
-  // dimension_name - computed: true, optional: true, required: false
-  private _dimensionName?: string; 
-  public get dimensionName() {
-    return this.getStringAttribute('dimension_name');
-  }
-  public set dimensionName(value: string) {
-    this._dimensionName = value;
-  }
-  public resetDimensionName() {
-    this._dimensionName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionNameInput() {
-    return this._dimensionName;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
+  return iotSecurityProfileBehaviorsMetricDimensionToHclTerraform(struct);
 }
 export interface IotSecurityProfileAdditionalMetricsToRetainV2 {
   /**
@@ -221,7 +112,7 @@ export function iotSecurityProfileAdditionalMetricsToRetainV2ToTerraform(struct?
   return {
     export_metric: cdktn.booleanToTerraform(struct!.exportMetric),
     metric: cdktn.stringToTerraform(struct!.metric),
-    metric_dimension: iotSecurityProfileAdditionalMetricsToRetainV2MetricDimensionToTerraform(struct!.metricDimension),
+    metric_dimension: iotSecurityProfileBehaviorsMetricDimensionToTerraform(struct!.metricDimension),
   }
 }
 
@@ -245,10 +136,10 @@ export function iotSecurityProfileAdditionalMetricsToRetainV2ToHclTerraform(stru
       storageClassType: "string",
     },
     metric_dimension: {
-      value: iotSecurityProfileAdditionalMetricsToRetainV2MetricDimensionToHclTerraform(struct!.metricDimension),
+      value: iotSecurityProfileBehaviorsMetricDimensionToHclTerraform(struct!.metricDimension),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotSecurityProfileAdditionalMetricsToRetainV2MetricDimension",
+      storageClassType: "IotSecurityProfileBehaviorsMetricDimension",
     },
   };
 
@@ -345,7 +236,7 @@ export class IotSecurityProfileAdditionalMetricsToRetainV2OutputReference extend
   }
 
   // metric_dimension - computed: true, optional: true, required: false
-  private _metricDimension = new IotSecurityProfileAdditionalMetricsToRetainV2MetricDimensionOutputReference(this, "metric_dimension");
+  private _metricDimension = new IotSecurityProfileBehaviorsMetricDimensionOutputReference(this, "metric_dimension");
   public get metricDimension() {
     return this._metricDimension;
   }
@@ -356,7 +247,7 @@ export class IotSecurityProfileAdditionalMetricsToRetainV2OutputReference extend
     this._metricDimension.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get metricDimensionInput() {
+  public get metricDimensionInput(): IotSecurityProfileAdditionalMetricsToRetainV2MetricDimension | cdktn.IResolvable | undefined {
     return this._metricDimension.internalValue;
   }
 }

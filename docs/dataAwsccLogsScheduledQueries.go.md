@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLogsScheduledQueries.DataAwsccLogsScheduledQueries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsscheduledqueries"
 
 dataawscclogsscheduledqueries.NewDataAwsccLogsScheduledQueries(scope Construct, id *string, config DataAwsccLogsScheduledQueriesConfig) DataAwsccLogsScheduledQueries
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLogsScheduledQueries.DataAwsccLogsScheduledQueries.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsscheduledqueries"
 
 dataawscclogsscheduledqueries.DataAwsccLogsScheduledQueries_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLogsScheduledQueries.DataAwsccLogsScheduledQueries.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsscheduledqueries"
 
 dataawscclogsscheduledqueries.DataAwsccLogsScheduledQueries_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclogsscheduledqueries.DataAwsccLogsScheduledQueries_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLogsScheduledQueries.DataAwsccLogsScheduledQueries.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsscheduledqueries"
 
 dataawscclogsscheduledqueries.DataAwsccLogsScheduledQueries_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclogsscheduledqueries.DataAwsccLogsScheduledQueries_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLogsScheduledQueries.DataAwsccLogsScheduledQueries.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsscheduledqueries"
 
 dataawscclogsscheduledqueries.DataAwsccLogsScheduledQueries_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLogsScheduledQueries.DataAwsccLogsScheduledQueriesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsscheduledqueries"
 
 &dataawscclogsscheduledqueries.DataAwsccLogsScheduledQueriesConfig {
 	Connection: interface{},

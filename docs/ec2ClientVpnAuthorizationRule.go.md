@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2ClientVpnAuthorizationRule.Ec2ClientVpnAuthorizationRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2clientvpnauthorizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2clientvpnauthorizationrule"
 
 ec2clientvpnauthorizationrule.NewEc2ClientVpnAuthorizationRule(scope Construct, id *string, config Ec2ClientVpnAuthorizationRuleConfig) Ec2ClientVpnAuthorizationRule
 ```
@@ -456,7 +456,7 @@ func ResetDescription()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2ClientVpnAuthorizationRule.Ec2ClientVpnAuthorizationRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2clientvpnauthorizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2clientvpnauthorizationrule"
 
 ec2clientvpnauthorizationrule.Ec2ClientVpnAuthorizationRule_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2ClientVpnAuthorizationRule.Ec2ClientVpnAuthorizationRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2clientvpnauthorizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2clientvpnauthorizationrule"
 
 ec2clientvpnauthorizationrule.Ec2ClientVpnAuthorizationRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ ec2clientvpnauthorizationrule.Ec2ClientVpnAuthorizationRule_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2ClientVpnAuthorizationRule.Ec2ClientVpnAuthorizationRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2clientvpnauthorizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2clientvpnauthorizationrule"
 
 ec2clientvpnauthorizationrule.Ec2ClientVpnAuthorizationRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ ec2clientvpnauthorizationrule.Ec2ClientVpnAuthorizationRule_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2ClientVpnAuthorizationRule.Ec2ClientVpnAuthorizationRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2clientvpnauthorizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2clientvpnauthorizationrule"
 
 ec2clientvpnauthorizationrule.Ec2ClientVpnAuthorizationRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -877,7 +877,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2ClientVpnAuthorizationRule.Ec2ClientVpnAuthorizationRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2clientvpnauthorizationrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2clientvpnauthorizationrule"
 
 &ec2clientvpnauthorizationrule.Ec2ClientVpnAuthorizationRuleConfig {
 	Connection: interface{},

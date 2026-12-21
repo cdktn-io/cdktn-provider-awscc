@@ -149,91 +149,11 @@ export interface FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityW
 }
 
 export function fsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUserToTerraform(struct?: FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUser | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return fsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityUnixUserToTerraform(struct);
 }
-
 
 export function fsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUserToHclTerraform(struct?: FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUser | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUserOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUser | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUser | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+  return fsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityUnixUserToHclTerraform(struct);
 }
 export interface FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentity {
   /**
@@ -264,7 +184,7 @@ export function fsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityTo
   return {
     type: cdktn.stringToTerraform(struct!.type),
     unix_user: fsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityUnixUserToTerraform(struct!.unixUser),
-    windows_user: fsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUserToTerraform(struct!.windowsUser),
+    windows_user: fsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityUnixUserToTerraform(struct!.windowsUser),
   }
 }
 
@@ -288,10 +208,10 @@ export function fsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityTo
       storageClassType: "FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityUnixUser",
     },
     windows_user: {
-      value: fsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUserToHclTerraform(struct!.windowsUser),
+      value: fsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityUnixUserToHclTerraform(struct!.windowsUser),
       isBlock: true,
       type: "struct",
-      storageClassType: "FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUser",
+      storageClassType: "FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityUnixUser",
     },
   };
 
@@ -386,7 +306,7 @@ export class FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityOutpu
   }
 
   // windows_user - computed: true, optional: true, required: false
-  private _windowsUser = new FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUserOutputReference(this, "windows_user");
+  private _windowsUser = new FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityUnixUserOutputReference(this, "windows_user");
   public get windowsUser() {
     return this._windowsUser;
   }
@@ -397,7 +317,7 @@ export class FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityOutpu
     this._windowsUser.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get windowsUserInput() {
+  public get windowsUserInput(): FsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUser | cdktn.IResolvable | undefined {
     return this._windowsUser.internalValue;
   }
 }

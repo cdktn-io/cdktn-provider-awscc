@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediaconnectDestinationEndpoints.DataAwsccMediaconnectDestinationEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectdestinationendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectdestinationendpoints"
 
 dataawsccmediaconnectdestinationendpoints.NewDataAwsccMediaconnectDestinationEndpoints(scope Construct, id *string, config DataAwsccMediaconnectDestinationEndpointsConfig) DataAwsccMediaconnectDestinationEndpoints
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMediaconnectDestinationEndpoints.DataAwsccMediaconnectDestinationEndpoints.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectdestinationendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectdestinationendpoints"
 
 dataawsccmediaconnectdestinationendpoints.DataAwsccMediaconnectDestinationEndpoints_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMediaconnectDestinationEndpoints.DataAwsccMediaconnectDestinationEndpoints.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectdestinationendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectdestinationendpoints"
 
 dataawsccmediaconnectdestinationendpoints.DataAwsccMediaconnectDestinationEndpoints_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmediaconnectdestinationendpoints.DataAwsccMediaconnectDestinationEndpoi
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMediaconnectDestinationEndpoints.DataAwsccMediaconnectDestinationEndpoints.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectdestinationendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectdestinationendpoints"
 
 dataawsccmediaconnectdestinationendpoints.DataAwsccMediaconnectDestinationEndpoints_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmediaconnectdestinationendpoints.DataAwsccMediaconnectDestinationEndpoi
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMediaconnectDestinationEndpoints.DataAwsccMediaconnectDestinationEndpoints.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectdestinationendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectdestinationendpoints"
 
 dataawsccmediaconnectdestinationendpoints.DataAwsccMediaconnectDestinationEndpoints_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMediaconnectDestinationEndpoints.DataAwsccMediaconnectDestinationEndpointsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmediaconnectdestinationendpoints"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/dataawsccmediaconnectdestinationendpoints"
 
 &dataawsccmediaconnectdestinationendpoints.DataAwsccMediaconnectDestinationEndpointsConfig {
 	Connection: interface{},

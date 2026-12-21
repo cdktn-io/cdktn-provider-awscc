@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigStoredQuery.DataAwsccConfigStoredQuery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigstoredquery"
 
 dataawsccconfigstoredquery.NewDataAwsccConfigStoredQuery(scope Construct, id *string, config DataAwsccConfigStoredQueryConfig) DataAwsccConfigStoredQuery
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConfigStoredQuery.DataAwsccConfigStoredQuery.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigstoredquery"
 
 dataawsccconfigstoredquery.DataAwsccConfigStoredQuery_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConfigStoredQuery.DataAwsccConfigStoredQuery.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigstoredquery"
 
 dataawsccconfigstoredquery.DataAwsccConfigStoredQuery_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconfigstoredquery.DataAwsccConfigStoredQuery_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConfigStoredQuery.DataAwsccConfigStoredQuery.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigstoredquery"
 
 dataawsccconfigstoredquery.DataAwsccConfigStoredQuery_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconfigstoredquery.DataAwsccConfigStoredQuery_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConfigStoredQuery.DataAwsccConfigStoredQuery.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigstoredquery"
 
 dataawsccconfigstoredquery.DataAwsccConfigStoredQuery_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigStoredQuery.DataAwsccConfigStoredQueryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigstoredquery"
 
 &dataawsccconfigstoredquery.DataAwsccConfigStoredQueryConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigStoredQuery.DataAwsccConfigStoredQueryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigstoredquery"
 
 &dataawsccconfigstoredquery.DataAwsccConfigStoredQueryTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigstor
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigStoredQuery.DataAwsccConfigStoredQueryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigstoredquery"
 
 dataawsccconfigstoredquery.NewDataAwsccConfigStoredQueryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConfigStoredQueryTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigStoredQuery.DataAwsccConfigStoredQueryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigstoredquery"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigstoredquery"
 
 dataawsccconfigstoredquery.NewDataAwsccConfigStoredQueryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConfigStoredQueryTagsOutputReference
 ```

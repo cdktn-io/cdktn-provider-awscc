@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.NewDataAwsccElasticacheGlobalReplicationGroup(scope Construct, id *string, config DataAwsccElasticacheGlobalReplicationGroupConfig) DataAwsccElasticacheGlobalReplicationGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.DataAwsccElasticacheGlobalReplicationGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.DataAwsccElasticacheGlobalReplicationGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccelasticacheglobalreplicationgroup.DataAwsccElasticacheGlobalReplication
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.DataAwsccElasticacheGlobalReplicationGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccelasticacheglobalreplicationgroup.DataAwsccElasticacheGlobalReplication
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.DataAwsccElasticacheGlobalReplicationGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 &dataawsccelasticacheglobalreplicationgroup.DataAwsccElasticacheGlobalReplicationGroupConfig {
 	Connection: interface{},
@@ -897,7 +897,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupMembers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 &dataawsccelasticacheglobalreplicationgroup.DataAwsccElasticacheGlobalReplicationGroupMembers {
 
@@ -910,7 +910,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticach
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 &dataawsccelasticacheglobalreplicationgroup.DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurations {
 
@@ -923,7 +923,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticach
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsReshardingConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 &dataawsccelasticacheglobalreplicationgroup.DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsReshardingConfigurations {
 
@@ -936,7 +936,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticach
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 &dataawsccelasticacheglobalreplicationgroup.DataAwsccElasticacheGlobalReplicationGroupTags {
 
@@ -951,7 +951,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticach
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupMembersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.NewDataAwsccElasticacheGlobalReplicationGroupMembersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccElasticacheGlobalReplicationGroupMembersList
 ```
@@ -1100,7 +1100,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupMembersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.NewDataAwsccElasticacheGlobalReplicationGroupMembersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccElasticacheGlobalReplicationGroupMembersOutputReference
 ```
@@ -1400,7 +1400,7 @@ func InternalValue() DataAwsccElasticacheGlobalReplicationGroupMembers
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.NewDataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsList
 ```
@@ -1549,7 +1549,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.NewDataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsOutputReference
 ```
@@ -1849,7 +1849,7 @@ func InternalValue() DataAwsccElasticacheGlobalReplicationGroupRegionalConfigura
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsReshardingConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.NewDataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsReshardingConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsReshardingConfigurationsList
 ```
@@ -1998,7 +1998,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsReshardingConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.NewDataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsReshardingConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccElasticacheGlobalReplicationGroupRegionalConfigurationsReshardingConfigurationsOutputReference
 ```
@@ -2287,7 +2287,7 @@ func InternalValue() DataAwsccElasticacheGlobalReplicationGroupRegionalConfigura
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.NewDataAwsccElasticacheGlobalReplicationGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccElasticacheGlobalReplicationGroupTagsList
 ```
@@ -2436,7 +2436,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheGlobalReplicationGroup.DataAwsccElasticacheGlobalReplicationGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelasticacheglobalreplicationgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/dataawsccelasticacheglobalreplicationgroup"
 
 dataawsccelasticacheglobalreplicationgroup.NewDataAwsccElasticacheGlobalReplicationGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccElasticacheGlobalReplicationGroupTagsOutputReference
 ```

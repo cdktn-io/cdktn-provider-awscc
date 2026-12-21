@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasyncagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasyncagent"
 
 datasyncagent.NewDatasyncAgent(scope Construct, id *string, config DatasyncAgentConfig) DatasyncAgent
 ```
@@ -490,7 +490,7 @@ func ResetVpcEndpointId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgent.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasyncagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasyncagent"
 
 datasyncagent.DatasyncAgent_IsConstruct(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgent.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasyncagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasyncagent"
 
 datasyncagent.DatasyncAgent_IsTerraformElement(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ datasyncagent.DatasyncAgent_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgent.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasyncagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasyncagent"
 
 datasyncagent.DatasyncAgent_IsTerraformResource(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ datasyncagent.DatasyncAgent_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgent.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasyncagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasyncagent"
 
 datasyncagent.DatasyncAgent_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -944,7 +944,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasyncagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasyncagent"
 
 &datasyncagent.DatasyncAgentConfig {
 	Connection: interface{},
@@ -1142,7 +1142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgentTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasyncagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasyncagent"
 
 &datasyncagent.DatasyncAgentTags {
 	Key: *string,
@@ -1194,7 +1194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgentTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasyncagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasyncagent"
 
 datasyncagent.NewDatasyncAgentTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DatasyncAgentTagsList
 ```
@@ -1354,7 +1354,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgentTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datasyncagent"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datasync/v3/datasyncagent"
 
 datasyncagent.NewDatasyncAgentTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DatasyncAgentTagsOutputReference
 ```

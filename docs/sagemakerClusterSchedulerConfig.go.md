@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 sagemakerclusterschedulerconfig.NewSagemakerClusterSchedulerConfig(scope Construct, id *string, config SagemakerClusterSchedulerConfigConfig) SagemakerClusterSchedulerConfig
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 sagemakerclusterschedulerconfig.SagemakerClusterSchedulerConfig_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 sagemakerclusterschedulerconfig.SagemakerClusterSchedulerConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ sagemakerclusterschedulerconfig.SagemakerClusterSchedulerConfig_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 sagemakerclusterschedulerconfig.SagemakerClusterSchedulerConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ sagemakerclusterschedulerconfig.SagemakerClusterSchedulerConfig_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 sagemakerclusterschedulerconfig.SagemakerClusterSchedulerConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -940,7 +940,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 &sagemakerclusterschedulerconfig.SagemakerClusterSchedulerConfigConfig {
 	Connection: interface{},
@@ -952,7 +952,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclustersch
 	Provisioners: *[]interface{},
 	ClusterArn: *string,
 	Name: *string,
-	SchedulerConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfigSchedulerConfig,
+	SchedulerConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfigSchedulerConfig,
 	Description: *string,
 	Tags: interface{},
 }
@@ -1122,7 +1122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfigSchedulerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 &sagemakerclusterschedulerconfig.SagemakerClusterSchedulerConfigSchedulerConfig {
 	FairShare: *string,
@@ -1188,7 +1188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfigSchedulerConfigPriorityClasses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 &sagemakerclusterschedulerconfig.SagemakerClusterSchedulerConfigSchedulerConfigPriorityClasses {
 	Name: *string,
@@ -1238,7 +1238,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfigTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 &sagemakerclusterschedulerconfig.SagemakerClusterSchedulerConfigTags {
 	Key: *string,
@@ -1286,7 +1286,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfigSchedulerConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 sagemakerclusterschedulerconfig.NewSagemakerClusterSchedulerConfigSchedulerConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerClusterSchedulerConfigSchedulerConfigOutputReference
 ```
@@ -1635,7 +1635,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfigSchedulerConfigPriorityClassesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 sagemakerclusterschedulerconfig.NewSagemakerClusterSchedulerConfigSchedulerConfigPriorityClassesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerClusterSchedulerConfigSchedulerConfigPriorityClassesList
 ```
@@ -1795,7 +1795,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfigSchedulerConfigPriorityClassesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 sagemakerclusterschedulerconfig.NewSagemakerClusterSchedulerConfigSchedulerConfigPriorityClassesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerClusterSchedulerConfigSchedulerConfigPriorityClassesOutputReference
 ```
@@ -2120,7 +2120,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfigTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 sagemakerclusterschedulerconfig.NewSagemakerClusterSchedulerConfigTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerClusterSchedulerConfigTagsList
 ```
@@ -2280,7 +2280,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerClusterSchedulerConfig.SagemakerClusterSchedulerConfigTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerclusterschedulerconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerclusterschedulerconfig"
 
 sagemakerclusterschedulerconfig.NewSagemakerClusterSchedulerConfigTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerClusterSchedulerConfigTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 dataawsccgluedatacatalogencryptionsettings.NewDataAwsccGlueDataCatalogEncryptionSettings(scope Construct, id *string, config DataAwsccGlueDataCatalogEncryptionSettingsConfig) DataAwsccGlueDataCatalogEncryptionSettings
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettings.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 dataawsccgluedatacatalogencryptionsettings.DataAwsccGlueDataCatalogEncryptionSettings_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettings.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 dataawsccgluedatacatalogencryptionsettings.DataAwsccGlueDataCatalogEncryptionSettings_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgluedatacatalogencryptionsettings.DataAwsccGlueDataCatalogEncryptionSet
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettings.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 dataawsccgluedatacatalogencryptionsettings.DataAwsccGlueDataCatalogEncryptionSettings_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgluedatacatalogencryptionsettings.DataAwsccGlueDataCatalogEncryptionSet
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettings.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 dataawsccgluedatacatalogencryptionsettings.DataAwsccGlueDataCatalogEncryptionSettings_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettingsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 &dataawsccgluedatacatalogencryptionsettings.DataAwsccGlueDataCatalogEncryptionSettingsConfig {
 	Connection: interface{},
@@ -765,7 +765,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 &dataawsccgluedatacatalogencryptionsettings.DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettings {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataca
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsConnectionPasswordEncryption.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 &dataawsccgluedatacatalogencryptionsettings.DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsConnectionPasswordEncryption {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataca
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsEncryptionAtRest.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 &dataawsccgluedatacatalogencryptionsettings.DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsEncryptionAtRest {
 
@@ -806,7 +806,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataca
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsConnectionPasswordEncryptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 dataawsccgluedatacatalogencryptionsettings.NewDataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsConnectionPasswordEncryptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsConnectionPasswordEncryptionOutputReference
 ```
@@ -1077,7 +1077,7 @@ func InternalValue() DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsEncryptionAtRestOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 dataawsccgluedatacatalogencryptionsettings.NewDataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsEncryptionAtRestOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsEncryptionAtRestOutputReference
 ```
@@ -1359,7 +1359,7 @@ func InternalValue() DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDataCatalogEncryptionSettings.DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatacatalogencryptionsettings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatacatalogencryptionsettings"
 
 dataawsccgluedatacatalogencryptionsettings.NewDataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueDataCatalogEncryptionSettingsDataCatalogEncryptionSettingsOutputReference
 ```

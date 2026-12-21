@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProduct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproduct"
 
 apiportalproduct.NewApiportalProduct(scope Construct, id *string, config ApiportalProductConfig) ApiportalProduct
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProduct.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproduct"
 
 apiportalproduct.ApiportalProduct_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProduct.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproduct"
 
 apiportalproduct.ApiportalProduct_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ apiportalproduct.ApiportalProduct_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProduct.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproduct"
 
 apiportalproduct.ApiportalProduct_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ apiportalproduct.ApiportalProduct_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProduct.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproduct"
 
 apiportalproduct.ApiportalProduct_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -903,7 +903,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductApiSelectionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproduct"
 
 &apiportalproduct.ApiportalProductApiSelectionConfiguration {
 	ApiSelectionMode: *string,
@@ -937,7 +937,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproduct"
 
 &apiportalproduct.ApiportalProductConfig {
 	Connection: interface{},
@@ -948,7 +948,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	DisplayName: *string,
-	ApiSelectionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apiportalProduct.ApiportalProductApiSelectionConfiguration,
+	ApiSelectionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3.apiportalProduct.ApiportalProductApiSelectionConfiguration,
 	Description: *string,
 	Tags: interface{},
 }
@@ -1103,7 +1103,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproduct"
 
 &apiportalproduct.ApiportalProductTags {
 	Key: *string,
@@ -1151,7 +1151,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductApiSelectionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproduct"
 
 apiportalproduct.NewApiportalProductApiSelectionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApiportalProductApiSelectionConfigurationOutputReference
 ```
@@ -1429,7 +1429,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproduct"
 
 apiportalproduct.NewApiportalProductTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApiportalProductTagsList
 ```
@@ -1589,7 +1589,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apiportalproduct"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apiportal/v3/apiportalproduct"
 
 apiportalproduct.NewApiportalProductTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApiportalProductTagsOutputReference
 ```

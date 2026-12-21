@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.NewDataAwsccLocationApiKey(scope Construct, id *string, config DataAwsccLocationApiKeyConfig) DataAwsccLocationApiKey
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.DataAwsccLocationApiKey_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.DataAwsccLocationApiKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclocationapikey.DataAwsccLocationApiKey_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKey.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.DataAwsccLocationApiKey_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclocationapikey.DataAwsccLocationApiKey_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.DataAwsccLocationApiKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 &dataawscclocationapikey.DataAwsccLocationApiKeyConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyRestrictions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 &dataawscclocationapikey.DataAwsccLocationApiKeyRestrictions {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationap
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyRestrictionsAllowAndroidApps.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 &dataawscclocationapikey.DataAwsccLocationApiKeyRestrictionsAllowAndroidApps {
 
@@ -901,7 +901,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationap
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyRestrictionsAllowAppleApps.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 &dataawscclocationapikey.DataAwsccLocationApiKeyRestrictionsAllowAppleApps {
 
@@ -914,7 +914,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationap
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 &dataawscclocationapikey.DataAwsccLocationApiKeyTags {
 
@@ -929,7 +929,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationap
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyRestrictionsAllowAndroidAppsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.NewDataAwsccLocationApiKeyRestrictionsAllowAndroidAppsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLocationApiKeyRestrictionsAllowAndroidAppsList
 ```
@@ -1078,7 +1078,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyRestrictionsAllowAndroidAppsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.NewDataAwsccLocationApiKeyRestrictionsAllowAndroidAppsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLocationApiKeyRestrictionsAllowAndroidAppsOutputReference
 ```
@@ -1367,7 +1367,7 @@ func InternalValue() DataAwsccLocationApiKeyRestrictionsAllowAndroidApps
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyRestrictionsAllowAppleAppsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.NewDataAwsccLocationApiKeyRestrictionsAllowAppleAppsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLocationApiKeyRestrictionsAllowAppleAppsList
 ```
@@ -1516,7 +1516,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyRestrictionsAllowAppleAppsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.NewDataAwsccLocationApiKeyRestrictionsAllowAppleAppsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLocationApiKeyRestrictionsAllowAppleAppsOutputReference
 ```
@@ -1794,7 +1794,7 @@ func InternalValue() DataAwsccLocationApiKeyRestrictionsAllowAppleApps
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyRestrictionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.NewDataAwsccLocationApiKeyRestrictionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLocationApiKeyRestrictionsOutputReference
 ```
@@ -2098,7 +2098,7 @@ func InternalValue() DataAwsccLocationApiKeyRestrictions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.NewDataAwsccLocationApiKeyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLocationApiKeyTagsList
 ```
@@ -2247,7 +2247,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationApiKey.DataAwsccLocationApiKeyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationapikey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationapikey"
 
 dataawscclocationapikey.NewDataAwsccLocationApiKeyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLocationApiKeyTagsOutputReference
 ```

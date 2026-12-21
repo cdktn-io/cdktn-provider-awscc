@@ -301,91 +301,11 @@ export interface CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigura
 }
 
 export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfigToTerraform(struct?: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    custom_data_identifiers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.customDataIdentifiers),
-  }
+  return cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerLogsLogRedactionConfigurationCustomEntityConfigToTerraform(struct);
 }
-
 
 export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfigToHclTerraform(struct?: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    custom_data_identifiers: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.customDataIdentifiers),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._customDataIdentifiers !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customDataIdentifiers = this._customDataIdentifiers;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._customDataIdentifiers = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._customDataIdentifiers = value.customDataIdentifiers;
-    }
-  }
-
-  // custom_data_identifiers - computed: true, optional: true, required: false
-  private _customDataIdentifiers?: string[]; 
-  public get customDataIdentifiers() {
-    return cdktn.Fn.tolist(this.getListAttribute('custom_data_identifiers'));
-  }
-  public set customDataIdentifiers(value: string[]) {
-    this._customDataIdentifiers = value;
-  }
-  public resetCustomDataIdentifiers() {
-    this._customDataIdentifiers = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customDataIdentifiersInput() {
-    return this._customDataIdentifiers;
-  }
+  return cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerLogsLogRedactionConfigurationCustomEntityConfigToHclTerraform(struct);
 }
 export interface CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfiguration {
   /**
@@ -399,120 +319,11 @@ export interface CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigura
 }
 
 export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationToTerraform(struct?: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    custom_entity_config: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfigToTerraform(struct!.customEntityConfig),
-    entities_to_redact: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.entitiesToRedact),
-  }
+  return cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerLogsLogRedactionConfigurationToTerraform(struct);
 }
-
 
 export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationToHclTerraform(struct?: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    custom_entity_config: {
-      value: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfigToHclTerraform(struct!.customEntityConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfig",
-    },
-    entities_to_redact: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.entitiesToRedact),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._customEntityConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customEntityConfig = this._customEntityConfig?.internalValue;
-    }
-    if (this._entitiesToRedact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.entitiesToRedact = this._entitiesToRedact;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._customEntityConfig.internalValue = undefined;
-      this._entitiesToRedact = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._customEntityConfig.internalValue = value.customEntityConfig;
-      this._entitiesToRedact = value.entitiesToRedact;
-    }
-  }
-
-  // custom_entity_config - computed: true, optional: true, required: false
-  private _customEntityConfig = new CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfigOutputReference(this, "custom_entity_config");
-  public get customEntityConfig() {
-    return this._customEntityConfig;
-  }
-  public putCustomEntityConfig(value: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationCustomEntityConfig) {
-    this._customEntityConfig.internalValue = value;
-  }
-  public resetCustomEntityConfig() {
-    this._customEntityConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customEntityConfigInput() {
-    return this._customEntityConfig.internalValue;
-  }
-
-  // entities_to_redact - computed: true, optional: true, required: false
-  private _entitiesToRedact?: string[]; 
-  public get entitiesToRedact() {
-    return cdktn.Fn.tolist(this.getListAttribute('entities_to_redact'));
-  }
-  public set entitiesToRedact(value: string[]) {
-    this._entitiesToRedact = value;
-  }
-  public resetEntitiesToRedact() {
-    this._entitiesToRedact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get entitiesToRedactInput() {
-    return this._entitiesToRedact;
-  }
+  return cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerLogsLogRedactionConfigurationToHclTerraform(struct);
 }
 export interface CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogs {
   /**
@@ -534,200 +345,11 @@ export interface CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigura
 }
 
 export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsToTerraform(struct?: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_account_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedAccountIds),
-    filter_pattern: cdktn.stringToTerraform(struct!.filterPattern),
-    log_redaction_configuration: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationToTerraform(struct!.logRedactionConfiguration),
-    log_type: cdktn.stringToTerraform(struct!.logType),
-  }
+  return cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerLogsToTerraform(struct);
 }
-
 
 export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsToHclTerraform(struct?: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_account_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedAccountIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    filter_pattern: {
-      value: cdktn.stringToHclTerraform(struct!.filterPattern),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_redaction_configuration: {
-      value: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationToHclTerraform(struct!.logRedactionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfiguration",
-    },
-    log_type: {
-      value: cdktn.stringToHclTerraform(struct!.logType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedAccountIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedAccountIds = this._allowedAccountIds;
-    }
-    if (this._filterPattern !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterPattern = this._filterPattern;
-    }
-    if (this._logRedactionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logRedactionConfiguration = this._logRedactionConfiguration?.internalValue;
-    }
-    if (this._logType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logType = this._logType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedAccountIds = undefined;
-      this._filterPattern = undefined;
-      this._logRedactionConfiguration.internalValue = undefined;
-      this._logType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedAccountIds = value.allowedAccountIds;
-      this._filterPattern = value.filterPattern;
-      this._logRedactionConfiguration.internalValue = value.logRedactionConfiguration;
-      this._logType = value.logType;
-    }
-  }
-
-  // allowed_account_ids - computed: true, optional: true, required: false
-  private _allowedAccountIds?: string[]; 
-  public get allowedAccountIds() {
-    return this.getListAttribute('allowed_account_ids');
-  }
-  public set allowedAccountIds(value: string[]) {
-    this._allowedAccountIds = value;
-  }
-  public resetAllowedAccountIds() {
-    this._allowedAccountIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedAccountIdsInput() {
-    return this._allowedAccountIds;
-  }
-
-  // filter_pattern - computed: true, optional: true, required: false
-  private _filterPattern?: string; 
-  public get filterPattern() {
-    return this.getStringAttribute('filter_pattern');
-  }
-  public set filterPattern(value: string) {
-    this._filterPattern = value;
-  }
-  public resetFilterPattern() {
-    this._filterPattern = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterPatternInput() {
-    return this._filterPattern;
-  }
-
-  // log_redaction_configuration - computed: true, optional: true, required: false
-  private _logRedactionConfiguration = new CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfigurationOutputReference(this, "log_redaction_configuration");
-  public get logRedactionConfiguration() {
-    return this._logRedactionConfiguration;
-  }
-  public putLogRedactionConfiguration(value: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsLogRedactionConfiguration) {
-    this._logRedactionConfiguration.internalValue = value;
-  }
-  public resetLogRedactionConfiguration() {
-    this._logRedactionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logRedactionConfigurationInput() {
-    return this._logRedactionConfiguration.internalValue;
-  }
-
-  // log_type - computed: true, optional: true, required: false
-  private _logType?: string; 
-  public get logType() {
-    return this.getStringAttribute('log_type');
-  }
-  public set logType(value: string) {
-    this._logType = value;
-  }
-  public resetLogType() {
-    this._logType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logTypeInput() {
-    return this._logType;
-  }
-}
-
-export class CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsList extends cdktn.ComplexList {
-  public internalValue? : CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsOutputReference {
-    return new CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerLogsToHclTerraform(struct);
 }
 export interface CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSize {
   /**
@@ -741,120 +363,11 @@ export interface CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigura
 }
 
 export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSizeToTerraform(struct?: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    unit: cdktn.stringToTerraform(struct!.unit),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSizeToTerraform(struct);
 }
-
 
 export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSizeToHclTerraform(struct?: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    unit: {
-      value: cdktn.stringToHclTerraform(struct!.unit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSize | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._unit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.unit = this._unit;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSize | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._unit = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._unit = value.unit;
-      this._value = value.value;
-    }
-  }
-
-  // unit - computed: true, optional: true, required: false
-  private _unit?: string; 
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-  public set unit(value: string) {
-    this._unit = value;
-  }
-  public resetUnit() {
-    this._unit = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitInput() {
-    return this._unit;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSizeToHclTerraform(struct);
 }
 export interface CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobs {
   /**
@@ -873,8 +386,8 @@ export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurat
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    container_logs: cdktn.listMapper(cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsToTerraform, false)(struct!.containerLogs),
-    max_output_size: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSizeToTerraform(struct!.maxOutputSize),
+    container_logs: cdktn.listMapper(cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerLogsToTerraform, false)(struct!.containerLogs),
+    max_output_size: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSizeToTerraform(struct!.maxOutputSize),
   }
 }
 
@@ -886,16 +399,16 @@ export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurat
   }
   const attrs = {
     container_logs: {
-      value: cdktn.listMapperHcl(cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsToHclTerraform, false)(struct!.containerLogs),
+      value: cdktn.listMapperHcl(cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerLogsToHclTerraform, false)(struct!.containerLogs),
       isBlock: true,
       type: "set",
-      storageClassType: "CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsList",
+      storageClassType: "CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerLogsList",
     },
     max_output_size: {
-      value: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSizeToHclTerraform(struct!.maxOutputSize),
+      value: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSizeToHclTerraform(struct!.maxOutputSize),
       isBlock: true,
       type: "struct",
-      storageClassType: "CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSize",
+      storageClassType: "CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSize",
     },
   };
 
@@ -952,7 +465,7 @@ export class CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfiguration
   }
 
   // container_logs - computed: true, optional: true, required: false
-  private _containerLogs = new CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogsList(this, "container_logs", true);
+  private _containerLogs = new CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerLogsList(this, "container_logs", true);
   public get containerLogs() {
     return this._containerLogs;
   }
@@ -963,12 +476,12 @@ export class CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfiguration
     this._containerLogs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get containerLogsInput() {
+  public get containerLogsInput(): CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsContainerLogs[] | cdktn.IResolvable | undefined {
     return this._containerLogs.internalValue;
   }
 
   // max_output_size - computed: true, optional: true, required: false
-  private _maxOutputSize = new CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSizeOutputReference(this, "max_output_size");
+  private _maxOutputSize = new CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSizeOutputReference(this, "max_output_size");
   public get maxOutputSize() {
     return this._maxOutputSize;
   }
@@ -979,7 +492,7 @@ export class CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfiguration
     this._maxOutputSize.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get maxOutputSizeInput() {
+  public get maxOutputSizeInput(): CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelInferenceJobsMaxOutputSize | cdktn.IResolvable | undefined {
     return this._maxOutputSize.internalValue;
   }
 }
@@ -1525,120 +1038,11 @@ export interface CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigura
 }
 
 export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSizeToTerraform(struct?: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    unit: cdktn.stringToTerraform(struct!.unit),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSizeToTerraform(struct);
 }
-
 
 export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSizeToHclTerraform(struct?: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    unit: {
-      value: cdktn.stringToHclTerraform(struct!.unit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSize | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._unit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.unit = this._unit;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSize | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._unit = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._unit = value.unit;
-      this._value = value.value;
-    }
-  }
-
-  // unit - computed: true, optional: true, required: false
-  private _unit?: string; 
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-  public set unit(value: string) {
-    this._unit = value;
-  }
-  public resetUnit() {
-    this._unit = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitInput() {
-    return this._unit;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSizeToHclTerraform(struct);
 }
 export interface CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModels {
   /**
@@ -1663,7 +1067,7 @@ export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurat
   return {
     container_logs: cdktn.listMapper(cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerLogsToTerraform, false)(struct!.containerLogs),
     container_metrics: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerMetricsToTerraform(struct!.containerMetrics),
-    max_artifact_size: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSizeToTerraform(struct!.maxArtifactSize),
+    max_artifact_size: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSizeToTerraform(struct!.maxArtifactSize),
   }
 }
 
@@ -1687,10 +1091,10 @@ export function cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurat
       storageClassType: "CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsContainerMetrics",
     },
     max_artifact_size: {
-      value: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSizeToHclTerraform(struct!.maxArtifactSize),
+      value: cleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSizeToHclTerraform(struct!.maxArtifactSize),
       isBlock: true,
       type: "struct",
-      storageClassType: "CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSize",
+      storageClassType: "CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSize",
     },
   };
 
@@ -1785,7 +1189,7 @@ export class CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfiguration
   }
 
   // max_artifact_size - computed: true, optional: true, required: false
-  private _maxArtifactSize = new CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSizeOutputReference(this, "max_artifact_size");
+  private _maxArtifactSize = new CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelExportsMaxSizeOutputReference(this, "max_artifact_size");
   public get maxArtifactSize() {
     return this._maxArtifactSize;
   }
@@ -1796,7 +1200,7 @@ export class CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfiguration
     this._maxArtifactSize.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get maxArtifactSizeInput() {
+  public get maxArtifactSizeInput(): CleanroomsmlConfiguredModelAlgorithmAssociationPrivacyConfigurationPoliciesTrainedModelsMaxArtifactSize | cdktn.IResolvable | undefined {
     return this._maxArtifactSize.internalValue;
   }
 }

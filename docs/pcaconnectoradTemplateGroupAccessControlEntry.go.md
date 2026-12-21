@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcaconnectoradTemplateGroupAccessControlEntry.PcaconnectoradTemplateGroupAccessControlEntry.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradtemplategroupaccesscontrolentry"
 
 pcaconnectoradtemplategroupaccesscontrolentry.NewPcaconnectoradTemplateGroupAccessControlEntry(scope Construct, id *string, config PcaconnectoradTemplateGroupAccessControlEntryConfig) PcaconnectoradTemplateGroupAccessControlEntry
 ```
@@ -448,7 +448,7 @@ func PutAccessRights(value PcaconnectoradTemplateGroupAccessControlEntryAccessRi
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.pcaconnectoradTemplateGroupAccessControlEntry.PcaconnectoradTemplateGroupAccessControlEntry.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradtemplategroupaccesscontrolentry"
 
 pcaconnectoradtemplategroupaccesscontrolentry.PcaconnectoradTemplateGroupAccessControlEntry_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.pcaconnectoradTemplateGroupAccessControlEntry.PcaconnectoradTemplateGroupAccessControlEntry.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradtemplategroupaccesscontrolentry"
 
 pcaconnectoradtemplategroupaccesscontrolentry.PcaconnectoradTemplateGroupAccessControlEntry_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ pcaconnectoradtemplategroupaccesscontrolentry.PcaconnectoradTemplateGroupAccessC
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.pcaconnectoradTemplateGroupAccessControlEntry.PcaconnectoradTemplateGroupAccessControlEntry.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradtemplategroupaccesscontrolentry"
 
 pcaconnectoradtemplategroupaccesscontrolentry.PcaconnectoradTemplateGroupAccessControlEntry_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ pcaconnectoradtemplategroupaccesscontrolentry.PcaconnectoradTemplateGroupAccessC
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.pcaconnectoradTemplateGroupAccessControlEntry.PcaconnectoradTemplateGroupAccessControlEntry.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradtemplategroupaccesscontrolentry"
 
 pcaconnectoradtemplategroupaccesscontrolentry.PcaconnectoradTemplateGroupAccessControlEntry_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -836,7 +836,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcaconnectoradTemplateGroupAccessControlEntry.PcaconnectoradTemplateGroupAccessControlEntryAccessRights.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradtemplategroupaccesscontrolentry"
 
 &pcaconnectoradtemplategroupaccesscontrolentry.PcaconnectoradTemplateGroupAccessControlEntryAccessRights {
 	AutoEnroll: *string,
@@ -882,7 +882,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.pcaconnectoradTemplateGroupAccessControlEntry.PcaconnectoradTemplateGroupAccessControlEntryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradtemplategroupaccesscontrolentry"
 
 &pcaconnectoradtemplategroupaccesscontrolentry.PcaconnectoradTemplateGroupAccessControlEntryConfig {
 	Connection: interface{},
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradtempl
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	AccessRights: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.pcaconnectoradTemplateGroupAccessControlEntry.PcaconnectoradTemplateGroupAccessControlEntryAccessRights,
+	AccessRights: github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3.pcaconnectoradTemplateGroupAccessControlEntry.PcaconnectoradTemplateGroupAccessControlEntryAccessRights,
 	GroupDisplayName: *string,
 	GroupSecurityIdentifier: *string,
 	TemplateArn: *string,
@@ -1042,7 +1042,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcaconnectoradTemplateGroupAccessControlEntry.PcaconnectoradTemplateGroupAccessControlEntryAccessRightsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/pcaconnectoradtemplategroupaccesscontrolentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorad/v3/pcaconnectoradtemplategroupaccesscontrolentry"
 
 pcaconnectoradtemplategroupaccesscontrolentry.NewPcaconnectoradTemplateGroupAccessControlEntryAccessRightsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PcaconnectoradTemplateGroupAccessControlEntryAccessRightsOutputReference
 ```

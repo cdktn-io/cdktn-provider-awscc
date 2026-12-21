@@ -389,91 +389,11 @@ export interface RedshiftScheduledActionTargetActionResumeCluster {
 }
 
 export function redshiftScheduledActionTargetActionResumeClusterToTerraform(struct?: RedshiftScheduledActionTargetActionResumeCluster | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cluster_identifier: cdktn.stringToTerraform(struct!.clusterIdentifier),
-  }
+  return redshiftScheduledActionTargetActionPauseClusterToTerraform(struct);
 }
-
 
 export function redshiftScheduledActionTargetActionResumeClusterToHclTerraform(struct?: RedshiftScheduledActionTargetActionResumeCluster | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cluster_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.clusterIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class RedshiftScheduledActionTargetActionResumeClusterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): RedshiftScheduledActionTargetActionResumeCluster | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clusterIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clusterIdentifier = this._clusterIdentifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: RedshiftScheduledActionTargetActionResumeCluster | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clusterIdentifier = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clusterIdentifier = value.clusterIdentifier;
-    }
-  }
-
-  // cluster_identifier - computed: true, optional: true, required: false
-  private _clusterIdentifier?: string; 
-  public get clusterIdentifier() {
-    return this.getStringAttribute('cluster_identifier');
-  }
-  public set clusterIdentifier(value: string) {
-    this._clusterIdentifier = value;
-  }
-  public resetClusterIdentifier() {
-    this._clusterIdentifier = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clusterIdentifierInput() {
-    return this._clusterIdentifier;
-  }
+  return redshiftScheduledActionTargetActionPauseClusterToHclTerraform(struct);
 }
 export interface RedshiftScheduledActionTargetAction {
   /**
@@ -504,7 +424,7 @@ export function redshiftScheduledActionTargetActionToTerraform(struct?: Redshift
   return {
     pause_cluster: redshiftScheduledActionTargetActionPauseClusterToTerraform(struct!.pauseCluster),
     resize_cluster: redshiftScheduledActionTargetActionResizeClusterToTerraform(struct!.resizeCluster),
-    resume_cluster: redshiftScheduledActionTargetActionResumeClusterToTerraform(struct!.resumeCluster),
+    resume_cluster: redshiftScheduledActionTargetActionPauseClusterToTerraform(struct!.resumeCluster),
   }
 }
 
@@ -528,10 +448,10 @@ export function redshiftScheduledActionTargetActionToHclTerraform(struct?: Redsh
       storageClassType: "RedshiftScheduledActionTargetActionResizeCluster",
     },
     resume_cluster: {
-      value: redshiftScheduledActionTargetActionResumeClusterToHclTerraform(struct!.resumeCluster),
+      value: redshiftScheduledActionTargetActionPauseClusterToHclTerraform(struct!.resumeCluster),
       isBlock: true,
       type: "struct",
-      storageClassType: "RedshiftScheduledActionTargetActionResumeCluster",
+      storageClassType: "RedshiftScheduledActionTargetActionPauseCluster",
     },
   };
 
@@ -626,7 +546,7 @@ export class RedshiftScheduledActionTargetActionOutputReference extends cdktn.Co
   }
 
   // resume_cluster - computed: true, optional: true, required: false
-  private _resumeCluster = new RedshiftScheduledActionTargetActionResumeClusterOutputReference(this, "resume_cluster");
+  private _resumeCluster = new RedshiftScheduledActionTargetActionPauseClusterOutputReference(this, "resume_cluster");
   public get resumeCluster() {
     return this._resumeCluster;
   }
@@ -637,7 +557,7 @@ export class RedshiftScheduledActionTargetActionOutputReference extends cdktn.Co
     this._resumeCluster.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resumeClusterInput() {
+  public get resumeClusterInput(): RedshiftScheduledActionTargetActionResumeCluster | cdktn.IResolvable | undefined {
     return this._resumeCluster.internalValue;
   }
 }

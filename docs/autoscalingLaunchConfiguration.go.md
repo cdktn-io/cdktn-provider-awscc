@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 autoscalinglaunchconfiguration.NewAutoscalingLaunchConfiguration(scope Construct, id *string, config AutoscalingLaunchConfigurationConfig) AutoscalingLaunchConfiguration
 ```
@@ -580,7 +580,7 @@ func ResetUserData()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 autoscalinglaunchconfiguration.AutoscalingLaunchConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -612,7 +612,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 autoscalinglaunchconfiguration.AutoscalingLaunchConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -626,7 +626,7 @@ autoscalinglaunchconfiguration.AutoscalingLaunchConfiguration_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 autoscalinglaunchconfiguration.AutoscalingLaunchConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -640,7 +640,7 @@ autoscalinglaunchconfiguration.AutoscalingLaunchConfiguration_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 autoscalinglaunchconfiguration.AutoscalingLaunchConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1298,11 +1298,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationBlockDeviceMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 &autoscalinglaunchconfiguration.AutoscalingLaunchConfigurationBlockDeviceMappings {
 	DeviceName: *string,
-	Ebs: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationBlockDeviceMappingsEbs,
+	Ebs: github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationBlockDeviceMappingsEbs,
 	NoDevice: interface{},
 	VirtualName: *string,
 }
@@ -1380,7 +1380,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationBlockDeviceMappingsEbs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 &autoscalinglaunchconfiguration.AutoscalingLaunchConfigurationBlockDeviceMappingsEbs {
 	DeleteOnTermination: interface{},
@@ -1510,7 +1510,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 &autoscalinglaunchconfiguration.AutoscalingLaunchConfigurationConfig {
 	Connection: interface{},
@@ -1533,7 +1533,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchco
 	KernelId: *string,
 	KeyName: *string,
 	LaunchConfigurationName: *string,
-	MetadataOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationMetadataOptions,
+	MetadataOptions: github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationMetadataOptions,
 	PlacementTenancy: *string,
 	RamDiskId: *string,
 	SecurityGroups: *[]*string,
@@ -1918,7 +1918,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationMetadataOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 &autoscalinglaunchconfiguration.AutoscalingLaunchConfigurationMetadataOptions {
 	HttpEndpoint: *string,
@@ -1986,7 +1986,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationBlockDeviceMappingsEbsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 autoscalinglaunchconfiguration.NewAutoscalingLaunchConfigurationBlockDeviceMappingsEbsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AutoscalingLaunchConfigurationBlockDeviceMappingsEbsOutputReference
 ```
@@ -2438,7 +2438,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationBlockDeviceMappingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 autoscalinglaunchconfiguration.NewAutoscalingLaunchConfigurationBlockDeviceMappingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AutoscalingLaunchConfigurationBlockDeviceMappingsList
 ```
@@ -2598,7 +2598,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationBlockDeviceMappingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 autoscalinglaunchconfiguration.NewAutoscalingLaunchConfigurationBlockDeviceMappingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AutoscalingLaunchConfigurationBlockDeviceMappingsOutputReference
 ```
@@ -2994,7 +2994,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.autoscalingLaunchConfiguration.AutoscalingLaunchConfigurationMetadataOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/autoscalinglaunchconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/autoscaling/v3/autoscalinglaunchconfiguration"
 
 autoscalinglaunchconfiguration.NewAutoscalingLaunchConfigurationMetadataOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AutoscalingLaunchConfigurationMetadataOptionsOutputReference
 ```

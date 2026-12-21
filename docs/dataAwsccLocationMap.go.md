@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationMap.DataAwsccLocationMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationmap"
 
 dataawscclocationmap.NewDataAwsccLocationMap(scope Construct, id *string, config DataAwsccLocationMapConfig) DataAwsccLocationMap
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLocationMap.DataAwsccLocationMap.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationmap"
 
 dataawscclocationmap.DataAwsccLocationMap_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLocationMap.DataAwsccLocationMap.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationmap"
 
 dataawscclocationmap.DataAwsccLocationMap_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclocationmap.DataAwsccLocationMap_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLocationMap.DataAwsccLocationMap.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationmap"
 
 dataawscclocationmap.DataAwsccLocationMap_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclocationmap.DataAwsccLocationMap_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLocationMap.DataAwsccLocationMap.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationmap"
 
 dataawscclocationmap.DataAwsccLocationMap_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationMap.DataAwsccLocationMapConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationmap"
 
 &dataawscclocationmap.DataAwsccLocationMapConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationMap.DataAwsccLocationMapConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationmap"
 
 &dataawscclocationmap.DataAwsccLocationMapConfiguration {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationma
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationMap.DataAwsccLocationMapTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationmap"
 
 &dataawscclocationmap.DataAwsccLocationMapTags {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationma
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationMap.DataAwsccLocationMapConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationmap"
 
 dataawscclocationmap.NewDataAwsccLocationMapConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccLocationMapConfigurationOutputReference
 ```
@@ -1152,7 +1152,7 @@ func InternalValue() DataAwsccLocationMapConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationMap.DataAwsccLocationMapTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationmap"
 
 dataawscclocationmap.NewDataAwsccLocationMapTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLocationMapTagsList
 ```
@@ -1301,7 +1301,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationMap.DataAwsccLocationMapTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationmap"
 
 dataawscclocationmap.NewDataAwsccLocationMapTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLocationMapTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDetectiveGraphs.DataAwsccDetectiveGraphs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivegraphs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivegraphs"
 
 dataawsccdetectivegraphs.NewDataAwsccDetectiveGraphs(scope Construct, id *string, config DataAwsccDetectiveGraphsConfig) DataAwsccDetectiveGraphs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDetectiveGraphs.DataAwsccDetectiveGraphs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivegraphs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivegraphs"
 
 dataawsccdetectivegraphs.DataAwsccDetectiveGraphs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDetectiveGraphs.DataAwsccDetectiveGraphs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivegraphs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivegraphs"
 
 dataawsccdetectivegraphs.DataAwsccDetectiveGraphs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdetectivegraphs.DataAwsccDetectiveGraphs_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDetectiveGraphs.DataAwsccDetectiveGraphs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivegraphs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivegraphs"
 
 dataawsccdetectivegraphs.DataAwsccDetectiveGraphs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdetectivegraphs.DataAwsccDetectiveGraphs_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDetectiveGraphs.DataAwsccDetectiveGraphs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivegraphs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivegraphs"
 
 dataawsccdetectivegraphs.DataAwsccDetectiveGraphs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDetectiveGraphs.DataAwsccDetectiveGraphsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdetectivegraphs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/detective/v3/dataawsccdetectivegraphs"
 
 &dataawsccdetectivegraphs.DataAwsccDetectiveGraphsConfig {
 	Connection: interface{},

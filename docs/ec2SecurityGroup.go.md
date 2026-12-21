@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 ec2securitygroup.NewEc2SecurityGroup(scope Construct, id *string, config Ec2SecurityGroupConfig) Ec2SecurityGroup
 ```
@@ -509,7 +509,7 @@ func ResetVpcId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 ec2securitygroup.Ec2SecurityGroup_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 ec2securitygroup.Ec2SecurityGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ ec2securitygroup.Ec2SecurityGroup_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 ec2securitygroup.Ec2SecurityGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ ec2securitygroup.Ec2SecurityGroup_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 ec2securitygroup.Ec2SecurityGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -963,7 +963,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 &ec2securitygroup.Ec2SecurityGroupConfig {
 	Connection: interface{},
@@ -1165,7 +1165,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroupSecurityGroupEgress.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 &ec2securitygroup.Ec2SecurityGroupSecurityGroupEgress {
 	CidrIp: *string,
@@ -1295,7 +1295,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroupSecurityGroupIngress.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 &ec2securitygroup.Ec2SecurityGroupSecurityGroupIngress {
 	CidrIp: *string,
@@ -1453,7 +1453,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 &ec2securitygroup.Ec2SecurityGroupTags {
 	Key: *string,
@@ -1501,7 +1501,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroupSecurityGroupEgressList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 ec2securitygroup.NewEc2SecurityGroupSecurityGroupEgressList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2SecurityGroupSecurityGroupEgressList
 ```
@@ -1661,7 +1661,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroupSecurityGroupEgressOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 ec2securitygroup.NewEc2SecurityGroupSecurityGroupEgressOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2SecurityGroupSecurityGroupEgressOutputReference
 ```
@@ -2160,7 +2160,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroupSecurityGroupIngressList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 ec2securitygroup.NewEc2SecurityGroupSecurityGroupIngressList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2SecurityGroupSecurityGroupIngressList
 ```
@@ -2320,7 +2320,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroupSecurityGroupIngressOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 ec2securitygroup.NewEc2SecurityGroupSecurityGroupIngressOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2SecurityGroupSecurityGroupIngressOutputReference
 ```
@@ -2877,7 +2877,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 ec2securitygroup.NewEc2SecurityGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2SecurityGroupTagsList
 ```
@@ -3037,7 +3037,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2SecurityGroup.Ec2SecurityGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2securitygroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2securitygroup"
 
 ec2securitygroup.NewEc2SecurityGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2SecurityGroupTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.NewRdsDbCluster(scope Construct, id *string, config RdsDbClusterConfig) RdsDbCluster
 ```
@@ -934,7 +934,7 @@ func ResetWithExpressConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.RdsDbCluster_IsConstruct(x interface{}) *bool
 ```
@@ -966,7 +966,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.RdsDbCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -980,7 +980,7 @@ rdsdbcluster.RdsDbCluster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbCluster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.RdsDbCluster_IsTerraformResource(x interface{}) *bool
 ```
@@ -994,7 +994,7 @@ rdsdbcluster.RdsDbCluster_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.RdsDbCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -2664,7 +2664,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterAssociatedRoles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 &rdsdbcluster.RdsDbClusterAssociatedRoles {
 	FeatureName: *string,
@@ -2716,7 +2716,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 &rdsdbcluster.RdsDbClusterConfig {
 	Connection: interface{},
@@ -2762,7 +2762,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
 	MasterUserAuthenticationType: *string,
 	MasterUsername: *string,
 	MasterUserPassword: *string,
-	MasterUserSecret: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rdsDbCluster.RdsDbClusterMasterUserSecret,
+	MasterUserSecret: github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3.rdsDbCluster.RdsDbClusterMasterUserSecret,
 	MonitoringInterval: *f64,
 	MonitoringRoleArn: *string,
 	NetworkType: *string,
@@ -2776,8 +2776,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
 	ReplicationSourceIdentifier: *string,
 	RestoreToTime: *string,
 	RestoreType: *string,
-	ScalingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rdsDbCluster.RdsDbClusterScalingConfiguration,
-	ServerlessV2ScalingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rdsDbCluster.RdsDbClusterServerlessV2ScalingConfiguration,
+	ScalingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3.rdsDbCluster.RdsDbClusterScalingConfiguration,
+	ServerlessV2ScalingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3.rdsDbCluster.RdsDbClusterServerlessV2ScalingConfiguration,
 	SnapshotIdentifier: *string,
 	SourceDbClusterIdentifier: *string,
 	SourceDbClusterResourceId: *string,
@@ -4153,7 +4153,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 &rdsdbcluster.RdsDbClusterEndpoint {
 
@@ -4166,7 +4166,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterMasterUserSecret.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 &rdsdbcluster.RdsDbClusterMasterUserSecret {
 	KmsKeyId: *string,
@@ -4200,7 +4200,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterReadEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 &rdsdbcluster.RdsDbClusterReadEndpoint {
 
@@ -4213,7 +4213,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterScalingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 &rdsdbcluster.RdsDbClusterScalingConfiguration {
 	AutoPause: interface{},
@@ -4348,7 +4348,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterServerlessV2ScalingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 &rdsdbcluster.RdsDbClusterServerlessV2ScalingConfiguration {
 	MaxCapacity: *f64,
@@ -4422,7 +4422,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 &rdsdbcluster.RdsDbClusterTags {
 	Key: *string,
@@ -4478,7 +4478,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterAssociatedRolesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.NewRdsDbClusterAssociatedRolesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsDbClusterAssociatedRolesList
 ```
@@ -4638,7 +4638,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterAssociatedRolesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.NewRdsDbClusterAssociatedRolesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsDbClusterAssociatedRolesOutputReference
 ```
@@ -4963,7 +4963,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.NewRdsDbClusterEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RdsDbClusterEndpointOutputReference
 ```
@@ -5234,7 +5234,7 @@ func InternalValue() RdsDbClusterEndpoint
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterMasterUserSecretOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.NewRdsDbClusterMasterUserSecretOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RdsDbClusterMasterUserSecretOutputReference
 ```
@@ -5523,7 +5523,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterReadEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.NewRdsDbClusterReadEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RdsDbClusterReadEndpointOutputReference
 ```
@@ -5783,7 +5783,7 @@ func InternalValue() RdsDbClusterReadEndpoint
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterScalingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.NewRdsDbClusterScalingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RdsDbClusterScalingConfigurationOutputReference
 ```
@@ -6206,7 +6206,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterServerlessV2ScalingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.NewRdsDbClusterServerlessV2ScalingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RdsDbClusterServerlessV2ScalingConfigurationOutputReference
 ```
@@ -6542,7 +6542,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.NewRdsDbClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsDbClusterTagsList
 ```
@@ -6702,7 +6702,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbCluster.RdsDbClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsdbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdbcluster"
 
 rdsdbcluster.NewRdsDbClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsDbClusterTagsOutputReference
 ```

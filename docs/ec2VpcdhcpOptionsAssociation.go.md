@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpcdhcpOptionsAssociation.Ec2VpcdhcpOptionsAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcdhcpoptionsassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcdhcpoptionsassociation"
 
 ec2vpcdhcpoptionsassociation.NewEc2VpcdhcpOptionsAssociation(scope Construct, id *string, config Ec2VpcdhcpOptionsAssociationConfig) Ec2VpcdhcpOptionsAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2VpcdhcpOptionsAssociation.Ec2VpcdhcpOptionsAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcdhcpoptionsassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcdhcpoptionsassociation"
 
 ec2vpcdhcpoptionsassociation.Ec2VpcdhcpOptionsAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2VpcdhcpOptionsAssociation.Ec2VpcdhcpOptionsAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcdhcpoptionsassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcdhcpoptionsassociation"
 
 ec2vpcdhcpoptionsassociation.Ec2VpcdhcpOptionsAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ ec2vpcdhcpoptionsassociation.Ec2VpcdhcpOptionsAssociation_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2VpcdhcpOptionsAssociation.Ec2VpcdhcpOptionsAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcdhcpoptionsassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcdhcpoptionsassociation"
 
 ec2vpcdhcpoptionsassociation.Ec2VpcdhcpOptionsAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ec2vpcdhcpoptionsassociation.Ec2VpcdhcpOptionsAssociation_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2VpcdhcpOptionsAssociation.Ec2VpcdhcpOptionsAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcdhcpoptionsassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcdhcpoptionsassociation"
 
 ec2vpcdhcpoptionsassociation.Ec2VpcdhcpOptionsAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -779,7 +779,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpcdhcpOptionsAssociation.Ec2VpcdhcpOptionsAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcdhcpoptionsassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcdhcpoptionsassociation"
 
 &ec2vpcdhcpoptionsassociation.Ec2VpcdhcpOptionsAssociationConfig {
 	Connection: interface{},

@@ -26,55 +26,11 @@ export interface DataAwsccEventsv2EventSourceConfigurationAwsServiceEventsConfig
 }
 
 export function dataAwsccEventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfigurationToTerraform(struct?: DataAwsccEventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccEventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfigurationToHclTerraform(struct?: DataAwsccEventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // arn - computed: true, optional: false, required: false
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
+  return dataAwsccEventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccEventsv2EventSourceConfigurationAwsServiceEventsConfiguration {
 }
@@ -131,7 +87,7 @@ export class DataAwsccEventsv2EventSourceConfigurationAwsServiceEventsConfigurat
   }
 
   // on_failure_configuration - computed: true, optional: false, required: false
-  private _onFailureConfiguration = new DataAwsccEventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfigurationOutputReference(this, "on_failure_configuration");
+  private _onFailureConfiguration = new DataAwsccEventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationOutputReference(this, "on_failure_configuration");
   public get onFailureConfiguration() {
     return this._onFailureConfiguration;
   }

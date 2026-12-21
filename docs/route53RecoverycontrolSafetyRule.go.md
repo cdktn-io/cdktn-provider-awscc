@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 route53recoverycontrolsafetyrule.NewRoute53RecoverycontrolSafetyRule(scope Construct, id *string, config Route53RecoverycontrolSafetyRuleConfig) Route53RecoverycontrolSafetyRule
 ```
@@ -529,7 +529,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 route53recoverycontrolsafetyrule.Route53RecoverycontrolSafetyRule_IsConstruct(x interface{}) *bool
 ```
@@ -561,7 +561,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 route53recoverycontrolsafetyrule.Route53RecoverycontrolSafetyRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -575,7 +575,7 @@ route53recoverycontrolsafetyrule.Route53RecoverycontrolSafetyRule_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 route53recoverycontrolsafetyrule.Route53RecoverycontrolSafetyRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -589,7 +589,7 @@ route53recoverycontrolsafetyrule.Route53RecoverycontrolSafetyRule_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 route53recoverycontrolsafetyrule.Route53RecoverycontrolSafetyRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -983,7 +983,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleAssertionRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 &route53recoverycontrolsafetyrule.Route53RecoverycontrolSafetyRuleAssertionRule {
 	AssertedControls: *[]*string,
@@ -1037,7 +1037,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 &route53recoverycontrolsafetyrule.Route53RecoverycontrolSafetyRuleConfig {
 	Connection: interface{},
@@ -1047,11 +1047,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycont
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	AssertionRule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleAssertionRule,
+	AssertionRule: github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleAssertionRule,
 	ControlPanelArn: *string,
-	GatingRule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleGatingRule,
+	GatingRule: github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleGatingRule,
 	Name: *string,
-	RuleConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleRuleConfig,
+	RuleConfig: github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleRuleConfig,
 	Tags: interface{},
 }
 ```
@@ -1241,7 +1241,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleGatingRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 &route53recoverycontrolsafetyrule.Route53RecoverycontrolSafetyRuleGatingRule {
 	GatingControls: *[]*string,
@@ -1314,7 +1314,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 &route53recoverycontrolsafetyrule.Route53RecoverycontrolSafetyRuleRuleConfig {
 	Inverted: interface{},
@@ -1382,7 +1382,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 &route53recoverycontrolsafetyrule.Route53RecoverycontrolSafetyRuleTags {
 	Key: *string,
@@ -1430,7 +1430,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleAssertionRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 route53recoverycontrolsafetyrule.NewRoute53RecoverycontrolSafetyRuleAssertionRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Route53RecoverycontrolSafetyRuleAssertionRuleOutputReference
 ```
@@ -1737,7 +1737,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleGatingRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 route53recoverycontrolsafetyrule.NewRoute53RecoverycontrolSafetyRuleGatingRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Route53RecoverycontrolSafetyRuleGatingRuleOutputReference
 ```
@@ -2073,7 +2073,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleRuleConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 route53recoverycontrolsafetyrule.NewRoute53RecoverycontrolSafetyRuleRuleConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Route53RecoverycontrolSafetyRuleRuleConfigOutputReference
 ```
@@ -2409,7 +2409,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 route53recoverycontrolsafetyrule.NewRoute53RecoverycontrolSafetyRuleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Route53RecoverycontrolSafetyRuleTagsList
 ```
@@ -2569,7 +2569,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecoverycontrolSafetyRule.Route53RecoverycontrolSafetyRuleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53recoverycontrolsafetyrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/route53recoverycontrolsafetyrule"
 
 route53recoverycontrolsafetyrule.NewRoute53RecoverycontrolSafetyRuleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Route53RecoverycontrolSafetyRuleTagsOutputReference
 ```

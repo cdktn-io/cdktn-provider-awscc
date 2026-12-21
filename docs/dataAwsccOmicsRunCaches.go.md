@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsRunCaches.DataAwsccOmicsRunCaches.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsruncaches"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsruncaches"
 
 dataawsccomicsruncaches.NewDataAwsccOmicsRunCaches(scope Construct, id *string, config DataAwsccOmicsRunCachesConfig) DataAwsccOmicsRunCaches
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOmicsRunCaches.DataAwsccOmicsRunCaches.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsruncaches"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsruncaches"
 
 dataawsccomicsruncaches.DataAwsccOmicsRunCaches_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOmicsRunCaches.DataAwsccOmicsRunCaches.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsruncaches"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsruncaches"
 
 dataawsccomicsruncaches.DataAwsccOmicsRunCaches_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccomicsruncaches.DataAwsccOmicsRunCaches_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOmicsRunCaches.DataAwsccOmicsRunCaches.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsruncaches"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsruncaches"
 
 dataawsccomicsruncaches.DataAwsccOmicsRunCaches_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccomicsruncaches.DataAwsccOmicsRunCaches_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOmicsRunCaches.DataAwsccOmicsRunCaches.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsruncaches"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsruncaches"
 
 dataawsccomicsruncaches.DataAwsccOmicsRunCaches_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsRunCaches.DataAwsccOmicsRunCachesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsruncaches"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsruncaches"
 
 &dataawsccomicsruncaches.DataAwsccOmicsRunCachesConfig {
 	Connection: interface{},

@@ -286,120 +286,11 @@ export interface QuicksightTopicV2DataSetRelationsRight {
 }
 
 export function quicksightTopicV2DataSetRelationsRightToTerraform(struct?: QuicksightTopicV2DataSetRelationsRight | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    column_names: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.columnNames),
-    data_set_arn: cdktn.stringToTerraform(struct!.dataSetArn),
-  }
+  return quicksightTopicV2DataSetRelationsLeftToTerraform(struct);
 }
-
 
 export function quicksightTopicV2DataSetRelationsRightToHclTerraform(struct?: QuicksightTopicV2DataSetRelationsRight | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    column_names: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.columnNames),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    data_set_arn: {
-      value: cdktn.stringToHclTerraform(struct!.dataSetArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightTopicV2DataSetRelationsRightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightTopicV2DataSetRelationsRight | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._columnNames !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.columnNames = this._columnNames;
-    }
-    if (this._dataSetArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSetArn = this._dataSetArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightTopicV2DataSetRelationsRight | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._columnNames = undefined;
-      this._dataSetArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._columnNames = value.columnNames;
-      this._dataSetArn = value.dataSetArn;
-    }
-  }
-
-  // column_names - computed: true, optional: true, required: false
-  private _columnNames?: string[]; 
-  public get columnNames() {
-    return this.getListAttribute('column_names');
-  }
-  public set columnNames(value: string[]) {
-    this._columnNames = value;
-  }
-  public resetColumnNames() {
-    this._columnNames = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get columnNamesInput() {
-    return this._columnNames;
-  }
-
-  // data_set_arn - computed: true, optional: true, required: false
-  private _dataSetArn?: string; 
-  public get dataSetArn() {
-    return this.getStringAttribute('data_set_arn');
-  }
-  public set dataSetArn(value: string) {
-    this._dataSetArn = value;
-  }
-  public resetDataSetArn() {
-    this._dataSetArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSetArnInput() {
-    return this._dataSetArn;
-  }
+  return quicksightTopicV2DataSetRelationsLeftToHclTerraform(struct);
 }
 export interface QuicksightTopicV2DataSetRelations {
   /**
@@ -419,7 +310,7 @@ export function quicksightTopicV2DataSetRelationsToTerraform(struct?: Quicksight
   }
   return {
     left: quicksightTopicV2DataSetRelationsLeftToTerraform(struct!.left),
-    right: quicksightTopicV2DataSetRelationsRightToTerraform(struct!.right),
+    right: quicksightTopicV2DataSetRelationsLeftToTerraform(struct!.right),
   }
 }
 
@@ -437,10 +328,10 @@ export function quicksightTopicV2DataSetRelationsToHclTerraform(struct?: Quicksi
       storageClassType: "QuicksightTopicV2DataSetRelationsLeft",
     },
     right: {
-      value: quicksightTopicV2DataSetRelationsRightToHclTerraform(struct!.right),
+      value: quicksightTopicV2DataSetRelationsLeftToHclTerraform(struct!.right),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightTopicV2DataSetRelationsRight",
+      storageClassType: "QuicksightTopicV2DataSetRelationsLeft",
     },
   };
 
@@ -515,7 +406,7 @@ export class QuicksightTopicV2DataSetRelationsOutputReference extends cdktn.Comp
   }
 
   // right - computed: true, optional: true, required: false
-  private _right = new QuicksightTopicV2DataSetRelationsRightOutputReference(this, "right");
+  private _right = new QuicksightTopicV2DataSetRelationsLeftOutputReference(this, "right");
   public get right() {
     return this._right;
   }
@@ -526,7 +417,7 @@ export class QuicksightTopicV2DataSetRelationsOutputReference extends cdktn.Comp
     this._right.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rightInput() {
+  public get rightInput(): QuicksightTopicV2DataSetRelationsRight | cdktn.IResolvable | undefined {
     return this._right.internalValue;
   }
 }

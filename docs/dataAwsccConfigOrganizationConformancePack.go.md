@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePack.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 dataawsccconfigorganizationconformancepack.NewDataAwsccConfigOrganizationConformancePack(scope Construct, id *string, config DataAwsccConfigOrganizationConformancePackConfig) DataAwsccConfigOrganizationConformancePack
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePack.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 dataawsccconfigorganizationconformancepack.DataAwsccConfigOrganizationConformancePack_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePack.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 dataawsccconfigorganizationconformancepack.DataAwsccConfigOrganizationConformancePack_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconfigorganizationconformancepack.DataAwsccConfigOrganizationConformanc
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePack.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 dataawsccconfigorganizationconformancepack.DataAwsccConfigOrganizationConformancePack_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconfigorganizationconformancepack.DataAwsccConfigOrganizationConformanc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePack.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 dataawsccconfigorganizationconformancepack.DataAwsccConfigOrganizationConformancePack_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePackConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 &dataawsccconfigorganizationconformancepack.DataAwsccConfigOrganizationConformancePackConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePackConformancePackInputParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 &dataawsccconfigorganizationconformancepack.DataAwsccConfigOrganizationConformancePackConformancePackInputParameters {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorga
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePackTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 &dataawsccconfigorganizationconformancepack.DataAwsccConfigOrganizationConformancePackTags {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorga
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePackConformancePackInputParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 dataawsccconfigorganizationconformancepack.NewDataAwsccConfigOrganizationConformancePackConformancePackInputParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConfigOrganizationConformancePackConformancePackInputParametersList
 ```
@@ -1019,7 +1019,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePackConformancePackInputParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 dataawsccconfigorganizationconformancepack.NewDataAwsccConfigOrganizationConformancePackConformancePackInputParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConfigOrganizationConformancePackConformancePackInputParametersOutputReference
 ```
@@ -1308,7 +1308,7 @@ func InternalValue() DataAwsccConfigOrganizationConformancePackConformancePackIn
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePackTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 dataawsccconfigorganizationconformancepack.NewDataAwsccConfigOrganizationConformancePackTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccConfigOrganizationConformancePackTagsList
 ```
@@ -1457,7 +1457,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePack.DataAwsccConfigOrganizationConformancePackTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconfigorganizationconformancepack"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/config/v3/dataawsccconfigorganizationconformancepack"
 
 dataawsccconfigorganizationconformancepack.NewDataAwsccConfigOrganizationConformancePackTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccConfigOrganizationConformancePackTagsOutputReference
 ```

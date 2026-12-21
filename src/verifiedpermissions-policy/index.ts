@@ -164,120 +164,11 @@ export interface VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal {
 }
 
 export function verifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalToTerraform(struct?: VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    entity_id: cdktn.stringToTerraform(struct!.entityId),
-    entity_type: cdktn.stringToTerraform(struct!.entityType),
-  }
+  return verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToTerraform(struct);
 }
-
 
 export function verifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalToHclTerraform(struct?: VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    entity_id: {
-      value: cdktn.stringToHclTerraform(struct!.entityId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    entity_type: {
-      value: cdktn.stringToHclTerraform(struct!.entityType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._entityId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.entityId = this._entityId;
-    }
-    if (this._entityType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.entityType = this._entityType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._entityId = undefined;
-      this._entityType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._entityId = value.entityId;
-      this._entityType = value.entityType;
-    }
-  }
-
-  // entity_id - computed: true, optional: true, required: false
-  private _entityId?: string; 
-  public get entityId() {
-    return this.getStringAttribute('entity_id');
-  }
-  public set entityId(value: string) {
-    this._entityId = value;
-  }
-  public resetEntityId() {
-    this._entityId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get entityIdInput() {
-    return this._entityId;
-  }
-
-  // entity_type - computed: true, optional: true, required: false
-  private _entityType?: string; 
-  public get entityType() {
-    return this.getStringAttribute('entity_type');
-  }
-  public set entityType(value: string) {
-    this._entityType = value;
-  }
-  public resetEntityType() {
-    this._entityType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get entityTypeInput() {
-    return this._entityType;
-  }
+  return verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToHclTerraform(struct);
 }
 export interface VerifiedpermissionsPolicyDefinitionTemplateLinkedResource {
   /**
@@ -428,7 +319,7 @@ export function verifiedpermissionsPolicyDefinitionTemplateLinkedToTerraform(str
   }
   return {
     policy_template_id: cdktn.stringToTerraform(struct!.policyTemplateId),
-    principal: verifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalToTerraform(struct!.principal),
+    principal: verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToTerraform(struct!.principal),
     resource: verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToTerraform(struct!.resource),
   }
 }
@@ -447,10 +338,10 @@ export function verifiedpermissionsPolicyDefinitionTemplateLinkedToHclTerraform(
       storageClassType: "string",
     },
     principal: {
-      value: verifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalToHclTerraform(struct!.principal),
+      value: verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToHclTerraform(struct!.principal),
       isBlock: true,
       type: "struct",
-      storageClassType: "VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal",
+      storageClassType: "VerifiedpermissionsPolicyDefinitionTemplateLinkedResource",
     },
     resource: {
       value: verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToHclTerraform(struct!.resource),
@@ -535,7 +426,7 @@ export class VerifiedpermissionsPolicyDefinitionTemplateLinkedOutputReference ex
   }
 
   // principal - computed: true, optional: true, required: false
-  private _principal = new VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalOutputReference(this, "principal");
+  private _principal = new VerifiedpermissionsPolicyDefinitionTemplateLinkedResourceOutputReference(this, "principal");
   public get principal() {
     return this._principal;
   }
@@ -546,7 +437,7 @@ export class VerifiedpermissionsPolicyDefinitionTemplateLinkedOutputReference ex
     this._principal.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get principalInput() {
+  public get principalInput(): VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal | cdktn.IResolvable | undefined {
     return this._principal.internalValue;
   }
 

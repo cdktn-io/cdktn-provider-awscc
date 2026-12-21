@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentTrigger.DataAwsccDevopsagentTrigger.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagenttrigger"
 
 dataawsccdevopsagenttrigger.NewDataAwsccDevopsagentTrigger(scope Construct, id *string, config DataAwsccDevopsagentTriggerConfig) DataAwsccDevopsagentTrigger
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDevopsagentTrigger.DataAwsccDevopsagentTrigger.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagenttrigger"
 
 dataawsccdevopsagenttrigger.DataAwsccDevopsagentTrigger_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDevopsagentTrigger.DataAwsccDevopsagentTrigger.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagenttrigger"
 
 dataawsccdevopsagenttrigger.DataAwsccDevopsagentTrigger_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdevopsagenttrigger.DataAwsccDevopsagentTrigger_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDevopsagentTrigger.DataAwsccDevopsagentTrigger.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagenttrigger"
 
 dataawsccdevopsagenttrigger.DataAwsccDevopsagentTrigger_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdevopsagenttrigger.DataAwsccDevopsagentTrigger_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDevopsagentTrigger.DataAwsccDevopsagentTrigger.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagenttrigger"
 
 dataawsccdevopsagenttrigger.DataAwsccDevopsagentTrigger_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsagentTrigger.DataAwsccDevopsagentTriggerCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagenttrigger"
 
 &dataawsccdevopsagenttrigger.DataAwsccDevopsagentTriggerCondition {
 
@@ -734,7 +734,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagen
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsagentTrigger.DataAwsccDevopsagentTriggerConditionSchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagenttrigger"
 
 &dataawsccdevopsagenttrigger.DataAwsccDevopsagentTriggerConditionSchedule {
 
@@ -747,7 +747,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagen
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsagentTrigger.DataAwsccDevopsagentTriggerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagenttrigger"
 
 &dataawsccdevopsagenttrigger.DataAwsccDevopsagentTriggerConfig {
 	Connection: interface{},
@@ -870,7 +870,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentTrigger.DataAwsccDevopsagentTriggerConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagenttrigger"
 
 dataawsccdevopsagenttrigger.NewDataAwsccDevopsagentTriggerConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDevopsagentTriggerConditionOutputReference
 ```
@@ -1130,7 +1130,7 @@ func InternalValue() DataAwsccDevopsagentTriggerCondition
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsagentTrigger.DataAwsccDevopsagentTriggerConditionScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/dataawsccdevopsagenttrigger"
 
 dataawsccdevopsagenttrigger.NewDataAwsccDevopsagentTriggerConditionScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDevopsagentTriggerConditionScheduleOutputReference
 ```

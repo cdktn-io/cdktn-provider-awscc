@@ -1149,120 +1149,11 @@ export interface SagemakerAlgorithmTrainingSpecificationSupportedHyperParameters
 }
 
 export function sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecificationToTerraform(struct?: SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_value: cdktn.stringToTerraform(struct!.maxValue),
-    min_value: cdktn.stringToTerraform(struct!.minValue),
-  }
+  return sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeIntegerParameterRangeSpecificationToTerraform(struct);
 }
-
 
 export function sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecificationToHclTerraform(struct?: SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_value: {
-      value: cdktn.stringToHclTerraform(struct!.maxValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    min_value: {
-      value: cdktn.stringToHclTerraform(struct!.minValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecificationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecification | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxValue = this._maxValue;
-    }
-    if (this._minValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minValue = this._minValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecification | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxValue = undefined;
-      this._minValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxValue = value.maxValue;
-      this._minValue = value.minValue;
-    }
-  }
-
-  // max_value - computed: true, optional: true, required: false
-  private _maxValue?: string; 
-  public get maxValue() {
-    return this.getStringAttribute('max_value');
-  }
-  public set maxValue(value: string) {
-    this._maxValue = value;
-  }
-  public resetMaxValue() {
-    this._maxValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxValueInput() {
-    return this._maxValue;
-  }
-
-  // min_value - computed: true, optional: true, required: false
-  private _minValue?: string; 
-  public get minValue() {
-    return this.getStringAttribute('min_value');
-  }
-  public set minValue(value: string) {
-    this._minValue = value;
-  }
-  public resetMinValue() {
-    this._minValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minValueInput() {
-    return this._minValue;
-  }
+  return sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeIntegerParameterRangeSpecificationToHclTerraform(struct);
 }
 export interface SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeIntegerParameterRangeSpecification {
   /**
@@ -1413,7 +1304,7 @@ export function sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersR
   }
   return {
     categorical_parameter_range_specification: sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeCategoricalParameterRangeSpecificationToTerraform(struct!.categoricalParameterRangeSpecification),
-    continuous_parameter_range_specification: sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecificationToTerraform(struct!.continuousParameterRangeSpecification),
+    continuous_parameter_range_specification: sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeIntegerParameterRangeSpecificationToTerraform(struct!.continuousParameterRangeSpecification),
     integer_parameter_range_specification: sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeIntegerParameterRangeSpecificationToTerraform(struct!.integerParameterRangeSpecification),
   }
 }
@@ -1432,10 +1323,10 @@ export function sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersR
       storageClassType: "SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeCategoricalParameterRangeSpecification",
     },
     continuous_parameter_range_specification: {
-      value: sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecificationToHclTerraform(struct!.continuousParameterRangeSpecification),
+      value: sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeIntegerParameterRangeSpecificationToHclTerraform(struct!.continuousParameterRangeSpecification),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecification",
+      storageClassType: "SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeIntegerParameterRangeSpecification",
     },
     integer_parameter_range_specification: {
       value: sagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeIntegerParameterRangeSpecificationToHclTerraform(struct!.integerParameterRangeSpecification),
@@ -1520,7 +1411,7 @@ export class SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRang
   }
 
   // continuous_parameter_range_specification - computed: true, optional: true, required: false
-  private _continuousParameterRangeSpecification = new SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecificationOutputReference(this, "continuous_parameter_range_specification");
+  private _continuousParameterRangeSpecification = new SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeIntegerParameterRangeSpecificationOutputReference(this, "continuous_parameter_range_specification");
   public get continuousParameterRangeSpecification() {
     return this._continuousParameterRangeSpecification;
   }
@@ -1531,7 +1422,7 @@ export class SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRang
     this._continuousParameterRangeSpecification.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get continuousParameterRangeSpecificationInput() {
+  public get continuousParameterRangeSpecificationInput(): SagemakerAlgorithmTrainingSpecificationSupportedHyperParametersRangeContinuousParameterRangeSpecification | cdktn.IResolvable | undefined {
     return this._continuousParameterRangeSpecification.internalValue;
   }
 

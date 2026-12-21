@@ -236,142 +236,11 @@ export interface CloudwatchMetricStreamIncludeFilters {
 }
 
 export function cloudwatchMetricStreamIncludeFiltersToTerraform(struct?: CloudwatchMetricStreamIncludeFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metric_names: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.metricNames),
-    namespace: cdktn.stringToTerraform(struct!.namespace),
-  }
+  return cloudwatchMetricStreamExcludeFiltersToTerraform(struct);
 }
-
 
 export function cloudwatchMetricStreamIncludeFiltersToHclTerraform(struct?: CloudwatchMetricStreamIncludeFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metric_names: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.metricNames),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    namespace: {
-      value: cdktn.stringToHclTerraform(struct!.namespace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchMetricStreamIncludeFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchMetricStreamIncludeFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metricNames !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metricNames = this._metricNames;
-    }
-    if (this._namespace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespace = this._namespace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchMetricStreamIncludeFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._metricNames = undefined;
-      this._namespace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._metricNames = value.metricNames;
-      this._namespace = value.namespace;
-    }
-  }
-
-  // metric_names - computed: true, optional: true, required: false
-  private _metricNames?: string[]; 
-  public get metricNames() {
-    return this.getListAttribute('metric_names');
-  }
-  public set metricNames(value: string[]) {
-    this._metricNames = value;
-  }
-  public resetMetricNames() {
-    this._metricNames = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metricNamesInput() {
-    return this._metricNames;
-  }
-
-  // namespace - computed: true, optional: true, required: false
-  private _namespace?: string; 
-  public get namespace() {
-    return this.getStringAttribute('namespace');
-  }
-  public set namespace(value: string) {
-    this._namespace = value;
-  }
-  public resetNamespace() {
-    this._namespace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespaceInput() {
-    return this._namespace;
-  }
-}
-
-export class CloudwatchMetricStreamIncludeFiltersList extends cdktn.ComplexList {
-  public internalValue? : CloudwatchMetricStreamIncludeFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchMetricStreamIncludeFiltersOutputReference {
-    return new CloudwatchMetricStreamIncludeFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchMetricStreamExcludeFiltersToHclTerraform(struct);
 }
 export interface CloudwatchMetricStreamStatisticsConfigurationsIncludeMetrics {
   /**
@@ -947,7 +816,7 @@ export class CloudwatchMetricStream extends cdktn.TerraformResource {
   }
 
   // include_filters - computed: true, optional: true, required: false
-  private _includeFilters = new CloudwatchMetricStreamIncludeFiltersList(this, "include_filters", false);
+  private _includeFilters = new CloudwatchMetricStreamExcludeFiltersList(this, "include_filters", false);
   public get includeFilters() {
     return this._includeFilters;
   }
@@ -958,7 +827,7 @@ export class CloudwatchMetricStream extends cdktn.TerraformResource {
     this._includeFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get includeFiltersInput() {
+  public get includeFiltersInput(): CloudwatchMetricStreamIncludeFilters[] | cdktn.IResolvable | undefined {
     return this._includeFilters.internalValue;
   }
 
@@ -1076,7 +945,7 @@ export class CloudwatchMetricStream extends cdktn.TerraformResource {
     return {
       exclude_filters: cdktn.listMapper(cloudwatchMetricStreamExcludeFiltersToTerraform, false)(this._excludeFilters.internalValue),
       firehose_arn: cdktn.stringToTerraform(this._firehoseArn),
-      include_filters: cdktn.listMapper(cloudwatchMetricStreamIncludeFiltersToTerraform, false)(this._includeFilters.internalValue),
+      include_filters: cdktn.listMapper(cloudwatchMetricStreamExcludeFiltersToTerraform, false)(this._includeFilters.internalValue),
       include_linked_accounts_metrics: cdktn.booleanToTerraform(this._includeLinkedAccountsMetrics),
       name: cdktn.stringToTerraform(this._name),
       output_format: cdktn.stringToTerraform(this._outputFormat),
@@ -1101,10 +970,10 @@ export class CloudwatchMetricStream extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       include_filters: {
-        value: cdktn.listMapperHcl(cloudwatchMetricStreamIncludeFiltersToHclTerraform, false)(this._includeFilters.internalValue),
+        value: cdktn.listMapperHcl(cloudwatchMetricStreamExcludeFiltersToHclTerraform, false)(this._includeFilters.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "CloudwatchMetricStreamIncludeFiltersList",
+        storageClassType: "CloudwatchMetricStreamExcludeFiltersList",
       },
       include_linked_accounts_metrics: {
         value: cdktn.booleanToHclTerraform(this._includeLinkedAccountsMetrics),

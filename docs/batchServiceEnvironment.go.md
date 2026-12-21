@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchServiceEnvironment.BatchServiceEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchserviceenvironment"
 
 batchserviceenvironment.NewBatchServiceEnvironment(scope Construct, id *string, config BatchServiceEnvironmentConfig) BatchServiceEnvironment
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.batchServiceEnvironment.BatchServiceEnvironment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchserviceenvironment"
 
 batchserviceenvironment.BatchServiceEnvironment_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.batchServiceEnvironment.BatchServiceEnvironment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchserviceenvironment"
 
 batchserviceenvironment.BatchServiceEnvironment_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ batchserviceenvironment.BatchServiceEnvironment_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.batchServiceEnvironment.BatchServiceEnvironment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchserviceenvironment"
 
 batchserviceenvironment.BatchServiceEnvironment_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ batchserviceenvironment.BatchServiceEnvironment_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.batchServiceEnvironment.BatchServiceEnvironment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchserviceenvironment"
 
 batchserviceenvironment.BatchServiceEnvironment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -890,7 +890,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchServiceEnvironment.BatchServiceEnvironmentCapacityLimits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchserviceenvironment"
 
 &batchserviceenvironment.BatchServiceEnvironmentCapacityLimits {
 	CapacityUnit: *string,
@@ -936,7 +936,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.batchServiceEnvironment.BatchServiceEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchserviceenvironment"
 
 &batchserviceenvironment.BatchServiceEnvironmentConfig {
 	Connection: interface{},
@@ -1112,7 +1112,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchServiceEnvironment.BatchServiceEnvironmentCapacityLimitsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchserviceenvironment"
 
 batchserviceenvironment.NewBatchServiceEnvironmentCapacityLimitsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BatchServiceEnvironmentCapacityLimitsList
 ```
@@ -1272,7 +1272,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchServiceEnvironment.BatchServiceEnvironmentCapacityLimitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/batchserviceenvironment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/batchserviceenvironment"
 
 batchserviceenvironment.NewBatchServiceEnvironmentCapacityLimitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BatchServiceEnvironmentCapacityLimitsOutputReference
 ```

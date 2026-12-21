@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendDocumentClassifierEndpoint.ComprehendDocumentClassifierEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/comprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/comprehenddocumentclassifierendpoint"
 
 comprehenddocumentclassifierendpoint.NewComprehendDocumentClassifierEndpoint(scope Construct, id *string, config ComprehendDocumentClassifierEndpointConfig) ComprehendDocumentClassifierEndpoint
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.comprehendDocumentClassifierEndpoint.ComprehendDocumentClassifierEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/comprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/comprehenddocumentclassifierendpoint"
 
 comprehenddocumentclassifierendpoint.ComprehendDocumentClassifierEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.comprehendDocumentClassifierEndpoint.ComprehendDocumentClassifierEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/comprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/comprehenddocumentclassifierendpoint"
 
 comprehenddocumentclassifierendpoint.ComprehendDocumentClassifierEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ comprehenddocumentclassifierendpoint.ComprehendDocumentClassifierEndpoint_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.comprehendDocumentClassifierEndpoint.ComprehendDocumentClassifierEndpoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/comprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/comprehenddocumentclassifierendpoint"
 
 comprehenddocumentclassifierendpoint.ComprehendDocumentClassifierEndpoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ comprehenddocumentclassifierendpoint.ComprehendDocumentClassifierEndpoint_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.comprehendDocumentClassifierEndpoint.ComprehendDocumentClassifierEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/comprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/comprehenddocumentclassifierendpoint"
 
 comprehenddocumentclassifierendpoint.ComprehendDocumentClassifierEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -887,7 +887,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.comprehendDocumentClassifierEndpoint.ComprehendDocumentClassifierEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/comprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/comprehenddocumentclassifierendpoint"
 
 &comprehenddocumentclassifierendpoint.ComprehendDocumentClassifierEndpointConfig {
 	Connection: interface{},
@@ -1055,7 +1055,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.comprehendDocumentClassifierEndpoint.ComprehendDocumentClassifierEndpointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/comprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/comprehenddocumentclassifierendpoint"
 
 &comprehenddocumentclassifierendpoint.ComprehendDocumentClassifierEndpointTags {
 	Key: *string,
@@ -1107,7 +1107,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendDocumentClassifierEndpoint.ComprehendDocumentClassifierEndpointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/comprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/comprehenddocumentclassifierendpoint"
 
 comprehenddocumentclassifierendpoint.NewComprehendDocumentClassifierEndpointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ComprehendDocumentClassifierEndpointTagsList
 ```
@@ -1267,7 +1267,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendDocumentClassifierEndpoint.ComprehendDocumentClassifierEndpointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/comprehenddocumentclassifierendpoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/comprehend/v3/comprehenddocumentclassifierendpoint"
 
 comprehenddocumentclassifierendpoint.NewComprehendDocumentClassifierEndpointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ComprehendDocumentClassifierEndpointTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 dataawsccchimesipmediaapplication.NewDataAwsccChimeSipMediaApplication(scope Construct, id *string, config DataAwsccChimeSipMediaApplicationConfig) DataAwsccChimeSipMediaApplication
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 dataawsccchimesipmediaapplication.DataAwsccChimeSipMediaApplication_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 dataawsccchimesipmediaapplication.DataAwsccChimeSipMediaApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccchimesipmediaapplication.DataAwsccChimeSipMediaApplication_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplication.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 dataawsccchimesipmediaapplication.DataAwsccChimeSipMediaApplication_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccchimesipmediaapplication.DataAwsccChimeSipMediaApplication_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 dataawsccchimesipmediaapplication.DataAwsccChimeSipMediaApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -710,7 +710,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 &dataawsccchimesipmediaapplication.DataAwsccChimeSipMediaApplicationConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplicationEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 &dataawsccchimesipmediaapplication.DataAwsccChimeSipMediaApplicationEndpoints {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipme
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 &dataawsccchimesipmediaapplication.DataAwsccChimeSipMediaApplicationTags {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipme
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplicationEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 dataawsccchimesipmediaapplication.NewDataAwsccChimeSipMediaApplicationEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccChimeSipMediaApplicationEndpointsList
 ```
@@ -1008,7 +1008,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplicationEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 dataawsccchimesipmediaapplication.NewDataAwsccChimeSipMediaApplicationEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccChimeSipMediaApplicationEndpointsOutputReference
 ```
@@ -1286,7 +1286,7 @@ func InternalValue() DataAwsccChimeSipMediaApplicationEndpoints
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 dataawsccchimesipmediaapplication.NewDataAwsccChimeSipMediaApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccChimeSipMediaApplicationTagsList
 ```
@@ -1435,7 +1435,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChimeSipMediaApplication.DataAwsccChimeSipMediaApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchimesipmediaapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/dataawsccchimesipmediaapplication"
 
 dataawsccchimesipmediaapplication.NewDataAwsccChimeSipMediaApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccChimeSipMediaApplicationTagsOutputReference
 ```

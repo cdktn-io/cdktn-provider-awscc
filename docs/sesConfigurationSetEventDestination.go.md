@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.NewSesConfigurationSetEventDestination(scope Construct, id *string, config SesConfigurationSetEventDestinationConfig) SesConfigurationSetEventDestination
 ```
@@ -448,7 +448,7 @@ func PutEventDestination(value SesConfigurationSetEventDestinationEventDestinati
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestination.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.SesConfigurationSetEventDestination_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestination.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.SesConfigurationSetEventDestination_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ sesconfigurationseteventdestination.SesConfigurationSetEventDestination_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestination.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.SesConfigurationSetEventDestination_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ sesconfigurationseteventdestination.SesConfigurationSetEventDestination_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestination.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.SesConfigurationSetEventDestination_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -803,7 +803,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 &sesconfigurationseteventdestination.SesConfigurationSetEventDestinationConfig {
 	Connection: interface{},
@@ -814,7 +814,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationset
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ConfigurationSetName: *string,
-	EventDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestination,
+	EventDestination: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestination,
 }
 ```
 
@@ -937,16 +937,16 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 &sesconfigurationseteventdestination.SesConfigurationSetEventDestinationEventDestination {
 	MatchingEventTypes: *[]*string,
-	CloudwatchDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationCloudwatchDestination,
+	CloudwatchDestination: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationCloudwatchDestination,
 	Enabled: interface{},
-	EventBridgeDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationEventBridgeDestination,
-	KinesisFirehoseDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestination,
+	EventBridgeDestination: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationEventBridgeDestination,
+	KinesisFirehoseDestination: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestination,
 	Name: *string,
-	SnsDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationSnsDestination,
+	SnsDestination: github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationSnsDestination,
 }
 ```
 
@@ -1069,7 +1069,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationCloudwatchDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 &sesconfigurationseteventdestination.SesConfigurationSetEventDestinationEventDestinationCloudwatchDestination {
 	DimensionConfigurations: interface{},
@@ -1103,7 +1103,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 &sesconfigurationseteventdestination.SesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurations {
 	DefaultDimensionValue: *string,
@@ -1171,7 +1171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationEventBridgeDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 &sesconfigurationseteventdestination.SesConfigurationSetEventDestinationEventDestinationEventBridgeDestination {
 	EventBusArn: *string,
@@ -1203,7 +1203,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 &sesconfigurationseteventdestination.SesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestination {
 	DeliveryStreamArn: *string,
@@ -1253,7 +1253,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationSnsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 &sesconfigurationseteventdestination.SesConfigurationSetEventDestinationEventDestinationSnsDestination {
 	TopicArn: *string,
@@ -1287,7 +1287,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.NewSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsList
 ```
@@ -1447,7 +1447,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.NewSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationDimensionConfigurationsOutputReference
 ```
@@ -1801,7 +1801,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.NewSesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetEventDestinationEventDestinationCloudwatchDestinationOutputReference
 ```
@@ -2092,7 +2092,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationEventBridgeDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.NewSesConfigurationSetEventDestinationEventDestinationEventBridgeDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetEventDestinationEventDestinationEventBridgeDestinationOutputReference
 ```
@@ -2370,7 +2370,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.NewSesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetEventDestinationEventDestinationKinesisFirehoseDestinationOutputReference
 ```
@@ -2677,7 +2677,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.NewSesConfigurationSetEventDestinationEventDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetEventDestinationEventDestinationOutputReference
 ```
@@ -3174,7 +3174,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSetEventDestination.SesConfigurationSetEventDestinationEventDestinationSnsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesconfigurationseteventdestination"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesconfigurationseteventdestination"
 
 sesconfigurationseteventdestination.NewSesConfigurationSetEventDestinationEventDestinationSnsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SesConfigurationSetEventDestinationEventDestinationSnsDestinationOutputReference
 ```

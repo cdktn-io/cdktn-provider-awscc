@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3VectorsVectorBucket.DataAwsccS3VectorsVectorBucket.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsvectorbucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsvectorbucket"
 
 dataawsccs3vectorsvectorbucket.NewDataAwsccS3VectorsVectorBucket(scope Construct, id *string, config DataAwsccS3VectorsVectorBucketConfig) DataAwsccS3VectorsVectorBucket
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3VectorsVectorBucket.DataAwsccS3VectorsVectorBucket.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsvectorbucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsvectorbucket"
 
 dataawsccs3vectorsvectorbucket.DataAwsccS3VectorsVectorBucket_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3VectorsVectorBucket.DataAwsccS3VectorsVectorBucket.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsvectorbucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsvectorbucket"
 
 dataawsccs3vectorsvectorbucket.DataAwsccS3VectorsVectorBucket_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3vectorsvectorbucket.DataAwsccS3VectorsVectorBucket_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3VectorsVectorBucket.DataAwsccS3VectorsVectorBucket.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsvectorbucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsvectorbucket"
 
 dataawsccs3vectorsvectorbucket.DataAwsccS3VectorsVectorBucket_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3vectorsvectorbucket.DataAwsccS3VectorsVectorBucket_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3VectorsVectorBucket.DataAwsccS3VectorsVectorBucket.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsvectorbucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsvectorbucket"
 
 dataawsccs3vectorsvectorbucket.DataAwsccS3VectorsVectorBucket_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3VectorsVectorBucket.DataAwsccS3VectorsVectorBucketConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsvectorbucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsvectorbucket"
 
 &dataawsccs3vectorsvectorbucket.DataAwsccS3VectorsVectorBucketConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3VectorsVectorBucket.DataAwsccS3VectorsVectorBucketEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsvectorbucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsvectorbucket"
 
 &dataawsccs3vectorsvectorbucket.DataAwsccS3VectorsVectorBucketEncryptionConfiguration {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsv
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3VectorsVectorBucket.DataAwsccS3VectorsVectorBucketTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsvectorbucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsvectorbucket"
 
 &dataawsccs3vectorsvectorbucket.DataAwsccS3VectorsVectorBucketTags {
 
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsv
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3VectorsVectorBucket.DataAwsccS3VectorsVectorBucketEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsvectorbucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsvectorbucket"
 
 dataawsccs3vectorsvectorbucket.NewDataAwsccS3VectorsVectorBucketEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3VectorsVectorBucketEncryptionConfigurationOutputReference
 ```
@@ -1097,7 +1097,7 @@ func InternalValue() DataAwsccS3VectorsVectorBucketEncryptionConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3VectorsVectorBucket.DataAwsccS3VectorsVectorBucketTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsvectorbucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsvectorbucket"
 
 dataawsccs3vectorsvectorbucket.NewDataAwsccS3VectorsVectorBucketTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccS3VectorsVectorBucketTagsList
 ```
@@ -1246,7 +1246,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3VectorsVectorBucket.DataAwsccS3VectorsVectorBucketTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3vectorsvectorbucket"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3vectors/v3/dataawsccs3vectorsvectorbucket"
 
 dataawsccs3vectorsvectorbucket.NewDataAwsccS3VectorsVectorBucketTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccS3VectorsVectorBucketTagsOutputReference
 ```

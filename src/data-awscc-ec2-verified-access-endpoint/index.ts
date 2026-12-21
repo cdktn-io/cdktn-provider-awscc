@@ -176,81 +176,11 @@ export interface DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRanges
 }
 
 export function dataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRangesToTerraform(struct?: DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRanges): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2VerifiedAccessEndpointCidrOptionsPortRangesToTerraform(struct);
 }
-
 
 export function dataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRangesToHclTerraform(struct?: DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRanges): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRangesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRanges | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRanges | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // from_port - computed: true, optional: false, required: false
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-
-  // to_port - computed: true, optional: false, required: false
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-}
-
-export class DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRangesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRangesOutputReference {
-    return new DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRangesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEc2VerifiedAccessEndpointCidrOptionsPortRangesToHclTerraform(struct);
 }
 export interface DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptions {
 }
@@ -312,7 +242,7 @@ export class DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsOutputReferenc
   }
 
   // port_ranges - computed: true, optional: false, required: false
-  private _portRanges = new DataAwsccEc2VerifiedAccessEndpointLoadBalancerOptionsPortRangesList(this, "port_ranges", true);
+  private _portRanges = new DataAwsccEc2VerifiedAccessEndpointCidrOptionsPortRangesList(this, "port_ranges", true);
   public get portRanges() {
     return this._portRanges;
   }
@@ -331,81 +261,11 @@ export interface DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRa
 }
 
 export function dataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesToTerraform(struct?: DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRanges): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2VerifiedAccessEndpointCidrOptionsPortRangesToTerraform(struct);
 }
-
 
 export function dataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesToHclTerraform(struct?: DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRanges): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRanges | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRanges | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // from_port - computed: true, optional: false, required: false
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-
-  // to_port - computed: true, optional: false, required: false
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-}
-
-export class DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesOutputReference {
-    return new DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEc2VerifiedAccessEndpointCidrOptionsPortRangesToHclTerraform(struct);
 }
 export interface DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptions {
 }
@@ -467,7 +327,7 @@ export class DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsOutputRefe
   }
 
   // port_ranges - computed: true, optional: false, required: false
-  private _portRanges = new DataAwsccEc2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesList(this, "port_ranges", true);
+  private _portRanges = new DataAwsccEc2VerifiedAccessEndpointCidrOptionsPortRangesList(this, "port_ranges", true);
   public get portRanges() {
     return this._portRanges;
   }

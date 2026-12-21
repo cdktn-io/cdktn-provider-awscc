@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedReviewTemplate.DataAwsccWellarchitectedReviewTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedreviewtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedreviewtemplate"
 
 dataawsccwellarchitectedreviewtemplate.NewDataAwsccWellarchitectedReviewTemplate(scope Construct, id *string, config DataAwsccWellarchitectedReviewTemplateConfig) DataAwsccWellarchitectedReviewTemplate
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWellarchitectedReviewTemplate.DataAwsccWellarchitectedReviewTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedreviewtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedreviewtemplate"
 
 dataawsccwellarchitectedreviewtemplate.DataAwsccWellarchitectedReviewTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWellarchitectedReviewTemplate.DataAwsccWellarchitectedReviewTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedreviewtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedreviewtemplate"
 
 dataawsccwellarchitectedreviewtemplate.DataAwsccWellarchitectedReviewTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccwellarchitectedreviewtemplate.DataAwsccWellarchitectedReviewTemplate_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWellarchitectedReviewTemplate.DataAwsccWellarchitectedReviewTemplate.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedreviewtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedreviewtemplate"
 
 dataawsccwellarchitectedreviewtemplate.DataAwsccWellarchitectedReviewTemplate_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccwellarchitectedreviewtemplate.DataAwsccWellarchitectedReviewTemplate_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWellarchitectedReviewTemplate.DataAwsccWellarchitectedReviewTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedreviewtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedreviewtemplate"
 
 dataawsccwellarchitectedreviewtemplate.DataAwsccWellarchitectedReviewTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWellarchitectedReviewTemplate.DataAwsccWellarchitectedReviewTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedreviewtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedreviewtemplate"
 
 &dataawsccwellarchitectedreviewtemplate.DataAwsccWellarchitectedReviewTemplateConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWellarchitectedReviewTemplate.DataAwsccWellarchitectedReviewTemplateTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedreviewtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedreviewtemplate"
 
 &dataawsccwellarchitectedreviewtemplate.DataAwsccWellarchitectedReviewTemplateTags {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchit
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedReviewTemplate.DataAwsccWellarchitectedReviewTemplateTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedreviewtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedreviewtemplate"
 
 dataawsccwellarchitectedreviewtemplate.NewDataAwsccWellarchitectedReviewTemplateTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccWellarchitectedReviewTemplateTagsList
 ```
@@ -1006,7 +1006,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedReviewTemplate.DataAwsccWellarchitectedReviewTemplateTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedreviewtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedreviewtemplate"
 
 dataawsccwellarchitectedreviewtemplate.NewDataAwsccWellarchitectedReviewTemplateTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccWellarchitectedReviewTemplateTagsOutputReference
 ```

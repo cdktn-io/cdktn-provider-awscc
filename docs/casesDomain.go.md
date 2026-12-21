@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesDomain.CasesDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casesdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casesdomain"
 
 casesdomain.NewCasesDomain(scope Construct, id *string, config CasesDomainConfig) CasesDomain
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.casesDomain.CasesDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casesdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casesdomain"
 
 casesdomain.CasesDomain_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.casesDomain.CasesDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casesdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casesdomain"
 
 casesdomain.CasesDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ casesdomain.CasesDomain_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.casesDomain.CasesDomain.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casesdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casesdomain"
 
 casesdomain.CasesDomain_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ casesdomain.CasesDomain_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.casesDomain.CasesDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casesdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casesdomain"
 
 casesdomain.CasesDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -843,7 +843,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.casesDomain.CasesDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casesdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casesdomain"
 
 &casesdomain.CasesDomainConfig {
 	Connection: interface{},
@@ -977,7 +977,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.casesDomain.CasesDomainTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casesdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casesdomain"
 
 &casesdomain.CasesDomainTags {
 	Key: *string,
@@ -1033,7 +1033,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesDomain.CasesDomainTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casesdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casesdomain"
 
 casesdomain.NewCasesDomainTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CasesDomainTagsList
 ```
@@ -1193,7 +1193,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesDomain.CasesDomainTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/casesdomain"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cases/v3/casesdomain"
 
 casesdomain.NewCasesDomainTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CasesDomainTagsOutputReference
 ```

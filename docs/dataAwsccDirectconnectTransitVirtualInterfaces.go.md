@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectTransitVirtualInterfaces.DataAwsccDirectconnectTransitVirtualInterfaces.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnecttransitvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnecttransitvirtualinterfaces"
 
 dataawsccdirectconnecttransitvirtualinterfaces.NewDataAwsccDirectconnectTransitVirtualInterfaces(scope Construct, id *string, config DataAwsccDirectconnectTransitVirtualInterfacesConfig) DataAwsccDirectconnectTransitVirtualInterfaces
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDirectconnectTransitVirtualInterfaces.DataAwsccDirectconnectTransitVirtualInterfaces.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnecttransitvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnecttransitvirtualinterfaces"
 
 dataawsccdirectconnecttransitvirtualinterfaces.DataAwsccDirectconnectTransitVirtualInterfaces_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDirectconnectTransitVirtualInterfaces.DataAwsccDirectconnectTransitVirtualInterfaces.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnecttransitvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnecttransitvirtualinterfaces"
 
 dataawsccdirectconnecttransitvirtualinterfaces.DataAwsccDirectconnectTransitVirtualInterfaces_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdirectconnecttransitvirtualinterfaces.DataAwsccDirectconnectTransitVirt
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDirectconnectTransitVirtualInterfaces.DataAwsccDirectconnectTransitVirtualInterfaces.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnecttransitvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnecttransitvirtualinterfaces"
 
 dataawsccdirectconnecttransitvirtualinterfaces.DataAwsccDirectconnectTransitVirtualInterfaces_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdirectconnecttransitvirtualinterfaces.DataAwsccDirectconnectTransitVirt
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDirectconnectTransitVirtualInterfaces.DataAwsccDirectconnectTransitVirtualInterfaces.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnecttransitvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnecttransitvirtualinterfaces"
 
 dataawsccdirectconnecttransitvirtualinterfaces.DataAwsccDirectconnectTransitVirtualInterfaces_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDirectconnectTransitVirtualInterfaces.DataAwsccDirectconnectTransitVirtualInterfacesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdirectconnecttransitvirtualinterfaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/dataawsccdirectconnecttransitvirtualinterfaces"
 
 &dataawsccdirectconnecttransitvirtualinterfaces.DataAwsccDirectconnectTransitVirtualInterfacesConfig {
 	Connection: interface{},

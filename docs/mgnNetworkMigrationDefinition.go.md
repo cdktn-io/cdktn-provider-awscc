@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.NewMgnNetworkMigrationDefinition(scope Construct, id *string, config MgnNetworkMigrationDefinitionConfig) MgnNetworkMigrationDefinition
 ```
@@ -542,7 +542,7 @@ func ResetVpcProvisioningStrategy()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -574,7 +574,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinition_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinition.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinition_IsTerraformResource(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinition_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1106,7 +1106,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionCidrMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 &mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinitionCidrMappings {
 	OriginalCidr: *string,
@@ -1156,7 +1156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 &mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinitionConfig {
 	Connection: interface{},
@@ -1168,8 +1168,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigration
 	Provisioners: *[]interface{},
 	Name: *string,
 	SourceConfigurations: interface{},
-	TargetNetwork: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionTargetNetwork,
-	TargetS3Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionTargetS3Configuration,
+	TargetNetwork: github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionTargetNetwork,
+	TargetS3Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionTargetS3Configuration,
 	CidrMappings: interface{},
 	Description: *string,
 	ScopeTags: *map[string]*string,
@@ -1422,11 +1422,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionSourceConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 &mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinitionSourceConfigurations {
 	SourceEnvironment: *string,
-	SourceS3Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionSourceConfigurationsSourceS3Configuration,
+	SourceS3Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionSourceConfigurationsSourceS3Configuration,
 }
 ```
 
@@ -1472,7 +1472,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionSourceConfigurationsSourceS3Configuration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 &mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinitionSourceConfigurationsSourceS3Configuration {
 	S3Bucket: *string,
@@ -1538,7 +1538,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 &mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinitionTags {
 	Key: *string,
@@ -1588,7 +1588,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionTargetNetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 &mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinitionTargetNetwork {
 	Topology: *string,
@@ -1670,7 +1670,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionTargetS3Configuration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 &mgnnetworkmigrationdefinition.MgnNetworkMigrationDefinitionTargetS3Configuration {
 	S3Bucket: *string,
@@ -1722,7 +1722,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionCidrMappingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.NewMgnNetworkMigrationDefinitionCidrMappingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MgnNetworkMigrationDefinitionCidrMappingsList
 ```
@@ -1882,7 +1882,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionCidrMappingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.NewMgnNetworkMigrationDefinitionCidrMappingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MgnNetworkMigrationDefinitionCidrMappingsOutputReference
 ```
@@ -2207,7 +2207,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionSourceConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.NewMgnNetworkMigrationDefinitionSourceConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MgnNetworkMigrationDefinitionSourceConfigurationsList
 ```
@@ -2367,7 +2367,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionSourceConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.NewMgnNetworkMigrationDefinitionSourceConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MgnNetworkMigrationDefinitionSourceConfigurationsOutputReference
 ```
@@ -2691,7 +2691,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionSourceConfigurationsSourceS3ConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.NewMgnNetworkMigrationDefinitionSourceConfigurationsSourceS3ConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MgnNetworkMigrationDefinitionSourceConfigurationsSourceS3ConfigurationOutputReference
 ```
@@ -3006,7 +3006,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.NewMgnNetworkMigrationDefinitionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MgnNetworkMigrationDefinitionTagsList
 ```
@@ -3166,7 +3166,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.NewMgnNetworkMigrationDefinitionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MgnNetworkMigrationDefinitionTagsOutputReference
 ```
@@ -3491,7 +3491,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionTargetNetworkOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.NewMgnNetworkMigrationDefinitionTargetNetworkOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MgnNetworkMigrationDefinitionTargetNetworkOutputReference
 ```
@@ -3849,7 +3849,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnNetworkMigrationDefinition.MgnNetworkMigrationDefinitionTargetS3ConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mgnnetworkmigrationdefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/mgnnetworkmigrationdefinition"
 
 mgnnetworkmigrationdefinition.NewMgnNetworkMigrationDefinitionTargetS3ConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MgnNetworkMigrationDefinitionTargetS3ConfigurationOutputReference
 ```

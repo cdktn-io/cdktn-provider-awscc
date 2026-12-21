@@ -667,120 +667,11 @@ export interface SecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzur
 }
 
 export function securityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilitiesToTerraform(struct?: SecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilities | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    leave_comments: cdktn.booleanToTerraform(struct!.leaveComments),
-    remediate_code: cdktn.booleanToTerraform(struct!.remediateCode),
-  }
+  return securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToTerraform(struct);
 }
-
 
 export function securityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilitiesToHclTerraform(struct?: SecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilities | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    leave_comments: {
-      value: cdktn.booleanToHclTerraform(struct!.leaveComments),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    remediate_code: {
-      value: cdktn.booleanToHclTerraform(struct!.remediateCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilitiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilities | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._leaveComments !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.leaveComments = this._leaveComments;
-    }
-    if (this._remediateCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.remediateCode = this._remediateCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilities | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._leaveComments = undefined;
-      this._remediateCode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._leaveComments = value.leaveComments;
-      this._remediateCode = value.remediateCode;
-    }
-  }
-
-  // leave_comments - computed: true, optional: true, required: false
-  private _leaveComments?: boolean | cdktn.IResolvable; 
-  public get leaveComments() {
-    return this.getBooleanAttribute('leave_comments');
-  }
-  public set leaveComments(value: boolean | cdktn.IResolvable) {
-    this._leaveComments = value;
-  }
-  public resetLeaveComments() {
-    this._leaveComments = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get leaveCommentsInput() {
-    return this._leaveComments;
-  }
-
-  // remediate_code - computed: true, optional: true, required: false
-  private _remediateCode?: boolean | cdktn.IResolvable; 
-  public get remediateCode() {
-    return this.getBooleanAttribute('remediate_code');
-  }
-  public set remediateCode(value: boolean | cdktn.IResolvable) {
-    this._remediateCode = value;
-  }
-  public resetRemediateCode() {
-    this._remediateCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get remediateCodeInput() {
-    return this._remediateCode;
-  }
+  return securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToHclTerraform(struct);
 }
 export interface SecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsRepository {
   /**
@@ -964,120 +855,11 @@ export interface SecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitb
 }
 
 export function securityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilitiesToTerraform(struct?: SecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilities | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    leave_comments: cdktn.booleanToTerraform(struct!.leaveComments),
-    remediate_code: cdktn.booleanToTerraform(struct!.remediateCode),
-  }
+  return securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToTerraform(struct);
 }
-
 
 export function securityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilitiesToHclTerraform(struct?: SecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilities | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    leave_comments: {
-      value: cdktn.booleanToHclTerraform(struct!.leaveComments),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    remediate_code: {
-      value: cdktn.booleanToHclTerraform(struct!.remediateCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilitiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilities | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._leaveComments !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.leaveComments = this._leaveComments;
-    }
-    if (this._remediateCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.remediateCode = this._remediateCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilities | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._leaveComments = undefined;
-      this._remediateCode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._leaveComments = value.leaveComments;
-      this._remediateCode = value.remediateCode;
-    }
-  }
-
-  // leave_comments - computed: true, optional: true, required: false
-  private _leaveComments?: boolean | cdktn.IResolvable; 
-  public get leaveComments() {
-    return this.getBooleanAttribute('leave_comments');
-  }
-  public set leaveComments(value: boolean | cdktn.IResolvable) {
-    this._leaveComments = value;
-  }
-  public resetLeaveComments() {
-    this._leaveComments = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get leaveCommentsInput() {
-    return this._leaveComments;
-  }
-
-  // remediate_code - computed: true, optional: true, required: false
-  private _remediateCode?: boolean | cdktn.IResolvable; 
-  public get remediateCode() {
-    return this.getBooleanAttribute('remediate_code');
-  }
-  public set remediateCode(value: boolean | cdktn.IResolvable) {
-    this._remediateCode = value;
-  }
-  public resetRemediateCode() {
-    this._remediateCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get remediateCodeInput() {
-    return this._remediateCode;
-  }
+  return securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToHclTerraform(struct);
 }
 export interface SecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketRepository {
   /**
@@ -1890,120 +1672,11 @@ export interface SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitL
 }
 
 export function securityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilitiesToTerraform(struct?: SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilities | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    leave_comments: cdktn.booleanToTerraform(struct!.leaveComments),
-    remediate_code: cdktn.booleanToTerraform(struct!.remediateCode),
-  }
+  return securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToTerraform(struct);
 }
-
 
 export function securityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilitiesToHclTerraform(struct?: SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilities | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    leave_comments: {
-      value: cdktn.booleanToHclTerraform(struct!.leaveComments),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    remediate_code: {
-      value: cdktn.booleanToHclTerraform(struct!.remediateCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilitiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilities | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._leaveComments !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.leaveComments = this._leaveComments;
-    }
-    if (this._remediateCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.remediateCode = this._remediateCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilities | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._leaveComments = undefined;
-      this._remediateCode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._leaveComments = value.leaveComments;
-      this._remediateCode = value.remediateCode;
-    }
-  }
-
-  // leave_comments - computed: true, optional: true, required: false
-  private _leaveComments?: boolean | cdktn.IResolvable; 
-  public get leaveComments() {
-    return this.getBooleanAttribute('leave_comments');
-  }
-  public set leaveComments(value: boolean | cdktn.IResolvable) {
-    this._leaveComments = value;
-  }
-  public resetLeaveComments() {
-    this._leaveComments = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get leaveCommentsInput() {
-    return this._leaveComments;
-  }
-
-  // remediate_code - computed: true, optional: true, required: false
-  private _remediateCode?: boolean | cdktn.IResolvable; 
-  public get remediateCode() {
-    return this.getBooleanAttribute('remediate_code');
-  }
-  public set remediateCode(value: boolean | cdktn.IResolvable) {
-    this._remediateCode = value;
-  }
-  public resetRemediateCode() {
-    this._remediateCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get remediateCodeInput() {
-    return this._remediateCode;
-  }
+  return securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToHclTerraform(struct);
 }
 export interface SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabRepository {
   /**
@@ -2205,15 +1878,15 @@ export function securityagentAgentSpaceIntegratedResourcesProviderResourcesToTer
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    azure_dev_ops_capabilities: securityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilitiesToTerraform(struct!.azureDevOpsCapabilities),
+    azure_dev_ops_capabilities: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToTerraform(struct!.azureDevOpsCapabilities),
     azure_dev_ops_repository: securityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsRepositoryToTerraform(struct!.azureDevOpsRepository),
-    bitbucket_capabilities: securityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilitiesToTerraform(struct!.bitbucketCapabilities),
+    bitbucket_capabilities: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToTerraform(struct!.bitbucketCapabilities),
     bitbucket_repository: securityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketRepositoryToTerraform(struct!.bitbucketRepository),
     confluence_capabilities: securityagentAgentSpaceIntegratedResourcesProviderResourcesConfluenceCapabilitiesToTerraform(struct!.confluenceCapabilities),
     confluence_document: securityagentAgentSpaceIntegratedResourcesProviderResourcesConfluenceDocumentToTerraform(struct!.confluenceDocument),
     git_hub_capabilities: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToTerraform(struct!.gitHubCapabilities),
     git_hub_repository: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubRepositoryToTerraform(struct!.gitHubRepository),
-    git_lab_capabilities: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilitiesToTerraform(struct!.gitLabCapabilities),
+    git_lab_capabilities: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToTerraform(struct!.gitLabCapabilities),
     git_lab_repository: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabRepositoryToTerraform(struct!.gitLabRepository),
   }
 }
@@ -2226,10 +1899,10 @@ export function securityagentAgentSpaceIntegratedResourcesProviderResourcesToHcl
   }
   const attrs = {
     azure_dev_ops_capabilities: {
-      value: securityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilitiesToHclTerraform(struct!.azureDevOpsCapabilities),
+      value: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToHclTerraform(struct!.azureDevOpsCapabilities),
       isBlock: true,
       type: "struct",
-      storageClassType: "SecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilities",
+      storageClassType: "SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilities",
     },
     azure_dev_ops_repository: {
       value: securityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsRepositoryToHclTerraform(struct!.azureDevOpsRepository),
@@ -2238,10 +1911,10 @@ export function securityagentAgentSpaceIntegratedResourcesProviderResourcesToHcl
       storageClassType: "SecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsRepository",
     },
     bitbucket_capabilities: {
-      value: securityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilitiesToHclTerraform(struct!.bitbucketCapabilities),
+      value: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToHclTerraform(struct!.bitbucketCapabilities),
       isBlock: true,
       type: "struct",
-      storageClassType: "SecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilities",
+      storageClassType: "SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilities",
     },
     bitbucket_repository: {
       value: securityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketRepositoryToHclTerraform(struct!.bitbucketRepository),
@@ -2274,10 +1947,10 @@ export function securityagentAgentSpaceIntegratedResourcesProviderResourcesToHcl
       storageClassType: "SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubRepository",
     },
     git_lab_capabilities: {
-      value: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilitiesToHclTerraform(struct!.gitLabCapabilities),
+      value: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToHclTerraform(struct!.gitLabCapabilities),
       isBlock: true,
       type: "struct",
-      storageClassType: "SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilities",
+      storageClassType: "SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilities",
     },
     git_lab_repository: {
       value: securityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabRepositoryToHclTerraform(struct!.gitLabRepository),
@@ -2390,7 +2063,7 @@ export class SecurityagentAgentSpaceIntegratedResourcesProviderResourcesOutputRe
   }
 
   // azure_dev_ops_capabilities - computed: true, optional: true, required: false
-  private _azureDevOpsCapabilities = new SecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilitiesOutputReference(this, "azure_dev_ops_capabilities");
+  private _azureDevOpsCapabilities = new SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesOutputReference(this, "azure_dev_ops_capabilities");
   public get azureDevOpsCapabilities() {
     return this._azureDevOpsCapabilities;
   }
@@ -2401,7 +2074,7 @@ export class SecurityagentAgentSpaceIntegratedResourcesProviderResourcesOutputRe
     this._azureDevOpsCapabilities.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get azureDevOpsCapabilitiesInput() {
+  public get azureDevOpsCapabilitiesInput(): SecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilities | cdktn.IResolvable | undefined {
     return this._azureDevOpsCapabilities.internalValue;
   }
 
@@ -2422,7 +2095,7 @@ export class SecurityagentAgentSpaceIntegratedResourcesProviderResourcesOutputRe
   }
 
   // bitbucket_capabilities - computed: true, optional: true, required: false
-  private _bitbucketCapabilities = new SecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilitiesOutputReference(this, "bitbucket_capabilities");
+  private _bitbucketCapabilities = new SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesOutputReference(this, "bitbucket_capabilities");
   public get bitbucketCapabilities() {
     return this._bitbucketCapabilities;
   }
@@ -2433,7 +2106,7 @@ export class SecurityagentAgentSpaceIntegratedResourcesProviderResourcesOutputRe
     this._bitbucketCapabilities.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bitbucketCapabilitiesInput() {
+  public get bitbucketCapabilitiesInput(): SecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilities | cdktn.IResolvable | undefined {
     return this._bitbucketCapabilities.internalValue;
   }
 
@@ -2518,7 +2191,7 @@ export class SecurityagentAgentSpaceIntegratedResourcesProviderResourcesOutputRe
   }
 
   // git_lab_capabilities - computed: true, optional: true, required: false
-  private _gitLabCapabilities = new SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilitiesOutputReference(this, "git_lab_capabilities");
+  private _gitLabCapabilities = new SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesOutputReference(this, "git_lab_capabilities");
   public get gitLabCapabilities() {
     return this._gitLabCapabilities;
   }
@@ -2529,7 +2202,7 @@ export class SecurityagentAgentSpaceIntegratedResourcesProviderResourcesOutputRe
     this._gitLabCapabilities.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gitLabCapabilitiesInput() {
+  public get gitLabCapabilitiesInput(): SecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilities | cdktn.IResolvable | undefined {
     return this._gitLabCapabilities.internalValue;
   }
 

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 codecommitrepository.NewCodecommitRepository(scope Construct, id *string, config CodecommitRepositoryConfig) CodecommitRepository
 ```
@@ -509,7 +509,7 @@ func ResetTriggers()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 codecommitrepository.CodecommitRepository_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 codecommitrepository.CodecommitRepository_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ codecommitrepository.CodecommitRepository_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 codecommitrepository.CodecommitRepository_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ codecommitrepository.CodecommitRepository_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 codecommitrepository.CodecommitRepository_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -996,11 +996,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepositoryCode.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 &codecommitrepository.CodecommitRepositoryCode {
 	BranchName: *string,
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.codecommitRepository.CodecommitRepositoryCodeS3,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3.codecommitRepository.CodecommitRepositoryCodeS3,
 }
 ```
 
@@ -1050,7 +1050,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepositoryCodeS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 &codecommitrepository.CodecommitRepositoryCodeS3 {
 	Bucket: *string,
@@ -1122,7 +1122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepositoryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 &codecommitrepository.CodecommitRepositoryConfig {
 	Connection: interface{},
@@ -1133,7 +1133,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepositor
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	RepositoryName: *string,
-	Code: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.codecommitRepository.CodecommitRepositoryCode,
+	Code: github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3.codecommitRepository.CodecommitRepositoryCode,
 	KmsKeyId: *string,
 	RepositoryDescription: *string,
 	Tags: interface{},
@@ -1322,7 +1322,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepositoryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 &codecommitrepository.CodecommitRepositoryTags {
 	Key: *string,
@@ -1372,7 +1372,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepositoryTriggers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 &codecommitrepository.CodecommitRepositoryTriggers {
 	Branches: *[]*string,
@@ -1474,7 +1474,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepositoryCodeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 codecommitrepository.NewCodecommitRepositoryCodeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CodecommitRepositoryCodeOutputReference
 ```
@@ -1794,7 +1794,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepositoryCodeS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 codecommitrepository.NewCodecommitRepositoryCodeS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CodecommitRepositoryCodeS3OutputReference
 ```
@@ -2130,7 +2130,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepositoryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 codecommitrepository.NewCodecommitRepositoryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CodecommitRepositoryTagsList
 ```
@@ -2290,7 +2290,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepositoryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 codecommitrepository.NewCodecommitRepositoryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CodecommitRepositoryTagsOutputReference
 ```
@@ -2615,7 +2615,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepositoryTriggersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 codecommitrepository.NewCodecommitRepositoryTriggersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CodecommitRepositoryTriggersList
 ```
@@ -2775,7 +2775,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepositoryTriggersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codecommitrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codecommit/v3/codecommitrepository"
 
 codecommitrepository.NewCodecommitRepositoryTriggersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CodecommitRepositoryTriggersOutputReference
 ```

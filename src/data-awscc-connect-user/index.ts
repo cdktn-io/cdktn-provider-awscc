@@ -85,60 +85,11 @@ export interface DataAwsccConnectUserAfterContactWorkConfigsAgentFirstCallbackAf
 }
 
 export function dataAwsccConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfigToTerraform(struct?: DataAwsccConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectUserAfterContactWorkConfigsAfterContactWorkConfigToTerraform(struct);
 }
-
 
 export function dataAwsccConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfigToHclTerraform(struct?: DataAwsccConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // after_contact_work_mode - computed: true, optional: false, required: false
-  public get afterContactWorkMode() {
-    return this.getStringAttribute('after_contact_work_mode');
-  }
-
-  // after_contact_work_time_limit - computed: true, optional: false, required: false
-  public get afterContactWorkTimeLimit() {
-    return this.getNumberAttribute('after_contact_work_time_limit');
-  }
+  return dataAwsccConnectUserAfterContactWorkConfigsAfterContactWorkConfigToHclTerraform(struct);
 }
 export interface DataAwsccConnectUserAfterContactWorkConfigs {
 }
@@ -198,7 +149,7 @@ export class DataAwsccConnectUserAfterContactWorkConfigsOutputReference extends 
   }
 
   // agent_first_callback_after_contact_work_config - computed: true, optional: false, required: false
-  private _agentFirstCallbackAfterContactWorkConfig = new DataAwsccConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfigOutputReference(this, "agent_first_callback_after_contact_work_config");
+  private _agentFirstCallbackAfterContactWorkConfig = new DataAwsccConnectUserAfterContactWorkConfigsAfterContactWorkConfigOutputReference(this, "agent_first_callback_after_contact_work_config");
   public get agentFirstCallbackAfterContactWorkConfig() {
     return this._agentFirstCallbackAfterContactWorkConfig;
   }

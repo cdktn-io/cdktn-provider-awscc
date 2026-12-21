@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectVocabulary.ConnectVocabulary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectvocabulary"
 
 connectvocabulary.NewConnectVocabulary(scope Construct, id *string, config ConnectVocabularyConfig) ConnectVocabulary
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.connectVocabulary.ConnectVocabulary.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectvocabulary"
 
 connectvocabulary.ConnectVocabulary_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.connectVocabulary.ConnectVocabulary.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectvocabulary"
 
 connectvocabulary.ConnectVocabulary_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ connectvocabulary.ConnectVocabulary_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.connectVocabulary.ConnectVocabulary.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectvocabulary"
 
 connectvocabulary.ConnectVocabulary_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ connectvocabulary.ConnectVocabulary_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.connectVocabulary.ConnectVocabulary.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectvocabulary"
 
 connectvocabulary.ConnectVocabulary_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -909,7 +909,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectVocabulary.ConnectVocabularyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectvocabulary"
 
 &connectvocabulary.ConnectVocabularyConfig {
 	Connection: interface{},
@@ -1091,7 +1091,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectVocabulary.ConnectVocabularyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectvocabulary"
 
 &connectvocabulary.ConnectVocabularyTags {
 	Key: *string,
@@ -1143,7 +1143,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectVocabulary.ConnectVocabularyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectvocabulary"
 
 connectvocabulary.NewConnectVocabularyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConnectVocabularyTagsList
 ```
@@ -1303,7 +1303,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectVocabulary.ConnectVocabularyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectvocabulary"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectvocabulary"
 
 connectvocabulary.NewConnectVocabularyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConnectVocabularyTagsOutputReference
 ```

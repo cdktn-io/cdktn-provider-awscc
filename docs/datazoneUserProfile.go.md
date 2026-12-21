@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 datazoneuserprofile.NewDatazoneUserProfile(scope Construct, id *string, config DatazoneUserProfileConfig) DatazoneUserProfile
 ```
@@ -456,7 +456,7 @@ func ResetUserType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfile.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 datazoneuserprofile.DatazoneUserProfile_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfile.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 datazoneuserprofile.DatazoneUserProfile_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ datazoneuserprofile.DatazoneUserProfile_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfile.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 datazoneuserprofile.DatazoneUserProfile_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ datazoneuserprofile.DatazoneUserProfile_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfile.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 datazoneuserprofile.DatazoneUserProfile_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -910,7 +910,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfileConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 &datazoneuserprofile.DatazoneUserProfileConfig {
 	Connection: interface{},
@@ -1092,7 +1092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfileDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 &datazoneuserprofile.DatazoneUserProfileDetails {
 
@@ -1105,7 +1105,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfileDetailsIam.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 &datazoneuserprofile.DatazoneUserProfileDetailsIam {
 
@@ -1118,7 +1118,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfileDetailsSso.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 &datazoneuserprofile.DatazoneUserProfileDetailsSso {
 
@@ -1133,7 +1133,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfileDetailsIamOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 datazoneuserprofile.NewDatazoneUserProfileDetailsIamOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneUserProfileDetailsIamOutputReference
 ```
@@ -1415,7 +1415,7 @@ func InternalValue() DatazoneUserProfileDetailsIam
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfileDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 datazoneuserprofile.NewDatazoneUserProfileDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneUserProfileDetailsOutputReference
 ```
@@ -1686,7 +1686,7 @@ func InternalValue() DatazoneUserProfileDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneUserProfile.DatazoneUserProfileDetailsSsoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/datazoneuserprofile"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneuserprofile"
 
 datazoneuserprofile.NewDatazoneUserProfileDetailsSsoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DatazoneUserProfileDetailsSsoOutputReference
 ```

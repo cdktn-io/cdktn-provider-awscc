@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qldbStream.QldbStream.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/qldbstream"
 
 qldbstream.NewQldbStream(scope Construct, id *string, config QldbStreamConfig) QldbStream
 ```
@@ -475,7 +475,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.qldbStream.QldbStream.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/qldbstream"
 
 qldbstream.QldbStream_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.qldbStream.QldbStream.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/qldbstream"
 
 qldbstream.QldbStream_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ qldbstream.QldbStream_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.qldbStream.QldbStream.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/qldbstream"
 
 qldbstream.QldbStream_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ qldbstream.QldbStream_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.qldbStream.QldbStream.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/qldbstream"
 
 qldbstream.QldbStream_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -951,7 +951,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qldbStream.QldbStreamConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/qldbstream"
 
 &qldbstream.QldbStreamConfig {
 	Connection: interface{},
@@ -962,7 +962,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	InclusiveStartTime: *string,
-	KinesisConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qldbStream.QldbStreamKinesisConfiguration,
+	KinesisConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3.qldbStream.QldbStreamKinesisConfiguration,
 	LedgerName: *string,
 	RoleArn: *string,
 	StreamName: *string,
@@ -1153,7 +1153,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qldbStream.QldbStreamKinesisConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/qldbstream"
 
 &qldbstream.QldbStreamKinesisConfiguration {
 	AggregationEnabled: interface{},
@@ -1199,7 +1199,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qldbStream.QldbStreamTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/qldbstream"
 
 &qldbstream.QldbStreamTags {
 	Key: *string,
@@ -1255,7 +1255,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qldbStream.QldbStreamKinesisConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/qldbstream"
 
 qldbstream.NewQldbStreamKinesisConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QldbStreamKinesisConfigurationOutputReference
 ```
@@ -1562,7 +1562,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qldbStream.QldbStreamTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/qldbstream"
 
 qldbstream.NewQldbStreamTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QldbStreamTagsList
 ```
@@ -1722,7 +1722,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qldbStream.QldbStreamTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qldbstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qldb/v3/qldbstream"
 
 qldbstream.NewQldbStreamTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QldbStreamTagsOutputReference
 ```

@@ -26,76 +26,11 @@ export interface DataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreate {
 }
 
 export function dataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreateToTerraform(struct?: DataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerNotebookInstanceLifecycleConfigOnStartToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreateToHclTerraform(struct?: DataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content - computed: true, optional: false, required: false
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-}
-
-export class DataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreateList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreateOutputReference {
-    return new DataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreateOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccSagemakerNotebookInstanceLifecycleConfigOnStartToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerNotebookInstanceLifecycleConfigOnStart {
 }
@@ -335,7 +270,7 @@ export class DataAwsccSagemakerNotebookInstanceLifecycleConfig extends cdktn.Ter
   }
 
   // on_create - computed: true, optional: false, required: false
-  private _onCreate = new DataAwsccSagemakerNotebookInstanceLifecycleConfigOnCreateList(this, "on_create", false);
+  private _onCreate = new DataAwsccSagemakerNotebookInstanceLifecycleConfigOnStartList(this, "on_create", false);
   public get onCreate() {
     return this._onCreate;
   }

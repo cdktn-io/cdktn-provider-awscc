@@ -257,142 +257,11 @@ export interface QuicksightTopicDataSetsCalculatedFieldsCellValueSynonyms {
 }
 
 export function quicksightTopicDataSetsCalculatedFieldsCellValueSynonymsToTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsCellValueSynonyms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cell_value: cdktn.stringToTerraform(struct!.cellValue),
-    synonyms: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.synonyms),
-  }
+  return quicksightTopicDataSetsColumnsCellValueSynonymsToTerraform(struct);
 }
-
 
 export function quicksightTopicDataSetsCalculatedFieldsCellValueSynonymsToHclTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsCellValueSynonyms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cell_value: {
-      value: cdktn.stringToHclTerraform(struct!.cellValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    synonyms: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.synonyms),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightTopicDataSetsCalculatedFieldsCellValueSynonymsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightTopicDataSetsCalculatedFieldsCellValueSynonyms | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cellValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cellValue = this._cellValue;
-    }
-    if (this._synonyms !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.synonyms = this._synonyms;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightTopicDataSetsCalculatedFieldsCellValueSynonyms | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cellValue = undefined;
-      this._synonyms = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cellValue = value.cellValue;
-      this._synonyms = value.synonyms;
-    }
-  }
-
-  // cell_value - computed: true, optional: true, required: false
-  private _cellValue?: string; 
-  public get cellValue() {
-    return this.getStringAttribute('cell_value');
-  }
-  public set cellValue(value: string) {
-    this._cellValue = value;
-  }
-  public resetCellValue() {
-    this._cellValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cellValueInput() {
-    return this._cellValue;
-  }
-
-  // synonyms - computed: true, optional: true, required: false
-  private _synonyms?: string[]; 
-  public get synonyms() {
-    return this.getListAttribute('synonyms');
-  }
-  public set synonyms(value: string[]) {
-    this._synonyms = value;
-  }
-  public resetSynonyms() {
-    this._synonyms = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get synonymsInput() {
-    return this._synonyms;
-  }
-}
-
-export class QuicksightTopicDataSetsCalculatedFieldsCellValueSynonymsList extends cdktn.ComplexList {
-  public internalValue? : QuicksightTopicDataSetsCalculatedFieldsCellValueSynonyms[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightTopicDataSetsCalculatedFieldsCellValueSynonymsOutputReference {
-    return new QuicksightTopicDataSetsCalculatedFieldsCellValueSynonymsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightTopicDataSetsColumnsCellValueSynonymsToHclTerraform(struct);
 }
 export interface QuicksightTopicDataSetsCalculatedFieldsComparativeOrder {
   /**
@@ -410,149 +279,11 @@ export interface QuicksightTopicDataSetsCalculatedFieldsComparativeOrder {
 }
 
 export function quicksightTopicDataSetsCalculatedFieldsComparativeOrderToTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsComparativeOrder | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    specifed_order: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.specifedOrder),
-    treat_undefined_specified_values: cdktn.stringToTerraform(struct!.treatUndefinedSpecifiedValues),
-    use_ordering: cdktn.stringToTerraform(struct!.useOrdering),
-  }
+  return quicksightTopicDataSetsColumnsComparativeOrderToTerraform(struct);
 }
-
 
 export function quicksightTopicDataSetsCalculatedFieldsComparativeOrderToHclTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsComparativeOrder | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    specifed_order: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.specifedOrder),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    treat_undefined_specified_values: {
-      value: cdktn.stringToHclTerraform(struct!.treatUndefinedSpecifiedValues),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    use_ordering: {
-      value: cdktn.stringToHclTerraform(struct!.useOrdering),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightTopicDataSetsCalculatedFieldsComparativeOrderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightTopicDataSetsCalculatedFieldsComparativeOrder | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._specifedOrder !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.specifedOrder = this._specifedOrder;
-    }
-    if (this._treatUndefinedSpecifiedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.treatUndefinedSpecifiedValues = this._treatUndefinedSpecifiedValues;
-    }
-    if (this._useOrdering !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useOrdering = this._useOrdering;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightTopicDataSetsCalculatedFieldsComparativeOrder | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._specifedOrder = undefined;
-      this._treatUndefinedSpecifiedValues = undefined;
-      this._useOrdering = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._specifedOrder = value.specifedOrder;
-      this._treatUndefinedSpecifiedValues = value.treatUndefinedSpecifiedValues;
-      this._useOrdering = value.useOrdering;
-    }
-  }
-
-  // specifed_order - computed: true, optional: true, required: false
-  private _specifedOrder?: string[]; 
-  public get specifedOrder() {
-    return this.getListAttribute('specifed_order');
-  }
-  public set specifedOrder(value: string[]) {
-    this._specifedOrder = value;
-  }
-  public resetSpecifedOrder() {
-    this._specifedOrder = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get specifedOrderInput() {
-    return this._specifedOrder;
-  }
-
-  // treat_undefined_specified_values - computed: true, optional: true, required: false
-  private _treatUndefinedSpecifiedValues?: string; 
-  public get treatUndefinedSpecifiedValues() {
-    return this.getStringAttribute('treat_undefined_specified_values');
-  }
-  public set treatUndefinedSpecifiedValues(value: string) {
-    this._treatUndefinedSpecifiedValues = value;
-  }
-  public resetTreatUndefinedSpecifiedValues() {
-    this._treatUndefinedSpecifiedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get treatUndefinedSpecifiedValuesInput() {
-    return this._treatUndefinedSpecifiedValues;
-  }
-
-  // use_ordering - computed: true, optional: true, required: false
-  private _useOrdering?: string; 
-  public get useOrdering() {
-    return this.getStringAttribute('use_ordering');
-  }
-  public set useOrdering(value: string) {
-    this._useOrdering = value;
-  }
-  public resetUseOrdering() {
-    this._useOrdering = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useOrderingInput() {
-    return this._useOrdering;
-  }
+  return quicksightTopicDataSetsColumnsComparativeOrderToHclTerraform(struct);
 }
 export interface QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormat {
   /**
@@ -566,120 +297,11 @@ export interface QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplay
 }
 
 export function quicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormatToTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormat | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+  return quicksightTopicDataSetsColumnsDefaultFormattingDisplayFormatOptionsNegativeFormatToTerraform(struct);
 }
-
 
 export function quicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormatToHclTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormat | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormatOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormat | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormat | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: true, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
+  return quicksightTopicDataSetsColumnsDefaultFormattingDisplayFormatOptionsNegativeFormatToHclTerraform(struct);
 }
 export interface QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptions {
   /**
@@ -733,410 +355,11 @@ export interface QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplay
 }
 
 export function quicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsToTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    blank_cell_format: cdktn.stringToTerraform(struct!.blankCellFormat),
-    currency_symbol: cdktn.stringToTerraform(struct!.currencySymbol),
-    date_format: cdktn.stringToTerraform(struct!.dateFormat),
-    decimal_separator: cdktn.stringToTerraform(struct!.decimalSeparator),
-    fraction_digits: cdktn.numberToTerraform(struct!.fractionDigits),
-    grouping_separator: cdktn.stringToTerraform(struct!.groupingSeparator),
-    negative_format: quicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormatToTerraform(struct!.negativeFormat),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-    unit_scaler: cdktn.stringToTerraform(struct!.unitScaler),
-    use_blank_cell_format: cdktn.booleanToTerraform(struct!.useBlankCellFormat),
-    use_grouping: cdktn.booleanToTerraform(struct!.useGrouping),
-  }
+  return quicksightTopicDataSetsColumnsDefaultFormattingDisplayFormatOptionsToTerraform(struct);
 }
-
 
 export function quicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsToHclTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    blank_cell_format: {
-      value: cdktn.stringToHclTerraform(struct!.blankCellFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    currency_symbol: {
-      value: cdktn.stringToHclTerraform(struct!.currencySymbol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    decimal_separator: {
-      value: cdktn.stringToHclTerraform(struct!.decimalSeparator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fraction_digits: {
-      value: cdktn.numberToHclTerraform(struct!.fractionDigits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    grouping_separator: {
-      value: cdktn.stringToHclTerraform(struct!.groupingSeparator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    negative_format: {
-      value: quicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormatToHclTerraform(struct!.negativeFormat),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormat",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    unit_scaler: {
-      value: cdktn.stringToHclTerraform(struct!.unitScaler),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    use_blank_cell_format: {
-      value: cdktn.booleanToHclTerraform(struct!.useBlankCellFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    use_grouping: {
-      value: cdktn.booleanToHclTerraform(struct!.useGrouping),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._blankCellFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.blankCellFormat = this._blankCellFormat;
-    }
-    if (this._currencySymbol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.currencySymbol = this._currencySymbol;
-    }
-    if (this._dateFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateFormat = this._dateFormat;
-    }
-    if (this._decimalSeparator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.decimalSeparator = this._decimalSeparator;
-    }
-    if (this._fractionDigits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fractionDigits = this._fractionDigits;
-    }
-    if (this._groupingSeparator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupingSeparator = this._groupingSeparator;
-    }
-    if (this._negativeFormat?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.negativeFormat = this._negativeFormat?.internalValue;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    if (this._unitScaler !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.unitScaler = this._unitScaler;
-    }
-    if (this._useBlankCellFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useBlankCellFormat = this._useBlankCellFormat;
-    }
-    if (this._useGrouping !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useGrouping = this._useGrouping;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._blankCellFormat = undefined;
-      this._currencySymbol = undefined;
-      this._dateFormat = undefined;
-      this._decimalSeparator = undefined;
-      this._fractionDigits = undefined;
-      this._groupingSeparator = undefined;
-      this._negativeFormat.internalValue = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-      this._unitScaler = undefined;
-      this._useBlankCellFormat = undefined;
-      this._useGrouping = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._blankCellFormat = value.blankCellFormat;
-      this._currencySymbol = value.currencySymbol;
-      this._dateFormat = value.dateFormat;
-      this._decimalSeparator = value.decimalSeparator;
-      this._fractionDigits = value.fractionDigits;
-      this._groupingSeparator = value.groupingSeparator;
-      this._negativeFormat.internalValue = value.negativeFormat;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-      this._unitScaler = value.unitScaler;
-      this._useBlankCellFormat = value.useBlankCellFormat;
-      this._useGrouping = value.useGrouping;
-    }
-  }
-
-  // blank_cell_format - computed: true, optional: true, required: false
-  private _blankCellFormat?: string; 
-  public get blankCellFormat() {
-    return this.getStringAttribute('blank_cell_format');
-  }
-  public set blankCellFormat(value: string) {
-    this._blankCellFormat = value;
-  }
-  public resetBlankCellFormat() {
-    this._blankCellFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get blankCellFormatInput() {
-    return this._blankCellFormat;
-  }
-
-  // currency_symbol - computed: true, optional: true, required: false
-  private _currencySymbol?: string; 
-  public get currencySymbol() {
-    return this.getStringAttribute('currency_symbol');
-  }
-  public set currencySymbol(value: string) {
-    this._currencySymbol = value;
-  }
-  public resetCurrencySymbol() {
-    this._currencySymbol = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get currencySymbolInput() {
-    return this._currencySymbol;
-  }
-
-  // date_format - computed: true, optional: true, required: false
-  private _dateFormat?: string; 
-  public get dateFormat() {
-    return this.getStringAttribute('date_format');
-  }
-  public set dateFormat(value: string) {
-    this._dateFormat = value;
-  }
-  public resetDateFormat() {
-    this._dateFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateFormatInput() {
-    return this._dateFormat;
-  }
-
-  // decimal_separator - computed: true, optional: true, required: false
-  private _decimalSeparator?: string; 
-  public get decimalSeparator() {
-    return this.getStringAttribute('decimal_separator');
-  }
-  public set decimalSeparator(value: string) {
-    this._decimalSeparator = value;
-  }
-  public resetDecimalSeparator() {
-    this._decimalSeparator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get decimalSeparatorInput() {
-    return this._decimalSeparator;
-  }
-
-  // fraction_digits - computed: true, optional: true, required: false
-  private _fractionDigits?: number; 
-  public get fractionDigits() {
-    return this.getNumberAttribute('fraction_digits');
-  }
-  public set fractionDigits(value: number) {
-    this._fractionDigits = value;
-  }
-  public resetFractionDigits() {
-    this._fractionDigits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fractionDigitsInput() {
-    return this._fractionDigits;
-  }
-
-  // grouping_separator - computed: true, optional: true, required: false
-  private _groupingSeparator?: string; 
-  public get groupingSeparator() {
-    return this.getStringAttribute('grouping_separator');
-  }
-  public set groupingSeparator(value: string) {
-    this._groupingSeparator = value;
-  }
-  public resetGroupingSeparator() {
-    this._groupingSeparator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupingSeparatorInput() {
-    return this._groupingSeparator;
-  }
-
-  // negative_format - computed: true, optional: true, required: false
-  private _negativeFormat = new QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormatOutputReference(this, "negative_format");
-  public get negativeFormat() {
-    return this._negativeFormat;
-  }
-  public putNegativeFormat(value: QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsNegativeFormat) {
-    this._negativeFormat.internalValue = value;
-  }
-  public resetNegativeFormat() {
-    this._negativeFormat.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get negativeFormatInput() {
-    return this._negativeFormat.internalValue;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: true, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
-
-  // unit_scaler - computed: true, optional: true, required: false
-  private _unitScaler?: string; 
-  public get unitScaler() {
-    return this.getStringAttribute('unit_scaler');
-  }
-  public set unitScaler(value: string) {
-    this._unitScaler = value;
-  }
-  public resetUnitScaler() {
-    this._unitScaler = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitScalerInput() {
-    return this._unitScaler;
-  }
-
-  // use_blank_cell_format - computed: true, optional: true, required: false
-  private _useBlankCellFormat?: boolean | cdktn.IResolvable; 
-  public get useBlankCellFormat() {
-    return this.getBooleanAttribute('use_blank_cell_format');
-  }
-  public set useBlankCellFormat(value: boolean | cdktn.IResolvable) {
-    this._useBlankCellFormat = value;
-  }
-  public resetUseBlankCellFormat() {
-    this._useBlankCellFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useBlankCellFormatInput() {
-    return this._useBlankCellFormat;
-  }
-
-  // use_grouping - computed: true, optional: true, required: false
-  private _useGrouping?: boolean | cdktn.IResolvable; 
-  public get useGrouping() {
-    return this.getBooleanAttribute('use_grouping');
-  }
-  public set useGrouping(value: boolean | cdktn.IResolvable) {
-    this._useGrouping = value;
-  }
-  public resetUseGrouping() {
-    this._useGrouping = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useGroupingInput() {
-    return this._useGrouping;
-  }
+  return quicksightTopicDataSetsColumnsDefaultFormattingDisplayFormatOptionsToHclTerraform(struct);
 }
 export interface QuicksightTopicDataSetsCalculatedFieldsDefaultFormatting {
   /**
@@ -1150,120 +373,11 @@ export interface QuicksightTopicDataSetsCalculatedFieldsDefaultFormatting {
 }
 
 export function quicksightTopicDataSetsCalculatedFieldsDefaultFormattingToTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsDefaultFormatting | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    display_format: cdktn.stringToTerraform(struct!.displayFormat),
-    display_format_options: quicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsToTerraform(struct!.displayFormatOptions),
-  }
+  return quicksightTopicDataSetsColumnsDefaultFormattingToTerraform(struct);
 }
-
 
 export function quicksightTopicDataSetsCalculatedFieldsDefaultFormattingToHclTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsDefaultFormatting | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    display_format: {
-      value: cdktn.stringToHclTerraform(struct!.displayFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    display_format_options: {
-      value: quicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsToHclTerraform(struct!.displayFormatOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptions",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightTopicDataSetsCalculatedFieldsDefaultFormatting | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._displayFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayFormat = this._displayFormat;
-    }
-    if (this._displayFormatOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayFormatOptions = this._displayFormatOptions?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightTopicDataSetsCalculatedFieldsDefaultFormatting | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._displayFormat = undefined;
-      this._displayFormatOptions.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._displayFormat = value.displayFormat;
-      this._displayFormatOptions.internalValue = value.displayFormatOptions;
-    }
-  }
-
-  // display_format - computed: true, optional: true, required: false
-  private _displayFormat?: string; 
-  public get displayFormat() {
-    return this.getStringAttribute('display_format');
-  }
-  public set displayFormat(value: string) {
-    this._displayFormat = value;
-  }
-  public resetDisplayFormat() {
-    this._displayFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayFormatInput() {
-    return this._displayFormat;
-  }
-
-  // display_format_options - computed: true, optional: true, required: false
-  private _displayFormatOptions = new QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptionsOutputReference(this, "display_format_options");
-  public get displayFormatOptions() {
-    return this._displayFormatOptions;
-  }
-  public putDisplayFormatOptions(value: QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingDisplayFormatOptions) {
-    this._displayFormatOptions.internalValue = value;
-  }
-  public resetDisplayFormatOptions() {
-    this._displayFormatOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayFormatOptionsInput() {
-    return this._displayFormatOptions.internalValue;
-  }
+  return quicksightTopicDataSetsColumnsDefaultFormattingToHclTerraform(struct);
 }
 export interface QuicksightTopicDataSetsCalculatedFieldsSemanticType {
   /**
@@ -1297,265 +411,11 @@ export interface QuicksightTopicDataSetsCalculatedFieldsSemanticType {
 }
 
 export function quicksightTopicDataSetsCalculatedFieldsSemanticTypeToTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsSemanticType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    falsey_cell_value: cdktn.stringToTerraform(struct!.falseyCellValue),
-    falsey_cell_value_synonyms: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.falseyCellValueSynonyms),
-    sub_type_name: cdktn.stringToTerraform(struct!.subTypeName),
-    truthy_cell_value: cdktn.stringToTerraform(struct!.truthyCellValue),
-    truthy_cell_value_synonyms: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.truthyCellValueSynonyms),
-    type_name: cdktn.stringToTerraform(struct!.typeName),
-    type_parameters: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.typeParameters),
-  }
+  return quicksightTopicDataSetsColumnsSemanticTypeToTerraform(struct);
 }
-
 
 export function quicksightTopicDataSetsCalculatedFieldsSemanticTypeToHclTerraform(struct?: QuicksightTopicDataSetsCalculatedFieldsSemanticType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    falsey_cell_value: {
-      value: cdktn.stringToHclTerraform(struct!.falseyCellValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    falsey_cell_value_synonyms: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.falseyCellValueSynonyms),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    sub_type_name: {
-      value: cdktn.stringToHclTerraform(struct!.subTypeName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    truthy_cell_value: {
-      value: cdktn.stringToHclTerraform(struct!.truthyCellValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    truthy_cell_value_synonyms: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.truthyCellValueSynonyms),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    type_name: {
-      value: cdktn.stringToHclTerraform(struct!.typeName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type_parameters: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.typeParameters),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightTopicDataSetsCalculatedFieldsSemanticTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightTopicDataSetsCalculatedFieldsSemanticType | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._falseyCellValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.falseyCellValue = this._falseyCellValue;
-    }
-    if (this._falseyCellValueSynonyms !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.falseyCellValueSynonyms = this._falseyCellValueSynonyms;
-    }
-    if (this._subTypeName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subTypeName = this._subTypeName;
-    }
-    if (this._truthyCellValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.truthyCellValue = this._truthyCellValue;
-    }
-    if (this._truthyCellValueSynonyms !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.truthyCellValueSynonyms = this._truthyCellValueSynonyms;
-    }
-    if (this._typeName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.typeName = this._typeName;
-    }
-    if (this._typeParameters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.typeParameters = this._typeParameters;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightTopicDataSetsCalculatedFieldsSemanticType | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._falseyCellValue = undefined;
-      this._falseyCellValueSynonyms = undefined;
-      this._subTypeName = undefined;
-      this._truthyCellValue = undefined;
-      this._truthyCellValueSynonyms = undefined;
-      this._typeName = undefined;
-      this._typeParameters = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._falseyCellValue = value.falseyCellValue;
-      this._falseyCellValueSynonyms = value.falseyCellValueSynonyms;
-      this._subTypeName = value.subTypeName;
-      this._truthyCellValue = value.truthyCellValue;
-      this._truthyCellValueSynonyms = value.truthyCellValueSynonyms;
-      this._typeName = value.typeName;
-      this._typeParameters = value.typeParameters;
-    }
-  }
-
-  // falsey_cell_value - computed: true, optional: true, required: false
-  private _falseyCellValue?: string; 
-  public get falseyCellValue() {
-    return this.getStringAttribute('falsey_cell_value');
-  }
-  public set falseyCellValue(value: string) {
-    this._falseyCellValue = value;
-  }
-  public resetFalseyCellValue() {
-    this._falseyCellValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get falseyCellValueInput() {
-    return this._falseyCellValue;
-  }
-
-  // falsey_cell_value_synonyms - computed: true, optional: true, required: false
-  private _falseyCellValueSynonyms?: string[]; 
-  public get falseyCellValueSynonyms() {
-    return this.getListAttribute('falsey_cell_value_synonyms');
-  }
-  public set falseyCellValueSynonyms(value: string[]) {
-    this._falseyCellValueSynonyms = value;
-  }
-  public resetFalseyCellValueSynonyms() {
-    this._falseyCellValueSynonyms = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get falseyCellValueSynonymsInput() {
-    return this._falseyCellValueSynonyms;
-  }
-
-  // sub_type_name - computed: true, optional: true, required: false
-  private _subTypeName?: string; 
-  public get subTypeName() {
-    return this.getStringAttribute('sub_type_name');
-  }
-  public set subTypeName(value: string) {
-    this._subTypeName = value;
-  }
-  public resetSubTypeName() {
-    this._subTypeName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subTypeNameInput() {
-    return this._subTypeName;
-  }
-
-  // truthy_cell_value - computed: true, optional: true, required: false
-  private _truthyCellValue?: string; 
-  public get truthyCellValue() {
-    return this.getStringAttribute('truthy_cell_value');
-  }
-  public set truthyCellValue(value: string) {
-    this._truthyCellValue = value;
-  }
-  public resetTruthyCellValue() {
-    this._truthyCellValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get truthyCellValueInput() {
-    return this._truthyCellValue;
-  }
-
-  // truthy_cell_value_synonyms - computed: true, optional: true, required: false
-  private _truthyCellValueSynonyms?: string[]; 
-  public get truthyCellValueSynonyms() {
-    return this.getListAttribute('truthy_cell_value_synonyms');
-  }
-  public set truthyCellValueSynonyms(value: string[]) {
-    this._truthyCellValueSynonyms = value;
-  }
-  public resetTruthyCellValueSynonyms() {
-    this._truthyCellValueSynonyms = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get truthyCellValueSynonymsInput() {
-    return this._truthyCellValueSynonyms;
-  }
-
-  // type_name - computed: true, optional: true, required: false
-  private _typeName?: string; 
-  public get typeName() {
-    return this.getStringAttribute('type_name');
-  }
-  public set typeName(value: string) {
-    this._typeName = value;
-  }
-  public resetTypeName() {
-    this._typeName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeNameInput() {
-    return this._typeName;
-  }
-
-  // type_parameters - computed: true, optional: true, required: false
-  private _typeParameters?: { [key: string]: string }; 
-  public get typeParameters() {
-    return this.getStringMapAttribute('type_parameters');
-  }
-  public set typeParameters(value: { [key: string]: string }) {
-    this._typeParameters = value;
-  }
-  public resetTypeParameters() {
-    this._typeParameters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeParametersInput() {
-    return this._typeParameters;
-  }
+  return quicksightTopicDataSetsColumnsSemanticTypeToHclTerraform(struct);
 }
 export interface QuicksightTopicDataSetsCalculatedFields {
   /**
@@ -1639,17 +499,17 @@ export function quicksightTopicDataSetsCalculatedFieldsToTerraform(struct?: Quic
     calculated_field_description: cdktn.stringToTerraform(struct!.calculatedFieldDescription),
     calculated_field_name: cdktn.stringToTerraform(struct!.calculatedFieldName),
     calculated_field_synonyms: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.calculatedFieldSynonyms),
-    cell_value_synonyms: cdktn.listMapper(quicksightTopicDataSetsCalculatedFieldsCellValueSynonymsToTerraform, false)(struct!.cellValueSynonyms),
+    cell_value_synonyms: cdktn.listMapper(quicksightTopicDataSetsColumnsCellValueSynonymsToTerraform, false)(struct!.cellValueSynonyms),
     column_data_role: cdktn.stringToTerraform(struct!.columnDataRole),
-    comparative_order: quicksightTopicDataSetsCalculatedFieldsComparativeOrderToTerraform(struct!.comparativeOrder),
-    default_formatting: quicksightTopicDataSetsCalculatedFieldsDefaultFormattingToTerraform(struct!.defaultFormatting),
+    comparative_order: quicksightTopicDataSetsColumnsComparativeOrderToTerraform(struct!.comparativeOrder),
+    default_formatting: quicksightTopicDataSetsColumnsDefaultFormattingToTerraform(struct!.defaultFormatting),
     disable_indexing: cdktn.booleanToTerraform(struct!.disableIndexing),
     expression: cdktn.stringToTerraform(struct!.expression),
     is_included_in_topic: cdktn.booleanToTerraform(struct!.isIncludedInTopic),
     never_aggregate_in_filter: cdktn.booleanToTerraform(struct!.neverAggregateInFilter),
     non_additive: cdktn.booleanToTerraform(struct!.nonAdditive),
     not_allowed_aggregations: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.notAllowedAggregations),
-    semantic_type: quicksightTopicDataSetsCalculatedFieldsSemanticTypeToTerraform(struct!.semanticType),
+    semantic_type: quicksightTopicDataSetsColumnsSemanticTypeToTerraform(struct!.semanticType),
     time_granularity: cdktn.stringToTerraform(struct!.timeGranularity),
   }
 }
@@ -1692,10 +552,10 @@ export function quicksightTopicDataSetsCalculatedFieldsToHclTerraform(struct?: Q
       storageClassType: "stringList",
     },
     cell_value_synonyms: {
-      value: cdktn.listMapperHcl(quicksightTopicDataSetsCalculatedFieldsCellValueSynonymsToHclTerraform, false)(struct!.cellValueSynonyms),
+      value: cdktn.listMapperHcl(quicksightTopicDataSetsColumnsCellValueSynonymsToHclTerraform, false)(struct!.cellValueSynonyms),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightTopicDataSetsCalculatedFieldsCellValueSynonymsList",
+      storageClassType: "QuicksightTopicDataSetsColumnsCellValueSynonymsList",
     },
     column_data_role: {
       value: cdktn.stringToHclTerraform(struct!.columnDataRole),
@@ -1704,16 +564,16 @@ export function quicksightTopicDataSetsCalculatedFieldsToHclTerraform(struct?: Q
       storageClassType: "string",
     },
     comparative_order: {
-      value: quicksightTopicDataSetsCalculatedFieldsComparativeOrderToHclTerraform(struct!.comparativeOrder),
+      value: quicksightTopicDataSetsColumnsComparativeOrderToHclTerraform(struct!.comparativeOrder),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightTopicDataSetsCalculatedFieldsComparativeOrder",
+      storageClassType: "QuicksightTopicDataSetsColumnsComparativeOrder",
     },
     default_formatting: {
-      value: quicksightTopicDataSetsCalculatedFieldsDefaultFormattingToHclTerraform(struct!.defaultFormatting),
+      value: quicksightTopicDataSetsColumnsDefaultFormattingToHclTerraform(struct!.defaultFormatting),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightTopicDataSetsCalculatedFieldsDefaultFormatting",
+      storageClassType: "QuicksightTopicDataSetsColumnsDefaultFormatting",
     },
     disable_indexing: {
       value: cdktn.booleanToHclTerraform(struct!.disableIndexing),
@@ -1752,10 +612,10 @@ export function quicksightTopicDataSetsCalculatedFieldsToHclTerraform(struct?: Q
       storageClassType: "stringList",
     },
     semantic_type: {
-      value: quicksightTopicDataSetsCalculatedFieldsSemanticTypeToHclTerraform(struct!.semanticType),
+      value: quicksightTopicDataSetsColumnsSemanticTypeToHclTerraform(struct!.semanticType),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightTopicDataSetsCalculatedFieldsSemanticType",
+      storageClassType: "QuicksightTopicDataSetsColumnsSemanticType",
     },
     time_granularity: {
       value: cdktn.stringToHclTerraform(struct!.timeGranularity),
@@ -1990,7 +850,7 @@ export class QuicksightTopicDataSetsCalculatedFieldsOutputReference extends cdkt
   }
 
   // cell_value_synonyms - computed: true, optional: true, required: false
-  private _cellValueSynonyms = new QuicksightTopicDataSetsCalculatedFieldsCellValueSynonymsList(this, "cell_value_synonyms", false);
+  private _cellValueSynonyms = new QuicksightTopicDataSetsColumnsCellValueSynonymsList(this, "cell_value_synonyms", false);
   public get cellValueSynonyms() {
     return this._cellValueSynonyms;
   }
@@ -2001,7 +861,7 @@ export class QuicksightTopicDataSetsCalculatedFieldsOutputReference extends cdkt
     this._cellValueSynonyms.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cellValueSynonymsInput() {
+  public get cellValueSynonymsInput(): QuicksightTopicDataSetsCalculatedFieldsCellValueSynonyms[] | cdktn.IResolvable | undefined {
     return this._cellValueSynonyms.internalValue;
   }
 
@@ -2022,7 +882,7 @@ export class QuicksightTopicDataSetsCalculatedFieldsOutputReference extends cdkt
   }
 
   // comparative_order - computed: true, optional: true, required: false
-  private _comparativeOrder = new QuicksightTopicDataSetsCalculatedFieldsComparativeOrderOutputReference(this, "comparative_order");
+  private _comparativeOrder = new QuicksightTopicDataSetsColumnsComparativeOrderOutputReference(this, "comparative_order");
   public get comparativeOrder() {
     return this._comparativeOrder;
   }
@@ -2033,12 +893,12 @@ export class QuicksightTopicDataSetsCalculatedFieldsOutputReference extends cdkt
     this._comparativeOrder.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get comparativeOrderInput() {
+  public get comparativeOrderInput(): QuicksightTopicDataSetsCalculatedFieldsComparativeOrder | cdktn.IResolvable | undefined {
     return this._comparativeOrder.internalValue;
   }
 
   // default_formatting - computed: true, optional: true, required: false
-  private _defaultFormatting = new QuicksightTopicDataSetsCalculatedFieldsDefaultFormattingOutputReference(this, "default_formatting");
+  private _defaultFormatting = new QuicksightTopicDataSetsColumnsDefaultFormattingOutputReference(this, "default_formatting");
   public get defaultFormatting() {
     return this._defaultFormatting;
   }
@@ -2049,7 +909,7 @@ export class QuicksightTopicDataSetsCalculatedFieldsOutputReference extends cdkt
     this._defaultFormatting.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultFormattingInput() {
+  public get defaultFormattingInput(): QuicksightTopicDataSetsCalculatedFieldsDefaultFormatting | cdktn.IResolvable | undefined {
     return this._defaultFormatting.internalValue;
   }
 
@@ -2150,7 +1010,7 @@ export class QuicksightTopicDataSetsCalculatedFieldsOutputReference extends cdkt
   }
 
   // semantic_type - computed: true, optional: true, required: false
-  private _semanticType = new QuicksightTopicDataSetsCalculatedFieldsSemanticTypeOutputReference(this, "semantic_type");
+  private _semanticType = new QuicksightTopicDataSetsColumnsSemanticTypeOutputReference(this, "semantic_type");
   public get semanticType() {
     return this._semanticType;
   }
@@ -2161,7 +1021,7 @@ export class QuicksightTopicDataSetsCalculatedFieldsOutputReference extends cdkt
     this._semanticType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get semanticTypeInput() {
+  public get semanticTypeInput(): QuicksightTopicDataSetsCalculatedFieldsSemanticType | cdktn.IResolvable | undefined {
     return this._semanticType.internalValue;
   }
 
@@ -5124,120 +3984,11 @@ export interface QuicksightTopicDataSetsFiltersNumericEqualityFilterConstant {
 }
 
 export function quicksightTopicDataSetsFiltersNumericEqualityFilterConstantToTerraform(struct?: QuicksightTopicDataSetsFiltersNumericEqualityFilterConstant | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    constant_type: cdktn.stringToTerraform(struct!.constantType),
-    singular_constant: cdktn.stringToTerraform(struct!.singularConstant),
-  }
+  return quicksightTopicDataSetsFiltersRelativeDateFilterConstantToTerraform(struct);
 }
-
 
 export function quicksightTopicDataSetsFiltersNumericEqualityFilterConstantToHclTerraform(struct?: QuicksightTopicDataSetsFiltersNumericEqualityFilterConstant | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    constant_type: {
-      value: cdktn.stringToHclTerraform(struct!.constantType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    singular_constant: {
-      value: cdktn.stringToHclTerraform(struct!.singularConstant),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightTopicDataSetsFiltersNumericEqualityFilterConstantOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightTopicDataSetsFiltersNumericEqualityFilterConstant | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._constantType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.constantType = this._constantType;
-    }
-    if (this._singularConstant !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.singularConstant = this._singularConstant;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightTopicDataSetsFiltersNumericEqualityFilterConstant | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._constantType = undefined;
-      this._singularConstant = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._constantType = value.constantType;
-      this._singularConstant = value.singularConstant;
-    }
-  }
-
-  // constant_type - computed: true, optional: true, required: false
-  private _constantType?: string; 
-  public get constantType() {
-    return this.getStringAttribute('constant_type');
-  }
-  public set constantType(value: string) {
-    this._constantType = value;
-  }
-  public resetConstantType() {
-    this._constantType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get constantTypeInput() {
-    return this._constantType;
-  }
-
-  // singular_constant - computed: true, optional: true, required: false
-  private _singularConstant?: string; 
-  public get singularConstant() {
-    return this.getStringAttribute('singular_constant');
-  }
-  public set singularConstant(value: string) {
-    this._singularConstant = value;
-  }
-  public resetSingularConstant() {
-    this._singularConstant = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get singularConstantInput() {
-    return this._singularConstant;
-  }
+  return quicksightTopicDataSetsFiltersRelativeDateFilterConstantToHclTerraform(struct);
 }
 export interface QuicksightTopicDataSetsFiltersNumericEqualityFilter {
   /**
@@ -5257,7 +4008,7 @@ export function quicksightTopicDataSetsFiltersNumericEqualityFilterToTerraform(s
   }
   return {
     aggregation: cdktn.stringToTerraform(struct!.aggregation),
-    constant: quicksightTopicDataSetsFiltersNumericEqualityFilterConstantToTerraform(struct!.constant),
+    constant: quicksightTopicDataSetsFiltersRelativeDateFilterConstantToTerraform(struct!.constant),
   }
 }
 
@@ -5275,10 +4026,10 @@ export function quicksightTopicDataSetsFiltersNumericEqualityFilterToHclTerrafor
       storageClassType: "string",
     },
     constant: {
-      value: quicksightTopicDataSetsFiltersNumericEqualityFilterConstantToHclTerraform(struct!.constant),
+      value: quicksightTopicDataSetsFiltersRelativeDateFilterConstantToHclTerraform(struct!.constant),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightTopicDataSetsFiltersNumericEqualityFilterConstant",
+      storageClassType: "QuicksightTopicDataSetsFiltersRelativeDateFilterConstant",
     },
   };
 
@@ -5351,7 +4102,7 @@ export class QuicksightTopicDataSetsFiltersNumericEqualityFilterOutputReference 
   }
 
   // constant - computed: true, optional: true, required: false
-  private _constant = new QuicksightTopicDataSetsFiltersNumericEqualityFilterConstantOutputReference(this, "constant");
+  private _constant = new QuicksightTopicDataSetsFiltersRelativeDateFilterConstantOutputReference(this, "constant");
   public get constant() {
     return this._constant;
   }
@@ -5362,7 +4113,7 @@ export class QuicksightTopicDataSetsFiltersNumericEqualityFilterOutputReference 
     this._constant.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get constantInput() {
+  public get constantInput(): QuicksightTopicDataSetsFiltersNumericEqualityFilterConstant | cdktn.IResolvable | undefined {
     return this._constant.internalValue;
   }
 }
@@ -5378,120 +4129,11 @@ export interface QuicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeCo
 }
 
 export function quicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstantToTerraform(struct?: QuicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstant | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    maximum: cdktn.stringToTerraform(struct!.maximum),
-    minimum: cdktn.stringToTerraform(struct!.minimum),
-  }
+  return quicksightTopicDataSetsFiltersDateRangeFilterConstantRangeConstantToTerraform(struct);
 }
-
 
 export function quicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstantToHclTerraform(struct?: QuicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstant | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    maximum: {
-      value: cdktn.stringToHclTerraform(struct!.maximum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    minimum: {
-      value: cdktn.stringToHclTerraform(struct!.minimum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstantOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstant | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maximum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maximum = this._maximum;
-    }
-    if (this._minimum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimum = this._minimum;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstant | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maximum = undefined;
-      this._minimum = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maximum = value.maximum;
-      this._minimum = value.minimum;
-    }
-  }
-
-  // maximum - computed: true, optional: true, required: false
-  private _maximum?: string; 
-  public get maximum() {
-    return this.getStringAttribute('maximum');
-  }
-  public set maximum(value: string) {
-    this._maximum = value;
-  }
-  public resetMaximum() {
-    this._maximum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maximumInput() {
-    return this._maximum;
-  }
-
-  // minimum - computed: true, optional: true, required: false
-  private _minimum?: string; 
-  public get minimum() {
-    return this.getStringAttribute('minimum');
-  }
-  public set minimum(value: string) {
-    this._minimum = value;
-  }
-  public resetMinimum() {
-    this._minimum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumInput() {
-    return this._minimum;
-  }
+  return quicksightTopicDataSetsFiltersDateRangeFilterConstantRangeConstantToHclTerraform(struct);
 }
 export interface QuicksightTopicDataSetsFiltersNumericRangeFilterConstant {
   /**
@@ -5505,120 +4147,11 @@ export interface QuicksightTopicDataSetsFiltersNumericRangeFilterConstant {
 }
 
 export function quicksightTopicDataSetsFiltersNumericRangeFilterConstantToTerraform(struct?: QuicksightTopicDataSetsFiltersNumericRangeFilterConstant | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    constant_type: cdktn.stringToTerraform(struct!.constantType),
-    range_constant: quicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstantToTerraform(struct!.rangeConstant),
-  }
+  return quicksightTopicDataSetsFiltersDateRangeFilterConstantToTerraform(struct);
 }
-
 
 export function quicksightTopicDataSetsFiltersNumericRangeFilterConstantToHclTerraform(struct?: QuicksightTopicDataSetsFiltersNumericRangeFilterConstant | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    constant_type: {
-      value: cdktn.stringToHclTerraform(struct!.constantType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    range_constant: {
-      value: quicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstantToHclTerraform(struct!.rangeConstant),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QuicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstant",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightTopicDataSetsFiltersNumericRangeFilterConstantOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightTopicDataSetsFiltersNumericRangeFilterConstant | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._constantType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.constantType = this._constantType;
-    }
-    if (this._rangeConstant?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rangeConstant = this._rangeConstant?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightTopicDataSetsFiltersNumericRangeFilterConstant | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._constantType = undefined;
-      this._rangeConstant.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._constantType = value.constantType;
-      this._rangeConstant.internalValue = value.rangeConstant;
-    }
-  }
-
-  // constant_type - computed: true, optional: true, required: false
-  private _constantType?: string; 
-  public get constantType() {
-    return this.getStringAttribute('constant_type');
-  }
-  public set constantType(value: string) {
-    this._constantType = value;
-  }
-  public resetConstantType() {
-    this._constantType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get constantTypeInput() {
-    return this._constantType;
-  }
-
-  // range_constant - computed: true, optional: true, required: false
-  private _rangeConstant = new QuicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstantOutputReference(this, "range_constant");
-  public get rangeConstant() {
-    return this._rangeConstant;
-  }
-  public putRangeConstant(value: QuicksightTopicDataSetsFiltersNumericRangeFilterConstantRangeConstant) {
-    this._rangeConstant.internalValue = value;
-  }
-  public resetRangeConstant() {
-    this._rangeConstant.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rangeConstantInput() {
-    return this._rangeConstant.internalValue;
-  }
+  return quicksightTopicDataSetsFiltersDateRangeFilterConstantToHclTerraform(struct);
 }
 export interface QuicksightTopicDataSetsFiltersNumericRangeFilter {
   /**
@@ -5642,7 +4175,7 @@ export function quicksightTopicDataSetsFiltersNumericRangeFilterToTerraform(stru
   }
   return {
     aggregation: cdktn.stringToTerraform(struct!.aggregation),
-    constant: quicksightTopicDataSetsFiltersNumericRangeFilterConstantToTerraform(struct!.constant),
+    constant: quicksightTopicDataSetsFiltersDateRangeFilterConstantToTerraform(struct!.constant),
     inclusive: cdktn.booleanToTerraform(struct!.inclusive),
   }
 }
@@ -5661,10 +4194,10 @@ export function quicksightTopicDataSetsFiltersNumericRangeFilterToHclTerraform(s
       storageClassType: "string",
     },
     constant: {
-      value: quicksightTopicDataSetsFiltersNumericRangeFilterConstantToHclTerraform(struct!.constant),
+      value: quicksightTopicDataSetsFiltersDateRangeFilterConstantToHclTerraform(struct!.constant),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightTopicDataSetsFiltersNumericRangeFilterConstant",
+      storageClassType: "QuicksightTopicDataSetsFiltersDateRangeFilterConstant",
     },
     inclusive: {
       value: cdktn.booleanToHclTerraform(struct!.inclusive),
@@ -5749,7 +4282,7 @@ export class QuicksightTopicDataSetsFiltersNumericRangeFilterOutputReference ext
   }
 
   // constant - computed: true, optional: true, required: false
-  private _constant = new QuicksightTopicDataSetsFiltersNumericRangeFilterConstantOutputReference(this, "constant");
+  private _constant = new QuicksightTopicDataSetsFiltersDateRangeFilterConstantOutputReference(this, "constant");
   public get constant() {
     return this._constant;
   }
@@ -5760,7 +4293,7 @@ export class QuicksightTopicDataSetsFiltersNumericRangeFilterOutputReference ext
     this._constant.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get constantInput() {
+  public get constantInput(): QuicksightTopicDataSetsFiltersNumericRangeFilterConstant | cdktn.IResolvable | undefined {
     return this._constant.internalValue;
   }
 

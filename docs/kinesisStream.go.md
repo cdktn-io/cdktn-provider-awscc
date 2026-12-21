@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisStream.KinesisStream.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 kinesisstream.NewKinesisStream(scope Construct, id *string, config KinesisStreamConfig) KinesisStream
 ```
@@ -544,7 +544,7 @@ func ResetWarmThroughputMiBps()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.kinesisStream.KinesisStream.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 kinesisstream.KinesisStream_IsConstruct(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.kinesisStream.KinesisStream.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 kinesisstream.KinesisStream_IsTerraformElement(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ kinesisstream.KinesisStream_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.kinesisStream.KinesisStream.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 kinesisstream.KinesisStream_IsTerraformResource(x interface{}) *bool
 ```
@@ -604,7 +604,7 @@ kinesisstream.KinesisStream_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.kinesisStream.KinesisStream.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 kinesisstream.KinesisStream_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1086,7 +1086,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisStream.KinesisStreamConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 &kinesisstream.KinesisStreamConfig {
 	Connection: interface{},
@@ -1102,8 +1102,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
 	RecordDistributionStrategy: *string,
 	RetentionPeriodHours: *f64,
 	ShardCount: *f64,
-	StreamEncryption: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kinesisStream.KinesisStreamStreamEncryption,
-	StreamModeDetails: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.kinesisStream.KinesisStreamStreamModeDetails,
+	StreamEncryption: github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3.kinesisStream.KinesisStreamStreamEncryption,
+	StreamModeDetails: github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3.kinesisStream.KinesisStreamStreamModeDetails,
 	Tags: interface{},
 	WarmThroughputMiBps: *f64,
 }
@@ -1348,7 +1348,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisStream.KinesisStreamStreamEncryption.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 &kinesisstream.KinesisStreamStreamEncryption {
 	EncryptionType: *string,
@@ -1400,7 +1400,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisStream.KinesisStreamStreamModeDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 &kinesisstream.KinesisStreamStreamModeDetails {
 	StreamMode: *string,
@@ -1434,7 +1434,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisStream.KinesisStreamTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 &kinesisstream.KinesisStreamTags {
 	Key: *string,
@@ -1488,7 +1488,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kinesisStream.KinesisStreamWarmThroughputObject.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 &kinesisstream.KinesisStreamWarmThroughputObject {
 
@@ -1503,7 +1503,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisStream.KinesisStreamStreamEncryptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 kinesisstream.NewKinesisStreamStreamEncryptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KinesisStreamStreamEncryptionOutputReference
 ```
@@ -1810,7 +1810,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisStream.KinesisStreamStreamModeDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 kinesisstream.NewKinesisStreamStreamModeDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KinesisStreamStreamModeDetailsOutputReference
 ```
@@ -2088,7 +2088,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisStream.KinesisStreamTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 kinesisstream.NewKinesisStreamTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KinesisStreamTagsList
 ```
@@ -2248,7 +2248,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisStream.KinesisStreamTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 kinesisstream.NewKinesisStreamTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KinesisStreamTagsOutputReference
 ```
@@ -2573,7 +2573,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisStream.KinesisStreamWarmThroughputObjectOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kinesisstream"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesis/v3/kinesisstream"
 
 kinesisstream.NewKinesisStreamWarmThroughputObjectOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) KinesisStreamWarmThroughputObjectOutputReference
 ```

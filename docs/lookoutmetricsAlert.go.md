@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlert.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 lookoutmetricsalert.NewLookoutmetricsAlert(scope Construct, id *string, config LookoutmetricsAlertConfig) LookoutmetricsAlert
 ```
@@ -462,7 +462,7 @@ func ResetAlertName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlert.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 lookoutmetricsalert.LookoutmetricsAlert_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlert.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 lookoutmetricsalert.LookoutmetricsAlert_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ lookoutmetricsalert.LookoutmetricsAlert_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlert.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 lookoutmetricsalert.LookoutmetricsAlert_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ lookoutmetricsalert.LookoutmetricsAlert_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlert.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 lookoutmetricsalert.LookoutmetricsAlert_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -883,11 +883,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlertAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 &lookoutmetricsalert.LookoutmetricsAlertAction {
-	LambdaConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lookoutmetricsAlert.LookoutmetricsAlertActionLambdaConfiguration,
-	SnsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lookoutmetricsAlert.LookoutmetricsAlertActionSnsConfiguration,
+	LambdaConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3.lookoutmetricsAlert.LookoutmetricsAlertActionLambdaConfiguration,
+	SnsConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3.lookoutmetricsAlert.LookoutmetricsAlertActionSnsConfiguration,
 }
 ```
 
@@ -933,7 +933,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlertActionLambdaConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 &lookoutmetricsalert.LookoutmetricsAlertActionLambdaConfiguration {
 	LambdaArn: *string,
@@ -983,7 +983,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlertActionSnsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 &lookoutmetricsalert.LookoutmetricsAlertActionSnsConfiguration {
 	RoleArn: *string,
@@ -1033,7 +1033,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlertConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 &lookoutmetricsalert.LookoutmetricsAlertConfig {
 	Connection: interface{},
@@ -1043,7 +1043,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Action: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lookoutmetricsAlert.LookoutmetricsAlertAction,
+	Action: github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3.lookoutmetricsAlert.LookoutmetricsAlertAction,
 	AlertSensitivityThreshold: *f64,
 	AnomalyDetectorArn: *string,
 	AlertDescription: *string,
@@ -1217,7 +1217,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlertActionLambdaConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 lookoutmetricsalert.NewLookoutmetricsAlertActionLambdaConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LookoutmetricsAlertActionLambdaConfigurationOutputReference
 ```
@@ -1524,7 +1524,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlertActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 lookoutmetricsalert.NewLookoutmetricsAlertActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LookoutmetricsAlertActionOutputReference
 ```
@@ -1857,7 +1857,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lookoutmetricsAlert.LookoutmetricsAlertActionSnsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lookoutmetricsalert"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutmetrics/v3/lookoutmetricsalert"
 
 lookoutmetricsalert.NewLookoutmetricsAlertActionSnsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LookoutmetricsAlertActionSnsConfigurationOutputReference
 ```

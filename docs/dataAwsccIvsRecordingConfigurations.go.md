@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsRecordingConfigurations.DataAwsccIvsRecordingConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsrecordingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsrecordingconfigurations"
 
 dataawsccivsrecordingconfigurations.NewDataAwsccIvsRecordingConfigurations(scope Construct, id *string, config DataAwsccIvsRecordingConfigurationsConfig) DataAwsccIvsRecordingConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIvsRecordingConfigurations.DataAwsccIvsRecordingConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsrecordingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsrecordingconfigurations"
 
 dataawsccivsrecordingconfigurations.DataAwsccIvsRecordingConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIvsRecordingConfigurations.DataAwsccIvsRecordingConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsrecordingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsrecordingconfigurations"
 
 dataawsccivsrecordingconfigurations.DataAwsccIvsRecordingConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccivsrecordingconfigurations.DataAwsccIvsRecordingConfigurations_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIvsRecordingConfigurations.DataAwsccIvsRecordingConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsrecordingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsrecordingconfigurations"
 
 dataawsccivsrecordingconfigurations.DataAwsccIvsRecordingConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccivsrecordingconfigurations.DataAwsccIvsRecordingConfigurations_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIvsRecordingConfigurations.DataAwsccIvsRecordingConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsrecordingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsrecordingconfigurations"
 
 dataawsccivsrecordingconfigurations.DataAwsccIvsRecordingConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsRecordingConfigurations.DataAwsccIvsRecordingConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsrecordingconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsrecordingconfigurations"
 
 &dataawsccivsrecordingconfigurations.DataAwsccIvsRecordingConfigurationsConfig {
 	Connection: interface{},

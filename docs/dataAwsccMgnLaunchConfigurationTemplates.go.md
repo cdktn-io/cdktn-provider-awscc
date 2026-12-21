@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMgnLaunchConfigurationTemplates.DataAwsccMgnLaunchConfigurationTemplates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnlaunchconfigurationtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnlaunchconfigurationtemplates"
 
 dataawsccmgnlaunchconfigurationtemplates.NewDataAwsccMgnLaunchConfigurationTemplates(scope Construct, id *string, config DataAwsccMgnLaunchConfigurationTemplatesConfig) DataAwsccMgnLaunchConfigurationTemplates
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMgnLaunchConfigurationTemplates.DataAwsccMgnLaunchConfigurationTemplates.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnlaunchconfigurationtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnlaunchconfigurationtemplates"
 
 dataawsccmgnlaunchconfigurationtemplates.DataAwsccMgnLaunchConfigurationTemplates_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMgnLaunchConfigurationTemplates.DataAwsccMgnLaunchConfigurationTemplates.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnlaunchconfigurationtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnlaunchconfigurationtemplates"
 
 dataawsccmgnlaunchconfigurationtemplates.DataAwsccMgnLaunchConfigurationTemplates_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmgnlaunchconfigurationtemplates.DataAwsccMgnLaunchConfigurationTemplate
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMgnLaunchConfigurationTemplates.DataAwsccMgnLaunchConfigurationTemplates.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnlaunchconfigurationtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnlaunchconfigurationtemplates"
 
 dataawsccmgnlaunchconfigurationtemplates.DataAwsccMgnLaunchConfigurationTemplates_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmgnlaunchconfigurationtemplates.DataAwsccMgnLaunchConfigurationTemplate
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMgnLaunchConfigurationTemplates.DataAwsccMgnLaunchConfigurationTemplates.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnlaunchconfigurationtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnlaunchconfigurationtemplates"
 
 dataawsccmgnlaunchconfigurationtemplates.DataAwsccMgnLaunchConfigurationTemplates_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMgnLaunchConfigurationTemplates.DataAwsccMgnLaunchConfigurationTemplatesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmgnlaunchconfigurationtemplates"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mgn/v3/dataawsccmgnlaunchconfigurationtemplates"
 
 &dataawsccmgnlaunchconfigurationtemplates.DataAwsccMgnLaunchConfigurationTemplatesConfig {
 	Connection: interface{},

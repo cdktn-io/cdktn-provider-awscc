@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimevoiceconnector"
 
 chimevoiceconnector.NewChimeVoiceConnector(scope Construct, id *string, config ChimeVoiceConnectorConfig) ChimeVoiceConnector
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimevoiceconnector"
 
 chimevoiceconnector.ChimeVoiceConnector_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimevoiceconnector"
 
 chimevoiceconnector.ChimeVoiceConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ chimevoiceconnector.ChimeVoiceConnector_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimevoiceconnector"
 
 chimevoiceconnector.ChimeVoiceConnector_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ chimevoiceconnector.ChimeVoiceConnector_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimevoiceconnector"
 
 chimevoiceconnector.ChimeVoiceConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -934,7 +934,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimevoiceconnector"
 
 &chimevoiceconnector.ChimeVoiceConnectorConfig {
 	Connection: interface{},
@@ -1116,7 +1116,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimevoiceconnector"
 
 &chimevoiceconnector.ChimeVoiceConnectorTags {
 	Key: *string,
@@ -1168,7 +1168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimevoiceconnector"
 
 chimevoiceconnector.NewChimeVoiceConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ChimeVoiceConnectorTagsList
 ```
@@ -1328,7 +1328,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/chimevoiceconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chime/v3/chimevoiceconnector"
 
 chimevoiceconnector.NewChimeVoiceConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ChimeVoiceConnectorTagsOutputReference
 ```

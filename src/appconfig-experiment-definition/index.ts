@@ -726,227 +726,11 @@ export interface AppconfigExperimentDefinitionTreatmentsAttributeValues {
 }
 
 export function appconfigExperimentDefinitionTreatmentsAttributeValuesToTerraform(struct?: AppconfigExperimentDefinitionTreatmentsAttributeValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boolean_value: cdktn.booleanToTerraform(struct!.booleanValue),
-    number_array: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.numberArray),
-    number_value: cdktn.numberToTerraform(struct!.numberValue),
-    string_array: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.stringArray),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return appconfigExperimentDefinitionControlAttributeValuesToTerraform(struct);
 }
-
 
 export function appconfigExperimentDefinitionTreatmentsAttributeValuesToHclTerraform(struct?: AppconfigExperimentDefinitionTreatmentsAttributeValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boolean_value: {
-      value: cdktn.booleanToHclTerraform(struct!.booleanValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    number_array: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.numberArray),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-    number_value: {
-      value: cdktn.numberToHclTerraform(struct!.numberValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_array: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.stringArray),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppconfigExperimentDefinitionTreatmentsAttributeValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectKey the key of this item in the map
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
-    super(terraformResource, terraformAttribute, false, complexObjectKey);
-  }
-
-  public get internalValue(): AppconfigExperimentDefinitionTreatmentsAttributeValues | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._booleanValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.booleanValue = this._booleanValue;
-    }
-    if (this._numberArray !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberArray = this._numberArray;
-    }
-    if (this._numberValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValue = this._numberValue;
-    }
-    if (this._stringArray !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringArray = this._stringArray;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppconfigExperimentDefinitionTreatmentsAttributeValues | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._booleanValue = undefined;
-      this._numberArray = undefined;
-      this._numberValue = undefined;
-      this._stringArray = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._booleanValue = value.booleanValue;
-      this._numberArray = value.numberArray;
-      this._numberValue = value.numberValue;
-      this._stringArray = value.stringArray;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // boolean_value - computed: true, optional: true, required: false
-  private _booleanValue?: boolean | cdktn.IResolvable; 
-  public get booleanValue() {
-    return this.getBooleanAttribute('boolean_value');
-  }
-  public set booleanValue(value: boolean | cdktn.IResolvable) {
-    this._booleanValue = value;
-  }
-  public resetBooleanValue() {
-    this._booleanValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get booleanValueInput() {
-    return this._booleanValue;
-  }
-
-  // number_array - computed: true, optional: true, required: false
-  private _numberArray?: number[]; 
-  public get numberArray() {
-    return this.getNumberListAttribute('number_array');
-  }
-  public set numberArray(value: number[]) {
-    this._numberArray = value;
-  }
-  public resetNumberArray() {
-    this._numberArray = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberArrayInput() {
-    return this._numberArray;
-  }
-
-  // number_value - computed: true, optional: true, required: false
-  private _numberValue?: number; 
-  public get numberValue() {
-    return this.getNumberAttribute('number_value');
-  }
-  public set numberValue(value: number) {
-    this._numberValue = value;
-  }
-  public resetNumberValue() {
-    this._numberValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValueInput() {
-    return this._numberValue;
-  }
-
-  // string_array - computed: true, optional: true, required: false
-  private _stringArray?: string[]; 
-  public get stringArray() {
-    return this.getListAttribute('string_array');
-  }
-  public set stringArray(value: string[]) {
-    this._stringArray = value;
-  }
-  public resetStringArray() {
-    this._stringArray = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringArrayInput() {
-    return this._stringArray;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-}
-
-export class AppconfigExperimentDefinitionTreatmentsAttributeValuesMap extends cdktn.ComplexMap {
-  public internalValue? : { [key: string]: AppconfigExperimentDefinitionTreatmentsAttributeValues } | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute);
-  }
-
-  /**
-  * @param key the key of the item to return
-  */
-  public get(key: string): AppconfigExperimentDefinitionTreatmentsAttributeValuesOutputReference {
-    return new AppconfigExperimentDefinitionTreatmentsAttributeValuesOutputReference(this.terraformResource, this.terraformAttribute, key);
-  }
+  return appconfigExperimentDefinitionControlAttributeValuesToHclTerraform(struct);
 }
 export interface AppconfigExperimentDefinitionTreatments {
   /**
@@ -985,7 +769,7 @@ export function appconfigExperimentDefinitionTreatmentsToTerraform(struct?: Appc
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    attribute_values: cdktn.hashMapper(appconfigExperimentDefinitionTreatmentsAttributeValuesToTerraform)(struct!.attributeValues),
+    attribute_values: cdktn.hashMapper(appconfigExperimentDefinitionControlAttributeValuesToTerraform)(struct!.attributeValues),
     description: cdktn.stringToTerraform(struct!.description),
     enabled: cdktn.booleanToTerraform(struct!.enabled),
     key: cdktn.stringToTerraform(struct!.key),
@@ -1001,10 +785,10 @@ export function appconfigExperimentDefinitionTreatmentsToHclTerraform(struct?: A
   }
   const attrs = {
     attribute_values: {
-      value: cdktn.hashMapperHcl(appconfigExperimentDefinitionTreatmentsAttributeValuesToHclTerraform)(struct!.attributeValues),
+      value: cdktn.hashMapperHcl(appconfigExperimentDefinitionControlAttributeValuesToHclTerraform)(struct!.attributeValues),
       isBlock: true,
       type: "map",
-      storageClassType: "AppconfigExperimentDefinitionTreatmentsAttributeValuesMap",
+      storageClassType: "AppconfigExperimentDefinitionControlAttributeValuesMap",
     },
     description: {
       value: cdktn.stringToHclTerraform(struct!.description),
@@ -1105,7 +889,7 @@ export class AppconfigExperimentDefinitionTreatmentsOutputReference extends cdkt
   }
 
   // attribute_values - computed: true, optional: true, required: false
-  private _attributeValues = new AppconfigExperimentDefinitionTreatmentsAttributeValuesMap(this, "attribute_values");
+  private _attributeValues = new AppconfigExperimentDefinitionControlAttributeValuesMap(this, "attribute_values");
   public get attributeValues() {
     return this._attributeValues;
   }
@@ -1116,7 +900,7 @@ export class AppconfigExperimentDefinitionTreatmentsOutputReference extends cdkt
     this._attributeValues.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get attributeValuesInput() {
+  public get attributeValuesInput(): { [key: string]: AppconfigExperimentDefinitionTreatmentsAttributeValues } | cdktn.IResolvable | undefined {
     return this._attributeValues.internalValue;
   }
 

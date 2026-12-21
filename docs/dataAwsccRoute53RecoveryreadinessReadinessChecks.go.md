@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessChecks.DataAwsccRoute53RecoveryreadinessReadinessChecks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesschecks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesschecks"
 
 dataawsccroute53recoveryreadinessreadinesschecks.NewDataAwsccRoute53RecoveryreadinessReadinessChecks(scope Construct, id *string, config DataAwsccRoute53RecoveryreadinessReadinessChecksConfig) DataAwsccRoute53RecoveryreadinessReadinessChecks
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessChecks.DataAwsccRoute53RecoveryreadinessReadinessChecks.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesschecks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesschecks"
 
 dataawsccroute53recoveryreadinessreadinesschecks.DataAwsccRoute53RecoveryreadinessReadinessChecks_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessChecks.DataAwsccRoute53RecoveryreadinessReadinessChecks.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesschecks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesschecks"
 
 dataawsccroute53recoveryreadinessreadinesschecks.DataAwsccRoute53RecoveryreadinessReadinessChecks_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53recoveryreadinessreadinesschecks.DataAwsccRoute53Recoveryreadine
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessChecks.DataAwsccRoute53RecoveryreadinessReadinessChecks.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesschecks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesschecks"
 
 dataawsccroute53recoveryreadinessreadinesschecks.DataAwsccRoute53RecoveryreadinessReadinessChecks_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53recoveryreadinessreadinesschecks.DataAwsccRoute53Recoveryreadine
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessChecks.DataAwsccRoute53RecoveryreadinessReadinessChecks.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesschecks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesschecks"
 
 dataawsccroute53recoveryreadinessreadinesschecks.DataAwsccRoute53RecoveryreadinessReadinessChecks_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessReadinessChecks.DataAwsccRoute53RecoveryreadinessReadinessChecksConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessreadinesschecks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessreadinesschecks"
 
 &dataawsccroute53recoveryreadinessreadinesschecks.DataAwsccRoute53RecoveryreadinessReadinessChecksConfig {
 	Connection: interface{},

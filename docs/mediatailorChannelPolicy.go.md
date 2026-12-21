@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediatailorChannelPolicy.MediatailorChannelPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannelpolicy"
 
 mediatailorchannelpolicy.NewMediatailorChannelPolicy(scope Construct, id *string, config MediatailorChannelPolicyConfig) MediatailorChannelPolicy
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediatailorChannelPolicy.MediatailorChannelPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannelpolicy"
 
 mediatailorchannelpolicy.MediatailorChannelPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediatailorChannelPolicy.MediatailorChannelPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannelpolicy"
 
 mediatailorchannelpolicy.MediatailorChannelPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ mediatailorchannelpolicy.MediatailorChannelPolicy_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediatailorChannelPolicy.MediatailorChannelPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannelpolicy"
 
 mediatailorchannelpolicy.MediatailorChannelPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ mediatailorchannelpolicy.MediatailorChannelPolicy_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediatailorChannelPolicy.MediatailorChannelPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannelpolicy"
 
 mediatailorchannelpolicy.MediatailorChannelPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -779,7 +779,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediatailorChannelPolicy.MediatailorChannelPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediatailorchannelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediatailor/v3/mediatailorchannelpolicy"
 
 &mediatailorchannelpolicy.MediatailorChannelPolicyConfig {
 	Connection: interface{},

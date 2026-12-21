@@ -556,81 +556,11 @@ export interface DataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappings {
 }
 
 export function dataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappingsToTerraform(struct?: DataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccNetworkfirewallFirewallSubnetMappingsToTerraform(struct);
 }
-
 
 export function dataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappingsToHclTerraform(struct?: DataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // ip_address_type - computed: true, optional: false, required: false
-  public get ipAddressType() {
-    return this.getStringAttribute('ip_address_type');
-  }
-
-  // subnet_id - computed: true, optional: false, required: false
-  public get subnetId() {
-    return this.getStringAttribute('subnet_id');
-  }
-}
-
-export class DataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappingsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappingsOutputReference {
-    return new DataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccNetworkfirewallFirewallSubnetMappingsToHclTerraform(struct);
 }
 export interface DataAwsccNetworkfirewallFirewallVpcEndpoint {
 }
@@ -682,7 +612,7 @@ export class DataAwsccNetworkfirewallFirewallVpcEndpointOutputReference extends 
   }
 
   // subnet_mappings - computed: true, optional: false, required: false
-  private _subnetMappings = new DataAwsccNetworkfirewallFirewallVpcEndpointSubnetMappingsList(this, "subnet_mappings", true);
+  private _subnetMappings = new DataAwsccNetworkfirewallFirewallSubnetMappingsList(this, "subnet_mappings", true);
   public get subnetMappings() {
     return this._subnetMappings;
   }

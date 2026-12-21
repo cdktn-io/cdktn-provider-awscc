@@ -247,65 +247,11 @@ export interface DataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAut
 }
 
 export function dataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertionToTerraform(struct?: DataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearerToTerraform(struct);
 }
-
 
 export function dataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertionToHclTerraform(struct?: DataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertion | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertion | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // audience - computed: true, optional: false, required: false
-  public get audience() {
-    return this.getStringAttribute('audience');
-  }
-
-  // signing_algorithm - computed: true, optional: false, required: false
-  public get signingAlgorithm() {
-    return this.getStringAttribute('signing_algorithm');
-  }
-
-  // token_request_secret_arn - computed: true, optional: false, required: false
-  public get tokenRequestSecretArn() {
-    return this.getStringAttribute('token_request_secret_arn');
-  }
+  return dataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearerToHclTerraform(struct);
 }
 export interface DataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearer {
 }
@@ -427,7 +373,7 @@ export class DataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBea
   }
 
   // client_credentials_assertion - computed: true, optional: false, required: false
-  private _clientCredentialsAssertion = new DataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerClientCredentialsAssertionOutputReference(this, "client_credentials_assertion");
+  private _clientCredentialsAssertion = new DataAwsccMskReplicatorKafkaClustersClientAuthenticationSaslOAuthBearerIamJwtBearerOutputReference(this, "client_credentials_assertion");
   public get clientCredentialsAssertion() {
     return this._clientCredentialsAssertion;
   }
@@ -1238,55 +1184,11 @@ export interface DataAwsccMskReplicatorReplicationInfoListTopicReplicationTopicN
 }
 
 export function dataAwsccMskReplicatorReplicationInfoListTopicReplicationTopicNameConfigurationToTerraform(struct?: DataAwsccMskReplicatorReplicationInfoListTopicReplicationTopicNameConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMskReplicatorReplicationInfoListTopicReplicationStartingPositionToTerraform(struct);
 }
-
 
 export function dataAwsccMskReplicatorReplicationInfoListTopicReplicationTopicNameConfigurationToHclTerraform(struct?: DataAwsccMskReplicatorReplicationInfoListTopicReplicationTopicNameConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMskReplicatorReplicationInfoListTopicReplicationTopicNameConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMskReplicatorReplicationInfoListTopicReplicationTopicNameConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMskReplicatorReplicationInfoListTopicReplicationTopicNameConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccMskReplicatorReplicationInfoListTopicReplicationStartingPositionToHclTerraform(struct);
 }
 export interface DataAwsccMskReplicatorReplicationInfoListTopicReplication {
 }
@@ -1359,7 +1261,7 @@ export class DataAwsccMskReplicatorReplicationInfoListTopicReplicationOutputRefe
   }
 
   // topic_name_configuration - computed: true, optional: false, required: false
-  private _topicNameConfiguration = new DataAwsccMskReplicatorReplicationInfoListTopicReplicationTopicNameConfigurationOutputReference(this, "topic_name_configuration");
+  private _topicNameConfiguration = new DataAwsccMskReplicatorReplicationInfoListTopicReplicationStartingPositionOutputReference(this, "topic_name_configuration");
   public get topicNameConfiguration() {
     return this._topicNameConfiguration;
   }

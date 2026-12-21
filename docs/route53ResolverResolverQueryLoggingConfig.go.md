@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfig.Route53ResolverResolverQueryLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfig"
 
 route53resolverresolverqueryloggingconfig.NewRoute53ResolverResolverQueryLoggingConfig(scope Construct, id *string, config Route53ResolverResolverQueryLoggingConfigConfig) Route53ResolverResolverQueryLoggingConfig
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfig.Route53ResolverResolverQueryLoggingConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfig"
 
 route53resolverresolverqueryloggingconfig.Route53ResolverResolverQueryLoggingConfig_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfig.Route53ResolverResolverQueryLoggingConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfig"
 
 route53resolverresolverqueryloggingconfig.Route53ResolverResolverQueryLoggingConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ route53resolverresolverqueryloggingconfig.Route53ResolverResolverQueryLoggingCon
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfig.Route53ResolverResolverQueryLoggingConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfig"
 
 route53resolverresolverqueryloggingconfig.Route53ResolverResolverQueryLoggingConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ route53resolverresolverqueryloggingconfig.Route53ResolverResolverQueryLoggingCon
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfig.Route53ResolverResolverQueryLoggingConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfig"
 
 route53resolverresolverqueryloggingconfig.Route53ResolverResolverQueryLoggingConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -923,7 +923,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfig.Route53ResolverResolverQueryLoggingConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfig"
 
 &route53resolverresolverqueryloggingconfig.Route53ResolverResolverQueryLoggingConfigConfig {
 	Connection: interface{},
@@ -1073,7 +1073,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfig.Route53ResolverResolverQueryLoggingConfigTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfig"
 
 &route53resolverresolverqueryloggingconfig.Route53ResolverResolverQueryLoggingConfigTags {
 	Key: *string,
@@ -1129,7 +1129,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfig.Route53ResolverResolverQueryLoggingConfigTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfig"
 
 route53resolverresolverqueryloggingconfig.NewRoute53ResolverResolverQueryLoggingConfigTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Route53ResolverResolverQueryLoggingConfigTagsList
 ```
@@ -1289,7 +1289,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ResolverResolverQueryLoggingConfig.Route53ResolverResolverQueryLoggingConfigTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverqueryloggingconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverqueryloggingconfig"
 
 route53resolverresolverqueryloggingconfig.NewRoute53ResolverResolverQueryLoggingConfigTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Route53ResolverResolverQueryLoggingConfigTagsOutputReference
 ```

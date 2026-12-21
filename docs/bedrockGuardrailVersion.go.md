@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockGuardrailVersion.BedrockGuardrailVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockguardrailversion"
 
 bedrockguardrailversion.NewBedrockGuardrailVersion(scope Construct, id *string, config BedrockGuardrailVersionConfig) BedrockGuardrailVersion
 ```
@@ -442,7 +442,7 @@ func ResetDescription()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockGuardrailVersion.BedrockGuardrailVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockguardrailversion"
 
 bedrockguardrailversion.BedrockGuardrailVersion_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockGuardrailVersion.BedrockGuardrailVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockguardrailversion"
 
 bedrockguardrailversion.BedrockGuardrailVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ bedrockguardrailversion.BedrockGuardrailVersion_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockGuardrailVersion.BedrockGuardrailVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockguardrailversion"
 
 bedrockguardrailversion.BedrockGuardrailVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ bedrockguardrailversion.BedrockGuardrailVersion_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockGuardrailVersion.BedrockGuardrailVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockguardrailversion"
 
 bedrockguardrailversion.BedrockGuardrailVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -819,7 +819,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockGuardrailVersion.BedrockGuardrailVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockguardrailversion"
 
 &bedrockguardrailversion.BedrockGuardrailVersionConfig {
 	Connection: interface{},

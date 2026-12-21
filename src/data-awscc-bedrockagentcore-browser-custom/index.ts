@@ -210,60 +210,11 @@ export interface DataAwsccBedrockagentcoreBrowserCustomEnterprisePoliciesLocatio
 }
 
 export function dataAwsccBedrockagentcoreBrowserCustomEnterprisePoliciesLocationToTerraform(struct?: DataAwsccBedrockagentcoreBrowserCustomEnterprisePoliciesLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockagentcoreBrowserCustomRecordingConfigS3LocationToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockagentcoreBrowserCustomEnterprisePoliciesLocationToHclTerraform(struct?: DataAwsccBedrockagentcoreBrowserCustomEnterprisePoliciesLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockagentcoreBrowserCustomEnterprisePoliciesLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockagentcoreBrowserCustomEnterprisePoliciesLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockagentcoreBrowserCustomEnterprisePoliciesLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // prefix - computed: true, optional: false, required: false
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
+  return dataAwsccBedrockagentcoreBrowserCustomRecordingConfigS3LocationToHclTerraform(struct);
 }
 export interface DataAwsccBedrockagentcoreBrowserCustomEnterprisePolicies {
 }
@@ -317,7 +268,7 @@ export class DataAwsccBedrockagentcoreBrowserCustomEnterprisePoliciesOutputRefer
   }
 
   // location - computed: true, optional: false, required: false
-  private _location = new DataAwsccBedrockagentcoreBrowserCustomEnterprisePoliciesLocationOutputReference(this, "location");
+  private _location = new DataAwsccBedrockagentcoreBrowserCustomRecordingConfigS3LocationOutputReference(this, "location");
   public get location() {
     return this._location;
   }

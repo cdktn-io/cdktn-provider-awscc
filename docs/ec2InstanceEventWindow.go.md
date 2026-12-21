@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 ec2instanceeventwindow.NewEc2InstanceEventWindow(scope Construct, id *string, config Ec2InstanceEventWindowConfig) Ec2InstanceEventWindow
 ```
@@ -489,7 +489,7 @@ func ResetTimeRanges()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindow.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 ec2instanceeventwindow.Ec2InstanceEventWindow_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindow.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 ec2instanceeventwindow.Ec2InstanceEventWindow_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ ec2instanceeventwindow.Ec2InstanceEventWindow_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindow.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 ec2instanceeventwindow.Ec2InstanceEventWindow_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ ec2instanceeventwindow.Ec2InstanceEventWindow_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindow.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 ec2instanceeventwindow.Ec2InstanceEventWindow_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -910,7 +910,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 &ec2instanceeventwindow.Ec2InstanceEventWindowConfig {
 	Connection: interface{},
@@ -1076,7 +1076,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 &ec2instanceeventwindow.Ec2InstanceEventWindowTags {
 	Key: *string,
@@ -1126,7 +1126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTimeRanges.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 &ec2instanceeventwindow.Ec2InstanceEventWindowTimeRanges {
 	EndHour: *f64,
@@ -1210,7 +1210,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 ec2instanceeventwindow.NewEc2InstanceEventWindowTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2InstanceEventWindowTagsList
 ```
@@ -1370,7 +1370,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 ec2instanceeventwindow.NewEc2InstanceEventWindowTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2InstanceEventWindowTagsOutputReference
 ```
@@ -1695,7 +1695,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTimeRangesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 ec2instanceeventwindow.NewEc2InstanceEventWindowTimeRangesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2InstanceEventWindowTimeRangesList
 ```
@@ -1855,7 +1855,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTimeRangesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2instanceeventwindow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2instanceeventwindow"
 
 ec2instanceeventwindow.NewEc2InstanceEventWindowTimeRangesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2InstanceEventWindowTimeRangesOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceNotifyConfigurations.DataAwsccSmsvoiceNotifyConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicenotifyconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicenotifyconfigurations"
 
 dataawsccsmsvoicenotifyconfigurations.NewDataAwsccSmsvoiceNotifyConfigurations(scope Construct, id *string, config DataAwsccSmsvoiceNotifyConfigurationsConfig) DataAwsccSmsvoiceNotifyConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSmsvoiceNotifyConfigurations.DataAwsccSmsvoiceNotifyConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicenotifyconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicenotifyconfigurations"
 
 dataawsccsmsvoicenotifyconfigurations.DataAwsccSmsvoiceNotifyConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSmsvoiceNotifyConfigurations.DataAwsccSmsvoiceNotifyConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicenotifyconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicenotifyconfigurations"
 
 dataawsccsmsvoicenotifyconfigurations.DataAwsccSmsvoiceNotifyConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsmsvoicenotifyconfigurations.DataAwsccSmsvoiceNotifyConfigurations_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSmsvoiceNotifyConfigurations.DataAwsccSmsvoiceNotifyConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicenotifyconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicenotifyconfigurations"
 
 dataawsccsmsvoicenotifyconfigurations.DataAwsccSmsvoiceNotifyConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsmsvoicenotifyconfigurations.DataAwsccSmsvoiceNotifyConfigurations_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSmsvoiceNotifyConfigurations.DataAwsccSmsvoiceNotifyConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicenotifyconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicenotifyconfigurations"
 
 dataawsccsmsvoicenotifyconfigurations.DataAwsccSmsvoiceNotifyConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSmsvoiceNotifyConfigurations.DataAwsccSmsvoiceNotifyConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsmsvoicenotifyconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/smsvoice/v3/dataawsccsmsvoicenotifyconfigurations"
 
 &dataawsccsmsvoicenotifyconfigurations.DataAwsccSmsvoiceNotifyConfigurationsConfig {
 	Connection: interface{},

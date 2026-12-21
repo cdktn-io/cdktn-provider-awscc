@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamApplicationEntitlementAssociation.DataAwsccAppstreamApplicationEntitlementAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamapplicationentitlementassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamapplicationentitlementassociation"
 
 dataawsccappstreamapplicationentitlementassociation.NewDataAwsccAppstreamApplicationEntitlementAssociation(scope Construct, id *string, config DataAwsccAppstreamApplicationEntitlementAssociationConfig) DataAwsccAppstreamApplicationEntitlementAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAppstreamApplicationEntitlementAssociation.DataAwsccAppstreamApplicationEntitlementAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamapplicationentitlementassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamapplicationentitlementassociation"
 
 dataawsccappstreamapplicationentitlementassociation.DataAwsccAppstreamApplicationEntitlementAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAppstreamApplicationEntitlementAssociation.DataAwsccAppstreamApplicationEntitlementAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamapplicationentitlementassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamapplicationentitlementassociation"
 
 dataawsccappstreamapplicationentitlementassociation.DataAwsccAppstreamApplicationEntitlementAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccappstreamapplicationentitlementassociation.DataAwsccAppstreamApplicatio
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAppstreamApplicationEntitlementAssociation.DataAwsccAppstreamApplicationEntitlementAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamapplicationentitlementassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamapplicationentitlementassociation"
 
 dataawsccappstreamapplicationentitlementassociation.DataAwsccAppstreamApplicationEntitlementAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccappstreamapplicationentitlementassociation.DataAwsccAppstreamApplicatio
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAppstreamApplicationEntitlementAssociation.DataAwsccAppstreamApplicationEntitlementAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamapplicationentitlementassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamapplicationentitlementassociation"
 
 dataawsccappstreamapplicationentitlementassociation.DataAwsccAppstreamApplicationEntitlementAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAppstreamApplicationEntitlementAssociation.DataAwsccAppstreamApplicationEntitlementAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccappstreamapplicationentitlementassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/dataawsccappstreamapplicationentitlementassociation"
 
 &dataawsccappstreamapplicationentitlementassociation.DataAwsccAppstreamApplicationEntitlementAssociationConfig {
 	Connection: interface{},

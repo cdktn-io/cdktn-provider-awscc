@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsVariantStore.DataAwsccOmicsVariantStore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvariantstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsvariantstore"
 
 dataawsccomicsvariantstore.NewDataAwsccOmicsVariantStore(scope Construct, id *string, config DataAwsccOmicsVariantStoreConfig) DataAwsccOmicsVariantStore
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOmicsVariantStore.DataAwsccOmicsVariantStore.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvariantstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsvariantstore"
 
 dataawsccomicsvariantstore.DataAwsccOmicsVariantStore_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOmicsVariantStore.DataAwsccOmicsVariantStore.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvariantstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsvariantstore"
 
 dataawsccomicsvariantstore.DataAwsccOmicsVariantStore_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccomicsvariantstore.DataAwsccOmicsVariantStore_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOmicsVariantStore.DataAwsccOmicsVariantStore.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvariantstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsvariantstore"
 
 dataawsccomicsvariantstore.DataAwsccOmicsVariantStore_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccomicsvariantstore.DataAwsccOmicsVariantStore_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOmicsVariantStore.DataAwsccOmicsVariantStore.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvariantstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsvariantstore"
 
 dataawsccomicsvariantstore.DataAwsccOmicsVariantStore_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsVariantStore.DataAwsccOmicsVariantStoreConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvariantstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsvariantstore"
 
 &dataawsccomicsvariantstore.DataAwsccOmicsVariantStoreConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsVariantStore.DataAwsccOmicsVariantStoreReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvariantstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsvariantstore"
 
 &dataawsccomicsvariantstore.DataAwsccOmicsVariantStoreReference {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvaria
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsVariantStore.DataAwsccOmicsVariantStoreSseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvariantstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsvariantstore"
 
 &dataawsccomicsvariantstore.DataAwsccOmicsVariantStoreSseConfig {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvaria
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsVariantStore.DataAwsccOmicsVariantStoreReferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvariantstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsvariantstore"
 
 dataawsccomicsvariantstore.NewDataAwsccOmicsVariantStoreReferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccOmicsVariantStoreReferenceOutputReference
 ```
@@ -1163,7 +1163,7 @@ func InternalValue() DataAwsccOmicsVariantStoreReference
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsVariantStore.DataAwsccOmicsVariantStoreSseConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsvariantstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsvariantstore"
 
 dataawsccomicsvariantstore.NewDataAwsccOmicsVariantStoreSseConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccOmicsVariantStoreSseConfigOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSets.DataAwsccSsoPermissionSets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionsets"
 
 dataawsccssopermissionsets.NewDataAwsccSsoPermissionSets(scope Construct, id *string, config DataAwsccSsoPermissionSetsConfig) DataAwsccSsoPermissionSets
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSets.DataAwsccSsoPermissionSets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionsets"
 
 dataawsccssopermissionsets.DataAwsccSsoPermissionSets_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSets.DataAwsccSsoPermissionSets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionsets"
 
 dataawsccssopermissionsets.DataAwsccSsoPermissionSets_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssopermissionsets.DataAwsccSsoPermissionSets_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSets.DataAwsccSsoPermissionSets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionsets"
 
 dataawsccssopermissionsets.DataAwsccSsoPermissionSets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssopermissionsets.DataAwsccSsoPermissionSets_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSets.DataAwsccSsoPermissionSets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionsets"
 
 dataawsccssopermissionsets.DataAwsccSsoPermissionSets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsoPermissionSets.DataAwsccSsoPermissionSetsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssopermissionsets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sso/v3/dataawsccssopermissionsets"
 
 &dataawsccssopermissionsets.DataAwsccSsoPermissionSetsConfig {
 	Connection: interface{},

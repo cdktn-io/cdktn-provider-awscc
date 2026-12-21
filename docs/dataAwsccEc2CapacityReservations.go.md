@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2CapacityReservations.DataAwsccEc2CapacityReservations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacityreservations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacityreservations"
 
 dataawsccec2capacityreservations.NewDataAwsccEc2CapacityReservations(scope Construct, id *string, config DataAwsccEc2CapacityReservationsConfig) DataAwsccEc2CapacityReservations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2CapacityReservations.DataAwsccEc2CapacityReservations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacityreservations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacityreservations"
 
 dataawsccec2capacityreservations.DataAwsccEc2CapacityReservations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2CapacityReservations.DataAwsccEc2CapacityReservations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacityreservations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacityreservations"
 
 dataawsccec2capacityreservations.DataAwsccEc2CapacityReservations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2capacityreservations.DataAwsccEc2CapacityReservations_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2CapacityReservations.DataAwsccEc2CapacityReservations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacityreservations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacityreservations"
 
 dataawsccec2capacityreservations.DataAwsccEc2CapacityReservations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2capacityreservations.DataAwsccEc2CapacityReservations_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2CapacityReservations.DataAwsccEc2CapacityReservations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacityreservations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacityreservations"
 
 dataawsccec2capacityreservations.DataAwsccEc2CapacityReservations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2CapacityReservations.DataAwsccEc2CapacityReservationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacityreservations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacityreservations"
 
 &dataawsccec2capacityreservations.DataAwsccEc2CapacityReservationsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminology.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 translateterminology.NewTranslateTerminology(scope Construct, id *string, config TranslateTerminologyConfig) TranslateTerminology
 ```
@@ -509,7 +509,7 @@ func ResetTerminologyData()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminology.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 translateterminology.TranslateTerminology_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminology.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 translateterminology.TranslateTerminology_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ translateterminology.TranslateTerminology_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminology.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 translateterminology.TranslateTerminology_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ translateterminology.TranslateTerminology_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminology.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 translateterminology.TranslateTerminology_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1040,7 +1040,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 &translateterminology.TranslateTerminologyConfig {
 	Connection: interface{},
@@ -1052,10 +1052,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminolog
 	Provisioners: *[]interface{},
 	Name: *string,
 	Description: *string,
-	EncryptionKey: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.translateTerminology.TranslateTerminologyEncryptionKey,
+	EncryptionKey: github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3.translateTerminology.TranslateTerminologyEncryptionKey,
 	MergeStrategy: *string,
 	Tags: interface{},
-	TerminologyData: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.translateTerminology.TranslateTerminologyTerminologyData,
+	TerminologyData: github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3.translateTerminology.TranslateTerminologyTerminologyData,
 }
 ```
 
@@ -1238,7 +1238,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyEncryptionKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 &translateterminology.TranslateTerminologyEncryptionKey {
 	Id: *string,
@@ -1291,7 +1291,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 &translateterminology.TranslateTerminologyTags {
 	Key: *string,
@@ -1341,7 +1341,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyTerminologyData.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 &translateterminology.TranslateTerminologyTerminologyData {
 	Directionality: *string,
@@ -1409,7 +1409,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyEncryptionKeyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 translateterminology.NewTranslateTerminologyEncryptionKeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TranslateTerminologyEncryptionKeyOutputReference
 ```
@@ -1716,7 +1716,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 translateterminology.NewTranslateTerminologyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TranslateTerminologyTagsList
 ```
@@ -1876,7 +1876,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 translateterminology.NewTranslateTerminologyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TranslateTerminologyTagsOutputReference
 ```
@@ -2201,7 +2201,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyTerminologyDataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/translateterminology"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/translate/v3/translateterminology"
 
 translateterminology.NewTranslateTerminologyTerminologyDataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TranslateTerminologyTerminologyDataOutputReference
 ```

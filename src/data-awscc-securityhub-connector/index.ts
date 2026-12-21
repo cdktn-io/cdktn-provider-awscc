@@ -106,60 +106,11 @@ export interface DataAwsccSecurityhubConnectorProviderNameAzureScopeConfiguratio
 }
 
 export function dataAwsccSecurityhubConnectorProviderNameAzureScopeConfigurationToTerraform(struct?: DataAwsccSecurityhubConnectorProviderNameAzureScopeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSecurityhubConnectorProviderNameGcpScopeConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccSecurityhubConnectorProviderNameAzureScopeConfigurationToHclTerraform(struct?: DataAwsccSecurityhubConnectorProviderNameAzureScopeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSecurityhubConnectorProviderNameAzureScopeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSecurityhubConnectorProviderNameAzureScopeConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSecurityhubConnectorProviderNameAzureScopeConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // scope_type - computed: true, optional: false, required: false
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-
-  // scope_values - computed: true, optional: false, required: false
-  public get scopeValues() {
-    return cdktn.Fn.tolist(this.getListAttribute('scope_values'));
-  }
+  return dataAwsccSecurityhubConnectorProviderNameGcpScopeConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccSecurityhubConnectorProviderNameAzure {
 }
@@ -221,7 +172,7 @@ export class DataAwsccSecurityhubConnectorProviderNameAzureOutputReference exten
   }
 
   // scope_configuration - computed: true, optional: false, required: false
-  private _scopeConfiguration = new DataAwsccSecurityhubConnectorProviderNameAzureScopeConfigurationOutputReference(this, "scope_configuration");
+  private _scopeConfiguration = new DataAwsccSecurityhubConnectorProviderNameGcpScopeConfigurationOutputReference(this, "scope_configuration");
   public get scopeConfiguration() {
     return this._scopeConfiguration;
   }

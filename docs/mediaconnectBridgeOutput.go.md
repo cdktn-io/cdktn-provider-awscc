@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectbridgeoutput"
 
 mediaconnectbridgeoutput.NewMediaconnectBridgeOutput(scope Construct, id *string, config MediaconnectBridgeOutputConfig) MediaconnectBridgeOutput
 ```
@@ -448,7 +448,7 @@ func PutNetworkOutput(value MediaconnectBridgeOutputNetworkOutput)
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutput.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectbridgeoutput"
 
 mediaconnectbridgeoutput.MediaconnectBridgeOutput_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutput.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectbridgeoutput"
 
 mediaconnectbridgeoutput.MediaconnectBridgeOutput_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ mediaconnectbridgeoutput.MediaconnectBridgeOutput_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutput.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectbridgeoutput"
 
 mediaconnectbridgeoutput.MediaconnectBridgeOutput_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ mediaconnectbridgeoutput.MediaconnectBridgeOutput_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutput.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectbridgeoutput"
 
 mediaconnectbridgeoutput.MediaconnectBridgeOutput_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -814,7 +814,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutputConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectbridgeoutput"
 
 &mediaconnectbridgeoutput.MediaconnectBridgeOutputConfig {
 	Connection: interface{},
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectbridgeo
 	Provisioners: *[]interface{},
 	BridgeArn: *string,
 	Name: *string,
-	NetworkOutput: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.mediaconnectBridgeOutput.MediaconnectBridgeOutputNetworkOutput,
+	NetworkOutput: github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3.mediaconnectBridgeOutput.MediaconnectBridgeOutputNetworkOutput,
 }
 ```
 
@@ -964,7 +964,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutputNetworkOutput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectbridgeoutput"
 
 &mediaconnectbridgeoutput.MediaconnectBridgeOutputNetworkOutput {
 	IpAddress: *string,
@@ -1064,7 +1064,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutputNetworkOutputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediaconnectbridgeoutput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediaconnect/v3/mediaconnectbridgeoutput"
 
 mediaconnectbridgeoutput.NewMediaconnectBridgeOutputNetworkOutputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MediaconnectBridgeOutputNetworkOutputOutputReference
 ```

@@ -59,91 +59,11 @@ export interface Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOn
 }
 
 export function eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfigurationToTerraform(struct?: Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-  }
+  return eventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationToTerraform(struct);
 }
-
 
 export function eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfigurationToHclTerraform(struct?: Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arn = value.arn;
-    }
-  }
-
-  // arn - computed: true, optional: true, required: false
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  public resetArn() {
-    this._arn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
+  return eventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationToHclTerraform(struct);
 }
 export interface Eventsv2EventSourceConfigurationAwsServiceEventsConfiguration {
   /**
@@ -173,7 +93,7 @@ export function eventsv2EventSourceConfigurationAwsServiceEventsConfigurationToT
   }
   return {
     aws_service: cdktn.stringToTerraform(struct!.awsService),
-    on_failure_configuration: eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfigurationToTerraform(struct!.onFailureConfiguration),
+    on_failure_configuration: eventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationToTerraform(struct!.onFailureConfiguration),
     pattern: cdktn.stringToTerraform(struct!.pattern),
   }
 }
@@ -192,10 +112,10 @@ export function eventsv2EventSourceConfigurationAwsServiceEventsConfigurationToH
       storageClassType: "string",
     },
     on_failure_configuration: {
-      value: eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfigurationToHclTerraform(struct!.onFailureConfiguration),
+      value: eventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationToHclTerraform(struct!.onFailureConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfiguration",
+      storageClassType: "Eventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfiguration",
     },
     pattern: {
       value: cdktn.stringToHclTerraform(struct!.pattern),
@@ -280,7 +200,7 @@ export class Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOutput
   }
 
   // on_failure_configuration - computed: true, optional: true, required: false
-  private _onFailureConfiguration = new Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfigurationOutputReference(this, "on_failure_configuration");
+  private _onFailureConfiguration = new Eventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationOutputReference(this, "on_failure_configuration");
   public get onFailureConfiguration() {
     return this._onFailureConfiguration;
   }
@@ -291,7 +211,7 @@ export class Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOutput
     this._onFailureConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get onFailureConfigurationInput() {
+  public get onFailureConfigurationInput(): Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOnFailureConfiguration | cdktn.IResolvable | undefined {
     return this._onFailureConfiguration.internalValue;
   }
 

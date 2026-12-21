@@ -57,178 +57,11 @@ export interface TranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteT
 }
 
 export function transcribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRangeToTerraform(struct?: TranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_time: cdktn.numberToTerraform(struct!.endTime),
-    first: cdktn.numberToTerraform(struct!.first),
-    last: cdktn.numberToTerraform(struct!.last),
-    start_time: cdktn.numberToTerraform(struct!.startTime),
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToTerraform(struct);
 }
-
 
 export function transcribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRangeToHclTerraform(struct?: TranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_time: {
-      value: cdktn.numberToHclTerraform(struct!.endTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    first: {
-      value: cdktn.numberToHclTerraform(struct!.first),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    last: {
-      value: cdktn.numberToHclTerraform(struct!.last),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    start_time: {
-      value: cdktn.numberToHclTerraform(struct!.startTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class TranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): TranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endTime = this._endTime;
-    }
-    if (this._first !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.first = this._first;
-    }
-    if (this._last !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.last = this._last;
-    }
-    if (this._startTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startTime = this._startTime;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endTime = undefined;
-      this._first = undefined;
-      this._last = undefined;
-      this._startTime = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endTime = value.endTime;
-      this._first = value.first;
-      this._last = value.last;
-      this._startTime = value.startTime;
-    }
-  }
-
-  // end_time - computed: true, optional: true, required: false
-  private _endTime?: number; 
-  public get endTime() {
-    return this.getNumberAttribute('end_time');
-  }
-  public set endTime(value: number) {
-    this._endTime = value;
-  }
-  public resetEndTime() {
-    this._endTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endTimeInput() {
-    return this._endTime;
-  }
-
-  // first - computed: true, optional: true, required: false
-  private _first?: number; 
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-  public set first(value: number) {
-    this._first = value;
-  }
-  public resetFirst() {
-    this._first = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firstInput() {
-    return this._first;
-  }
-
-  // last - computed: true, optional: true, required: false
-  private _last?: number; 
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-  public set last(value: number) {
-    this._last = value;
-  }
-  public resetLast() {
-    this._last = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastInput() {
-    return this._last;
-  }
-
-  // start_time - computed: true, optional: true, required: false
-  private _startTime?: number; 
-  public get startTime() {
-    return this.getNumberAttribute('start_time');
-  }
-  public set startTime(value: number) {
-    this._startTime = value;
-  }
-  public resetStartTime() {
-    this._startTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
-    return this._startTime;
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToHclTerraform(struct);
 }
 export interface TranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange {
   /**
@@ -250,178 +83,11 @@ export interface TranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeT
 }
 
 export function transcribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRangeToTerraform(struct?: TranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_percentage: cdktn.numberToTerraform(struct!.endPercentage),
-    first: cdktn.numberToTerraform(struct!.first),
-    last: cdktn.numberToTerraform(struct!.last),
-    start_percentage: cdktn.numberToTerraform(struct!.startPercentage),
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToTerraform(struct);
 }
-
 
 export function transcribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRangeToHclTerraform(struct?: TranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.endPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    first: {
-      value: cdktn.numberToHclTerraform(struct!.first),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    last: {
-      value: cdktn.numberToHclTerraform(struct!.last),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    start_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.startPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class TranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): TranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endPercentage = this._endPercentage;
-    }
-    if (this._first !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.first = this._first;
-    }
-    if (this._last !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.last = this._last;
-    }
-    if (this._startPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startPercentage = this._startPercentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endPercentage = undefined;
-      this._first = undefined;
-      this._last = undefined;
-      this._startPercentage = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endPercentage = value.endPercentage;
-      this._first = value.first;
-      this._last = value.last;
-      this._startPercentage = value.startPercentage;
-    }
-  }
-
-  // end_percentage - computed: true, optional: true, required: false
-  private _endPercentage?: number; 
-  public get endPercentage() {
-    return this.getNumberAttribute('end_percentage');
-  }
-  public set endPercentage(value: number) {
-    this._endPercentage = value;
-  }
-  public resetEndPercentage() {
-    this._endPercentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endPercentageInput() {
-    return this._endPercentage;
-  }
-
-  // first - computed: true, optional: true, required: false
-  private _first?: number; 
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-  public set first(value: number) {
-    this._first = value;
-  }
-  public resetFirst() {
-    this._first = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firstInput() {
-    return this._first;
-  }
-
-  // last - computed: true, optional: true, required: false
-  private _last?: number; 
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-  public set last(value: number) {
-    this._last = value;
-  }
-  public resetLast() {
-    this._last = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastInput() {
-    return this._last;
-  }
-
-  // start_percentage - computed: true, optional: true, required: false
-  private _startPercentage?: number; 
-  public get startPercentage() {
-    return this.getNumberAttribute('start_percentage');
-  }
-  public set startPercentage(value: number) {
-    this._startPercentage = value;
-  }
-  public resetStartPercentage() {
-    this._startPercentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startPercentageInput() {
-    return this._startPercentage;
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToHclTerraform(struct);
 }
 export interface TranscribeCallAnalyticsCategoryRulesInterruptionFilter {
   /**
@@ -452,10 +118,10 @@ export function transcribeCallAnalyticsCategoryRulesInterruptionFilterToTerrafor
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    absolute_time_range: transcribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRangeToTerraform(struct!.absoluteTimeRange),
+    absolute_time_range: transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToTerraform(struct!.absoluteTimeRange),
     negate: cdktn.booleanToTerraform(struct!.negate),
     participant_role: cdktn.stringToTerraform(struct!.participantRole),
-    relative_time_range: transcribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRangeToTerraform(struct!.relativeTimeRange),
+    relative_time_range: transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToTerraform(struct!.relativeTimeRange),
     threshold: cdktn.numberToTerraform(struct!.threshold),
   }
 }
@@ -468,10 +134,10 @@ export function transcribeCallAnalyticsCategoryRulesInterruptionFilterToHclTerra
   }
   const attrs = {
     absolute_time_range: {
-      value: transcribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRangeToHclTerraform(struct!.absoluteTimeRange),
+      value: transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToHclTerraform(struct!.absoluteTimeRange),
       isBlock: true,
       type: "struct",
-      storageClassType: "TranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRange",
+      storageClassType: "TranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRange",
     },
     negate: {
       value: cdktn.booleanToHclTerraform(struct!.negate),
@@ -486,10 +152,10 @@ export function transcribeCallAnalyticsCategoryRulesInterruptionFilterToHclTerra
       storageClassType: "string",
     },
     relative_time_range: {
-      value: transcribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRangeToHclTerraform(struct!.relativeTimeRange),
+      value: transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToHclTerraform(struct!.relativeTimeRange),
       isBlock: true,
       type: "struct",
-      storageClassType: "TranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange",
+      storageClassType: "TranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRange",
     },
     threshold: {
       value: cdktn.numberToHclTerraform(struct!.threshold),
@@ -570,7 +236,7 @@ export class TranscribeCallAnalyticsCategoryRulesInterruptionFilterOutputReferen
   }
 
   // absolute_time_range - computed: true, optional: true, required: false
-  private _absoluteTimeRange = new TranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
+  private _absoluteTimeRange = new TranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
   public get absoluteTimeRange() {
     return this._absoluteTimeRange;
   }
@@ -581,7 +247,7 @@ export class TranscribeCallAnalyticsCategoryRulesInterruptionFilterOutputReferen
     this._absoluteTimeRange.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get absoluteTimeRangeInput() {
+  public get absoluteTimeRangeInput(): TranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRange | cdktn.IResolvable | undefined {
     return this._absoluteTimeRange.internalValue;
   }
 
@@ -618,7 +284,7 @@ export class TranscribeCallAnalyticsCategoryRulesInterruptionFilterOutputReferen
   }
 
   // relative_time_range - computed: true, optional: true, required: false
-  private _relativeTimeRange = new TranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
+  private _relativeTimeRange = new TranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
   public get relativeTimeRange() {
     return this._relativeTimeRange;
   }
@@ -629,7 +295,7 @@ export class TranscribeCallAnalyticsCategoryRulesInterruptionFilterOutputReferen
     this._relativeTimeRange.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get relativeTimeRangeInput() {
+  public get relativeTimeRangeInput(): TranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange | cdktn.IResolvable | undefined {
     return this._relativeTimeRange.internalValue;
   }
 
@@ -669,178 +335,11 @@ export interface TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTi
 }
 
 export function transcribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRangeToTerraform(struct?: TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_time: cdktn.numberToTerraform(struct!.endTime),
-    first: cdktn.numberToTerraform(struct!.first),
-    last: cdktn.numberToTerraform(struct!.last),
-    start_time: cdktn.numberToTerraform(struct!.startTime),
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToTerraform(struct);
 }
-
 
 export function transcribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRangeToHclTerraform(struct?: TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_time: {
-      value: cdktn.numberToHclTerraform(struct!.endTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    first: {
-      value: cdktn.numberToHclTerraform(struct!.first),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    last: {
-      value: cdktn.numberToHclTerraform(struct!.last),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    start_time: {
-      value: cdktn.numberToHclTerraform(struct!.startTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endTime = this._endTime;
-    }
-    if (this._first !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.first = this._first;
-    }
-    if (this._last !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.last = this._last;
-    }
-    if (this._startTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startTime = this._startTime;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endTime = undefined;
-      this._first = undefined;
-      this._last = undefined;
-      this._startTime = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endTime = value.endTime;
-      this._first = value.first;
-      this._last = value.last;
-      this._startTime = value.startTime;
-    }
-  }
-
-  // end_time - computed: true, optional: true, required: false
-  private _endTime?: number; 
-  public get endTime() {
-    return this.getNumberAttribute('end_time');
-  }
-  public set endTime(value: number) {
-    this._endTime = value;
-  }
-  public resetEndTime() {
-    this._endTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endTimeInput() {
-    return this._endTime;
-  }
-
-  // first - computed: true, optional: true, required: false
-  private _first?: number; 
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-  public set first(value: number) {
-    this._first = value;
-  }
-  public resetFirst() {
-    this._first = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firstInput() {
-    return this._first;
-  }
-
-  // last - computed: true, optional: true, required: false
-  private _last?: number; 
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-  public set last(value: number) {
-    this._last = value;
-  }
-  public resetLast() {
-    this._last = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastInput() {
-    return this._last;
-  }
-
-  // start_time - computed: true, optional: true, required: false
-  private _startTime?: number; 
-  public get startTime() {
-    return this.getNumberAttribute('start_time');
-  }
-  public set startTime(value: number) {
-    this._startTime = value;
-  }
-  public resetStartTime() {
-    this._startTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
-    return this._startTime;
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToHclTerraform(struct);
 }
 export interface TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange {
   /**
@@ -862,178 +361,11 @@ export interface TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTi
 }
 
 export function transcribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRangeToTerraform(struct?: TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_percentage: cdktn.numberToTerraform(struct!.endPercentage),
-    first: cdktn.numberToTerraform(struct!.first),
-    last: cdktn.numberToTerraform(struct!.last),
-    start_percentage: cdktn.numberToTerraform(struct!.startPercentage),
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToTerraform(struct);
 }
-
 
 export function transcribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRangeToHclTerraform(struct?: TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.endPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    first: {
-      value: cdktn.numberToHclTerraform(struct!.first),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    last: {
-      value: cdktn.numberToHclTerraform(struct!.last),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    start_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.startPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endPercentage = this._endPercentage;
-    }
-    if (this._first !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.first = this._first;
-    }
-    if (this._last !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.last = this._last;
-    }
-    if (this._startPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startPercentage = this._startPercentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endPercentage = undefined;
-      this._first = undefined;
-      this._last = undefined;
-      this._startPercentage = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endPercentage = value.endPercentage;
-      this._first = value.first;
-      this._last = value.last;
-      this._startPercentage = value.startPercentage;
-    }
-  }
-
-  // end_percentage - computed: true, optional: true, required: false
-  private _endPercentage?: number; 
-  public get endPercentage() {
-    return this.getNumberAttribute('end_percentage');
-  }
-  public set endPercentage(value: number) {
-    this._endPercentage = value;
-  }
-  public resetEndPercentage() {
-    this._endPercentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endPercentageInput() {
-    return this._endPercentage;
-  }
-
-  // first - computed: true, optional: true, required: false
-  private _first?: number; 
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-  public set first(value: number) {
-    this._first = value;
-  }
-  public resetFirst() {
-    this._first = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firstInput() {
-    return this._first;
-  }
-
-  // last - computed: true, optional: true, required: false
-  private _last?: number; 
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-  public set last(value: number) {
-    this._last = value;
-  }
-  public resetLast() {
-    this._last = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastInput() {
-    return this._last;
-  }
-
-  // start_percentage - computed: true, optional: true, required: false
-  private _startPercentage?: number; 
-  public get startPercentage() {
-    return this.getNumberAttribute('start_percentage');
-  }
-  public set startPercentage(value: number) {
-    this._startPercentage = value;
-  }
-  public resetStartPercentage() {
-    this._startPercentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startPercentageInput() {
-    return this._startPercentage;
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToHclTerraform(struct);
 }
 export interface TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilter {
   /**
@@ -1060,9 +392,9 @@ export function transcribeCallAnalyticsCategoryRulesNonTalkTimeFilterToTerraform
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    absolute_time_range: transcribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRangeToTerraform(struct!.absoluteTimeRange),
+    absolute_time_range: transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToTerraform(struct!.absoluteTimeRange),
     negate: cdktn.booleanToTerraform(struct!.negate),
-    relative_time_range: transcribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRangeToTerraform(struct!.relativeTimeRange),
+    relative_time_range: transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToTerraform(struct!.relativeTimeRange),
     threshold: cdktn.numberToTerraform(struct!.threshold),
   }
 }
@@ -1075,10 +407,10 @@ export function transcribeCallAnalyticsCategoryRulesNonTalkTimeFilterToHclTerraf
   }
   const attrs = {
     absolute_time_range: {
-      value: transcribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRangeToHclTerraform(struct!.absoluteTimeRange),
+      value: transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToHclTerraform(struct!.absoluteTimeRange),
       isBlock: true,
       type: "struct",
-      storageClassType: "TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRange",
+      storageClassType: "TranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRange",
     },
     negate: {
       value: cdktn.booleanToHclTerraform(struct!.negate),
@@ -1087,10 +419,10 @@ export function transcribeCallAnalyticsCategoryRulesNonTalkTimeFilterToHclTerraf
       storageClassType: "boolean",
     },
     relative_time_range: {
-      value: transcribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRangeToHclTerraform(struct!.relativeTimeRange),
+      value: transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToHclTerraform(struct!.relativeTimeRange),
       isBlock: true,
       type: "struct",
-      storageClassType: "TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange",
+      storageClassType: "TranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRange",
     },
     threshold: {
       value: cdktn.numberToHclTerraform(struct!.threshold),
@@ -1165,7 +497,7 @@ export class TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterOutputReferenc
   }
 
   // absolute_time_range - computed: true, optional: true, required: false
-  private _absoluteTimeRange = new TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
+  private _absoluteTimeRange = new TranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
   public get absoluteTimeRange() {
     return this._absoluteTimeRange;
   }
@@ -1176,7 +508,7 @@ export class TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterOutputReferenc
     this._absoluteTimeRange.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get absoluteTimeRangeInput() {
+  public get absoluteTimeRangeInput(): TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRange | cdktn.IResolvable | undefined {
     return this._absoluteTimeRange.internalValue;
   }
 
@@ -1197,7 +529,7 @@ export class TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterOutputReferenc
   }
 
   // relative_time_range - computed: true, optional: true, required: false
-  private _relativeTimeRange = new TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
+  private _relativeTimeRange = new TranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
   public get relativeTimeRange() {
     return this._relativeTimeRange;
   }
@@ -1208,7 +540,7 @@ export class TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterOutputReferenc
     this._relativeTimeRange.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get relativeTimeRangeInput() {
+  public get relativeTimeRangeInput(): TranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange | cdktn.IResolvable | undefined {
     return this._relativeTimeRange.internalValue;
   }
 
@@ -1860,178 +1192,11 @@ export interface TranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTim
 }
 
 export function transcribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRangeToTerraform(struct?: TranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_time: cdktn.numberToTerraform(struct!.endTime),
-    first: cdktn.numberToTerraform(struct!.first),
-    last: cdktn.numberToTerraform(struct!.last),
-    start_time: cdktn.numberToTerraform(struct!.startTime),
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToTerraform(struct);
 }
-
 
 export function transcribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRangeToHclTerraform(struct?: TranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_time: {
-      value: cdktn.numberToHclTerraform(struct!.endTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    first: {
-      value: cdktn.numberToHclTerraform(struct!.first),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    last: {
-      value: cdktn.numberToHclTerraform(struct!.last),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    start_time: {
-      value: cdktn.numberToHclTerraform(struct!.startTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class TranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): TranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endTime = this._endTime;
-    }
-    if (this._first !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.first = this._first;
-    }
-    if (this._last !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.last = this._last;
-    }
-    if (this._startTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startTime = this._startTime;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endTime = undefined;
-      this._first = undefined;
-      this._last = undefined;
-      this._startTime = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endTime = value.endTime;
-      this._first = value.first;
-      this._last = value.last;
-      this._startTime = value.startTime;
-    }
-  }
-
-  // end_time - computed: true, optional: true, required: false
-  private _endTime?: number; 
-  public get endTime() {
-    return this.getNumberAttribute('end_time');
-  }
-  public set endTime(value: number) {
-    this._endTime = value;
-  }
-  public resetEndTime() {
-    this._endTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endTimeInput() {
-    return this._endTime;
-  }
-
-  // first - computed: true, optional: true, required: false
-  private _first?: number; 
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-  public set first(value: number) {
-    this._first = value;
-  }
-  public resetFirst() {
-    this._first = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firstInput() {
-    return this._first;
-  }
-
-  // last - computed: true, optional: true, required: false
-  private _last?: number; 
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-  public set last(value: number) {
-    this._last = value;
-  }
-  public resetLast() {
-    this._last = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastInput() {
-    return this._last;
-  }
-
-  // start_time - computed: true, optional: true, required: false
-  private _startTime?: number; 
-  public get startTime() {
-    return this.getNumberAttribute('start_time');
-  }
-  public set startTime(value: number) {
-    this._startTime = value;
-  }
-  public resetStartTime() {
-    this._startTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
-    return this._startTime;
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToHclTerraform(struct);
 }
 export interface TranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange {
   /**
@@ -2053,178 +1218,11 @@ export interface TranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTim
 }
 
 export function transcribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRangeToTerraform(struct?: TranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_percentage: cdktn.numberToTerraform(struct!.endPercentage),
-    first: cdktn.numberToTerraform(struct!.first),
-    last: cdktn.numberToTerraform(struct!.last),
-    start_percentage: cdktn.numberToTerraform(struct!.startPercentage),
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToTerraform(struct);
 }
-
 
 export function transcribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRangeToHclTerraform(struct?: TranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.endPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    first: {
-      value: cdktn.numberToHclTerraform(struct!.first),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    last: {
-      value: cdktn.numberToHclTerraform(struct!.last),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    start_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.startPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class TranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): TranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endPercentage = this._endPercentage;
-    }
-    if (this._first !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.first = this._first;
-    }
-    if (this._last !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.last = this._last;
-    }
-    if (this._startPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startPercentage = this._startPercentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endPercentage = undefined;
-      this._first = undefined;
-      this._last = undefined;
-      this._startPercentage = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endPercentage = value.endPercentage;
-      this._first = value.first;
-      this._last = value.last;
-      this._startPercentage = value.startPercentage;
-    }
-  }
-
-  // end_percentage - computed: true, optional: true, required: false
-  private _endPercentage?: number; 
-  public get endPercentage() {
-    return this.getNumberAttribute('end_percentage');
-  }
-  public set endPercentage(value: number) {
-    this._endPercentage = value;
-  }
-  public resetEndPercentage() {
-    this._endPercentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endPercentageInput() {
-    return this._endPercentage;
-  }
-
-  // first - computed: true, optional: true, required: false
-  private _first?: number; 
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-  public set first(value: number) {
-    this._first = value;
-  }
-  public resetFirst() {
-    this._first = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firstInput() {
-    return this._first;
-  }
-
-  // last - computed: true, optional: true, required: false
-  private _last?: number; 
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-  public set last(value: number) {
-    this._last = value;
-  }
-  public resetLast() {
-    this._last = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastInput() {
-    return this._last;
-  }
-
-  // start_percentage - computed: true, optional: true, required: false
-  private _startPercentage?: number; 
-  public get startPercentage() {
-    return this.getNumberAttribute('start_percentage');
-  }
-  public set startPercentage(value: number) {
-    this._startPercentage = value;
-  }
-  public resetStartPercentage() {
-    this._startPercentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startPercentageInput() {
-    return this._startPercentage;
-  }
+  return transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToHclTerraform(struct);
 }
 export interface TranscribeCallAnalyticsCategoryRulesTranscriptFilter {
   /**
@@ -2259,10 +1257,10 @@ export function transcribeCallAnalyticsCategoryRulesTranscriptFilterToTerraform(
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    absolute_time_range: transcribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRangeToTerraform(struct!.absoluteTimeRange),
+    absolute_time_range: transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToTerraform(struct!.absoluteTimeRange),
     negate: cdktn.booleanToTerraform(struct!.negate),
     participant_role: cdktn.stringToTerraform(struct!.participantRole),
-    relative_time_range: transcribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRangeToTerraform(struct!.relativeTimeRange),
+    relative_time_range: transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToTerraform(struct!.relativeTimeRange),
     targets: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.targets),
     transcript_filter_type: cdktn.stringToTerraform(struct!.transcriptFilterType),
   }
@@ -2276,10 +1274,10 @@ export function transcribeCallAnalyticsCategoryRulesTranscriptFilterToHclTerrafo
   }
   const attrs = {
     absolute_time_range: {
-      value: transcribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRangeToHclTerraform(struct!.absoluteTimeRange),
+      value: transcribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToHclTerraform(struct!.absoluteTimeRange),
       isBlock: true,
       type: "struct",
-      storageClassType: "TranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRange",
+      storageClassType: "TranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRange",
     },
     negate: {
       value: cdktn.booleanToHclTerraform(struct!.negate),
@@ -2294,10 +1292,10 @@ export function transcribeCallAnalyticsCategoryRulesTranscriptFilterToHclTerrafo
       storageClassType: "string",
     },
     relative_time_range: {
-      value: transcribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRangeToHclTerraform(struct!.relativeTimeRange),
+      value: transcribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToHclTerraform(struct!.relativeTimeRange),
       isBlock: true,
       type: "struct",
-      storageClassType: "TranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange",
+      storageClassType: "TranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRange",
     },
     targets: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.targets),
@@ -2390,7 +1388,7 @@ export class TranscribeCallAnalyticsCategoryRulesTranscriptFilterOutputReference
   }
 
   // absolute_time_range - computed: true, optional: true, required: false
-  private _absoluteTimeRange = new TranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
+  private _absoluteTimeRange = new TranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
   public get absoluteTimeRange() {
     return this._absoluteTimeRange;
   }
@@ -2401,7 +1399,7 @@ export class TranscribeCallAnalyticsCategoryRulesTranscriptFilterOutputReference
     this._absoluteTimeRange.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get absoluteTimeRangeInput() {
+  public get absoluteTimeRangeInput(): TranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRange | cdktn.IResolvable | undefined {
     return this._absoluteTimeRange.internalValue;
   }
 
@@ -2438,7 +1436,7 @@ export class TranscribeCallAnalyticsCategoryRulesTranscriptFilterOutputReference
   }
 
   // relative_time_range - computed: true, optional: true, required: false
-  private _relativeTimeRange = new TranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
+  private _relativeTimeRange = new TranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
   public get relativeTimeRange() {
     return this._relativeTimeRange;
   }
@@ -2449,7 +1447,7 @@ export class TranscribeCallAnalyticsCategoryRulesTranscriptFilterOutputReference
     this._relativeTimeRange.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get relativeTimeRangeInput() {
+  public get relativeTimeRangeInput(): TranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange | cdktn.IResolvable | undefined {
     return this._relativeTimeRange.internalValue;
   }
 

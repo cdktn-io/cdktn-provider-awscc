@@ -236,142 +236,11 @@ export interface QuicksightAnalysisParametersDateTimeParameters {
 }
 
 export function quicksightAnalysisParametersDateTimeParametersToTerraform(struct?: QuicksightAnalysisParametersDateTimeParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return quicksightAnalysisParametersStringParametersToTerraform(struct);
 }
-
 
 export function quicksightAnalysisParametersDateTimeParametersToHclTerraform(struct?: QuicksightAnalysisParametersDateTimeParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightAnalysisParametersDateTimeParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightAnalysisParametersDateTimeParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightAnalysisParametersDateTimeParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._values = value.values;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class QuicksightAnalysisParametersDateTimeParametersList extends cdktn.ComplexList {
-  public internalValue? : QuicksightAnalysisParametersDateTimeParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightAnalysisParametersDateTimeParametersOutputReference {
-    return new QuicksightAnalysisParametersDateTimeParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightAnalysisParametersStringParametersToHclTerraform(struct);
 }
 export interface QuicksightAnalysisParametersDecimalParameters {
   /**
@@ -542,142 +411,11 @@ export interface QuicksightAnalysisParametersIntegerParameters {
 }
 
 export function quicksightAnalysisParametersIntegerParametersToTerraform(struct?: QuicksightAnalysisParametersIntegerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    values: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.values),
-  }
+  return quicksightAnalysisParametersDecimalParametersToTerraform(struct);
 }
-
 
 export function quicksightAnalysisParametersIntegerParametersToHclTerraform(struct?: QuicksightAnalysisParametersIntegerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightAnalysisParametersIntegerParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightAnalysisParametersIntegerParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightAnalysisParametersIntegerParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._values = value.values;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: number[]; 
-  public get values() {
-    return this.getNumberListAttribute('values');
-  }
-  public set values(value: number[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class QuicksightAnalysisParametersIntegerParametersList extends cdktn.ComplexList {
-  public internalValue? : QuicksightAnalysisParametersIntegerParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightAnalysisParametersIntegerParametersOutputReference {
-    return new QuicksightAnalysisParametersIntegerParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightAnalysisParametersDecimalParametersToHclTerraform(struct);
 }
 export interface QuicksightAnalysisParametersStringParameters {
   /**
@@ -865,9 +603,9 @@ export function quicksightAnalysisParametersToTerraform(struct?: QuicksightAnaly
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    date_time_parameters: cdktn.listMapper(quicksightAnalysisParametersDateTimeParametersToTerraform, false)(struct!.dateTimeParameters),
+    date_time_parameters: cdktn.listMapper(quicksightAnalysisParametersStringParametersToTerraform, false)(struct!.dateTimeParameters),
     decimal_parameters: cdktn.listMapper(quicksightAnalysisParametersDecimalParametersToTerraform, false)(struct!.decimalParameters),
-    integer_parameters: cdktn.listMapper(quicksightAnalysisParametersIntegerParametersToTerraform, false)(struct!.integerParameters),
+    integer_parameters: cdktn.listMapper(quicksightAnalysisParametersDecimalParametersToTerraform, false)(struct!.integerParameters),
     string_parameters: cdktn.listMapper(quicksightAnalysisParametersStringParametersToTerraform, false)(struct!.stringParameters),
   }
 }
@@ -880,10 +618,10 @@ export function quicksightAnalysisParametersToHclTerraform(struct?: QuicksightAn
   }
   const attrs = {
     date_time_parameters: {
-      value: cdktn.listMapperHcl(quicksightAnalysisParametersDateTimeParametersToHclTerraform, false)(struct!.dateTimeParameters),
+      value: cdktn.listMapperHcl(quicksightAnalysisParametersStringParametersToHclTerraform, false)(struct!.dateTimeParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightAnalysisParametersDateTimeParametersList",
+      storageClassType: "QuicksightAnalysisParametersStringParametersList",
     },
     decimal_parameters: {
       value: cdktn.listMapperHcl(quicksightAnalysisParametersDecimalParametersToHclTerraform, false)(struct!.decimalParameters),
@@ -892,10 +630,10 @@ export function quicksightAnalysisParametersToHclTerraform(struct?: QuicksightAn
       storageClassType: "QuicksightAnalysisParametersDecimalParametersList",
     },
     integer_parameters: {
-      value: cdktn.listMapperHcl(quicksightAnalysisParametersIntegerParametersToHclTerraform, false)(struct!.integerParameters),
+      value: cdktn.listMapperHcl(quicksightAnalysisParametersDecimalParametersToHclTerraform, false)(struct!.integerParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightAnalysisParametersIntegerParametersList",
+      storageClassType: "QuicksightAnalysisParametersDecimalParametersList",
     },
     string_parameters: {
       value: cdktn.listMapperHcl(quicksightAnalysisParametersStringParametersToHclTerraform, false)(struct!.stringParameters),
@@ -970,7 +708,7 @@ export class QuicksightAnalysisParametersOutputReference extends cdktn.ComplexOb
   }
 
   // date_time_parameters - computed: true, optional: true, required: false
-  private _dateTimeParameters = new QuicksightAnalysisParametersDateTimeParametersList(this, "date_time_parameters", false);
+  private _dateTimeParameters = new QuicksightAnalysisParametersStringParametersList(this, "date_time_parameters", false);
   public get dateTimeParameters() {
     return this._dateTimeParameters;
   }
@@ -981,7 +719,7 @@ export class QuicksightAnalysisParametersOutputReference extends cdktn.ComplexOb
     this._dateTimeParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dateTimeParametersInput() {
+  public get dateTimeParametersInput(): QuicksightAnalysisParametersDateTimeParameters[] | cdktn.IResolvable | undefined {
     return this._dateTimeParameters.internalValue;
   }
 
@@ -1002,7 +740,7 @@ export class QuicksightAnalysisParametersOutputReference extends cdktn.ComplexOb
   }
 
   // integer_parameters - computed: true, optional: true, required: false
-  private _integerParameters = new QuicksightAnalysisParametersIntegerParametersList(this, "integer_parameters", false);
+  private _integerParameters = new QuicksightAnalysisParametersDecimalParametersList(this, "integer_parameters", false);
   public get integerParameters() {
     return this._integerParameters;
   }
@@ -1013,7 +751,7 @@ export class QuicksightAnalysisParametersOutputReference extends cdktn.ComplexOb
     this._integerParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get integerParametersInput() {
+  public get integerParametersInput(): QuicksightAnalysisParametersIntegerParameters[] | cdktn.IResolvable | undefined {
     return this._integerParameters.internalValue;
   }
 

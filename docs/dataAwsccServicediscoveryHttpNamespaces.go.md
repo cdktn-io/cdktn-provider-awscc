@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicediscoveryHttpNamespaces.DataAwsccServicediscoveryHttpNamespaces.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryhttpnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryhttpnamespaces"
 
 dataawsccservicediscoveryhttpnamespaces.NewDataAwsccServicediscoveryHttpNamespaces(scope Construct, id *string, config DataAwsccServicediscoveryHttpNamespacesConfig) DataAwsccServicediscoveryHttpNamespaces
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccServicediscoveryHttpNamespaces.DataAwsccServicediscoveryHttpNamespaces.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryhttpnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryhttpnamespaces"
 
 dataawsccservicediscoveryhttpnamespaces.DataAwsccServicediscoveryHttpNamespaces_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccServicediscoveryHttpNamespaces.DataAwsccServicediscoveryHttpNamespaces.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryhttpnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryhttpnamespaces"
 
 dataawsccservicediscoveryhttpnamespaces.DataAwsccServicediscoveryHttpNamespaces_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccservicediscoveryhttpnamespaces.DataAwsccServicediscoveryHttpNamespaces_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccServicediscoveryHttpNamespaces.DataAwsccServicediscoveryHttpNamespaces.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryhttpnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryhttpnamespaces"
 
 dataawsccservicediscoveryhttpnamespaces.DataAwsccServicediscoveryHttpNamespaces_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccservicediscoveryhttpnamespaces.DataAwsccServicediscoveryHttpNamespaces_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccServicediscoveryHttpNamespaces.DataAwsccServicediscoveryHttpNamespaces.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryhttpnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryhttpnamespaces"
 
 dataawsccservicediscoveryhttpnamespaces.DataAwsccServicediscoveryHttpNamespaces_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccServicediscoveryHttpNamespaces.DataAwsccServicediscoveryHttpNamespacesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccservicediscoveryhttpnamespaces"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicediscovery/v3/dataawsccservicediscoveryhttpnamespaces"
 
 &dataawsccservicediscoveryhttpnamespaces.DataAwsccServicediscoveryHttpNamespacesConfig {
 	Connection: interface{},

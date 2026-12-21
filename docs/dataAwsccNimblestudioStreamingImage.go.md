@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNimblestudioStreamingImage.DataAwsccNimblestudioStreamingImage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostreamingimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostreamingimage"
 
 dataawsccnimblestudiostreamingimage.NewDataAwsccNimblestudioStreamingImage(scope Construct, id *string, config DataAwsccNimblestudioStreamingImageConfig) DataAwsccNimblestudioStreamingImage
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNimblestudioStreamingImage.DataAwsccNimblestudioStreamingImage.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostreamingimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostreamingimage"
 
 dataawsccnimblestudiostreamingimage.DataAwsccNimblestudioStreamingImage_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNimblestudioStreamingImage.DataAwsccNimblestudioStreamingImage.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostreamingimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostreamingimage"
 
 dataawsccnimblestudiostreamingimage.DataAwsccNimblestudioStreamingImage_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnimblestudiostreamingimage.DataAwsccNimblestudioStreamingImage_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNimblestudioStreamingImage.DataAwsccNimblestudioStreamingImage.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostreamingimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostreamingimage"
 
 dataawsccnimblestudiostreamingimage.DataAwsccNimblestudioStreamingImage_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnimblestudiostreamingimage.DataAwsccNimblestudioStreamingImage_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNimblestudioStreamingImage.DataAwsccNimblestudioStreamingImage.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostreamingimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostreamingimage"
 
 dataawsccnimblestudiostreamingimage.DataAwsccNimblestudioStreamingImage_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNimblestudioStreamingImage.DataAwsccNimblestudioStreamingImageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostreamingimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostreamingimage"
 
 &dataawsccnimblestudiostreamingimage.DataAwsccNimblestudioStreamingImageConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNimblestudioStreamingImage.DataAwsccNimblestudioStreamingImageEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostreamingimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostreamingimage"
 
 &dataawsccnimblestudiostreamingimage.DataAwsccNimblestudioStreamingImageEncryptionConfiguration {
 
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestud
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNimblestudioStreamingImage.DataAwsccNimblestudioStreamingImageEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnimblestudiostreamingimage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/nimblestudio/v3/dataawsccnimblestudiostreamingimage"
 
 dataawsccnimblestudiostreamingimage.NewDataAwsccNimblestudioStreamingImageEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNimblestudioStreamingImageEncryptionConfigurationOutputReference
 ```

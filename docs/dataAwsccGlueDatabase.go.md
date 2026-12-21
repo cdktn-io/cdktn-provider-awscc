@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 dataawsccgluedatabase.NewDataAwsccGlueDatabase(scope Construct, id *string, config DataAwsccGlueDatabaseConfig) DataAwsccGlueDatabase
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabase.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 dataawsccgluedatabase.DataAwsccGlueDatabase_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabase.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 dataawsccgluedatabase.DataAwsccGlueDatabase_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgluedatabase.DataAwsccGlueDatabase_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabase.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 dataawsccgluedatabase.DataAwsccGlueDatabase_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgluedatabase.DataAwsccGlueDatabase_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabase.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 dataawsccgluedatabase.DataAwsccGlueDatabase_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 &dataawsccgluedatabase.DataAwsccGlueDatabaseConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseDatabaseInput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 &dataawsccgluedatabase.DataAwsccGlueDatabaseDatabaseInput {
 
@@ -789,7 +789,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataba
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 &dataawsccgluedatabase.DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissions {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataba
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissionsPrincipal.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 &dataawsccgluedatabase.DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissionsPrincipal {
 
@@ -815,7 +815,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataba
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseDatabaseInputFederatedDatabase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 &dataawsccgluedatabase.DataAwsccGlueDatabaseDatabaseInputFederatedDatabase {
 
@@ -828,7 +828,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataba
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseDatabaseInputTargetDatabase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 &dataawsccgluedatabase.DataAwsccGlueDatabaseDatabaseInputTargetDatabase {
 
@@ -843,7 +843,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedataba
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 dataawsccgluedatabase.NewDataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissionsList
 ```
@@ -992,7 +992,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 dataawsccgluedatabase.NewDataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissionsOutputReference
 ```
@@ -1281,7 +1281,7 @@ func InternalValue() DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermiss
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissionsPrincipalOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 dataawsccgluedatabase.NewDataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissionsPrincipalOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermissionsPrincipalOutputReference
 ```
@@ -1541,7 +1541,7 @@ func InternalValue() DataAwsccGlueDatabaseDatabaseInputCreateTableDefaultPermiss
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseDatabaseInputFederatedDatabaseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 dataawsccgluedatabase.NewDataAwsccGlueDatabaseDatabaseInputFederatedDatabaseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueDatabaseDatabaseInputFederatedDatabaseOutputReference
 ```
@@ -1812,7 +1812,7 @@ func InternalValue() DataAwsccGlueDatabaseDatabaseInputFederatedDatabase
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseDatabaseInputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 dataawsccgluedatabase.NewDataAwsccGlueDatabaseDatabaseInputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueDatabaseDatabaseInputOutputReference
 ```
@@ -2138,7 +2138,7 @@ func InternalValue() DataAwsccGlueDatabaseDatabaseInput
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueDatabase.DataAwsccGlueDatabaseDatabaseInputTargetDatabaseOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgluedatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/dataawsccgluedatabase"
 
 dataawsccgluedatabase.NewDataAwsccGlueDatabaseDatabaseInputTargetDatabaseOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccGlueDatabaseDatabaseInputTargetDatabaseOutputReference
 ```

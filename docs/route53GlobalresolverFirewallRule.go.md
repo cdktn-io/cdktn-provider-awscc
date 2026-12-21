@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53GlobalresolverFirewallRule.Route53GlobalresolverFirewallRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewallrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewallrule"
 
 route53globalresolverfirewallrule.NewRoute53GlobalresolverFirewallRule(scope Construct, id *string, config Route53GlobalresolverFirewallRuleConfig) Route53GlobalresolverFirewallRule
 ```
@@ -512,7 +512,7 @@ func ResetQType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.route53GlobalresolverFirewallRule.Route53GlobalresolverFirewallRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewallrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewallrule"
 
 route53globalresolverfirewallrule.Route53GlobalresolverFirewallRule_IsConstruct(x interface{}) *bool
 ```
@@ -544,7 +544,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.route53GlobalresolverFirewallRule.Route53GlobalresolverFirewallRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewallrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewallrule"
 
 route53globalresolverfirewallrule.Route53GlobalresolverFirewallRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -558,7 +558,7 @@ route53globalresolverfirewallrule.Route53GlobalresolverFirewallRule_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.route53GlobalresolverFirewallRule.Route53GlobalresolverFirewallRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewallrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewallrule"
 
 route53globalresolverfirewallrule.Route53GlobalresolverFirewallRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -572,7 +572,7 @@ route53globalresolverfirewallrule.Route53GlobalresolverFirewallRule_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.route53GlobalresolverFirewallRule.Route53GlobalresolverFirewallRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewallrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewallrule"
 
 route53globalresolverfirewallrule.Route53GlobalresolverFirewallRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1175,7 +1175,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53GlobalresolverFirewallRule.Route53GlobalresolverFirewallRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53globalresolverfirewallrule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/route53globalresolverfirewallrule"
 
 &route53globalresolverfirewallrule.Route53GlobalresolverFirewallRuleConfig {
 	Connection: interface{},

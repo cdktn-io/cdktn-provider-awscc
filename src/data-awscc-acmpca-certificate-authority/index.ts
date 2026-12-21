@@ -120,206 +120,21 @@ export interface DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformat
 }
 
 export function dataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributesToTerraform(struct?: DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAcmpcaCertificateAuthoritySubjectCustomAttributesToTerraform(struct);
 }
-
 
 export function dataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributesToHclTerraform(struct?: DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // object_identifier - computed: true, optional: false, required: false
-  public get objectIdentifier() {
-    return this.getStringAttribute('object_identifier');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributesOutputReference {
-    return new DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccAcmpcaCertificateAuthoritySubjectCustomAttributesToHclTerraform(struct);
 }
 export interface DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryName {
 }
 
 export function dataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameToTerraform(struct?: DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryName): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAcmpcaCertificateAuthoritySubjectToTerraform(struct);
 }
-
 
 export function dataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameToHclTerraform(struct?: DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryName): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryName | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryName | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // common_name - computed: true, optional: false, required: false
-  public get commonName() {
-    return this.getStringAttribute('common_name');
-  }
-
-  // country - computed: true, optional: false, required: false
-  public get country() {
-    return this.getStringAttribute('country');
-  }
-
-  // custom_attributes - computed: true, optional: false, required: false
-  private _customAttributes = new DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributesList(this, "custom_attributes", false);
-  public get customAttributes() {
-    return this._customAttributes;
-  }
-
-  // distinguished_name_qualifier - computed: true, optional: false, required: false
-  public get distinguishedNameQualifier() {
-    return this.getStringAttribute('distinguished_name_qualifier');
-  }
-
-  // generation_qualifier - computed: true, optional: false, required: false
-  public get generationQualifier() {
-    return this.getStringAttribute('generation_qualifier');
-  }
-
-  // given_name - computed: true, optional: false, required: false
-  public get givenName() {
-    return this.getStringAttribute('given_name');
-  }
-
-  // initials - computed: true, optional: false, required: false
-  public get initials() {
-    return this.getStringAttribute('initials');
-  }
-
-  // locality - computed: true, optional: false, required: false
-  public get locality() {
-    return this.getStringAttribute('locality');
-  }
-
-  // organization - computed: true, optional: false, required: false
-  public get organization() {
-    return this.getStringAttribute('organization');
-  }
-
-  // organizational_unit - computed: true, optional: false, required: false
-  public get organizationalUnit() {
-    return this.getStringAttribute('organizational_unit');
-  }
-
-  // pseudonym - computed: true, optional: false, required: false
-  public get pseudonym() {
-    return this.getStringAttribute('pseudonym');
-  }
-
-  // serial_number - computed: true, optional: false, required: false
-  public get serialNumber() {
-    return this.getStringAttribute('serial_number');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // surname - computed: true, optional: false, required: false
-  public get surname() {
-    return this.getStringAttribute('surname');
-  }
-
-  // title - computed: true, optional: false, required: false
-  public get title() {
-    return this.getStringAttribute('title');
-  }
+  return dataAwsccAcmpcaCertificateAuthoritySubjectToHclTerraform(struct);
 }
 export interface DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationEdiPartyName {
 }
@@ -489,7 +304,7 @@ export class DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationA
   }
 
   // directory_name - computed: true, optional: false, required: false
-  private _directoryName = new DataAwsccAcmpcaCertificateAuthorityCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameOutputReference(this, "directory_name");
+  private _directoryName = new DataAwsccAcmpcaCertificateAuthoritySubjectOutputReference(this, "directory_name");
   public get directoryName() {
     return this._directoryName;
   }

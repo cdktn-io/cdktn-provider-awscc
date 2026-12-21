@@ -514,55 +514,11 @@ export interface DataAwsccOpensearchserviceDomainAimlOptionsServerlessVectorAcce
 }
 
 export function dataAwsccOpensearchserviceDomainAimlOptionsServerlessVectorAccelerationToTerraform(struct?: DataAwsccOpensearchserviceDomainAimlOptionsServerlessVectorAcceleration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccOpensearchserviceDomainAimlOptionsS3VectorsEngineToTerraform(struct);
 }
-
 
 export function dataAwsccOpensearchserviceDomainAimlOptionsServerlessVectorAccelerationToHclTerraform(struct?: DataAwsccOpensearchserviceDomainAimlOptionsServerlessVectorAcceleration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccOpensearchserviceDomainAimlOptionsServerlessVectorAccelerationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccOpensearchserviceDomainAimlOptionsServerlessVectorAcceleration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccOpensearchserviceDomainAimlOptionsServerlessVectorAcceleration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
+  return dataAwsccOpensearchserviceDomainAimlOptionsS3VectorsEngineToHclTerraform(struct);
 }
 export interface DataAwsccOpensearchserviceDomainAimlOptions {
 }
@@ -620,7 +576,7 @@ export class DataAwsccOpensearchserviceDomainAimlOptionsOutputReference extends 
   }
 
   // serverless_vector_acceleration - computed: true, optional: false, required: false
-  private _serverlessVectorAcceleration = new DataAwsccOpensearchserviceDomainAimlOptionsServerlessVectorAccelerationOutputReference(this, "serverless_vector_acceleration");
+  private _serverlessVectorAcceleration = new DataAwsccOpensearchserviceDomainAimlOptionsS3VectorsEngineOutputReference(this, "serverless_vector_acceleration");
   public get serverlessVectorAcceleration() {
     return this._serverlessVectorAcceleration;
   }
@@ -693,55 +649,11 @@ export interface DataAwsccOpensearchserviceDomainClusterConfigColdStorageOptions
 }
 
 export function dataAwsccOpensearchserviceDomainClusterConfigColdStorageOptionsToTerraform(struct?: DataAwsccOpensearchserviceDomainClusterConfigColdStorageOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccOpensearchserviceDomainAimlOptionsS3VectorsEngineToTerraform(struct);
 }
-
 
 export function dataAwsccOpensearchserviceDomainClusterConfigColdStorageOptionsToHclTerraform(struct?: DataAwsccOpensearchserviceDomainClusterConfigColdStorageOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccOpensearchserviceDomainClusterConfigColdStorageOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccOpensearchserviceDomainClusterConfigColdStorageOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccOpensearchserviceDomainClusterConfigColdStorageOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
+  return dataAwsccOpensearchserviceDomainAimlOptionsS3VectorsEngineToHclTerraform(struct);
 }
 export interface DataAwsccOpensearchserviceDomainClusterConfigNodeOptionsNodeConfig {
 }
@@ -992,7 +904,7 @@ export class DataAwsccOpensearchserviceDomainClusterConfigOutputReference extend
   }
 
   // cold_storage_options - computed: true, optional: false, required: false
-  private _coldStorageOptions = new DataAwsccOpensearchserviceDomainClusterConfigColdStorageOptionsOutputReference(this, "cold_storage_options");
+  private _coldStorageOptions = new DataAwsccOpensearchserviceDomainAimlOptionsS3VectorsEngineOutputReference(this, "cold_storage_options");
   public get coldStorageOptions() {
     return this._coldStorageOptions;
   }
@@ -1555,55 +1467,11 @@ export interface DataAwsccOpensearchserviceDomainNodeToNodeEncryptionOptions {
 }
 
 export function dataAwsccOpensearchserviceDomainNodeToNodeEncryptionOptionsToTerraform(struct?: DataAwsccOpensearchserviceDomainNodeToNodeEncryptionOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccOpensearchserviceDomainAimlOptionsS3VectorsEngineToTerraform(struct);
 }
-
 
 export function dataAwsccOpensearchserviceDomainNodeToNodeEncryptionOptionsToHclTerraform(struct?: DataAwsccOpensearchserviceDomainNodeToNodeEncryptionOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccOpensearchserviceDomainNodeToNodeEncryptionOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccOpensearchserviceDomainNodeToNodeEncryptionOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccOpensearchserviceDomainNodeToNodeEncryptionOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
+  return dataAwsccOpensearchserviceDomainAimlOptionsS3VectorsEngineToHclTerraform(struct);
 }
 export interface DataAwsccOpensearchserviceDomainOffPeakWindowOptionsOffPeakWindowWindowStartTime {
 }
@@ -2331,7 +2199,7 @@ export class DataAwsccOpensearchserviceDomain extends cdktn.TerraformDataSource 
   }
 
   // node_to_node_encryption_options - computed: true, optional: false, required: false
-  private _nodeToNodeEncryptionOptions = new DataAwsccOpensearchserviceDomainNodeToNodeEncryptionOptionsOutputReference(this, "node_to_node_encryption_options");
+  private _nodeToNodeEncryptionOptions = new DataAwsccOpensearchserviceDomainAimlOptionsS3VectorsEngineOutputReference(this, "node_to_node_encryption_options");
   public get nodeToNodeEncryptionOptions() {
     return this._nodeToNodeEncryptionOptions;
   }

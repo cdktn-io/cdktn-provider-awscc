@@ -301,178 +301,11 @@ export interface S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDe
 }
 
 export function s3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationToTerraform(struct?: S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestination | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_account_id: cdktn.stringToTerraform(struct!.bucketAccountId),
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    format: cdktn.stringToTerraform(struct!.format),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-  }
+  return s3BucketInventoryConfigurationsDestinationToTerraform(struct);
 }
-
 
 export function s3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationToHclTerraform(struct?: S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestination | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_account_id: {
-      value: cdktn.stringToHclTerraform(struct!.bucketAccountId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    format: {
-      value: cdktn.stringToHclTerraform(struct!.format),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestination | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketAccountId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketAccountId = this._bucketAccountId;
-    }
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._format !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.format = this._format;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestination | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketAccountId = undefined;
-      this._bucketArn = undefined;
-      this._format = undefined;
-      this._prefix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketAccountId = value.bucketAccountId;
-      this._bucketArn = value.bucketArn;
-      this._format = value.format;
-      this._prefix = value.prefix;
-    }
-  }
-
-  // bucket_account_id - computed: true, optional: true, required: false
-  private _bucketAccountId?: string; 
-  public get bucketAccountId() {
-    return this.getStringAttribute('bucket_account_id');
-  }
-  public set bucketAccountId(value: string) {
-    this._bucketAccountId = value;
-  }
-  public resetBucketAccountId() {
-    this._bucketAccountId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketAccountIdInput() {
-    return this._bucketAccountId;
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // format - computed: true, optional: true, required: false
-  private _format?: string; 
-  public get format() {
-    return this.getStringAttribute('format');
-  }
-  public set format(value: string) {
-    this._format = value;
-  }
-  public resetFormat() {
-    this._format = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get formatInput() {
-    return this._format;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
+  return s3BucketInventoryConfigurationsDestinationToHclTerraform(struct);
 }
 export interface S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExport {
   /**
@@ -495,7 +328,7 @@ export function s3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportToT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    destination: s3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationToTerraform(struct!.destination),
+    destination: s3BucketInventoryConfigurationsDestinationToTerraform(struct!.destination),
     output_schema_version: cdktn.stringToTerraform(struct!.outputSchemaVersion),
   }
 }
@@ -508,10 +341,10 @@ export function s3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportToH
   }
   const attrs = {
     destination: {
-      value: s3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationToHclTerraform(struct!.destination),
+      value: s3BucketInventoryConfigurationsDestinationToHclTerraform(struct!.destination),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestination",
+      storageClassType: "S3BucketInventoryConfigurationsDestination",
     },
     output_schema_version: {
       value: cdktn.stringToHclTerraform(struct!.outputSchemaVersion),
@@ -574,7 +407,7 @@ export class S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutput
   }
 
   // destination - computed: true, optional: true, required: false
-  private _destination = new S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestinationOutputReference(this, "destination");
+  private _destination = new S3BucketInventoryConfigurationsDestinationOutputReference(this, "destination");
   public get destination() {
     return this._destination;
   }
@@ -585,7 +418,7 @@ export class S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutput
     this._destination.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationInput() {
+  public get destinationInput(): S3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportDestination | cdktn.IResolvable | undefined {
     return this._destination.internalValue;
   }
 
@@ -717,142 +550,11 @@ export interface S3BucketAnalyticsConfigurationsTagFilters {
 }
 
 export function s3BucketAnalyticsConfigurationsTagFiltersToTerraform(struct?: S3BucketAnalyticsConfigurationsTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return s3BucketTagsToTerraform(struct);
 }
-
 
 export function s3BucketAnalyticsConfigurationsTagFiltersToHclTerraform(struct?: S3BucketAnalyticsConfigurationsTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketAnalyticsConfigurationsTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): S3BucketAnalyticsConfigurationsTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketAnalyticsConfigurationsTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class S3BucketAnalyticsConfigurationsTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : S3BucketAnalyticsConfigurationsTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): S3BucketAnalyticsConfigurationsTagFiltersOutputReference {
-    return new S3BucketAnalyticsConfigurationsTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return s3BucketTagsToHclTerraform(struct);
 }
 export interface S3BucketAnalyticsConfigurations {
   /**
@@ -894,7 +596,7 @@ export function s3BucketAnalyticsConfigurationsToTerraform(struct?: S3BucketAnal
     id: cdktn.stringToTerraform(struct!.id),
     prefix: cdktn.stringToTerraform(struct!.prefix),
     storage_class_analysis: s3BucketAnalyticsConfigurationsStorageClassAnalysisToTerraform(struct!.storageClassAnalysis),
-    tag_filters: cdktn.listMapper(s3BucketAnalyticsConfigurationsTagFiltersToTerraform, false)(struct!.tagFilters),
+    tag_filters: cdktn.listMapper(s3BucketTagsToTerraform, false)(struct!.tagFilters),
   }
 }
 
@@ -924,10 +626,10 @@ export function s3BucketAnalyticsConfigurationsToHclTerraform(struct?: S3BucketA
       storageClassType: "S3BucketAnalyticsConfigurationsStorageClassAnalysis",
     },
     tag_filters: {
-      value: cdktn.listMapperHcl(s3BucketAnalyticsConfigurationsTagFiltersToHclTerraform, false)(struct!.tagFilters),
+      value: cdktn.listMapperHcl(s3BucketTagsToHclTerraform, false)(struct!.tagFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "S3BucketAnalyticsConfigurationsTagFiltersList",
+      storageClassType: "S3BucketTagsList",
     },
   };
 
@@ -1046,7 +748,7 @@ export class S3BucketAnalyticsConfigurationsOutputReference extends cdktn.Comple
   }
 
   // tag_filters - computed: true, optional: true, required: false
-  private _tagFilters = new S3BucketAnalyticsConfigurationsTagFiltersList(this, "tag_filters", false);
+  private _tagFilters = new S3BucketTagsList(this, "tag_filters", false);
   public get tagFilters() {
     return this._tagFilters;
   }
@@ -1057,7 +759,7 @@ export class S3BucketAnalyticsConfigurationsOutputReference extends cdktn.Comple
     this._tagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagFiltersInput() {
+  public get tagFiltersInput(): S3BucketAnalyticsConfigurationsTagFilters[] | cdktn.IResolvable | undefined {
     return this._tagFilters.internalValue;
   }
 }
@@ -2018,142 +1720,11 @@ export interface S3BucketIntelligentTieringConfigurationsTagFilters {
 }
 
 export function s3BucketIntelligentTieringConfigurationsTagFiltersToTerraform(struct?: S3BucketIntelligentTieringConfigurationsTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return s3BucketTagsToTerraform(struct);
 }
-
 
 export function s3BucketIntelligentTieringConfigurationsTagFiltersToHclTerraform(struct?: S3BucketIntelligentTieringConfigurationsTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): S3BucketIntelligentTieringConfigurationsTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketIntelligentTieringConfigurationsTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class S3BucketIntelligentTieringConfigurationsTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : S3BucketIntelligentTieringConfigurationsTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference {
-    return new S3BucketIntelligentTieringConfigurationsTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return s3BucketTagsToHclTerraform(struct);
 }
 export interface S3BucketIntelligentTieringConfigurationsTierings {
   /**
@@ -2354,7 +1925,7 @@ export function s3BucketIntelligentTieringConfigurationsToTerraform(struct?: S3B
     id: cdktn.stringToTerraform(struct!.id),
     prefix: cdktn.stringToTerraform(struct!.prefix),
     status: cdktn.stringToTerraform(struct!.status),
-    tag_filters: cdktn.listMapper(s3BucketIntelligentTieringConfigurationsTagFiltersToTerraform, false)(struct!.tagFilters),
+    tag_filters: cdktn.listMapper(s3BucketTagsToTerraform, false)(struct!.tagFilters),
     tierings: cdktn.listMapper(s3BucketIntelligentTieringConfigurationsTieringsToTerraform, false)(struct!.tierings),
   }
 }
@@ -2385,10 +1956,10 @@ export function s3BucketIntelligentTieringConfigurationsToHclTerraform(struct?: 
       storageClassType: "string",
     },
     tag_filters: {
-      value: cdktn.listMapperHcl(s3BucketIntelligentTieringConfigurationsTagFiltersToHclTerraform, false)(struct!.tagFilters),
+      value: cdktn.listMapperHcl(s3BucketTagsToHclTerraform, false)(struct!.tagFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "S3BucketIntelligentTieringConfigurationsTagFiltersList",
+      storageClassType: "S3BucketTagsList",
     },
     tierings: {
       value: cdktn.listMapperHcl(s3BucketIntelligentTieringConfigurationsTieringsToHclTerraform, false)(struct!.tierings),
@@ -2519,7 +2090,7 @@ export class S3BucketIntelligentTieringConfigurationsOutputReference extends cdk
   }
 
   // tag_filters - computed: true, optional: true, required: false
-  private _tagFilters = new S3BucketIntelligentTieringConfigurationsTagFiltersList(this, "tag_filters", false);
+  private _tagFilters = new S3BucketTagsList(this, "tag_filters", false);
   public get tagFilters() {
     return this._tagFilters;
   }
@@ -2530,7 +2101,7 @@ export class S3BucketIntelligentTieringConfigurationsOutputReference extends cdk
     this._tagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagFiltersInput() {
+  public get tagFiltersInput(): S3BucketIntelligentTieringConfigurationsTagFilters[] | cdktn.IResolvable | undefined {
     return this._tagFilters.internalValue;
   }
 
@@ -3701,142 +3272,11 @@ export interface S3BucketLifecycleConfigurationRulesTagFilters {
 }
 
 export function s3BucketLifecycleConfigurationRulesTagFiltersToTerraform(struct?: S3BucketLifecycleConfigurationRulesTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return s3BucketTagsToTerraform(struct);
 }
-
 
 export function s3BucketLifecycleConfigurationRulesTagFiltersToHclTerraform(struct?: S3BucketLifecycleConfigurationRulesTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketLifecycleConfigurationRulesTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): S3BucketLifecycleConfigurationRulesTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketLifecycleConfigurationRulesTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class S3BucketLifecycleConfigurationRulesTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : S3BucketLifecycleConfigurationRulesTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): S3BucketLifecycleConfigurationRulesTagFiltersOutputReference {
-    return new S3BucketLifecycleConfigurationRulesTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return s3BucketTagsToHclTerraform(struct);
 }
 export interface S3BucketLifecycleConfigurationRulesTransition {
   /**
@@ -4314,7 +3754,7 @@ export function s3BucketLifecycleConfigurationRulesToTerraform(struct?: S3Bucket
     object_size_less_than: cdktn.stringToTerraform(struct!.objectSizeLessThan),
     prefix: cdktn.stringToTerraform(struct!.prefix),
     status: cdktn.stringToTerraform(struct!.status),
-    tag_filters: cdktn.listMapper(s3BucketLifecycleConfigurationRulesTagFiltersToTerraform, false)(struct!.tagFilters),
+    tag_filters: cdktn.listMapper(s3BucketTagsToTerraform, false)(struct!.tagFilters),
     transition: s3BucketLifecycleConfigurationRulesTransitionToTerraform(struct!.transition),
     transitions: cdktn.listMapper(s3BucketLifecycleConfigurationRulesTransitionsToTerraform, false)(struct!.transitions),
   }
@@ -4406,10 +3846,10 @@ export function s3BucketLifecycleConfigurationRulesToHclTerraform(struct?: S3Buc
       storageClassType: "string",
     },
     tag_filters: {
-      value: cdktn.listMapperHcl(s3BucketLifecycleConfigurationRulesTagFiltersToHclTerraform, false)(struct!.tagFilters),
+      value: cdktn.listMapperHcl(s3BucketTagsToHclTerraform, false)(struct!.tagFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "S3BucketLifecycleConfigurationRulesTagFiltersList",
+      storageClassType: "S3BucketTagsList",
     },
     transition: {
       value: s3BucketLifecycleConfigurationRulesTransitionToHclTerraform(struct!.transition),
@@ -4772,7 +4212,7 @@ export class S3BucketLifecycleConfigurationRulesOutputReference extends cdktn.Co
   }
 
   // tag_filters - computed: true, optional: true, required: false
-  private _tagFilters = new S3BucketLifecycleConfigurationRulesTagFiltersList(this, "tag_filters", false);
+  private _tagFilters = new S3BucketTagsList(this, "tag_filters", false);
   public get tagFilters() {
     return this._tagFilters;
   }
@@ -4783,7 +4223,7 @@ export class S3BucketLifecycleConfigurationRulesOutputReference extends cdktn.Co
     this._tagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagFiltersInput() {
+  public get tagFiltersInput(): S3BucketLifecycleConfigurationRulesTagFilters[] | cdktn.IResolvable | undefined {
     return this._tagFilters.internalValue;
   }
 
@@ -5388,120 +4828,11 @@ export interface S3BucketMetadataConfigurationAnnotationTableConfigurationEncryp
 }
 
 export function s3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationToTerraform(struct?: S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_arn: cdktn.stringToTerraform(struct!.kmsKeyArn),
-    sse_algorithm: cdktn.stringToTerraform(struct!.sseAlgorithm),
-  }
+  return s3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function s3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationToHclTerraform(struct?: S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sse_algorithm: {
-      value: cdktn.stringToHclTerraform(struct!.sseAlgorithm),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyArn = this._kmsKeyArn;
-    }
-    if (this._sseAlgorithm !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sseAlgorithm = this._sseAlgorithm;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsKeyArn = undefined;
-      this._sseAlgorithm = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsKeyArn = value.kmsKeyArn;
-      this._sseAlgorithm = value.sseAlgorithm;
-    }
-  }
-
-  // kms_key_arn - computed: true, optional: true, required: false
-  private _kmsKeyArn?: string; 
-  public get kmsKeyArn() {
-    return this.getStringAttribute('kms_key_arn');
-  }
-  public set kmsKeyArn(value: string) {
-    this._kmsKeyArn = value;
-  }
-  public resetKmsKeyArn() {
-    this._kmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyArnInput() {
-    return this._kmsKeyArn;
-  }
-
-  // sse_algorithm - computed: true, optional: true, required: false
-  private _sseAlgorithm?: string; 
-  public get sseAlgorithm() {
-    return this.getStringAttribute('sse_algorithm');
-  }
-  public set sseAlgorithm(value: string) {
-    this._sseAlgorithm = value;
-  }
-  public resetSseAlgorithm() {
-    this._sseAlgorithm = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sseAlgorithmInput() {
-    return this._sseAlgorithm;
-  }
+  return s3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface S3BucketMetadataConfigurationAnnotationTableConfiguration {
   /**
@@ -5531,7 +4862,7 @@ export function s3BucketMetadataConfigurationAnnotationTableConfigurationToTerra
   }
   return {
     configuration_state: cdktn.stringToTerraform(struct!.configurationState),
-    encryption_configuration: s3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
+    encryption_configuration: s3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
     role: cdktn.stringToTerraform(struct!.role),
   }
 }
@@ -5550,10 +4881,10 @@ export function s3BucketMetadataConfigurationAnnotationTableConfigurationToHclTe
       storageClassType: "string",
     },
     encryption_configuration: {
-      value: s3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
+      value: s3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfiguration",
+      storageClassType: "S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfiguration",
     },
     role: {
       value: cdktn.stringToHclTerraform(struct!.role),
@@ -5638,7 +4969,7 @@ export class S3BucketMetadataConfigurationAnnotationTableConfigurationOutputRefe
   }
 
   // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
+  private _encryptionConfiguration = new S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
   public get encryptionConfiguration() {
     return this._encryptionConfiguration;
   }
@@ -5649,7 +4980,7 @@ export class S3BucketMetadataConfigurationAnnotationTableConfigurationOutputRefe
     this._encryptionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
+  public get encryptionConfigurationInput(): S3BucketMetadataConfigurationAnnotationTableConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
     return this._encryptionConfiguration.internalValue;
   }
 
@@ -5759,120 +5090,11 @@ export interface S3BucketMetadataConfigurationInventoryTableConfigurationEncrypt
 }
 
 export function s3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationToTerraform(struct?: S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_arn: cdktn.stringToTerraform(struct!.kmsKeyArn),
-    sse_algorithm: cdktn.stringToTerraform(struct!.sseAlgorithm),
-  }
+  return s3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function s3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationToHclTerraform(struct?: S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sse_algorithm: {
-      value: cdktn.stringToHclTerraform(struct!.sseAlgorithm),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyArn = this._kmsKeyArn;
-    }
-    if (this._sseAlgorithm !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sseAlgorithm = this._sseAlgorithm;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsKeyArn = undefined;
-      this._sseAlgorithm = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsKeyArn = value.kmsKeyArn;
-      this._sseAlgorithm = value.sseAlgorithm;
-    }
-  }
-
-  // kms_key_arn - computed: true, optional: true, required: false
-  private _kmsKeyArn?: string; 
-  public get kmsKeyArn() {
-    return this.getStringAttribute('kms_key_arn');
-  }
-  public set kmsKeyArn(value: string) {
-    this._kmsKeyArn = value;
-  }
-  public resetKmsKeyArn() {
-    this._kmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyArnInput() {
-    return this._kmsKeyArn;
-  }
-
-  // sse_algorithm - computed: true, optional: true, required: false
-  private _sseAlgorithm?: string; 
-  public get sseAlgorithm() {
-    return this.getStringAttribute('sse_algorithm');
-  }
-  public set sseAlgorithm(value: string) {
-    this._sseAlgorithm = value;
-  }
-  public resetSseAlgorithm() {
-    this._sseAlgorithm = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sseAlgorithmInput() {
-    return this._sseAlgorithm;
-  }
+  return s3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface S3BucketMetadataConfigurationInventoryTableConfiguration {
   /**
@@ -5896,7 +5118,7 @@ export function s3BucketMetadataConfigurationInventoryTableConfigurationToTerraf
   }
   return {
     configuration_state: cdktn.stringToTerraform(struct!.configurationState),
-    encryption_configuration: s3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
+    encryption_configuration: s3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
   }
 }
 
@@ -5914,10 +5136,10 @@ export function s3BucketMetadataConfigurationInventoryTableConfigurationToHclTer
       storageClassType: "string",
     },
     encryption_configuration: {
-      value: s3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
+      value: s3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration",
+      storageClassType: "S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfiguration",
     },
   };
 
@@ -5990,7 +5212,7 @@ export class S3BucketMetadataConfigurationInventoryTableConfigurationOutputRefer
   }
 
   // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
+  private _encryptionConfiguration = new S3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
   public get encryptionConfiguration() {
     return this._encryptionConfiguration;
   }
@@ -6001,7 +5223,7 @@ export class S3BucketMetadataConfigurationInventoryTableConfigurationOutputRefer
     this._encryptionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
+  public get encryptionConfigurationInput(): S3BucketMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
     return this._encryptionConfiguration.internalValue;
   }
 
@@ -6843,142 +6065,11 @@ export interface S3BucketMetricsConfigurationsTagFilters {
 }
 
 export function s3BucketMetricsConfigurationsTagFiltersToTerraform(struct?: S3BucketMetricsConfigurationsTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return s3BucketTagsToTerraform(struct);
 }
-
 
 export function s3BucketMetricsConfigurationsTagFiltersToHclTerraform(struct?: S3BucketMetricsConfigurationsTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketMetricsConfigurationsTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): S3BucketMetricsConfigurationsTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketMetricsConfigurationsTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class S3BucketMetricsConfigurationsTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : S3BucketMetricsConfigurationsTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): S3BucketMetricsConfigurationsTagFiltersOutputReference {
-    return new S3BucketMetricsConfigurationsTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return s3BucketTagsToHclTerraform(struct);
 }
 export interface S3BucketMetricsConfigurations {
   /**
@@ -7019,7 +6110,7 @@ export function s3BucketMetricsConfigurationsToTerraform(struct?: S3BucketMetric
     access_point_arn: cdktn.stringToTerraform(struct!.accessPointArn),
     id: cdktn.stringToTerraform(struct!.id),
     prefix: cdktn.stringToTerraform(struct!.prefix),
-    tag_filters: cdktn.listMapper(s3BucketMetricsConfigurationsTagFiltersToTerraform, false)(struct!.tagFilters),
+    tag_filters: cdktn.listMapper(s3BucketTagsToTerraform, false)(struct!.tagFilters),
   }
 }
 
@@ -7049,10 +6140,10 @@ export function s3BucketMetricsConfigurationsToHclTerraform(struct?: S3BucketMet
       storageClassType: "string",
     },
     tag_filters: {
-      value: cdktn.listMapperHcl(s3BucketMetricsConfigurationsTagFiltersToHclTerraform, false)(struct!.tagFilters),
+      value: cdktn.listMapperHcl(s3BucketTagsToHclTerraform, false)(struct!.tagFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "S3BucketMetricsConfigurationsTagFiltersList",
+      storageClassType: "S3BucketTagsList",
     },
   };
 
@@ -7171,7 +6262,7 @@ export class S3BucketMetricsConfigurationsOutputReference extends cdktn.ComplexO
   }
 
   // tag_filters - computed: true, optional: true, required: false
-  private _tagFilters = new S3BucketMetricsConfigurationsTagFiltersList(this, "tag_filters", false);
+  private _tagFilters = new S3BucketTagsList(this, "tag_filters", false);
   public get tagFilters() {
     return this._tagFilters;
   }
@@ -7182,7 +6273,7 @@ export class S3BucketMetricsConfigurationsOutputReference extends cdktn.ComplexO
     this._tagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagFiltersInput() {
+  public get tagFiltersInput(): S3BucketMetricsConfigurationsTagFilters[] | cdktn.IResolvable | undefined {
     return this._tagFilters.internalValue;
   }
 }
@@ -7318,142 +6409,11 @@ export interface S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Ke
 }
 
 export function s3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesToTerraform(struct?: S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesToTerraform(struct);
 }
-
 
 export function s3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesToHclTerraform(struct?: S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRules | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRules | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList extends cdktn.ComplexList {
-  public internalValue? : S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRules[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference {
-    return new S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesToHclTerraform(struct);
 }
 export interface S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key {
   /**
@@ -7465,91 +6425,11 @@ export interface S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Ke
 }
 
 export function s3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyToTerraform(struct?: S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    rules: cdktn.listMapper(s3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesToTerraform, false)(struct!.rules),
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyToTerraform(struct);
 }
-
 
 export function s3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyToHclTerraform(struct?: S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    rules: {
-      value: cdktn.listMapperHcl(s3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesToHclTerraform, false)(struct!.rules),
-      isBlock: true,
-      type: "set",
-      storageClassType: "S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._rules?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rules = this._rules?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._rules.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._rules.internalValue = value.rules;
-    }
-  }
-
-  // rules - computed: true, optional: true, required: false
-  private _rules = new S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRulesList(this, "rules", true);
-  public get rules() {
-    return this._rules;
-  }
-  public putRules(value: S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyRules[] | cdktn.IResolvable) {
-    this._rules.internalValue = value;
-  }
-  public resetRules() {
-    this._rules.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rulesInput() {
-    return this._rules.internalValue;
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyToHclTerraform(struct);
 }
 export interface S3BucketNotificationConfigurationLambdaConfigurationsFilter {
   /**
@@ -7561,91 +6441,11 @@ export interface S3BucketNotificationConfigurationLambdaConfigurationsFilter {
 }
 
 export function s3BucketNotificationConfigurationLambdaConfigurationsFilterToTerraform(struct?: S3BucketNotificationConfigurationLambdaConfigurationsFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_key: s3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyToTerraform(struct!.s3Key),
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterToTerraform(struct);
 }
-
 
 export function s3BucketNotificationConfigurationLambdaConfigurationsFilterToHclTerraform(struct?: S3BucketNotificationConfigurationLambdaConfigurationsFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_key: {
-      value: s3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyToHclTerraform(struct!.s3Key),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3BucketNotificationConfigurationLambdaConfigurationsFilter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3Key?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Key = this._s3Key?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketNotificationConfigurationLambdaConfigurationsFilter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._s3Key.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._s3Key.internalValue = value.s3Key;
-    }
-  }
-
-  // s3_key - computed: true, optional: true, required: false
-  private _s3Key = new S3BucketNotificationConfigurationLambdaConfigurationsFilterS3KeyOutputReference(this, "s3_key");
-  public get s3Key() {
-    return this._s3Key;
-  }
-  public putS3Key(value: S3BucketNotificationConfigurationLambdaConfigurationsFilterS3Key) {
-    this._s3Key.internalValue = value;
-  }
-  public resetS3Key() {
-    this._s3Key.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3KeyInput() {
-    return this._s3Key.internalValue;
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterToHclTerraform(struct);
 }
 export interface S3BucketNotificationConfigurationLambdaConfigurations {
   /**
@@ -7675,7 +6475,7 @@ export function s3BucketNotificationConfigurationLambdaConfigurationsToTerraform
   }
   return {
     event: cdktn.stringToTerraform(struct!.event),
-    filter: s3BucketNotificationConfigurationLambdaConfigurationsFilterToTerraform(struct!.filter),
+    filter: s3BucketNotificationConfigurationQueueConfigurationsFilterToTerraform(struct!.filter),
     function: cdktn.stringToTerraform(struct!.function),
   }
 }
@@ -7694,10 +6494,10 @@ export function s3BucketNotificationConfigurationLambdaConfigurationsToHclTerraf
       storageClassType: "string",
     },
     filter: {
-      value: s3BucketNotificationConfigurationLambdaConfigurationsFilterToHclTerraform(struct!.filter),
+      value: s3BucketNotificationConfigurationQueueConfigurationsFilterToHclTerraform(struct!.filter),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3BucketNotificationConfigurationLambdaConfigurationsFilter",
+      storageClassType: "S3BucketNotificationConfigurationQueueConfigurationsFilter",
     },
     function: {
       value: cdktn.stringToHclTerraform(struct!.function),
@@ -7784,7 +6584,7 @@ export class S3BucketNotificationConfigurationLambdaConfigurationsOutputReferenc
   }
 
   // filter - computed: true, optional: true, required: false
-  private _filter = new S3BucketNotificationConfigurationLambdaConfigurationsFilterOutputReference(this, "filter");
+  private _filter = new S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference(this, "filter");
   public get filter() {
     return this._filter;
   }
@@ -7795,7 +6595,7 @@ export class S3BucketNotificationConfigurationLambdaConfigurationsOutputReferenc
     this._filter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filterInput() {
+  public get filterInput(): S3BucketNotificationConfigurationLambdaConfigurationsFilter | cdktn.IResolvable | undefined {
     return this._filter.internalValue;
   }
 
@@ -8384,142 +7184,11 @@ export interface S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key
 }
 
 export function s3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesToTerraform(struct?: S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesToTerraform(struct);
 }
-
 
 export function s3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesToHclTerraform(struct?: S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRules | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRules | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList extends cdktn.ComplexList {
-  public internalValue? : S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRules[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference {
-    return new S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesToHclTerraform(struct);
 }
 export interface S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key {
   /**
@@ -8531,91 +7200,11 @@ export interface S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key
 }
 
 export function s3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyToTerraform(struct?: S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    rules: cdktn.listMapper(s3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesToTerraform, false)(struct!.rules),
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyToTerraform(struct);
 }
-
 
 export function s3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyToHclTerraform(struct?: S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    rules: {
-      value: cdktn.listMapperHcl(s3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesToHclTerraform, false)(struct!.rules),
-      isBlock: true,
-      type: "set",
-      storageClassType: "S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._rules?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rules = this._rules?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._rules.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._rules.internalValue = value.rules;
-    }
-  }
-
-  // rules - computed: true, optional: true, required: false
-  private _rules = new S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRulesList(this, "rules", true);
-  public get rules() {
-    return this._rules;
-  }
-  public putRules(value: S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyRules[] | cdktn.IResolvable) {
-    this._rules.internalValue = value;
-  }
-  public resetRules() {
-    this._rules.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rulesInput() {
-    return this._rules.internalValue;
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyToHclTerraform(struct);
 }
 export interface S3BucketNotificationConfigurationTopicConfigurationsFilter {
   /**
@@ -8627,91 +7216,11 @@ export interface S3BucketNotificationConfigurationTopicConfigurationsFilter {
 }
 
 export function s3BucketNotificationConfigurationTopicConfigurationsFilterToTerraform(struct?: S3BucketNotificationConfigurationTopicConfigurationsFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_key: s3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyToTerraform(struct!.s3Key),
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterToTerraform(struct);
 }
-
 
 export function s3BucketNotificationConfigurationTopicConfigurationsFilterToHclTerraform(struct?: S3BucketNotificationConfigurationTopicConfigurationsFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_key: {
-      value: s3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyToHclTerraform(struct!.s3Key),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3BucketNotificationConfigurationTopicConfigurationsFilter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3Key?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Key = this._s3Key?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketNotificationConfigurationTopicConfigurationsFilter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._s3Key.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._s3Key.internalValue = value.s3Key;
-    }
-  }
-
-  // s3_key - computed: true, optional: true, required: false
-  private _s3Key = new S3BucketNotificationConfigurationTopicConfigurationsFilterS3KeyOutputReference(this, "s3_key");
-  public get s3Key() {
-    return this._s3Key;
-  }
-  public putS3Key(value: S3BucketNotificationConfigurationTopicConfigurationsFilterS3Key) {
-    this._s3Key.internalValue = value;
-  }
-  public resetS3Key() {
-    this._s3Key.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3KeyInput() {
-    return this._s3Key.internalValue;
-  }
+  return s3BucketNotificationConfigurationQueueConfigurationsFilterToHclTerraform(struct);
 }
 export interface S3BucketNotificationConfigurationTopicConfigurations {
   /**
@@ -8741,7 +7250,7 @@ export function s3BucketNotificationConfigurationTopicConfigurationsToTerraform(
   }
   return {
     event: cdktn.stringToTerraform(struct!.event),
-    filter: s3BucketNotificationConfigurationTopicConfigurationsFilterToTerraform(struct!.filter),
+    filter: s3BucketNotificationConfigurationQueueConfigurationsFilterToTerraform(struct!.filter),
     topic: cdktn.stringToTerraform(struct!.topic),
   }
 }
@@ -8760,10 +7269,10 @@ export function s3BucketNotificationConfigurationTopicConfigurationsToHclTerrafo
       storageClassType: "string",
     },
     filter: {
-      value: s3BucketNotificationConfigurationTopicConfigurationsFilterToHclTerraform(struct!.filter),
+      value: s3BucketNotificationConfigurationQueueConfigurationsFilterToHclTerraform(struct!.filter),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3BucketNotificationConfigurationTopicConfigurationsFilter",
+      storageClassType: "S3BucketNotificationConfigurationQueueConfigurationsFilter",
     },
     topic: {
       value: cdktn.stringToHclTerraform(struct!.topic),
@@ -8850,7 +7359,7 @@ export class S3BucketNotificationConfigurationTopicConfigurationsOutputReference
   }
 
   // filter - computed: true, optional: true, required: false
-  private _filter = new S3BucketNotificationConfigurationTopicConfigurationsFilterOutputReference(this, "filter");
+  private _filter = new S3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference(this, "filter");
   public get filter() {
     return this._filter;
   }
@@ -8861,7 +7370,7 @@ export class S3BucketNotificationConfigurationTopicConfigurationsOutputReference
     this._filter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filterInput() {
+  public get filterInput(): S3BucketNotificationConfigurationTopicConfigurationsFilter | cdktn.IResolvable | undefined {
     return this._filter.internalValue;
   }
 
@@ -10095,91 +8604,11 @@ export interface S3BucketReplicationConfigurationRulesDeleteMarkerReplication {
 }
 
 export function s3BucketReplicationConfigurationRulesDeleteMarkerReplicationToTerraform(struct?: S3BucketReplicationConfigurationRulesDeleteMarkerReplication | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    status: cdktn.stringToTerraform(struct!.status),
-  }
+  return s3BucketVersioningConfigurationToTerraform(struct);
 }
-
 
 export function s3BucketReplicationConfigurationRulesDeleteMarkerReplicationToHclTerraform(struct?: S3BucketReplicationConfigurationRulesDeleteMarkerReplication | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    status: {
-      value: cdktn.stringToHclTerraform(struct!.status),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3BucketReplicationConfigurationRulesDeleteMarkerReplication | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._status !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.status = this._status;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketReplicationConfigurationRulesDeleteMarkerReplication | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._status = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._status = value.status;
-    }
-  }
-
-  // status - computed: true, optional: true, required: false
-  private _status?: string; 
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-  public set status(value: string) {
-    this._status = value;
-  }
-  public resetStatus() {
-    this._status = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusInput() {
-    return this._status;
-  }
+  return s3BucketVersioningConfigurationToHclTerraform(struct);
 }
 export interface S3BucketReplicationConfigurationRulesDestinationAccessControlTranslation {
   /**
@@ -10384,91 +8813,11 @@ export interface S3BucketReplicationConfigurationRulesDestinationMetricsEventThr
 }
 
 export function s3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdToTerraform(struct?: S3BucketReplicationConfigurationRulesDestinationMetricsEventThreshold | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    minutes: cdktn.numberToTerraform(struct!.minutes),
-  }
+  return s3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeToTerraform(struct);
 }
-
 
 export function s3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdToHclTerraform(struct?: S3BucketReplicationConfigurationRulesDestinationMetricsEventThreshold | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3BucketReplicationConfigurationRulesDestinationMetricsEventThreshold | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._minutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minutes = this._minutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketReplicationConfigurationRulesDestinationMetricsEventThreshold | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._minutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._minutes = value.minutes;
-    }
-  }
-
-  // minutes - computed: true, optional: true, required: false
-  private _minutes?: number; 
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-  public set minutes(value: number) {
-    this._minutes = value;
-  }
-  public resetMinutes() {
-    this._minutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minutesInput() {
-    return this._minutes;
-  }
+  return s3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeToHclTerraform(struct);
 }
 export interface S3BucketReplicationConfigurationRulesDestinationMetrics {
   /**
@@ -10491,7 +8840,7 @@ export function s3BucketReplicationConfigurationRulesDestinationMetricsToTerrafo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    event_threshold: s3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdToTerraform(struct!.eventThreshold),
+    event_threshold: s3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeToTerraform(struct!.eventThreshold),
     status: cdktn.stringToTerraform(struct!.status),
   }
 }
@@ -10504,10 +8853,10 @@ export function s3BucketReplicationConfigurationRulesDestinationMetricsToHclTerr
   }
   const attrs = {
     event_threshold: {
-      value: s3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdToHclTerraform(struct!.eventThreshold),
+      value: s3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeToHclTerraform(struct!.eventThreshold),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3BucketReplicationConfigurationRulesDestinationMetricsEventThreshold",
+      storageClassType: "S3BucketReplicationConfigurationRulesDestinationReplicationTimeTime",
     },
     status: {
       value: cdktn.stringToHclTerraform(struct!.status),
@@ -10570,7 +8919,7 @@ export class S3BucketReplicationConfigurationRulesDestinationMetricsOutputRefere
   }
 
   // event_threshold - computed: true, optional: true, required: false
-  private _eventThreshold = new S3BucketReplicationConfigurationRulesDestinationMetricsEventThresholdOutputReference(this, "event_threshold");
+  private _eventThreshold = new S3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference(this, "event_threshold");
   public get eventThreshold() {
     return this._eventThreshold;
   }
@@ -10581,7 +8930,7 @@ export class S3BucketReplicationConfigurationRulesDestinationMetricsOutputRefere
     this._eventThreshold.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get eventThresholdInput() {
+  public get eventThresholdInput(): S3BucketReplicationConfigurationRulesDestinationMetricsEventThreshold | cdktn.IResolvable | undefined {
     return this._eventThreshold.internalValue;
   }
 
@@ -11154,142 +9503,11 @@ export interface S3BucketReplicationConfigurationRulesFilterAndTagFilters {
 }
 
 export function s3BucketReplicationConfigurationRulesFilterAndTagFiltersToTerraform(struct?: S3BucketReplicationConfigurationRulesFilterAndTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return s3BucketTagsToTerraform(struct);
 }
-
 
 export function s3BucketReplicationConfigurationRulesFilterAndTagFiltersToHclTerraform(struct?: S3BucketReplicationConfigurationRulesFilterAndTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): S3BucketReplicationConfigurationRulesFilterAndTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketReplicationConfigurationRulesFilterAndTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class S3BucketReplicationConfigurationRulesFilterAndTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : S3BucketReplicationConfigurationRulesFilterAndTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference {
-    return new S3BucketReplicationConfigurationRulesFilterAndTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return s3BucketTagsToHclTerraform(struct);
 }
 export interface S3BucketReplicationConfigurationRulesFilterAnd {
   /**
@@ -11313,7 +9531,7 @@ export function s3BucketReplicationConfigurationRulesFilterAndToTerraform(struct
   }
   return {
     prefix: cdktn.stringToTerraform(struct!.prefix),
-    tag_filters: cdktn.listMapper(s3BucketReplicationConfigurationRulesFilterAndTagFiltersToTerraform, false)(struct!.tagFilters),
+    tag_filters: cdktn.listMapper(s3BucketTagsToTerraform, false)(struct!.tagFilters),
   }
 }
 
@@ -11331,10 +9549,10 @@ export function s3BucketReplicationConfigurationRulesFilterAndToHclTerraform(str
       storageClassType: "string",
     },
     tag_filters: {
-      value: cdktn.listMapperHcl(s3BucketReplicationConfigurationRulesFilterAndTagFiltersToHclTerraform, false)(struct!.tagFilters),
+      value: cdktn.listMapperHcl(s3BucketTagsToHclTerraform, false)(struct!.tagFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "S3BucketReplicationConfigurationRulesFilterAndTagFiltersList",
+      storageClassType: "S3BucketTagsList",
     },
   };
 
@@ -11407,7 +9625,7 @@ export class S3BucketReplicationConfigurationRulesFilterAndOutputReference exten
   }
 
   // tag_filters - computed: true, optional: true, required: false
-  private _tagFilters = new S3BucketReplicationConfigurationRulesFilterAndTagFiltersList(this, "tag_filters", false);
+  private _tagFilters = new S3BucketTagsList(this, "tag_filters", false);
   public get tagFilters() {
     return this._tagFilters;
   }
@@ -11418,7 +9636,7 @@ export class S3BucketReplicationConfigurationRulesFilterAndOutputReference exten
     this._tagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagFiltersInput() {
+  public get tagFiltersInput(): S3BucketReplicationConfigurationRulesFilterAndTagFilters[] | cdktn.IResolvable | undefined {
     return this._tagFilters.internalValue;
   }
 }
@@ -11734,91 +9952,11 @@ export interface S3BucketReplicationConfigurationRulesSourceSelectionCriteriaRep
 }
 
 export function s3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsToTerraform(struct?: S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModifications | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    status: cdktn.stringToTerraform(struct!.status),
-  }
+  return s3BucketVersioningConfigurationToTerraform(struct);
 }
-
 
 export function s3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsToHclTerraform(struct?: S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModifications | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    status: {
-      value: cdktn.stringToHclTerraform(struct!.status),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModifications | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._status !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.status = this._status;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModifications | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._status = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._status = value.status;
-    }
-  }
-
-  // status - computed: true, optional: true, required: false
-  private _status?: string; 
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-  public set status(value: string) {
-    this._status = value;
-  }
-  public resetStatus() {
-    this._status = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusInput() {
-    return this._status;
-  }
+  return s3BucketVersioningConfigurationToHclTerraform(struct);
 }
 export interface S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjects {
   /**
@@ -11830,91 +9968,11 @@ export interface S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSse
 }
 
 export function s3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsToTerraform(struct?: S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjects | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    status: cdktn.stringToTerraform(struct!.status),
-  }
+  return s3BucketVersioningConfigurationToTerraform(struct);
 }
-
 
 export function s3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsToHclTerraform(struct?: S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjects | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    status: {
-      value: cdktn.stringToHclTerraform(struct!.status),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjects | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._status !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.status = this._status;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjects | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._status = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._status = value.status;
-    }
-  }
-
-  // status - computed: true, optional: true, required: false
-  private _status?: string; 
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-  public set status(value: string) {
-    this._status = value;
-  }
-  public resetStatus() {
-    this._status = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusInput() {
-    return this._status;
-  }
+  return s3BucketVersioningConfigurationToHclTerraform(struct);
 }
 export interface S3BucketReplicationConfigurationRulesSourceSelectionCriteria {
   /**
@@ -11937,8 +9995,8 @@ export function s3BucketReplicationConfigurationRulesSourceSelectionCriteriaToTe
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    replica_modifications: s3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsToTerraform(struct!.replicaModifications),
-    sse_kms_encrypted_objects: s3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsToTerraform(struct!.sseKmsEncryptedObjects),
+    replica_modifications: s3BucketVersioningConfigurationToTerraform(struct!.replicaModifications),
+    sse_kms_encrypted_objects: s3BucketVersioningConfigurationToTerraform(struct!.sseKmsEncryptedObjects),
   }
 }
 
@@ -11950,16 +10008,16 @@ export function s3BucketReplicationConfigurationRulesSourceSelectionCriteriaToHc
   }
   const attrs = {
     replica_modifications: {
-      value: s3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsToHclTerraform(struct!.replicaModifications),
+      value: s3BucketVersioningConfigurationToHclTerraform(struct!.replicaModifications),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModifications",
+      storageClassType: "S3BucketVersioningConfiguration",
     },
     sse_kms_encrypted_objects: {
-      value: s3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsToHclTerraform(struct!.sseKmsEncryptedObjects),
+      value: s3BucketVersioningConfigurationToHclTerraform(struct!.sseKmsEncryptedObjects),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjects",
+      storageClassType: "S3BucketVersioningConfiguration",
     },
   };
 
@@ -12016,7 +10074,7 @@ export class S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputR
   }
 
   // replica_modifications - computed: true, optional: true, required: false
-  private _replicaModifications = new S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModificationsOutputReference(this, "replica_modifications");
+  private _replicaModifications = new S3BucketVersioningConfigurationOutputReference(this, "replica_modifications");
   public get replicaModifications() {
     return this._replicaModifications;
   }
@@ -12027,12 +10085,12 @@ export class S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputR
     this._replicaModifications.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get replicaModificationsInput() {
+  public get replicaModificationsInput(): S3BucketReplicationConfigurationRulesSourceSelectionCriteriaReplicaModifications | cdktn.IResolvable | undefined {
     return this._replicaModifications.internalValue;
   }
 
   // sse_kms_encrypted_objects - computed: true, optional: true, required: false
-  private _sseKmsEncryptedObjects = new S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference(this, "sse_kms_encrypted_objects");
+  private _sseKmsEncryptedObjects = new S3BucketVersioningConfigurationOutputReference(this, "sse_kms_encrypted_objects");
   public get sseKmsEncryptedObjects() {
     return this._sseKmsEncryptedObjects;
   }
@@ -12043,7 +10101,7 @@ export class S3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputR
     this._sseKmsEncryptedObjects.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sseKmsEncryptedObjectsInput() {
+  public get sseKmsEncryptedObjectsInput(): S3BucketReplicationConfigurationRulesSourceSelectionCriteriaSseKmsEncryptedObjects | cdktn.IResolvable | undefined {
     return this._sseKmsEncryptedObjects.internalValue;
   }
 }
@@ -12112,7 +10170,7 @@ export function s3BucketReplicationConfigurationRulesToTerraform(struct?: S3Buck
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    delete_marker_replication: s3BucketReplicationConfigurationRulesDeleteMarkerReplicationToTerraform(struct!.deleteMarkerReplication),
+    delete_marker_replication: s3BucketVersioningConfigurationToTerraform(struct!.deleteMarkerReplication),
     destination: s3BucketReplicationConfigurationRulesDestinationToTerraform(struct!.destination),
     filter: s3BucketReplicationConfigurationRulesFilterToTerraform(struct!.filter),
     id: cdktn.stringToTerraform(struct!.id),
@@ -12131,10 +10189,10 @@ export function s3BucketReplicationConfigurationRulesToHclTerraform(struct?: S3B
   }
   const attrs = {
     delete_marker_replication: {
-      value: s3BucketReplicationConfigurationRulesDeleteMarkerReplicationToHclTerraform(struct!.deleteMarkerReplication),
+      value: s3BucketVersioningConfigurationToHclTerraform(struct!.deleteMarkerReplication),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3BucketReplicationConfigurationRulesDeleteMarkerReplication",
+      storageClassType: "S3BucketVersioningConfiguration",
     },
     destination: {
       value: s3BucketReplicationConfigurationRulesDestinationToHclTerraform(struct!.destination),
@@ -12271,7 +10329,7 @@ export class S3BucketReplicationConfigurationRulesOutputReference extends cdktn.
   }
 
   // delete_marker_replication - computed: true, optional: true, required: false
-  private _deleteMarkerReplication = new S3BucketReplicationConfigurationRulesDeleteMarkerReplicationOutputReference(this, "delete_marker_replication");
+  private _deleteMarkerReplication = new S3BucketVersioningConfigurationOutputReference(this, "delete_marker_replication");
   public get deleteMarkerReplication() {
     return this._deleteMarkerReplication;
   }
@@ -12282,7 +10340,7 @@ export class S3BucketReplicationConfigurationRulesOutputReference extends cdktn.
     this._deleteMarkerReplication.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deleteMarkerReplicationInput() {
+  public get deleteMarkerReplicationInput(): S3BucketReplicationConfigurationRulesDeleteMarkerReplication | cdktn.IResolvable | undefined {
     return this._deleteMarkerReplication.internalValue;
   }
 

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueblueprint"
 
 glueblueprint.NewGlueBlueprint(scope Construct, id *string, config GlueBlueprintConfig) GlueBlueprint
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueblueprint"
 
 glueblueprint.GlueBlueprint_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueblueprint"
 
 glueblueprint.GlueBlueprint_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ glueblueprint.GlueBlueprint_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueblueprint"
 
 glueblueprint.GlueBlueprint_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ glueblueprint.GlueBlueprint_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueblueprint"
 
 glueblueprint.GlueBlueprint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -905,7 +905,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueblueprint"
 
 &glueblueprint.GlueBlueprintConfig {
 	Connection: interface{},
@@ -1071,7 +1071,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueblueprint"
 
 &glueblueprint.GlueBlueprintTags {
 	Key: *string,
@@ -1123,7 +1123,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueblueprint"
 
 glueblueprint.NewGlueBlueprintTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GlueBlueprintTagsList
 ```
@@ -1283,7 +1283,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueblueprint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueblueprint"
 
 glueblueprint.NewGlueBlueprintTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GlueBlueprintTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccXrayResourcePolicy.DataAwsccXrayResourcePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxrayresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxrayresourcepolicy"
 
 dataawsccxrayresourcepolicy.NewDataAwsccXrayResourcePolicy(scope Construct, id *string, config DataAwsccXrayResourcePolicyConfig) DataAwsccXrayResourcePolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccXrayResourcePolicy.DataAwsccXrayResourcePolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxrayresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxrayresourcepolicy"
 
 dataawsccxrayresourcepolicy.DataAwsccXrayResourcePolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccXrayResourcePolicy.DataAwsccXrayResourcePolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxrayresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxrayresourcepolicy"
 
 dataawsccxrayresourcepolicy.DataAwsccXrayResourcePolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccxrayresourcepolicy.DataAwsccXrayResourcePolicy_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccXrayResourcePolicy.DataAwsccXrayResourcePolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxrayresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxrayresourcepolicy"
 
 dataawsccxrayresourcepolicy.DataAwsccXrayResourcePolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccxrayresourcepolicy.DataAwsccXrayResourcePolicy_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccXrayResourcePolicy.DataAwsccXrayResourcePolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxrayresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxrayresourcepolicy"
 
 dataawsccxrayresourcepolicy.DataAwsccXrayResourcePolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccXrayResourcePolicy.DataAwsccXrayResourcePolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccxrayresourcepolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/xray/v3/dataawsccxrayresourcepolicy"
 
 &dataawsccxrayresourcepolicy.DataAwsccXrayResourcePolicyConfig {
 	Connection: interface{},

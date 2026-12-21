@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerCoreNetworkPrefixListAssociation.NetworkmanagerCoreNetworkPrefixListAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercorenetworkprefixlistassociation"
 
 networkmanagercorenetworkprefixlistassociation.NewNetworkmanagerCoreNetworkPrefixListAssociation(scope Construct, id *string, config NetworkmanagerCoreNetworkPrefixListAssociationConfig) NetworkmanagerCoreNetworkPrefixListAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.networkmanagerCoreNetworkPrefixListAssociation.NetworkmanagerCoreNetworkPrefixListAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercorenetworkprefixlistassociation"
 
 networkmanagercorenetworkprefixlistassociation.NetworkmanagerCoreNetworkPrefixListAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.networkmanagerCoreNetworkPrefixListAssociation.NetworkmanagerCoreNetworkPrefixListAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercorenetworkprefixlistassociation"
 
 networkmanagercorenetworkprefixlistassociation.NetworkmanagerCoreNetworkPrefixListAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ networkmanagercorenetworkprefixlistassociation.NetworkmanagerCoreNetworkPrefixLi
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.networkmanagerCoreNetworkPrefixListAssociation.NetworkmanagerCoreNetworkPrefixListAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercorenetworkprefixlistassociation"
 
 networkmanagercorenetworkprefixlistassociation.NetworkmanagerCoreNetworkPrefixListAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ networkmanagercorenetworkprefixlistassociation.NetworkmanagerCoreNetworkPrefixLi
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.networkmanagerCoreNetworkPrefixListAssociation.NetworkmanagerCoreNetworkPrefixListAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercorenetworkprefixlistassociation"
 
 networkmanagercorenetworkprefixlistassociation.NetworkmanagerCoreNetworkPrefixListAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -801,7 +801,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.networkmanagerCoreNetworkPrefixListAssociation.NetworkmanagerCoreNetworkPrefixListAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/networkmanagercorenetworkprefixlistassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/networkmanagercorenetworkprefixlistassociation"
 
 &networkmanagercorenetworkprefixlistassociation.NetworkmanagerCoreNetworkPrefixListAssociationConfig {
 	Connection: interface{},

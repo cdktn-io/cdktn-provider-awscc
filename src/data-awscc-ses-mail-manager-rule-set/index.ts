@@ -901,1085 +901,171 @@ export interface DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionE
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysisToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysisToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysis | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysis | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // analyzer - computed: true, optional: false, required: false
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-
-  // result_field - computed: true, optional: false, required: false
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStructToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateIsInAddressListStructToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStructToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // address_lists - computed: true, optional: false, required: false
-  public get addressLists() {
-    return this.getListAttribute('address_lists');
-  }
-
-  // attribute - computed: true, optional: false, required: false
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateIsInAddressListStructToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // analysis - computed: true, optional: false, required: false
-  private _analysis = new DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysisOutputReference(this, "analysis");
-  public get analysis() {
-    return this._analysis;
-  }
-
-  // attribute - computed: true, optional: false, required: false
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-
-  // is_in_address_list - computed: true, optional: false, required: false
-  private _isInAddressList = new DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStructOutputReference(this, "is_in_address_list");
-  public get isInAddressList() {
-    return this._isInAddressList;
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpression {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpression | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpression | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // evaluate - computed: true, optional: false, required: false
-  private _evaluate = new DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-
-  // operator - computed: true, optional: false, required: false
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsDmarcExpression {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsDmarcExpressionToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsDmarcExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessDmarcExpressionToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsDmarcExpressionToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsDmarcExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsDmarcExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsDmarcExpression | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsDmarcExpression | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // operator - computed: true, optional: false, required: false
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessDmarcExpressionToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionEvaluate {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionEvaluateToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionEvaluateToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionEvaluate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionEvaluate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // attribute - computed: true, optional: false, required: false
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsIpExpression {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsIpExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessIpExpressionToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsIpExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsIpExpression | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsIpExpression | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // evaluate - computed: true, optional: false, required: false
-  private _evaluate = new DataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-
-  // operator - computed: true, optional: false, required: false
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessIpExpressionToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionEvaluateToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionEvaluateToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // attribute - computed: true, optional: false, required: false
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpression {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpression | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpression | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // evaluate - computed: true, optional: false, required: false
-  private _evaluate = new DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-
-  // operator - computed: true, optional: false, required: false
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysisToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysisToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // analyzer - computed: true, optional: false, required: false
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-
-  // result_field - computed: true, optional: false, required: false
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluate {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // analysis - computed: true, optional: false, required: false
-  private _analysis = new DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysisOutputReference(this, "analysis");
-  public get analysis() {
-    return this._analysis;
-  }
-
-  // attribute - computed: true, optional: false, required: false
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-
-  // client_certificate_attribute - computed: true, optional: false, required: false
-  public get clientCertificateAttribute() {
-    return this.getStringAttribute('client_certificate_attribute');
-  }
-
-  // mime_header_attribute - computed: true, optional: false, required: false
-  public get mimeHeaderAttribute() {
-    return this.getStringAttribute('mime_header_attribute');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsStringExpression {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsStringExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsStringExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsStringExpression | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsStringExpression | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // evaluate - computed: true, optional: false, required: false
-  private _evaluate = new DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-
-  // operator - computed: true, optional: false, required: false
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysisToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysisToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // analyzer - computed: true, optional: false, required: false
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-
-  // result_field - computed: true, optional: false, required: false
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // analysis - computed: true, optional: false, required: false
-  private _analysis = new DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysisOutputReference(this, "analysis");
-  public get analysis() {
-    return this._analysis;
-  }
-
-  // attribute - computed: true, optional: false, required: false
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpression {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpression | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpression | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // evaluate - computed: true, optional: false, required: false
-  private _evaluate = new DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-
-  // operator - computed: true, optional: false, required: false
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesConditions {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesConditionsToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesConditions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesConditions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // boolean_expression - computed: true, optional: false, required: false
-  private _booleanExpression = new DataAwsccSesMailManagerRuleSetRulesConditionsBooleanExpressionOutputReference(this, "boolean_expression");
-  public get booleanExpression() {
-    return this._booleanExpression;
-  }
-
-  // dmarc_expression - computed: true, optional: false, required: false
-  private _dmarcExpression = new DataAwsccSesMailManagerRuleSetRulesConditionsDmarcExpressionOutputReference(this, "dmarc_expression");
-  public get dmarcExpression() {
-    return this._dmarcExpression;
-  }
-
-  // ip_expression - computed: true, optional: false, required: false
-  private _ipExpression = new DataAwsccSesMailManagerRuleSetRulesConditionsIpExpressionOutputReference(this, "ip_expression");
-  public get ipExpression() {
-    return this._ipExpression;
-  }
-
-  // number_expression - computed: true, optional: false, required: false
-  private _numberExpression = new DataAwsccSesMailManagerRuleSetRulesConditionsNumberExpressionOutputReference(this, "number_expression");
-  public get numberExpression() {
-    return this._numberExpression;
-  }
-
-  // string_expression - computed: true, optional: false, required: false
-  private _stringExpression = new DataAwsccSesMailManagerRuleSetRulesConditionsStringExpressionOutputReference(this, "string_expression");
-  public get stringExpression() {
-    return this._stringExpression;
-  }
-
-  // verdict_expression - computed: true, optional: false, required: false
-  private _verdictExpression = new DataAwsccSesMailManagerRuleSetRulesConditionsVerdictExpressionOutputReference(this, "verdict_expression");
-  public get verdictExpression() {
-    return this._verdictExpression;
-  }
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesConditionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccSesMailManagerRuleSetRulesConditionsOutputReference {
-    return new DataAwsccSesMailManagerRuleSetRulesConditionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis {
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysisToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysisToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // analyzer - computed: true, optional: false, required: false
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-
-  // result_field - computed: true, optional: false, required: false
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateIsInAddressListStruct {
 }
@@ -2090,7 +1176,7 @@ export class DataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateO
   }
 
   // analysis - computed: true, optional: false, required: false
-  private _analysis = new DataAwsccSesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysisOutputReference(this, "analysis");
+  private _analysis = new DataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisOutputReference(this, "analysis");
   public get analysis() {
     return this._analysis;
   }
@@ -2348,55 +1434,11 @@ export interface DataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionEvalua
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionEvaluateToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionEvaluateToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionEvaluate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionEvaluate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // attribute - computed: true, optional: false, required: false
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesUnlessNumberExpression {
 }
@@ -2448,7 +1490,7 @@ export class DataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionOutputRefe
   }
 
   // evaluate - computed: true, optional: false, required: false
-  private _evaluate = new DataAwsccSesMailManagerRuleSetRulesUnlessNumberExpressionEvaluateOutputReference(this, "evaluate");
+  private _evaluate = new DataAwsccSesMailManagerRuleSetRulesUnlessIpExpressionEvaluateOutputReference(this, "evaluate");
   public get evaluate() {
     return this._evaluate;
   }
@@ -2661,60 +1703,11 @@ export interface DataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvalu
 }
 
 export function dataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysisToTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysisToHclTerraform(struct?: DataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysis | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysis | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // analyzer - computed: true, optional: false, required: false
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-
-  // result_field - computed: true, optional: false, required: false
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
+  return dataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluate {
 }
@@ -2766,7 +1759,7 @@ export class DataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateO
   }
 
   // analysis - computed: true, optional: false, required: false
-  private _analysis = new DataAwsccSesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysisOutputReference(this, "analysis");
+  private _analysis = new DataAwsccSesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisOutputReference(this, "analysis");
   public get analysis() {
     return this._analysis;
   }
@@ -3005,7 +1998,7 @@ export class DataAwsccSesMailManagerRuleSetRulesOutputReference extends cdktn.Co
   }
 
   // conditions - computed: true, optional: false, required: false
-  private _conditions = new DataAwsccSesMailManagerRuleSetRulesConditionsList(this, "conditions", false);
+  private _conditions = new DataAwsccSesMailManagerRuleSetRulesUnlessList(this, "conditions", false);
   public get conditions() {
     return this._conditions;
   }

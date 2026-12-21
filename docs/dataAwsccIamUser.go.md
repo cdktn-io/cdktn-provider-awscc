@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 dataawscciamuser.NewDataAwsccIamUser(scope Construct, id *string, config DataAwsccIamUserConfig) DataAwsccIamUser
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUser.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 dataawscciamuser.DataAwsccIamUser_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUser.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 dataawscciamuser.DataAwsccIamUser_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciamuser.DataAwsccIamUser_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUser.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 dataawscciamuser.DataAwsccIamUser_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciamuser.DataAwsccIamUser_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUser.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 dataawscciamuser.DataAwsccIamUser_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUserConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 &dataawscciamuser.DataAwsccIamUserConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUserLoginProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 &dataawscciamuser.DataAwsccIamUserLoginProfile {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUserPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 &dataawscciamuser.DataAwsccIamUserPolicies {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUserTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 &dataawscciamuser.DataAwsccIamUserTags {
 
@@ -883,7 +883,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUserLoginProfileOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 dataawscciamuser.NewDataAwsccIamUserLoginProfileOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIamUserLoginProfileOutputReference
 ```
@@ -1154,7 +1154,7 @@ func InternalValue() DataAwsccIamUserLoginProfile
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUserPoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 dataawscciamuser.NewDataAwsccIamUserPoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIamUserPoliciesList
 ```
@@ -1303,7 +1303,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUserPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 dataawscciamuser.NewDataAwsccIamUserPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIamUserPoliciesOutputReference
 ```
@@ -1592,7 +1592,7 @@ func InternalValue() DataAwsccIamUserPolicies
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUserTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 dataawscciamuser.NewDataAwsccIamUserTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIamUserTagsList
 ```
@@ -1741,7 +1741,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamUser.DataAwsccIamUserTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamuser"
 
 dataawscciamuser.NewDataAwsccIamUserTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIamUserTagsOutputReference
 ```

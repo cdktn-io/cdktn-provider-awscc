@@ -236,91 +236,11 @@ export interface RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationL
 }
 
 export function redshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQueryToTerraform(struct?: RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQuery | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authorization: cdktn.stringToTerraform(struct!.authorization),
-  }
+  return redshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToTerraform(struct);
 }
-
 
 export function redshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQueryToHclTerraform(struct?: RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQuery | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authorization: {
-      value: cdktn.stringToHclTerraform(struct!.authorization),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQueryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQuery | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authorization !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authorization = this._authorization;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQuery | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authorization = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authorization = value.authorization;
-    }
-  }
-
-  // authorization - computed: true, optional: true, required: false
-  private _authorization?: string; 
-  public get authorization() {
-    return this.getStringAttribute('authorization');
-  }
-  public set authorization(value: string) {
-    this._authorization = value;
-  }
-  public resetAuthorization() {
-    this._authorization = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authorizationInput() {
-    return this._authorization;
-  }
+  return redshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToHclTerraform(struct);
 }
 export interface RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormation {
   /**
@@ -337,7 +257,7 @@ export function redshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationTo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    lake_formation_query: redshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQueryToTerraform(struct!.lakeFormationQuery),
+    lake_formation_query: redshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToTerraform(struct!.lakeFormationQuery),
   }
 }
 
@@ -349,10 +269,10 @@ export function redshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationTo
   }
   const attrs = {
     lake_formation_query: {
-      value: redshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQueryToHclTerraform(struct!.lakeFormationQuery),
+      value: redshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToHclTerraform(struct!.lakeFormationQuery),
       isBlock: true,
       type: "struct",
-      storageClassType: "RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQuery",
+      storageClassType: "RedshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnect",
     },
   };
 
@@ -405,7 +325,7 @@ export class RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationOutpu
   }
 
   // lake_formation_query - computed: true, optional: true, required: false
-  private _lakeFormationQuery = new RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQueryOutputReference(this, "lake_formation_query");
+  private _lakeFormationQuery = new RedshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectOutputReference(this, "lake_formation_query");
   public get lakeFormationQuery() {
     return this._lakeFormationQuery;
   }
@@ -416,7 +336,7 @@ export class RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationOutpu
     this._lakeFormationQuery.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lakeFormationQueryInput() {
+  public get lakeFormationQueryInput(): RedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQuery | cdktn.IResolvable | undefined {
     return this._lakeFormationQuery.internalValue;
   }
 }
@@ -664,91 +584,11 @@ export interface RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrants
 }
 
 export function redshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccessToTerraform(struct?: RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccess | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authorization: cdktn.stringToTerraform(struct!.authorization),
-  }
+  return redshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToTerraform(struct);
 }
-
 
 export function redshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccessToHclTerraform(struct?: RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccess | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authorization: {
-      value: cdktn.stringToHclTerraform(struct!.authorization),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccess | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authorization !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authorization = this._authorization;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccess | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authorization = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authorization = value.authorization;
-    }
-  }
-
-  // authorization - computed: true, optional: true, required: false
-  private _authorization?: string; 
-  public get authorization() {
-    return this.getStringAttribute('authorization');
-  }
-  public set authorization(value: string) {
-    this._authorization = value;
-  }
-  public resetAuthorization() {
-    this._authorization = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authorizationInput() {
-    return this._authorization;
-  }
+  return redshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToHclTerraform(struct);
 }
 export interface RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrants {
   /**
@@ -765,7 +605,7 @@ export function redshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    read_write_access: redshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccessToTerraform(struct!.readWriteAccess),
+    read_write_access: redshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToTerraform(struct!.readWriteAccess),
   }
 }
 
@@ -777,10 +617,10 @@ export function redshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsT
   }
   const attrs = {
     read_write_access: {
-      value: redshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccessToHclTerraform(struct!.readWriteAccess),
+      value: redshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToHclTerraform(struct!.readWriteAccess),
       isBlock: true,
       type: "struct",
-      storageClassType: "RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccess",
+      storageClassType: "RedshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnect",
     },
   };
 
@@ -833,7 +673,7 @@ export class RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsOutp
   }
 
   // read_write_access - computed: true, optional: true, required: false
-  private _readWriteAccess = new RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccessOutputReference(this, "read_write_access");
+  private _readWriteAccess = new RedshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectOutputReference(this, "read_write_access");
   public get readWriteAccess() {
     return this._readWriteAccess;
   }
@@ -844,7 +684,7 @@ export class RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsOutp
     this._readWriteAccess.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get readWriteAccessInput() {
+  public get readWriteAccessInput(): RedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccess | cdktn.IResolvable | undefined {
     return this._readWriteAccess.internalValue;
   }
 }

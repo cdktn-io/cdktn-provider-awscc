@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEmrSecurityConfiguration.DataAwsccEmrSecurityConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrsecurityconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrsecurityconfiguration"
 
 dataawsccemrsecurityconfiguration.NewDataAwsccEmrSecurityConfiguration(scope Construct, id *string, config DataAwsccEmrSecurityConfigurationConfig) DataAwsccEmrSecurityConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEmrSecurityConfiguration.DataAwsccEmrSecurityConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrsecurityconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrsecurityconfiguration"
 
 dataawsccemrsecurityconfiguration.DataAwsccEmrSecurityConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEmrSecurityConfiguration.DataAwsccEmrSecurityConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrsecurityconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrsecurityconfiguration"
 
 dataawsccemrsecurityconfiguration.DataAwsccEmrSecurityConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccemrsecurityconfiguration.DataAwsccEmrSecurityConfiguration_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEmrSecurityConfiguration.DataAwsccEmrSecurityConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrsecurityconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrsecurityconfiguration"
 
 dataawsccemrsecurityconfiguration.DataAwsccEmrSecurityConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccemrsecurityconfiguration.DataAwsccEmrSecurityConfiguration_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEmrSecurityConfiguration.DataAwsccEmrSecurityConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrsecurityconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrsecurityconfiguration"
 
 dataawsccemrsecurityconfiguration.DataAwsccEmrSecurityConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEmrSecurityConfiguration.DataAwsccEmrSecurityConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrsecurityconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrsecurityconfiguration"
 
 &dataawsccemrsecurityconfiguration.DataAwsccEmrSecurityConfigurationConfig {
 	Connection: interface{},

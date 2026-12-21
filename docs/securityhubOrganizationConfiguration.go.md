@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityhubOrganizationConfiguration.SecurityhubOrganizationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhuborganizationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhuborganizationconfiguration"
 
 securityhuborganizationconfiguration.NewSecurityhubOrganizationConfiguration(scope Construct, id *string, config SecurityhubOrganizationConfigurationConfig) SecurityhubOrganizationConfiguration
 ```
@@ -449,7 +449,7 @@ func ResetConfigurationType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.securityhubOrganizationConfiguration.SecurityhubOrganizationConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhuborganizationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhuborganizationconfiguration"
 
 securityhuborganizationconfiguration.SecurityhubOrganizationConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.securityhubOrganizationConfiguration.SecurityhubOrganizationConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhuborganizationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhuborganizationconfiguration"
 
 securityhuborganizationconfiguration.SecurityhubOrganizationConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ securityhuborganizationconfiguration.SecurityhubOrganizationConfiguration_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.securityhubOrganizationConfiguration.SecurityhubOrganizationConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhuborganizationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhuborganizationconfiguration"
 
 securityhuborganizationconfiguration.SecurityhubOrganizationConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ securityhuborganizationconfiguration.SecurityhubOrganizationConfiguration_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.securityhubOrganizationConfiguration.SecurityhubOrganizationConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhuborganizationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhuborganizationconfiguration"
 
 securityhuborganizationconfiguration.SecurityhubOrganizationConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -859,7 +859,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securityhubOrganizationConfiguration.SecurityhubOrganizationConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securityhuborganizationconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/securityhuborganizationconfiguration"
 
 &securityhuborganizationconfiguration.SecurityhubOrganizationConfigurationConfig {
 	Connection: interface{},

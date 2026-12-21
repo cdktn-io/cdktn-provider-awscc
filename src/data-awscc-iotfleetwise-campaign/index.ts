@@ -544,60 +544,11 @@ export interface DataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMinimu
 }
 
 export function dataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLiveToTerraform(struct?: DataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLive): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMaximumSizeToTerraform(struct);
 }
-
 
 export function dataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLiveToHclTerraform(struct?: DataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLive): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLiveOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLive | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLive | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // unit - computed: true, optional: false, required: false
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
+  return dataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMaximumSizeToHclTerraform(struct);
 }
 export interface DataAwsccIotfleetwiseCampaignDataPartitionsStorageOptions {
 }
@@ -655,7 +606,7 @@ export class DataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsOutputRefe
   }
 
   // minimum_time_to_live - computed: true, optional: false, required: false
-  private _minimumTimeToLive = new DataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLiveOutputReference(this, "minimum_time_to_live");
+  private _minimumTimeToLive = new DataAwsccIotfleetwiseCampaignDataPartitionsStorageOptionsMaximumSizeOutputReference(this, "minimum_time_to_live");
   public get minimumTimeToLive() {
     return this._minimumTimeToLive;
   }

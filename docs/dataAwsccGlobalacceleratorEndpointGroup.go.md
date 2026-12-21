@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 dataawsccglobalacceleratorendpointgroup.NewDataAwsccGlobalacceleratorEndpointGroup(scope Construct, id *string, config DataAwsccGlobalacceleratorEndpointGroupConfig) DataAwsccGlobalacceleratorEndpointGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 dataawsccglobalacceleratorendpointgroup.DataAwsccGlobalacceleratorEndpointGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 dataawsccglobalacceleratorendpointgroup.DataAwsccGlobalacceleratorEndpointGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccglobalacceleratorendpointgroup.DataAwsccGlobalacceleratorEndpointGroup_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 dataawsccglobalacceleratorendpointgroup.DataAwsccGlobalacceleratorEndpointGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccglobalacceleratorendpointgroup.DataAwsccGlobalacceleratorEndpointGroup_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 dataawsccglobalacceleratorendpointgroup.DataAwsccGlobalacceleratorEndpointGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -743,7 +743,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 &dataawsccglobalacceleratorendpointgroup.DataAwsccGlobalacceleratorEndpointGroupConfig {
 	Connection: interface{},
@@ -864,7 +864,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroupEndpointConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 &dataawsccglobalacceleratorendpointgroup.DataAwsccGlobalacceleratorEndpointGroupEndpointConfigurations {
 
@@ -877,7 +877,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacce
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroupPortOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 &dataawsccglobalacceleratorendpointgroup.DataAwsccGlobalacceleratorEndpointGroupPortOverrides {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacce
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroupEndpointConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 dataawsccglobalacceleratorendpointgroup.NewDataAwsccGlobalacceleratorEndpointGroupEndpointConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccGlobalacceleratorEndpointGroupEndpointConfigurationsList
 ```
@@ -1041,7 +1041,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroupEndpointConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 dataawsccglobalacceleratorendpointgroup.NewDataAwsccGlobalacceleratorEndpointGroupEndpointConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccGlobalacceleratorEndpointGroupEndpointConfigurationsOutputReference
 ```
@@ -1352,7 +1352,7 @@ func InternalValue() DataAwsccGlobalacceleratorEndpointGroupEndpointConfiguratio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroupPortOverridesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 dataawsccglobalacceleratorendpointgroup.NewDataAwsccGlobalacceleratorEndpointGroupPortOverridesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccGlobalacceleratorEndpointGroupPortOverridesList
 ```
@@ -1501,7 +1501,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorEndpointGroup.DataAwsccGlobalacceleratorEndpointGroupPortOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccglobalacceleratorendpointgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/globalaccelerator/v3/dataawsccglobalacceleratorendpointgroup"
 
 dataawsccglobalacceleratorendpointgroup.NewDataAwsccGlobalacceleratorEndpointGroupPortOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccGlobalacceleratorEndpointGroupPortOverridesOutputReference
 ```

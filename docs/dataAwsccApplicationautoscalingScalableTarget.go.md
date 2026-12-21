@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 dataawsccapplicationautoscalingscalabletarget.NewDataAwsccApplicationautoscalingScalableTarget(scope Construct, id *string, config DataAwsccApplicationautoscalingScalableTargetConfig) DataAwsccApplicationautoscalingScalableTarget
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTarget.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 dataawsccapplicationautoscalingscalabletarget.DataAwsccApplicationautoscalingScalableTarget_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTarget.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 dataawsccapplicationautoscalingscalabletarget.DataAwsccApplicationautoscalingScalableTarget_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapplicationautoscalingscalabletarget.DataAwsccApplicationautoscalingSca
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTarget.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 dataawsccapplicationautoscalingscalabletarget.DataAwsccApplicationautoscalingScalableTarget_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapplicationautoscalingscalabletarget.DataAwsccApplicationautoscalingSca
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTarget.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 dataawsccapplicationautoscalingscalabletarget.DataAwsccApplicationautoscalingScalableTarget_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTargetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 &dataawsccapplicationautoscalingscalabletarget.DataAwsccApplicationautoscalingScalableTargetConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTargetScheduledActions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 &dataawsccapplicationautoscalingscalabletarget.DataAwsccApplicationautoscalingScalableTargetScheduledActions {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicatio
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTargetScheduledActionsScalableTargetAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 &dataawsccapplicationautoscalingscalabletarget.DataAwsccApplicationautoscalingScalableTargetScheduledActionsScalableTargetAction {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicatio
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTargetSuspendedState.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 &dataawsccapplicationautoscalingscalabletarget.DataAwsccApplicationautoscalingScalableTargetSuspendedState {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicatio
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTargetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 &dataawsccapplicationautoscalingscalabletarget.DataAwsccApplicationautoscalingScalableTargetTags {
 
@@ -907,7 +907,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicatio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTargetScheduledActionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 dataawsccapplicationautoscalingscalabletarget.NewDataAwsccApplicationautoscalingScalableTargetScheduledActionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApplicationautoscalingScalableTargetScheduledActionsList
 ```
@@ -1056,7 +1056,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTargetScheduledActionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 dataawsccapplicationautoscalingscalabletarget.NewDataAwsccApplicationautoscalingScalableTargetScheduledActionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApplicationautoscalingScalableTargetScheduledActionsOutputReference
 ```
@@ -1389,7 +1389,7 @@ func InternalValue() DataAwsccApplicationautoscalingScalableTargetScheduledActio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTargetScheduledActionsScalableTargetActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 dataawsccapplicationautoscalingscalabletarget.NewDataAwsccApplicationautoscalingScalableTargetScheduledActionsScalableTargetActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApplicationautoscalingScalableTargetScheduledActionsScalableTargetActionOutputReference
 ```
@@ -1660,7 +1660,7 @@ func InternalValue() DataAwsccApplicationautoscalingScalableTargetScheduledActio
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTargetSuspendedStateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 dataawsccapplicationautoscalingscalabletarget.NewDataAwsccApplicationautoscalingScalableTargetSuspendedStateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccApplicationautoscalingScalableTargetSuspendedStateOutputReference
 ```
@@ -1942,7 +1942,7 @@ func InternalValue() DataAwsccApplicationautoscalingScalableTargetSuspendedState
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTargetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 dataawsccapplicationautoscalingscalabletarget.NewDataAwsccApplicationautoscalingScalableTargetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccApplicationautoscalingScalableTargetTagsList
 ```
@@ -2091,7 +2091,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationautoscalingScalableTarget.DataAwsccApplicationautoscalingScalableTargetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationautoscalingscalabletarget"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationautoscaling/v3/dataawsccapplicationautoscalingscalabletarget"
 
 dataawsccapplicationautoscalingscalabletarget.NewDataAwsccApplicationautoscalingScalableTargetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccApplicationautoscalingScalableTargetTagsOutputReference
 ```

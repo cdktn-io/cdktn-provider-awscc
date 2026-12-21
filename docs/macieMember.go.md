@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieMember.MacieMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciemember"
 
 maciemember.NewMacieMember(scope Construct, id *string, config MacieMemberConfig) MacieMember
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.macieMember.MacieMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciemember"
 
 maciemember.MacieMember_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.macieMember.MacieMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciemember"
 
 maciemember.MacieMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ maciemember.MacieMember_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.macieMember.MacieMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciemember"
 
 maciemember.MacieMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ maciemember.MacieMember_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.macieMember.MacieMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciemember"
 
 maciemember.MacieMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.macieMember.MacieMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciemember"
 
 &maciemember.MacieMemberConfig {
 	Connection: interface{},
@@ -1024,7 +1024,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.macieMember.MacieMemberTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciemember"
 
 &maciemember.MacieMemberTags {
 	Key: *string,
@@ -1076,7 +1076,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieMember.MacieMemberTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciemember"
 
 maciemember.NewMacieMemberTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MacieMemberTagsList
 ```
@@ -1236,7 +1236,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieMember.MacieMemberTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/maciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/maciemember"
 
 maciemember.NewMacieMemberTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MacieMemberTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventschemasSchema.DataAwsccEventschemasSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasschema"
 
 dataawscceventschemasschema.NewDataAwsccEventschemasSchema(scope Construct, id *string, config DataAwsccEventschemasSchemaConfig) DataAwsccEventschemasSchema
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEventschemasSchema.DataAwsccEventschemasSchema.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasschema"
 
 dataawscceventschemasschema.DataAwsccEventschemasSchema_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEventschemasSchema.DataAwsccEventschemasSchema.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasschema"
 
 dataawscceventschemasschema.DataAwsccEventschemasSchema_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscceventschemasschema.DataAwsccEventschemasSchema_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEventschemasSchema.DataAwsccEventschemasSchema.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasschema"
 
 dataawscceventschemasschema.DataAwsccEventschemasSchema_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscceventschemasschema.DataAwsccEventschemasSchema_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEventschemasSchema.DataAwsccEventschemasSchema.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasschema"
 
 dataawscceventschemasschema.DataAwsccEventschemasSchema_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEventschemasSchema.DataAwsccEventschemasSchemaConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasschema"
 
 &dataawscceventschemasschema.DataAwsccEventschemasSchemaConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEventschemasSchema.DataAwsccEventschemasSchemaTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasschema"
 
 &dataawscceventschemasschema.DataAwsccEventschemasSchemaTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschem
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventschemasSchema.DataAwsccEventschemasSchemaTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasschema"
 
 dataawscceventschemasschema.NewDataAwsccEventschemasSchemaTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEventschemasSchemaTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventschemasSchema.DataAwsccEventschemasSchemaTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscceventschemasschema"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/dataawscceventschemasschema"
 
 dataawscceventschemasschema.NewDataAwsccEventschemasSchemaTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEventschemasSchemaTagsOutputReference
 ```

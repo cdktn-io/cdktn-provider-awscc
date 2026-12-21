@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 dataawsccefsaccesspoint.NewDataAwsccEfsAccessPoint(scope Construct, id *string, config DataAwsccEfsAccessPointConfig) DataAwsccEfsAccessPoint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 dataawsccefsaccesspoint.DataAwsccEfsAccessPoint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 dataawsccefsaccesspoint.DataAwsccEfsAccessPoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccefsaccesspoint.DataAwsccEfsAccessPoint_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPoint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 dataawsccefsaccesspoint.DataAwsccEfsAccessPoint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccefsaccesspoint.DataAwsccEfsAccessPoint_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 dataawsccefsaccesspoint.DataAwsccEfsAccessPoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPointAccessPointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 &dataawsccefsaccesspoint.DataAwsccEfsAccessPointAccessPointTags {
 
@@ -712,7 +712,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccessp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 &dataawsccefsaccesspoint.DataAwsccEfsAccessPointConfig {
 	Connection: interface{},
@@ -833,7 +833,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPointPosixUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 &dataawsccefsaccesspoint.DataAwsccEfsAccessPointPosixUser {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccessp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPointRootDirectory.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 &dataawsccefsaccesspoint.DataAwsccEfsAccessPointRootDirectory {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccessp
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPointRootDirectoryCreationInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 &dataawsccefsaccesspoint.DataAwsccEfsAccessPointRootDirectoryCreationInfo {
 
@@ -874,7 +874,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccessp
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPointAccessPointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 dataawsccefsaccesspoint.NewDataAwsccEfsAccessPointAccessPointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEfsAccessPointAccessPointTagsList
 ```
@@ -1023,7 +1023,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPointAccessPointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 dataawsccefsaccesspoint.NewDataAwsccEfsAccessPointAccessPointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEfsAccessPointAccessPointTagsOutputReference
 ```
@@ -1312,7 +1312,7 @@ func InternalValue() DataAwsccEfsAccessPointAccessPointTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPointPosixUserOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 dataawsccefsaccesspoint.NewDataAwsccEfsAccessPointPosixUserOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEfsAccessPointPosixUserOutputReference
 ```
@@ -1594,7 +1594,7 @@ func InternalValue() DataAwsccEfsAccessPointPosixUser
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPointRootDirectoryCreationInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 dataawsccefsaccesspoint.NewDataAwsccEfsAccessPointRootDirectoryCreationInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEfsAccessPointRootDirectoryCreationInfoOutputReference
 ```
@@ -1876,7 +1876,7 @@ func InternalValue() DataAwsccEfsAccessPointRootDirectoryCreationInfo
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEfsAccessPoint.DataAwsccEfsAccessPointRootDirectoryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccefsaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/efs/v3/dataawsccefsaccesspoint"
 
 dataawsccefsaccesspoint.NewDataAwsccEfsAccessPointRootDirectoryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEfsAccessPointRootDirectoryOutputReference
 ```

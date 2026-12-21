@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 redshiftclusterparametergroup.NewRedshiftClusterParameterGroup(scope Construct, id *string, config RedshiftClusterParameterGroupConfig) RedshiftClusterParameterGroup
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 redshiftclusterparametergroup.RedshiftClusterParameterGroup_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 redshiftclusterparametergroup.RedshiftClusterParameterGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ redshiftclusterparametergroup.RedshiftClusterParameterGroup_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 redshiftclusterparametergroup.RedshiftClusterParameterGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ redshiftclusterparametergroup.RedshiftClusterParameterGroup_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 redshiftclusterparametergroup.RedshiftClusterParameterGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -892,7 +892,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 &redshiftclusterparametergroup.RedshiftClusterParameterGroupConfig {
 	Connection: interface{},
@@ -1076,7 +1076,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroupParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 &redshiftclusterparametergroup.RedshiftClusterParameterGroupParameters {
 	ParameterName: *string,
@@ -1126,7 +1126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 &redshiftclusterparametergroup.RedshiftClusterParameterGroupTags {
 	Key: *string,
@@ -1182,7 +1182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroupParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 redshiftclusterparametergroup.NewRedshiftClusterParameterGroupParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedshiftClusterParameterGroupParametersList
 ```
@@ -1342,7 +1342,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroupParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 redshiftclusterparametergroup.NewRedshiftClusterParameterGroupParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedshiftClusterParameterGroupParametersOutputReference
 ```
@@ -1667,7 +1667,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 redshiftclusterparametergroup.NewRedshiftClusterParameterGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RedshiftClusterParameterGroupTagsList
 ```
@@ -1827,7 +1827,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftClusterParameterGroup.RedshiftClusterParameterGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/redshiftclusterparametergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/redshift/v3/redshiftclusterparametergroup"
 
 redshiftclusterparametergroup.NewRedshiftClusterParameterGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RedshiftClusterParameterGroupTagsOutputReference
 ```

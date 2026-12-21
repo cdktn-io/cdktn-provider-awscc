@@ -85,55 +85,11 @@ export interface DataAwsccBedrockGuardrailContentPolicyConfigContentFiltersTierC
 }
 
 export function dataAwsccBedrockGuardrailContentPolicyConfigContentFiltersTierConfigToTerraform(struct?: DataAwsccBedrockGuardrailContentPolicyConfigContentFiltersTierConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockGuardrailTopicPolicyConfigTopicsTierConfigToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockGuardrailContentPolicyConfigContentFiltersTierConfigToHclTerraform(struct?: DataAwsccBedrockGuardrailContentPolicyConfigContentFiltersTierConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockGuardrailContentPolicyConfigContentFiltersTierConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockGuardrailContentPolicyConfigContentFiltersTierConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockGuardrailContentPolicyConfigContentFiltersTierConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // tier_name - computed: true, optional: false, required: false
-  public get tierName() {
-    return this.getStringAttribute('tier_name');
-  }
+  return dataAwsccBedrockGuardrailTopicPolicyConfigTopicsTierConfigToHclTerraform(struct);
 }
 export interface DataAwsccBedrockGuardrailContentPolicyConfigFiltersConfig {
 }
@@ -300,7 +256,7 @@ export class DataAwsccBedrockGuardrailContentPolicyConfigOutputReference extends
   }
 
   // content_filters_tier_config - computed: true, optional: false, required: false
-  private _contentFiltersTierConfig = new DataAwsccBedrockGuardrailContentPolicyConfigContentFiltersTierConfigOutputReference(this, "content_filters_tier_config");
+  private _contentFiltersTierConfig = new DataAwsccBedrockGuardrailTopicPolicyConfigTopicsTierConfigOutputReference(this, "content_filters_tier_config");
   public get contentFiltersTierConfig() {
     return this._contentFiltersTierConfig;
   }

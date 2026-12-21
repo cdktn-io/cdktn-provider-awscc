@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Systems.DataAwsccResiliencehubv2Systems.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresiliencehubv2systems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehubv2/v3/dataawsccresiliencehubv2systems"
 
 dataawsccresiliencehubv2systems.NewDataAwsccResiliencehubv2Systems(scope Construct, id *string, config DataAwsccResiliencehubv2SystemsConfig) DataAwsccResiliencehubv2Systems
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Systems.DataAwsccResiliencehubv2Systems.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresiliencehubv2systems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehubv2/v3/dataawsccresiliencehubv2systems"
 
 dataawsccresiliencehubv2systems.DataAwsccResiliencehubv2Systems_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Systems.DataAwsccResiliencehubv2Systems.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresiliencehubv2systems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehubv2/v3/dataawsccresiliencehubv2systems"
 
 dataawsccresiliencehubv2systems.DataAwsccResiliencehubv2Systems_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccresiliencehubv2systems.DataAwsccResiliencehubv2Systems_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Systems.DataAwsccResiliencehubv2Systems.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresiliencehubv2systems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehubv2/v3/dataawsccresiliencehubv2systems"
 
 dataawsccresiliencehubv2systems.DataAwsccResiliencehubv2Systems_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccresiliencehubv2systems.DataAwsccResiliencehubv2Systems_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Systems.DataAwsccResiliencehubv2Systems.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresiliencehubv2systems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehubv2/v3/dataawsccresiliencehubv2systems"
 
 dataawsccresiliencehubv2systems.DataAwsccResiliencehubv2Systems_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Systems.DataAwsccResiliencehubv2SystemsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccresiliencehubv2systems"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resiliencehubv2/v3/dataawsccresiliencehubv2systems"
 
 &dataawsccresiliencehubv2systems.DataAwsccResiliencehubv2SystemsConfig {
 	Connection: interface{},

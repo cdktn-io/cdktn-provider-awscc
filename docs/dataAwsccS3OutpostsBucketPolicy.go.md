@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3OutpostsBucketPolicy.DataAwsccS3OutpostsBucketPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsbucketpolicy"
 
 dataawsccs3outpostsbucketpolicy.NewDataAwsccS3OutpostsBucketPolicy(scope Construct, id *string, config DataAwsccS3OutpostsBucketPolicyConfig) DataAwsccS3OutpostsBucketPolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3OutpostsBucketPolicy.DataAwsccS3OutpostsBucketPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsbucketpolicy"
 
 dataawsccs3outpostsbucketpolicy.DataAwsccS3OutpostsBucketPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3OutpostsBucketPolicy.DataAwsccS3OutpostsBucketPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsbucketpolicy"
 
 dataawsccs3outpostsbucketpolicy.DataAwsccS3OutpostsBucketPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3outpostsbucketpolicy.DataAwsccS3OutpostsBucketPolicy_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3OutpostsBucketPolicy.DataAwsccS3OutpostsBucketPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsbucketpolicy"
 
 dataawsccs3outpostsbucketpolicy.DataAwsccS3OutpostsBucketPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3outpostsbucketpolicy.DataAwsccS3OutpostsBucketPolicy_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3OutpostsBucketPolicy.DataAwsccS3OutpostsBucketPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsbucketpolicy"
 
 dataawsccs3outpostsbucketpolicy.DataAwsccS3OutpostsBucketPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3OutpostsBucketPolicy.DataAwsccS3OutpostsBucketPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3outpostsbucketpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3outposts/v3/dataawsccs3outpostsbucketpolicy"
 
 &dataawsccs3outpostsbucketpolicy.DataAwsccS3OutpostsBucketPolicyConfig {
 	Connection: interface{},

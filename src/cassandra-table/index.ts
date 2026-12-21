@@ -119,178 +119,11 @@ export interface CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingS
 }
 
 export function cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToTerraform(struct?: CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disable_scale_in: cdktn.booleanToTerraform(struct!.disableScaleIn),
-    scale_in_cooldown: cdktn.numberToTerraform(struct!.scaleInCooldown),
-    scale_out_cooldown: cdktn.numberToTerraform(struct!.scaleOutCooldown),
-    target_value: cdktn.numberToTerraform(struct!.targetValue),
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToTerraform(struct);
 }
-
 
 export function cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToHclTerraform(struct?: CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disable_scale_in: {
-      value: cdktn.booleanToHclTerraform(struct!.disableScaleIn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    scale_in_cooldown: {
-      value: cdktn.numberToHclTerraform(struct!.scaleInCooldown),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    scale_out_cooldown: {
-      value: cdktn.numberToHclTerraform(struct!.scaleOutCooldown),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    target_value: {
-      value: cdktn.numberToHclTerraform(struct!.targetValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._disableScaleIn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disableScaleIn = this._disableScaleIn;
-    }
-    if (this._scaleInCooldown !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleInCooldown = this._scaleInCooldown;
-    }
-    if (this._scaleOutCooldown !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleOutCooldown = this._scaleOutCooldown;
-    }
-    if (this._targetValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetValue = this._targetValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._disableScaleIn = undefined;
-      this._scaleInCooldown = undefined;
-      this._scaleOutCooldown = undefined;
-      this._targetValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._disableScaleIn = value.disableScaleIn;
-      this._scaleInCooldown = value.scaleInCooldown;
-      this._scaleOutCooldown = value.scaleOutCooldown;
-      this._targetValue = value.targetValue;
-    }
-  }
-
-  // disable_scale_in - computed: true, optional: true, required: false
-  private _disableScaleIn?: boolean | cdktn.IResolvable; 
-  public get disableScaleIn() {
-    return this.getBooleanAttribute('disable_scale_in');
-  }
-  public set disableScaleIn(value: boolean | cdktn.IResolvable) {
-    this._disableScaleIn = value;
-  }
-  public resetDisableScaleIn() {
-    this._disableScaleIn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disableScaleInInput() {
-    return this._disableScaleIn;
-  }
-
-  // scale_in_cooldown - computed: true, optional: true, required: false
-  private _scaleInCooldown?: number; 
-  public get scaleInCooldown() {
-    return this.getNumberAttribute('scale_in_cooldown');
-  }
-  public set scaleInCooldown(value: number) {
-    this._scaleInCooldown = value;
-  }
-  public resetScaleInCooldown() {
-    this._scaleInCooldown = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleInCooldownInput() {
-    return this._scaleInCooldown;
-  }
-
-  // scale_out_cooldown - computed: true, optional: true, required: false
-  private _scaleOutCooldown?: number; 
-  public get scaleOutCooldown() {
-    return this.getNumberAttribute('scale_out_cooldown');
-  }
-  public set scaleOutCooldown(value: number) {
-    this._scaleOutCooldown = value;
-  }
-  public resetScaleOutCooldown() {
-    this._scaleOutCooldown = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleOutCooldownInput() {
-    return this._scaleOutCooldown;
-  }
-
-  // target_value - computed: true, optional: true, required: false
-  private _targetValue?: number; 
-  public get targetValue() {
-    return this.getNumberAttribute('target_value');
-  }
-  public set targetValue(value: number) {
-    this._targetValue = value;
-  }
-  public resetTargetValue() {
-    this._targetValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetValueInput() {
-    return this._targetValue;
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToHclTerraform(struct);
 }
 export interface CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy {
   /**
@@ -302,91 +135,11 @@ export interface CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingS
 }
 
 export function cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyToTerraform(struct?: CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    target_tracking_scaling_policy_configuration: cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToTerraform(struct!.targetTrackingScalingPolicyConfiguration),
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyToTerraform(struct);
 }
-
 
 export function cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyToHclTerraform(struct?: CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    target_tracking_scaling_policy_configuration: {
-      value: cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToHclTerraform(struct!.targetTrackingScalingPolicyConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._targetTrackingScalingPolicyConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetTrackingScalingPolicyConfiguration = this._targetTrackingScalingPolicyConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._targetTrackingScalingPolicyConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._targetTrackingScalingPolicyConfiguration.internalValue = value.targetTrackingScalingPolicyConfiguration;
-    }
-  }
-
-  // target_tracking_scaling_policy_configuration - computed: true, optional: true, required: false
-  private _targetTrackingScalingPolicyConfiguration = new CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationOutputReference(this, "target_tracking_scaling_policy_configuration");
-  public get targetTrackingScalingPolicyConfiguration() {
-    return this._targetTrackingScalingPolicyConfiguration;
-  }
-  public putTargetTrackingScalingPolicyConfiguration(value: CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration) {
-    this._targetTrackingScalingPolicyConfiguration.internalValue = value;
-  }
-  public resetTargetTrackingScalingPolicyConfiguration() {
-    this._targetTrackingScalingPolicyConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetTrackingScalingPolicyConfigurationInput() {
-    return this._targetTrackingScalingPolicyConfiguration.internalValue;
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyToHclTerraform(struct);
 }
 export interface CassandraTableAutoScalingSpecificationsReadCapacityAutoScaling {
   /**
@@ -410,178 +163,11 @@ export interface CassandraTableAutoScalingSpecificationsReadCapacityAutoScaling 
 }
 
 export function cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingToTerraform(struct?: CassandraTableAutoScalingSpecificationsReadCapacityAutoScaling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auto_scaling_disabled: cdktn.booleanToTerraform(struct!.autoScalingDisabled),
-    maximum_units: cdktn.numberToTerraform(struct!.maximumUnits),
-    minimum_units: cdktn.numberToTerraform(struct!.minimumUnits),
-    scaling_policy: cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyToTerraform(struct!.scalingPolicy),
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingToTerraform(struct);
 }
-
 
 export function cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingToHclTerraform(struct?: CassandraTableAutoScalingSpecificationsReadCapacityAutoScaling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auto_scaling_disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.autoScalingDisabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    maximum_units: {
-      value: cdktn.numberToHclTerraform(struct!.maximumUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minimum_units: {
-      value: cdktn.numberToHclTerraform(struct!.minimumUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    scaling_policy: {
-      value: cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyToHclTerraform(struct!.scalingPolicy),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CassandraTableAutoScalingSpecificationsReadCapacityAutoScaling | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._autoScalingDisabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.autoScalingDisabled = this._autoScalingDisabled;
-    }
-    if (this._maximumUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maximumUnits = this._maximumUnits;
-    }
-    if (this._minimumUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumUnits = this._minimumUnits;
-    }
-    if (this._scalingPolicy?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scalingPolicy = this._scalingPolicy?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CassandraTableAutoScalingSpecificationsReadCapacityAutoScaling | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._autoScalingDisabled = undefined;
-      this._maximumUnits = undefined;
-      this._minimumUnits = undefined;
-      this._scalingPolicy.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._autoScalingDisabled = value.autoScalingDisabled;
-      this._maximumUnits = value.maximumUnits;
-      this._minimumUnits = value.minimumUnits;
-      this._scalingPolicy.internalValue = value.scalingPolicy;
-    }
-  }
-
-  // auto_scaling_disabled - computed: true, optional: true, required: false
-  private _autoScalingDisabled?: boolean | cdktn.IResolvable; 
-  public get autoScalingDisabled() {
-    return this.getBooleanAttribute('auto_scaling_disabled');
-  }
-  public set autoScalingDisabled(value: boolean | cdktn.IResolvable) {
-    this._autoScalingDisabled = value;
-  }
-  public resetAutoScalingDisabled() {
-    this._autoScalingDisabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get autoScalingDisabledInput() {
-    return this._autoScalingDisabled;
-  }
-
-  // maximum_units - computed: true, optional: true, required: false
-  private _maximumUnits?: number; 
-  public get maximumUnits() {
-    return this.getNumberAttribute('maximum_units');
-  }
-  public set maximumUnits(value: number) {
-    this._maximumUnits = value;
-  }
-  public resetMaximumUnits() {
-    this._maximumUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maximumUnitsInput() {
-    return this._maximumUnits;
-  }
-
-  // minimum_units - computed: true, optional: true, required: false
-  private _minimumUnits?: number; 
-  public get minimumUnits() {
-    return this.getNumberAttribute('minimum_units');
-  }
-  public set minimumUnits(value: number) {
-    this._minimumUnits = value;
-  }
-  public resetMinimumUnits() {
-    this._minimumUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumUnitsInput() {
-    return this._minimumUnits;
-  }
-
-  // scaling_policy - computed: true, optional: true, required: false
-  private _scalingPolicy = new CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicyOutputReference(this, "scaling_policy");
-  public get scalingPolicy() {
-    return this._scalingPolicy;
-  }
-  public putScalingPolicy(value: CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingScalingPolicy) {
-    this._scalingPolicy.internalValue = value;
-  }
-  public resetScalingPolicy() {
-    this._scalingPolicy.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scalingPolicyInput() {
-    return this._scalingPolicy.internalValue;
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingToHclTerraform(struct);
 }
 export interface CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration {
   /**
@@ -603,178 +189,11 @@ export interface CassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling
 }
 
 export function cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToTerraform(struct?: CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disable_scale_in: cdktn.booleanToTerraform(struct!.disableScaleIn),
-    scale_in_cooldown: cdktn.numberToTerraform(struct!.scaleInCooldown),
-    scale_out_cooldown: cdktn.numberToTerraform(struct!.scaleOutCooldown),
-    target_value: cdktn.numberToTerraform(struct!.targetValue),
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToTerraform(struct);
 }
-
 
 export function cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToHclTerraform(struct?: CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disable_scale_in: {
-      value: cdktn.booleanToHclTerraform(struct!.disableScaleIn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    scale_in_cooldown: {
-      value: cdktn.numberToHclTerraform(struct!.scaleInCooldown),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    scale_out_cooldown: {
-      value: cdktn.numberToHclTerraform(struct!.scaleOutCooldown),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    target_value: {
-      value: cdktn.numberToHclTerraform(struct!.targetValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._disableScaleIn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disableScaleIn = this._disableScaleIn;
-    }
-    if (this._scaleInCooldown !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleInCooldown = this._scaleInCooldown;
-    }
-    if (this._scaleOutCooldown !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleOutCooldown = this._scaleOutCooldown;
-    }
-    if (this._targetValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetValue = this._targetValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._disableScaleIn = undefined;
-      this._scaleInCooldown = undefined;
-      this._scaleOutCooldown = undefined;
-      this._targetValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._disableScaleIn = value.disableScaleIn;
-      this._scaleInCooldown = value.scaleInCooldown;
-      this._scaleOutCooldown = value.scaleOutCooldown;
-      this._targetValue = value.targetValue;
-    }
-  }
-
-  // disable_scale_in - computed: true, optional: true, required: false
-  private _disableScaleIn?: boolean | cdktn.IResolvable; 
-  public get disableScaleIn() {
-    return this.getBooleanAttribute('disable_scale_in');
-  }
-  public set disableScaleIn(value: boolean | cdktn.IResolvable) {
-    this._disableScaleIn = value;
-  }
-  public resetDisableScaleIn() {
-    this._disableScaleIn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disableScaleInInput() {
-    return this._disableScaleIn;
-  }
-
-  // scale_in_cooldown - computed: true, optional: true, required: false
-  private _scaleInCooldown?: number; 
-  public get scaleInCooldown() {
-    return this.getNumberAttribute('scale_in_cooldown');
-  }
-  public set scaleInCooldown(value: number) {
-    this._scaleInCooldown = value;
-  }
-  public resetScaleInCooldown() {
-    this._scaleInCooldown = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleInCooldownInput() {
-    return this._scaleInCooldown;
-  }
-
-  // scale_out_cooldown - computed: true, optional: true, required: false
-  private _scaleOutCooldown?: number; 
-  public get scaleOutCooldown() {
-    return this.getNumberAttribute('scale_out_cooldown');
-  }
-  public set scaleOutCooldown(value: number) {
-    this._scaleOutCooldown = value;
-  }
-  public resetScaleOutCooldown() {
-    this._scaleOutCooldown = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleOutCooldownInput() {
-    return this._scaleOutCooldown;
-  }
-
-  // target_value - computed: true, optional: true, required: false
-  private _targetValue?: number; 
-  public get targetValue() {
-    return this.getNumberAttribute('target_value');
-  }
-  public set targetValue(value: number) {
-    this._targetValue = value;
-  }
-  public resetTargetValue() {
-    this._targetValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetValueInput() {
-    return this._targetValue;
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToHclTerraform(struct);
 }
 export interface CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy {
   /**
@@ -786,91 +205,11 @@ export interface CassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling
 }
 
 export function cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyToTerraform(struct?: CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    target_tracking_scaling_policy_configuration: cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToTerraform(struct!.targetTrackingScalingPolicyConfiguration),
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyToTerraform(struct);
 }
-
 
 export function cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyToHclTerraform(struct?: CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    target_tracking_scaling_policy_configuration: {
-      value: cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationToHclTerraform(struct!.targetTrackingScalingPolicyConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._targetTrackingScalingPolicyConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetTrackingScalingPolicyConfiguration = this._targetTrackingScalingPolicyConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._targetTrackingScalingPolicyConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._targetTrackingScalingPolicyConfiguration.internalValue = value.targetTrackingScalingPolicyConfiguration;
-    }
-  }
-
-  // target_tracking_scaling_policy_configuration - computed: true, optional: true, required: false
-  private _targetTrackingScalingPolicyConfiguration = new CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfigurationOutputReference(this, "target_tracking_scaling_policy_configuration");
-  public get targetTrackingScalingPolicyConfiguration() {
-    return this._targetTrackingScalingPolicyConfiguration;
-  }
-  public putTargetTrackingScalingPolicyConfiguration(value: CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyTargetTrackingScalingPolicyConfiguration) {
-    this._targetTrackingScalingPolicyConfiguration.internalValue = value;
-  }
-  public resetTargetTrackingScalingPolicyConfiguration() {
-    this._targetTrackingScalingPolicyConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetTrackingScalingPolicyConfigurationInput() {
-    return this._targetTrackingScalingPolicyConfiguration.internalValue;
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingScalingPolicyToHclTerraform(struct);
 }
 export interface CassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling {
   /**
@@ -894,178 +233,11 @@ export interface CassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling
 }
 
 export function cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingToTerraform(struct?: CassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auto_scaling_disabled: cdktn.booleanToTerraform(struct!.autoScalingDisabled),
-    maximum_units: cdktn.numberToTerraform(struct!.maximumUnits),
-    minimum_units: cdktn.numberToTerraform(struct!.minimumUnits),
-    scaling_policy: cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyToTerraform(struct!.scalingPolicy),
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingToTerraform(struct);
 }
-
 
 export function cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingToHclTerraform(struct?: CassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auto_scaling_disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.autoScalingDisabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    maximum_units: {
-      value: cdktn.numberToHclTerraform(struct!.maximumUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minimum_units: {
-      value: cdktn.numberToHclTerraform(struct!.minimumUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    scaling_policy: {
-      value: cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyToHclTerraform(struct!.scalingPolicy),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._autoScalingDisabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.autoScalingDisabled = this._autoScalingDisabled;
-    }
-    if (this._maximumUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maximumUnits = this._maximumUnits;
-    }
-    if (this._minimumUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumUnits = this._minimumUnits;
-    }
-    if (this._scalingPolicy?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scalingPolicy = this._scalingPolicy?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._autoScalingDisabled = undefined;
-      this._maximumUnits = undefined;
-      this._minimumUnits = undefined;
-      this._scalingPolicy.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._autoScalingDisabled = value.autoScalingDisabled;
-      this._maximumUnits = value.maximumUnits;
-      this._minimumUnits = value.minimumUnits;
-      this._scalingPolicy.internalValue = value.scalingPolicy;
-    }
-  }
-
-  // auto_scaling_disabled - computed: true, optional: true, required: false
-  private _autoScalingDisabled?: boolean | cdktn.IResolvable; 
-  public get autoScalingDisabled() {
-    return this.getBooleanAttribute('auto_scaling_disabled');
-  }
-  public set autoScalingDisabled(value: boolean | cdktn.IResolvable) {
-    this._autoScalingDisabled = value;
-  }
-  public resetAutoScalingDisabled() {
-    this._autoScalingDisabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get autoScalingDisabledInput() {
-    return this._autoScalingDisabled;
-  }
-
-  // maximum_units - computed: true, optional: true, required: false
-  private _maximumUnits?: number; 
-  public get maximumUnits() {
-    return this.getNumberAttribute('maximum_units');
-  }
-  public set maximumUnits(value: number) {
-    this._maximumUnits = value;
-  }
-  public resetMaximumUnits() {
-    this._maximumUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maximumUnitsInput() {
-    return this._maximumUnits;
-  }
-
-  // minimum_units - computed: true, optional: true, required: false
-  private _minimumUnits?: number; 
-  public get minimumUnits() {
-    return this.getNumberAttribute('minimum_units');
-  }
-  public set minimumUnits(value: number) {
-    this._minimumUnits = value;
-  }
-  public resetMinimumUnits() {
-    this._minimumUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumUnitsInput() {
-    return this._minimumUnits;
-  }
-
-  // scaling_policy - computed: true, optional: true, required: false
-  private _scalingPolicy = new CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicyOutputReference(this, "scaling_policy");
-  public get scalingPolicy() {
-    return this._scalingPolicy;
-  }
-  public putScalingPolicy(value: CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingScalingPolicy) {
-    this._scalingPolicy.internalValue = value;
-  }
-  public resetScalingPolicy() {
-    this._scalingPolicy.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scalingPolicyInput() {
-    return this._scalingPolicy.internalValue;
-  }
+  return cassandraTableReplicaSpecificationsReadCapacityAutoScalingToHclTerraform(struct);
 }
 export interface CassandraTableAutoScalingSpecifications {
   /**
@@ -1088,8 +260,8 @@ export function cassandraTableAutoScalingSpecificationsToTerraform(struct?: Cass
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    read_capacity_auto_scaling: cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingToTerraform(struct!.readCapacityAutoScaling),
-    write_capacity_auto_scaling: cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingToTerraform(struct!.writeCapacityAutoScaling),
+    read_capacity_auto_scaling: cassandraTableReplicaSpecificationsReadCapacityAutoScalingToTerraform(struct!.readCapacityAutoScaling),
+    write_capacity_auto_scaling: cassandraTableReplicaSpecificationsReadCapacityAutoScalingToTerraform(struct!.writeCapacityAutoScaling),
   }
 }
 
@@ -1101,16 +273,16 @@ export function cassandraTableAutoScalingSpecificationsToHclTerraform(struct?: C
   }
   const attrs = {
     read_capacity_auto_scaling: {
-      value: cassandraTableAutoScalingSpecificationsReadCapacityAutoScalingToHclTerraform(struct!.readCapacityAutoScaling),
+      value: cassandraTableReplicaSpecificationsReadCapacityAutoScalingToHclTerraform(struct!.readCapacityAutoScaling),
       isBlock: true,
       type: "struct",
-      storageClassType: "CassandraTableAutoScalingSpecificationsReadCapacityAutoScaling",
+      storageClassType: "CassandraTableReplicaSpecificationsReadCapacityAutoScaling",
     },
     write_capacity_auto_scaling: {
-      value: cassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingToHclTerraform(struct!.writeCapacityAutoScaling),
+      value: cassandraTableReplicaSpecificationsReadCapacityAutoScalingToHclTerraform(struct!.writeCapacityAutoScaling),
       isBlock: true,
       type: "struct",
-      storageClassType: "CassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling",
+      storageClassType: "CassandraTableReplicaSpecificationsReadCapacityAutoScaling",
     },
   };
 
@@ -1167,7 +339,7 @@ export class CassandraTableAutoScalingSpecificationsOutputReference extends cdkt
   }
 
   // read_capacity_auto_scaling - computed: true, optional: true, required: false
-  private _readCapacityAutoScaling = new CassandraTableAutoScalingSpecificationsReadCapacityAutoScalingOutputReference(this, "read_capacity_auto_scaling");
+  private _readCapacityAutoScaling = new CassandraTableReplicaSpecificationsReadCapacityAutoScalingOutputReference(this, "read_capacity_auto_scaling");
   public get readCapacityAutoScaling() {
     return this._readCapacityAutoScaling;
   }
@@ -1178,12 +350,12 @@ export class CassandraTableAutoScalingSpecificationsOutputReference extends cdkt
     this._readCapacityAutoScaling.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get readCapacityAutoScalingInput() {
+  public get readCapacityAutoScalingInput(): CassandraTableAutoScalingSpecificationsReadCapacityAutoScaling | cdktn.IResolvable | undefined {
     return this._readCapacityAutoScaling.internalValue;
   }
 
   // write_capacity_auto_scaling - computed: true, optional: true, required: false
-  private _writeCapacityAutoScaling = new CassandraTableAutoScalingSpecificationsWriteCapacityAutoScalingOutputReference(this, "write_capacity_auto_scaling");
+  private _writeCapacityAutoScaling = new CassandraTableReplicaSpecificationsReadCapacityAutoScalingOutputReference(this, "write_capacity_auto_scaling");
   public get writeCapacityAutoScaling() {
     return this._writeCapacityAutoScaling;
   }
@@ -1194,7 +366,7 @@ export class CassandraTableAutoScalingSpecificationsOutputReference extends cdkt
     this._writeCapacityAutoScaling.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get writeCapacityAutoScalingInput() {
+  public get writeCapacityAutoScalingInput(): CassandraTableAutoScalingSpecificationsWriteCapacityAutoScaling | cdktn.IResolvable | undefined {
     return this._writeCapacityAutoScaling.internalValue;
   }
 }
@@ -1468,142 +640,11 @@ export interface CassandraTableCdcSpecificationTags {
 }
 
 export function cassandraTableCdcSpecificationTagsToTerraform(struct?: CassandraTableCdcSpecificationTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return cassandraTableTagsToTerraform(struct);
 }
-
 
 export function cassandraTableCdcSpecificationTagsToHclTerraform(struct?: CassandraTableCdcSpecificationTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CassandraTableCdcSpecificationTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CassandraTableCdcSpecificationTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CassandraTableCdcSpecificationTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class CassandraTableCdcSpecificationTagsList extends cdktn.ComplexList {
-  public internalValue? : CassandraTableCdcSpecificationTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CassandraTableCdcSpecificationTagsOutputReference {
-    return new CassandraTableCdcSpecificationTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cassandraTableTagsToHclTerraform(struct);
 }
 export interface CassandraTableCdcSpecification {
   /**
@@ -1633,7 +674,7 @@ export function cassandraTableCdcSpecificationToTerraform(struct?: CassandraTabl
   }
   return {
     status: cdktn.stringToTerraform(struct!.status),
-    tags: cdktn.listMapper(cassandraTableCdcSpecificationTagsToTerraform, false)(struct!.tags),
+    tags: cdktn.listMapper(cassandraTableTagsToTerraform, false)(struct!.tags),
     view_type: cdktn.stringToTerraform(struct!.viewType),
   }
 }
@@ -1652,10 +693,10 @@ export function cassandraTableCdcSpecificationToHclTerraform(struct?: CassandraT
       storageClassType: "string",
     },
     tags: {
-      value: cdktn.listMapperHcl(cassandraTableCdcSpecificationTagsToHclTerraform, false)(struct!.tags),
+      value: cdktn.listMapperHcl(cassandraTableTagsToHclTerraform, false)(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "CassandraTableCdcSpecificationTagsList",
+      storageClassType: "CassandraTableTagsList",
     },
     view_type: {
       value: cdktn.stringToHclTerraform(struct!.viewType),
@@ -1740,7 +781,7 @@ export class CassandraTableCdcSpecificationOutputReference extends cdktn.Complex
   }
 
   // tags - computed: true, optional: true, required: false
-  private _tags = new CassandraTableCdcSpecificationTagsList(this, "tags", false);
+  private _tags = new CassandraTableTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -1751,7 +792,7 @@ export class CassandraTableCdcSpecificationOutputReference extends cdktn.Complex
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): CassandraTableCdcSpecificationTags[] | cdktn.IResolvable | undefined {
     return this._tags.internalValue;
   }
 

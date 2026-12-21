@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivity.DataAwsccStepfunctionsActivity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsactivity"
 
 dataawsccstepfunctionsactivity.NewDataAwsccStepfunctionsActivity(scope Construct, id *string, config DataAwsccStepfunctionsActivityConfig) DataAwsccStepfunctionsActivity
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivity.DataAwsccStepfunctionsActivity.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsactivity"
 
 dataawsccstepfunctionsactivity.DataAwsccStepfunctionsActivity_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivity.DataAwsccStepfunctionsActivity.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsactivity"
 
 dataawsccstepfunctionsactivity.DataAwsccStepfunctionsActivity_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccstepfunctionsactivity.DataAwsccStepfunctionsActivity_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivity.DataAwsccStepfunctionsActivity.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsactivity"
 
 dataawsccstepfunctionsactivity.DataAwsccStepfunctionsActivity_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccstepfunctionsactivity.DataAwsccStepfunctionsActivity_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivity.DataAwsccStepfunctionsActivity.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsactivity"
 
 dataawsccstepfunctionsactivity.DataAwsccStepfunctionsActivity_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivity.DataAwsccStepfunctionsActivityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsactivity"
 
 &dataawsccstepfunctionsactivity.DataAwsccStepfunctionsActivityConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivity.DataAwsccStepfunctionsActivityEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsactivity"
 
 &dataawsccstepfunctionsactivity.DataAwsccStepfunctionsActivityEncryptionConfiguration {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfuncti
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivity.DataAwsccStepfunctionsActivityTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsactivity"
 
 &dataawsccstepfunctionsactivity.DataAwsccStepfunctionsActivityTags {
 
@@ -815,7 +815,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfuncti
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivity.DataAwsccStepfunctionsActivityEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsactivity"
 
 dataawsccstepfunctionsactivity.NewDataAwsccStepfunctionsActivityEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccStepfunctionsActivityEncryptionConfigurationOutputReference
 ```
@@ -1097,7 +1097,7 @@ func InternalValue() DataAwsccStepfunctionsActivityEncryptionConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivity.DataAwsccStepfunctionsActivityTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsactivity"
 
 dataawsccstepfunctionsactivity.NewDataAwsccStepfunctionsActivityTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccStepfunctionsActivityTagsList
 ```
@@ -1246,7 +1246,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivity.DataAwsccStepfunctionsActivityTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccstepfunctionsactivity"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/stepfunctions/v3/dataawsccstepfunctionsactivity"
 
 dataawsccstepfunctionsactivity.NewDataAwsccStepfunctionsActivityTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccStepfunctionsActivityTagsOutputReference
 ```

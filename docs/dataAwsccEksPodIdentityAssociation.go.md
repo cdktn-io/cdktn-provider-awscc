@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksPodIdentityAssociation.DataAwsccEksPodIdentityAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodidentityassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawsccekspodidentityassociation"
 
 dataawsccekspodidentityassociation.NewDataAwsccEksPodIdentityAssociation(scope Construct, id *string, config DataAwsccEksPodIdentityAssociationConfig) DataAwsccEksPodIdentityAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEksPodIdentityAssociation.DataAwsccEksPodIdentityAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodidentityassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawsccekspodidentityassociation"
 
 dataawsccekspodidentityassociation.DataAwsccEksPodIdentityAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEksPodIdentityAssociation.DataAwsccEksPodIdentityAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodidentityassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawsccekspodidentityassociation"
 
 dataawsccekspodidentityassociation.DataAwsccEksPodIdentityAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccekspodidentityassociation.DataAwsccEksPodIdentityAssociation_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEksPodIdentityAssociation.DataAwsccEksPodIdentityAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodidentityassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawsccekspodidentityassociation"
 
 dataawsccekspodidentityassociation.DataAwsccEksPodIdentityAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccekspodidentityassociation.DataAwsccEksPodIdentityAssociation_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEksPodIdentityAssociation.DataAwsccEksPodIdentityAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodidentityassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawsccekspodidentityassociation"
 
 dataawsccekspodidentityassociation.DataAwsccEksPodIdentityAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEksPodIdentityAssociation.DataAwsccEksPodIdentityAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodidentityassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawsccekspodidentityassociation"
 
 &dataawsccekspodidentityassociation.DataAwsccEksPodIdentityAssociationConfig {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEksPodIdentityAssociation.DataAwsccEksPodIdentityAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodidentityassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawsccekspodidentityassociation"
 
 &dataawsccekspodidentityassociation.DataAwsccEksPodIdentityAssociationTags {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodiden
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEksPodIdentityAssociation.DataAwsccEksPodIdentityAssociationWorkloadIdentityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodidentityassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawsccekspodidentityassociation"
 
 &dataawsccekspodidentityassociation.DataAwsccEksPodIdentityAssociationWorkloadIdentityConfig {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodiden
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksPodIdentityAssociation.DataAwsccEksPodIdentityAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodidentityassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawsccekspodidentityassociation"
 
 dataawsccekspodidentityassociation.NewDataAwsccEksPodIdentityAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEksPodIdentityAssociationTagsList
 ```
@@ -1052,7 +1052,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksPodIdentityAssociation.DataAwsccEksPodIdentityAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodidentityassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawsccekspodidentityassociation"
 
 dataawsccekspodidentityassociation.NewDataAwsccEksPodIdentityAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEksPodIdentityAssociationTagsOutputReference
 ```
@@ -1341,7 +1341,7 @@ func InternalValue() DataAwsccEksPodIdentityAssociationTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEksPodIdentityAssociation.DataAwsccEksPodIdentityAssociationWorkloadIdentityConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccekspodidentityassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/eks/v3/dataawsccekspodidentityassociation"
 
 dataawsccekspodidentityassociation.NewDataAwsccEksPodIdentityAssociationWorkloadIdentityConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccEksPodIdentityAssociationWorkloadIdentityConfigOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchResourceMetricsConfiguration.DataAwsccCloudwatchResourceMetricsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchresourcemetricsconfiguration"
 
 dataawscccloudwatchresourcemetricsconfiguration.NewDataAwsccCloudwatchResourceMetricsConfiguration(scope Construct, id *string, config DataAwsccCloudwatchResourceMetricsConfigurationConfig) DataAwsccCloudwatchResourceMetricsConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudwatchResourceMetricsConfiguration.DataAwsccCloudwatchResourceMetricsConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchresourcemetricsconfiguration"
 
 dataawscccloudwatchresourcemetricsconfiguration.DataAwsccCloudwatchResourceMetricsConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudwatchResourceMetricsConfiguration.DataAwsccCloudwatchResourceMetricsConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchresourcemetricsconfiguration"
 
 dataawscccloudwatchresourcemetricsconfiguration.DataAwsccCloudwatchResourceMetricsConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudwatchresourcemetricsconfiguration.DataAwsccCloudwatchResourceMetri
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudwatchResourceMetricsConfiguration.DataAwsccCloudwatchResourceMetricsConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchresourcemetricsconfiguration"
 
 dataawscccloudwatchresourcemetricsconfiguration.DataAwsccCloudwatchResourceMetricsConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudwatchresourcemetricsconfiguration.DataAwsccCloudwatchResourceMetri
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudwatchResourceMetricsConfiguration.DataAwsccCloudwatchResourceMetricsConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchresourcemetricsconfiguration"
 
 dataawscccloudwatchresourcemetricsconfiguration.DataAwsccCloudwatchResourceMetricsConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchResourceMetricsConfiguration.DataAwsccCloudwatchResourceMetricsConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchresourcemetricsconfiguration"
 
 &dataawscccloudwatchresourcemetricsconfiguration.DataAwsccCloudwatchResourceMetricsConfigurationConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchResourceMetricsConfiguration.DataAwsccCloudwatchResourceMetricsConfigurationMetricSelections.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchresourcemetricsconfiguration"
 
 &dataawscccloudwatchresourcemetricsconfiguration.DataAwsccCloudwatchResourceMetricsConfigurationMetricSelections {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatch
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchResourceMetricsConfiguration.DataAwsccCloudwatchResourceMetricsConfigurationMetricSelectionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchresourcemetricsconfiguration"
 
 dataawscccloudwatchresourcemetricsconfiguration.NewDataAwsccCloudwatchResourceMetricsConfigurationMetricSelectionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCloudwatchResourceMetricsConfigurationMetricSelectionsList
 ```
@@ -951,7 +951,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchResourceMetricsConfiguration.DataAwsccCloudwatchResourceMetricsConfigurationMetricSelectionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchresourcemetricsconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchresourcemetricsconfiguration"
 
 dataawscccloudwatchresourcemetricsconfiguration.NewDataAwsccCloudwatchResourceMetricsConfigurationMetricSelectionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCloudwatchResourceMetricsConfigurationMetricSelectionsOutputReference
 ```

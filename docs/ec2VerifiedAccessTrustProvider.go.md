@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProvider.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 ec2verifiedaccesstrustprovider.NewEc2VerifiedAccessTrustProvider(scope Construct, id *string, config Ec2VerifiedAccessTrustProviderConfig) Ec2VerifiedAccessTrustProvider
 ```
@@ -556,7 +556,7 @@ func ResetUserTrustProviderType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProvider.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProvider_IsConstruct(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProvider.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProvider_IsTerraformElement(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProvider_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProvider.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProvider_IsTerraformResource(x interface{}) *bool
 ```
@@ -616,7 +616,7 @@ ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProvider_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProvider.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProvider_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1109,7 +1109,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 &ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProviderConfig {
 	Connection: interface{},
@@ -1122,11 +1122,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstr
 	PolicyReferenceName: *string,
 	TrustProviderType: *string,
 	Description: *string,
-	DeviceOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderDeviceOptions,
+	DeviceOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderDeviceOptions,
 	DeviceTrustProviderType: *string,
-	NativeApplicationOidcOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderNativeApplicationOidcOptions,
-	OidcOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderOidcOptions,
-	SseSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderSseSpecification,
+	NativeApplicationOidcOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderNativeApplicationOidcOptions,
+	OidcOptions: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderOidcOptions,
+	SseSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderSseSpecification,
 	Tags: interface{},
 	UserTrustProviderType: *string,
 }
@@ -1371,7 +1371,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderDeviceOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 &ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProviderDeviceOptions {
 	PublicSigningKeyUrl: *string,
@@ -1421,7 +1421,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderNativeApplicationOidcOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 &ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProviderNativeApplicationOidcOptions {
 	AuthorizationEndpoint: *string,
@@ -1569,7 +1569,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderOidcOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 &ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProviderOidcOptions {
 	AuthorizationEndpoint: *string,
@@ -1701,7 +1701,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderSseSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 &ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProviderSseSpecification {
 	CustomerManagedKeyEnabled: interface{},
@@ -1751,7 +1751,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 &ec2verifiedaccesstrustprovider.Ec2VerifiedAccessTrustProviderTags {
 	Key: *string,
@@ -1807,7 +1807,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderDeviceOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 ec2verifiedaccesstrustprovider.NewEc2VerifiedAccessTrustProviderDeviceOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2VerifiedAccessTrustProviderDeviceOptionsOutputReference
 ```
@@ -2114,7 +2114,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderNativeApplicationOidcOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 ec2verifiedaccesstrustprovider.NewEc2VerifiedAccessTrustProviderNativeApplicationOidcOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2VerifiedAccessTrustProviderNativeApplicationOidcOptionsOutputReference
 ```
@@ -2595,7 +2595,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderOidcOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 ec2verifiedaccesstrustprovider.NewEc2VerifiedAccessTrustProviderOidcOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2VerifiedAccessTrustProviderOidcOptionsOutputReference
 ```
@@ -3047,7 +3047,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderSseSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 ec2verifiedaccesstrustprovider.NewEc2VerifiedAccessTrustProviderSseSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2VerifiedAccessTrustProviderSseSpecificationOutputReference
 ```
@@ -3354,7 +3354,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 ec2verifiedaccesstrustprovider.NewEc2VerifiedAccessTrustProviderTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2VerifiedAccessTrustProviderTagsList
 ```
@@ -3514,7 +3514,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessTrustProvider.Ec2VerifiedAccessTrustProviderTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2verifiedaccesstrustprovider"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2verifiedaccesstrustprovider"
 
 ec2verifiedaccesstrustprovider.NewEc2VerifiedAccessTrustProviderTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2VerifiedAccessTrustProviderTagsOutputReference
 ```

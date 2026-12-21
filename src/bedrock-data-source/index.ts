@@ -2361,171 +2361,11 @@ export interface BedrockDataSourceDataSourceConfigurationSalesforceConfiguration
 }
 
 export function bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToTerraform(struct?: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exclusion_filters: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.exclusionFilters),
-    inclusion_filters: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.inclusionFilters),
-    object_type: cdktn.stringToTerraform(struct!.objectType),
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToTerraform(struct);
 }
-
 
 export function bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToHclTerraform(struct?: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exclusion_filters: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.exclusionFilters),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    inclusion_filters: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.inclusionFilters),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    object_type: {
-      value: cdktn.stringToHclTerraform(struct!.objectType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._exclusionFilters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exclusionFilters = this._exclusionFilters;
-    }
-    if (this._inclusionFilters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inclusionFilters = this._inclusionFilters;
-    }
-    if (this._objectType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.objectType = this._objectType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._exclusionFilters = undefined;
-      this._inclusionFilters = undefined;
-      this._objectType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._exclusionFilters = value.exclusionFilters;
-      this._inclusionFilters = value.inclusionFilters;
-      this._objectType = value.objectType;
-    }
-  }
-
-  // exclusion_filters - computed: true, optional: true, required: false
-  private _exclusionFilters?: string[]; 
-  public get exclusionFilters() {
-    return this.getListAttribute('exclusion_filters');
-  }
-  public set exclusionFilters(value: string[]) {
-    this._exclusionFilters = value;
-  }
-  public resetExclusionFilters() {
-    this._exclusionFilters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exclusionFiltersInput() {
-    return this._exclusionFilters;
-  }
-
-  // inclusion_filters - computed: true, optional: true, required: false
-  private _inclusionFilters?: string[]; 
-  public get inclusionFilters() {
-    return this.getListAttribute('inclusion_filters');
-  }
-  public set inclusionFilters(value: string[]) {
-    this._inclusionFilters = value;
-  }
-  public resetInclusionFilters() {
-    this._inclusionFilters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inclusionFiltersInput() {
-    return this._inclusionFilters;
-  }
-
-  // object_type - computed: true, optional: true, required: false
-  private _objectType?: string; 
-  public get objectType() {
-    return this.getStringAttribute('object_type');
-  }
-  public set objectType(value: string) {
-    this._objectType = value;
-  }
-  public resetObjectType() {
-    this._objectType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectTypeInput() {
-    return this._objectType;
-  }
-}
-
-export class BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersList extends cdktn.ComplexList {
-  public internalValue? : BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersOutputReference {
-    return new BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToHclTerraform(struct);
 }
 export interface BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter {
   /**
@@ -2537,91 +2377,11 @@ export interface BedrockDataSourceDataSourceConfigurationSalesforceConfiguration
 }
 
 export function bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToTerraform(struct?: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filters: cdktn.listMapper(bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToTerraform, false)(struct!.filters),
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToTerraform(struct);
 }
-
 
 export function bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToHclTerraform(struct?: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filters: {
-      value: cdktn.listMapperHcl(bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToHclTerraform, false)(struct!.filters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filters = this._filters?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._filters.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._filters.internalValue = value.filters;
-    }
-  }
-
-  // filters - computed: true, optional: true, required: false
-  private _filters = new BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersList(this, "filters", false);
-  public get filters() {
-    return this._filters;
-  }
-  public putFilters(value: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters[] | cdktn.IResolvable) {
-    this._filters.internalValue = value;
-  }
-  public resetFilters() {
-    this._filters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filtersInput() {
-    return this._filters.internalValue;
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToHclTerraform(struct);
 }
 export interface BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfiguration {
   /**
@@ -2639,120 +2399,11 @@ export interface BedrockDataSourceDataSourceConfigurationSalesforceConfiguration
 }
 
 export function bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationToTerraform(struct?: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pattern_object_filter: bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToTerraform(struct!.patternObjectFilter),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationToTerraform(struct);
 }
-
 
 export function bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationToHclTerraform(struct?: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pattern_object_filter: {
-      value: bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToHclTerraform(struct!.patternObjectFilter),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._patternObjectFilter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.patternObjectFilter = this._patternObjectFilter?.internalValue;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._patternObjectFilter.internalValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._patternObjectFilter.internalValue = value.patternObjectFilter;
-      this._type = value.type;
-    }
-  }
-
-  // pattern_object_filter - computed: true, optional: true, required: false
-  private _patternObjectFilter = new BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterOutputReference(this, "pattern_object_filter");
-  public get patternObjectFilter() {
-    return this._patternObjectFilter;
-  }
-  public putPatternObjectFilter(value: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter) {
-    this._patternObjectFilter.internalValue = value;
-  }
-  public resetPatternObjectFilter() {
-    this._patternObjectFilter.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patternObjectFilterInput() {
-    return this._patternObjectFilter.internalValue;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationToHclTerraform(struct);
 }
 export interface BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfiguration {
   /**
@@ -2764,91 +2415,11 @@ export interface BedrockDataSourceDataSourceConfigurationSalesforceConfiguration
 }
 
 export function bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationToTerraform(struct?: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filter_configuration: bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationToTerraform(struct!.filterConfiguration),
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationToTerraform(struct);
 }
-
 
 export function bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationToHclTerraform(struct?: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filter_configuration: {
-      value: bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationToHclTerraform(struct!.filterConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filterConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterConfiguration = this._filterConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._filterConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._filterConfiguration.internalValue = value.filterConfiguration;
-    }
-  }
-
-  // filter_configuration - computed: true, optional: true, required: false
-  private _filterConfiguration = new BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfigurationOutputReference(this, "filter_configuration");
-  public get filterConfiguration() {
-    return this._filterConfiguration;
-  }
-  public putFilterConfiguration(value: BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationFilterConfiguration) {
-    this._filterConfiguration.internalValue = value;
-  }
-  public resetFilterConfiguration() {
-    this._filterConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterConfigurationInput() {
-    return this._filterConfiguration.internalValue;
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationToHclTerraform(struct);
 }
 export interface BedrockDataSourceDataSourceConfigurationSalesforceConfigurationSourceConfiguration {
   /**
@@ -3037,7 +2608,7 @@ export function bedrockDataSourceDataSourceConfigurationSalesforceConfigurationT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    crawler_configuration: bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationToTerraform(struct!.crawlerConfiguration),
+    crawler_configuration: bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationToTerraform(struct!.crawlerConfiguration),
     source_configuration: bedrockDataSourceDataSourceConfigurationSalesforceConfigurationSourceConfigurationToTerraform(struct!.sourceConfiguration),
   }
 }
@@ -3050,10 +2621,10 @@ export function bedrockDataSourceDataSourceConfigurationSalesforceConfigurationT
   }
   const attrs = {
     crawler_configuration: {
-      value: bedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationToHclTerraform(struct!.crawlerConfiguration),
+      value: bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationToHclTerraform(struct!.crawlerConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfiguration",
+      storageClassType: "BedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfiguration",
     },
     source_configuration: {
       value: bedrockDataSourceDataSourceConfigurationSalesforceConfigurationSourceConfigurationToHclTerraform(struct!.sourceConfiguration),
@@ -3116,7 +2687,7 @@ export class BedrockDataSourceDataSourceConfigurationSalesforceConfigurationOutp
   }
 
   // crawler_configuration - computed: true, optional: true, required: false
-  private _crawlerConfiguration = new BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfigurationOutputReference(this, "crawler_configuration");
+  private _crawlerConfiguration = new BedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationOutputReference(this, "crawler_configuration");
   public get crawlerConfiguration() {
     return this._crawlerConfiguration;
   }
@@ -3127,7 +2698,7 @@ export class BedrockDataSourceDataSourceConfigurationSalesforceConfigurationOutp
     this._crawlerConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get crawlerConfigurationInput() {
+  public get crawlerConfigurationInput(): BedrockDataSourceDataSourceConfigurationSalesforceConfigurationCrawlerConfiguration | cdktn.IResolvable | undefined {
     return this._crawlerConfiguration.internalValue;
   }
 
@@ -3169,171 +2740,11 @@ export interface BedrockDataSourceDataSourceConfigurationSharePointConfiguration
 }
 
 export function bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToTerraform(struct?: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exclusion_filters: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.exclusionFilters),
-    inclusion_filters: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.inclusionFilters),
-    object_type: cdktn.stringToTerraform(struct!.objectType),
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToTerraform(struct);
 }
-
 
 export function bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToHclTerraform(struct?: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exclusion_filters: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.exclusionFilters),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    inclusion_filters: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.inclusionFilters),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    object_type: {
-      value: cdktn.stringToHclTerraform(struct!.objectType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._exclusionFilters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exclusionFilters = this._exclusionFilters;
-    }
-    if (this._inclusionFilters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inclusionFilters = this._inclusionFilters;
-    }
-    if (this._objectType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.objectType = this._objectType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._exclusionFilters = undefined;
-      this._inclusionFilters = undefined;
-      this._objectType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._exclusionFilters = value.exclusionFilters;
-      this._inclusionFilters = value.inclusionFilters;
-      this._objectType = value.objectType;
-    }
-  }
-
-  // exclusion_filters - computed: true, optional: true, required: false
-  private _exclusionFilters?: string[]; 
-  public get exclusionFilters() {
-    return this.getListAttribute('exclusion_filters');
-  }
-  public set exclusionFilters(value: string[]) {
-    this._exclusionFilters = value;
-  }
-  public resetExclusionFilters() {
-    this._exclusionFilters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exclusionFiltersInput() {
-    return this._exclusionFilters;
-  }
-
-  // inclusion_filters - computed: true, optional: true, required: false
-  private _inclusionFilters?: string[]; 
-  public get inclusionFilters() {
-    return this.getListAttribute('inclusion_filters');
-  }
-  public set inclusionFilters(value: string[]) {
-    this._inclusionFilters = value;
-  }
-  public resetInclusionFilters() {
-    this._inclusionFilters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inclusionFiltersInput() {
-    return this._inclusionFilters;
-  }
-
-  // object_type - computed: true, optional: true, required: false
-  private _objectType?: string; 
-  public get objectType() {
-    return this.getStringAttribute('object_type');
-  }
-  public set objectType(value: string) {
-    this._objectType = value;
-  }
-  public resetObjectType() {
-    this._objectType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectTypeInput() {
-    return this._objectType;
-  }
-}
-
-export class BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersList extends cdktn.ComplexList {
-  public internalValue? : BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersOutputReference {
-    return new BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToHclTerraform(struct);
 }
 export interface BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter {
   /**
@@ -3345,91 +2756,11 @@ export interface BedrockDataSourceDataSourceConfigurationSharePointConfiguration
 }
 
 export function bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToTerraform(struct?: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filters: cdktn.listMapper(bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToTerraform, false)(struct!.filters),
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToTerraform(struct);
 }
-
 
 export function bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToHclTerraform(struct?: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filters: {
-      value: cdktn.listMapperHcl(bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersToHclTerraform, false)(struct!.filters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filters = this._filters?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._filters.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._filters.internalValue = value.filters;
-    }
-  }
-
-  // filters - computed: true, optional: true, required: false
-  private _filters = new BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFiltersList(this, "filters", false);
-  public get filters() {
-    return this._filters;
-  }
-  public putFilters(value: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterFilters[] | cdktn.IResolvable) {
-    this._filters.internalValue = value;
-  }
-  public resetFilters() {
-    this._filters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filtersInput() {
-    return this._filters.internalValue;
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToHclTerraform(struct);
 }
 export interface BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfiguration {
   /**
@@ -3447,120 +2778,11 @@ export interface BedrockDataSourceDataSourceConfigurationSharePointConfiguration
 }
 
 export function bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationToTerraform(struct?: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pattern_object_filter: bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToTerraform(struct!.patternObjectFilter),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationToTerraform(struct);
 }
-
 
 export function bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationToHclTerraform(struct?: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pattern_object_filter: {
-      value: bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterToHclTerraform(struct!.patternObjectFilter),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._patternObjectFilter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.patternObjectFilter = this._patternObjectFilter?.internalValue;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._patternObjectFilter.internalValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._patternObjectFilter.internalValue = value.patternObjectFilter;
-      this._type = value.type;
-    }
-  }
-
-  // pattern_object_filter - computed: true, optional: true, required: false
-  private _patternObjectFilter = new BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilterOutputReference(this, "pattern_object_filter");
-  public get patternObjectFilter() {
-    return this._patternObjectFilter;
-  }
-  public putPatternObjectFilter(value: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationPatternObjectFilter) {
-    this._patternObjectFilter.internalValue = value;
-  }
-  public resetPatternObjectFilter() {
-    this._patternObjectFilter.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patternObjectFilterInput() {
-    return this._patternObjectFilter.internalValue;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationFilterConfigurationToHclTerraform(struct);
 }
 export interface BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfiguration {
   /**
@@ -3572,91 +2794,11 @@ export interface BedrockDataSourceDataSourceConfigurationSharePointConfiguration
 }
 
 export function bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationToTerraform(struct?: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filter_configuration: bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationToTerraform(struct!.filterConfiguration),
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationToTerraform(struct);
 }
-
 
 export function bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationToHclTerraform(struct?: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filter_configuration: {
-      value: bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationToHclTerraform(struct!.filterConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filterConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterConfiguration = this._filterConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._filterConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._filterConfiguration.internalValue = value.filterConfiguration;
-    }
-  }
-
-  // filter_configuration - computed: true, optional: true, required: false
-  private _filterConfiguration = new BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfigurationOutputReference(this, "filter_configuration");
-  public get filterConfiguration() {
-    return this._filterConfiguration;
-  }
-  public putFilterConfiguration(value: BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationFilterConfiguration) {
-    this._filterConfiguration.internalValue = value;
-  }
-  public resetFilterConfiguration() {
-    this._filterConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterConfigurationInput() {
-    return this._filterConfiguration.internalValue;
-  }
+  return bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationToHclTerraform(struct);
 }
 export interface BedrockDataSourceDataSourceConfigurationSharePointConfigurationSourceConfiguration {
   /**
@@ -3950,7 +3092,7 @@ export function bedrockDataSourceDataSourceConfigurationSharePointConfigurationT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    crawler_configuration: bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationToTerraform(struct!.crawlerConfiguration),
+    crawler_configuration: bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationToTerraform(struct!.crawlerConfiguration),
     source_configuration: bedrockDataSourceDataSourceConfigurationSharePointConfigurationSourceConfigurationToTerraform(struct!.sourceConfiguration),
   }
 }
@@ -3963,10 +3105,10 @@ export function bedrockDataSourceDataSourceConfigurationSharePointConfigurationT
   }
   const attrs = {
     crawler_configuration: {
-      value: bedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationToHclTerraform(struct!.crawlerConfiguration),
+      value: bedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationToHclTerraform(struct!.crawlerConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfiguration",
+      storageClassType: "BedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfiguration",
     },
     source_configuration: {
       value: bedrockDataSourceDataSourceConfigurationSharePointConfigurationSourceConfigurationToHclTerraform(struct!.sourceConfiguration),
@@ -4029,7 +3171,7 @@ export class BedrockDataSourceDataSourceConfigurationSharePointConfigurationOutp
   }
 
   // crawler_configuration - computed: true, optional: true, required: false
-  private _crawlerConfiguration = new BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfigurationOutputReference(this, "crawler_configuration");
+  private _crawlerConfiguration = new BedrockDataSourceDataSourceConfigurationConfluenceConfigurationCrawlerConfigurationOutputReference(this, "crawler_configuration");
   public get crawlerConfiguration() {
     return this._crawlerConfiguration;
   }
@@ -4040,7 +3182,7 @@ export class BedrockDataSourceDataSourceConfigurationSharePointConfigurationOutp
     this._crawlerConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get crawlerConfigurationInput() {
+  public get crawlerConfigurationInput(): BedrockDataSourceDataSourceConfigurationSharePointConfigurationCrawlerConfiguration | cdktn.IResolvable | undefined {
     return this._crawlerConfiguration.internalValue;
   }
 

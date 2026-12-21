@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueIntegration.GlueIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueintegration"
 
 glueintegration.NewGlueIntegration(scope Construct, id *string, config GlueIntegrationConfig) GlueIntegration
 ```
@@ -503,7 +503,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.glueIntegration.GlueIntegration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueintegration"
 
 glueintegration.GlueIntegration_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.glueIntegration.GlueIntegration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueintegration"
 
 glueintegration.GlueIntegration_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ glueintegration.GlueIntegration_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.glueIntegration.GlueIntegration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueintegration"
 
 glueintegration.GlueIntegration_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ glueintegration.GlueIntegration_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.glueIntegration.GlueIntegration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueintegration"
 
 glueintegration.GlueIntegration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1034,7 +1034,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueIntegration.GlueIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueintegration"
 
 &glueintegration.GlueIntegrationConfig {
 	Connection: interface{},
@@ -1050,7 +1050,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
 	AdditionalEncryptionContext: *map[string]*string,
 	DataFilter: *string,
 	Description: *string,
-	IntegrationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.glueIntegration.GlueIntegrationIntegrationConfig,
+	IntegrationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3.glueIntegration.GlueIntegrationIntegrationConfig,
 	KmsKeyId: *string,
 	Tags: interface{},
 }
@@ -1278,7 +1278,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueIntegration.GlueIntegrationIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueintegration"
 
 &glueintegration.GlueIntegrationIntegrationConfig {
 	ContinuousSync: interface{},
@@ -1344,7 +1344,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.glueIntegration.GlueIntegrationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueintegration"
 
 &glueintegration.GlueIntegrationTags {
 	Key: *string,
@@ -1400,7 +1400,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueIntegration.GlueIntegrationIntegrationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueintegration"
 
 glueintegration.NewGlueIntegrationIntegrationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GlueIntegrationIntegrationConfigOutputReference
 ```
@@ -1736,7 +1736,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueIntegration.GlueIntegrationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueintegration"
 
 glueintegration.NewGlueIntegrationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GlueIntegrationTagsList
 ```
@@ -1896,7 +1896,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueIntegration.GlueIntegrationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/glueintegration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueintegration"
 
 glueintegration.NewGlueIntegrationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GlueIntegrationTagsOutputReference
 ```

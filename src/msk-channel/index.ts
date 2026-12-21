@@ -310,149 +310,11 @@ export interface MskChannelIcebergDestinationConfigurationDeadLetterQueueS3 {
 }
 
 export function mskChannelIcebergDestinationConfigurationDeadLetterQueueS3ToTerraform(struct?: MskChannelIcebergDestinationConfigurationDeadLetterQueueS3 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    expected_bucket_owner: cdktn.stringToTerraform(struct!.expectedBucketOwner),
-  }
+  return mskChannelS3DestinationConfigurationDeadLetterQueueS3ToTerraform(struct);
 }
-
 
 export function mskChannelIcebergDestinationConfigurationDeadLetterQueueS3ToHclTerraform(struct?: MskChannelIcebergDestinationConfigurationDeadLetterQueueS3 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    expected_bucket_owner: {
-      value: cdktn.stringToHclTerraform(struct!.expectedBucketOwner),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskChannelIcebergDestinationConfigurationDeadLetterQueueS3 | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._expectedBucketOwner !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.expectedBucketOwner = this._expectedBucketOwner;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskChannelIcebergDestinationConfigurationDeadLetterQueueS3 | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._errorOutputPrefix = undefined;
-      this._expectedBucketOwner = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._expectedBucketOwner = value.expectedBucketOwner;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // expected_bucket_owner - computed: true, optional: true, required: false
-  private _expectedBucketOwner?: string; 
-  public get expectedBucketOwner() {
-    return this.getStringAttribute('expected_bucket_owner');
-  }
-  public set expectedBucketOwner(value: string) {
-    this._expectedBucketOwner = value;
-  }
-  public resetExpectedBucketOwner() {
-    this._expectedBucketOwner = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get expectedBucketOwnerInput() {
-    return this._expectedBucketOwner;
-  }
+  return mskChannelS3DestinationConfigurationDeadLetterQueueS3ToHclTerraform(struct);
 }
 export interface MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStruct {
   /**
@@ -1150,7 +1012,7 @@ export function mskChannelIcebergDestinationConfigurationToTerraform(struct?: Ms
     catalog: mskChannelIcebergDestinationConfigurationCatalogToTerraform(struct!.catalog),
     compression_type: cdktn.stringToTerraform(struct!.compressionType),
     data_freshness_in_seconds: cdktn.numberToTerraform(struct!.dataFreshnessInSeconds),
-    dead_letter_queue_s3: mskChannelIcebergDestinationConfigurationDeadLetterQueueS3ToTerraform(struct!.deadLetterQueueS3),
+    dead_letter_queue_s3: mskChannelS3DestinationConfigurationDeadLetterQueueS3ToTerraform(struct!.deadLetterQueueS3),
     destination_table_list: cdktn.listMapper(mskChannelIcebergDestinationConfigurationDestinationTableListStructToTerraform, false)(struct!.destinationTableList),
     schema_evolution: mskChannelIcebergDestinationConfigurationSchemaEvolutionToTerraform(struct!.schemaEvolution),
     service_execution_role_arn: cdktn.stringToTerraform(struct!.serviceExecutionRoleArn),
@@ -1190,10 +1052,10 @@ export function mskChannelIcebergDestinationConfigurationToHclTerraform(struct?:
       storageClassType: "number",
     },
     dead_letter_queue_s3: {
-      value: mskChannelIcebergDestinationConfigurationDeadLetterQueueS3ToHclTerraform(struct!.deadLetterQueueS3),
+      value: mskChannelS3DestinationConfigurationDeadLetterQueueS3ToHclTerraform(struct!.deadLetterQueueS3),
       isBlock: true,
       type: "struct",
-      storageClassType: "MskChannelIcebergDestinationConfigurationDeadLetterQueueS3",
+      storageClassType: "MskChannelS3DestinationConfigurationDeadLetterQueueS3",
     },
     destination_table_list: {
       value: cdktn.listMapperHcl(mskChannelIcebergDestinationConfigurationDestinationTableListStructToHclTerraform, false)(struct!.destinationTableList),
@@ -1380,7 +1242,7 @@ export class MskChannelIcebergDestinationConfigurationOutputReference extends cd
   }
 
   // dead_letter_queue_s3 - computed: true, optional: true, required: false
-  private _deadLetterQueueS3 = new MskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference(this, "dead_letter_queue_s3");
+  private _deadLetterQueueS3 = new MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference(this, "dead_letter_queue_s3");
   public get deadLetterQueueS3() {
     return this._deadLetterQueueS3;
   }
@@ -1391,7 +1253,7 @@ export class MskChannelIcebergDestinationConfigurationOutputReference extends cd
     this._deadLetterQueueS3.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deadLetterQueueS3Input() {
+  public get deadLetterQueueS3Input(): MskChannelIcebergDestinationConfigurationDeadLetterQueueS3 | cdktn.IResolvable | undefined {
     return this._deadLetterQueueS3.internalValue;
   }
 

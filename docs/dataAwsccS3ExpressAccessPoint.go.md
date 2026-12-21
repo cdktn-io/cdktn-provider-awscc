@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 dataawsccs3expressaccesspoint.NewDataAwsccS3ExpressAccessPoint(scope Construct, id *string, config DataAwsccS3ExpressAccessPointConfig) DataAwsccS3ExpressAccessPoint
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 dataawsccs3expressaccesspoint.DataAwsccS3ExpressAccessPoint_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 dataawsccs3expressaccesspoint.DataAwsccS3ExpressAccessPoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3expressaccesspoint.DataAwsccS3ExpressAccessPoint_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPoint.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 dataawsccs3expressaccesspoint.DataAwsccS3ExpressAccessPoint_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3expressaccesspoint.DataAwsccS3ExpressAccessPoint_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 dataawsccs3expressaccesspoint.DataAwsccS3ExpressAccessPoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 &dataawsccs3expressaccesspoint.DataAwsccS3ExpressAccessPointConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPointPublicAccessBlockConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 &dataawsccs3expressaccesspoint.DataAwsccS3ExpressAccessPointPublicAccessBlockConfiguration {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPointScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 &dataawsccs3expressaccesspoint.DataAwsccS3ExpressAccessPointScope {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 &dataawsccs3expressaccesspoint.DataAwsccS3ExpressAccessPointTags {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressa
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPointVpcConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 &dataawsccs3expressaccesspoint.DataAwsccS3ExpressAccessPointVpcConfiguration {
 
@@ -907,7 +907,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressa
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPointPublicAccessBlockConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 dataawsccs3expressaccesspoint.NewDataAwsccS3ExpressAccessPointPublicAccessBlockConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3ExpressAccessPointPublicAccessBlockConfigurationOutputReference
 ```
@@ -1200,7 +1200,7 @@ func InternalValue() DataAwsccS3ExpressAccessPointPublicAccessBlockConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPointScopeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 dataawsccs3expressaccesspoint.NewDataAwsccS3ExpressAccessPointScopeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3ExpressAccessPointScopeOutputReference
 ```
@@ -1471,7 +1471,7 @@ func InternalValue() DataAwsccS3ExpressAccessPointScope
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 dataawsccs3expressaccesspoint.NewDataAwsccS3ExpressAccessPointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccS3ExpressAccessPointTagsList
 ```
@@ -1620,7 +1620,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 dataawsccs3expressaccesspoint.NewDataAwsccS3ExpressAccessPointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccS3ExpressAccessPointTagsOutputReference
 ```
@@ -1909,7 +1909,7 @@ func InternalValue() DataAwsccS3ExpressAccessPointTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3ExpressAccessPoint.DataAwsccS3ExpressAccessPointVpcConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/dataawsccs3expressaccesspoint"
 
 dataawsccs3expressaccesspoint.NewDataAwsccS3ExpressAccessPointVpcConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccS3ExpressAccessPointVpcConfigurationOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 dataawsccdevopsgururesourcecollection.NewDataAwsccDevopsguruResourceCollection(scope Construct, id *string, config DataAwsccDevopsguruResourceCollectionConfig) DataAwsccDevopsguruResourceCollection
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 dataawsccdevopsgururesourcecollection.DataAwsccDevopsguruResourceCollection_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 dataawsccdevopsgururesourcecollection.DataAwsccDevopsguruResourceCollection_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdevopsgururesourcecollection.DataAwsccDevopsguruResourceCollection_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollection.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 dataawsccdevopsgururesourcecollection.DataAwsccDevopsguruResourceCollection_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdevopsgururesourcecollection.DataAwsccDevopsguruResourceCollection_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 dataawsccdevopsgururesourcecollection.DataAwsccDevopsguruResourceCollection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 &dataawsccdevopsgururesourcecollection.DataAwsccDevopsguruResourceCollectionConfig {
 	Connection: interface{},
@@ -765,7 +765,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollectionResourceCollectionFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 &dataawsccdevopsgururesourcecollection.DataAwsccDevopsguruResourceCollectionResourceCollectionFilter {
 
@@ -778,7 +778,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsguru
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollectionResourceCollectionFilterCloudformation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 &dataawsccdevopsgururesourcecollection.DataAwsccDevopsguruResourceCollectionResourceCollectionFilterCloudformation {
 
@@ -791,7 +791,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsguru
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollectionResourceCollectionFilterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 &dataawsccdevopsgururesourcecollection.DataAwsccDevopsguruResourceCollectionResourceCollectionFilterTags {
 
@@ -806,7 +806,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsguru
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollectionResourceCollectionFilterCloudformationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 dataawsccdevopsgururesourcecollection.NewDataAwsccDevopsguruResourceCollectionResourceCollectionFilterCloudformationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDevopsguruResourceCollectionResourceCollectionFilterCloudformationOutputReference
 ```
@@ -1066,7 +1066,7 @@ func InternalValue() DataAwsccDevopsguruResourceCollectionResourceCollectionFilt
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollectionResourceCollectionFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 dataawsccdevopsgururesourcecollection.NewDataAwsccDevopsguruResourceCollectionResourceCollectionFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccDevopsguruResourceCollectionResourceCollectionFilterOutputReference
 ```
@@ -1337,7 +1337,7 @@ func InternalValue() DataAwsccDevopsguruResourceCollectionResourceCollectionFilt
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollectionResourceCollectionFilterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 dataawsccdevopsgururesourcecollection.NewDataAwsccDevopsguruResourceCollectionResourceCollectionFilterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDevopsguruResourceCollectionResourceCollectionFilterTagsList
 ```
@@ -1486,7 +1486,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollection.DataAwsccDevopsguruResourceCollectionResourceCollectionFilterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollection"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollection"
 
 dataawsccdevopsgururesourcecollection.NewDataAwsccDevopsguruResourceCollectionResourceCollectionFilterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDevopsguruResourceCollectionResourceCollectionFilterTagsOutputReference
 ```

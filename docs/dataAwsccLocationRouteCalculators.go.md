@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationRouteCalculators.DataAwsccLocationRouteCalculators.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationroutecalculators"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationroutecalculators"
 
 dataawscclocationroutecalculators.NewDataAwsccLocationRouteCalculators(scope Construct, id *string, config DataAwsccLocationRouteCalculatorsConfig) DataAwsccLocationRouteCalculators
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLocationRouteCalculators.DataAwsccLocationRouteCalculators.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationroutecalculators"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationroutecalculators"
 
 dataawscclocationroutecalculators.DataAwsccLocationRouteCalculators_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLocationRouteCalculators.DataAwsccLocationRouteCalculators.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationroutecalculators"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationroutecalculators"
 
 dataawscclocationroutecalculators.DataAwsccLocationRouteCalculators_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclocationroutecalculators.DataAwsccLocationRouteCalculators_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLocationRouteCalculators.DataAwsccLocationRouteCalculators.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationroutecalculators"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationroutecalculators"
 
 dataawscclocationroutecalculators.DataAwsccLocationRouteCalculators_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclocationroutecalculators.DataAwsccLocationRouteCalculators_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLocationRouteCalculators.DataAwsccLocationRouteCalculators.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationroutecalculators"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationroutecalculators"
 
 dataawscclocationroutecalculators.DataAwsccLocationRouteCalculators_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLocationRouteCalculators.DataAwsccLocationRouteCalculatorsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclocationroutecalculators"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/dataawscclocationroutecalculators"
 
 &dataawscclocationroutecalculators.DataAwsccLocationRouteCalculatorsConfig {
 	Connection: interface{},

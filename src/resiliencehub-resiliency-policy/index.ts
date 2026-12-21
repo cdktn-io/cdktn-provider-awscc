@@ -186,114 +186,11 @@ export interface ResiliencehubResiliencyPolicyPolicyHardware {
 }
 
 export function resiliencehubResiliencyPolicyPolicyHardwareToTerraform(struct?: ResiliencehubResiliencyPolicyPolicyHardware | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    rpo_in_secs: cdktn.numberToTerraform(struct!.rpoInSecs),
-    rto_in_secs: cdktn.numberToTerraform(struct!.rtoInSecs),
-  }
+  return resiliencehubResiliencyPolicyPolicyAzToTerraform(struct);
 }
-
 
 export function resiliencehubResiliencyPolicyPolicyHardwareToHclTerraform(struct?: ResiliencehubResiliencyPolicyPolicyHardware | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    rpo_in_secs: {
-      value: cdktn.numberToHclTerraform(struct!.rpoInSecs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    rto_in_secs: {
-      value: cdktn.numberToHclTerraform(struct!.rtoInSecs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ResiliencehubResiliencyPolicyPolicyHardwareOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ResiliencehubResiliencyPolicyPolicyHardware | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._rpoInSecs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rpoInSecs = this._rpoInSecs;
-    }
-    if (this._rtoInSecs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rtoInSecs = this._rtoInSecs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ResiliencehubResiliencyPolicyPolicyHardware | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._rpoInSecs = undefined;
-      this._rtoInSecs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._rpoInSecs = value.rpoInSecs;
-      this._rtoInSecs = value.rtoInSecs;
-    }
-  }
-
-  // rpo_in_secs - computed: false, optional: false, required: true
-  private _rpoInSecs?: number; 
-  public get rpoInSecs() {
-    return this.getNumberAttribute('rpo_in_secs');
-  }
-  public set rpoInSecs(value: number) {
-    this._rpoInSecs = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rpoInSecsInput() {
-    return this._rpoInSecs;
-  }
-
-  // rto_in_secs - computed: false, optional: false, required: true
-  private _rtoInSecs?: number; 
-  public get rtoInSecs() {
-    return this.getNumberAttribute('rto_in_secs');
-  }
-  public set rtoInSecs(value: number) {
-    this._rtoInSecs = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rtoInSecsInput() {
-    return this._rtoInSecs;
-  }
+  return resiliencehubResiliencyPolicyPolicyAzToHclTerraform(struct);
 }
 export interface ResiliencehubResiliencyPolicyPolicyRegion {
   /**
@@ -442,114 +339,11 @@ export interface ResiliencehubResiliencyPolicyPolicySoftware {
 }
 
 export function resiliencehubResiliencyPolicyPolicySoftwareToTerraform(struct?: ResiliencehubResiliencyPolicyPolicySoftware | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    rpo_in_secs: cdktn.numberToTerraform(struct!.rpoInSecs),
-    rto_in_secs: cdktn.numberToTerraform(struct!.rtoInSecs),
-  }
+  return resiliencehubResiliencyPolicyPolicyAzToTerraform(struct);
 }
-
 
 export function resiliencehubResiliencyPolicyPolicySoftwareToHclTerraform(struct?: ResiliencehubResiliencyPolicyPolicySoftware | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    rpo_in_secs: {
-      value: cdktn.numberToHclTerraform(struct!.rpoInSecs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    rto_in_secs: {
-      value: cdktn.numberToHclTerraform(struct!.rtoInSecs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ResiliencehubResiliencyPolicyPolicySoftwareOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ResiliencehubResiliencyPolicyPolicySoftware | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._rpoInSecs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rpoInSecs = this._rpoInSecs;
-    }
-    if (this._rtoInSecs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rtoInSecs = this._rtoInSecs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ResiliencehubResiliencyPolicyPolicySoftware | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._rpoInSecs = undefined;
-      this._rtoInSecs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._rpoInSecs = value.rpoInSecs;
-      this._rtoInSecs = value.rtoInSecs;
-    }
-  }
-
-  // rpo_in_secs - computed: false, optional: false, required: true
-  private _rpoInSecs?: number; 
-  public get rpoInSecs() {
-    return this.getNumberAttribute('rpo_in_secs');
-  }
-  public set rpoInSecs(value: number) {
-    this._rpoInSecs = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rpoInSecsInput() {
-    return this._rpoInSecs;
-  }
-
-  // rto_in_secs - computed: false, optional: false, required: true
-  private _rtoInSecs?: number; 
-  public get rtoInSecs() {
-    return this.getNumberAttribute('rto_in_secs');
-  }
-  public set rtoInSecs(value: number) {
-    this._rtoInSecs = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rtoInSecsInput() {
-    return this._rtoInSecs;
-  }
+  return resiliencehubResiliencyPolicyPolicyAzToHclTerraform(struct);
 }
 export interface ResiliencehubResiliencyPolicyPolicy {
   /**
@@ -585,9 +379,9 @@ export function resiliencehubResiliencyPolicyPolicyToTerraform(struct?: Resilien
   }
   return {
     az: resiliencehubResiliencyPolicyPolicyAzToTerraform(struct!.az),
-    hardware: resiliencehubResiliencyPolicyPolicyHardwareToTerraform(struct!.hardware),
+    hardware: resiliencehubResiliencyPolicyPolicyAzToTerraform(struct!.hardware),
     region: resiliencehubResiliencyPolicyPolicyRegionToTerraform(struct!.region),
-    software: resiliencehubResiliencyPolicyPolicySoftwareToTerraform(struct!.softwareAttribute),
+    software: resiliencehubResiliencyPolicyPolicyAzToTerraform(struct!.softwareAttribute),
   }
 }
 
@@ -605,10 +399,10 @@ export function resiliencehubResiliencyPolicyPolicyToHclTerraform(struct?: Resil
       storageClassType: "ResiliencehubResiliencyPolicyPolicyAz",
     },
     hardware: {
-      value: resiliencehubResiliencyPolicyPolicyHardwareToHclTerraform(struct!.hardware),
+      value: resiliencehubResiliencyPolicyPolicyAzToHclTerraform(struct!.hardware),
       isBlock: true,
       type: "struct",
-      storageClassType: "ResiliencehubResiliencyPolicyPolicyHardware",
+      storageClassType: "ResiliencehubResiliencyPolicyPolicyAz",
     },
     region: {
       value: resiliencehubResiliencyPolicyPolicyRegionToHclTerraform(struct!.region),
@@ -617,10 +411,10 @@ export function resiliencehubResiliencyPolicyPolicyToHclTerraform(struct?: Resil
       storageClassType: "ResiliencehubResiliencyPolicyPolicyRegion",
     },
     software: {
-      value: resiliencehubResiliencyPolicyPolicySoftwareToHclTerraform(struct!.softwareAttribute),
+      value: resiliencehubResiliencyPolicyPolicyAzToHclTerraform(struct!.softwareAttribute),
       isBlock: true,
       type: "struct",
-      storageClassType: "ResiliencehubResiliencyPolicyPolicySoftware",
+      storageClassType: "ResiliencehubResiliencyPolicyPolicyAz",
     },
   };
 
@@ -702,7 +496,7 @@ export class ResiliencehubResiliencyPolicyPolicyOutputReference extends cdktn.Co
   }
 
   // hardware - computed: false, optional: false, required: true
-  private _hardware = new ResiliencehubResiliencyPolicyPolicyHardwareOutputReference(this, "hardware");
+  private _hardware = new ResiliencehubResiliencyPolicyPolicyAzOutputReference(this, "hardware");
   public get hardware() {
     return this._hardware;
   }
@@ -710,7 +504,7 @@ export class ResiliencehubResiliencyPolicyPolicyOutputReference extends cdktn.Co
     this._hardware.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get hardwareInput() {
+  public get hardwareInput(): ResiliencehubResiliencyPolicyPolicyHardware | cdktn.IResolvable | undefined {
     return this._hardware.internalValue;
   }
 
@@ -731,7 +525,7 @@ export class ResiliencehubResiliencyPolicyPolicyOutputReference extends cdktn.Co
   }
 
   // software - computed: false, optional: false, required: true
-  private _software = new ResiliencehubResiliencyPolicyPolicySoftwareOutputReference(this, "software");
+  private _software = new ResiliencehubResiliencyPolicyPolicyAzOutputReference(this, "software");
   public get softwareAttribute() {
     return this._software;
   }
@@ -739,7 +533,7 @@ export class ResiliencehubResiliencyPolicyPolicyOutputReference extends cdktn.Co
     this._software.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get softwareAttributeInput() {
+  public get softwareAttributeInput(): ResiliencehubResiliencyPolicyPolicySoftware | cdktn.IResolvable | undefined {
     return this._software.internalValue;
   }
 }

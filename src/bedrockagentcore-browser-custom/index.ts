@@ -387,120 +387,11 @@ export interface BedrockagentcoreBrowserCustomEnterprisePoliciesLocation {
 }
 
 export function bedrockagentcoreBrowserCustomEnterprisePoliciesLocationToTerraform(struct?: BedrockagentcoreBrowserCustomEnterprisePoliciesLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-  }
+  return bedrockagentcoreBrowserCustomRecordingConfigS3LocationToTerraform(struct);
 }
-
 
 export function bedrockagentcoreBrowserCustomEnterprisePoliciesLocationToHclTerraform(struct?: BedrockagentcoreBrowserCustomEnterprisePoliciesLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreBrowserCustomEnterprisePoliciesLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreBrowserCustomEnterprisePoliciesLocation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreBrowserCustomEnterprisePoliciesLocation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucket = undefined;
-      this._prefix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucket = value.bucket;
-      this._prefix = value.prefix;
-    }
-  }
-
-  // bucket - computed: true, optional: true, required: false
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  public resetBucket() {
-    this._bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
+  return bedrockagentcoreBrowserCustomRecordingConfigS3LocationToHclTerraform(struct);
 }
 export interface BedrockagentcoreBrowserCustomEnterprisePolicies {
   /**
@@ -523,7 +414,7 @@ export function bedrockagentcoreBrowserCustomEnterprisePoliciesToTerraform(struc
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    location: bedrockagentcoreBrowserCustomEnterprisePoliciesLocationToTerraform(struct!.location),
+    location: bedrockagentcoreBrowserCustomRecordingConfigS3LocationToTerraform(struct!.location),
     type: cdktn.stringToTerraform(struct!.type),
   }
 }
@@ -536,10 +427,10 @@ export function bedrockagentcoreBrowserCustomEnterprisePoliciesToHclTerraform(st
   }
   const attrs = {
     location: {
-      value: bedrockagentcoreBrowserCustomEnterprisePoliciesLocationToHclTerraform(struct!.location),
+      value: bedrockagentcoreBrowserCustomRecordingConfigS3LocationToHclTerraform(struct!.location),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreBrowserCustomEnterprisePoliciesLocation",
+      storageClassType: "BedrockagentcoreBrowserCustomRecordingConfigS3Location",
     },
     type: {
       value: cdktn.stringToHclTerraform(struct!.type),
@@ -604,7 +495,7 @@ export class BedrockagentcoreBrowserCustomEnterprisePoliciesOutputReference exte
   }
 
   // location - computed: true, optional: true, required: false
-  private _location = new BedrockagentcoreBrowserCustomEnterprisePoliciesLocationOutputReference(this, "location");
+  private _location = new BedrockagentcoreBrowserCustomRecordingConfigS3LocationOutputReference(this, "location");
   public get location() {
     return this._location;
   }
@@ -615,7 +506,7 @@ export class BedrockagentcoreBrowserCustomEnterprisePoliciesOutputReference exte
     this._location.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get locationInput() {
+  public get locationInput(): BedrockagentcoreBrowserCustomEnterprisePoliciesLocation | cdktn.IResolvable | undefined {
     return this._location.internalValue;
   }
 

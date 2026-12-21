@@ -255,91 +255,11 @@ export interface Connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundMode
 }
 
 export function connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundModeToTerraform(struct?: Connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    agentless_config: cdktn.stringToTerraform(struct!.agentlessConfig),
-  }
+  return connectcampaignsv2CampaignChannelSubtypeConfigSmsOutboundModeToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundModeToHclTerraform(struct?: Connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    agentless_config: {
-      value: cdktn.stringToHclTerraform(struct!.agentlessConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundModeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundMode | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._agentlessConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.agentlessConfig = this._agentlessConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundMode | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._agentlessConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._agentlessConfig = value.agentlessConfig;
-    }
-  }
-
-  // agentless_config - computed: true, optional: true, required: false
-  private _agentlessConfig?: string; 
-  public get agentlessConfig() {
-    return this.getStringAttribute('agentless_config');
-  }
-  public set agentlessConfig(value: string) {
-    this._agentlessConfig = value;
-  }
-  public resetAgentlessConfig() {
-    this._agentlessConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get agentlessConfigInput() {
-    return this._agentlessConfig;
-  }
+  return connectcampaignsv2CampaignChannelSubtypeConfigSmsOutboundModeToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignChannelSubtypeConfigEmail {
   /**
@@ -370,7 +290,7 @@ export function connectcampaignsv2CampaignChannelSubtypeConfigEmailToTerraform(s
   return {
     capacity: cdktn.numberToTerraform(struct!.capacity),
     default_outbound_config: connectcampaignsv2CampaignChannelSubtypeConfigEmailDefaultOutboundConfigToTerraform(struct!.defaultOutboundConfig),
-    outbound_mode: connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundModeToTerraform(struct!.outboundMode),
+    outbound_mode: connectcampaignsv2CampaignChannelSubtypeConfigSmsOutboundModeToTerraform(struct!.outboundMode),
   }
 }
 
@@ -394,10 +314,10 @@ export function connectcampaignsv2CampaignChannelSubtypeConfigEmailToHclTerrafor
       storageClassType: "Connectcampaignsv2CampaignChannelSubtypeConfigEmailDefaultOutboundConfig",
     },
     outbound_mode: {
-      value: connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundModeToHclTerraform(struct!.outboundMode),
+      value: connectcampaignsv2CampaignChannelSubtypeConfigSmsOutboundModeToHclTerraform(struct!.outboundMode),
       isBlock: true,
       type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundMode",
+      storageClassType: "Connectcampaignsv2CampaignChannelSubtypeConfigSmsOutboundMode",
     },
   };
 
@@ -492,7 +412,7 @@ export class Connectcampaignsv2CampaignChannelSubtypeConfigEmailOutputReference 
   }
 
   // outbound_mode - computed: true, optional: true, required: false
-  private _outboundMode = new Connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundModeOutputReference(this, "outbound_mode");
+  private _outboundMode = new Connectcampaignsv2CampaignChannelSubtypeConfigSmsOutboundModeOutputReference(this, "outbound_mode");
   public get outboundMode() {
     return this._outboundMode;
   }
@@ -503,7 +423,7 @@ export class Connectcampaignsv2CampaignChannelSubtypeConfigEmailOutputReference 
     this._outboundMode.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get outboundModeInput() {
+  public get outboundModeInput(): Connectcampaignsv2CampaignChannelSubtypeConfigEmailOutboundMode | cdktn.IResolvable | undefined {
     return this._outboundMode.internalValue;
   }
 }
@@ -1600,91 +1520,11 @@ export interface Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutbound
 }
 
 export function connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfigToTerraform(struct?: Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bandwidth_allocation: cdktn.numberToTerraform(struct!.bandwidthAllocation),
-  }
+  return connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModePredictiveConfigToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfigToHclTerraform(struct?: Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bandwidth_allocation: {
-      value: cdktn.numberToHclTerraform(struct!.bandwidthAllocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bandwidthAllocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bandwidthAllocation = this._bandwidthAllocation;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bandwidthAllocation = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bandwidthAllocation = value.bandwidthAllocation;
-    }
-  }
-
-  // bandwidth_allocation - computed: true, optional: true, required: false
-  private _bandwidthAllocation?: number; 
-  public get bandwidthAllocation() {
-    return this.getNumberAttribute('bandwidth_allocation');
-  }
-  public set bandwidthAllocation(value: number) {
-    this._bandwidthAllocation = value;
-  }
-  public resetBandwidthAllocation() {
-    this._bandwidthAllocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bandwidthAllocationInput() {
-    return this._bandwidthAllocation;
-  }
+  return connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModePredictiveConfigToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundMode {
   /**
@@ -1722,7 +1562,7 @@ export function connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundM
     agentless_config: cdktn.stringToTerraform(struct!.agentlessConfig),
     predictive_config: connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModePredictiveConfigToTerraform(struct!.predictiveConfig),
     preview_config: connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModePreviewConfigToTerraform(struct!.previewConfig),
-    progressive_config: connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfigToTerraform(struct!.progressiveConfig),
+    progressive_config: connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModePredictiveConfigToTerraform(struct!.progressiveConfig),
   }
 }
 
@@ -1752,10 +1592,10 @@ export function connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundM
       storageClassType: "Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModePreviewConfig",
     },
     progressive_config: {
-      value: connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfigToHclTerraform(struct!.progressiveConfig),
+      value: connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModePredictiveConfigToHclTerraform(struct!.progressiveConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfig",
+      storageClassType: "Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModePredictiveConfig",
     },
   };
 
@@ -1872,7 +1712,7 @@ export class Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundMode
   }
 
   // progressive_config - computed: true, optional: true, required: false
-  private _progressiveConfig = new Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfigOutputReference(this, "progressive_config");
+  private _progressiveConfig = new Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModePredictiveConfigOutputReference(this, "progressive_config");
   public get progressiveConfig() {
     return this._progressiveConfig;
   }
@@ -1883,7 +1723,7 @@ export class Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundMode
     this._progressiveConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get progressiveConfigInput() {
+  public get progressiveConfigInput(): Connectcampaignsv2CampaignChannelSubtypeConfigTelephonyOutboundModeProgressiveConfig | cdktn.IResolvable | undefined {
     return this._progressiveConfig.internalValue;
   }
 }
@@ -2104,120 +1944,11 @@ export interface Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOu
 }
 
 export function connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfigToTerraform(struct?: Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    connect_source_phone_number_arn: cdktn.stringToTerraform(struct!.connectSourcePhoneNumberArn),
-    wisdom_template_arn: cdktn.stringToTerraform(struct!.wisdomTemplateArn),
-  }
+  return connectcampaignsv2CampaignChannelSubtypeConfigSmsDefaultOutboundConfigToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfigToHclTerraform(struct?: Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    connect_source_phone_number_arn: {
-      value: cdktn.stringToHclTerraform(struct!.connectSourcePhoneNumberArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    wisdom_template_arn: {
-      value: cdktn.stringToHclTerraform(struct!.wisdomTemplateArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._connectSourcePhoneNumberArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.connectSourcePhoneNumberArn = this._connectSourcePhoneNumberArn;
-    }
-    if (this._wisdomTemplateArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.wisdomTemplateArn = this._wisdomTemplateArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._connectSourcePhoneNumberArn = undefined;
-      this._wisdomTemplateArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._connectSourcePhoneNumberArn = value.connectSourcePhoneNumberArn;
-      this._wisdomTemplateArn = value.wisdomTemplateArn;
-    }
-  }
-
-  // connect_source_phone_number_arn - computed: true, optional: true, required: false
-  private _connectSourcePhoneNumberArn?: string; 
-  public get connectSourcePhoneNumberArn() {
-    return this.getStringAttribute('connect_source_phone_number_arn');
-  }
-  public set connectSourcePhoneNumberArn(value: string) {
-    this._connectSourcePhoneNumberArn = value;
-  }
-  public resetConnectSourcePhoneNumberArn() {
-    this._connectSourcePhoneNumberArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get connectSourcePhoneNumberArnInput() {
-    return this._connectSourcePhoneNumberArn;
-  }
-
-  // wisdom_template_arn - computed: true, optional: true, required: false
-  private _wisdomTemplateArn?: string; 
-  public get wisdomTemplateArn() {
-    return this.getStringAttribute('wisdom_template_arn');
-  }
-  public set wisdomTemplateArn(value: string) {
-    this._wisdomTemplateArn = value;
-  }
-  public resetWisdomTemplateArn() {
-    this._wisdomTemplateArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get wisdomTemplateArnInput() {
-    return this._wisdomTemplateArn;
-  }
+  return connectcampaignsv2CampaignChannelSubtypeConfigSmsDefaultOutboundConfigToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundMode {
   /**
@@ -2229,91 +1960,11 @@ export interface Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundM
 }
 
 export function connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundModeToTerraform(struct?: Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    agentless_config: cdktn.stringToTerraform(struct!.agentlessConfig),
-  }
+  return connectcampaignsv2CampaignChannelSubtypeConfigSmsOutboundModeToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundModeToHclTerraform(struct?: Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    agentless_config: {
-      value: cdktn.stringToHclTerraform(struct!.agentlessConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundModeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundMode | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._agentlessConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.agentlessConfig = this._agentlessConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundMode | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._agentlessConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._agentlessConfig = value.agentlessConfig;
-    }
-  }
-
-  // agentless_config - computed: true, optional: true, required: false
-  private _agentlessConfig?: string; 
-  public get agentlessConfig() {
-    return this.getStringAttribute('agentless_config');
-  }
-  public set agentlessConfig(value: string) {
-    this._agentlessConfig = value;
-  }
-  public resetAgentlessConfig() {
-    this._agentlessConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get agentlessConfigInput() {
-    return this._agentlessConfig;
-  }
+  return connectcampaignsv2CampaignChannelSubtypeConfigSmsOutboundModeToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignChannelSubtypeConfigWhatsApp {
   /**
@@ -2337,149 +1988,11 @@ export interface Connectcampaignsv2CampaignChannelSubtypeConfigWhatsApp {
 }
 
 export function connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppToTerraform(struct?: Connectcampaignsv2CampaignChannelSubtypeConfigWhatsApp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    capacity: cdktn.numberToTerraform(struct!.capacity),
-    default_outbound_config: connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfigToTerraform(struct!.defaultOutboundConfig),
-    outbound_mode: connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundModeToTerraform(struct!.outboundMode),
-  }
+  return connectcampaignsv2CampaignChannelSubtypeConfigSmsToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppToHclTerraform(struct?: Connectcampaignsv2CampaignChannelSubtypeConfigWhatsApp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    capacity: {
-      value: cdktn.numberToHclTerraform(struct!.capacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    default_outbound_config: {
-      value: connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfigToHclTerraform(struct!.defaultOutboundConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfig",
-    },
-    outbound_mode: {
-      value: connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundModeToHclTerraform(struct!.outboundMode),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundMode",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignChannelSubtypeConfigWhatsApp | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._capacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.capacity = this._capacity;
-    }
-    if (this._defaultOutboundConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultOutboundConfig = this._defaultOutboundConfig?.internalValue;
-    }
-    if (this._outboundMode?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.outboundMode = this._outboundMode?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignChannelSubtypeConfigWhatsApp | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._capacity = undefined;
-      this._defaultOutboundConfig.internalValue = undefined;
-      this._outboundMode.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._capacity = value.capacity;
-      this._defaultOutboundConfig.internalValue = value.defaultOutboundConfig;
-      this._outboundMode.internalValue = value.outboundMode;
-    }
-  }
-
-  // capacity - computed: true, optional: true, required: false
-  private _capacity?: number; 
-  public get capacity() {
-    return this.getNumberAttribute('capacity');
-  }
-  public set capacity(value: number) {
-    this._capacity = value;
-  }
-  public resetCapacity() {
-    this._capacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get capacityInput() {
-    return this._capacity;
-  }
-
-  // default_outbound_config - computed: true, optional: true, required: false
-  private _defaultOutboundConfig = new Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfigOutputReference(this, "default_outbound_config");
-  public get defaultOutboundConfig() {
-    return this._defaultOutboundConfig;
-  }
-  public putDefaultOutboundConfig(value: Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppDefaultOutboundConfig) {
-    this._defaultOutboundConfig.internalValue = value;
-  }
-  public resetDefaultOutboundConfig() {
-    this._defaultOutboundConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultOutboundConfigInput() {
-    return this._defaultOutboundConfig.internalValue;
-  }
-
-  // outbound_mode - computed: true, optional: true, required: false
-  private _outboundMode = new Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundModeOutputReference(this, "outbound_mode");
-  public get outboundMode() {
-    return this._outboundMode;
-  }
-  public putOutboundMode(value: Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutboundMode) {
-    this._outboundMode.internalValue = value;
-  }
-  public resetOutboundMode() {
-    this._outboundMode.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get outboundModeInput() {
-    return this._outboundMode.internalValue;
-  }
+  return connectcampaignsv2CampaignChannelSubtypeConfigSmsToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignChannelSubtypeConfig {
   /**
@@ -2517,7 +2030,7 @@ export function connectcampaignsv2CampaignChannelSubtypeConfigToTerraform(struct
     email: connectcampaignsv2CampaignChannelSubtypeConfigEmailToTerraform(struct!.email),
     sms: connectcampaignsv2CampaignChannelSubtypeConfigSmsToTerraform(struct!.sms),
     telephony: connectcampaignsv2CampaignChannelSubtypeConfigTelephonyToTerraform(struct!.telephony),
-    whats_app: connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppToTerraform(struct!.whatsApp),
+    whats_app: connectcampaignsv2CampaignChannelSubtypeConfigSmsToTerraform(struct!.whatsApp),
   }
 }
 
@@ -2547,10 +2060,10 @@ export function connectcampaignsv2CampaignChannelSubtypeConfigToHclTerraform(str
       storageClassType: "Connectcampaignsv2CampaignChannelSubtypeConfigTelephony",
     },
     whats_app: {
-      value: connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppToHclTerraform(struct!.whatsApp),
+      value: connectcampaignsv2CampaignChannelSubtypeConfigSmsToHclTerraform(struct!.whatsApp),
       isBlock: true,
       type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignChannelSubtypeConfigWhatsApp",
+      storageClassType: "Connectcampaignsv2CampaignChannelSubtypeConfigSms",
     },
   };
 
@@ -2667,7 +2180,7 @@ export class Connectcampaignsv2CampaignChannelSubtypeConfigOutputReference exten
   }
 
   // whats_app - computed: true, optional: true, required: false
-  private _whatsApp = new Connectcampaignsv2CampaignChannelSubtypeConfigWhatsAppOutputReference(this, "whats_app");
+  private _whatsApp = new Connectcampaignsv2CampaignChannelSubtypeConfigSmsOutputReference(this, "whats_app");
   public get whatsApp() {
     return this._whatsApp;
   }
@@ -2678,7 +2191,7 @@ export class Connectcampaignsv2CampaignChannelSubtypeConfigOutputReference exten
     this._whatsApp.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get whatsAppInput() {
+  public get whatsAppInput(): Connectcampaignsv2CampaignChannelSubtypeConfigWhatsApp | cdktn.IResolvable | undefined {
     return this._whatsApp.internalValue;
   }
 }
@@ -3109,142 +2622,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHours
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValueToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_time: cdktn.stringToTerraform(struct!.endTime),
-    start_time: cdktn.stringToTerraform(struct!.startTime),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursValueToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValueToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_time: {
-      value: cdktn.stringToHclTerraform(struct!.endTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_time: {
-      value: cdktn.stringToHclTerraform(struct!.startTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endTime = this._endTime;
-    }
-    if (this._startTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startTime = this._startTime;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endTime = undefined;
-      this._startTime = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endTime = value.endTime;
-      this._startTime = value.startTime;
-    }
-  }
-
-  // end_time - computed: true, optional: true, required: false
-  private _endTime?: string; 
-  public get endTime() {
-    return this.getStringAttribute('end_time');
-  }
-  public set endTime(value: string) {
-    this._endTime = value;
-  }
-  public resetEndTime() {
-    this._endTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endTimeInput() {
-    return this._endTime;
-  }
-
-  // start_time - computed: true, optional: true, required: false
-  private _startTime?: string; 
-  public get startTime() {
-    return this.getStringAttribute('start_time');
-  }
-  public set startTime(value: string) {
-    this._startTime = value;
-  }
-  public resetStartTime() {
-    this._startTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
-    return this._startTime;
-  }
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValueList extends cdktn.ComplexList {
-  public internalValue? : Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValue[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValueOutputReference {
-    return new Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValueOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursValueToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHours {
   /**
@@ -3262,142 +2644,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHours
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.listMapper(connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValueToTerraform, false)(struct!.value),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.listMapperHcl(connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValueToHclTerraform, false)(struct!.value),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHours | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHours | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValueList(this, "value", false);
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursValue[] | cdktn.IResolvable) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursList extends cdktn.ComplexList {
-  public internalValue? : Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHours[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursOutputReference {
-    return new Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHours {
   /**
@@ -3409,91 +2660,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHours
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    daily_hours: cdktn.listMapper(connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursToTerraform, false)(struct!.dailyHours),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    daily_hours: {
-      value: cdktn.listMapperHcl(connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursToHclTerraform, false)(struct!.dailyHours),
-      isBlock: true,
-      type: "set",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHours | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dailyHours?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dailyHours = this._dailyHours?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHours | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dailyHours.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dailyHours.internalValue = value.dailyHours;
-    }
-  }
-
-  // daily_hours - computed: true, optional: true, required: false
-  private _dailyHours = new Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHoursList(this, "daily_hours", true);
-  public get dailyHours() {
-    return this._dailyHours;
-  }
-  public putDailyHours(value: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursDailyHours[] | cdktn.IResolvable) {
-    this._dailyHours.internalValue = value;
-  }
-  public resetDailyHours() {
-    this._dailyHours.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dailyHoursInput() {
-    return this._dailyHours.internalValue;
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStruct {
   /**
@@ -3517,171 +2688,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestricte
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStructToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_date: cdktn.stringToTerraform(struct!.endDate),
-    name: cdktn.stringToTerraform(struct!.name),
-    start_date: cdktn.stringToTerraform(struct!.startDate),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsRestrictedPeriodListStructToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStructToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_date: {
-      value: cdktn.stringToHclTerraform(struct!.endDate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_date: {
-      value: cdktn.stringToHclTerraform(struct!.startDate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endDate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endDate = this._endDate;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._startDate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startDate = this._startDate;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endDate = undefined;
-      this._name = undefined;
-      this._startDate = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endDate = value.endDate;
-      this._name = value.name;
-      this._startDate = value.startDate;
-    }
-  }
-
-  // end_date - computed: true, optional: true, required: false
-  private _endDate?: string; 
-  public get endDate() {
-    return this.getStringAttribute('end_date');
-  }
-  public set endDate(value: string) {
-    this._endDate = value;
-  }
-  public resetEndDate() {
-    this._endDate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endDateInput() {
-    return this._endDate;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // start_date - computed: true, optional: true, required: false
-  private _startDate?: string; 
-  public get startDate() {
-    return this.getStringAttribute('start_date');
-  }
-  public set startDate(value: string) {
-    this._startDate = value;
-  }
-  public resetStartDate() {
-    this._startDate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startDateInput() {
-    return this._startDate;
-  }
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStructList extends cdktn.ComplexList {
-  public internalValue? : Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStructOutputReference {
-    return new Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsRestrictedPeriodListStructToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriods {
   /**
@@ -3693,91 +2704,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestricte
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriods | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    restricted_period_list: cdktn.listMapper(connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStructToTerraform, false)(struct!.restrictedPeriodList),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriods | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    restricted_period_list: {
-      value: cdktn.listMapperHcl(connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStructToHclTerraform, false)(struct!.restrictedPeriodList),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStructList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriods | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._restrictedPeriodList?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.restrictedPeriodList = this._restrictedPeriodList?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriods | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._restrictedPeriodList.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._restrictedPeriodList.internalValue = value.restrictedPeriodList;
-    }
-  }
-
-  // restricted_period_list - computed: true, optional: true, required: false
-  private _restrictedPeriodList = new Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStructList(this, "restricted_period_list", false);
-  public get restrictedPeriodList() {
-    return this._restrictedPeriodList;
-  }
-  public putRestrictedPeriodList(value: Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsRestrictedPeriodListStruct[] | cdktn.IResolvable) {
-    this._restrictedPeriodList.internalValue = value;
-  }
-  public resetRestrictedPeriodList() {
-    this._restrictedPeriodList.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get restrictedPeriodListInput() {
-    return this._restrictedPeriodList.internalValue;
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigEmail {
   /**
@@ -3795,120 +2726,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigEmail {
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmail | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    open_hours: connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursToTerraform(struct!.openHours),
-    restricted_periods: connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsToTerraform(struct!.restrictedPeriods),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigEmailToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigEmail | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    open_hours: {
-      value: connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursToHclTerraform(struct!.openHours),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHours",
-    },
-    restricted_periods: {
-      value: connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsToHclTerraform(struct!.restrictedPeriods),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriods",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigEmailOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigEmail | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._openHours?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.openHours = this._openHours?.internalValue;
-    }
-    if (this._restrictedPeriods?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.restrictedPeriods = this._restrictedPeriods?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigEmail | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._openHours.internalValue = undefined;
-      this._restrictedPeriods.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._openHours.internalValue = value.openHours;
-      this._restrictedPeriods.internalValue = value.restrictedPeriods;
-    }
-  }
-
-  // open_hours - computed: true, optional: true, required: false
-  private _openHours = new Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHoursOutputReference(this, "open_hours");
-  public get openHours() {
-    return this._openHours;
-  }
-  public putOpenHours(value: Connectcampaignsv2CampaignCommunicationTimeConfigEmailOpenHours) {
-    this._openHours.internalValue = value;
-  }
-  public resetOpenHours() {
-    this._openHours.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get openHoursInput() {
-    return this._openHours.internalValue;
-  }
-
-  // restricted_periods - computed: true, optional: true, required: false
-  private _restrictedPeriods = new Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriodsOutputReference(this, "restricted_periods");
-  public get restrictedPeriods() {
-    return this._restrictedPeriods;
-  }
-  public putRestrictedPeriods(value: Connectcampaignsv2CampaignCommunicationTimeConfigEmailRestrictedPeriods) {
-    this._restrictedPeriods.internalValue = value;
-  }
-  public resetRestrictedPeriods() {
-    this._restrictedPeriods.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get restrictedPeriodsInput() {
-    return this._restrictedPeriods.internalValue;
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigLocalTimeZoneConfig {
   /**
@@ -4909,142 +3731,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenH
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValueToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_time: cdktn.stringToTerraform(struct!.endTime),
-    start_time: cdktn.stringToTerraform(struct!.startTime),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursValueToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValueToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_time: {
-      value: cdktn.stringToHclTerraform(struct!.endTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_time: {
-      value: cdktn.stringToHclTerraform(struct!.startTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endTime = this._endTime;
-    }
-    if (this._startTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startTime = this._startTime;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endTime = undefined;
-      this._startTime = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endTime = value.endTime;
-      this._startTime = value.startTime;
-    }
-  }
-
-  // end_time - computed: true, optional: true, required: false
-  private _endTime?: string; 
-  public get endTime() {
-    return this.getStringAttribute('end_time');
-  }
-  public set endTime(value: string) {
-    this._endTime = value;
-  }
-  public resetEndTime() {
-    this._endTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endTimeInput() {
-    return this._endTime;
-  }
-
-  // start_time - computed: true, optional: true, required: false
-  private _startTime?: string; 
-  public get startTime() {
-    return this.getStringAttribute('start_time');
-  }
-  public set startTime(value: string) {
-    this._startTime = value;
-  }
-  public resetStartTime() {
-    this._startTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
-    return this._startTime;
-  }
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValueList extends cdktn.ComplexList {
-  public internalValue? : Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValue[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValueOutputReference {
-    return new Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValueOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursValueToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHours {
   /**
@@ -5062,142 +3753,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenH
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.listMapper(connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValueToTerraform, false)(struct!.value),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.listMapperHcl(connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValueToHclTerraform, false)(struct!.value),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHours | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHours | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValueList(this, "value", false);
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursValue[] | cdktn.IResolvable) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursList extends cdktn.ComplexList {
-  public internalValue? : Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHours[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursOutputReference {
-    return new Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHours {
   /**
@@ -5209,91 +3769,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenH
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    daily_hours: cdktn.listMapper(connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursToTerraform, false)(struct!.dailyHours),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    daily_hours: {
-      value: cdktn.listMapperHcl(connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursToHclTerraform, false)(struct!.dailyHours),
-      isBlock: true,
-      type: "set",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHours | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dailyHours?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dailyHours = this._dailyHours?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHours | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dailyHours.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dailyHours.internalValue = value.dailyHours;
-    }
-  }
-
-  // daily_hours - computed: true, optional: true, required: false
-  private _dailyHours = new Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHoursList(this, "daily_hours", true);
-  public get dailyHours() {
-    return this._dailyHours;
-  }
-  public putDailyHours(value: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursDailyHours[] | cdktn.IResolvable) {
-    this._dailyHours.internalValue = value;
-  }
-  public resetDailyHours() {
-    this._dailyHours.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dailyHoursInput() {
-    return this._dailyHours.internalValue;
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStruct {
   /**
@@ -5317,171 +3797,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestr
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStructToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_date: cdktn.stringToTerraform(struct!.endDate),
-    name: cdktn.stringToTerraform(struct!.name),
-    start_date: cdktn.stringToTerraform(struct!.startDate),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsRestrictedPeriodListStructToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStructToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_date: {
-      value: cdktn.stringToHclTerraform(struct!.endDate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_date: {
-      value: cdktn.stringToHclTerraform(struct!.startDate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endDate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endDate = this._endDate;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._startDate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startDate = this._startDate;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endDate = undefined;
-      this._name = undefined;
-      this._startDate = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endDate = value.endDate;
-      this._name = value.name;
-      this._startDate = value.startDate;
-    }
-  }
-
-  // end_date - computed: true, optional: true, required: false
-  private _endDate?: string; 
-  public get endDate() {
-    return this.getStringAttribute('end_date');
-  }
-  public set endDate(value: string) {
-    this._endDate = value;
-  }
-  public resetEndDate() {
-    this._endDate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endDateInput() {
-    return this._endDate;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // start_date - computed: true, optional: true, required: false
-  private _startDate?: string; 
-  public get startDate() {
-    return this.getStringAttribute('start_date');
-  }
-  public set startDate(value: string) {
-    this._startDate = value;
-  }
-  public resetStartDate() {
-    this._startDate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startDateInput() {
-    return this._startDate;
-  }
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStructList extends cdktn.ComplexList {
-  public internalValue? : Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStructOutputReference {
-    return new Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsRestrictedPeriodListStructToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriods {
   /**
@@ -5493,91 +3813,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestr
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriods | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    restricted_period_list: cdktn.listMapper(connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStructToTerraform, false)(struct!.restrictedPeriodList),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriods | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    restricted_period_list: {
-      value: cdktn.listMapperHcl(connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStructToHclTerraform, false)(struct!.restrictedPeriodList),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStructList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriods | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._restrictedPeriodList?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.restrictedPeriodList = this._restrictedPeriodList?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriods | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._restrictedPeriodList.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._restrictedPeriodList.internalValue = value.restrictedPeriodList;
-    }
-  }
-
-  // restricted_period_list - computed: true, optional: true, required: false
-  private _restrictedPeriodList = new Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStructList(this, "restricted_period_list", false);
-  public get restrictedPeriodList() {
-    return this._restrictedPeriodList;
-  }
-  public putRestrictedPeriodList(value: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsRestrictedPeriodListStruct[] | cdktn.IResolvable) {
-    this._restrictedPeriodList.internalValue = value;
-  }
-  public resetRestrictedPeriodList() {
-    this._restrictedPeriodList.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get restrictedPeriodListInput() {
-    return this._restrictedPeriodList.internalValue;
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigTelephony {
   /**
@@ -5595,120 +3835,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigTelephony {
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephony | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    open_hours: connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursToTerraform(struct!.openHours),
-    restricted_periods: connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsToTerraform(struct!.restrictedPeriods),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigTelephonyToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigTelephony | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    open_hours: {
-      value: connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursToHclTerraform(struct!.openHours),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHours",
-    },
-    restricted_periods: {
-      value: connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsToHclTerraform(struct!.restrictedPeriods),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriods",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigTelephony | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._openHours?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.openHours = this._openHours?.internalValue;
-    }
-    if (this._restrictedPeriods?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.restrictedPeriods = this._restrictedPeriods?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigTelephony | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._openHours.internalValue = undefined;
-      this._restrictedPeriods.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._openHours.internalValue = value.openHours;
-      this._restrictedPeriods.internalValue = value.restrictedPeriods;
-    }
-  }
-
-  // open_hours - computed: true, optional: true, required: false
-  private _openHours = new Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHoursOutputReference(this, "open_hours");
-  public get openHours() {
-    return this._openHours;
-  }
-  public putOpenHours(value: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOpenHours) {
-    this._openHours.internalValue = value;
-  }
-  public resetOpenHours() {
-    this._openHours.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get openHoursInput() {
-    return this._openHours.internalValue;
-  }
-
-  // restricted_periods - computed: true, optional: true, required: false
-  private _restrictedPeriods = new Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriodsOutputReference(this, "restricted_periods");
-  public get restrictedPeriods() {
-    return this._restrictedPeriods;
-  }
-  public putRestrictedPeriods(value: Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyRestrictedPeriods) {
-    this._restrictedPeriods.internalValue = value;
-  }
-  public resetRestrictedPeriods() {
-    this._restrictedPeriods.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get restrictedPeriodsInput() {
-    return this._restrictedPeriods.internalValue;
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValue {
   /**
@@ -5726,142 +3857,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHo
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValueToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_time: cdktn.stringToTerraform(struct!.endTime),
-    start_time: cdktn.stringToTerraform(struct!.startTime),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursValueToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValueToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_time: {
-      value: cdktn.stringToHclTerraform(struct!.endTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_time: {
-      value: cdktn.stringToHclTerraform(struct!.startTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endTime = this._endTime;
-    }
-    if (this._startTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startTime = this._startTime;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endTime = undefined;
-      this._startTime = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endTime = value.endTime;
-      this._startTime = value.startTime;
-    }
-  }
-
-  // end_time - computed: true, optional: true, required: false
-  private _endTime?: string; 
-  public get endTime() {
-    return this.getStringAttribute('end_time');
-  }
-  public set endTime(value: string) {
-    this._endTime = value;
-  }
-  public resetEndTime() {
-    this._endTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endTimeInput() {
-    return this._endTime;
-  }
-
-  // start_time - computed: true, optional: true, required: false
-  private _startTime?: string; 
-  public get startTime() {
-    return this.getStringAttribute('start_time');
-  }
-  public set startTime(value: string) {
-    this._startTime = value;
-  }
-  public resetStartTime() {
-    this._startTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
-    return this._startTime;
-  }
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValueList extends cdktn.ComplexList {
-  public internalValue? : Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValue[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValueOutputReference {
-    return new Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValueOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursValueToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHours {
   /**
@@ -5879,142 +3879,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHo
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.listMapper(connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValueToTerraform, false)(struct!.value),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.listMapperHcl(connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValueToHclTerraform, false)(struct!.value),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHours | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHours | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValueList(this, "value", false);
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursValue[] | cdktn.IResolvable) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursList extends cdktn.ComplexList {
-  public internalValue? : Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHours[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursOutputReference {
-    return new Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursDailyHoursToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHours {
   /**
@@ -6026,91 +3895,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHo
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    daily_hours: cdktn.listMapper(connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursToTerraform, false)(struct!.dailyHours),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHours | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    daily_hours: {
-      value: cdktn.listMapperHcl(connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursToHclTerraform, false)(struct!.dailyHours),
-      isBlock: true,
-      type: "set",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHours | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dailyHours?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dailyHours = this._dailyHours?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHours | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dailyHours.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dailyHours.internalValue = value.dailyHours;
-    }
-  }
-
-  // daily_hours - computed: true, optional: true, required: false
-  private _dailyHours = new Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHoursList(this, "daily_hours", true);
-  public get dailyHours() {
-    return this._dailyHours;
-  }
-  public putDailyHours(value: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursDailyHours[] | cdktn.IResolvable) {
-    this._dailyHours.internalValue = value;
-  }
-  public resetDailyHours() {
-    this._dailyHours.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dailyHoursInput() {
-    return this._dailyHours.internalValue;
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsOpenHoursToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStruct {
   /**
@@ -6134,171 +3923,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestri
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStructToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_date: cdktn.stringToTerraform(struct!.endDate),
-    name: cdktn.stringToTerraform(struct!.name),
-    start_date: cdktn.stringToTerraform(struct!.startDate),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsRestrictedPeriodListStructToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStructToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_date: {
-      value: cdktn.stringToHclTerraform(struct!.endDate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_date: {
-      value: cdktn.stringToHclTerraform(struct!.startDate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endDate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endDate = this._endDate;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._startDate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startDate = this._startDate;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endDate = undefined;
-      this._name = undefined;
-      this._startDate = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endDate = value.endDate;
-      this._name = value.name;
-      this._startDate = value.startDate;
-    }
-  }
-
-  // end_date - computed: true, optional: true, required: false
-  private _endDate?: string; 
-  public get endDate() {
-    return this.getStringAttribute('end_date');
-  }
-  public set endDate(value: string) {
-    this._endDate = value;
-  }
-  public resetEndDate() {
-    this._endDate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endDateInput() {
-    return this._endDate;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // start_date - computed: true, optional: true, required: false
-  private _startDate?: string; 
-  public get startDate() {
-    return this.getStringAttribute('start_date');
-  }
-  public set startDate(value: string) {
-    this._startDate = value;
-  }
-  public resetStartDate() {
-    this._startDate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startDateInput() {
-    return this._startDate;
-  }
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStructList extends cdktn.ComplexList {
-  public internalValue? : Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStructOutputReference {
-    return new Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsRestrictedPeriodListStructToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriods {
   /**
@@ -6310,91 +3939,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestri
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriods | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    restricted_period_list: cdktn.listMapper(connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStructToTerraform, false)(struct!.restrictedPeriodList),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriods | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    restricted_period_list: {
-      value: cdktn.listMapperHcl(connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStructToHclTerraform, false)(struct!.restrictedPeriodList),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStructList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriods | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._restrictedPeriodList?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.restrictedPeriodList = this._restrictedPeriodList?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriods | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._restrictedPeriodList.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._restrictedPeriodList.internalValue = value.restrictedPeriodList;
-    }
-  }
-
-  // restricted_period_list - computed: true, optional: true, required: false
-  private _restrictedPeriodList = new Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStructList(this, "restricted_period_list", false);
-  public get restrictedPeriodList() {
-    return this._restrictedPeriodList;
-  }
-  public putRestrictedPeriodList(value: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsRestrictedPeriodListStruct[] | cdktn.IResolvable) {
-    this._restrictedPeriodList.internalValue = value;
-  }
-  public resetRestrictedPeriodList() {
-    this._restrictedPeriodList.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get restrictedPeriodListInput() {
-    return this._restrictedPeriodList.internalValue;
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsRestrictedPeriodsToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsApp {
   /**
@@ -6412,120 +3961,11 @@ export interface Connectcampaignsv2CampaignCommunicationTimeConfigWhatsApp {
 }
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppToTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsApp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    open_hours: connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursToTerraform(struct!.openHours),
-    restricted_periods: connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsToTerraform(struct!.restrictedPeriods),
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsToTerraform(struct);
 }
-
 
 export function connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppToHclTerraform(struct?: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsApp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    open_hours: {
-      value: connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursToHclTerraform(struct!.openHours),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHours",
-    },
-    restricted_periods: {
-      value: connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsToHclTerraform(struct!.restrictedPeriods),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriods",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Connectcampaignsv2CampaignCommunicationTimeConfigWhatsApp | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._openHours?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.openHours = this._openHours?.internalValue;
-    }
-    if (this._restrictedPeriods?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.restrictedPeriods = this._restrictedPeriods?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsApp | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._openHours.internalValue = undefined;
-      this._restrictedPeriods.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._openHours.internalValue = value.openHours;
-      this._restrictedPeriods.internalValue = value.restrictedPeriods;
-    }
-  }
-
-  // open_hours - computed: true, optional: true, required: false
-  private _openHours = new Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHoursOutputReference(this, "open_hours");
-  public get openHours() {
-    return this._openHours;
-  }
-  public putOpenHours(value: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOpenHours) {
-    this._openHours.internalValue = value;
-  }
-  public resetOpenHours() {
-    this._openHours.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get openHoursInput() {
-    return this._openHours.internalValue;
-  }
-
-  // restricted_periods - computed: true, optional: true, required: false
-  private _restrictedPeriods = new Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriodsOutputReference(this, "restricted_periods");
-  public get restrictedPeriods() {
-    return this._restrictedPeriods;
-  }
-  public putRestrictedPeriods(value: Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppRestrictedPeriods) {
-    this._restrictedPeriods.internalValue = value;
-  }
-  public resetRestrictedPeriods() {
-    this._restrictedPeriods.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get restrictedPeriodsInput() {
-    return this._restrictedPeriods.internalValue;
-  }
+  return connectcampaignsv2CampaignCommunicationTimeConfigSmsToHclTerraform(struct);
 }
 export interface Connectcampaignsv2CampaignCommunicationTimeConfig {
   /**
@@ -6566,11 +4006,11 @@ export function connectcampaignsv2CampaignCommunicationTimeConfigToTerraform(str
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    email: connectcampaignsv2CampaignCommunicationTimeConfigEmailToTerraform(struct!.email),
+    email: connectcampaignsv2CampaignCommunicationTimeConfigSmsToTerraform(struct!.email),
     local_time_zone_config: connectcampaignsv2CampaignCommunicationTimeConfigLocalTimeZoneConfigToTerraform(struct!.localTimeZoneConfig),
     sms: connectcampaignsv2CampaignCommunicationTimeConfigSmsToTerraform(struct!.sms),
-    telephony: connectcampaignsv2CampaignCommunicationTimeConfigTelephonyToTerraform(struct!.telephony),
-    whats_app: connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppToTerraform(struct!.whatsApp),
+    telephony: connectcampaignsv2CampaignCommunicationTimeConfigSmsToTerraform(struct!.telephony),
+    whats_app: connectcampaignsv2CampaignCommunicationTimeConfigSmsToTerraform(struct!.whatsApp),
   }
 }
 
@@ -6582,10 +4022,10 @@ export function connectcampaignsv2CampaignCommunicationTimeConfigToHclTerraform(
   }
   const attrs = {
     email: {
-      value: connectcampaignsv2CampaignCommunicationTimeConfigEmailToHclTerraform(struct!.email),
+      value: connectcampaignsv2CampaignCommunicationTimeConfigSmsToHclTerraform(struct!.email),
       isBlock: true,
       type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigEmail",
+      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigSms",
     },
     local_time_zone_config: {
       value: connectcampaignsv2CampaignCommunicationTimeConfigLocalTimeZoneConfigToHclTerraform(struct!.localTimeZoneConfig),
@@ -6600,16 +4040,16 @@ export function connectcampaignsv2CampaignCommunicationTimeConfigToHclTerraform(
       storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigSms",
     },
     telephony: {
-      value: connectcampaignsv2CampaignCommunicationTimeConfigTelephonyToHclTerraform(struct!.telephony),
+      value: connectcampaignsv2CampaignCommunicationTimeConfigSmsToHclTerraform(struct!.telephony),
       isBlock: true,
       type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigTelephony",
+      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigSms",
     },
     whats_app: {
-      value: connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppToHclTerraform(struct!.whatsApp),
+      value: connectcampaignsv2CampaignCommunicationTimeConfigSmsToHclTerraform(struct!.whatsApp),
       isBlock: true,
       type: "struct",
-      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigWhatsApp",
+      storageClassType: "Connectcampaignsv2CampaignCommunicationTimeConfigSms",
     },
   };
 
@@ -6684,7 +4124,7 @@ export class Connectcampaignsv2CampaignCommunicationTimeConfigOutputReference ex
   }
 
   // email - computed: true, optional: true, required: false
-  private _email = new Connectcampaignsv2CampaignCommunicationTimeConfigEmailOutputReference(this, "email");
+  private _email = new Connectcampaignsv2CampaignCommunicationTimeConfigSmsOutputReference(this, "email");
   public get email() {
     return this._email;
   }
@@ -6695,7 +4135,7 @@ export class Connectcampaignsv2CampaignCommunicationTimeConfigOutputReference ex
     this._email.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get emailInput() {
+  public get emailInput(): Connectcampaignsv2CampaignCommunicationTimeConfigEmail | cdktn.IResolvable | undefined {
     return this._email.internalValue;
   }
 
@@ -6732,7 +4172,7 @@ export class Connectcampaignsv2CampaignCommunicationTimeConfigOutputReference ex
   }
 
   // telephony - computed: true, optional: true, required: false
-  private _telephony = new Connectcampaignsv2CampaignCommunicationTimeConfigTelephonyOutputReference(this, "telephony");
+  private _telephony = new Connectcampaignsv2CampaignCommunicationTimeConfigSmsOutputReference(this, "telephony");
   public get telephony() {
     return this._telephony;
   }
@@ -6743,12 +4183,12 @@ export class Connectcampaignsv2CampaignCommunicationTimeConfigOutputReference ex
     this._telephony.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get telephonyInput() {
+  public get telephonyInput(): Connectcampaignsv2CampaignCommunicationTimeConfigTelephony | cdktn.IResolvable | undefined {
     return this._telephony.internalValue;
   }
 
   // whats_app - computed: true, optional: true, required: false
-  private _whatsApp = new Connectcampaignsv2CampaignCommunicationTimeConfigWhatsAppOutputReference(this, "whats_app");
+  private _whatsApp = new Connectcampaignsv2CampaignCommunicationTimeConfigSmsOutputReference(this, "whats_app");
   public get whatsApp() {
     return this._whatsApp;
   }
@@ -6759,7 +4199,7 @@ export class Connectcampaignsv2CampaignCommunicationTimeConfigOutputReference ex
     this._whatsApp.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get whatsAppInput() {
+  public get whatsAppInput(): Connectcampaignsv2CampaignCommunicationTimeConfigWhatsApp | cdktn.IResolvable | undefined {
     return this._whatsApp.internalValue;
   }
 }

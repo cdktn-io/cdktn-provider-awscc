@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchors.DataAwsccRolesanywhereTrustAnchors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchors"
 
 dataawsccrolesanywheretrustanchors.NewDataAwsccRolesanywhereTrustAnchors(scope Construct, id *string, config DataAwsccRolesanywhereTrustAnchorsConfig) DataAwsccRolesanywhereTrustAnchors
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchors.DataAwsccRolesanywhereTrustAnchors.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchors"
 
 dataawsccrolesanywheretrustanchors.DataAwsccRolesanywhereTrustAnchors_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchors.DataAwsccRolesanywhereTrustAnchors.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchors"
 
 dataawsccrolesanywheretrustanchors.DataAwsccRolesanywhereTrustAnchors_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrolesanywheretrustanchors.DataAwsccRolesanywhereTrustAnchors_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchors.DataAwsccRolesanywhereTrustAnchors.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchors"
 
 dataawsccrolesanywheretrustanchors.DataAwsccRolesanywhereTrustAnchors_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrolesanywheretrustanchors.DataAwsccRolesanywhereTrustAnchors_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchors.DataAwsccRolesanywhereTrustAnchors.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchors"
 
 dataawsccrolesanywheretrustanchors.DataAwsccRolesanywhereTrustAnchors_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRolesanywhereTrustAnchors.DataAwsccRolesanywhereTrustAnchorsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrolesanywheretrustanchors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rolesanywhere/v3/dataawsccrolesanywheretrustanchors"
 
 &dataawsccrolesanywheretrustanchors.DataAwsccRolesanywhereTrustAnchorsConfig {
 	Connection: interface{},

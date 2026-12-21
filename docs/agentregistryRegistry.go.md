@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistry.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistry(scope Construct, id *string, config AgentregistryRegistryConfig) AgentregistryRegistry
 ```
@@ -563,7 +563,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistry.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.AgentregistryRegistry_IsConstruct(x interface{}) *bool
 ```
@@ -595,7 +595,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistry.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.AgentregistryRegistry_IsTerraformElement(x interface{}) *bool
 ```
@@ -609,7 +609,7 @@ agentregistryregistry.AgentregistryRegistry_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistry.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.AgentregistryRegistry_IsTerraformResource(x interface{}) *bool
 ```
@@ -623,7 +623,7 @@ agentregistryregistry.AgentregistryRegistry_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistry.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.AgentregistryRegistry_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1149,7 +1149,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryApprovalConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryApprovalConfiguration {
 	AutoApprovalRules: *[]*string,
@@ -1185,7 +1185,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryConfig {
 	Connection: interface{},
@@ -1196,14 +1196,14 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregist
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	ApprovalConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.agentregistryRegistry.AgentregistryRegistryApprovalConfiguration,
+	ApprovalConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3.agentregistryRegistry.AgentregistryRegistryApprovalConfiguration,
 	AuthorizerType: *string,
 	AutoDetectionEnabled: interface{},
 	AutoDetectionScope: *string,
-	CustomMetadataSchemaConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.agentregistryRegistry.AgentregistryRegistryCustomMetadataSchemaConfiguration,
+	CustomMetadataSchemaConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3.agentregistryRegistry.AgentregistryRegistryCustomMetadataSchemaConfiguration,
 	Description: *string,
-	DiscoveryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.agentregistryRegistry.AgentregistryRegistryDiscoveryConfiguration,
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.agentregistryRegistry.AgentregistryRegistryEncryptionConfiguration,
+	DiscoveryConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3.agentregistryRegistry.AgentregistryRegistryDiscoveryConfiguration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3.agentregistryRegistry.AgentregistryRegistryEncryptionConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1453,7 +1453,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryCustomMetadataSchemaConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryCustomMetadataSchemaConfiguration {
 	DefaultSchema: *string,
@@ -1507,7 +1507,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryCustomMetadataSchemaConfigurationRecordTypeSchemaOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryCustomMetadataSchemaConfigurationRecordTypeSchemaOverrides {
 	RecordType: *string,
@@ -1557,10 +1557,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryDiscoveryConfiguration {
-	AuthorizerConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfiguration,
+	AuthorizerConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfiguration,
 }
 ```
 
@@ -1591,10 +1591,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfiguration {
-	CustomJwtAuthorizer: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizer,
+	CustomJwtAuthorizer: github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizer,
 }
 ```
 
@@ -1625,7 +1625,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizer {
 	AllowedAudience: *[]*string,
@@ -1723,10 +1723,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaims.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaims {
-	AuthorizingClaimMatchValue: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValue,
+	AuthorizingClaimMatchValue: github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValue,
 	InboundTokenClaimName: *string,
 	InboundTokenClaimValueType: *string,
 }
@@ -1785,11 +1785,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValue {
 	ClaimMatchOperator: *string,
-	ClaimMatchValue: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValue,
+	ClaimMatchValue: github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValue,
 }
 ```
 
@@ -1833,7 +1833,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValue {
 	MatchValueString: *string,
@@ -1879,7 +1879,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryEncryptionConfiguration {
 	KmsKeyArn: *string,
@@ -1915,7 +1915,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 &agentregistryregistry.AgentregistryRegistryTags {
 	Key: *string,
@@ -1967,7 +1967,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryApprovalConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryApprovalConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentregistryRegistryApprovalConfigurationOutputReference
 ```
@@ -2245,7 +2245,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryCustomMetadataSchemaConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryCustomMetadataSchemaConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentregistryRegistryCustomMetadataSchemaConfigurationOutputReference
 ```
@@ -2565,7 +2565,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryCustomMetadataSchemaConfigurationRecordTypeSchemaOverridesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryCustomMetadataSchemaConfigurationRecordTypeSchemaOverridesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AgentregistryRegistryCustomMetadataSchemaConfigurationRecordTypeSchemaOverridesList
 ```
@@ -2725,7 +2725,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryCustomMetadataSchemaConfigurationRecordTypeSchemaOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryCustomMetadataSchemaConfigurationRecordTypeSchemaOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AgentregistryRegistryCustomMetadataSchemaConfigurationRecordTypeSchemaOverridesOutputReference
 ```
@@ -3050,7 +3050,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValueOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueClaimMatchValueOutputReference
 ```
@@ -3357,7 +3357,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsAuthorizingClaimMatchValueOutputReference
 ```
@@ -3677,7 +3677,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsList
 ```
@@ -3837,7 +3837,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerCustomClaimsOutputReference
 ```
@@ -4204,7 +4204,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationCustomJwtAuthorizerOutputReference
 ```
@@ -4611,7 +4611,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentregistryRegistryDiscoveryConfigurationAuthorizerConfigurationOutputReference
 ```
@@ -4902,7 +4902,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryDiscoveryConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryDiscoveryConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentregistryRegistryDiscoveryConfigurationOutputReference
 ```
@@ -5193,7 +5193,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AgentregistryRegistryEncryptionConfigurationOutputReference
 ```
@@ -5471,7 +5471,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AgentregistryRegistryTagsList
 ```
@@ -5631,7 +5631,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryRegistry.AgentregistryRegistryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/agentregistryregistry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/agentregistry/v3/agentregistryregistry"
 
 agentregistryregistry.NewAgentregistryRegistryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AgentregistryRegistryTagsOutputReference
 ```

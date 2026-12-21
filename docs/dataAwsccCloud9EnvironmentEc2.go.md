@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 dataawscccloud9environmentec2.NewDataAwsccCloud9EnvironmentEc2(scope Construct, id *string, config DataAwsccCloud9EnvironmentEc2Config) DataAwsccCloud9EnvironmentEc2
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 dataawscccloud9environmentec2.DataAwsccCloud9EnvironmentEc2_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 dataawscccloud9environmentec2.DataAwsccCloud9EnvironmentEc2_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloud9environmentec2.DataAwsccCloud9EnvironmentEc2_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 dataawscccloud9environmentec2.DataAwsccCloud9EnvironmentEc2_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloud9environmentec2.DataAwsccCloud9EnvironmentEc2_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 dataawscccloud9environmentec2.DataAwsccCloud9EnvironmentEc2_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -754,7 +754,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2Config.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 &dataawscccloud9environmentec2.DataAwsccCloud9EnvironmentEc2Config {
 	Connection: interface{},
@@ -875,7 +875,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2Repositories.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 &dataawscccloud9environmentec2.DataAwsccCloud9EnvironmentEc2Repositories {
 
@@ -888,7 +888,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9envi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2Tags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 &dataawscccloud9environmentec2.DataAwsccCloud9EnvironmentEc2Tags {
 
@@ -903,7 +903,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9envi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2RepositoriesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 dataawscccloud9environmentec2.NewDataAwsccCloud9EnvironmentEc2RepositoriesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCloud9EnvironmentEc2RepositoriesList
 ```
@@ -1052,7 +1052,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2RepositoriesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 dataawscccloud9environmentec2.NewDataAwsccCloud9EnvironmentEc2RepositoriesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCloud9EnvironmentEc2RepositoriesOutputReference
 ```
@@ -1341,7 +1341,7 @@ func InternalValue() DataAwsccCloud9EnvironmentEc2Repositories
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2TagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 dataawscccloud9environmentec2.NewDataAwsccCloud9EnvironmentEc2TagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCloud9EnvironmentEc2TagsList
 ```
@@ -1490,7 +1490,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloud9EnvironmentEc2.DataAwsccCloud9EnvironmentEc2TagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloud9environmentec2"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloud9/v3/dataawscccloud9environmentec2"
 
 dataawscccloud9environmentec2.NewDataAwsccCloud9EnvironmentEc2TagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCloud9EnvironmentEc2TagsOutputReference
 ```

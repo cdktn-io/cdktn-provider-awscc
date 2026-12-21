@@ -1586,142 +1586,11 @@ export interface MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGr
 }
 
 export function medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsToTerraform(struct?: MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    media_index: cdktn.numberToTerraform(struct!.mediaIndex),
-    sdp_url: cdktn.stringToTerraform(struct!.sdpUrl),
-  }
+  return medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsToTerraform(struct);
 }
-
 
 export function medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsToHclTerraform(struct?: MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    media_index: {
-      value: cdktn.numberToHclTerraform(struct!.mediaIndex),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    sdp_url: {
-      value: cdktn.stringToHclTerraform(struct!.sdpUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdps | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._mediaIndex !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mediaIndex = this._mediaIndex;
-    }
-    if (this._sdpUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sdpUrl = this._sdpUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdps | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._mediaIndex = undefined;
-      this._sdpUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._mediaIndex = value.mediaIndex;
-      this._sdpUrl = value.sdpUrl;
-    }
-  }
-
-  // media_index - computed: true, optional: true, required: false
-  private _mediaIndex?: number; 
-  public get mediaIndex() {
-    return this.getNumberAttribute('media_index');
-  }
-  public set mediaIndex(value: number) {
-    this._mediaIndex = value;
-  }
-  public resetMediaIndex() {
-    this._mediaIndex = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mediaIndexInput() {
-    return this._mediaIndex;
-  }
-
-  // sdp_url - computed: true, optional: true, required: false
-  private _sdpUrl?: string; 
-  public get sdpUrl() {
-    return this.getStringAttribute('sdp_url');
-  }
-  public set sdpUrl(value: string) {
-    this._sdpUrl = value;
-  }
-  public resetSdpUrl() {
-    this._sdpUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sdpUrlInput() {
-    return this._sdpUrl;
-  }
-}
-
-export class MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsList extends cdktn.ComplexList {
-  public internalValue? : MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdps[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsOutputReference {
-    return new MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsToHclTerraform(struct);
 }
 export interface MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdps {
   /**
@@ -2035,7 +1904,7 @@ export function medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGro
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    ancillary_sdps: cdktn.listMapper(medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsToTerraform, false)(struct!.ancillarySdps),
+    ancillary_sdps: cdktn.listMapper(medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsToTerraform, false)(struct!.ancillarySdps),
     audio_sdps: cdktn.listMapper(medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsToTerraform, false)(struct!.audioSdps),
     video_sdp: medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpToTerraform(struct!.videoSdp),
   }
@@ -2049,10 +1918,10 @@ export function medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGro
   }
   const attrs = {
     ancillary_sdps: {
-      value: cdktn.listMapperHcl(medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsToHclTerraform, false)(struct!.ancillarySdps),
+      value: cdktn.listMapperHcl(medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsToHclTerraform, false)(struct!.ancillarySdps),
       isBlock: true,
       type: "list",
-      storageClassType: "MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsList",
+      storageClassType: "MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList",
     },
     audio_sdps: {
       value: cdktn.listMapperHcl(medialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsToHclTerraform, false)(struct!.audioSdps),
@@ -2127,7 +1996,7 @@ export class MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroups
   }
 
   // ancillary_sdps - computed: true, optional: true, required: false
-  private _ancillarySdps = new MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsList(this, "ancillary_sdps", false);
+  private _ancillarySdps = new MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList(this, "ancillary_sdps", false);
   public get ancillarySdps() {
     return this._ancillarySdps;
   }
@@ -2138,7 +2007,7 @@ export class MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroups
     this._ancillarySdps.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ancillarySdpsInput() {
+  public get ancillarySdpsInput(): MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdps[] | cdktn.IResolvable | undefined {
     return this._ancillarySdps.internalValue;
   }
 
@@ -2982,120 +2851,11 @@ export interface MedialiveInputSrtSettingsSrtListenerSettingsDecryption {
 }
 
 export function medialiveInputSrtSettingsSrtListenerSettingsDecryptionToTerraform(struct?: MedialiveInputSrtSettingsSrtListenerSettingsDecryption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    algorithm: cdktn.stringToTerraform(struct!.algorithm),
-    passphrase_secret_arn: cdktn.stringToTerraform(struct!.passphraseSecretArn),
-  }
+  return medialiveInputSrtSettingsSrtCallerSourcesDecryptionToTerraform(struct);
 }
-
 
 export function medialiveInputSrtSettingsSrtListenerSettingsDecryptionToHclTerraform(struct?: MedialiveInputSrtSettingsSrtListenerSettingsDecryption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    algorithm: {
-      value: cdktn.stringToHclTerraform(struct!.algorithm),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    passphrase_secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.passphraseSecretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MedialiveInputSrtSettingsSrtListenerSettingsDecryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MedialiveInputSrtSettingsSrtListenerSettingsDecryption | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._algorithm !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.algorithm = this._algorithm;
-    }
-    if (this._passphraseSecretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.passphraseSecretArn = this._passphraseSecretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MedialiveInputSrtSettingsSrtListenerSettingsDecryption | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._algorithm = undefined;
-      this._passphraseSecretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._algorithm = value.algorithm;
-      this._passphraseSecretArn = value.passphraseSecretArn;
-    }
-  }
-
-  // algorithm - computed: true, optional: true, required: false
-  private _algorithm?: string; 
-  public get algorithm() {
-    return this.getStringAttribute('algorithm');
-  }
-  public set algorithm(value: string) {
-    this._algorithm = value;
-  }
-  public resetAlgorithm() {
-    this._algorithm = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get algorithmInput() {
-    return this._algorithm;
-  }
-
-  // passphrase_secret_arn - computed: true, optional: true, required: false
-  private _passphraseSecretArn?: string; 
-  public get passphraseSecretArn() {
-    return this.getStringAttribute('passphrase_secret_arn');
-  }
-  public set passphraseSecretArn(value: string) {
-    this._passphraseSecretArn = value;
-  }
-  public resetPassphraseSecretArn() {
-    this._passphraseSecretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passphraseSecretArnInput() {
-    return this._passphraseSecretArn;
-  }
+  return medialiveInputSrtSettingsSrtCallerSourcesDecryptionToHclTerraform(struct);
 }
 export interface MedialiveInputSrtSettingsSrtListenerSettings {
   /**
@@ -3124,7 +2884,7 @@ export function medialiveInputSrtSettingsSrtListenerSettingsToTerraform(struct?:
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    decryption: medialiveInputSrtSettingsSrtListenerSettingsDecryptionToTerraform(struct!.decryption),
+    decryption: medialiveInputSrtSettingsSrtCallerSourcesDecryptionToTerraform(struct!.decryption),
     minimum_latency: cdktn.numberToTerraform(struct!.minimumLatency),
     stream_id: cdktn.stringToTerraform(struct!.streamId),
   }
@@ -3138,10 +2898,10 @@ export function medialiveInputSrtSettingsSrtListenerSettingsToHclTerraform(struc
   }
   const attrs = {
     decryption: {
-      value: medialiveInputSrtSettingsSrtListenerSettingsDecryptionToHclTerraform(struct!.decryption),
+      value: medialiveInputSrtSettingsSrtCallerSourcesDecryptionToHclTerraform(struct!.decryption),
       isBlock: true,
       type: "struct",
-      storageClassType: "MedialiveInputSrtSettingsSrtListenerSettingsDecryption",
+      storageClassType: "MedialiveInputSrtSettingsSrtCallerSourcesDecryption",
     },
     minimum_latency: {
       value: cdktn.numberToHclTerraform(struct!.minimumLatency),
@@ -3216,7 +2976,7 @@ export class MedialiveInputSrtSettingsSrtListenerSettingsOutputReference extends
   }
 
   // decryption - computed: true, optional: true, required: false
-  private _decryption = new MedialiveInputSrtSettingsSrtListenerSettingsDecryptionOutputReference(this, "decryption");
+  private _decryption = new MedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference(this, "decryption");
   public get decryption() {
     return this._decryption;
   }
@@ -3227,7 +2987,7 @@ export class MedialiveInputSrtSettingsSrtListenerSettingsOutputReference extends
     this._decryption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get decryptionInput() {
+  public get decryptionInput(): MedialiveInputSrtSettingsSrtListenerSettingsDecryption | cdktn.IResolvable | undefined {
     return this._decryption.internalValue;
   }
 

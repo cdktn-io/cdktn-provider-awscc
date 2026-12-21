@@ -186,120 +186,11 @@ export interface SimspaceweaverSimulationSnapshotS3Location {
 }
 
 export function simspaceweaverSimulationSnapshotS3LocationToTerraform(struct?: SimspaceweaverSimulationSnapshotS3Location | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    object_key: cdktn.stringToTerraform(struct!.objectKey),
-  }
+  return simspaceweaverSimulationSchemaS3LocationToTerraform(struct);
 }
-
 
 export function simspaceweaverSimulationSnapshotS3LocationToHclTerraform(struct?: SimspaceweaverSimulationSnapshotS3Location | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    object_key: {
-      value: cdktn.stringToHclTerraform(struct!.objectKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SimspaceweaverSimulationSnapshotS3LocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SimspaceweaverSimulationSnapshotS3Location | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._objectKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.objectKey = this._objectKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SimspaceweaverSimulationSnapshotS3Location | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketName = undefined;
-      this._objectKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketName = value.bucketName;
-      this._objectKey = value.objectKey;
-    }
-  }
-
-  // bucket_name - computed: true, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // object_key - computed: true, optional: true, required: false
-  private _objectKey?: string; 
-  public get objectKey() {
-    return this.getStringAttribute('object_key');
-  }
-  public set objectKey(value: string) {
-    this._objectKey = value;
-  }
-  public resetObjectKey() {
-    this._objectKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectKeyInput() {
-    return this._objectKey;
-  }
+  return simspaceweaverSimulationSchemaS3LocationToHclTerraform(struct);
 }
 
 /**
@@ -433,7 +324,7 @@ export class SimspaceweaverSimulation extends cdktn.TerraformResource {
   }
 
   // snapshot_s3_location - computed: true, optional: true, required: false
-  private _snapshotS3Location = new SimspaceweaverSimulationSnapshotS3LocationOutputReference(this, "snapshot_s3_location");
+  private _snapshotS3Location = new SimspaceweaverSimulationSchemaS3LocationOutputReference(this, "snapshot_s3_location");
   public get snapshotS3Location() {
     return this._snapshotS3Location;
   }
@@ -444,7 +335,7 @@ export class SimspaceweaverSimulation extends cdktn.TerraformResource {
     this._snapshotS3Location.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get snapshotS3LocationInput() {
+  public get snapshotS3LocationInput(): SimspaceweaverSimulationSnapshotS3Location | cdktn.IResolvable | undefined {
     return this._snapshotS3Location.internalValue;
   }
 
@@ -458,7 +349,7 @@ export class SimspaceweaverSimulation extends cdktn.TerraformResource {
       name: cdktn.stringToTerraform(this._name),
       role_arn: cdktn.stringToTerraform(this._roleArn),
       schema_s3_location: simspaceweaverSimulationSchemaS3LocationToTerraform(this._schemaS3Location.internalValue),
-      snapshot_s3_location: simspaceweaverSimulationSnapshotS3LocationToTerraform(this._snapshotS3Location.internalValue),
+      snapshot_s3_location: simspaceweaverSimulationSchemaS3LocationToTerraform(this._snapshotS3Location.internalValue),
     };
   }
 
@@ -489,10 +380,10 @@ export class SimspaceweaverSimulation extends cdktn.TerraformResource {
         storageClassType: "SimspaceweaverSimulationSchemaS3Location",
       },
       snapshot_s3_location: {
-        value: simspaceweaverSimulationSnapshotS3LocationToHclTerraform(this._snapshotS3Location.internalValue),
+        value: simspaceweaverSimulationSchemaS3LocationToHclTerraform(this._snapshotS3Location.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "SimspaceweaverSimulationSnapshotS3Location",
+        storageClassType: "SimspaceweaverSimulationSchemaS3Location",
       },
     };
 

@@ -26,350 +26,51 @@ export interface DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptio
 }
 
 export function dataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // preset_speke_20_audio - computed: true, optional: false, required: false
-  public get presetSpeke20Audio() {
-    return this.getStringAttribute('preset_speke_20_audio');
-  }
-
-  // preset_speke_20_video - computed: true, optional: false, required: false
-  public get presetSpeke20Video() {
-    return this.getStringAttribute('preset_speke_20_video');
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider {
 }
 
 export function dataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProvider | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // encryption_contract_configuration - computed: true, optional: false, required: false
-  private _encryptionContractConfiguration = new DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference(this, "encryption_contract_configuration");
-  public get encryptionContractConfiguration() {
-    return this._encryptionContractConfiguration;
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // system_ids - computed: true, optional: false, required: false
-  public get systemIds() {
-    return this.getListAttribute('system_ids');
-  }
-
-  // url - computed: true, optional: false, required: false
-  public get url() {
-    return this.getStringAttribute('url');
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationCmafPackageEncryption {
 }
 
 export function dataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationCmafPackageEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationMssPackageEncryptionToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationCmafPackageEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationCmafPackageEncryption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationCmafPackageEncryption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // speke_key_provider - computed: true, optional: false, required: false
-  private _spekeKeyProvider = new DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionSpekeKeyProviderOutputReference(this, "speke_key_provider");
-  public get spekeKeyProvider() {
-    return this._spekeKeyProvider;
-  }
+  return dataAwsccMediapackagePackagingConfigurationMssPackageEncryptionToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection {
 }
 
 export function dataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelectionToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelectionToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelectionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelection | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max_video_bits_per_second - computed: true, optional: false, required: false
-  public get maxVideoBitsPerSecond() {
-    return this.getNumberAttribute('max_video_bits_per_second');
-  }
-
-  // min_video_bits_per_second - computed: true, optional: false, required: false
-  public get minVideoBitsPerSecond() {
-    return this.getNumberAttribute('min_video_bits_per_second');
-  }
-
-  // stream_order - computed: true, optional: false, required: false
-  public get streamOrder() {
-    return this.getStringAttribute('stream_order');
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifests {
 }
 
 export function dataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifests): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageHlsManifestsToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifests): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifests | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifests | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // ad_markers - computed: true, optional: false, required: false
-  public get adMarkers() {
-    return this.getStringAttribute('ad_markers');
-  }
-
-  // include_iframe_only_stream - computed: true, optional: false, required: false
-  public get includeIframeOnlyStream() {
-    return this.getBooleanAttribute('include_iframe_only_stream');
-  }
-
-  // manifest_name - computed: true, optional: false, required: false
-  public get manifestName() {
-    return this.getStringAttribute('manifest_name');
-  }
-
-  // program_date_time_interval_seconds - computed: true, optional: false, required: false
-  public get programDateTimeIntervalSeconds() {
-    return this.getNumberAttribute('program_date_time_interval_seconds');
-  }
-
-  // repeat_ext_x_key - computed: true, optional: false, required: false
-  public get repeatExtXKey() {
-    return this.getBooleanAttribute('repeat_ext_x_key');
-  }
-
-  // stream_selection - computed: true, optional: false, required: false
-  private _streamSelection = new DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsStreamSelectionOutputReference(this, "stream_selection");
-  public get streamSelection() {
-    return this._streamSelection;
-  }
-}
-
-export class DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsOutputReference {
-    return new DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageHlsManifestsToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationCmafPackage {
 }
@@ -421,13 +122,13 @@ export class DataAwsccMediapackagePackagingConfigurationCmafPackageOutputReferen
   }
 
   // encryption - computed: true, optional: false, required: false
-  private _encryption = new DataAwsccMediapackagePackagingConfigurationCmafPackageEncryptionOutputReference(this, "encryption");
+  private _encryption = new DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionOutputReference(this, "encryption");
   public get encryption() {
     return this._encryption;
   }
 
   // hls_manifests - computed: true, optional: false, required: false
-  private _hlsManifests = new DataAwsccMediapackagePackagingConfigurationCmafPackageHlsManifestsList(this, "hls_manifests", false);
+  private _hlsManifests = new DataAwsccMediapackagePackagingConfigurationHlsPackageHlsManifestsList(this, "hls_manifests", false);
   public get hlsManifests() {
     return this._hlsManifests;
   }
@@ -446,65 +147,11 @@ export interface DataAwsccMediapackagePackagingConfigurationDashPackageDashManif
 }
 
 export function dataAwsccMediapackagePackagingConfigurationDashPackageDashManifestsStreamSelectionToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationDashPackageDashManifestsStreamSelection): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationDashPackageDashManifestsStreamSelectionToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationDashPackageDashManifestsStreamSelection): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationDashPackageDashManifestsStreamSelectionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationDashPackageDashManifestsStreamSelection | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationDashPackageDashManifestsStreamSelection | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max_video_bits_per_second - computed: true, optional: false, required: false
-  public get maxVideoBitsPerSecond() {
-    return this.getNumberAttribute('max_video_bits_per_second');
-  }
-
-  // min_video_bits_per_second - computed: true, optional: false, required: false
-  public get minVideoBitsPerSecond() {
-    return this.getNumberAttribute('min_video_bits_per_second');
-  }
-
-  // stream_order - computed: true, optional: false, required: false
-  public get streamOrder() {
-    return this.getStringAttribute('stream_order');
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationDashPackageDashManifests {
 }
@@ -583,7 +230,7 @@ export class DataAwsccMediapackagePackagingConfigurationDashPackageDashManifests
   }
 
   // stream_selection - computed: true, optional: false, required: false
-  private _streamSelection = new DataAwsccMediapackagePackagingConfigurationDashPackageDashManifestsStreamSelectionOutputReference(this, "stream_selection");
+  private _streamSelection = new DataAwsccMediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionOutputReference(this, "stream_selection");
   public get streamSelection() {
     return this._streamSelection;
   }
@@ -611,185 +258,31 @@ export interface DataAwsccMediapackagePackagingConfigurationDashPackageEncryptio
 }
 
 export function dataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // preset_speke_20_audio - computed: true, optional: false, required: false
-  public get presetSpeke20Audio() {
-    return this.getStringAttribute('preset_speke_20_audio');
-  }
-
-  // preset_speke_20_video - computed: true, optional: false, required: false
-  public get presetSpeke20Video() {
-    return this.getStringAttribute('preset_speke_20_video');
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider {
 }
 
 export function dataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProvider | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // encryption_contract_configuration - computed: true, optional: false, required: false
-  private _encryptionContractConfiguration = new DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference(this, "encryption_contract_configuration");
-  public get encryptionContractConfiguration() {
-    return this._encryptionContractConfiguration;
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // system_ids - computed: true, optional: false, required: false
-  public get systemIds() {
-    return this.getListAttribute('system_ids');
-  }
-
-  // url - computed: true, optional: false, required: false
-  public get url() {
-    return this.getStringAttribute('url');
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationDashPackageEncryption {
 }
 
 export function dataAwsccMediapackagePackagingConfigurationDashPackageEncryptionToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationDashPackageEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationMssPackageEncryptionToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationDashPackageEncryptionToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationDashPackageEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationDashPackageEncryption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationDashPackageEncryption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // speke_key_provider - computed: true, optional: false, required: false
-  private _spekeKeyProvider = new DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionSpekeKeyProviderOutputReference(this, "speke_key_provider");
-  public get spekeKeyProvider() {
-    return this._spekeKeyProvider;
-  }
+  return dataAwsccMediapackagePackagingConfigurationMssPackageEncryptionToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationDashPackage {
 }
@@ -847,7 +340,7 @@ export class DataAwsccMediapackagePackagingConfigurationDashPackageOutputReferen
   }
 
   // encryption - computed: true, optional: false, required: false
-  private _encryption = new DataAwsccMediapackagePackagingConfigurationDashPackageEncryptionOutputReference(this, "encryption");
+  private _encryption = new DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionOutputReference(this, "encryption");
   public get encryption() {
     return this._encryption;
   }
@@ -1316,130 +809,21 @@ export interface DataAwsccMediapackagePackagingConfigurationMssPackageEncryption
 }
 
 export function dataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // preset_speke_20_audio - computed: true, optional: false, required: false
-  public get presetSpeke20Audio() {
-    return this.getStringAttribute('preset_speke_20_audio');
-  }
-
-  // preset_speke_20_video - computed: true, optional: false, required: false
-  public get presetSpeke20Video() {
-    return this.getStringAttribute('preset_speke_20_video');
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider {
 }
 
 export function dataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProvider | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // encryption_contract_configuration - computed: true, optional: false, required: false
-  private _encryptionContractConfiguration = new DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderEncryptionContractConfigurationOutputReference(this, "encryption_contract_configuration");
-  public get encryptionContractConfiguration() {
-    return this._encryptionContractConfiguration;
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // system_ids - computed: true, optional: false, required: false
-  public get systemIds() {
-    return this.getListAttribute('system_ids');
-  }
-
-  // url - computed: true, optional: false, required: false
-  public get url() {
-    return this.getStringAttribute('url');
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationMssPackageEncryption {
 }
@@ -1491,7 +875,7 @@ export class DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionOutp
   }
 
   // speke_key_provider - computed: true, optional: false, required: false
-  private _spekeKeyProvider = new DataAwsccMediapackagePackagingConfigurationMssPackageEncryptionSpekeKeyProviderOutputReference(this, "speke_key_provider");
+  private _spekeKeyProvider = new DataAwsccMediapackagePackagingConfigurationHlsPackageEncryptionSpekeKeyProviderOutputReference(this, "speke_key_provider");
   public get spekeKeyProvider() {
     return this._spekeKeyProvider;
   }
@@ -1500,65 +884,11 @@ export interface DataAwsccMediapackagePackagingConfigurationMssPackageMssManifes
 }
 
 export function dataAwsccMediapackagePackagingConfigurationMssPackageMssManifestsStreamSelectionToTerraform(struct?: DataAwsccMediapackagePackagingConfigurationMssPackageMssManifestsStreamSelection): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagePackagingConfigurationMssPackageMssManifestsStreamSelectionToHclTerraform(struct?: DataAwsccMediapackagePackagingConfigurationMssPackageMssManifestsStreamSelection): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagePackagingConfigurationMssPackageMssManifestsStreamSelectionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagePackagingConfigurationMssPackageMssManifestsStreamSelection | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagePackagingConfigurationMssPackageMssManifestsStreamSelection | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max_video_bits_per_second - computed: true, optional: false, required: false
-  public get maxVideoBitsPerSecond() {
-    return this.getNumberAttribute('max_video_bits_per_second');
-  }
-
-  // min_video_bits_per_second - computed: true, optional: false, required: false
-  public get minVideoBitsPerSecond() {
-    return this.getNumberAttribute('min_video_bits_per_second');
-  }
-
-  // stream_order - computed: true, optional: false, required: false
-  public get streamOrder() {
-    return this.getStringAttribute('stream_order');
-  }
+  return dataAwsccMediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagePackagingConfigurationMssPackageMssManifests {
 }
@@ -1617,7 +947,7 @@ export class DataAwsccMediapackagePackagingConfigurationMssPackageMssManifestsOu
   }
 
   // stream_selection - computed: true, optional: false, required: false
-  private _streamSelection = new DataAwsccMediapackagePackagingConfigurationMssPackageMssManifestsStreamSelectionOutputReference(this, "stream_selection");
+  private _streamSelection = new DataAwsccMediapackagePackagingConfigurationHlsPackageHlsManifestsStreamSelectionOutputReference(this, "stream_selection");
   public get streamSelection() {
     return this._streamSelection;
   }

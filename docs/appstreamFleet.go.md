@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.NewAppstreamFleet(scope Construct, id *string, config AppstreamFleetConfig) AppstreamFleet
 ```
@@ -674,7 +674,7 @@ func ResetVpcConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.AppstreamFleet_IsConstruct(x interface{}) *bool
 ```
@@ -706,7 +706,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.AppstreamFleet_IsTerraformElement(x interface{}) *bool
 ```
@@ -720,7 +720,7 @@ appstreamfleet.AppstreamFleet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.AppstreamFleet_IsTerraformResource(x interface{}) *bool
 ```
@@ -734,7 +734,7 @@ appstreamfleet.AppstreamFleet_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.AppstreamFleet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1535,7 +1535,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetComputeCapacity.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 &appstreamfleet.AppstreamFleetComputeCapacity {
 	DesiredInstances: *f64,
@@ -1581,7 +1581,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 &appstreamfleet.AppstreamFleetConfig {
 	Connection: interface{},
@@ -1594,12 +1594,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
 	InstanceType: *string,
 	Name: *string,
 	AttributesToDelete: *[]*string,
-	ComputeCapacity: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamFleet.AppstreamFleetComputeCapacity,
+	ComputeCapacity: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamFleet.AppstreamFleetComputeCapacity,
 	Description: *string,
 	DisableImdsv1: interface{},
 	DisconnectTimeoutInSeconds: *f64,
 	DisplayName: *string,
-	DomainJoinInfo: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamFleet.AppstreamFleetDomainJoinInfo,
+	DomainJoinInfo: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamFleet.AppstreamFleetDomainJoinInfo,
 	EnableDefaultInternetAccess: interface{},
 	FleetType: *string,
 	IamRoleArn: *string,
@@ -1610,12 +1610,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
 	MaxSessionsPerInstance: *f64,
 	MaxUserDurationInSeconds: *f64,
 	Platform: *string,
-	RootVolumeConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamFleet.AppstreamFleetRootVolumeConfig,
-	SessionScriptS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamFleet.AppstreamFleetSessionScriptS3Location,
+	RootVolumeConfig: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamFleet.AppstreamFleetRootVolumeConfig,
+	SessionScriptS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamFleet.AppstreamFleetSessionScriptS3Location,
 	StreamView: *string,
 	Tags: interface{},
 	UsbDeviceFilterStrings: *[]*string,
-	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamFleet.AppstreamFleetVpcConfig,
+	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamFleet.AppstreamFleetVpcConfig,
 }
 ```
 
@@ -2033,7 +2033,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetDomainJoinInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 &appstreamfleet.AppstreamFleetDomainJoinInfo {
 	DirectoryName: *string,
@@ -2079,7 +2079,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetRootVolumeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 &appstreamfleet.AppstreamFleetRootVolumeConfig {
 	VolumeSizeInGb: *f64,
@@ -2111,7 +2111,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetSessionScriptS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 &appstreamfleet.AppstreamFleetSessionScriptS3Location {
 	S3Bucket: *string,
@@ -2157,7 +2157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 &appstreamfleet.AppstreamFleetTags {
 	Key: *string,
@@ -2203,7 +2203,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 &appstreamfleet.AppstreamFleetVpcConfig {
 	SecurityGroupIds: *[]*string,
@@ -2251,7 +2251,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetComputeCapacityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.NewAppstreamFleetComputeCapacityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamFleetComputeCapacityOutputReference
 ```
@@ -2558,7 +2558,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetDomainJoinInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.NewAppstreamFleetDomainJoinInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamFleetDomainJoinInfoOutputReference
 ```
@@ -2865,7 +2865,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetRootVolumeConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.NewAppstreamFleetRootVolumeConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamFleetRootVolumeConfigOutputReference
 ```
@@ -3143,7 +3143,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetSessionScriptS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.NewAppstreamFleetSessionScriptS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamFleetSessionScriptS3LocationOutputReference
 ```
@@ -3450,7 +3450,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.NewAppstreamFleetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppstreamFleetTagsList
 ```
@@ -3610,7 +3610,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.NewAppstreamFleetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppstreamFleetTagsOutputReference
 ```
@@ -3935,7 +3935,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamFleet.AppstreamFleetVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamfleet"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamfleet"
 
 appstreamfleet.NewAppstreamFleetVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamFleetVpcConfigOutputReference
 ```

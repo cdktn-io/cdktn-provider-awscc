@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamResourceDiscoveryAssociation.Ec2IpamResourceDiscoveryAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscoveryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscoveryassociation"
 
 ec2ipamresourcediscoveryassociation.NewEc2IpamResourceDiscoveryAssociation(scope Construct, id *string, config Ec2IpamResourceDiscoveryAssociationConfig) Ec2IpamResourceDiscoveryAssociation
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2IpamResourceDiscoveryAssociation.Ec2IpamResourceDiscoveryAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscoveryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscoveryassociation"
 
 ec2ipamresourcediscoveryassociation.Ec2IpamResourceDiscoveryAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2IpamResourceDiscoveryAssociation.Ec2IpamResourceDiscoveryAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscoveryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscoveryassociation"
 
 ec2ipamresourcediscoveryassociation.Ec2IpamResourceDiscoveryAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ ec2ipamresourcediscoveryassociation.Ec2IpamResourceDiscoveryAssociation_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2IpamResourceDiscoveryAssociation.Ec2IpamResourceDiscoveryAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscoveryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscoveryassociation"
 
 ec2ipamresourcediscoveryassociation.Ec2IpamResourceDiscoveryAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ ec2ipamresourcediscoveryassociation.Ec2IpamResourceDiscoveryAssociation_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2IpamResourceDiscoveryAssociation.Ec2IpamResourceDiscoveryAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscoveryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscoveryassociation"
 
 ec2ipamresourcediscoveryassociation.Ec2IpamResourceDiscoveryAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -909,7 +909,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2IpamResourceDiscoveryAssociation.Ec2IpamResourceDiscoveryAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscoveryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscoveryassociation"
 
 &ec2ipamresourcediscoveryassociation.Ec2IpamResourceDiscoveryAssociationConfig {
 	Connection: interface{},
@@ -1059,7 +1059,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2IpamResourceDiscoveryAssociation.Ec2IpamResourceDiscoveryAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscoveryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscoveryassociation"
 
 &ec2ipamresourcediscoveryassociation.Ec2IpamResourceDiscoveryAssociationTags {
 	Key: *string,
@@ -1115,7 +1115,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamResourceDiscoveryAssociation.Ec2IpamResourceDiscoveryAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscoveryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscoveryassociation"
 
 ec2ipamresourcediscoveryassociation.NewEc2IpamResourceDiscoveryAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2IpamResourceDiscoveryAssociationTagsList
 ```
@@ -1275,7 +1275,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamResourceDiscoveryAssociation.Ec2IpamResourceDiscoveryAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2ipamresourcediscoveryassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2ipamresourcediscoveryassociation"
 
 ec2ipamresourcediscoveryassociation.NewEc2IpamResourceDiscoveryAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2IpamResourceDiscoveryAssociationTagsOutputReference
 ```

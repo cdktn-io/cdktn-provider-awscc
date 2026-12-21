@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSet(scope Construct, id *string, config DataAwsccSesConfigurationSetConfig) DataAwsccSesConfigurationSet
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.DataAwsccSesConfigurationSet_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.DataAwsccSesConfigurationSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsesconfigurationset.DataAwsccSesConfigurationSet_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSet.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.DataAwsccSesConfigurationSet_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsesconfigurationset.DataAwsccSesConfigurationSet_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.DataAwsccSesConfigurationSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetArchivingOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetArchivingOptions {
 
@@ -734,7 +734,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetConfig {
 	Connection: interface{},
@@ -855,7 +855,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetDeliveryOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetDeliveryOptions {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetReputationOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetReputationOptions {
 
@@ -881,7 +881,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetSendingOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetSendingOptions {
 
@@ -894,7 +894,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetSuppressionOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetSuppressionOptions {
 
@@ -907,7 +907,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetSuppressionOptionsValidationOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetSuppressionOptionsValidationOptions {
 
@@ -920,7 +920,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsConditionThreshold.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsConditionThreshold {
 
@@ -933,7 +933,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThreshold.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThreshold {
 
@@ -946,7 +946,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetTags {
 
@@ -959,7 +959,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetTrackingOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetTrackingOptions {
 
@@ -972,7 +972,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetVdmOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetVdmOptions {
 
@@ -985,7 +985,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetVdmOptionsDashboardOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetVdmOptionsDashboardOptions {
 
@@ -998,7 +998,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetVdmOptionsGuardianOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 &dataawsccsesconfigurationset.DataAwsccSesConfigurationSetVdmOptionsGuardianOptions {
 
@@ -1013,7 +1013,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigu
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetArchivingOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetArchivingOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetArchivingOptionsOutputReference
 ```
@@ -1273,7 +1273,7 @@ func InternalValue() DataAwsccSesConfigurationSetArchivingOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetDeliveryOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetDeliveryOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetDeliveryOptionsOutputReference
 ```
@@ -1555,7 +1555,7 @@ func InternalValue() DataAwsccSesConfigurationSetDeliveryOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetReputationOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetReputationOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetReputationOptionsOutputReference
 ```
@@ -1815,7 +1815,7 @@ func InternalValue() DataAwsccSesConfigurationSetReputationOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetSendingOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetSendingOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetSendingOptionsOutputReference
 ```
@@ -2075,7 +2075,7 @@ func InternalValue() DataAwsccSesConfigurationSetSendingOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetSuppressionOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetSuppressionOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetSuppressionOptionsOutputReference
 ```
@@ -2346,7 +2346,7 @@ func InternalValue() DataAwsccSesConfigurationSetSuppressionOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOutputReference
 ```
@@ -2617,7 +2617,7 @@ func InternalValue() DataAwsccSesConfigurationSetSuppressionOptionsValidationOpt
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThresholdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThresholdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThresholdOutputReference
 ```
@@ -2877,7 +2877,7 @@ func InternalValue() DataAwsccSesConfigurationSetSuppressionOptionsValidationOpt
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetSuppressionOptionsValidationOptionsOutputReference
 ```
@@ -3137,7 +3137,7 @@ func InternalValue() DataAwsccSesConfigurationSetSuppressionOptionsValidationOpt
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSesConfigurationSetTagsList
 ```
@@ -3286,7 +3286,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSesConfigurationSetTagsOutputReference
 ```
@@ -3575,7 +3575,7 @@ func InternalValue() DataAwsccSesConfigurationSetTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetTrackingOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetTrackingOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetTrackingOptionsOutputReference
 ```
@@ -3846,7 +3846,7 @@ func InternalValue() DataAwsccSesConfigurationSetTrackingOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetVdmOptionsDashboardOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetVdmOptionsDashboardOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetVdmOptionsDashboardOptionsOutputReference
 ```
@@ -4106,7 +4106,7 @@ func InternalValue() DataAwsccSesConfigurationSetVdmOptionsDashboardOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetVdmOptionsGuardianOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetVdmOptionsGuardianOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetVdmOptionsGuardianOptionsOutputReference
 ```
@@ -4366,7 +4366,7 @@ func InternalValue() DataAwsccSesConfigurationSetVdmOptionsGuardianOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesConfigurationSet.DataAwsccSesConfigurationSetVdmOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsesconfigurationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/dataawsccsesconfigurationset"
 
 dataawsccsesconfigurationset.NewDataAwsccSesConfigurationSetVdmOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSesConfigurationSetVdmOptionsOutputReference
 ```

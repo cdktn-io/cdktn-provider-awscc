@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChatbotMicrosoftTeamsChannelConfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotmicrosoftteamschannelconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotmicrosoftteamschannelconfigurations"
 
 dataawsccchatbotmicrosoftteamschannelconfigurations.NewDataAwsccChatbotMicrosoftTeamsChannelConfigurations(scope Construct, id *string, config DataAwsccChatbotMicrosoftTeamsChannelConfigurationsConfig) DataAwsccChatbotMicrosoftTeamsChannelConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccChatbotMicrosoftTeamsChannelConfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotmicrosoftteamschannelconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotmicrosoftteamschannelconfigurations"
 
 dataawsccchatbotmicrosoftteamschannelconfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccChatbotMicrosoftTeamsChannelConfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotmicrosoftteamschannelconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotmicrosoftteamschannelconfigurations"
 
 dataawsccchatbotmicrosoftteamschannelconfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccchatbotmicrosoftteamschannelconfigurations.DataAwsccChatbotMicrosoftTea
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccChatbotMicrosoftTeamsChannelConfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotmicrosoftteamschannelconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotmicrosoftteamschannelconfigurations"
 
 dataawsccchatbotmicrosoftteamschannelconfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccchatbotmicrosoftteamschannelconfigurations.DataAwsccChatbotMicrosoftTea
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccChatbotMicrosoftTeamsChannelConfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotmicrosoftteamschannelconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotmicrosoftteamschannelconfigurations"
 
 dataawsccchatbotmicrosoftteamschannelconfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccChatbotMicrosoftTeamsChannelConfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccchatbotmicrosoftteamschannelconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/dataawsccchatbotmicrosoftteamschannelconfigurations"
 
 &dataawsccchatbotmicrosoftteamschannelconfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurationsConfig {
 	Connection: interface{},

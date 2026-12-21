@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedLens.WellarchitectedLens.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedlens"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedlens"
 
 wellarchitectedlens.NewWellarchitectedLens(scope Construct, id *string, config WellarchitectedLensConfig) WellarchitectedLens
 ```
@@ -469,7 +469,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wellarchitectedLens.WellarchitectedLens.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedlens"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedlens"
 
 wellarchitectedlens.WellarchitectedLens_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wellarchitectedLens.WellarchitectedLens.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedlens"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedlens"
 
 wellarchitectedlens.WellarchitectedLens_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ wellarchitectedlens.WellarchitectedLens_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wellarchitectedLens.WellarchitectedLens.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedlens"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedlens"
 
 wellarchitectedlens.WellarchitectedLens_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ wellarchitectedlens.WellarchitectedLens_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wellarchitectedLens.WellarchitectedLens.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedlens"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedlens"
 
 wellarchitectedlens.WellarchitectedLens_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -890,7 +890,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wellarchitectedLens.WellarchitectedLensConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedlens"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedlens"
 
 &wellarchitectedlens.WellarchitectedLensConfig {
 	Connection: interface{},
@@ -1040,7 +1040,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wellarchitectedLens.WellarchitectedLensTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedlens"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedlens"
 
 &wellarchitectedlens.WellarchitectedLensTags {
 	Key: *string,
@@ -1088,7 +1088,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedLens.WellarchitectedLensTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedlens"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedlens"
 
 wellarchitectedlens.NewWellarchitectedLensTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WellarchitectedLensTagsList
 ```
@@ -1248,7 +1248,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedLens.WellarchitectedLensTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wellarchitectedlens"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchitectedlens"
 
 wellarchitectedlens.NewWellarchitectedLensTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WellarchitectedLensTagsOutputReference
 ```

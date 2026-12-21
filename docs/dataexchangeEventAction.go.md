@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.NewDataexchangeEventAction(scope Construct, id *string, config DataexchangeEventActionConfig) DataexchangeEventAction
 ```
@@ -481,7 +481,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventAction.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.DataexchangeEventAction_IsConstruct(x interface{}) *bool
 ```
@@ -513,7 +513,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventAction.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.DataexchangeEventAction_IsTerraformElement(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ dataexchangeeventaction.DataexchangeEventAction_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventAction.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.DataexchangeEventAction_IsTerraformResource(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ dataexchangeeventaction.DataexchangeEventAction_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventAction.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.DataexchangeEventAction_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -891,10 +891,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 &dataexchangeeventaction.DataexchangeEventActionAction {
-	ExportRevisionToS3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3,
+	ExportRevisionToS3: github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3,
 }
 ```
 
@@ -925,11 +925,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 &dataexchangeeventaction.DataexchangeEventActionActionExportRevisionToS3 {
-	Encryption: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3Encryption,
-	RevisionDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3RevisionDestination,
+	Encryption: github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3Encryption,
+	RevisionDestination: github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3RevisionDestination,
 }
 ```
 
@@ -975,7 +975,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3Encryption.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 &dataexchangeeventaction.DataexchangeEventActionActionExportRevisionToS3Encryption {
 	KmsKeyArn: *string,
@@ -1025,7 +1025,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3RevisionDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 &dataexchangeeventaction.DataexchangeEventActionActionExportRevisionToS3RevisionDestination {
 	Bucket: *string,
@@ -1075,7 +1075,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 &dataexchangeeventaction.DataexchangeEventActionConfig {
 	Connection: interface{},
@@ -1085,8 +1085,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventac
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Action: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dataexchangeEventAction.DataexchangeEventActionAction,
-	Event: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dataexchangeEventAction.DataexchangeEventActionEvent,
+	Action: github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3.dataexchangeEventAction.DataexchangeEventActionAction,
+	Event: github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3.dataexchangeEventAction.DataexchangeEventActionEvent,
 	Tags: interface{},
 }
 ```
@@ -1225,10 +1225,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionEvent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 &dataexchangeeventaction.DataexchangeEventActionEvent {
-	RevisionPublished: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.dataexchangeEventAction.DataexchangeEventActionEventRevisionPublished,
+	RevisionPublished: github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3.dataexchangeEventAction.DataexchangeEventActionEventRevisionPublished,
 }
 ```
 
@@ -1259,7 +1259,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionEventRevisionPublished.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 &dataexchangeeventaction.DataexchangeEventActionEventRevisionPublished {
 	DataSetId: *string,
@@ -1293,7 +1293,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 &dataexchangeeventaction.DataexchangeEventActionTags {
 	Key: *string,
@@ -1345,7 +1345,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3EncryptionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.NewDataexchangeEventActionActionExportRevisionToS3EncryptionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataexchangeEventActionActionExportRevisionToS3EncryptionOutputReference
 ```
@@ -1652,7 +1652,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.NewDataexchangeEventActionActionExportRevisionToS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataexchangeEventActionActionExportRevisionToS3OutputReference
 ```
@@ -1985,7 +1985,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionActionExportRevisionToS3RevisionDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.NewDataexchangeEventActionActionExportRevisionToS3RevisionDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataexchangeEventActionActionExportRevisionToS3RevisionDestinationOutputReference
 ```
@@ -2292,7 +2292,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.NewDataexchangeEventActionActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataexchangeEventActionActionOutputReference
 ```
@@ -2583,7 +2583,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionEventOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.NewDataexchangeEventActionEventOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataexchangeEventActionEventOutputReference
 ```
@@ -2874,7 +2874,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionEventRevisionPublishedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.NewDataexchangeEventActionEventRevisionPublishedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataexchangeEventActionEventRevisionPublishedOutputReference
 ```
@@ -3152,7 +3152,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.NewDataexchangeEventActionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataexchangeEventActionTagsList
 ```
@@ -3312,7 +3312,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataexchangeEventAction.DataexchangeEventActionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataexchangeeventaction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/dataexchange/v3/dataexchangeeventaction"
 
 dataexchangeeventaction.NewDataexchangeEventActionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataexchangeEventActionTagsOutputReference
 ```

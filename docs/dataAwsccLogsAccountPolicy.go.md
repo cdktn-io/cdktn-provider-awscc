@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLogsAccountPolicy.DataAwsccLogsAccountPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsaccountpolicy"
 
 dataawscclogsaccountpolicy.NewDataAwsccLogsAccountPolicy(scope Construct, id *string, config DataAwsccLogsAccountPolicyConfig) DataAwsccLogsAccountPolicy
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLogsAccountPolicy.DataAwsccLogsAccountPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsaccountpolicy"
 
 dataawscclogsaccountpolicy.DataAwsccLogsAccountPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLogsAccountPolicy.DataAwsccLogsAccountPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsaccountpolicy"
 
 dataawscclogsaccountpolicy.DataAwsccLogsAccountPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclogsaccountpolicy.DataAwsccLogsAccountPolicy_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLogsAccountPolicy.DataAwsccLogsAccountPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsaccountpolicy"
 
 dataawscclogsaccountpolicy.DataAwsccLogsAccountPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclogsaccountpolicy.DataAwsccLogsAccountPolicy_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLogsAccountPolicy.DataAwsccLogsAccountPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsaccountpolicy"
 
 dataawscclogsaccountpolicy.DataAwsccLogsAccountPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLogsAccountPolicy.DataAwsccLogsAccountPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsaccountpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsaccountpolicy"
 
 &dataawscclogsaccountpolicy.DataAwsccLogsAccountPolicyConfig {
 	Connection: interface{},

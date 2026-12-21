@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneEventSubscription.DataAwsccNeptuneEventSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptuneeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptuneeventsubscription"
 
 dataawsccneptuneeventsubscription.NewDataAwsccNeptuneEventSubscription(scope Construct, id *string, config DataAwsccNeptuneEventSubscriptionConfig) DataAwsccNeptuneEventSubscription
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNeptuneEventSubscription.DataAwsccNeptuneEventSubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptuneeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptuneeventsubscription"
 
 dataawsccneptuneeventsubscription.DataAwsccNeptuneEventSubscription_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNeptuneEventSubscription.DataAwsccNeptuneEventSubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptuneeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptuneeventsubscription"
 
 dataawsccneptuneeventsubscription.DataAwsccNeptuneEventSubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccneptuneeventsubscription.DataAwsccNeptuneEventSubscription_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNeptuneEventSubscription.DataAwsccNeptuneEventSubscription.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptuneeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptuneeventsubscription"
 
 dataawsccneptuneeventsubscription.DataAwsccNeptuneEventSubscription_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccneptuneeventsubscription.DataAwsccNeptuneEventSubscription_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNeptuneEventSubscription.DataAwsccNeptuneEventSubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptuneeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptuneeventsubscription"
 
 dataawsccneptuneeventsubscription.DataAwsccNeptuneEventSubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNeptuneEventSubscription.DataAwsccNeptuneEventSubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptuneeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptuneeventsubscription"
 
 &dataawsccneptuneeventsubscription.DataAwsccNeptuneEventSubscriptionConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNeptuneEventSubscription.DataAwsccNeptuneEventSubscriptionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptuneeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptuneeventsubscription"
 
 &dataawsccneptuneeventsubscription.DataAwsccNeptuneEventSubscriptionTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptuneeve
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneEventSubscription.DataAwsccNeptuneEventSubscriptionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptuneeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptuneeventsubscription"
 
 dataawsccneptuneeventsubscription.NewDataAwsccNeptuneEventSubscriptionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNeptuneEventSubscriptionTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNeptuneEventSubscription.DataAwsccNeptuneEventSubscriptionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccneptuneeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/dataawsccneptuneeventsubscription"
 
 dataawsccneptuneeventsubscription.NewDataAwsccNeptuneEventSubscriptionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNeptuneEventSubscriptionTagsOutputReference
 ```

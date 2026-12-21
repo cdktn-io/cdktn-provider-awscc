@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApi.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 apigatewayrestapi.NewApigatewayRestApi(scope Construct, id *string, config ApigatewayRestApiConfig) ApigatewayRestApi
 ```
@@ -600,7 +600,7 @@ func ResetVersion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApi.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 apigatewayrestapi.ApigatewayRestApi_IsConstruct(x interface{}) *bool
 ```
@@ -632,7 +632,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApi.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 apigatewayrestapi.ApigatewayRestApi_IsTerraformElement(x interface{}) *bool
 ```
@@ -646,7 +646,7 @@ apigatewayrestapi.ApigatewayRestApi_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApi.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 apigatewayrestapi.ApigatewayRestApi_IsTerraformResource(x interface{}) *bool
 ```
@@ -660,7 +660,7 @@ apigatewayrestapi.ApigatewayRestApi_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApi.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 apigatewayrestapi.ApigatewayRestApi_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1318,7 +1318,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApiBodyS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 &apigatewayrestapi.ApigatewayRestApiBodyS3Location {
 	Bucket: *string,
@@ -1402,7 +1402,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApiConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 &apigatewayrestapi.ApigatewayRestApiConfig {
 	Connection: interface{},
@@ -1415,12 +1415,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
 	ApiKeySourceType: *string,
 	BinaryMediaTypes: *[]*string,
 	Body: *string,
-	BodyS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayRestApi.ApigatewayRestApiBodyS3Location,
+	BodyS3Location: github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3.apigatewayRestApi.ApigatewayRestApiBodyS3Location,
 	CloneFrom: *string,
 	Description: *string,
 	DisableExecuteApiEndpoint: interface{},
 	EndpointAccessMode: *string,
-	EndpointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayRestApi.ApigatewayRestApiEndpointConfiguration,
+	EndpointConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3.apigatewayRestApi.ApigatewayRestApiEndpointConfiguration,
 	FailOnWarnings: interface{},
 	MinimumCompressionSize: *f64,
 	Mode: *string,
@@ -1783,7 +1783,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApiEndpointConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 &apigatewayrestapi.ApigatewayRestApiEndpointConfiguration {
 	IpAddressType: *string,
@@ -1843,7 +1843,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApiTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 &apigatewayrestapi.ApigatewayRestApiTags {
 	Key: *string,
@@ -1897,7 +1897,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApiBodyS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 apigatewayrestapi.NewApigatewayRestApiBodyS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApigatewayRestApiBodyS3LocationOutputReference
 ```
@@ -2262,7 +2262,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApiEndpointConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 apigatewayrestapi.NewApigatewayRestApiEndpointConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApigatewayRestApiEndpointConfigurationOutputReference
 ```
@@ -2598,7 +2598,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApiTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 apigatewayrestapi.NewApigatewayRestApiTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApigatewayRestApiTagsList
 ```
@@ -2758,7 +2758,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayRestApi.ApigatewayRestApiTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayrestapi"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigateway/v3/apigatewayrestapi"
 
 apigatewayrestapi.NewApigatewayRestApiTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApigatewayRestApiTagsOutputReference
 ```

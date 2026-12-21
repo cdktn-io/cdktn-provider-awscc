@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbSubnetGroup.MemorydbSubnetGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbsubnetgroup"
 
 memorydbsubnetgroup.NewMemorydbSubnetGroup(scope Construct, id *string, config MemorydbSubnetGroupConfig) MemorydbSubnetGroup
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.memorydbSubnetGroup.MemorydbSubnetGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbsubnetgroup"
 
 memorydbsubnetgroup.MemorydbSubnetGroup_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.memorydbSubnetGroup.MemorydbSubnetGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbsubnetgroup"
 
 memorydbsubnetgroup.MemorydbSubnetGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ memorydbsubnetgroup.MemorydbSubnetGroup_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.memorydbSubnetGroup.MemorydbSubnetGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbsubnetgroup"
 
 memorydbsubnetgroup.MemorydbSubnetGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ memorydbsubnetgroup.MemorydbSubnetGroup_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.memorydbSubnetGroup.MemorydbSubnetGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbsubnetgroup"
 
 memorydbsubnetgroup.MemorydbSubnetGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.memorydbSubnetGroup.MemorydbSubnetGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbsubnetgroup"
 
 &memorydbsubnetgroup.MemorydbSubnetGroupConfig {
 	Connection: interface{},
@@ -1040,7 +1040,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.memorydbSubnetGroup.MemorydbSubnetGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbsubnetgroup"
 
 &memorydbsubnetgroup.MemorydbSubnetGroupTags {
 	Key: *string,
@@ -1092,7 +1092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbSubnetGroup.MemorydbSubnetGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbsubnetgroup"
 
 memorydbsubnetgroup.NewMemorydbSubnetGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MemorydbSubnetGroupTagsList
 ```
@@ -1252,7 +1252,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbSubnetGroup.MemorydbSubnetGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbsubnetgroup"
 
 memorydbsubnetgroup.NewMemorydbSubnetGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MemorydbSubnetGroupTagsOutputReference
 ```

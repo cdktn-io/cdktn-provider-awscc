@@ -270,120 +270,11 @@ export interface Inspectorv2CisScanConfigurationScheduleMonthlyStartTime {
 }
 
 export function inspectorv2CisScanConfigurationScheduleMonthlyStartTimeToTerraform(struct?: Inspectorv2CisScanConfigurationScheduleMonthlyStartTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    time_of_day: cdktn.stringToTerraform(struct!.timeOfDay),
-    time_zone: cdktn.stringToTerraform(struct!.timeZone),
-  }
+  return inspectorv2CisScanConfigurationScheduleDailyStartTimeToTerraform(struct);
 }
-
 
 export function inspectorv2CisScanConfigurationScheduleMonthlyStartTimeToHclTerraform(struct?: Inspectorv2CisScanConfigurationScheduleMonthlyStartTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    time_of_day: {
-      value: cdktn.stringToHclTerraform(struct!.timeOfDay),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    time_zone: {
-      value: cdktn.stringToHclTerraform(struct!.timeZone),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspectorv2CisScanConfigurationScheduleMonthlyStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Inspectorv2CisScanConfigurationScheduleMonthlyStartTime | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._timeOfDay !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeOfDay = this._timeOfDay;
-    }
-    if (this._timeZone !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeZone = this._timeZone;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspectorv2CisScanConfigurationScheduleMonthlyStartTime | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._timeOfDay = undefined;
-      this._timeZone = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._timeOfDay = value.timeOfDay;
-      this._timeZone = value.timeZone;
-    }
-  }
-
-  // time_of_day - computed: true, optional: true, required: false
-  private _timeOfDay?: string; 
-  public get timeOfDay() {
-    return this.getStringAttribute('time_of_day');
-  }
-  public set timeOfDay(value: string) {
-    this._timeOfDay = value;
-  }
-  public resetTimeOfDay() {
-    this._timeOfDay = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeOfDayInput() {
-    return this._timeOfDay;
-  }
-
-  // time_zone - computed: true, optional: true, required: false
-  private _timeZone?: string; 
-  public get timeZone() {
-    return this.getStringAttribute('time_zone');
-  }
-  public set timeZone(value: string) {
-    this._timeZone = value;
-  }
-  public resetTimeZone() {
-    this._timeZone = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeZoneInput() {
-    return this._timeZone;
-  }
+  return inspectorv2CisScanConfigurationScheduleDailyStartTimeToHclTerraform(struct);
 }
 export interface Inspectorv2CisScanConfigurationScheduleMonthly {
   /**
@@ -403,7 +294,7 @@ export function inspectorv2CisScanConfigurationScheduleMonthlyToTerraform(struct
   }
   return {
     day: cdktn.stringToTerraform(struct!.day),
-    start_time: inspectorv2CisScanConfigurationScheduleMonthlyStartTimeToTerraform(struct!.startTime),
+    start_time: inspectorv2CisScanConfigurationScheduleDailyStartTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -421,10 +312,10 @@ export function inspectorv2CisScanConfigurationScheduleMonthlyToHclTerraform(str
       storageClassType: "string",
     },
     start_time: {
-      value: inspectorv2CisScanConfigurationScheduleMonthlyStartTimeToHclTerraform(struct!.startTime),
+      value: inspectorv2CisScanConfigurationScheduleDailyStartTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "struct",
-      storageClassType: "Inspectorv2CisScanConfigurationScheduleMonthlyStartTime",
+      storageClassType: "Inspectorv2CisScanConfigurationScheduleDailyStartTime",
     },
   };
 
@@ -497,7 +388,7 @@ export class Inspectorv2CisScanConfigurationScheduleMonthlyOutputReference exten
   }
 
   // start_time - computed: true, optional: true, required: false
-  private _startTime = new Inspectorv2CisScanConfigurationScheduleMonthlyStartTimeOutputReference(this, "start_time");
+  private _startTime = new Inspectorv2CisScanConfigurationScheduleDailyStartTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -508,7 +399,7 @@ export class Inspectorv2CisScanConfigurationScheduleMonthlyOutputReference exten
     this._startTime.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): Inspectorv2CisScanConfigurationScheduleMonthlyStartTime | cdktn.IResolvable | undefined {
     return this._startTime.internalValue;
   }
 }
@@ -524,120 +415,11 @@ export interface Inspectorv2CisScanConfigurationScheduleWeeklyStartTime {
 }
 
 export function inspectorv2CisScanConfigurationScheduleWeeklyStartTimeToTerraform(struct?: Inspectorv2CisScanConfigurationScheduleWeeklyStartTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    time_of_day: cdktn.stringToTerraform(struct!.timeOfDay),
-    time_zone: cdktn.stringToTerraform(struct!.timeZone),
-  }
+  return inspectorv2CisScanConfigurationScheduleDailyStartTimeToTerraform(struct);
 }
-
 
 export function inspectorv2CisScanConfigurationScheduleWeeklyStartTimeToHclTerraform(struct?: Inspectorv2CisScanConfigurationScheduleWeeklyStartTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    time_of_day: {
-      value: cdktn.stringToHclTerraform(struct!.timeOfDay),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    time_zone: {
-      value: cdktn.stringToHclTerraform(struct!.timeZone),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspectorv2CisScanConfigurationScheduleWeeklyStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Inspectorv2CisScanConfigurationScheduleWeeklyStartTime | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._timeOfDay !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeOfDay = this._timeOfDay;
-    }
-    if (this._timeZone !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeZone = this._timeZone;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspectorv2CisScanConfigurationScheduleWeeklyStartTime | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._timeOfDay = undefined;
-      this._timeZone = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._timeOfDay = value.timeOfDay;
-      this._timeZone = value.timeZone;
-    }
-  }
-
-  // time_of_day - computed: true, optional: true, required: false
-  private _timeOfDay?: string; 
-  public get timeOfDay() {
-    return this.getStringAttribute('time_of_day');
-  }
-  public set timeOfDay(value: string) {
-    this._timeOfDay = value;
-  }
-  public resetTimeOfDay() {
-    this._timeOfDay = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeOfDayInput() {
-    return this._timeOfDay;
-  }
-
-  // time_zone - computed: true, optional: true, required: false
-  private _timeZone?: string; 
-  public get timeZone() {
-    return this.getStringAttribute('time_zone');
-  }
-  public set timeZone(value: string) {
-    this._timeZone = value;
-  }
-  public resetTimeZone() {
-    this._timeZone = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeZoneInput() {
-    return this._timeZone;
-  }
+  return inspectorv2CisScanConfigurationScheduleDailyStartTimeToHclTerraform(struct);
 }
 export interface Inspectorv2CisScanConfigurationScheduleWeekly {
   /**
@@ -657,7 +439,7 @@ export function inspectorv2CisScanConfigurationScheduleWeeklyToTerraform(struct?
   }
   return {
     days: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.days),
-    start_time: inspectorv2CisScanConfigurationScheduleWeeklyStartTimeToTerraform(struct!.startTime),
+    start_time: inspectorv2CisScanConfigurationScheduleDailyStartTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -675,10 +457,10 @@ export function inspectorv2CisScanConfigurationScheduleWeeklyToHclTerraform(stru
       storageClassType: "stringList",
     },
     start_time: {
-      value: inspectorv2CisScanConfigurationScheduleWeeklyStartTimeToHclTerraform(struct!.startTime),
+      value: inspectorv2CisScanConfigurationScheduleDailyStartTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "struct",
-      storageClassType: "Inspectorv2CisScanConfigurationScheduleWeeklyStartTime",
+      storageClassType: "Inspectorv2CisScanConfigurationScheduleDailyStartTime",
     },
   };
 
@@ -751,7 +533,7 @@ export class Inspectorv2CisScanConfigurationScheduleWeeklyOutputReference extend
   }
 
   // start_time - computed: true, optional: true, required: false
-  private _startTime = new Inspectorv2CisScanConfigurationScheduleWeeklyStartTimeOutputReference(this, "start_time");
+  private _startTime = new Inspectorv2CisScanConfigurationScheduleDailyStartTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -762,7 +544,7 @@ export class Inspectorv2CisScanConfigurationScheduleWeeklyOutputReference extend
     this._startTime.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): Inspectorv2CisScanConfigurationScheduleWeeklyStartTime | cdktn.IResolvable | undefined {
     return this._startTime.internalValue;
   }
 }

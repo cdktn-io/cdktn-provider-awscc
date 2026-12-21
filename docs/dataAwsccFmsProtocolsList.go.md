@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsProtocolsList.DataAwsccFmsProtocolsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsprotocolslist"
 
 dataawsccfmsprotocolslist.NewDataAwsccFmsProtocolsList(scope Construct, id *string, config DataAwsccFmsProtocolsListConfig) DataAwsccFmsProtocolsList
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccFmsProtocolsList.DataAwsccFmsProtocolsList.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsprotocolslist"
 
 dataawsccfmsprotocolslist.DataAwsccFmsProtocolsList_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccFmsProtocolsList.DataAwsccFmsProtocolsList.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsprotocolslist"
 
 dataawsccfmsprotocolslist.DataAwsccFmsProtocolsList_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccfmsprotocolslist.DataAwsccFmsProtocolsList_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccFmsProtocolsList.DataAwsccFmsProtocolsList.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsprotocolslist"
 
 dataawsccfmsprotocolslist.DataAwsccFmsProtocolsList_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccfmsprotocolslist.DataAwsccFmsProtocolsList_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccFmsProtocolsList.DataAwsccFmsProtocolsList.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsprotocolslist"
 
 dataawsccfmsprotocolslist.DataAwsccFmsProtocolsList_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFmsProtocolsList.DataAwsccFmsProtocolsListConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsprotocolslist"
 
 &dataawsccfmsprotocolslist.DataAwsccFmsProtocolsListConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccFmsProtocolsList.DataAwsccFmsProtocolsListTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsprotocolslist"
 
 &dataawsccfmsprotocolslist.DataAwsccFmsProtocolsListTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsprotoco
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsProtocolsList.DataAwsccFmsProtocolsListTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsprotocolslist"
 
 dataawsccfmsprotocolslist.NewDataAwsccFmsProtocolsListTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccFmsProtocolsListTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsProtocolsList.DataAwsccFmsProtocolsListTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccfmsprotocolslist"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/fms/v3/dataawsccfmsprotocolslist"
 
 dataawsccfmsprotocolslist.NewDataAwsccFmsProtocolsListTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccFmsProtocolsListTagsOutputReference
 ```

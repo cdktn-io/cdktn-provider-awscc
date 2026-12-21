@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLake.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.NewSecuritylakeDataLake(scope Construct, id *string, config SecuritylakeDataLakeConfig) SecuritylakeDataLake
 ```
@@ -522,7 +522,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLake.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.SecuritylakeDataLake_IsConstruct(x interface{}) *bool
 ```
@@ -554,7 +554,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLake.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.SecuritylakeDataLake_IsTerraformElement(x interface{}) *bool
 ```
@@ -568,7 +568,7 @@ securitylakedatalake.SecuritylakeDataLake_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLake.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.SecuritylakeDataLake_IsTerraformResource(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ securitylakedatalake.SecuritylakeDataLake_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLake.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.SecuritylakeDataLake_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -954,7 +954,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 &securitylakedatalake.SecuritylakeDataLakeConfig {
 	Connection: interface{},
@@ -964,10 +964,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalak
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.securitylakeDataLake.SecuritylakeDataLakeEncryptionConfiguration,
-	LifecycleConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.securitylakeDataLake.SecuritylakeDataLakeLifecycleConfiguration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3.securitylakeDataLake.SecuritylakeDataLakeEncryptionConfiguration,
+	LifecycleConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3.securitylakeDataLake.SecuritylakeDataLakeLifecycleConfiguration,
 	MetaStoreManagerRoleArn: *string,
-	ReplicationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.securitylakeDataLake.SecuritylakeDataLakeReplicationConfiguration,
+	ReplicationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3.securitylakeDataLake.SecuritylakeDataLakeReplicationConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1134,7 +1134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 &securitylakedatalake.SecuritylakeDataLakeEncryptionConfiguration {
 	KmsKeyId: *string,
@@ -1168,10 +1168,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeLifecycleConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 &securitylakedatalake.SecuritylakeDataLakeLifecycleConfiguration {
-	Expiration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.securitylakeDataLake.SecuritylakeDataLakeLifecycleConfigurationExpiration,
+	Expiration: github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3.securitylakeDataLake.SecuritylakeDataLakeLifecycleConfigurationExpiration,
 	Transitions: interface{},
 }
 ```
@@ -1218,7 +1218,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeLifecycleConfigurationExpiration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 &securitylakedatalake.SecuritylakeDataLakeLifecycleConfigurationExpiration {
 	Days: *f64,
@@ -1252,7 +1252,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeLifecycleConfigurationTransitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 &securitylakedatalake.SecuritylakeDataLakeLifecycleConfigurationTransitions {
 	Days: *f64,
@@ -1302,7 +1302,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeReplicationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 &securitylakedatalake.SecuritylakeDataLakeReplicationConfiguration {
 	Regions: *[]*string,
@@ -1356,7 +1356,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 &securitylakedatalake.SecuritylakeDataLakeTags {
 	Key: *string,
@@ -1410,7 +1410,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.NewSecuritylakeDataLakeEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SecuritylakeDataLakeEncryptionConfigurationOutputReference
 ```
@@ -1688,7 +1688,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeLifecycleConfigurationExpirationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.NewSecuritylakeDataLakeLifecycleConfigurationExpirationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SecuritylakeDataLakeLifecycleConfigurationExpirationOutputReference
 ```
@@ -1966,7 +1966,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeLifecycleConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.NewSecuritylakeDataLakeLifecycleConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SecuritylakeDataLakeLifecycleConfigurationOutputReference
 ```
@@ -2299,7 +2299,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeLifecycleConfigurationTransitionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.NewSecuritylakeDataLakeLifecycleConfigurationTransitionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SecuritylakeDataLakeLifecycleConfigurationTransitionsList
 ```
@@ -2459,7 +2459,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeLifecycleConfigurationTransitionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.NewSecuritylakeDataLakeLifecycleConfigurationTransitionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SecuritylakeDataLakeLifecycleConfigurationTransitionsOutputReference
 ```
@@ -2784,7 +2784,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeReplicationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.NewSecuritylakeDataLakeReplicationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SecuritylakeDataLakeReplicationConfigurationOutputReference
 ```
@@ -3091,7 +3091,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.NewSecuritylakeDataLakeTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SecuritylakeDataLakeTagsList
 ```
@@ -3251,7 +3251,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securitylakeDataLake.SecuritylakeDataLakeTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/securitylakedatalake"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/securitylake/v3/securitylakedatalake"
 
 securitylakedatalake.NewSecuritylakeDataLakeTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SecuritylakeDataLakeTagsOutputReference
 ```

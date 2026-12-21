@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflowVersion.DataAwsccOmicsWorkflowVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflowversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflowversion"
 
 dataawsccomicsworkflowversion.NewDataAwsccOmicsWorkflowVersion(scope Construct, id *string, config DataAwsccOmicsWorkflowVersionConfig) DataAwsccOmicsWorkflowVersion
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflowVersion.DataAwsccOmicsWorkflowVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflowversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflowversion"
 
 dataawsccomicsworkflowversion.DataAwsccOmicsWorkflowVersion_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflowVersion.DataAwsccOmicsWorkflowVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflowversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflowversion"
 
 dataawsccomicsworkflowversion.DataAwsccOmicsWorkflowVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccomicsworkflowversion.DataAwsccOmicsWorkflowVersion_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflowVersion.DataAwsccOmicsWorkflowVersion.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflowversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflowversion"
 
 dataawsccomicsworkflowversion.DataAwsccOmicsWorkflowVersion_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccomicsworkflowversion.DataAwsccOmicsWorkflowVersion_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflowVersion.DataAwsccOmicsWorkflowVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflowversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflowversion"
 
 dataawsccomicsworkflowversion.DataAwsccOmicsWorkflowVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -809,7 +809,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflowVersion.DataAwsccOmicsWorkflowVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflowversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflowversion"
 
 &dataawsccomicsworkflowversion.DataAwsccOmicsWorkflowVersionConfig {
 	Connection: interface{},
@@ -930,7 +930,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflowVersion.DataAwsccOmicsWorkflowVersionParameterTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflowversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflowversion"
 
 &dataawsccomicsworkflowversion.DataAwsccOmicsWorkflowVersionParameterTemplate {
 
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflowVersion.DataAwsccOmicsWorkflowVersionParameterTemplateMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflowversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflowversion"
 
 dataawsccomicsworkflowversion.NewDataAwsccOmicsWorkflowVersionParameterTemplateMap(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccOmicsWorkflowVersionParameterTemplateMap
 ```
@@ -1081,7 +1081,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsWorkflowVersion.DataAwsccOmicsWorkflowVersionParameterTemplateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsworkflowversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsworkflowversion"
 
 dataawsccomicsworkflowversion.NewDataAwsccOmicsWorkflowVersionParameterTemplateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) DataAwsccOmicsWorkflowVersionParameterTemplateOutputReference
 ```

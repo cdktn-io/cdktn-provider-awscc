@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsRunGroups.DataAwsccOmicsRunGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsrungroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsrungroups"
 
 dataawsccomicsrungroups.NewDataAwsccOmicsRunGroups(scope Construct, id *string, config DataAwsccOmicsRunGroupsConfig) DataAwsccOmicsRunGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOmicsRunGroups.DataAwsccOmicsRunGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsrungroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsrungroups"
 
 dataawsccomicsrungroups.DataAwsccOmicsRunGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOmicsRunGroups.DataAwsccOmicsRunGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsrungroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsrungroups"
 
 dataawsccomicsrungroups.DataAwsccOmicsRunGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccomicsrungroups.DataAwsccOmicsRunGroups_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOmicsRunGroups.DataAwsccOmicsRunGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsrungroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsrungroups"
 
 dataawsccomicsrungroups.DataAwsccOmicsRunGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccomicsrungroups.DataAwsccOmicsRunGroups_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOmicsRunGroups.DataAwsccOmicsRunGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsrungroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsrungroups"
 
 dataawsccomicsrungroups.DataAwsccOmicsRunGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOmicsRunGroups.DataAwsccOmicsRunGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccomicsrungroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/dataawsccomicsrungroups"
 
 &dataawsccomicsrungroups.DataAwsccOmicsRunGroupsConfig {
 	Connection: interface{},

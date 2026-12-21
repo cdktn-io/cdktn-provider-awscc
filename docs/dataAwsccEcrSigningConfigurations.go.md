@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrSigningConfigurations.DataAwsccEcrSigningConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrsigningconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrsigningconfigurations"
 
 dataawsccecrsigningconfigurations.NewDataAwsccEcrSigningConfigurations(scope Construct, id *string, config DataAwsccEcrSigningConfigurationsConfig) DataAwsccEcrSigningConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEcrSigningConfigurations.DataAwsccEcrSigningConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrsigningconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrsigningconfigurations"
 
 dataawsccecrsigningconfigurations.DataAwsccEcrSigningConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEcrSigningConfigurations.DataAwsccEcrSigningConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrsigningconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrsigningconfigurations"
 
 dataawsccecrsigningconfigurations.DataAwsccEcrSigningConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccecrsigningconfigurations.DataAwsccEcrSigningConfigurations_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEcrSigningConfigurations.DataAwsccEcrSigningConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrsigningconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrsigningconfigurations"
 
 dataawsccecrsigningconfigurations.DataAwsccEcrSigningConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccecrsigningconfigurations.DataAwsccEcrSigningConfigurations_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEcrSigningConfigurations.DataAwsccEcrSigningConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrsigningconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrsigningconfigurations"
 
 dataawsccecrsigningconfigurations.DataAwsccEcrSigningConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcrSigningConfigurations.DataAwsccEcrSigningConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrsigningconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrsigningconfigurations"
 
 &dataawsccecrsigningconfigurations.DataAwsccEcrSigningConfigurationsConfig {
 	Connection: interface{},

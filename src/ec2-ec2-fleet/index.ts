@@ -1213,120 +1213,11 @@ export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAc
 }
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCountToTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCountToHclTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCount | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCount | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiB {
   /**
@@ -1340,120 +1231,11 @@ export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAc
 }
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiBToTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiB | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiBToHclTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiB | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiBOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiB | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiB | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbps {
   /**
@@ -1467,120 +1249,11 @@ export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBa
 }
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbpsToTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbpsToHclTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbpsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbps | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbps | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselinePerformanceFactorsCpuReferences {
   /**
@@ -1898,120 +1571,11 @@ export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMe
 }
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpuToTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpu | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpuToHclTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpu | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpuOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpu | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpu | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiB {
   /**
@@ -2152,120 +1716,11 @@ export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNe
 }
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbpsToTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbpsToHclTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbps | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbpsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbps | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbps | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCount {
   /**
@@ -2279,120 +1734,11 @@ export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNe
 }
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCountToTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCountToHclTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCount | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCount | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGb {
   /**
@@ -2406,120 +1752,11 @@ export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTo
 }
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGbToTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGb | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGbToHclTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGb | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGbOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGb | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGb | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCount {
   /**
@@ -2533,120 +1770,11 @@ export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVC
 }
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCountToTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct);
 }
-
 
 export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCountToHclTerraform(struct?: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCount | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCount | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct);
 }
 export interface Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirements {
   /**
@@ -2761,14 +1889,14 @@ export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsToT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    accelerator_count: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCountToTerraform(struct!.acceleratorCount),
+    accelerator_count: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.acceleratorCount),
     accelerator_manufacturers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.acceleratorManufacturers),
     accelerator_names: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.acceleratorNames),
-    accelerator_total_memory_mi_b: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiBToTerraform(struct!.acceleratorTotalMemoryMiB),
+    accelerator_total_memory_mi_b: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.acceleratorTotalMemoryMiB),
     accelerator_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.acceleratorTypes),
     allowed_instance_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedInstanceTypes),
     bare_metal: cdktn.stringToTerraform(struct!.bareMetal),
-    baseline_ebs_bandwidth_mbps: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbpsToTerraform(struct!.baselineEbsBandwidthMbps),
+    baseline_ebs_bandwidth_mbps: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.baselineEbsBandwidthMbps),
     baseline_performance_factors: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselinePerformanceFactorsToTerraform(struct!.baselinePerformanceFactors),
     burstable_performance: cdktn.stringToTerraform(struct!.burstablePerformance),
     cpu_manufacturers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.cpuManufacturers),
@@ -2777,16 +1905,16 @@ export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsToT
     local_storage: cdktn.stringToTerraform(struct!.localStorage),
     local_storage_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.localStorageTypes),
     max_spot_price_as_percentage_of_optimal_on_demand_price: cdktn.numberToTerraform(struct!.maxSpotPriceAsPercentageOfOptimalOnDemandPrice),
-    memory_gi_b_per_v_cpu: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpuToTerraform(struct!.memoryGiBPerVCpu),
+    memory_gi_b_per_v_cpu: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.memoryGiBPerVCpu),
     memory_mi_b: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.memoryMiB),
-    network_bandwidth_gbps: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbpsToTerraform(struct!.networkBandwidthGbps),
-    network_interface_count: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCountToTerraform(struct!.networkInterfaceCount),
+    network_bandwidth_gbps: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.networkBandwidthGbps),
+    network_interface_count: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.networkInterfaceCount),
     on_demand_max_price_percentage_over_lowest_price: cdktn.numberToTerraform(struct!.onDemandMaxPricePercentageOverLowestPrice),
     require_encryption_in_transit: cdktn.booleanToTerraform(struct!.requireEncryptionInTransit),
     require_hibernate_support: cdktn.booleanToTerraform(struct!.requireHibernateSupport),
     spot_max_price_percentage_over_lowest_price: cdktn.numberToTerraform(struct!.spotMaxPricePercentageOverLowestPrice),
-    total_local_storage_gb: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGbToTerraform(struct!.totalLocalStorageGb),
-    v_cpu_count: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCountToTerraform(struct!.vCpuCount),
+    total_local_storage_gb: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.totalLocalStorageGb),
+    v_cpu_count: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToTerraform(struct!.vCpuCount),
   }
 }
 
@@ -2798,10 +1926,10 @@ export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsToH
   }
   const attrs = {
     accelerator_count: {
-      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCountToHclTerraform(struct!.acceleratorCount),
+      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.acceleratorCount),
       isBlock: true,
       type: "struct",
-      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCount",
+      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiB",
     },
     accelerator_manufacturers: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.acceleratorManufacturers),
@@ -2816,10 +1944,10 @@ export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsToH
       storageClassType: "stringList",
     },
     accelerator_total_memory_mi_b: {
-      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiBToHclTerraform(struct!.acceleratorTotalMemoryMiB),
+      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.acceleratorTotalMemoryMiB),
       isBlock: true,
       type: "struct",
-      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiB",
+      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiB",
     },
     accelerator_types: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.acceleratorTypes),
@@ -2840,10 +1968,10 @@ export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsToH
       storageClassType: "string",
     },
     baseline_ebs_bandwidth_mbps: {
-      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbpsToHclTerraform(struct!.baselineEbsBandwidthMbps),
+      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.baselineEbsBandwidthMbps),
       isBlock: true,
       type: "struct",
-      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbps",
+      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiB",
     },
     baseline_performance_factors: {
       value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselinePerformanceFactorsToHclTerraform(struct!.baselinePerformanceFactors),
@@ -2894,10 +2022,10 @@ export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsToH
       storageClassType: "number",
     },
     memory_gi_b_per_v_cpu: {
-      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpuToHclTerraform(struct!.memoryGiBPerVCpu),
+      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.memoryGiBPerVCpu),
       isBlock: true,
       type: "struct",
-      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpu",
+      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiB",
     },
     memory_mi_b: {
       value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.memoryMiB),
@@ -2906,16 +2034,16 @@ export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsToH
       storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiB",
     },
     network_bandwidth_gbps: {
-      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbpsToHclTerraform(struct!.networkBandwidthGbps),
+      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.networkBandwidthGbps),
       isBlock: true,
       type: "struct",
-      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbps",
+      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiB",
     },
     network_interface_count: {
-      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCountToHclTerraform(struct!.networkInterfaceCount),
+      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.networkInterfaceCount),
       isBlock: true,
       type: "struct",
-      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCount",
+      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiB",
     },
     on_demand_max_price_percentage_over_lowest_price: {
       value: cdktn.numberToHclTerraform(struct!.onDemandMaxPricePercentageOverLowestPrice),
@@ -2942,16 +2070,16 @@ export function ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsToH
       storageClassType: "number",
     },
     total_local_storage_gb: {
-      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGbToHclTerraform(struct!.totalLocalStorageGb),
+      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.totalLocalStorageGb),
       isBlock: true,
       type: "struct",
-      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGb",
+      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiB",
     },
     v_cpu_count: {
-      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCountToHclTerraform(struct!.vCpuCount),
+      value: ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBToHclTerraform(struct!.vCpuCount),
       isBlock: true,
       type: "struct",
-      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCount",
+      storageClassType: "Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiB",
     },
   };
 
@@ -3152,7 +2280,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
   }
 
   // accelerator_count - computed: true, optional: true, required: false
-  private _acceleratorCount = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCountOutputReference(this, "accelerator_count");
+  private _acceleratorCount = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBOutputReference(this, "accelerator_count");
   public get acceleratorCount() {
     return this._acceleratorCount;
   }
@@ -3163,7 +2291,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
     this._acceleratorCount.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get acceleratorCountInput() {
+  public get acceleratorCountInput(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorCount | cdktn.IResolvable | undefined {
     return this._acceleratorCount.internalValue;
   }
 
@@ -3200,7 +2328,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
   }
 
   // accelerator_total_memory_mi_b - computed: true, optional: true, required: false
-  private _acceleratorTotalMemoryMiB = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiBOutputReference(this, "accelerator_total_memory_mi_b");
+  private _acceleratorTotalMemoryMiB = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBOutputReference(this, "accelerator_total_memory_mi_b");
   public get acceleratorTotalMemoryMiB() {
     return this._acceleratorTotalMemoryMiB;
   }
@@ -3211,7 +2339,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
     this._acceleratorTotalMemoryMiB.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get acceleratorTotalMemoryMiBInput() {
+  public get acceleratorTotalMemoryMiBInput(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsAcceleratorTotalMemoryMiB | cdktn.IResolvable | undefined {
     return this._acceleratorTotalMemoryMiB.internalValue;
   }
 
@@ -3264,7 +2392,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
   }
 
   // baseline_ebs_bandwidth_mbps - computed: true, optional: true, required: false
-  private _baselineEbsBandwidthMbps = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbpsOutputReference(this, "baseline_ebs_bandwidth_mbps");
+  private _baselineEbsBandwidthMbps = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBOutputReference(this, "baseline_ebs_bandwidth_mbps");
   public get baselineEbsBandwidthMbps() {
     return this._baselineEbsBandwidthMbps;
   }
@@ -3275,7 +2403,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
     this._baselineEbsBandwidthMbps.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get baselineEbsBandwidthMbpsInput() {
+  public get baselineEbsBandwidthMbpsInput(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsBaselineEbsBandwidthMbps | cdktn.IResolvable | undefined {
     return this._baselineEbsBandwidthMbps.internalValue;
   }
 
@@ -3408,7 +2536,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
   }
 
   // memory_gi_b_per_v_cpu - computed: true, optional: true, required: false
-  private _memoryGiBPerVCpu = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpuOutputReference(this, "memory_gi_b_per_v_cpu");
+  private _memoryGiBPerVCpu = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBOutputReference(this, "memory_gi_b_per_v_cpu");
   public get memoryGiBPerVCpu() {
     return this._memoryGiBPerVCpu;
   }
@@ -3419,7 +2547,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
     this._memoryGiBPerVCpu.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get memoryGiBPerVCpuInput() {
+  public get memoryGiBPerVCpuInput(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryGiBPerVCpu | cdktn.IResolvable | undefined {
     return this._memoryGiBPerVCpu.internalValue;
   }
 
@@ -3440,7 +2568,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
   }
 
   // network_bandwidth_gbps - computed: true, optional: true, required: false
-  private _networkBandwidthGbps = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbpsOutputReference(this, "network_bandwidth_gbps");
+  private _networkBandwidthGbps = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBOutputReference(this, "network_bandwidth_gbps");
   public get networkBandwidthGbps() {
     return this._networkBandwidthGbps;
   }
@@ -3451,12 +2579,12 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
     this._networkBandwidthGbps.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get networkBandwidthGbpsInput() {
+  public get networkBandwidthGbpsInput(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkBandwidthGbps | cdktn.IResolvable | undefined {
     return this._networkBandwidthGbps.internalValue;
   }
 
   // network_interface_count - computed: true, optional: true, required: false
-  private _networkInterfaceCount = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCountOutputReference(this, "network_interface_count");
+  private _networkInterfaceCount = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBOutputReference(this, "network_interface_count");
   public get networkInterfaceCount() {
     return this._networkInterfaceCount;
   }
@@ -3467,7 +2595,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
     this._networkInterfaceCount.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get networkInterfaceCountInput() {
+  public get networkInterfaceCountInput(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsNetworkInterfaceCount | cdktn.IResolvable | undefined {
     return this._networkInterfaceCount.internalValue;
   }
 
@@ -3536,7 +2664,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
   }
 
   // total_local_storage_gb - computed: true, optional: true, required: false
-  private _totalLocalStorageGb = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGbOutputReference(this, "total_local_storage_gb");
+  private _totalLocalStorageGb = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBOutputReference(this, "total_local_storage_gb");
   public get totalLocalStorageGb() {
     return this._totalLocalStorageGb;
   }
@@ -3547,12 +2675,12 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
     this._totalLocalStorageGb.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get totalLocalStorageGbInput() {
+  public get totalLocalStorageGbInput(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsTotalLocalStorageGb | cdktn.IResolvable | undefined {
     return this._totalLocalStorageGb.internalValue;
   }
 
   // v_cpu_count - computed: true, optional: true, required: false
-  private _vCpuCount = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCountOutputReference(this, "v_cpu_count");
+  private _vCpuCount = new Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsMemoryMiBOutputReference(this, "v_cpu_count");
   public get vCpuCount() {
     return this._vCpuCount;
   }
@@ -3563,7 +2691,7 @@ export class Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsOutput
     this._vCpuCount.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vCpuCountInput() {
+  public get vCpuCountInput(): Ec2Ec2FleetLaunchTemplateConfigsOverridesInstanceRequirementsVCpuCount | cdktn.IResolvable | undefined {
     return this._vCpuCount.internalValue;
   }
 }

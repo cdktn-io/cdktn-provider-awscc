@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheServerlessCacheSnapshot.ElasticacheServerlessCacheSnapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverlesscachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheserverlesscachesnapshot"
 
 elasticacheserverlesscachesnapshot.NewElasticacheServerlessCacheSnapshot(scope Construct, id *string, config ElasticacheServerlessCacheSnapshotConfig) ElasticacheServerlessCacheSnapshot
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.elasticacheServerlessCacheSnapshot.ElasticacheServerlessCacheSnapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverlesscachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheserverlesscachesnapshot"
 
 elasticacheserverlesscachesnapshot.ElasticacheServerlessCacheSnapshot_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.elasticacheServerlessCacheSnapshot.ElasticacheServerlessCacheSnapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverlesscachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheserverlesscachesnapshot"
 
 elasticacheserverlesscachesnapshot.ElasticacheServerlessCacheSnapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ elasticacheserverlesscachesnapshot.ElasticacheServerlessCacheSnapshot_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.elasticacheServerlessCacheSnapshot.ElasticacheServerlessCacheSnapshot.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverlesscachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheserverlesscachesnapshot"
 
 elasticacheserverlesscachesnapshot.ElasticacheServerlessCacheSnapshot_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ elasticacheserverlesscachesnapshot.ElasticacheServerlessCacheSnapshot_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.elasticacheServerlessCacheSnapshot.ElasticacheServerlessCacheSnapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverlesscachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheserverlesscachesnapshot"
 
 elasticacheserverlesscachesnapshot.ElasticacheServerlessCacheSnapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -916,7 +916,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticacheServerlessCacheSnapshot.ElasticacheServerlessCacheSnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverlesscachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheserverlesscachesnapshot"
 
 &elasticacheserverlesscachesnapshot.ElasticacheServerlessCacheSnapshotConfig {
 	Connection: interface{},
@@ -1086,7 +1086,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticacheServerlessCacheSnapshot.ElasticacheServerlessCacheSnapshotServerlessCacheConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverlesscachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheserverlesscachesnapshot"
 
 &elasticacheserverlesscachesnapshot.ElasticacheServerlessCacheSnapshotServerlessCacheConfiguration {
 
@@ -1099,7 +1099,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverle
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.elasticacheServerlessCacheSnapshot.ElasticacheServerlessCacheSnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverlesscachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheserverlesscachesnapshot"
 
 &elasticacheserverlesscachesnapshot.ElasticacheServerlessCacheSnapshotTags {
 	Key: *string,
@@ -1151,7 +1151,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheServerlessCacheSnapshot.ElasticacheServerlessCacheSnapshotServerlessCacheConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverlesscachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheserverlesscachesnapshot"
 
 elasticacheserverlesscachesnapshot.NewElasticacheServerlessCacheSnapshotServerlessCacheConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ElasticacheServerlessCacheSnapshotServerlessCacheConfigurationOutputReference
 ```
@@ -1433,7 +1433,7 @@ func InternalValue() ElasticacheServerlessCacheSnapshotServerlessCacheConfigurat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheServerlessCacheSnapshot.ElasticacheServerlessCacheSnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverlesscachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheserverlesscachesnapshot"
 
 elasticacheserverlesscachesnapshot.NewElasticacheServerlessCacheSnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ElasticacheServerlessCacheSnapshotTagsList
 ```
@@ -1593,7 +1593,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheServerlessCacheSnapshot.ElasticacheServerlessCacheSnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/elasticacheserverlesscachesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheserverlesscachesnapshot"
 
 elasticacheserverlesscachesnapshot.NewElasticacheServerlessCacheSnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ElasticacheServerlessCacheSnapshotTagsOutputReference
 ```

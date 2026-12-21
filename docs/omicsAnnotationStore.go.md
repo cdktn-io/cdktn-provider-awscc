@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStore.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 omicsannotationstore.NewOmicsAnnotationStore(scope Construct, id *string, config OmicsAnnotationStoreConfig) OmicsAnnotationStore
 ```
@@ -509,7 +509,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStore.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 omicsannotationstore.OmicsAnnotationStore_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStore.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 omicsannotationstore.OmicsAnnotationStore_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ omicsannotationstore.OmicsAnnotationStore_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStore.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 omicsannotationstore.OmicsAnnotationStore_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ omicsannotationstore.OmicsAnnotationStore_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStore.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 omicsannotationstore.OmicsAnnotationStore_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1040,7 +1040,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStoreConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 &omicsannotationstore.OmicsAnnotationStoreConfig {
 	Connection: interface{},
@@ -1053,9 +1053,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstor
 	Name: *string,
 	StoreFormat: *string,
 	Description: *string,
-	Reference: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.omicsAnnotationStore.OmicsAnnotationStoreReference,
-	SseConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.omicsAnnotationStore.OmicsAnnotationStoreSseConfig,
-	StoreOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.omicsAnnotationStore.OmicsAnnotationStoreStoreOptions,
+	Reference: github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3.omicsAnnotationStore.OmicsAnnotationStoreReference,
+	SseConfig: github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3.omicsAnnotationStore.OmicsAnnotationStoreSseConfig,
+	StoreOptions: github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3.omicsAnnotationStore.OmicsAnnotationStoreStoreOptions,
 	Tags: *map[string]*string,
 }
 ```
@@ -1240,7 +1240,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStoreReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 &omicsannotationstore.OmicsAnnotationStoreReference {
 	ReferenceArn: *string,
@@ -1272,7 +1272,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStoreSseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 &omicsannotationstore.OmicsAnnotationStoreSseConfig {
 	KeyArn: *string,
@@ -1318,10 +1318,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStoreStoreOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 &omicsannotationstore.OmicsAnnotationStoreStoreOptions {
-	TsvStoreOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.omicsAnnotationStore.OmicsAnnotationStoreStoreOptionsTsvStoreOptions,
+	TsvStoreOptions: github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3.omicsAnnotationStore.OmicsAnnotationStoreStoreOptionsTsvStoreOptions,
 }
 ```
 
@@ -1350,7 +1350,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStoreStoreOptionsTsvStoreOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 &omicsannotationstore.OmicsAnnotationStoreStoreOptionsTsvStoreOptions {
 	AnnotationType: *string,
@@ -1412,7 +1412,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStoreReferenceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 omicsannotationstore.NewOmicsAnnotationStoreReferenceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OmicsAnnotationStoreReferenceOutputReference
 ```
@@ -1690,7 +1690,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStoreSseConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 omicsannotationstore.NewOmicsAnnotationStoreSseConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OmicsAnnotationStoreSseConfigOutputReference
 ```
@@ -1997,7 +1997,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStoreStoreOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 omicsannotationstore.NewOmicsAnnotationStoreStoreOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OmicsAnnotationStoreStoreOptionsOutputReference
 ```
@@ -2288,7 +2288,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.omicsAnnotationStore.OmicsAnnotationStoreStoreOptionsTsvStoreOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/omicsannotationstore"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/omics/v3/omicsannotationstore"
 
 omicsannotationstore.NewOmicsAnnotationStoreStoreOptionsTsvStoreOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OmicsAnnotationStoreStoreOptionsTsvStoreOptionsOutputReference
 ```

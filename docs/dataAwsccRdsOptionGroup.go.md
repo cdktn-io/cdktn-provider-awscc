@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 dataawsccrdsoptiongroup.NewDataAwsccRdsOptionGroup(scope Construct, id *string, config DataAwsccRdsOptionGroupConfig) DataAwsccRdsOptionGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 dataawsccrdsoptiongroup.DataAwsccRdsOptionGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 dataawsccrdsoptiongroup.DataAwsccRdsOptionGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccrdsoptiongroup.DataAwsccRdsOptionGroup_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 dataawsccrdsoptiongroup.DataAwsccRdsOptionGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccrdsoptiongroup.DataAwsccRdsOptionGroup_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 dataawsccrdsoptiongroup.DataAwsccRdsOptionGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 &dataawsccrdsoptiongroup.DataAwsccRdsOptionGroupConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroupOptionConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 &dataawsccrdsoptiongroup.DataAwsccRdsOptionGroupOptionConfigurations {
 
@@ -822,7 +822,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiong
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroupOptionConfigurationsOptionSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 &dataawsccrdsoptiongroup.DataAwsccRdsOptionGroupOptionConfigurationsOptionSettings {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiong
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 &dataawsccrdsoptiongroup.DataAwsccRdsOptionGroupTags {
 
@@ -850,7 +850,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiong
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroupOptionConfigurationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 dataawsccrdsoptiongroup.NewDataAwsccRdsOptionGroupOptionConfigurationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRdsOptionGroupOptionConfigurationsList
 ```
@@ -999,7 +999,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroupOptionConfigurationsOptionSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 dataawsccrdsoptiongroup.NewDataAwsccRdsOptionGroupOptionConfigurationsOptionSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRdsOptionGroupOptionConfigurationsOptionSettingsList
 ```
@@ -1148,7 +1148,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroupOptionConfigurationsOptionSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 dataawsccrdsoptiongroup.NewDataAwsccRdsOptionGroupOptionConfigurationsOptionSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRdsOptionGroupOptionConfigurationsOptionSettingsOutputReference
 ```
@@ -1437,7 +1437,7 @@ func InternalValue() DataAwsccRdsOptionGroupOptionConfigurationsOptionSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroupOptionConfigurationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 dataawsccrdsoptiongroup.NewDataAwsccRdsOptionGroupOptionConfigurationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRdsOptionGroupOptionConfigurationsOutputReference
 ```
@@ -1770,7 +1770,7 @@ func InternalValue() DataAwsccRdsOptionGroupOptionConfigurations
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 dataawsccrdsoptiongroup.NewDataAwsccRdsOptionGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccRdsOptionGroupTagsList
 ```
@@ -1919,7 +1919,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsOptionGroup.DataAwsccRdsOptionGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccrdsoptiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/dataawsccrdsoptiongroup"
 
 dataawsccrdsoptiongroup.NewDataAwsccRdsOptionGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccRdsOptionGroupTagsOutputReference
 ```

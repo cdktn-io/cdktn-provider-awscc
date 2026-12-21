@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotFleetMetric.DataAwsccIotFleetMetric.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotfleetmetric"
 
 dataawscciotfleetmetric.NewDataAwsccIotFleetMetric(scope Construct, id *string, config DataAwsccIotFleetMetricConfig) DataAwsccIotFleetMetric
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotFleetMetric.DataAwsccIotFleetMetric.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotfleetmetric"
 
 dataawscciotfleetmetric.DataAwsccIotFleetMetric_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotFleetMetric.DataAwsccIotFleetMetric.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotfleetmetric"
 
 dataawscciotfleetmetric.DataAwsccIotFleetMetric_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotfleetmetric.DataAwsccIotFleetMetric_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotFleetMetric.DataAwsccIotFleetMetric.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotfleetmetric"
 
 dataawscciotfleetmetric.DataAwsccIotFleetMetric_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotfleetmetric.DataAwsccIotFleetMetric_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotFleetMetric.DataAwsccIotFleetMetric.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotfleetmetric"
 
 dataawscciotfleetmetric.DataAwsccIotFleetMetric_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -776,7 +776,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotFleetMetric.DataAwsccIotFleetMetricAggregationType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotfleetmetric"
 
 &dataawscciotfleetmetric.DataAwsccIotFleetMetricAggregationType {
 
@@ -789,7 +789,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetme
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotFleetMetric.DataAwsccIotFleetMetricConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotfleetmetric"
 
 &dataawscciotfleetmetric.DataAwsccIotFleetMetricConfig {
 	Connection: interface{},
@@ -910,7 +910,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotFleetMetric.DataAwsccIotFleetMetricTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotfleetmetric"
 
 &dataawscciotfleetmetric.DataAwsccIotFleetMetricTags {
 
@@ -925,7 +925,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetme
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotFleetMetric.DataAwsccIotFleetMetricAggregationTypeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotfleetmetric"
 
 dataawscciotfleetmetric.NewDataAwsccIotFleetMetricAggregationTypeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIotFleetMetricAggregationTypeOutputReference
 ```
@@ -1196,7 +1196,7 @@ func InternalValue() DataAwsccIotFleetMetricAggregationType
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotFleetMetric.DataAwsccIotFleetMetricTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotfleetmetric"
 
 dataawscciotfleetmetric.NewDataAwsccIotFleetMetricTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotFleetMetricTagsList
 ```
@@ -1345,7 +1345,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotFleetMetric.DataAwsccIotFleetMetricTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotfleetmetric"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotfleetmetric"
 
 dataawscciotfleetmetric.NewDataAwsccIotFleetMetricTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotFleetMetricTagsOutputReference
 ```

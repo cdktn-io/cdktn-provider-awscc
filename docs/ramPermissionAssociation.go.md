@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ramPermissionAssociation.RamPermissionAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/rampermissionassociation"
 
 rampermissionassociation.NewRamPermissionAssociation(scope Construct, id *string, config RamPermissionAssociationConfig) RamPermissionAssociation
 ```
@@ -442,7 +442,7 @@ func ResetReplace()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ramPermissionAssociation.RamPermissionAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/rampermissionassociation"
 
 rampermissionassociation.RamPermissionAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ramPermissionAssociation.RamPermissionAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/rampermissionassociation"
 
 rampermissionassociation.RamPermissionAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ rampermissionassociation.RamPermissionAssociation_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ramPermissionAssociation.RamPermissionAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/rampermissionassociation"
 
 rampermissionassociation.RamPermissionAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ rampermissionassociation.RamPermissionAssociation_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ramPermissionAssociation.RamPermissionAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/rampermissionassociation"
 
 rampermissionassociation.RamPermissionAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -874,7 +874,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ramPermissionAssociation.RamPermissionAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rampermissionassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/rampermissionassociation"
 
 &rampermissionassociation.RamPermissionAssociationConfig {
 	Connection: interface{},

@@ -250,60 +250,11 @@ export interface DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderReso
 }
 
 export function dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilitiesToTerraform(struct?: DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilities): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToTerraform(struct);
 }
-
 
 export function dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilitiesToHclTerraform(struct?: DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilities): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilitiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilities | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilities | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // leave_comments - computed: true, optional: false, required: false
-  public get leaveComments() {
-    return this.getBooleanAttribute('leave_comments');
-  }
-
-  // remediate_code - computed: true, optional: false, required: false
-  public get remediateCode() {
-    return this.getBooleanAttribute('remediate_code');
-  }
+  return dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToHclTerraform(struct);
 }
 export interface DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsRepository {
 }
@@ -373,60 +324,11 @@ export interface DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderReso
 }
 
 export function dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilitiesToTerraform(struct?: DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilities): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToTerraform(struct);
 }
-
 
 export function dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilitiesToHclTerraform(struct?: DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilities): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilitiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilities | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilities | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // leave_comments - computed: true, optional: false, required: false
-  public get leaveComments() {
-    return this.getBooleanAttribute('leave_comments');
-  }
-
-  // remediate_code - computed: true, optional: false, required: false
-  public get remediateCode() {
-    return this.getBooleanAttribute('remediate_code');
-  }
+  return dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToHclTerraform(struct);
 }
 export interface DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketRepository {
 }
@@ -747,60 +649,11 @@ export interface DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderReso
 }
 
 export function dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilitiesToTerraform(struct?: DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilities): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToTerraform(struct);
 }
-
 
 export function dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilitiesToHclTerraform(struct?: DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilities): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilitiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilities | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilities | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // leave_comments - computed: true, optional: false, required: false
-  public get leaveComments() {
-    return this.getBooleanAttribute('leave_comments');
-  }
-
-  // remediate_code - computed: true, optional: false, required: false
-  public get remediateCode() {
-    return this.getBooleanAttribute('remediate_code');
-  }
+  return dataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesToHclTerraform(struct);
 }
 export interface DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabRepository {
 }
@@ -913,7 +766,7 @@ export class DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResource
   }
 
   // azure_dev_ops_capabilities - computed: true, optional: false, required: false
-  private _azureDevOpsCapabilities = new DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesAzureDevOpsCapabilitiesOutputReference(this, "azure_dev_ops_capabilities");
+  private _azureDevOpsCapabilities = new DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesOutputReference(this, "azure_dev_ops_capabilities");
   public get azureDevOpsCapabilities() {
     return this._azureDevOpsCapabilities;
   }
@@ -925,7 +778,7 @@ export class DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResource
   }
 
   // bitbucket_capabilities - computed: true, optional: false, required: false
-  private _bitbucketCapabilities = new DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesBitbucketCapabilitiesOutputReference(this, "bitbucket_capabilities");
+  private _bitbucketCapabilities = new DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesOutputReference(this, "bitbucket_capabilities");
   public get bitbucketCapabilities() {
     return this._bitbucketCapabilities;
   }
@@ -961,7 +814,7 @@ export class DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResource
   }
 
   // git_lab_capabilities - computed: true, optional: false, required: false
-  private _gitLabCapabilities = new DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitLabCapabilitiesOutputReference(this, "git_lab_capabilities");
+  private _gitLabCapabilities = new DataAwsccSecurityagentAgentSpaceIntegratedResourcesProviderResourcesGitHubCapabilitiesOutputReference(this, "git_lab_capabilities");
   public get gitLabCapabilities() {
     return this._gitLabCapabilities;
   }

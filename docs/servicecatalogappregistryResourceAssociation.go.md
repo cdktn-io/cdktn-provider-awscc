@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogappregistryResourceAssociation.ServicecatalogappregistryResourceAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryresourceassociation"
 
 servicecatalogappregistryresourceassociation.NewServicecatalogappregistryResourceAssociation(scope Construct, id *string, config ServicecatalogappregistryResourceAssociationConfig) ServicecatalogappregistryResourceAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.servicecatalogappregistryResourceAssociation.ServicecatalogappregistryResourceAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryresourceassociation"
 
 servicecatalogappregistryresourceassociation.ServicecatalogappregistryResourceAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.servicecatalogappregistryResourceAssociation.ServicecatalogappregistryResourceAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryresourceassociation"
 
 servicecatalogappregistryresourceassociation.ServicecatalogappregistryResourceAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ servicecatalogappregistryresourceassociation.ServicecatalogappregistryResourceAs
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.servicecatalogappregistryResourceAssociation.ServicecatalogappregistryResourceAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryresourceassociation"
 
 servicecatalogappregistryresourceassociation.ServicecatalogappregistryResourceAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ servicecatalogappregistryresourceassociation.ServicecatalogappregistryResourceAs
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.servicecatalogappregistryResourceAssociation.ServicecatalogappregistryResourceAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryresourceassociation"
 
 servicecatalogappregistryresourceassociation.ServicecatalogappregistryResourceAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -823,7 +823,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.servicecatalogappregistryResourceAssociation.ServicecatalogappregistryResourceAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/servicecatalogappregistryresourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/servicecatalogappregistry/v3/servicecatalogappregistryresourceassociation"
 
 &servicecatalogappregistryresourceassociation.ServicecatalogappregistryResourceAssociationConfig {
 	Connection: interface{},

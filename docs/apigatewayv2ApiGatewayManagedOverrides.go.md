@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.NewApigatewayv2ApiGatewayManagedOverrides(scope Construct, id *string, config Apigatewayv2ApiGatewayManagedOverridesConfig) Apigatewayv2ApiGatewayManagedOverrides
 ```
@@ -495,7 +495,7 @@ func ResetStage()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverrides.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverrides_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverrides.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverrides_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverrides_Is
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverrides.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverrides_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverrides_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverrides.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverrides_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -894,7 +894,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 &apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverridesConfig {
 	Connection: interface{},
@@ -905,9 +905,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigate
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ApiId: *string,
-	Integration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesIntegration,
-	Route: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesRoute,
-	Stage: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStage,
+	Integration: github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesIntegration,
+	Route: github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesRoute,
+	Stage: github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStage,
 }
 ```
 
@@ -1060,7 +1060,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 &apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverridesIntegration {
 	Description: *string,
@@ -1148,7 +1148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesRoute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 &apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverridesRoute {
 	AuthorizationScopes: *[]*string,
@@ -1250,12 +1250,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 &apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverridesStage {
-	AccessLogSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageAccessLogSettings,
+	AccessLogSettings: github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageAccessLogSettings,
 	AutoDeploy: interface{},
-	DefaultRouteSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageDefaultRouteSettings,
+	DefaultRouteSettings: github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageDefaultRouteSettings,
 	Description: *string,
 	RouteSettings: interface{},
 	StageVariables: *map[string]*string,
@@ -1366,7 +1366,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageAccessLogSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 &apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverridesStageAccessLogSettings {
 	DestinationArn: *string,
@@ -1418,7 +1418,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageDefaultRouteSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 &apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverridesStageDefaultRouteSettings {
 	DetailedMetricsEnabled: interface{},
@@ -1484,7 +1484,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageRouteSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 &apigatewayv2apigatewaymanagedoverrides.Apigatewayv2ApiGatewayManagedOverridesStageRouteSettings {
 	DetailedMetricsEnabled: interface{},
@@ -1552,7 +1552,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesIntegrationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.NewApigatewayv2ApiGatewayManagedOverridesIntegrationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Apigatewayv2ApiGatewayManagedOverridesIntegrationOutputReference
 ```
@@ -1917,7 +1917,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesRouteOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.NewApigatewayv2ApiGatewayManagedOverridesRouteOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Apigatewayv2ApiGatewayManagedOverridesRouteOutputReference
 ```
@@ -2311,7 +2311,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageAccessLogSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.NewApigatewayv2ApiGatewayManagedOverridesStageAccessLogSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Apigatewayv2ApiGatewayManagedOverridesStageAccessLogSettingsOutputReference
 ```
@@ -2618,7 +2618,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageDefaultRouteSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.NewApigatewayv2ApiGatewayManagedOverridesStageDefaultRouteSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Apigatewayv2ApiGatewayManagedOverridesStageDefaultRouteSettingsOutputReference
 ```
@@ -2954,7 +2954,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.NewApigatewayv2ApiGatewayManagedOverridesStageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Apigatewayv2ApiGatewayManagedOverridesStageOutputReference
 ```
@@ -3416,7 +3416,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageRouteSettingsMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.NewApigatewayv2ApiGatewayManagedOverridesStageRouteSettingsMap(terraformResource IInterpolatingParent, terraformAttribute *string) Apigatewayv2ApiGatewayManagedOverridesStageRouteSettingsMap
 ```
@@ -3563,7 +3563,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2ApiGatewayManagedOverrides.Apigatewayv2ApiGatewayManagedOverridesStageRouteSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apigatewayv2apigatewaymanagedoverrides"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apigatewayv2/v3/apigatewayv2apigatewaymanagedoverrides"
 
 apigatewayv2apigatewaymanagedoverrides.NewApigatewayv2ApiGatewayManagedOverridesStageRouteSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) Apigatewayv2ApiGatewayManagedOverridesStageRouteSettingsOutputReference
 ```

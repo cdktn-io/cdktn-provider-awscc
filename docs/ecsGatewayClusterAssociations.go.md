@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGatewayClusterAssociations.EcsGatewayClusterAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgatewayclusterassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgatewayclusterassociations"
 
 ecsgatewayclusterassociations.NewEcsGatewayClusterAssociations(scope Construct, id *string, config EcsGatewayClusterAssociationsConfig) EcsGatewayClusterAssociations
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecsGatewayClusterAssociations.EcsGatewayClusterAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgatewayclusterassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgatewayclusterassociations"
 
 ecsgatewayclusterassociations.EcsGatewayClusterAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecsGatewayClusterAssociations.EcsGatewayClusterAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgatewayclusterassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgatewayclusterassociations"
 
 ecsgatewayclusterassociations.EcsGatewayClusterAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ ecsgatewayclusterassociations.EcsGatewayClusterAssociations_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecsGatewayClusterAssociations.EcsGatewayClusterAssociations.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgatewayclusterassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgatewayclusterassociations"
 
 ecsgatewayclusterassociations.EcsGatewayClusterAssociations_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ecsgatewayclusterassociations.EcsGatewayClusterAssociations_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecsGatewayClusterAssociations.EcsGatewayClusterAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgatewayclusterassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgatewayclusterassociations"
 
 ecsgatewayclusterassociations.EcsGatewayClusterAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -812,7 +812,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsGatewayClusterAssociations.EcsGatewayClusterAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgatewayclusterassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgatewayclusterassociations"
 
 &ecsgatewayclusterassociations.EcsGatewayClusterAssociationsConfig {
 	Connection: interface{},

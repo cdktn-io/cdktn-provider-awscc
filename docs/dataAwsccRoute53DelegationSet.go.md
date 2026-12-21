@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53DelegationSet.DataAwsccRoute53DelegationSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53delegationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53delegationset"
 
 dataawsccroute53delegationset.NewDataAwsccRoute53DelegationSet(scope Construct, id *string, config DataAwsccRoute53DelegationSetConfig) DataAwsccRoute53DelegationSet
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53DelegationSet.DataAwsccRoute53DelegationSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53delegationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53delegationset"
 
 dataawsccroute53delegationset.DataAwsccRoute53DelegationSet_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53DelegationSet.DataAwsccRoute53DelegationSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53delegationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53delegationset"
 
 dataawsccroute53delegationset.DataAwsccRoute53DelegationSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53delegationset.DataAwsccRoute53DelegationSet_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53DelegationSet.DataAwsccRoute53DelegationSet.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53delegationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53delegationset"
 
 dataawsccroute53delegationset.DataAwsccRoute53DelegationSet_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53delegationset.DataAwsccRoute53DelegationSet_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53DelegationSet.DataAwsccRoute53DelegationSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53delegationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53delegationset"
 
 dataawsccroute53delegationset.DataAwsccRoute53DelegationSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53DelegationSet.DataAwsccRoute53DelegationSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53delegationset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53delegationset"
 
 &dataawsccroute53delegationset.DataAwsccRoute53DelegationSetConfig {
 	Connection: interface{},

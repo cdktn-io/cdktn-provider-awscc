@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudformationHookTypeConfigs.DataAwsccCloudformationHookTypeConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhooktypeconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhooktypeconfigs"
 
 dataawscccloudformationhooktypeconfigs.NewDataAwsccCloudformationHookTypeConfigs(scope Construct, id *string, config DataAwsccCloudformationHookTypeConfigsConfig) DataAwsccCloudformationHookTypeConfigs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudformationHookTypeConfigs.DataAwsccCloudformationHookTypeConfigs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhooktypeconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhooktypeconfigs"
 
 dataawscccloudformationhooktypeconfigs.DataAwsccCloudformationHookTypeConfigs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudformationHookTypeConfigs.DataAwsccCloudformationHookTypeConfigs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhooktypeconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhooktypeconfigs"
 
 dataawscccloudformationhooktypeconfigs.DataAwsccCloudformationHookTypeConfigs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudformationhooktypeconfigs.DataAwsccCloudformationHookTypeConfigs_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudformationHookTypeConfigs.DataAwsccCloudformationHookTypeConfigs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhooktypeconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhooktypeconfigs"
 
 dataawscccloudformationhooktypeconfigs.DataAwsccCloudformationHookTypeConfigs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudformationhooktypeconfigs.DataAwsccCloudformationHookTypeConfigs_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudformationHookTypeConfigs.DataAwsccCloudformationHookTypeConfigs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhooktypeconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhooktypeconfigs"
 
 dataawscccloudformationhooktypeconfigs.DataAwsccCloudformationHookTypeConfigs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudformationHookTypeConfigs.DataAwsccCloudformationHookTypeConfigsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudformationhooktypeconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/dataawscccloudformationhooktypeconfigs"
 
 &dataawscccloudformationhooktypeconfigs.DataAwsccCloudformationHookTypeConfigsConfig {
 	Connection: interface{},

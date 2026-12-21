@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLogsQueryDefinition.DataAwsccLogsQueryDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsquerydefinition"
 
 dataawscclogsquerydefinition.NewDataAwsccLogsQueryDefinition(scope Construct, id *string, config DataAwsccLogsQueryDefinitionConfig) DataAwsccLogsQueryDefinition
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLogsQueryDefinition.DataAwsccLogsQueryDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsquerydefinition"
 
 dataawscclogsquerydefinition.DataAwsccLogsQueryDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLogsQueryDefinition.DataAwsccLogsQueryDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsquerydefinition"
 
 dataawscclogsquerydefinition.DataAwsccLogsQueryDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclogsquerydefinition.DataAwsccLogsQueryDefinition_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLogsQueryDefinition.DataAwsccLogsQueryDefinition.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsquerydefinition"
 
 dataawscclogsquerydefinition.DataAwsccLogsQueryDefinition_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclogsquerydefinition.DataAwsccLogsQueryDefinition_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLogsQueryDefinition.DataAwsccLogsQueryDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsquerydefinition"
 
 dataawscclogsquerydefinition.DataAwsccLogsQueryDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLogsQueryDefinition.DataAwsccLogsQueryDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsquerydefinition"
 
 &dataawscclogsquerydefinition.DataAwsccLogsQueryDefinitionConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLogsQueryDefinition.DataAwsccLogsQueryDefinitionParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsquerydefinition"
 
 &dataawscclogsquerydefinition.DataAwsccLogsQueryDefinitionParameters {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsqueryd
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLogsQueryDefinition.DataAwsccLogsQueryDefinitionParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsquerydefinition"
 
 dataawscclogsquerydefinition.NewDataAwsccLogsQueryDefinitionParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccLogsQueryDefinitionParametersList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLogsQueryDefinition.DataAwsccLogsQueryDefinitionParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclogsquerydefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/logs/v3/dataawscclogsquerydefinition"
 
 dataawscclogsquerydefinition.NewDataAwsccLogsQueryDefinitionParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccLogsQueryDefinitionParametersOutputReference
 ```

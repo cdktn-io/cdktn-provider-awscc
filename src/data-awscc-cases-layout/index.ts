@@ -292,267 +292,41 @@ export interface DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupField
 }
 
 export function dataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsToTerraform(struct?: DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupFields): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsToTerraform(struct);
 }
-
 
 export function dataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsToHclTerraform(struct?: DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupFields): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupFields | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupFields | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-}
-
-export class DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsOutputReference {
-    return new DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsToHclTerraform(struct);
 }
 export interface DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroup {
 }
 
 export function dataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupToTerraform(struct?: DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroup): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupToTerraform(struct);
 }
-
 
 export function dataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupToHclTerraform(struct?: DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroup): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroup | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroup | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // fields - computed: true, optional: false, required: false
-  private _fields = new DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsList(this, "fields", false);
-  public get fields() {
-    return this._fields;
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupToHclTerraform(struct);
 }
 export interface DataAwsccCasesLayoutContentBasicTopPanelSections {
 }
 
 export function dataAwsccCasesLayoutContentBasicTopPanelSectionsToTerraform(struct?: DataAwsccCasesLayoutContentBasicTopPanelSections): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCasesLayoutContentBasicMoreInfoSectionsToTerraform(struct);
 }
-
 
 export function dataAwsccCasesLayoutContentBasicTopPanelSectionsToHclTerraform(struct?: DataAwsccCasesLayoutContentBasicTopPanelSections): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCasesLayoutContentBasicTopPanelSectionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCasesLayoutContentBasicTopPanelSections | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCasesLayoutContentBasicTopPanelSections | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // field_group - computed: true, optional: false, required: false
-  private _fieldGroup = new DataAwsccCasesLayoutContentBasicTopPanelSectionsFieldGroupOutputReference(this, "field_group");
-  public get fieldGroup() {
-    return this._fieldGroup;
-  }
-}
-
-export class DataAwsccCasesLayoutContentBasicTopPanelSectionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCasesLayoutContentBasicTopPanelSectionsOutputReference {
-    return new DataAwsccCasesLayoutContentBasicTopPanelSectionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCasesLayoutContentBasicMoreInfoSectionsToHclTerraform(struct);
 }
 export interface DataAwsccCasesLayoutContentBasicTopPanel {
 }
 
 export function dataAwsccCasesLayoutContentBasicTopPanelToTerraform(struct?: DataAwsccCasesLayoutContentBasicTopPanel): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCasesLayoutContentBasicMoreInfoToTerraform(struct);
 }
-
 
 export function dataAwsccCasesLayoutContentBasicTopPanelToHclTerraform(struct?: DataAwsccCasesLayoutContentBasicTopPanel): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCasesLayoutContentBasicTopPanelOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCasesLayoutContentBasicTopPanel | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCasesLayoutContentBasicTopPanel | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // sections - computed: true, optional: false, required: false
-  private _sections = new DataAwsccCasesLayoutContentBasicTopPanelSectionsList(this, "sections", false);
-  public get sections() {
-    return this._sections;
-  }
+  return dataAwsccCasesLayoutContentBasicMoreInfoToHclTerraform(struct);
 }
 export interface DataAwsccCasesLayoutContentBasic {
 }
@@ -610,7 +384,7 @@ export class DataAwsccCasesLayoutContentBasicOutputReference extends cdktn.Compl
   }
 
   // top_panel - computed: true, optional: false, required: false
-  private _topPanel = new DataAwsccCasesLayoutContentBasicTopPanelOutputReference(this, "top_panel");
+  private _topPanel = new DataAwsccCasesLayoutContentBasicMoreInfoOutputReference(this, "top_panel");
   public get topPanel() {
     return this._topPanel;
   }

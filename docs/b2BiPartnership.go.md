@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnership.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnership(scope Construct, id *string, config B2BiPartnershipConfig) B2BiPartnership
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnership.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.B2BiPartnership_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnership.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.B2BiPartnership_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ b2bipartnership.B2BiPartnership_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnership.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.B2BiPartnership_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ b2bipartnership.B2BiPartnership_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnership.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.B2BiPartnership_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -991,11 +991,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptions {
-	InboundEdi: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdi,
-	OutboundEdi: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdi,
+	InboundEdi: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdi,
+	OutboundEdi: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdi,
 }
 ```
 
@@ -1037,10 +1037,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdi.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptionsInboundEdi {
-	X12: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdiX12,
+	X12: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdiX12,
 }
 ```
 
@@ -1069,10 +1069,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdiX12.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptionsInboundEdiX12 {
-	AcknowledgmentOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdiX12AcknowledgmentOptions,
+	AcknowledgmentOptions: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdiX12AcknowledgmentOptions,
 }
 ```
 
@@ -1101,7 +1101,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdiX12AcknowledgmentOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptionsInboundEdiX12AcknowledgmentOptions {
 	FunctionalAcknowledgment: *string,
@@ -1147,10 +1147,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdi.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptionsOutboundEdi {
-	X12: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12,
+	X12: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12,
 }
 ```
 
@@ -1179,11 +1179,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12 {
-	Common: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12Common,
-	WrapOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12WrapOptions,
+	Common: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12Common,
+	WrapOptions: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12WrapOptions,
 }
 ```
 
@@ -1225,14 +1225,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12Common.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12Common {
-	ControlNumbers: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonControlNumbers,
-	Delimiters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonDelimiters,
-	FunctionalGroupHeaders: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonFunctionalGroupHeaders,
+	ControlNumbers: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonControlNumbers,
+	Delimiters: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonDelimiters,
+	FunctionalGroupHeaders: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonFunctionalGroupHeaders,
 	Gs05TimeFormat: *string,
-	InterchangeControlHeaders: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonInterchangeControlHeaders,
+	InterchangeControlHeaders: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonInterchangeControlHeaders,
 	ValidateEdi: interface{},
 }
 ```
@@ -1327,7 +1327,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonControlNumbers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonControlNumbers {
 	StartingFunctionalGroupControlNumber: *f64,
@@ -1387,7 +1387,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonDelimiters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonDelimiters {
 	ComponentSeparator: *string,
@@ -1447,7 +1447,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonFunctionalGroupHeaders.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonFunctionalGroupHeaders {
 	ApplicationReceiverCode: *string,
@@ -1507,7 +1507,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonInterchangeControlHeaders.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonInterchangeControlHeaders {
 	AcknowledgmentRequestedCode: *string,
@@ -1623,7 +1623,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12WrapOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12WrapOptions {
 	LineLength: *f64,
@@ -1683,7 +1683,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipConfig {
 	Connection: interface{},
@@ -1697,7 +1697,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
 	Email: *string,
 	Name: *string,
 	ProfileId: *string,
-	CapabilityOptions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.b2BiPartnership.B2BiPartnershipCapabilityOptions,
+	CapabilityOptions: github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3.b2BiPartnership.B2BiPartnershipCapabilityOptions,
 	Phone: *string,
 	Tags: interface{},
 }
@@ -1883,7 +1883,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 &b2bipartnership.B2BiPartnershipTags {
 	Key: *string,
@@ -1931,7 +1931,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdiOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsInboundEdiOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsInboundEdiOutputReference
 ```
@@ -2222,7 +2222,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdiX12AcknowledgmentOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsInboundEdiX12AcknowledgmentOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsInboundEdiX12AcknowledgmentOptionsOutputReference
 ```
@@ -2529,7 +2529,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsInboundEdiX12OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsInboundEdiX12OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsInboundEdiX12OutputReference
 ```
@@ -2820,7 +2820,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsOutboundEdiOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsOutboundEdiOutputReference
 ```
@@ -3111,7 +3111,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonControlNumbersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsOutboundEdiX12CommonControlNumbersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonControlNumbersOutputReference
 ```
@@ -3447,7 +3447,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonDelimitersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsOutboundEdiX12CommonDelimitersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonDelimitersOutputReference
 ```
@@ -3783,7 +3783,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonFunctionalGroupHeadersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsOutboundEdiX12CommonFunctionalGroupHeadersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonFunctionalGroupHeadersOutputReference
 ```
@@ -4119,7 +4119,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonInterchangeControlHeadersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsOutboundEdiX12CommonInterchangeControlHeadersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonInterchangeControlHeadersOutputReference
 ```
@@ -4571,7 +4571,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsOutboundEdiX12CommonOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsOutboundEdiX12CommonOutputReference
 ```
@@ -5046,7 +5046,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsOutboundEdiX12OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsOutboundEdiX12OutputReference
 ```
@@ -5379,7 +5379,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutboundEdiX12WrapOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsOutboundEdiX12WrapOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsOutboundEdiX12WrapOptionsOutputReference
 ```
@@ -5715,7 +5715,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipCapabilityOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipCapabilityOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) B2BiPartnershipCapabilityOptionsOutputReference
 ```
@@ -6048,7 +6048,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) B2BiPartnershipTagsList
 ```
@@ -6208,7 +6208,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiPartnership.B2BiPartnershipTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/b2bipartnership"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/b2bipartnership"
 
 b2bipartnership.NewB2BiPartnershipTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) B2BiPartnershipTagsOutputReference
 ```

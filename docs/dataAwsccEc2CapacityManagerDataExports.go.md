@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2CapacityManagerDataExports.DataAwsccEc2CapacityManagerDataExports.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacitymanagerdataexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacitymanagerdataexports"
 
 dataawsccec2capacitymanagerdataexports.NewDataAwsccEc2CapacityManagerDataExports(scope Construct, id *string, config DataAwsccEc2CapacityManagerDataExportsConfig) DataAwsccEc2CapacityManagerDataExports
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2CapacityManagerDataExports.DataAwsccEc2CapacityManagerDataExports.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacitymanagerdataexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacitymanagerdataexports"
 
 dataawsccec2capacitymanagerdataexports.DataAwsccEc2CapacityManagerDataExports_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2CapacityManagerDataExports.DataAwsccEc2CapacityManagerDataExports.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacitymanagerdataexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacitymanagerdataexports"
 
 dataawsccec2capacitymanagerdataexports.DataAwsccEc2CapacityManagerDataExports_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2capacitymanagerdataexports.DataAwsccEc2CapacityManagerDataExports_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2CapacityManagerDataExports.DataAwsccEc2CapacityManagerDataExports.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacitymanagerdataexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacitymanagerdataexports"
 
 dataawsccec2capacitymanagerdataexports.DataAwsccEc2CapacityManagerDataExports_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2capacitymanagerdataexports.DataAwsccEc2CapacityManagerDataExports_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2CapacityManagerDataExports.DataAwsccEc2CapacityManagerDataExports.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacitymanagerdataexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacitymanagerdataexports"
 
 dataawsccec2capacitymanagerdataexports.DataAwsccEc2CapacityManagerDataExports_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2CapacityManagerDataExports.DataAwsccEc2CapacityManagerDataExportsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2capacitymanagerdataexports"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2capacitymanagerdataexports"
 
 &dataawsccec2capacitymanagerdataexports.DataAwsccEc2CapacityManagerDataExportsConfig {
 	Connection: interface{},

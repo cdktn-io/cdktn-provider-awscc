@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerImageVersion.SagemakerImageVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerimageversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerimageversion"
 
 sagemakerimageversion.NewSagemakerImageVersion(scope Construct, id *string, config SagemakerImageVersionConfig) SagemakerImageVersion
 ```
@@ -498,7 +498,7 @@ func ResetVendorGuidance()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerImageVersion.SagemakerImageVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerimageversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerimageversion"
 
 sagemakerimageversion.SagemakerImageVersion_IsConstruct(x interface{}) *bool
 ```
@@ -530,7 +530,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerImageVersion.SagemakerImageVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerimageversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerimageversion"
 
 sagemakerimageversion.SagemakerImageVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -544,7 +544,7 @@ sagemakerimageversion.SagemakerImageVersion_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerImageVersion.SagemakerImageVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerimageversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerimageversion"
 
 sagemakerimageversion.SagemakerImageVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -558,7 +558,7 @@ sagemakerimageversion.SagemakerImageVersion_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerImageVersion.SagemakerImageVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerimageversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerimageversion"
 
 sagemakerimageversion.SagemakerImageVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1084,7 +1084,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerImageVersion.SagemakerImageVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerimageversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerimageversion"
 
 &sagemakerimageversion.SagemakerImageVersionConfig {
 	Connection: interface{},

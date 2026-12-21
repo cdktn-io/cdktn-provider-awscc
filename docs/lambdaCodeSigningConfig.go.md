@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 lambdacodesigningconfig.NewLambdaCodeSigningConfig(scope Construct, id *string, config LambdaCodeSigningConfigConfig) LambdaCodeSigningConfig
 ```
@@ -495,7 +495,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 lambdacodesigningconfig.LambdaCodeSigningConfig_IsConstruct(x interface{}) *bool
 ```
@@ -527,7 +527,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 lambdacodesigningconfig.LambdaCodeSigningConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ lambdacodesigningconfig.LambdaCodeSigningConfig_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 lambdacodesigningconfig.LambdaCodeSigningConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ lambdacodesigningconfig.LambdaCodeSigningConfig_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 lambdacodesigningconfig.LambdaCodeSigningConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -905,7 +905,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfigAllowedPublishers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 &lambdacodesigningconfig.LambdaCodeSigningConfigAllowedPublishers {
 	SigningProfileVersionArns: *[]*string,
@@ -939,7 +939,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfigCodeSigningPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 &lambdacodesigningconfig.LambdaCodeSigningConfigCodeSigningPolicies {
 	UntrustedArtifactOnDeployment: *string,
@@ -973,7 +973,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 &lambdacodesigningconfig.LambdaCodeSigningConfigConfig {
 	Connection: interface{},
@@ -983,8 +983,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningco
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	AllowedPublishers: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaCodeSigningConfig.LambdaCodeSigningConfigAllowedPublishers,
-	CodeSigningPolicies: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lambdaCodeSigningConfig.LambdaCodeSigningConfigCodeSigningPolicies,
+	AllowedPublishers: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaCodeSigningConfig.LambdaCodeSigningConfigAllowedPublishers,
+	CodeSigningPolicies: github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3.lambdaCodeSigningConfig.LambdaCodeSigningConfigCodeSigningPolicies,
 	Description: *string,
 	Tags: interface{},
 }
@@ -1139,7 +1139,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfigTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 &lambdacodesigningconfig.LambdaCodeSigningConfigTags {
 	Key: *string,
@@ -1195,7 +1195,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfigAllowedPublishersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 lambdacodesigningconfig.NewLambdaCodeSigningConfigAllowedPublishersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaCodeSigningConfigAllowedPublishersOutputReference
 ```
@@ -1466,7 +1466,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfigCodeSigningPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 lambdacodesigningconfig.NewLambdaCodeSigningConfigCodeSigningPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdaCodeSigningConfigCodeSigningPoliciesOutputReference
 ```
@@ -1744,7 +1744,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfigTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 lambdacodesigningconfig.NewLambdaCodeSigningConfigTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdaCodeSigningConfigTagsList
 ```
@@ -1904,7 +1904,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaCodeSigningConfig.LambdaCodeSigningConfigTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdacodesigningconfig"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdacodesigningconfig"
 
 lambdacodesigningconfig.NewLambdaCodeSigningConfigTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdaCodeSigningConfigTagsOutputReference
 ```

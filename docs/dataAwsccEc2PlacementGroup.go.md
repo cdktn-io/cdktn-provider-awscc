@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2PlacementGroup.DataAwsccEc2PlacementGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2placementgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2placementgroup"
 
 dataawsccec2placementgroup.NewDataAwsccEc2PlacementGroup(scope Construct, id *string, config DataAwsccEc2PlacementGroupConfig) DataAwsccEc2PlacementGroup
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEc2PlacementGroup.DataAwsccEc2PlacementGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2placementgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2placementgroup"
 
 dataawsccec2placementgroup.DataAwsccEc2PlacementGroup_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEc2PlacementGroup.DataAwsccEc2PlacementGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2placementgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2placementgroup"
 
 dataawsccec2placementgroup.DataAwsccEc2PlacementGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccec2placementgroup.DataAwsccEc2PlacementGroup_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEc2PlacementGroup.DataAwsccEc2PlacementGroup.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2placementgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2placementgroup"
 
 dataawsccec2placementgroup.DataAwsccEc2PlacementGroup_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccec2placementgroup.DataAwsccEc2PlacementGroup_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEc2PlacementGroup.DataAwsccEc2PlacementGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2placementgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2placementgroup"
 
 dataawsccec2placementgroup.DataAwsccEc2PlacementGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2PlacementGroup.DataAwsccEc2PlacementGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2placementgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2placementgroup"
 
 &dataawsccec2placementgroup.DataAwsccEc2PlacementGroupConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEc2PlacementGroup.DataAwsccEc2PlacementGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2placementgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2placementgroup"
 
 &dataawsccec2placementgroup.DataAwsccEc2PlacementGroupTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2placeme
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2PlacementGroup.DataAwsccEc2PlacementGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2placementgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2placementgroup"
 
 dataawsccec2placementgroup.NewDataAwsccEc2PlacementGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEc2PlacementGroupTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2PlacementGroup.DataAwsccEc2PlacementGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccec2placementgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/dataawsccec2placementgroup"
 
 dataawsccec2placementgroup.NewDataAwsccEc2PlacementGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEc2PlacementGroupTagsOutputReference
 ```

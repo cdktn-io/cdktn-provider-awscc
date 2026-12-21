@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLenses.DataAwsccS3TablesStorageLenses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesstoragelenses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablesstoragelenses"
 
 dataawsccs3tablesstoragelenses.NewDataAwsccS3TablesStorageLenses(scope Construct, id *string, config DataAwsccS3TablesStorageLensesConfig) DataAwsccS3TablesStorageLenses
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLenses.DataAwsccS3TablesStorageLenses.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesstoragelenses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablesstoragelenses"
 
 dataawsccs3tablesstoragelenses.DataAwsccS3TablesStorageLenses_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLenses.DataAwsccS3TablesStorageLenses.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesstoragelenses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablesstoragelenses"
 
 dataawsccs3tablesstoragelenses.DataAwsccS3TablesStorageLenses_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccs3tablesstoragelenses.DataAwsccS3TablesStorageLenses_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLenses.DataAwsccS3TablesStorageLenses.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesstoragelenses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablesstoragelenses"
 
 dataawsccs3tablesstoragelenses.DataAwsccS3TablesStorageLenses_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccs3tablesstoragelenses.DataAwsccS3TablesStorageLenses_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLenses.DataAwsccS3TablesStorageLenses.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesstoragelenses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablesstoragelenses"
 
 dataawsccs3tablesstoragelenses.DataAwsccS3TablesStorageLenses_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLenses.DataAwsccS3TablesStorageLensesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccs3tablesstoragelenses"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3tables/v3/dataawsccs3tablesstoragelenses"
 
 &dataawsccs3tablesstoragelenses.DataAwsccS3TablesStorageLensesConfig {
 	Connection: interface{},

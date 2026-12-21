@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDrsSourceNetwork.DataAwsccDrsSourceNetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrssourcenetwork"
 
 dataawsccdrssourcenetwork.NewDataAwsccDrsSourceNetwork(scope Construct, id *string, config DataAwsccDrsSourceNetworkConfig) DataAwsccDrsSourceNetwork
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDrsSourceNetwork.DataAwsccDrsSourceNetwork.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrssourcenetwork"
 
 dataawsccdrssourcenetwork.DataAwsccDrsSourceNetwork_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDrsSourceNetwork.DataAwsccDrsSourceNetwork.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrssourcenetwork"
 
 dataawsccdrssourcenetwork.DataAwsccDrsSourceNetwork_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdrssourcenetwork.DataAwsccDrsSourceNetwork_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDrsSourceNetwork.DataAwsccDrsSourceNetwork.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrssourcenetwork"
 
 dataawsccdrssourcenetwork.DataAwsccDrsSourceNetwork_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdrssourcenetwork.DataAwsccDrsSourceNetwork_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDrsSourceNetwork.DataAwsccDrsSourceNetwork.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrssourcenetwork"
 
 dataawsccdrssourcenetwork.DataAwsccDrsSourceNetwork_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDrsSourceNetwork.DataAwsccDrsSourceNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrssourcenetwork"
 
 &dataawsccdrssourcenetwork.DataAwsccDrsSourceNetworkConfig {
 	Connection: interface{},
@@ -809,7 +809,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDrsSourceNetwork.DataAwsccDrsSourceNetworkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrssourcenetwork"
 
 &dataawsccdrssourcenetwork.DataAwsccDrsSourceNetworkTags {
 
@@ -824,7 +824,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrssourcen
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDrsSourceNetwork.DataAwsccDrsSourceNetworkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrssourcenetwork"
 
 dataawsccdrssourcenetwork.NewDataAwsccDrsSourceNetworkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccDrsSourceNetworkTagsList
 ```
@@ -973,7 +973,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDrsSourceNetwork.DataAwsccDrsSourceNetworkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdrssourcenetwork"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/dataawsccdrssourcenetwork"
 
 dataawsccdrssourcenetwork.NewDataAwsccDrsSourceNetworkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccDrsSourceNetworkTagsOutputReference
 ```

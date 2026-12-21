@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWickrNetworks.DataAwsccWickrNetworks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwickrnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/dataawsccwickrnetworks"
 
 dataawsccwickrnetworks.NewDataAwsccWickrNetworks(scope Construct, id *string, config DataAwsccWickrNetworksConfig) DataAwsccWickrNetworks
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWickrNetworks.DataAwsccWickrNetworks.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwickrnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/dataawsccwickrnetworks"
 
 dataawsccwickrnetworks.DataAwsccWickrNetworks_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWickrNetworks.DataAwsccWickrNetworks.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwickrnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/dataawsccwickrnetworks"
 
 dataawsccwickrnetworks.DataAwsccWickrNetworks_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccwickrnetworks.DataAwsccWickrNetworks_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWickrNetworks.DataAwsccWickrNetworks.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwickrnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/dataawsccwickrnetworks"
 
 dataawsccwickrnetworks.DataAwsccWickrNetworks_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccwickrnetworks.DataAwsccWickrNetworks_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWickrNetworks.DataAwsccWickrNetworks.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwickrnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/dataawsccwickrnetworks"
 
 dataawsccwickrnetworks.DataAwsccWickrNetworks_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWickrNetworks.DataAwsccWickrNetworksConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwickrnetworks"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wickr/v3/dataawsccwickrnetworks"
 
 &dataawsccwickrnetworks.DataAwsccWickrNetworksConfig {
 	Connection: interface{},

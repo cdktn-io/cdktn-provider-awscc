@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftBuild.GameliftBuild.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftbuild"
 
 gameliftbuild.NewGameliftBuild(scope Construct, id *string, config GameliftBuildConfig) GameliftBuild
 ```
@@ -503,7 +503,7 @@ func ResetVersion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.gameliftBuild.GameliftBuild.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftbuild"
 
 gameliftbuild.GameliftBuild_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.gameliftBuild.GameliftBuild.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftbuild"
 
 gameliftbuild.GameliftBuild_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ gameliftbuild.GameliftBuild_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.gameliftBuild.GameliftBuild.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftbuild"
 
 gameliftbuild.GameliftBuild_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ gameliftbuild.GameliftBuild_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.gameliftBuild.GameliftBuild.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftbuild"
 
 gameliftbuild.GameliftBuild_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -957,7 +957,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftBuild.GameliftBuildConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftbuild"
 
 &gameliftbuild.GameliftBuildConfig {
 	Connection: interface{},
@@ -970,7 +970,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
 	Name: *string,
 	OperatingSystem: *string,
 	ServerSdkVersion: *string,
-	StorageLocation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftBuild.GameliftBuildStorageLocation,
+	StorageLocation: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftBuild.GameliftBuildStorageLocation,
 	Tags: interface{},
 	Version: *string,
 }
@@ -1161,7 +1161,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftBuild.GameliftBuildStorageLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftbuild"
 
 &gameliftbuild.GameliftBuildStorageLocation {
 	Bucket: *string,
@@ -1245,7 +1245,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftBuild.GameliftBuildTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftbuild"
 
 &gameliftbuild.GameliftBuildTags {
 	Key: *string,
@@ -1299,7 +1299,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftBuild.GameliftBuildStorageLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftbuild"
 
 gameliftbuild.NewGameliftBuildStorageLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftBuildStorageLocationOutputReference
 ```
@@ -1664,7 +1664,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftBuild.GameliftBuildTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftbuild"
 
 gameliftbuild.NewGameliftBuildTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftBuildTagsList
 ```
@@ -1824,7 +1824,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftBuild.GameliftBuildTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftbuild"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftbuild"
 
 gameliftbuild.NewGameliftBuildTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftBuildTagsOutputReference
 ```

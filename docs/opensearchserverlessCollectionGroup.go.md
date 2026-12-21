@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollectiongroup"
 
 opensearchserverlesscollectiongroup.NewOpensearchserverlessCollectionGroup(scope Construct, id *string, config OpensearchserverlessCollectionGroupConfig) OpensearchserverlessCollectionGroup
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollectiongroup"
 
 opensearchserverlesscollectiongroup.OpensearchserverlessCollectionGroup_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollectiongroup"
 
 opensearchserverlesscollectiongroup.OpensearchserverlessCollectionGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ opensearchserverlesscollectiongroup.OpensearchserverlessCollectionGroup_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollectiongroup"
 
 opensearchserverlesscollectiongroup.OpensearchserverlessCollectionGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ opensearchserverlesscollectiongroup.OpensearchserverlessCollectionGroup_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollectiongroup"
 
 opensearchserverlesscollectiongroup.OpensearchserverlessCollectionGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -943,7 +943,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroupCapacityLimits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollectiongroup"
 
 &opensearchserverlesscollectiongroup.OpensearchserverlessCollectionGroupCapacityLimits {
 	MaxIndexingCapacityInOcu: *f64,
@@ -1025,7 +1025,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollectiongroup"
 
 &opensearchserverlesscollectiongroup.OpensearchserverlessCollectionGroupConfig {
 	Connection: interface{},
@@ -1037,7 +1037,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverles
 	Provisioners: *[]interface{},
 	Name: *string,
 	StandbyReplicas: *string,
-	CapacityLimits: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroupCapacityLimits,
+	CapacityLimits: github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroupCapacityLimits,
 	Description: *string,
 	Generation: *string,
 	Tags: interface{},
@@ -1221,7 +1221,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollectiongroup"
 
 &opensearchserverlesscollectiongroup.OpensearchserverlessCollectionGroupTags {
 	Key: *string,
@@ -1273,7 +1273,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroupCapacityLimitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollectiongroup"
 
 opensearchserverlesscollectiongroup.NewOpensearchserverlessCollectionGroupCapacityLimitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OpensearchserverlessCollectionGroupCapacityLimitsOutputReference
 ```
@@ -1638,7 +1638,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollectiongroup"
 
 opensearchserverlesscollectiongroup.NewOpensearchserverlessCollectionGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OpensearchserverlessCollectionGroupTagsList
 ```
@@ -1798,7 +1798,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserverlessCollectionGroup.OpensearchserverlessCollectionGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opensearchserverlesscollectiongroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opensearchserverless/v3/opensearchserverlesscollectiongroup"
 
 opensearchserverlesscollectiongroup.NewOpensearchserverlessCollectionGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OpensearchserverlessCollectionGroupTagsOutputReference
 ```

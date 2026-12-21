@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContact.DataAwsccNotificationscontactsEmailContact.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationscontactsemailcontact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notificationscontacts/v3/dataawsccnotificationscontactsemailcontact"
 
 dataawsccnotificationscontactsemailcontact.NewDataAwsccNotificationscontactsEmailContact(scope Construct, id *string, config DataAwsccNotificationscontactsEmailContactConfig) DataAwsccNotificationscontactsEmailContact
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContact.DataAwsccNotificationscontactsEmailContact.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationscontactsemailcontact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notificationscontacts/v3/dataawsccnotificationscontactsemailcontact"
 
 dataawsccnotificationscontactsemailcontact.DataAwsccNotificationscontactsEmailContact_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContact.DataAwsccNotificationscontactsEmailContact.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationscontactsemailcontact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notificationscontacts/v3/dataawsccnotificationscontactsemailcontact"
 
 dataawsccnotificationscontactsemailcontact.DataAwsccNotificationscontactsEmailContact_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccnotificationscontactsemailcontact.DataAwsccNotificationscontactsEmailCo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContact.DataAwsccNotificationscontactsEmailContact.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationscontactsemailcontact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notificationscontacts/v3/dataawsccnotificationscontactsemailcontact"
 
 dataawsccnotificationscontactsemailcontact.DataAwsccNotificationscontactsEmailContact_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccnotificationscontactsemailcontact.DataAwsccNotificationscontactsEmailCo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContact.DataAwsccNotificationscontactsEmailContact.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationscontactsemailcontact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notificationscontacts/v3/dataawsccnotificationscontactsemailcontact"
 
 dataawsccnotificationscontactsemailcontact.DataAwsccNotificationscontactsEmailContact_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContact.DataAwsccNotificationscontactsEmailContactConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationscontactsemailcontact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notificationscontacts/v3/dataawsccnotificationscontactsemailcontact"
 
 &dataawsccnotificationscontactsemailcontact.DataAwsccNotificationscontactsEmailContactConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContact.DataAwsccNotificationscontactsEmailContactEmailContact.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationscontactsemailcontact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notificationscontacts/v3/dataawsccnotificationscontactsemailcontact"
 
 &dataawsccnotificationscontactsemailcontact.DataAwsccNotificationscontactsEmailContactEmailContact {
 
@@ -811,7 +811,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificati
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContact.DataAwsccNotificationscontactsEmailContactTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationscontactsemailcontact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notificationscontacts/v3/dataawsccnotificationscontactsemailcontact"
 
 &dataawsccnotificationscontactsemailcontact.DataAwsccNotificationscontactsEmailContactTags {
 
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificati
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContact.DataAwsccNotificationscontactsEmailContactEmailContactOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationscontactsemailcontact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notificationscontacts/v3/dataawsccnotificationscontactsemailcontact"
 
 dataawsccnotificationscontactsemailcontact.NewDataAwsccNotificationscontactsEmailContactEmailContactOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccNotificationscontactsEmailContactEmailContactOutputReference
 ```
@@ -1141,7 +1141,7 @@ func InternalValue() DataAwsccNotificationscontactsEmailContactEmailContact
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContact.DataAwsccNotificationscontactsEmailContactTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationscontactsemailcontact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notificationscontacts/v3/dataawsccnotificationscontactsemailcontact"
 
 dataawsccnotificationscontactsemailcontact.NewDataAwsccNotificationscontactsEmailContactTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccNotificationscontactsEmailContactTagsList
 ```
@@ -1290,7 +1290,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContact.DataAwsccNotificationscontactsEmailContactTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccnotificationscontactsemailcontact"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/notificationscontacts/v3/dataawsccnotificationscontactsemailcontact"
 
 dataawsccnotificationscontactsemailcontact.NewDataAwsccNotificationscontactsEmailContactTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccNotificationscontactsEmailContactTagsOutputReference
 ```

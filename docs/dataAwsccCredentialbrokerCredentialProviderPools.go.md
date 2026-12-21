@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPools.DataAwsccCredentialbrokerCredentialProviderPools.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpools"
 
 dataawscccredentialbrokercredentialproviderpools.NewDataAwsccCredentialbrokerCredentialProviderPools(scope Construct, id *string, config DataAwsccCredentialbrokerCredentialProviderPoolsConfig) DataAwsccCredentialbrokerCredentialProviderPools
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPools.DataAwsccCredentialbrokerCredentialProviderPools.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpools"
 
 dataawscccredentialbrokercredentialproviderpools.DataAwsccCredentialbrokerCredentialProviderPools_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPools.DataAwsccCredentialbrokerCredentialProviderPools.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpools"
 
 dataawscccredentialbrokercredentialproviderpools.DataAwsccCredentialbrokerCredentialProviderPools_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccredentialbrokercredentialproviderpools.DataAwsccCredentialbrokerCreden
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPools.DataAwsccCredentialbrokerCredentialProviderPools.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpools"
 
 dataawscccredentialbrokercredentialproviderpools.DataAwsccCredentialbrokerCredentialProviderPools_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccredentialbrokercredentialproviderpools.DataAwsccCredentialbrokerCreden
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPools.DataAwsccCredentialbrokerCredentialProviderPools.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpools"
 
 dataawscccredentialbrokercredentialproviderpools.DataAwsccCredentialbrokerCredentialProviderPools_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProviderPools.DataAwsccCredentialbrokerCredentialProviderPoolsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccredentialbrokercredentialproviderpools"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/credentialbroker/v3/dataawscccredentialbrokercredentialproviderpools"
 
 &dataawscccredentialbrokercredentialproviderpools.DataAwsccCredentialbrokerCredentialProviderPoolsConfig {
 	Connection: interface{},

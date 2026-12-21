@@ -1999,236 +1999,11 @@ export interface BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthoriz
 }
 
 export function bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResourceToTerraform(struct?: BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    endpoint_ip_address_type: cdktn.stringToTerraform(struct!.endpointIpAddressType),
-    routing_domain: cdktn.stringToTerraform(struct!.routingDomain),
-    security_group_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroupIds),
-    subnet_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.subnetIds),
-    tags: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.tags),
-    vpc_identifier: cdktn.stringToTerraform(struct!.vpcIdentifier),
-  }
+  return bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointManagedVpcResourceToTerraform(struct);
 }
-
 
 export function bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResourceToHclTerraform(struct?: BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    endpoint_ip_address_type: {
-      value: cdktn.stringToHclTerraform(struct!.endpointIpAddressType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    routing_domain: {
-      value: cdktn.stringToHclTerraform(struct!.routingDomain),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    security_group_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.securityGroupIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    subnet_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.subnetIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    tags: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.tags),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    vpc_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.vpcIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endpointIpAddressType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endpointIpAddressType = this._endpointIpAddressType;
-    }
-    if (this._routingDomain !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.routingDomain = this._routingDomain;
-    }
-    if (this._securityGroupIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.securityGroupIds = this._securityGroupIds;
-    }
-    if (this._subnetIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subnetIds = this._subnetIds;
-    }
-    if (this._tags !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags;
-    }
-    if (this._vpcIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcIdentifier = this._vpcIdentifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endpointIpAddressType = undefined;
-      this._routingDomain = undefined;
-      this._securityGroupIds = undefined;
-      this._subnetIds = undefined;
-      this._tags = undefined;
-      this._vpcIdentifier = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endpointIpAddressType = value.endpointIpAddressType;
-      this._routingDomain = value.routingDomain;
-      this._securityGroupIds = value.securityGroupIds;
-      this._subnetIds = value.subnetIds;
-      this._tags = value.tags;
-      this._vpcIdentifier = value.vpcIdentifier;
-    }
-  }
-
-  // endpoint_ip_address_type - computed: true, optional: true, required: false
-  private _endpointIpAddressType?: string; 
-  public get endpointIpAddressType() {
-    return this.getStringAttribute('endpoint_ip_address_type');
-  }
-  public set endpointIpAddressType(value: string) {
-    this._endpointIpAddressType = value;
-  }
-  public resetEndpointIpAddressType() {
-    this._endpointIpAddressType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endpointIpAddressTypeInput() {
-    return this._endpointIpAddressType;
-  }
-
-  // routing_domain - computed: true, optional: true, required: false
-  private _routingDomain?: string; 
-  public get routingDomain() {
-    return this.getStringAttribute('routing_domain');
-  }
-  public set routingDomain(value: string) {
-    this._routingDomain = value;
-  }
-  public resetRoutingDomain() {
-    this._routingDomain = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get routingDomainInput() {
-    return this._routingDomain;
-  }
-
-  // security_group_ids - computed: true, optional: true, required: false
-  private _securityGroupIds?: string[]; 
-  public get securityGroupIds() {
-    return this.getListAttribute('security_group_ids');
-  }
-  public set securityGroupIds(value: string[]) {
-    this._securityGroupIds = value;
-  }
-  public resetSecurityGroupIds() {
-    this._securityGroupIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get securityGroupIdsInput() {
-    return this._securityGroupIds;
-  }
-
-  // subnet_ids - computed: true, optional: true, required: false
-  private _subnetIds?: string[]; 
-  public get subnetIds() {
-    return this.getListAttribute('subnet_ids');
-  }
-  public set subnetIds(value: string[]) {
-    this._subnetIds = value;
-  }
-  public resetSubnetIds() {
-    this._subnetIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subnetIdsInput() {
-    return this._subnetIds;
-  }
-
-  // tags - computed: true, optional: true, required: false
-  private _tags?: { [key: string]: string }; 
-  public get tags() {
-    return this.getStringMapAttribute('tags');
-  }
-  public set tags(value: { [key: string]: string }) {
-    this._tags = value;
-  }
-  public resetTags() {
-    this._tags = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags;
-  }
-
-  // vpc_identifier - computed: true, optional: true, required: false
-  private _vpcIdentifier?: string; 
-  public get vpcIdentifier() {
-    return this.getStringAttribute('vpc_identifier');
-  }
-  public set vpcIdentifier(value: string) {
-    this._vpcIdentifier = value;
-  }
-  public resetVpcIdentifier() {
-    this._vpcIdentifier = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcIdentifierInput() {
-    return this._vpcIdentifier;
-  }
+  return bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointManagedVpcResourceToHclTerraform(struct);
 }
 export interface BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource {
   /**
@@ -2240,91 +2015,11 @@ export interface BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthoriz
 }
 
 export function bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceToTerraform(struct?: BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    resource_configuration_identifier: cdktn.stringToTerraform(struct!.resourceConfigurationIdentifier),
-  }
+  return bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointSelfManagedLatticeResourceToTerraform(struct);
 }
-
 
 export function bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceToHclTerraform(struct?: BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    resource_configuration_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.resourceConfigurationIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resourceConfigurationIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceConfigurationIdentifier = this._resourceConfigurationIdentifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._resourceConfigurationIdentifier = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._resourceConfigurationIdentifier = value.resourceConfigurationIdentifier;
-    }
-  }
-
-  // resource_configuration_identifier - computed: true, optional: true, required: false
-  private _resourceConfigurationIdentifier?: string; 
-  public get resourceConfigurationIdentifier() {
-    return this.getStringAttribute('resource_configuration_identifier');
-  }
-  public set resourceConfigurationIdentifier(value: string) {
-    this._resourceConfigurationIdentifier = value;
-  }
-  public resetResourceConfigurationIdentifier() {
-    this._resourceConfigurationIdentifier = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceConfigurationIdentifierInput() {
-    return this._resourceConfigurationIdentifier;
-  }
+  return bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointSelfManagedLatticeResourceToHclTerraform(struct);
 }
 export interface BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpoint {
   /**
@@ -2342,120 +2037,11 @@ export interface BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthoriz
 }
 
 export function bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointToTerraform(struct?: BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    managed_vpc_resource: bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResourceToTerraform(struct!.managedVpcResource),
-    self_managed_lattice_resource: bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceToTerraform(struct!.selfManagedLatticeResource),
-  }
+  return bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointToTerraform(struct);
 }
-
 
 export function bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointToHclTerraform(struct?: BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    managed_vpc_resource: {
-      value: bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResourceToHclTerraform(struct!.managedVpcResource),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResource",
-    },
-    self_managed_lattice_resource: {
-      value: bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceToHclTerraform(struct!.selfManagedLatticeResource),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpoint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._managedVpcResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.managedVpcResource = this._managedVpcResource?.internalValue;
-    }
-    if (this._selfManagedLatticeResource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.selfManagedLatticeResource = this._selfManagedLatticeResource?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpoint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._managedVpcResource.internalValue = undefined;
-      this._selfManagedLatticeResource.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._managedVpcResource.internalValue = value.managedVpcResource;
-      this._selfManagedLatticeResource.internalValue = value.selfManagedLatticeResource;
-    }
-  }
-
-  // managed_vpc_resource - computed: true, optional: true, required: false
-  private _managedVpcResource = new BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResourceOutputReference(this, "managed_vpc_resource");
-  public get managedVpcResource() {
-    return this._managedVpcResource;
-  }
-  public putManagedVpcResource(value: BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointManagedVpcResource) {
-    this._managedVpcResource.internalValue = value;
-  }
-  public resetManagedVpcResource() {
-    this._managedVpcResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get managedVpcResourceInput() {
-    return this._managedVpcResource.internalValue;
-  }
-
-  // self_managed_lattice_resource - computed: true, optional: true, required: false
-  private _selfManagedLatticeResource = new BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResourceOutputReference(this, "self_managed_lattice_resource");
-  public get selfManagedLatticeResource() {
-    return this._selfManagedLatticeResource;
-  }
-  public putSelfManagedLatticeResource(value: BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointSelfManagedLatticeResource) {
-    this._selfManagedLatticeResource.internalValue = value;
-  }
-  public resetSelfManagedLatticeResource() {
-    this._selfManagedLatticeResource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get selfManagedLatticeResourceInput() {
-    return this._selfManagedLatticeResource.internalValue;
-  }
+  return bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointToHclTerraform(struct);
 }
 export interface BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverrides {
   /**
@@ -2479,7 +2065,7 @@ export function bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorize
   }
   return {
     domain: cdktn.stringToTerraform(struct!.domain),
-    private_endpoint: bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointToTerraform(struct!.privateEndpoint),
+    private_endpoint: bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointToTerraform(struct!.privateEndpoint),
   }
 }
 
@@ -2497,10 +2083,10 @@ export function bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorize
       storageClassType: "string",
     },
     private_endpoint: {
-      value: bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointToHclTerraform(struct!.privateEndpoint),
+      value: bedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointToHclTerraform(struct!.privateEndpoint),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpoint",
+      storageClassType: "BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpoint",
     },
   };
 
@@ -2575,7 +2161,7 @@ export class BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPr
   }
 
   // private_endpoint - computed: true, optional: true, required: false
-  private _privateEndpoint = new BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpointOutputReference(this, "private_endpoint");
+  private _privateEndpoint = new BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOutputReference(this, "private_endpoint");
   public get privateEndpoint() {
     return this._privateEndpoint;
   }
@@ -2586,7 +2172,7 @@ export class BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPr
     this._privateEndpoint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get privateEndpointInput() {
+  public get privateEndpointInput(): BedrockagentcoreRuntimeAuthorizerConfigurationCustomJwtAuthorizerPrivateEndpointOverridesPrivateEndpoint | cdktn.IResolvable | undefined {
     return this._privateEndpoint.internalValue;
   }
 }
@@ -3657,120 +3243,11 @@ export interface BedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPoi
 }
 
 export function bedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPointToTerraform(struct?: BedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_point_arn: cdktn.stringToTerraform(struct!.accessPointArn),
-    mount_path: cdktn.stringToTerraform(struct!.mountPath),
-  }
+  return bedrockagentcoreRuntimeFilesystemConfigurationsEfsAccessPointToTerraform(struct);
 }
-
 
 export function bedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPointToHclTerraform(struct?: BedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_point_arn: {
-      value: cdktn.stringToHclTerraform(struct!.accessPointArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mount_path: {
-      value: cdktn.stringToHclTerraform(struct!.mountPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPoint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessPointArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessPointArn = this._accessPointArn;
-    }
-    if (this._mountPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mountPath = this._mountPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPoint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._accessPointArn = undefined;
-      this._mountPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._accessPointArn = value.accessPointArn;
-      this._mountPath = value.mountPath;
-    }
-  }
-
-  // access_point_arn - computed: true, optional: true, required: false
-  private _accessPointArn?: string; 
-  public get accessPointArn() {
-    return this.getStringAttribute('access_point_arn');
-  }
-  public set accessPointArn(value: string) {
-    this._accessPointArn = value;
-  }
-  public resetAccessPointArn() {
-    this._accessPointArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessPointArnInput() {
-    return this._accessPointArn;
-  }
-
-  // mount_path - computed: true, optional: true, required: false
-  private _mountPath?: string; 
-  public get mountPath() {
-    return this.getStringAttribute('mount_path');
-  }
-  public set mountPath(value: string) {
-    this._mountPath = value;
-  }
-  public resetMountPath() {
-    this._mountPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mountPathInput() {
-    return this._mountPath;
-  }
+  return bedrockagentcoreRuntimeFilesystemConfigurationsEfsAccessPointToHclTerraform(struct);
 }
 export interface BedrockagentcoreRuntimeFilesystemConfigurationsSessionStorage {
   /**
@@ -3910,7 +3387,7 @@ export function bedrockagentcoreRuntimeFilesystemConfigurationsToTerraform(struc
     capacity_provider_volume: bedrockagentcoreRuntimeFilesystemConfigurationsCapacityProviderVolumeToTerraform(struct!.capacityProviderVolume),
     efs_access_point: bedrockagentcoreRuntimeFilesystemConfigurationsEfsAccessPointToTerraform(struct!.efsAccessPoint),
     s3_bucket_mount: bedrockagentcoreRuntimeFilesystemConfigurationsS3BucketMountToTerraform(struct!.s3BucketMount),
-    s3_files_access_point: bedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPointToTerraform(struct!.s3FilesAccessPoint),
+    s3_files_access_point: bedrockagentcoreRuntimeFilesystemConfigurationsEfsAccessPointToTerraform(struct!.s3FilesAccessPoint),
     session_storage: bedrockagentcoreRuntimeFilesystemConfigurationsSessionStorageToTerraform(struct!.sessionStorage),
   }
 }
@@ -3941,10 +3418,10 @@ export function bedrockagentcoreRuntimeFilesystemConfigurationsToHclTerraform(st
       storageClassType: "BedrockagentcoreRuntimeFilesystemConfigurationsS3BucketMount",
     },
     s3_files_access_point: {
-      value: bedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPointToHclTerraform(struct!.s3FilesAccessPoint),
+      value: bedrockagentcoreRuntimeFilesystemConfigurationsEfsAccessPointToHclTerraform(struct!.s3FilesAccessPoint),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPoint",
+      storageClassType: "BedrockagentcoreRuntimeFilesystemConfigurationsEfsAccessPoint",
     },
     session_storage: {
       value: bedrockagentcoreRuntimeFilesystemConfigurationsSessionStorageToHclTerraform(struct!.sessionStorage),
@@ -4075,7 +3552,7 @@ export class BedrockagentcoreRuntimeFilesystemConfigurationsOutputReference exte
   }
 
   // s3_files_access_point - computed: true, optional: true, required: false
-  private _s3FilesAccessPoint = new BedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPointOutputReference(this, "s3_files_access_point");
+  private _s3FilesAccessPoint = new BedrockagentcoreRuntimeFilesystemConfigurationsEfsAccessPointOutputReference(this, "s3_files_access_point");
   public get s3FilesAccessPoint() {
     return this._s3FilesAccessPoint;
   }
@@ -4086,7 +3563,7 @@ export class BedrockagentcoreRuntimeFilesystemConfigurationsOutputReference exte
     this._s3FilesAccessPoint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3FilesAccessPointInput() {
+  public get s3FilesAccessPointInput(): BedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPoint | cdktn.IResolvable | undefined {
     return this._s3FilesAccessPoint.internalValue;
   }
 

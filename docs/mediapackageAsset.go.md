@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAsset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 mediapackageasset.NewMediapackageAsset(scope Construct, id *string, config MediapackageAssetConfig) MediapackageAsset
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAsset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 mediapackageasset.MediapackageAsset_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAsset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 mediapackageasset.MediapackageAsset_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ mediapackageasset.MediapackageAsset_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAsset.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 mediapackageasset.MediapackageAsset_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ mediapackageasset.MediapackageAsset_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAsset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 mediapackageasset.MediapackageAsset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -958,7 +958,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAssetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 &mediapackageasset.MediapackageAssetConfig {
 	Connection: interface{},
@@ -1172,7 +1172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAssetEgressEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 &mediapackageasset.MediapackageAssetEgressEndpoints {
 	PackagingConfigurationId: *string,
@@ -1222,7 +1222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAssetTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 &mediapackageasset.MediapackageAssetTags {
 	Key: *string,
@@ -1270,7 +1270,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAssetEgressEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 mediapackageasset.NewMediapackageAssetEgressEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediapackageAssetEgressEndpointsList
 ```
@@ -1430,7 +1430,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAssetEgressEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 mediapackageasset.NewMediapackageAssetEgressEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediapackageAssetEgressEndpointsOutputReference
 ```
@@ -1755,7 +1755,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAssetTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 mediapackageasset.NewMediapackageAssetTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MediapackageAssetTagsList
 ```
@@ -1915,7 +1915,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackageAsset.MediapackageAssetTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackageasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackage/v3/mediapackageasset"
 
 mediapackageasset.NewMediapackageAssetTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MediapackageAssetTagsOutputReference
 ```

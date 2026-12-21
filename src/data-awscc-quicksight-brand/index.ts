@@ -26,178 +26,31 @@ export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandCol
 }
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteAccentToTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteAccent): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteAccentToHclTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteAccent): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteAccentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteAccent | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteAccent | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // foreground - computed: true, optional: false, required: false
-  public get foreground() {
-    return this.getStringAttribute('foreground');
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDanger {
 }
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDangerToTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDanger): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDangerToHclTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDanger): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDangerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDanger | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDanger | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // foreground - computed: true, optional: false, required: false
-  public get foreground() {
-    return this.getStringAttribute('foreground');
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDimension {
 }
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDimensionToTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDimensionToHclTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // foreground - computed: true, optional: false, required: false
-  public get foreground() {
-    return this.getStringAttribute('foreground');
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfo {
 }
@@ -262,296 +115,51 @@ export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandCol
 }
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteMeasureToTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteMeasure): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteMeasureToHclTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteMeasure): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteMeasureOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteMeasure | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteMeasure | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // foreground - computed: true, optional: false, required: false
-  public get foreground() {
-    return this.getStringAttribute('foreground');
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPalettePrimary {
 }
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPalettePrimaryToTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPalettePrimary): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPalettePrimaryToHclTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPalettePrimary): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPalettePrimaryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPalettePrimary | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPalettePrimary | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // foreground - computed: true, optional: false, required: false
-  public get foreground() {
-    return this.getStringAttribute('foreground');
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSecondary {
 }
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSecondaryToTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSecondary): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSecondaryToHclTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSecondary): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSecondaryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSecondary | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSecondary | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // foreground - computed: true, optional: false, required: false
-  public get foreground() {
-    return this.getStringAttribute('foreground');
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSuccess {
 }
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSuccessToTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSuccessToHclTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSuccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSuccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSuccess | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSuccess | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // foreground - computed: true, optional: false, required: false
-  public get foreground() {
-    return this.getStringAttribute('foreground');
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteWarning {
 }
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteWarningToTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteWarning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteWarningToHclTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteWarning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteWarningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteWarning | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteWarning | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // foreground - computed: true, optional: false, required: false
-  public get foreground() {
-    return this.getStringAttribute('foreground');
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPalette {
 }
@@ -603,19 +211,19 @@ export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPa
   }
 
   // accent - computed: true, optional: false, required: false
-  private _accent = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteAccentOutputReference(this, "accent");
+  private _accent = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoOutputReference(this, "accent");
   public get accent() {
     return this._accent;
   }
 
   // danger - computed: true, optional: false, required: false
-  private _danger = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDangerOutputReference(this, "danger");
+  private _danger = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoOutputReference(this, "danger");
   public get danger() {
     return this._danger;
   }
 
   // dimension - computed: true, optional: false, required: false
-  private _dimension = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDimensionOutputReference(this, "dimension");
+  private _dimension = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoOutputReference(this, "dimension");
   public get dimension() {
     return this._dimension;
   }
@@ -627,31 +235,31 @@ export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPa
   }
 
   // measure - computed: true, optional: false, required: false
-  private _measure = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteMeasureOutputReference(this, "measure");
+  private _measure = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoOutputReference(this, "measure");
   public get measure() {
     return this._measure;
   }
 
   // primary - computed: true, optional: false, required: false
-  private _primary = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPalettePrimaryOutputReference(this, "primary");
+  private _primary = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoOutputReference(this, "primary");
   public get primary() {
     return this._primary;
   }
 
   // secondary - computed: true, optional: false, required: false
-  private _secondary = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSecondaryOutputReference(this, "secondary");
+  private _secondary = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoOutputReference(this, "secondary");
   public get secondary() {
     return this._secondary;
   }
 
   // success - computed: true, optional: false, required: false
-  private _success = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSuccessOutputReference(this, "success");
+  private _success = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoOutputReference(this, "success");
   public get success() {
     return this._success;
   }
 
   // warning - computed: true, optional: false, required: false
-  private _warning = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteWarningOutputReference(this, "warning");
+  private _warning = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoOutputReference(this, "warning");
   public get warning() {
     return this._warning;
   }
@@ -660,119 +268,21 @@ export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandEle
 }
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleContextualNavbarToTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleContextualNavbar): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleContextualNavbarToHclTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleContextualNavbar): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleContextualNavbarOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleContextualNavbar | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleContextualNavbar | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // foreground - computed: true, optional: false, required: false
-  public get foreground() {
-    return this.getStringAttribute('foreground');
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleGlobalNavbar {
 }
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleGlobalNavbarToTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleGlobalNavbar): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleGlobalNavbarToHclTerraform(struct?: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleGlobalNavbar): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleGlobalNavbarOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleGlobalNavbar | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleGlobalNavbar | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // background - computed: true, optional: false, required: false
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-
-  // foreground - computed: true, optional: false, required: false
-  public get foreground() {
-    return this.getStringAttribute('foreground');
-  }
+  return dataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyle {
 }
@@ -824,13 +334,13 @@ export class DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElement
   }
 
   // contextual_navbar - computed: true, optional: false, required: false
-  private _contextualNavbar = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleContextualNavbarOutputReference(this, "contextual_navbar");
+  private _contextualNavbar = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoOutputReference(this, "contextual_navbar");
   public get contextualNavbar() {
     return this._contextualNavbar;
   }
 
   // global_navbar - computed: true, optional: false, required: false
-  private _globalNavbar = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavbarStyleGlobalNavbarOutputReference(this, "global_navbar");
+  private _globalNavbar = new DataAwsccQuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfoOutputReference(this, "global_navbar");
   public get globalNavbar() {
     return this._globalNavbar;
   }

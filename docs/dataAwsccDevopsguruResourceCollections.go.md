@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollections.DataAwsccDevopsguruResourceCollections.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollections"
 
 dataawsccdevopsgururesourcecollections.NewDataAwsccDevopsguruResourceCollections(scope Construct, id *string, config DataAwsccDevopsguruResourceCollectionsConfig) DataAwsccDevopsguruResourceCollections
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollections.DataAwsccDevopsguruResourceCollections.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollections"
 
 dataawsccdevopsgururesourcecollections.DataAwsccDevopsguruResourceCollections_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollections.DataAwsccDevopsguruResourceCollections.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollections"
 
 dataawsccdevopsgururesourcecollections.DataAwsccDevopsguruResourceCollections_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdevopsgururesourcecollections.DataAwsccDevopsguruResourceCollections_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollections.DataAwsccDevopsguruResourceCollections.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollections"
 
 dataawsccdevopsgururesourcecollections.DataAwsccDevopsguruResourceCollections_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdevopsgururesourcecollections.DataAwsccDevopsguruResourceCollections_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollections.DataAwsccDevopsguruResourceCollections.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollections"
 
 dataawsccdevopsgururesourcecollections.DataAwsccDevopsguruResourceCollections_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollections.DataAwsccDevopsguruResourceCollectionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgururesourcecollections"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgururesourcecollections"
 
 &dataawsccdevopsgururesourcecollections.DataAwsccDevopsguruResourceCollectionsConfig {
 	Connection: interface{},

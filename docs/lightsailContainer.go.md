@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainer(scope Construct, id *string, config LightsailContainerConfig) LightsailContainer
 ```
@@ -522,7 +522,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.LightsailContainer_IsConstruct(x interface{}) *bool
 ```
@@ -554,7 +554,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.LightsailContainer_IsTerraformElement(x interface{}) *bool
 ```
@@ -568,7 +568,7 @@ lightsailcontainer.LightsailContainer_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainer.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.LightsailContainer_IsTerraformResource(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ lightsailcontainer.LightsailContainer_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.LightsailContainer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1031,7 +1031,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 &lightsailcontainer.LightsailContainerConfig {
 	Connection: interface{},
@@ -1044,9 +1044,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
 	Power: *string,
 	Scale: *f64,
 	ServiceName: *string,
-	ContainerServiceDeployment: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lightsailContainer.LightsailContainerContainerServiceDeployment,
+	ContainerServiceDeployment: github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3.lightsailContainer.LightsailContainerContainerServiceDeployment,
 	IsDisabled: interface{},
-	PrivateRegistryAccess: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lightsailContainer.LightsailContainerPrivateRegistryAccess,
+	PrivateRegistryAccess: github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3.lightsailContainer.LightsailContainerPrivateRegistryAccess,
 	PublicDomainNames: interface{},
 	Tags: interface{},
 }
@@ -1261,11 +1261,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeployment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 &lightsailcontainer.LightsailContainerContainerServiceDeployment {
 	Containers: interface{},
-	PublicEndpoint: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lightsailContainer.LightsailContainerContainerServiceDeploymentPublicEndpoint,
+	PublicEndpoint: github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3.lightsailContainer.LightsailContainerContainerServiceDeploymentPublicEndpoint,
 }
 ```
 
@@ -1311,7 +1311,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentContainers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 &lightsailcontainer.LightsailContainerContainerServiceDeploymentContainers {
 	Command: *[]*string,
@@ -1409,7 +1409,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentContainersEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 &lightsailcontainer.LightsailContainerContainerServiceDeploymentContainersEnvironment {
 	Value: *string,
@@ -1455,7 +1455,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentContainersPorts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 &lightsailcontainer.LightsailContainerContainerServiceDeploymentContainersPorts {
 	Port: *string,
@@ -1501,12 +1501,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentPublicEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 &lightsailcontainer.LightsailContainerContainerServiceDeploymentPublicEndpoint {
 	ContainerName: *string,
 	ContainerPort: *f64,
-	HealthCheckConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lightsailContainer.LightsailContainerContainerServiceDeploymentPublicEndpointHealthCheckConfig,
+	HealthCheckConfig: github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3.lightsailContainer.LightsailContainerContainerServiceDeploymentPublicEndpointHealthCheckConfig,
 }
 ```
 
@@ -1567,7 +1567,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentPublicEndpointHealthCheckConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 &lightsailcontainer.LightsailContainerContainerServiceDeploymentPublicEndpointHealthCheckConfig {
 	HealthyThreshold: *f64,
@@ -1691,10 +1691,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerPrivateRegistryAccess.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 &lightsailcontainer.LightsailContainerPrivateRegistryAccess {
-	EcrImagePullerRole: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.lightsailContainer.LightsailContainerPrivateRegistryAccessEcrImagePullerRole,
+	EcrImagePullerRole: github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3.lightsailContainer.LightsailContainerPrivateRegistryAccessEcrImagePullerRole,
 }
 ```
 
@@ -1725,7 +1725,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerPrivateRegistryAccessEcrImagePullerRole.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 &lightsailcontainer.LightsailContainerPrivateRegistryAccessEcrImagePullerRole {
 	IsActive: interface{},
@@ -1759,7 +1759,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerPublicDomainNames.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 &lightsailcontainer.LightsailContainerPublicDomainNames {
 	CertificateName: *string,
@@ -1807,7 +1807,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 &lightsailcontainer.LightsailContainerTags {
 	Key: *string,
@@ -1863,7 +1863,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentContainersEnvironmentList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerContainerServiceDeploymentContainersEnvironmentList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LightsailContainerContainerServiceDeploymentContainersEnvironmentList
 ```
@@ -2023,7 +2023,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentContainersEnvironmentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerContainerServiceDeploymentContainersEnvironmentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LightsailContainerContainerServiceDeploymentContainersEnvironmentOutputReference
 ```
@@ -2348,7 +2348,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentContainersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerContainerServiceDeploymentContainersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LightsailContainerContainerServiceDeploymentContainersList
 ```
@@ -2508,7 +2508,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentContainersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerContainerServiceDeploymentContainersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LightsailContainerContainerServiceDeploymentContainersOutputReference
 ```
@@ -2946,7 +2946,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentContainersPortsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerContainerServiceDeploymentContainersPortsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LightsailContainerContainerServiceDeploymentContainersPortsList
 ```
@@ -3106,7 +3106,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentContainersPortsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerContainerServiceDeploymentContainersPortsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LightsailContainerContainerServiceDeploymentContainersPortsOutputReference
 ```
@@ -3431,7 +3431,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerContainerServiceDeploymentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LightsailContainerContainerServiceDeploymentOutputReference
 ```
@@ -3764,7 +3764,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentPublicEndpointHealthCheckConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerContainerServiceDeploymentPublicEndpointHealthCheckConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LightsailContainerContainerServiceDeploymentPublicEndpointHealthCheckConfigOutputReference
 ```
@@ -4187,7 +4187,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerContainerServiceDeploymentPublicEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerContainerServiceDeploymentPublicEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LightsailContainerContainerServiceDeploymentPublicEndpointOutputReference
 ```
@@ -4536,7 +4536,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerPrivateRegistryAccessEcrImagePullerRoleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerPrivateRegistryAccessEcrImagePullerRoleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LightsailContainerPrivateRegistryAccessEcrImagePullerRoleOutputReference
 ```
@@ -4825,7 +4825,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerPrivateRegistryAccessOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerPrivateRegistryAccessOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LightsailContainerPrivateRegistryAccessOutputReference
 ```
@@ -5116,7 +5116,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerPublicDomainNamesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerPublicDomainNamesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LightsailContainerPublicDomainNamesList
 ```
@@ -5276,7 +5276,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerPublicDomainNamesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerPublicDomainNamesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LightsailContainerPublicDomainNamesOutputReference
 ```
@@ -5601,7 +5601,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LightsailContainerTagsList
 ```
@@ -5761,7 +5761,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailContainer.LightsailContainerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailcontainer"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailcontainer"
 
 lightsailcontainer.NewLightsailContainerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LightsailContainerTagsOutputReference
 ```

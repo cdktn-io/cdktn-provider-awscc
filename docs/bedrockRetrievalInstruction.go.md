@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstruction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalinstruction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockretrievalinstruction"
 
 bedrockretrievalinstruction.NewBedrockRetrievalInstruction(scope Construct, id *string, config BedrockRetrievalInstructionConfig) BedrockRetrievalInstruction
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstruction.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalinstruction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockretrievalinstruction"
 
 bedrockretrievalinstruction.BedrockRetrievalInstruction_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstruction.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalinstruction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockretrievalinstruction"
 
 bedrockretrievalinstruction.BedrockRetrievalInstruction_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ bedrockretrievalinstruction.BedrockRetrievalInstruction_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstruction.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalinstruction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockretrievalinstruction"
 
 bedrockretrievalinstruction.BedrockRetrievalInstruction_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ bedrockretrievalinstruction.BedrockRetrievalInstruction_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstruction.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalinstruction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockretrievalinstruction"
 
 bedrockretrievalinstruction.BedrockRetrievalInstruction_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -958,7 +958,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalinstruction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockretrievalinstruction"
 
 &bedrockretrievalinstruction.BedrockRetrievalInstructionConfig {
 	Connection: interface{},
@@ -968,7 +968,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalins
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Instruction: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockRetrievalInstruction.BedrockRetrievalInstructionInstruction,
+	Instruction: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockRetrievalInstruction.BedrockRetrievalInstructionInstruction,
 	Name: *string,
 	CustomerEncryptionKeyArn: *string,
 	Description: *string,
@@ -1142,7 +1142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionInstruction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalinstruction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockretrievalinstruction"
 
 &bedrockretrievalinstruction.BedrockRetrievalInstructionInstruction {
 	AnswerFormat: *string,
@@ -1224,7 +1224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalinstruction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockretrievalinstruction"
 
 &bedrockretrievalinstruction.BedrockRetrievalInstructionTags {
 	Key: *string,
@@ -1276,7 +1276,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionInstructionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalinstruction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockretrievalinstruction"
 
 bedrockretrievalinstruction.NewBedrockRetrievalInstructionInstructionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockRetrievalInstructionInstructionOutputReference
 ```
@@ -1641,7 +1641,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalinstruction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockretrievalinstruction"
 
 bedrockretrievalinstruction.NewBedrockRetrievalInstructionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockRetrievalInstructionTagsList
 ```
@@ -1801,7 +1801,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockretrievalinstruction"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockretrievalinstruction"
 
 bedrockretrievalinstruction.NewBedrockRetrievalInstructionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockRetrievalInstructionTagsOutputReference
 ```

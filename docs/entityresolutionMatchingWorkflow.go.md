@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflow(scope Construct, id *string, config EntityresolutionMatchingWorkflowConfig) EntityresolutionMatchingWorkflow
 ```
@@ -521,7 +521,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflow.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflow_IsConstruct(x interface{}) *bool
 ```
@@ -553,7 +553,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflow.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflow_IsTerraformElement(x interface{}) *bool
 ```
@@ -567,7 +567,7 @@ entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflow_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflow.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflow_IsTerraformResource(x interface{}) *bool
 ```
@@ -581,7 +581,7 @@ entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflow_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflow.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflow_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1030,7 +1030,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowConfig {
 	Connection: interface{},
@@ -1042,11 +1042,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmat
 	Provisioners: *[]interface{},
 	InputSourceConfig: interface{},
 	OutputSourceConfig: interface{},
-	ResolutionTechniques: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniques,
+	ResolutionTechniques: github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniques,
 	RoleArn: *string,
 	WorkflowName: *string,
 	Description: *string,
-	IncrementalRunConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowIncrementalRunConfig,
+	IncrementalRunConfig: github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowIncrementalRunConfig,
 	Tags: interface{},
 }
 ```
@@ -1248,7 +1248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowIncrementalRunConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowIncrementalRunConfig {
 	IncrementalRunType: *string,
@@ -1280,7 +1280,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowInputSourceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowInputSourceConfig {
 	InputSourceArn: *string,
@@ -1344,12 +1344,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowOutputSourceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowOutputSourceConfig {
 	Output: interface{},
 	ApplyNormalization: interface{},
-	CustomerProfilesIntegrationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowOutputSourceConfigCustomerProfilesIntegrationConfig,
+	CustomerProfilesIntegrationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowOutputSourceConfigCustomerProfilesIntegrationConfig,
 	KmsArn: *string,
 	OutputS3Path: *string,
 }
@@ -1436,7 +1436,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowOutputSourceConfigCustomerProfilesIntegrationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowOutputSourceConfigCustomerProfilesIntegrationConfig {
 	DomainArn: *string,
@@ -1486,7 +1486,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowOutputSourceConfigOutput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowOutputSourceConfigOutput {
 	Name: *string,
@@ -1532,14 +1532,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniques.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowResolutionTechniques {
 	EnableRealTimeMatching: interface{},
-	ProviderProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesProviderProperties,
+	ProviderProperties: github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesProviderProperties,
 	ResolutionType: *string,
-	RuleBasedProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedProperties,
-	RuleConditionProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionProperties,
+	RuleBasedProperties: github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedProperties,
+	RuleConditionProperties: github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionProperties,
 }
 ```
 
@@ -1622,10 +1622,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesProviderProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowResolutionTechniquesProviderProperties {
-	IntermediateSourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesProviderPropertiesIntermediateSourceConfiguration,
+	IntermediateSourceConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesProviderPropertiesIntermediateSourceConfiguration,
 	ProviderConfiguration: *map[string]*string,
 	ProviderServiceArn: *string,
 }
@@ -1686,7 +1686,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesProviderPropertiesIntermediateSourceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowResolutionTechniquesProviderPropertiesIntermediateSourceConfiguration {
 	IntermediateS3Path: *string,
@@ -1720,7 +1720,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedProperties {
 	AttributeMatchingModel: *string,
@@ -1780,7 +1780,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedPropertiesRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedPropertiesRules {
 	MatchingKeys: *[]*string,
@@ -1826,10 +1826,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionProperties {
-	MatchingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesMatchingConfig,
+	MatchingConfig: github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesMatchingConfig,
 	Rules: interface{},
 }
 ```
@@ -1874,7 +1874,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesMatchingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesMatchingConfig {
 	EnableTransitiveMatching: interface{},
@@ -1908,7 +1908,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesRules {
 	Condition: *string,
@@ -1954,7 +1954,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 &entityresolutionmatchingworkflow.EntityresolutionMatchingWorkflowTags {
 	Key: *string,
@@ -2010,7 +2010,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowIncrementalRunConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowIncrementalRunConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EntityresolutionMatchingWorkflowIncrementalRunConfigOutputReference
 ```
@@ -2288,7 +2288,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowInputSourceConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowInputSourceConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EntityresolutionMatchingWorkflowInputSourceConfigList
 ```
@@ -2448,7 +2448,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowInputSourceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowInputSourceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EntityresolutionMatchingWorkflowInputSourceConfigOutputReference
 ```
@@ -2788,7 +2788,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowOutputSourceConfigCustomerProfilesIntegrationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowOutputSourceConfigCustomerProfilesIntegrationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EntityresolutionMatchingWorkflowOutputSourceConfigCustomerProfilesIntegrationConfigOutputReference
 ```
@@ -3095,7 +3095,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowOutputSourceConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowOutputSourceConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EntityresolutionMatchingWorkflowOutputSourceConfigList
 ```
@@ -3255,7 +3255,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowOutputSourceConfigOutputList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowOutputSourceConfigOutputList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EntityresolutionMatchingWorkflowOutputSourceConfigOutputList
 ```
@@ -3415,7 +3415,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowOutputSourceConfigOutputOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowOutputSourceConfigOutputOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EntityresolutionMatchingWorkflowOutputSourceConfigOutputOutputReference
 ```
@@ -3733,7 +3733,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowOutputSourceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowOutputSourceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EntityresolutionMatchingWorkflowOutputSourceConfigOutputReference
 ```
@@ -4164,7 +4164,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowResolutionTechniquesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EntityresolutionMatchingWorkflowResolutionTechniquesOutputReference
 ```
@@ -4597,7 +4597,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesProviderPropertiesIntermediateSourceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowResolutionTechniquesProviderPropertiesIntermediateSourceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EntityresolutionMatchingWorkflowResolutionTechniquesProviderPropertiesIntermediateSourceConfigurationOutputReference
 ```
@@ -4875,7 +4875,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesProviderPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowResolutionTechniquesProviderPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EntityresolutionMatchingWorkflowResolutionTechniquesProviderPropertiesOutputReference
 ```
@@ -5224,7 +5224,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedPropertiesOutputReference
 ```
@@ -5573,7 +5573,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedPropertiesRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedPropertiesRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedPropertiesRulesList
 ```
@@ -5733,7 +5733,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedPropertiesRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedPropertiesRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EntityresolutionMatchingWorkflowResolutionTechniquesRuleBasedPropertiesRulesOutputReference
 ```
@@ -6058,7 +6058,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesMatchingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesMatchingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesMatchingConfigOutputReference
 ```
@@ -6336,7 +6336,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesOutputReference
 ```
@@ -6669,7 +6669,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesRulesList
 ```
@@ -6829,7 +6829,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EntityresolutionMatchingWorkflowResolutionTechniquesRuleConditionPropertiesRulesOutputReference
 ```
@@ -7154,7 +7154,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EntityresolutionMatchingWorkflowTagsList
 ```
@@ -7314,7 +7314,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.entityresolutionMatchingWorkflow.EntityresolutionMatchingWorkflowTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/entityresolutionmatchingworkflow"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/entityresolution/v3/entityresolutionmatchingworkflow"
 
 entityresolutionmatchingworkflow.NewEntityresolutionMatchingWorkflowTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EntityresolutionMatchingWorkflowTagsOutputReference
 ```

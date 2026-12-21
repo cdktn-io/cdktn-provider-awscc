@@ -26,440 +26,61 @@ export interface DataAwsccGameliftContainerGroupDefinitionGameServerContainerDef
 }
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnToTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnToTerraform(struct);
 }
-
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnToHclTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOn | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOn | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // condition - computed: true, optional: false, required: false
-  public get condition() {
-    return this.getStringAttribute('condition');
-  }
-
-  // container_name - computed: true, optional: false, required: false
-  public get containerName() {
-    return this.getStringAttribute('container_name');
-  }
-}
-
-export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnOutputReference {
-    return new DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnToHclTerraform(struct);
 }
 export interface DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride {
 }
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideToTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideToTerraform(struct);
 }
-
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideToHclTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideOutputReference {
-    return new DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideToHclTerraform(struct);
 }
 export interface DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities {
 }
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilitiesToTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesToTerraform(struct);
 }
-
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilitiesToHclTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilitiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // include - computed: true, optional: false, required: false
-  public get include() {
-    return cdktn.Fn.tolist(this.getListAttribute('include'));
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesToHclTerraform(struct);
 }
 export interface DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints {
 }
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsToTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsToTerraform(struct);
 }
-
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsToHclTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // access_level - computed: true, optional: false, required: false
-  public get accessLevel() {
-    return this.getStringAttribute('access_level');
-  }
-
-  // container_path - computed: true, optional: false, required: false
-  public get containerPath() {
-    return this.getStringAttribute('container_path');
-  }
-
-  // instance_path - computed: true, optional: false, required: false
-  public get instancePath() {
-    return this.getStringAttribute('instance_path');
-  }
-}
-
-export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsOutputReference {
-    return new DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsToHclTerraform(struct);
 }
 export interface DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges {
 }
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesToTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesToTerraform(struct);
 }
-
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesToHclTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // from_port - computed: true, optional: false, required: false
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-
-  // protocol - computed: true, optional: false, required: false
-  public get protocol() {
-    return this.getStringAttribute('protocol');
-  }
-
-  // to_port - computed: true, optional: false, required: false
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-}
-
-export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesOutputReference {
-    return new DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesToHclTerraform(struct);
 }
 export interface DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration {
 }
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationToTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationToHclTerraform(struct?: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // container_port_ranges - computed: true, optional: false, required: false
-  private _containerPortRanges = new DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesList(this, "container_port_ranges", true);
-  public get containerPortRanges() {
-    return this._containerPortRanges;
-  }
+  return dataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinition {
 }
@@ -516,13 +137,13 @@ export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinit
   }
 
   // depends_on - computed: true, optional: false, required: false
-  private _dependsOn = new DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnList(this, "depends_on", false);
+  private _dependsOn = new DataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnList(this, "depends_on", false);
   public get dependsOn() {
     return this._dependsOn;
   }
 
   // environment_override - computed: true, optional: false, required: false
-  private _environmentOverride = new DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideList(this, "environment_override", true);
+  private _environmentOverride = new DataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideList(this, "environment_override", true);
   public get environmentOverride() {
     return this._environmentOverride;
   }
@@ -533,19 +154,19 @@ export class DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinit
   }
 
   // linux_capabilities - computed: true, optional: false, required: false
-  private _linuxCapabilities = new DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilitiesOutputReference(this, "linux_capabilities");
+  private _linuxCapabilities = new DataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesOutputReference(this, "linux_capabilities");
   public get linuxCapabilities() {
     return this._linuxCapabilities;
   }
 
   // mount_points - computed: true, optional: false, required: false
-  private _mountPoints = new DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsList(this, "mount_points", true);
+  private _mountPoints = new DataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsList(this, "mount_points", true);
   public get mountPoints() {
     return this._mountPoints;
   }
 
   // port_configuration - computed: true, optional: false, required: false
-  private _portConfiguration = new DataAwsccGameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationOutputReference(this, "port_configuration");
+  private _portConfiguration = new DataAwsccGameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationOutputReference(this, "port_configuration");
   public get portConfiguration() {
     return this._portConfiguration;
   }

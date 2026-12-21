@@ -95,149 +95,11 @@ export interface MediatailorFunctionAwsServiceRequestConfigurationCache {
 }
 
 export function mediatailorFunctionAwsServiceRequestConfigurationCacheToTerraform(struct?: MediatailorFunctionAwsServiceRequestConfigurationCache | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    ttl_maximum_seconds: cdktn.numberToTerraform(struct!.ttlMaximumSeconds),
-    ttl_minimum_seconds: cdktn.numberToTerraform(struct!.ttlMinimumSeconds),
-  }
+  return mediatailorFunctionHttpRequestConfigurationCacheToTerraform(struct);
 }
-
 
 export function mediatailorFunctionAwsServiceRequestConfigurationCacheToHclTerraform(struct?: MediatailorFunctionAwsServiceRequestConfigurationCache | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ttl_maximum_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.ttlMaximumSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    ttl_minimum_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.ttlMinimumSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorFunctionAwsServiceRequestConfigurationCacheOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediatailorFunctionAwsServiceRequestConfigurationCache | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._ttlMaximumSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ttlMaximumSeconds = this._ttlMaximumSeconds;
-    }
-    if (this._ttlMinimumSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ttlMinimumSeconds = this._ttlMinimumSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorFunctionAwsServiceRequestConfigurationCache | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._ttlMaximumSeconds = undefined;
-      this._ttlMinimumSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._ttlMaximumSeconds = value.ttlMaximumSeconds;
-      this._ttlMinimumSeconds = value.ttlMinimumSeconds;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // ttl_maximum_seconds - computed: true, optional: true, required: false
-  private _ttlMaximumSeconds?: number; 
-  public get ttlMaximumSeconds() {
-    return this.getNumberAttribute('ttl_maximum_seconds');
-  }
-  public set ttlMaximumSeconds(value: number) {
-    this._ttlMaximumSeconds = value;
-  }
-  public resetTtlMaximumSeconds() {
-    this._ttlMaximumSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ttlMaximumSecondsInput() {
-    return this._ttlMaximumSeconds;
-  }
-
-  // ttl_minimum_seconds - computed: true, optional: true, required: false
-  private _ttlMinimumSeconds?: number; 
-  public get ttlMinimumSeconds() {
-    return this.getNumberAttribute('ttl_minimum_seconds');
-  }
-  public set ttlMinimumSeconds(value: number) {
-    this._ttlMinimumSeconds = value;
-  }
-  public resetTtlMinimumSeconds() {
-    this._ttlMinimumSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ttlMinimumSecondsInput() {
-    return this._ttlMinimumSeconds;
-  }
+  return mediatailorFunctionHttpRequestConfigurationCacheToHclTerraform(struct);
 }
 export interface MediatailorFunctionAwsServiceRequestConfiguration {
   /**
@@ -307,7 +169,7 @@ export function mediatailorFunctionAwsServiceRequestConfigurationToTerraform(str
   }
   return {
     body: cdktn.stringToTerraform(struct!.body),
-    cache: mediatailorFunctionAwsServiceRequestConfigurationCacheToTerraform(struct!.cache),
+    cache: mediatailorFunctionHttpRequestConfigurationCacheToTerraform(struct!.cache),
     headers: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.headers),
     method_type: cdktn.stringToTerraform(struct!.methodType),
     output: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.output),
@@ -333,10 +195,10 @@ export function mediatailorFunctionAwsServiceRequestConfigurationToHclTerraform(
       storageClassType: "string",
     },
     cache: {
-      value: mediatailorFunctionAwsServiceRequestConfigurationCacheToHclTerraform(struct!.cache),
+      value: mediatailorFunctionHttpRequestConfigurationCacheToHclTerraform(struct!.cache),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediatailorFunctionAwsServiceRequestConfigurationCache",
+      storageClassType: "MediatailorFunctionHttpRequestConfigurationCache",
     },
     headers: {
       value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.headers),
@@ -505,7 +367,7 @@ export class MediatailorFunctionAwsServiceRequestConfigurationOutputReference ex
   }
 
   // cache - computed: true, optional: true, required: false
-  private _cache = new MediatailorFunctionAwsServiceRequestConfigurationCacheOutputReference(this, "cache");
+  private _cache = new MediatailorFunctionHttpRequestConfigurationCacheOutputReference(this, "cache");
   public get cache() {
     return this._cache;
   }
@@ -516,7 +378,7 @@ export class MediatailorFunctionAwsServiceRequestConfigurationOutputReference ex
     this._cache.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cacheInput() {
+  public get cacheInput(): MediatailorFunctionAwsServiceRequestConfigurationCache | cdktn.IResolvable | undefined {
     return this._cache.internalValue;
   }
 
@@ -1732,171 +1594,11 @@ export interface MediatailorFunctionSequentialExecutorConfigurationFunctionListS
 }
 
 export function mediatailorFunctionSequentialExecutorConfigurationFunctionListStructToTerraform(struct?: MediatailorFunctionSequentialExecutorConfigurationFunctionListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    alias: cdktn.stringToTerraform(struct!.alias),
-    function_id: cdktn.stringToTerraform(struct!.functionId),
-    run_condition: cdktn.stringToTerraform(struct!.runCondition),
-  }
+  return mediatailorFunctionConcurrentExecutorConfigurationFunctionListStructToTerraform(struct);
 }
-
 
 export function mediatailorFunctionSequentialExecutorConfigurationFunctionListStructToHclTerraform(struct?: MediatailorFunctionSequentialExecutorConfigurationFunctionListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    alias: {
-      value: cdktn.stringToHclTerraform(struct!.alias),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    function_id: {
-      value: cdktn.stringToHclTerraform(struct!.functionId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    run_condition: {
-      value: cdktn.stringToHclTerraform(struct!.runCondition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorFunctionSequentialExecutorConfigurationFunctionListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MediatailorFunctionSequentialExecutorConfigurationFunctionListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._alias !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.alias = this._alias;
-    }
-    if (this._functionId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.functionId = this._functionId;
-    }
-    if (this._runCondition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.runCondition = this._runCondition;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorFunctionSequentialExecutorConfigurationFunctionListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._alias = undefined;
-      this._functionId = undefined;
-      this._runCondition = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._alias = value.alias;
-      this._functionId = value.functionId;
-      this._runCondition = value.runCondition;
-    }
-  }
-
-  // alias - computed: true, optional: true, required: false
-  private _alias?: string; 
-  public get alias() {
-    return this.getStringAttribute('alias');
-  }
-  public set alias(value: string) {
-    this._alias = value;
-  }
-  public resetAlias() {
-    this._alias = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get aliasInput() {
-    return this._alias;
-  }
-
-  // function_id - computed: true, optional: true, required: false
-  private _functionId?: string; 
-  public get functionId() {
-    return this.getStringAttribute('function_id');
-  }
-  public set functionId(value: string) {
-    this._functionId = value;
-  }
-  public resetFunctionId() {
-    this._functionId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get functionIdInput() {
-    return this._functionId;
-  }
-
-  // run_condition - computed: true, optional: true, required: false
-  private _runCondition?: string; 
-  public get runCondition() {
-    return this.getStringAttribute('run_condition');
-  }
-  public set runCondition(value: string) {
-    this._runCondition = value;
-  }
-  public resetRunCondition() {
-    this._runCondition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get runConditionInput() {
-    return this._runCondition;
-  }
-}
-
-export class MediatailorFunctionSequentialExecutorConfigurationFunctionListStructList extends cdktn.ComplexList {
-  public internalValue? : MediatailorFunctionSequentialExecutorConfigurationFunctionListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MediatailorFunctionSequentialExecutorConfigurationFunctionListStructOutputReference {
-    return new MediatailorFunctionSequentialExecutorConfigurationFunctionListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mediatailorFunctionConcurrentExecutorConfigurationFunctionListStructToHclTerraform(struct);
 }
 export interface MediatailorFunctionSequentialExecutorConfiguration {
   /**
@@ -1931,7 +1633,7 @@ export function mediatailorFunctionSequentialExecutorConfigurationToTerraform(st
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    function_list: cdktn.listMapper(mediatailorFunctionSequentialExecutorConfigurationFunctionListStructToTerraform, false)(struct!.functionList),
+    function_list: cdktn.listMapper(mediatailorFunctionConcurrentExecutorConfigurationFunctionListStructToTerraform, false)(struct!.functionList),
     output: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.output),
     runtime: cdktn.stringToTerraform(struct!.runtime),
     timeout_milliseconds: cdktn.numberToTerraform(struct!.timeoutMilliseconds),
@@ -1946,10 +1648,10 @@ export function mediatailorFunctionSequentialExecutorConfigurationToHclTerraform
   }
   const attrs = {
     function_list: {
-      value: cdktn.listMapperHcl(mediatailorFunctionSequentialExecutorConfigurationFunctionListStructToHclTerraform, false)(struct!.functionList),
+      value: cdktn.listMapperHcl(mediatailorFunctionConcurrentExecutorConfigurationFunctionListStructToHclTerraform, false)(struct!.functionList),
       isBlock: true,
       type: "list",
-      storageClassType: "MediatailorFunctionSequentialExecutorConfigurationFunctionListStructList",
+      storageClassType: "MediatailorFunctionConcurrentExecutorConfigurationFunctionListStructList",
     },
     output: {
       value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.output),
@@ -2036,7 +1738,7 @@ export class MediatailorFunctionSequentialExecutorConfigurationOutputReference e
   }
 
   // function_list - computed: true, optional: true, required: false
-  private _functionList = new MediatailorFunctionSequentialExecutorConfigurationFunctionListStructList(this, "function_list", false);
+  private _functionList = new MediatailorFunctionConcurrentExecutorConfigurationFunctionListStructList(this, "function_list", false);
   public get functionList() {
     return this._functionList;
   }
@@ -2047,7 +1749,7 @@ export class MediatailorFunctionSequentialExecutorConfigurationOutputReference e
     this._functionList.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get functionListInput() {
+  public get functionListInput(): MediatailorFunctionSequentialExecutorConfigurationFunctionListStruct[] | cdktn.IResolvable | undefined {
     return this._functionList.internalValue;
   }
 
@@ -2270,149 +1972,11 @@ export interface MediatailorFunctionVastRequestConfigurationCache {
 }
 
 export function mediatailorFunctionVastRequestConfigurationCacheToTerraform(struct?: MediatailorFunctionVastRequestConfigurationCache | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    ttl_maximum_seconds: cdktn.numberToTerraform(struct!.ttlMaximumSeconds),
-    ttl_minimum_seconds: cdktn.numberToTerraform(struct!.ttlMinimumSeconds),
-  }
+  return mediatailorFunctionHttpRequestConfigurationCacheToTerraform(struct);
 }
-
 
 export function mediatailorFunctionVastRequestConfigurationCacheToHclTerraform(struct?: MediatailorFunctionVastRequestConfigurationCache | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ttl_maximum_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.ttlMaximumSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    ttl_minimum_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.ttlMinimumSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorFunctionVastRequestConfigurationCacheOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediatailorFunctionVastRequestConfigurationCache | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._ttlMaximumSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ttlMaximumSeconds = this._ttlMaximumSeconds;
-    }
-    if (this._ttlMinimumSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ttlMinimumSeconds = this._ttlMinimumSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorFunctionVastRequestConfigurationCache | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._ttlMaximumSeconds = undefined;
-      this._ttlMinimumSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._ttlMaximumSeconds = value.ttlMaximumSeconds;
-      this._ttlMinimumSeconds = value.ttlMinimumSeconds;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // ttl_maximum_seconds - computed: true, optional: true, required: false
-  private _ttlMaximumSeconds?: number; 
-  public get ttlMaximumSeconds() {
-    return this.getNumberAttribute('ttl_maximum_seconds');
-  }
-  public set ttlMaximumSeconds(value: number) {
-    this._ttlMaximumSeconds = value;
-  }
-  public resetTtlMaximumSeconds() {
-    this._ttlMaximumSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ttlMaximumSecondsInput() {
-    return this._ttlMaximumSeconds;
-  }
-
-  // ttl_minimum_seconds - computed: true, optional: true, required: false
-  private _ttlMinimumSeconds?: number; 
-  public get ttlMinimumSeconds() {
-    return this.getNumberAttribute('ttl_minimum_seconds');
-  }
-  public set ttlMinimumSeconds(value: number) {
-    this._ttlMinimumSeconds = value;
-  }
-  public resetTtlMinimumSeconds() {
-    this._ttlMinimumSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ttlMinimumSecondsInput() {
-    return this._ttlMinimumSeconds;
-  }
+  return mediatailorFunctionHttpRequestConfigurationCacheToHclTerraform(struct);
 }
 export interface MediatailorFunctionVastRequestConfiguration {
   /**
@@ -2464,294 +2028,11 @@ export interface MediatailorFunctionVastRequestConfiguration {
 }
 
 export function mediatailorFunctionVastRequestConfigurationToTerraform(struct?: MediatailorFunctionVastRequestConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    body: cdktn.stringToTerraform(struct!.body),
-    cache: mediatailorFunctionVastRequestConfigurationCacheToTerraform(struct!.cache),
-    headers: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.headers),
-    method_type: cdktn.stringToTerraform(struct!.methodType),
-    output: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.output),
-    request_timeout_milliseconds: cdktn.numberToTerraform(struct!.requestTimeoutMilliseconds),
-    runtime: cdktn.stringToTerraform(struct!.runtime),
-    url: cdktn.stringToTerraform(struct!.url),
-  }
+  return mediatailorFunctionHttpRequestConfigurationToTerraform(struct);
 }
-
 
 export function mediatailorFunctionVastRequestConfigurationToHclTerraform(struct?: MediatailorFunctionVastRequestConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    body: {
-      value: cdktn.stringToHclTerraform(struct!.body),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cache: {
-      value: mediatailorFunctionVastRequestConfigurationCacheToHclTerraform(struct!.cache),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MediatailorFunctionVastRequestConfigurationCache",
-    },
-    headers: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.headers),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    method_type: {
-      value: cdktn.stringToHclTerraform(struct!.methodType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    output: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.output),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    request_timeout_milliseconds: {
-      value: cdktn.numberToHclTerraform(struct!.requestTimeoutMilliseconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    runtime: {
-      value: cdktn.stringToHclTerraform(struct!.runtime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    url: {
-      value: cdktn.stringToHclTerraform(struct!.url),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediatailorFunctionVastRequestConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediatailorFunctionVastRequestConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._body !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.body = this._body;
-    }
-    if (this._cache?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cache = this._cache?.internalValue;
-    }
-    if (this._headers !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headers = this._headers;
-    }
-    if (this._methodType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.methodType = this._methodType;
-    }
-    if (this._output !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.output = this._output;
-    }
-    if (this._requestTimeoutMilliseconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestTimeoutMilliseconds = this._requestTimeoutMilliseconds;
-    }
-    if (this._runtime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.runtime = this._runtime;
-    }
-    if (this._url !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.url = this._url;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediatailorFunctionVastRequestConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._body = undefined;
-      this._cache.internalValue = undefined;
-      this._headers = undefined;
-      this._methodType = undefined;
-      this._output = undefined;
-      this._requestTimeoutMilliseconds = undefined;
-      this._runtime = undefined;
-      this._url = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._body = value.body;
-      this._cache.internalValue = value.cache;
-      this._headers = value.headers;
-      this._methodType = value.methodType;
-      this._output = value.output;
-      this._requestTimeoutMilliseconds = value.requestTimeoutMilliseconds;
-      this._runtime = value.runtime;
-      this._url = value.url;
-    }
-  }
-
-  // body - computed: true, optional: true, required: false
-  private _body?: string; 
-  public get body() {
-    return this.getStringAttribute('body');
-  }
-  public set body(value: string) {
-    this._body = value;
-  }
-  public resetBody() {
-    this._body = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bodyInput() {
-    return this._body;
-  }
-
-  // cache - computed: true, optional: true, required: false
-  private _cache = new MediatailorFunctionVastRequestConfigurationCacheOutputReference(this, "cache");
-  public get cache() {
-    return this._cache;
-  }
-  public putCache(value: MediatailorFunctionVastRequestConfigurationCache) {
-    this._cache.internalValue = value;
-  }
-  public resetCache() {
-    this._cache.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cacheInput() {
-    return this._cache.internalValue;
-  }
-
-  // headers - computed: true, optional: true, required: false
-  private _headers?: { [key: string]: string }; 
-  public get headers() {
-    return this.getStringMapAttribute('headers');
-  }
-  public set headers(value: { [key: string]: string }) {
-    this._headers = value;
-  }
-  public resetHeaders() {
-    this._headers = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headersInput() {
-    return this._headers;
-  }
-
-  // method_type - computed: true, optional: true, required: false
-  private _methodType?: string; 
-  public get methodType() {
-    return this.getStringAttribute('method_type');
-  }
-  public set methodType(value: string) {
-    this._methodType = value;
-  }
-  public resetMethodType() {
-    this._methodType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get methodTypeInput() {
-    return this._methodType;
-  }
-
-  // output - computed: true, optional: true, required: false
-  private _output?: { [key: string]: string }; 
-  public get output() {
-    return this.getStringMapAttribute('output');
-  }
-  public set output(value: { [key: string]: string }) {
-    this._output = value;
-  }
-  public resetOutput() {
-    this._output = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get outputInput() {
-    return this._output;
-  }
-
-  // request_timeout_milliseconds - computed: true, optional: true, required: false
-  private _requestTimeoutMilliseconds?: number; 
-  public get requestTimeoutMilliseconds() {
-    return this.getNumberAttribute('request_timeout_milliseconds');
-  }
-  public set requestTimeoutMilliseconds(value: number) {
-    this._requestTimeoutMilliseconds = value;
-  }
-  public resetRequestTimeoutMilliseconds() {
-    this._requestTimeoutMilliseconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestTimeoutMillisecondsInput() {
-    return this._requestTimeoutMilliseconds;
-  }
-
-  // runtime - computed: true, optional: true, required: false
-  private _runtime?: string; 
-  public get runtime() {
-    return this.getStringAttribute('runtime');
-  }
-  public set runtime(value: string) {
-    this._runtime = value;
-  }
-  public resetRuntime() {
-    this._runtime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get runtimeInput() {
-    return this._runtime;
-  }
-
-  // url - computed: true, optional: true, required: false
-  private _url?: string; 
-  public get url() {
-    return this.getStringAttribute('url');
-  }
-  public set url(value: string) {
-    this._url = value;
-  }
-  public resetUrl() {
-    this._url = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlInput() {
-    return this._url;
-  }
+  return mediatailorFunctionHttpRequestConfigurationToHclTerraform(struct);
 }
 
 /**
@@ -2970,7 +2251,7 @@ export class MediatailorFunction extends cdktn.TerraformResource {
   }
 
   // vast_request_configuration - computed: true, optional: true, required: false
-  private _vastRequestConfiguration = new MediatailorFunctionVastRequestConfigurationOutputReference(this, "vast_request_configuration");
+  private _vastRequestConfiguration = new MediatailorFunctionHttpRequestConfigurationOutputReference(this, "vast_request_configuration");
   public get vastRequestConfiguration() {
     return this._vastRequestConfiguration;
   }
@@ -2981,7 +2262,7 @@ export class MediatailorFunction extends cdktn.TerraformResource {
     this._vastRequestConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vastRequestConfigurationInput() {
+  public get vastRequestConfigurationInput(): MediatailorFunctionVastRequestConfiguration | cdktn.IResolvable | undefined {
     return this._vastRequestConfiguration.internalValue;
   }
 
@@ -3000,7 +2281,7 @@ export class MediatailorFunction extends cdktn.TerraformResource {
       http_request_configuration: mediatailorFunctionHttpRequestConfigurationToTerraform(this._httpRequestConfiguration.internalValue),
       sequential_executor_configuration: mediatailorFunctionSequentialExecutorConfigurationToTerraform(this._sequentialExecutorConfiguration.internalValue),
       tags: cdktn.listMapper(mediatailorFunctionTagsToTerraform, false)(this._tags.internalValue),
-      vast_request_configuration: mediatailorFunctionVastRequestConfigurationToTerraform(this._vastRequestConfiguration.internalValue),
+      vast_request_configuration: mediatailorFunctionHttpRequestConfigurationToTerraform(this._vastRequestConfiguration.internalValue),
     };
   }
 
@@ -3061,10 +2342,10 @@ export class MediatailorFunction extends cdktn.TerraformResource {
         storageClassType: "MediatailorFunctionTagsList",
       },
       vast_request_configuration: {
-        value: mediatailorFunctionVastRequestConfigurationToHclTerraform(this._vastRequestConfiguration.internalValue),
+        value: mediatailorFunctionHttpRequestConfigurationToHclTerraform(this._vastRequestConfiguration.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "MediatailorFunctionVastRequestConfiguration",
+        storageClassType: "MediatailorFunctionHttpRequestConfiguration",
       },
     };
 

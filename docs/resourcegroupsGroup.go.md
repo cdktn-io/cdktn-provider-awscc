@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.NewResourcegroupsGroup(scope Construct, id *string, config ResourcegroupsGroupConfig) ResourcegroupsGroup
 ```
@@ -509,7 +509,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.ResourcegroupsGroup_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.ResourcegroupsGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ resourcegroupsgroup.ResourcegroupsGroup_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.ResourcegroupsGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ resourcegroupsgroup.ResourcegroupsGroup_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.ResourcegroupsGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -952,7 +952,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 &resourcegroupsgroup.ResourcegroupsGroupConfig {
 	Connection: interface{},
@@ -965,7 +965,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup
 	Name: *string,
 	Configuration: interface{},
 	Description: *string,
-	ResourceQuery: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.resourcegroupsGroup.ResourcegroupsGroupResourceQuery,
+	ResourceQuery: github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3.resourcegroupsGroup.ResourcegroupsGroupResourceQuery,
 	Resources: *[]*string,
 	Tags: interface{},
 }
@@ -1142,7 +1142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 &resourcegroupsgroup.ResourcegroupsGroupConfiguration {
 	Parameters: interface{},
@@ -1188,7 +1188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupConfigurationParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 &resourcegroupsgroup.ResourcegroupsGroupConfigurationParameters {
 	Name: *string,
@@ -1234,10 +1234,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupResourceQuery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 &resourcegroupsgroup.ResourcegroupsGroupResourceQuery {
-	Query: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.resourcegroupsGroup.ResourcegroupsGroupResourceQueryQuery,
+	Query: github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3.resourcegroupsGroup.ResourcegroupsGroupResourceQueryQuery,
 	Type: *string,
 }
 ```
@@ -1280,7 +1280,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupResourceQueryQuery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 &resourcegroupsgroup.ResourcegroupsGroupResourceQueryQuery {
 	ResourceTypeFilters: *[]*string,
@@ -1340,7 +1340,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupResourceQueryQueryTagFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 &resourcegroupsgroup.ResourcegroupsGroupResourceQueryQueryTagFilters {
 	Key: *string,
@@ -1386,7 +1386,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 &resourcegroupsgroup.ResourcegroupsGroupTags {
 	Key: *string,
@@ -1434,7 +1434,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.NewResourcegroupsGroupConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ResourcegroupsGroupConfigurationList
 ```
@@ -1594,7 +1594,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.NewResourcegroupsGroupConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ResourcegroupsGroupConfigurationOutputReference
 ```
@@ -1932,7 +1932,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupConfigurationParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.NewResourcegroupsGroupConfigurationParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ResourcegroupsGroupConfigurationParametersList
 ```
@@ -2092,7 +2092,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupConfigurationParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.NewResourcegroupsGroupConfigurationParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ResourcegroupsGroupConfigurationParametersOutputReference
 ```
@@ -2417,7 +2417,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupResourceQueryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.NewResourcegroupsGroupResourceQueryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ResourcegroupsGroupResourceQueryOutputReference
 ```
@@ -2737,7 +2737,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupResourceQueryQueryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.NewResourcegroupsGroupResourceQueryQueryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ResourcegroupsGroupResourceQueryQueryOutputReference
 ```
@@ -3086,7 +3086,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupResourceQueryQueryTagFiltersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.NewResourcegroupsGroupResourceQueryQueryTagFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ResourcegroupsGroupResourceQueryQueryTagFiltersList
 ```
@@ -3246,7 +3246,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupResourceQueryQueryTagFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.NewResourcegroupsGroupResourceQueryQueryTagFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ResourcegroupsGroupResourceQueryQueryTagFiltersOutputReference
 ```
@@ -3571,7 +3571,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.NewResourcegroupsGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ResourcegroupsGroupTagsList
 ```
@@ -3731,7 +3731,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourcegroupsGroup.ResourcegroupsGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourcegroupsgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourcegroups/v3/resourcegroupsgroup"
 
 resourcegroupsgroup.NewResourcegroupsGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ResourcegroupsGroupTagsOutputReference
 ```

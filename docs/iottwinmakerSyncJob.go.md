@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iottwinmakerSyncJob.IottwinmakerSyncJob.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iottwinmakersyncjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/iottwinmakersyncjob"
 
 iottwinmakersyncjob.NewIottwinmakerSyncJob(scope Construct, id *string, config IottwinmakerSyncJobConfig) IottwinmakerSyncJob
 ```
@@ -442,7 +442,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iottwinmakerSyncJob.IottwinmakerSyncJob.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iottwinmakersyncjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/iottwinmakersyncjob"
 
 iottwinmakersyncjob.IottwinmakerSyncJob_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iottwinmakerSyncJob.IottwinmakerSyncJob.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iottwinmakersyncjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/iottwinmakersyncjob"
 
 iottwinmakersyncjob.IottwinmakerSyncJob_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ iottwinmakersyncjob.IottwinmakerSyncJob_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iottwinmakerSyncJob.IottwinmakerSyncJob.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iottwinmakersyncjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/iottwinmakersyncjob"
 
 iottwinmakersyncjob.IottwinmakerSyncJob_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ iottwinmakersyncjob.IottwinmakerSyncJob_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iottwinmakerSyncJob.IottwinmakerSyncJob.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iottwinmakersyncjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/iottwinmakersyncjob"
 
 iottwinmakersyncjob.IottwinmakerSyncJob_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -874,7 +874,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iottwinmakerSyncJob.IottwinmakerSyncJobConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iottwinmakersyncjob"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iottwinmaker/v3/iottwinmakersyncjob"
 
 &iottwinmakersyncjob.IottwinmakerSyncJobConfig {
 	Connection: interface{},

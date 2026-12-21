@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicies.DataAwsccBedrockAutomatedReasoningPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicies"
 
 dataawsccbedrockautomatedreasoningpolicies.NewDataAwsccBedrockAutomatedReasoningPolicies(scope Construct, id *string, config DataAwsccBedrockAutomatedReasoningPoliciesConfig) DataAwsccBedrockAutomatedReasoningPolicies
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicies.DataAwsccBedrockAutomatedReasoningPolicies.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicies"
 
 dataawsccbedrockautomatedreasoningpolicies.DataAwsccBedrockAutomatedReasoningPolicies_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicies.DataAwsccBedrockAutomatedReasoningPolicies.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicies"
 
 dataawsccbedrockautomatedreasoningpolicies.DataAwsccBedrockAutomatedReasoningPolicies_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbedrockautomatedreasoningpolicies.DataAwsccBedrockAutomatedReasoningPol
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicies.DataAwsccBedrockAutomatedReasoningPolicies.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicies"
 
 dataawsccbedrockautomatedreasoningpolicies.DataAwsccBedrockAutomatedReasoningPolicies_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbedrockautomatedreasoningpolicies.DataAwsccBedrockAutomatedReasoningPol
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicies.DataAwsccBedrockAutomatedReasoningPolicies.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicies"
 
 dataawsccbedrockautomatedreasoningpolicies.DataAwsccBedrockAutomatedReasoningPolicies_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicies.DataAwsccBedrockAutomatedReasoningPoliciesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbedrockautomatedreasoningpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/dataawsccbedrockautomatedreasoningpolicies"
 
 &dataawsccbedrockautomatedreasoningpolicies.DataAwsccBedrockAutomatedReasoningPoliciesConfig {
 	Connection: interface{},

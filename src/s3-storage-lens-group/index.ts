@@ -43,142 +43,11 @@ export interface S3StorageLensGroupFilterAndMatchAnyTag {
 }
 
 export function s3StorageLensGroupFilterAndMatchAnyTagToTerraform(struct?: S3StorageLensGroupFilterAndMatchAnyTag | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return s3StorageLensGroupFilterMatchAnyTagToTerraform(struct);
 }
-
 
 export function s3StorageLensGroupFilterAndMatchAnyTagToHclTerraform(struct?: S3StorageLensGroupFilterAndMatchAnyTag | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3StorageLensGroupFilterAndMatchAnyTagOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): S3StorageLensGroupFilterAndMatchAnyTag | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3StorageLensGroupFilterAndMatchAnyTag | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class S3StorageLensGroupFilterAndMatchAnyTagList extends cdktn.ComplexList {
-  public internalValue? : S3StorageLensGroupFilterAndMatchAnyTag[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): S3StorageLensGroupFilterAndMatchAnyTagOutputReference {
-    return new S3StorageLensGroupFilterAndMatchAnyTagOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return s3StorageLensGroupFilterMatchAnyTagToHclTerraform(struct);
 }
 export interface S3StorageLensGroupFilterAndMatchObjectAge {
   /**
@@ -196,120 +65,11 @@ export interface S3StorageLensGroupFilterAndMatchObjectAge {
 }
 
 export function s3StorageLensGroupFilterAndMatchObjectAgeToTerraform(struct?: S3StorageLensGroupFilterAndMatchObjectAge | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    days_greater_than: cdktn.numberToTerraform(struct!.daysGreaterThan),
-    days_less_than: cdktn.numberToTerraform(struct!.daysLessThan),
-  }
+  return s3StorageLensGroupFilterMatchObjectAgeToTerraform(struct);
 }
-
 
 export function s3StorageLensGroupFilterAndMatchObjectAgeToHclTerraform(struct?: S3StorageLensGroupFilterAndMatchObjectAge | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    days_greater_than: {
-      value: cdktn.numberToHclTerraform(struct!.daysGreaterThan),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    days_less_than: {
-      value: cdktn.numberToHclTerraform(struct!.daysLessThan),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3StorageLensGroupFilterAndMatchObjectAgeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3StorageLensGroupFilterAndMatchObjectAge | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._daysGreaterThan !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.daysGreaterThan = this._daysGreaterThan;
-    }
-    if (this._daysLessThan !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.daysLessThan = this._daysLessThan;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3StorageLensGroupFilterAndMatchObjectAge | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._daysGreaterThan = undefined;
-      this._daysLessThan = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._daysGreaterThan = value.daysGreaterThan;
-      this._daysLessThan = value.daysLessThan;
-    }
-  }
-
-  // days_greater_than - computed: true, optional: true, required: false
-  private _daysGreaterThan?: number; 
-  public get daysGreaterThan() {
-    return this.getNumberAttribute('days_greater_than');
-  }
-  public set daysGreaterThan(value: number) {
-    this._daysGreaterThan = value;
-  }
-  public resetDaysGreaterThan() {
-    this._daysGreaterThan = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get daysGreaterThanInput() {
-    return this._daysGreaterThan;
-  }
-
-  // days_less_than - computed: true, optional: true, required: false
-  private _daysLessThan?: number; 
-  public get daysLessThan() {
-    return this.getNumberAttribute('days_less_than');
-  }
-  public set daysLessThan(value: number) {
-    this._daysLessThan = value;
-  }
-  public resetDaysLessThan() {
-    this._daysLessThan = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get daysLessThanInput() {
-    return this._daysLessThan;
-  }
+  return s3StorageLensGroupFilterMatchObjectAgeToHclTerraform(struct);
 }
 export interface S3StorageLensGroupFilterAndMatchObjectSize {
   /**
@@ -327,120 +87,11 @@ export interface S3StorageLensGroupFilterAndMatchObjectSize {
 }
 
 export function s3StorageLensGroupFilterAndMatchObjectSizeToTerraform(struct?: S3StorageLensGroupFilterAndMatchObjectSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bytes_greater_than: cdktn.numberToTerraform(struct!.bytesGreaterThan),
-    bytes_less_than: cdktn.numberToTerraform(struct!.bytesLessThan),
-  }
+  return s3StorageLensGroupFilterMatchObjectSizeToTerraform(struct);
 }
-
 
 export function s3StorageLensGroupFilterAndMatchObjectSizeToHclTerraform(struct?: S3StorageLensGroupFilterAndMatchObjectSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bytes_greater_than: {
-      value: cdktn.numberToHclTerraform(struct!.bytesGreaterThan),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    bytes_less_than: {
-      value: cdktn.numberToHclTerraform(struct!.bytesLessThan),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3StorageLensGroupFilterAndMatchObjectSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3StorageLensGroupFilterAndMatchObjectSize | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bytesGreaterThan !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bytesGreaterThan = this._bytesGreaterThan;
-    }
-    if (this._bytesLessThan !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bytesLessThan = this._bytesLessThan;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3StorageLensGroupFilterAndMatchObjectSize | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bytesGreaterThan = undefined;
-      this._bytesLessThan = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bytesGreaterThan = value.bytesGreaterThan;
-      this._bytesLessThan = value.bytesLessThan;
-    }
-  }
-
-  // bytes_greater_than - computed: true, optional: true, required: false
-  private _bytesGreaterThan?: number; 
-  public get bytesGreaterThan() {
-    return this.getNumberAttribute('bytes_greater_than');
-  }
-  public set bytesGreaterThan(value: number) {
-    this._bytesGreaterThan = value;
-  }
-  public resetBytesGreaterThan() {
-    this._bytesGreaterThan = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bytesGreaterThanInput() {
-    return this._bytesGreaterThan;
-  }
-
-  // bytes_less_than - computed: true, optional: true, required: false
-  private _bytesLessThan?: number; 
-  public get bytesLessThan() {
-    return this.getNumberAttribute('bytes_less_than');
-  }
-  public set bytesLessThan(value: number) {
-    this._bytesLessThan = value;
-  }
-  public resetBytesLessThan() {
-    this._bytesLessThan = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bytesLessThanInput() {
-    return this._bytesLessThan;
-  }
+  return s3StorageLensGroupFilterMatchObjectSizeToHclTerraform(struct);
 }
 export interface S3StorageLensGroupFilterAnd {
   /**
@@ -476,207 +127,11 @@ export interface S3StorageLensGroupFilterAnd {
 }
 
 export function s3StorageLensGroupFilterAndToTerraform(struct?: S3StorageLensGroupFilterAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    match_any_prefix: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchAnyPrefix),
-    match_any_suffix: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchAnySuffix),
-    match_any_tag: cdktn.listMapper(s3StorageLensGroupFilterAndMatchAnyTagToTerraform, false)(struct!.matchAnyTag),
-    match_object_age: s3StorageLensGroupFilterAndMatchObjectAgeToTerraform(struct!.matchObjectAge),
-    match_object_size: s3StorageLensGroupFilterAndMatchObjectSizeToTerraform(struct!.matchObjectSize),
-  }
+  return s3StorageLensGroupFilterOrToTerraform(struct);
 }
-
 
 export function s3StorageLensGroupFilterAndToHclTerraform(struct?: S3StorageLensGroupFilterAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    match_any_prefix: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchAnyPrefix),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    match_any_suffix: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchAnySuffix),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    match_any_tag: {
-      value: cdktn.listMapperHcl(s3StorageLensGroupFilterAndMatchAnyTagToHclTerraform, false)(struct!.matchAnyTag),
-      isBlock: true,
-      type: "set",
-      storageClassType: "S3StorageLensGroupFilterAndMatchAnyTagList",
-    },
-    match_object_age: {
-      value: s3StorageLensGroupFilterAndMatchObjectAgeToHclTerraform(struct!.matchObjectAge),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "S3StorageLensGroupFilterAndMatchObjectAge",
-    },
-    match_object_size: {
-      value: s3StorageLensGroupFilterAndMatchObjectSizeToHclTerraform(struct!.matchObjectSize),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "S3StorageLensGroupFilterAndMatchObjectSize",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3StorageLensGroupFilterAndOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3StorageLensGroupFilterAnd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._matchAnyPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchAnyPrefix = this._matchAnyPrefix;
-    }
-    if (this._matchAnySuffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchAnySuffix = this._matchAnySuffix;
-    }
-    if (this._matchAnyTag?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchAnyTag = this._matchAnyTag?.internalValue;
-    }
-    if (this._matchObjectAge?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchObjectAge = this._matchObjectAge?.internalValue;
-    }
-    if (this._matchObjectSize?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchObjectSize = this._matchObjectSize?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3StorageLensGroupFilterAnd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._matchAnyPrefix = undefined;
-      this._matchAnySuffix = undefined;
-      this._matchAnyTag.internalValue = undefined;
-      this._matchObjectAge.internalValue = undefined;
-      this._matchObjectSize.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._matchAnyPrefix = value.matchAnyPrefix;
-      this._matchAnySuffix = value.matchAnySuffix;
-      this._matchAnyTag.internalValue = value.matchAnyTag;
-      this._matchObjectAge.internalValue = value.matchObjectAge;
-      this._matchObjectSize.internalValue = value.matchObjectSize;
-    }
-  }
-
-  // match_any_prefix - computed: true, optional: true, required: false
-  private _matchAnyPrefix?: string[]; 
-  public get matchAnyPrefix() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_any_prefix'));
-  }
-  public set matchAnyPrefix(value: string[]) {
-    this._matchAnyPrefix = value;
-  }
-  public resetMatchAnyPrefix() {
-    this._matchAnyPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchAnyPrefixInput() {
-    return this._matchAnyPrefix;
-  }
-
-  // match_any_suffix - computed: true, optional: true, required: false
-  private _matchAnySuffix?: string[]; 
-  public get matchAnySuffix() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_any_suffix'));
-  }
-  public set matchAnySuffix(value: string[]) {
-    this._matchAnySuffix = value;
-  }
-  public resetMatchAnySuffix() {
-    this._matchAnySuffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchAnySuffixInput() {
-    return this._matchAnySuffix;
-  }
-
-  // match_any_tag - computed: true, optional: true, required: false
-  private _matchAnyTag = new S3StorageLensGroupFilterAndMatchAnyTagList(this, "match_any_tag", true);
-  public get matchAnyTag() {
-    return this._matchAnyTag;
-  }
-  public putMatchAnyTag(value: S3StorageLensGroupFilterAndMatchAnyTag[] | cdktn.IResolvable) {
-    this._matchAnyTag.internalValue = value;
-  }
-  public resetMatchAnyTag() {
-    this._matchAnyTag.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchAnyTagInput() {
-    return this._matchAnyTag.internalValue;
-  }
-
-  // match_object_age - computed: true, optional: true, required: false
-  private _matchObjectAge = new S3StorageLensGroupFilterAndMatchObjectAgeOutputReference(this, "match_object_age");
-  public get matchObjectAge() {
-    return this._matchObjectAge;
-  }
-  public putMatchObjectAge(value: S3StorageLensGroupFilterAndMatchObjectAge) {
-    this._matchObjectAge.internalValue = value;
-  }
-  public resetMatchObjectAge() {
-    this._matchObjectAge.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchObjectAgeInput() {
-    return this._matchObjectAge.internalValue;
-  }
-
-  // match_object_size - computed: true, optional: true, required: false
-  private _matchObjectSize = new S3StorageLensGroupFilterAndMatchObjectSizeOutputReference(this, "match_object_size");
-  public get matchObjectSize() {
-    return this._matchObjectSize;
-  }
-  public putMatchObjectSize(value: S3StorageLensGroupFilterAndMatchObjectSize) {
-    this._matchObjectSize.internalValue = value;
-  }
-  public resetMatchObjectSize() {
-    this._matchObjectSize.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchObjectSizeInput() {
-    return this._matchObjectSize.internalValue;
-  }
+  return s3StorageLensGroupFilterOrToHclTerraform(struct);
 }
 export interface S3StorageLensGroupFilterMatchAnyTag {
   /**
@@ -1101,142 +556,11 @@ export interface S3StorageLensGroupFilterOrMatchAnyTag {
 }
 
 export function s3StorageLensGroupFilterOrMatchAnyTagToTerraform(struct?: S3StorageLensGroupFilterOrMatchAnyTag | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return s3StorageLensGroupFilterMatchAnyTagToTerraform(struct);
 }
-
 
 export function s3StorageLensGroupFilterOrMatchAnyTagToHclTerraform(struct?: S3StorageLensGroupFilterOrMatchAnyTag | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3StorageLensGroupFilterOrMatchAnyTagOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): S3StorageLensGroupFilterOrMatchAnyTag | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3StorageLensGroupFilterOrMatchAnyTag | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class S3StorageLensGroupFilterOrMatchAnyTagList extends cdktn.ComplexList {
-  public internalValue? : S3StorageLensGroupFilterOrMatchAnyTag[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): S3StorageLensGroupFilterOrMatchAnyTagOutputReference {
-    return new S3StorageLensGroupFilterOrMatchAnyTagOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return s3StorageLensGroupFilterMatchAnyTagToHclTerraform(struct);
 }
 export interface S3StorageLensGroupFilterOrMatchObjectAge {
   /**
@@ -1254,120 +578,11 @@ export interface S3StorageLensGroupFilterOrMatchObjectAge {
 }
 
 export function s3StorageLensGroupFilterOrMatchObjectAgeToTerraform(struct?: S3StorageLensGroupFilterOrMatchObjectAge | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    days_greater_than: cdktn.numberToTerraform(struct!.daysGreaterThan),
-    days_less_than: cdktn.numberToTerraform(struct!.daysLessThan),
-  }
+  return s3StorageLensGroupFilterMatchObjectAgeToTerraform(struct);
 }
-
 
 export function s3StorageLensGroupFilterOrMatchObjectAgeToHclTerraform(struct?: S3StorageLensGroupFilterOrMatchObjectAge | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    days_greater_than: {
-      value: cdktn.numberToHclTerraform(struct!.daysGreaterThan),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    days_less_than: {
-      value: cdktn.numberToHclTerraform(struct!.daysLessThan),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3StorageLensGroupFilterOrMatchObjectAgeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3StorageLensGroupFilterOrMatchObjectAge | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._daysGreaterThan !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.daysGreaterThan = this._daysGreaterThan;
-    }
-    if (this._daysLessThan !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.daysLessThan = this._daysLessThan;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3StorageLensGroupFilterOrMatchObjectAge | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._daysGreaterThan = undefined;
-      this._daysLessThan = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._daysGreaterThan = value.daysGreaterThan;
-      this._daysLessThan = value.daysLessThan;
-    }
-  }
-
-  // days_greater_than - computed: true, optional: true, required: false
-  private _daysGreaterThan?: number; 
-  public get daysGreaterThan() {
-    return this.getNumberAttribute('days_greater_than');
-  }
-  public set daysGreaterThan(value: number) {
-    this._daysGreaterThan = value;
-  }
-  public resetDaysGreaterThan() {
-    this._daysGreaterThan = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get daysGreaterThanInput() {
-    return this._daysGreaterThan;
-  }
-
-  // days_less_than - computed: true, optional: true, required: false
-  private _daysLessThan?: number; 
-  public get daysLessThan() {
-    return this.getNumberAttribute('days_less_than');
-  }
-  public set daysLessThan(value: number) {
-    this._daysLessThan = value;
-  }
-  public resetDaysLessThan() {
-    this._daysLessThan = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get daysLessThanInput() {
-    return this._daysLessThan;
-  }
+  return s3StorageLensGroupFilterMatchObjectAgeToHclTerraform(struct);
 }
 export interface S3StorageLensGroupFilterOrMatchObjectSize {
   /**
@@ -1385,120 +600,11 @@ export interface S3StorageLensGroupFilterOrMatchObjectSize {
 }
 
 export function s3StorageLensGroupFilterOrMatchObjectSizeToTerraform(struct?: S3StorageLensGroupFilterOrMatchObjectSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bytes_greater_than: cdktn.numberToTerraform(struct!.bytesGreaterThan),
-    bytes_less_than: cdktn.numberToTerraform(struct!.bytesLessThan),
-  }
+  return s3StorageLensGroupFilterMatchObjectSizeToTerraform(struct);
 }
-
 
 export function s3StorageLensGroupFilterOrMatchObjectSizeToHclTerraform(struct?: S3StorageLensGroupFilterOrMatchObjectSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bytes_greater_than: {
-      value: cdktn.numberToHclTerraform(struct!.bytesGreaterThan),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    bytes_less_than: {
-      value: cdktn.numberToHclTerraform(struct!.bytesLessThan),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3StorageLensGroupFilterOrMatchObjectSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): S3StorageLensGroupFilterOrMatchObjectSize | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bytesGreaterThan !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bytesGreaterThan = this._bytesGreaterThan;
-    }
-    if (this._bytesLessThan !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bytesLessThan = this._bytesLessThan;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3StorageLensGroupFilterOrMatchObjectSize | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bytesGreaterThan = undefined;
-      this._bytesLessThan = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bytesGreaterThan = value.bytesGreaterThan;
-      this._bytesLessThan = value.bytesLessThan;
-    }
-  }
-
-  // bytes_greater_than - computed: true, optional: true, required: false
-  private _bytesGreaterThan?: number; 
-  public get bytesGreaterThan() {
-    return this.getNumberAttribute('bytes_greater_than');
-  }
-  public set bytesGreaterThan(value: number) {
-    this._bytesGreaterThan = value;
-  }
-  public resetBytesGreaterThan() {
-    this._bytesGreaterThan = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bytesGreaterThanInput() {
-    return this._bytesGreaterThan;
-  }
-
-  // bytes_less_than - computed: true, optional: true, required: false
-  private _bytesLessThan?: number; 
-  public get bytesLessThan() {
-    return this.getNumberAttribute('bytes_less_than');
-  }
-  public set bytesLessThan(value: number) {
-    this._bytesLessThan = value;
-  }
-  public resetBytesLessThan() {
-    this._bytesLessThan = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bytesLessThanInput() {
-    return this._bytesLessThan;
-  }
+  return s3StorageLensGroupFilterMatchObjectSizeToHclTerraform(struct);
 }
 export interface S3StorageLensGroupFilterOr {
   /**
@@ -1541,9 +647,9 @@ export function s3StorageLensGroupFilterOrToTerraform(struct?: S3StorageLensGrou
   return {
     match_any_prefix: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchAnyPrefix),
     match_any_suffix: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchAnySuffix),
-    match_any_tag: cdktn.listMapper(s3StorageLensGroupFilterOrMatchAnyTagToTerraform, false)(struct!.matchAnyTag),
-    match_object_age: s3StorageLensGroupFilterOrMatchObjectAgeToTerraform(struct!.matchObjectAge),
-    match_object_size: s3StorageLensGroupFilterOrMatchObjectSizeToTerraform(struct!.matchObjectSize),
+    match_any_tag: cdktn.listMapper(s3StorageLensGroupFilterMatchAnyTagToTerraform, false)(struct!.matchAnyTag),
+    match_object_age: s3StorageLensGroupFilterMatchObjectAgeToTerraform(struct!.matchObjectAge),
+    match_object_size: s3StorageLensGroupFilterMatchObjectSizeToTerraform(struct!.matchObjectSize),
   }
 }
 
@@ -1567,22 +673,22 @@ export function s3StorageLensGroupFilterOrToHclTerraform(struct?: S3StorageLensG
       storageClassType: "stringList",
     },
     match_any_tag: {
-      value: cdktn.listMapperHcl(s3StorageLensGroupFilterOrMatchAnyTagToHclTerraform, false)(struct!.matchAnyTag),
+      value: cdktn.listMapperHcl(s3StorageLensGroupFilterMatchAnyTagToHclTerraform, false)(struct!.matchAnyTag),
       isBlock: true,
       type: "set",
-      storageClassType: "S3StorageLensGroupFilterOrMatchAnyTagList",
+      storageClassType: "S3StorageLensGroupFilterMatchAnyTagList",
     },
     match_object_age: {
-      value: s3StorageLensGroupFilterOrMatchObjectAgeToHclTerraform(struct!.matchObjectAge),
+      value: s3StorageLensGroupFilterMatchObjectAgeToHclTerraform(struct!.matchObjectAge),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3StorageLensGroupFilterOrMatchObjectAge",
+      storageClassType: "S3StorageLensGroupFilterMatchObjectAge",
     },
     match_object_size: {
-      value: s3StorageLensGroupFilterOrMatchObjectSizeToHclTerraform(struct!.matchObjectSize),
+      value: s3StorageLensGroupFilterMatchObjectSizeToHclTerraform(struct!.matchObjectSize),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3StorageLensGroupFilterOrMatchObjectSize",
+      storageClassType: "S3StorageLensGroupFilterMatchObjectSize",
     },
   };
 
@@ -1689,7 +795,7 @@ export class S3StorageLensGroupFilterOrOutputReference extends cdktn.ComplexObje
   }
 
   // match_any_tag - computed: true, optional: true, required: false
-  private _matchAnyTag = new S3StorageLensGroupFilterOrMatchAnyTagList(this, "match_any_tag", true);
+  private _matchAnyTag = new S3StorageLensGroupFilterMatchAnyTagList(this, "match_any_tag", true);
   public get matchAnyTag() {
     return this._matchAnyTag;
   }
@@ -1700,12 +806,12 @@ export class S3StorageLensGroupFilterOrOutputReference extends cdktn.ComplexObje
     this._matchAnyTag.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get matchAnyTagInput() {
+  public get matchAnyTagInput(): S3StorageLensGroupFilterOrMatchAnyTag[] | cdktn.IResolvable | undefined {
     return this._matchAnyTag.internalValue;
   }
 
   // match_object_age - computed: true, optional: true, required: false
-  private _matchObjectAge = new S3StorageLensGroupFilterOrMatchObjectAgeOutputReference(this, "match_object_age");
+  private _matchObjectAge = new S3StorageLensGroupFilterMatchObjectAgeOutputReference(this, "match_object_age");
   public get matchObjectAge() {
     return this._matchObjectAge;
   }
@@ -1716,12 +822,12 @@ export class S3StorageLensGroupFilterOrOutputReference extends cdktn.ComplexObje
     this._matchObjectAge.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get matchObjectAgeInput() {
+  public get matchObjectAgeInput(): S3StorageLensGroupFilterOrMatchObjectAge | cdktn.IResolvable | undefined {
     return this._matchObjectAge.internalValue;
   }
 
   // match_object_size - computed: true, optional: true, required: false
-  private _matchObjectSize = new S3StorageLensGroupFilterOrMatchObjectSizeOutputReference(this, "match_object_size");
+  private _matchObjectSize = new S3StorageLensGroupFilterMatchObjectSizeOutputReference(this, "match_object_size");
   public get matchObjectSize() {
     return this._matchObjectSize;
   }
@@ -1732,7 +838,7 @@ export class S3StorageLensGroupFilterOrOutputReference extends cdktn.ComplexObje
     this._matchObjectSize.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get matchObjectSizeInput() {
+  public get matchObjectSizeInput(): S3StorageLensGroupFilterOrMatchObjectSize | cdktn.IResolvable | undefined {
     return this._matchObjectSize.internalValue;
   }
 }
@@ -1787,7 +893,7 @@ export function s3StorageLensGroupFilterToTerraform(struct?: S3StorageLensGroupF
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    and: s3StorageLensGroupFilterAndToTerraform(struct!.and),
+    and: s3StorageLensGroupFilterOrToTerraform(struct!.and),
     match_any_prefix: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchAnyPrefix),
     match_any_suffix: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchAnySuffix),
     match_any_tag: cdktn.listMapper(s3StorageLensGroupFilterMatchAnyTagToTerraform, false)(struct!.matchAnyTag),
@@ -1805,10 +911,10 @@ export function s3StorageLensGroupFilterToHclTerraform(struct?: S3StorageLensGro
   }
   const attrs = {
     and: {
-      value: s3StorageLensGroupFilterAndToHclTerraform(struct!.and),
+      value: s3StorageLensGroupFilterOrToHclTerraform(struct!.and),
       isBlock: true,
       type: "struct",
-      storageClassType: "S3StorageLensGroupFilterAnd",
+      storageClassType: "S3StorageLensGroupFilterOr",
     },
     match_any_prefix: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchAnyPrefix),
@@ -1931,7 +1037,7 @@ export class S3StorageLensGroupFilterOutputReference extends cdktn.ComplexObject
   }
 
   // and - computed: true, optional: true, required: false
-  private _and = new S3StorageLensGroupFilterAndOutputReference(this, "and");
+  private _and = new S3StorageLensGroupFilterOrOutputReference(this, "and");
   public get and() {
     return this._and;
   }
@@ -1942,7 +1048,7 @@ export class S3StorageLensGroupFilterOutputReference extends cdktn.ComplexObject
     this._and.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get andInput() {
+  public get andInput(): S3StorageLensGroupFilterAnd | cdktn.IResolvable | undefined {
     return this._and.internalValue;
   }
 

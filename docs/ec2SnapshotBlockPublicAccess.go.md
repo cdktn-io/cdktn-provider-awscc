@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2SnapshotBlockPublicAccess.Ec2SnapshotBlockPublicAccess.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshotblockpublicaccess"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshotblockpublicaccess"
 
 ec2snapshotblockpublicaccess.NewEc2SnapshotBlockPublicAccess(scope Construct, id *string, config Ec2SnapshotBlockPublicAccessConfig) Ec2SnapshotBlockPublicAccess
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2SnapshotBlockPublicAccess.Ec2SnapshotBlockPublicAccess.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshotblockpublicaccess"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshotblockpublicaccess"
 
 ec2snapshotblockpublicaccess.Ec2SnapshotBlockPublicAccess_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2SnapshotBlockPublicAccess.Ec2SnapshotBlockPublicAccess.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshotblockpublicaccess"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshotblockpublicaccess"
 
 ec2snapshotblockpublicaccess.Ec2SnapshotBlockPublicAccess_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ ec2snapshotblockpublicaccess.Ec2SnapshotBlockPublicAccess_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2SnapshotBlockPublicAccess.Ec2SnapshotBlockPublicAccess.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshotblockpublicaccess"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshotblockpublicaccess"
 
 ec2snapshotblockpublicaccess.Ec2SnapshotBlockPublicAccess_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ec2snapshotblockpublicaccess.Ec2SnapshotBlockPublicAccess_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2SnapshotBlockPublicAccess.Ec2SnapshotBlockPublicAccess.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshotblockpublicaccess"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshotblockpublicaccess"
 
 ec2snapshotblockpublicaccess.Ec2SnapshotBlockPublicAccess_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -768,7 +768,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2SnapshotBlockPublicAccess.Ec2SnapshotBlockPublicAccessConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2snapshotblockpublicaccess"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2snapshotblockpublicaccess"
 
 &ec2snapshotblockpublicaccess.Ec2SnapshotBlockPublicAccessConfig {
 	Connection: interface{},

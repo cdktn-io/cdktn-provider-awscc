@@ -106,81 +106,11 @@ export interface DataAwsccCloudwatchOtelEnrichmentIncludeFilters {
 }
 
 export function dataAwsccCloudwatchOtelEnrichmentIncludeFiltersToTerraform(struct?: DataAwsccCloudwatchOtelEnrichmentIncludeFilters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCloudwatchOtelEnrichmentExcludeFiltersToTerraform(struct);
 }
-
 
 export function dataAwsccCloudwatchOtelEnrichmentIncludeFiltersToHclTerraform(struct?: DataAwsccCloudwatchOtelEnrichmentIncludeFilters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCloudwatchOtelEnrichmentIncludeFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCloudwatchOtelEnrichmentIncludeFilters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCloudwatchOtelEnrichmentIncludeFilters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // metric_names - computed: true, optional: false, required: false
-  public get metricNames() {
-    return cdktn.Fn.tolist(this.getListAttribute('metric_names'));
-  }
-
-  // namespace - computed: true, optional: false, required: false
-  public get namespace() {
-    return this.getStringAttribute('namespace');
-  }
-}
-
-export class DataAwsccCloudwatchOtelEnrichmentIncludeFiltersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCloudwatchOtelEnrichmentIncludeFiltersOutputReference {
-    return new DataAwsccCloudwatchOtelEnrichmentIncludeFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCloudwatchOtelEnrichmentExcludeFiltersToHclTerraform(struct);
 }
 
 /**
@@ -266,7 +196,7 @@ export class DataAwsccCloudwatchOtelEnrichment extends cdktn.TerraformDataSource
   }
 
   // include_filters - computed: true, optional: false, required: false
-  private _includeFilters = new DataAwsccCloudwatchOtelEnrichmentIncludeFiltersList(this, "include_filters", true);
+  private _includeFilters = new DataAwsccCloudwatchOtelEnrichmentExcludeFiltersList(this, "include_filters", true);
   public get includeFilters() {
     return this._includeFilters;
   }

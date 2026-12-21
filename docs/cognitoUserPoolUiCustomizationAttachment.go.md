@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolUiCustomizationAttachment.CognitoUserPoolUiCustomizationAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpooluicustomizationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpooluicustomizationattachment"
 
 cognitouserpooluicustomizationattachment.NewCognitoUserPoolUiCustomizationAttachment(scope Construct, id *string, config CognitoUserPoolUiCustomizationAttachmentConfig) CognitoUserPoolUiCustomizationAttachment
 ```
@@ -442,7 +442,7 @@ func ResetCss()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cognitoUserPoolUiCustomizationAttachment.CognitoUserPoolUiCustomizationAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpooluicustomizationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpooluicustomizationattachment"
 
 cognitouserpooluicustomizationattachment.CognitoUserPoolUiCustomizationAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cognitoUserPoolUiCustomizationAttachment.CognitoUserPoolUiCustomizationAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpooluicustomizationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpooluicustomizationattachment"
 
 cognitouserpooluicustomizationattachment.CognitoUserPoolUiCustomizationAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ cognitouserpooluicustomizationattachment.CognitoUserPoolUiCustomizationAttachmen
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cognitoUserPoolUiCustomizationAttachment.CognitoUserPoolUiCustomizationAttachment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpooluicustomizationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpooluicustomizationattachment"
 
 cognitouserpooluicustomizationattachment.CognitoUserPoolUiCustomizationAttachment_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ cognitouserpooluicustomizationattachment.CognitoUserPoolUiCustomizationAttachmen
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cognitoUserPoolUiCustomizationAttachment.CognitoUserPoolUiCustomizationAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpooluicustomizationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpooluicustomizationattachment"
 
 cognitouserpooluicustomizationattachment.CognitoUserPoolUiCustomizationAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -808,7 +808,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cognitoUserPoolUiCustomizationAttachment.CognitoUserPoolUiCustomizationAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cognitouserpooluicustomizationattachment"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/cognitouserpooluicustomizationattachment"
 
 &cognitouserpooluicustomizationattachment.CognitoUserPoolUiCustomizationAttachmentConfig {
 	Connection: interface{},

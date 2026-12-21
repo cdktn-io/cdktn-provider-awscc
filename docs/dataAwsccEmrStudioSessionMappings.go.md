@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEmrStudioSessionMappings.DataAwsccEmrStudioSessionMappings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudiosessionmappings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudiosessionmappings"
 
 dataawsccemrstudiosessionmappings.NewDataAwsccEmrStudioSessionMappings(scope Construct, id *string, config DataAwsccEmrStudioSessionMappingsConfig) DataAwsccEmrStudioSessionMappings
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEmrStudioSessionMappings.DataAwsccEmrStudioSessionMappings.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudiosessionmappings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudiosessionmappings"
 
 dataawsccemrstudiosessionmappings.DataAwsccEmrStudioSessionMappings_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEmrStudioSessionMappings.DataAwsccEmrStudioSessionMappings.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudiosessionmappings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudiosessionmappings"
 
 dataawsccemrstudiosessionmappings.DataAwsccEmrStudioSessionMappings_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccemrstudiosessionmappings.DataAwsccEmrStudioSessionMappings_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEmrStudioSessionMappings.DataAwsccEmrStudioSessionMappings.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudiosessionmappings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudiosessionmappings"
 
 dataawsccemrstudiosessionmappings.DataAwsccEmrStudioSessionMappings_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccemrstudiosessionmappings.DataAwsccEmrStudioSessionMappings_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEmrStudioSessionMappings.DataAwsccEmrStudioSessionMappings.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudiosessionmappings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudiosessionmappings"
 
 dataawsccemrstudiosessionmappings.DataAwsccEmrStudioSessionMappings_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEmrStudioSessionMappings.DataAwsccEmrStudioSessionMappingsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccemrstudiosessionmappings"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/emr/v3/dataawsccemrstudiosessionmappings"
 
 &dataawsccemrstudiosessionmappings.DataAwsccEmrStudioSessionMappingsConfig {
 	Connection: interface{},

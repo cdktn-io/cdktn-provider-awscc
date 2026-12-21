@@ -804,81 +804,11 @@ export interface DataAwsccSyntheticsCanaryVisualReferencesBaseScreenshots {
 }
 
 export function dataAwsccSyntheticsCanaryVisualReferencesBaseScreenshotsToTerraform(struct?: DataAwsccSyntheticsCanaryVisualReferencesBaseScreenshots): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSyntheticsCanaryVisualReferenceBaseScreenshotsToTerraform(struct);
 }
-
 
 export function dataAwsccSyntheticsCanaryVisualReferencesBaseScreenshotsToHclTerraform(struct?: DataAwsccSyntheticsCanaryVisualReferencesBaseScreenshots): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSyntheticsCanaryVisualReferencesBaseScreenshotsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccSyntheticsCanaryVisualReferencesBaseScreenshots | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSyntheticsCanaryVisualReferencesBaseScreenshots | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // ignore_coordinates - computed: true, optional: false, required: false
-  public get ignoreCoordinates() {
-    return this.getListAttribute('ignore_coordinates');
-  }
-
-  // screenshot_name - computed: true, optional: false, required: false
-  public get screenshotName() {
-    return this.getStringAttribute('screenshot_name');
-  }
-}
-
-export class DataAwsccSyntheticsCanaryVisualReferencesBaseScreenshotsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccSyntheticsCanaryVisualReferencesBaseScreenshotsOutputReference {
-    return new DataAwsccSyntheticsCanaryVisualReferencesBaseScreenshotsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccSyntheticsCanaryVisualReferenceBaseScreenshotsToHclTerraform(struct);
 }
 export interface DataAwsccSyntheticsCanaryVisualReferences {
 }
@@ -937,7 +867,7 @@ export class DataAwsccSyntheticsCanaryVisualReferencesOutputReference extends cd
   }
 
   // base_screenshots - computed: true, optional: false, required: false
-  private _baseScreenshots = new DataAwsccSyntheticsCanaryVisualReferencesBaseScreenshotsList(this, "base_screenshots", false);
+  private _baseScreenshots = new DataAwsccSyntheticsCanaryVisualReferenceBaseScreenshotsList(this, "base_screenshots", false);
   public get baseScreenshots() {
     return this._baseScreenshots;
   }

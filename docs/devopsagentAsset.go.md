@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentAsset.DevopsagentAsset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentasset"
 
 devopsagentasset.NewDevopsagentAsset(scope Construct, id *string, config DevopsagentAssetConfig) DevopsagentAsset
 ```
@@ -469,7 +469,7 @@ func ResetZip()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.devopsagentAsset.DevopsagentAsset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentasset"
 
 devopsagentasset.DevopsagentAsset_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.devopsagentAsset.DevopsagentAsset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentasset"
 
 devopsagentasset.DevopsagentAsset_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ devopsagentasset.DevopsagentAsset_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.devopsagentAsset.DevopsagentAsset.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentasset"
 
 devopsagentasset.DevopsagentAsset_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ devopsagentasset.DevopsagentAsset_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.devopsagentAsset.DevopsagentAsset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentasset"
 
 devopsagentasset.DevopsagentAsset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -934,7 +934,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentAsset.DevopsagentAssetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentasset"
 
 &devopsagentasset.DevopsagentAssetConfig {
 	Connection: interface{},
@@ -1122,7 +1122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentAsset.DevopsagentAssetFiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentasset"
 
 &devopsagentasset.DevopsagentAssetFiles {
 	ContentBytes: *string,
@@ -1206,7 +1206,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentAsset.DevopsagentAssetFilesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentasset"
 
 devopsagentasset.NewDevopsagentAssetFilesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DevopsagentAssetFilesList
 ```
@@ -1366,7 +1366,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentAsset.DevopsagentAssetFilesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagentasset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagentasset"
 
 devopsagentasset.NewDevopsagentAssetFilesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DevopsagentAssetFilesOutputReference
 ```

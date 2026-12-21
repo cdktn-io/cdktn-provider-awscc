@@ -26,81 +26,11 @@ export interface DataAwsccBackupBackupSelectionBackupSelectionConditionsStringEq
 }
 
 export function dataAwsccBackupBackupSelectionBackupSelectionConditionsStringEqualsToTerraform(struct?: DataAwsccBackupBackupSelectionBackupSelectionConditionsStringEquals): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBackupBackupSelectionBackupSelectionConditionsStringLikeToTerraform(struct);
 }
-
 
 export function dataAwsccBackupBackupSelectionBackupSelectionConditionsStringEqualsToHclTerraform(struct?: DataAwsccBackupBackupSelectionBackupSelectionConditionsStringEquals): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBackupBackupSelectionBackupSelectionConditionsStringEqualsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccBackupBackupSelectionBackupSelectionConditionsStringEquals | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBackupBackupSelectionBackupSelectionConditionsStringEquals | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // condition_key - computed: true, optional: false, required: false
-  public get conditionKey() {
-    return this.getStringAttribute('condition_key');
-  }
-
-  // condition_value - computed: true, optional: false, required: false
-  public get conditionValue() {
-    return this.getStringAttribute('condition_value');
-  }
-}
-
-export class DataAwsccBackupBackupSelectionBackupSelectionConditionsStringEqualsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccBackupBackupSelectionBackupSelectionConditionsStringEqualsOutputReference {
-    return new DataAwsccBackupBackupSelectionBackupSelectionConditionsStringEqualsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccBackupBackupSelectionBackupSelectionConditionsStringLikeToHclTerraform(struct);
 }
 export interface DataAwsccBackupBackupSelectionBackupSelectionConditionsStringLike {
 }
@@ -186,161 +116,21 @@ export interface DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNo
 }
 
 export function dataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotEqualsToTerraform(struct?: DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotEquals): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBackupBackupSelectionBackupSelectionConditionsStringLikeToTerraform(struct);
 }
-
 
 export function dataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotEqualsToHclTerraform(struct?: DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotEquals): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotEqualsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotEquals | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotEquals | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // condition_key - computed: true, optional: false, required: false
-  public get conditionKey() {
-    return this.getStringAttribute('condition_key');
-  }
-
-  // condition_value - computed: true, optional: false, required: false
-  public get conditionValue() {
-    return this.getStringAttribute('condition_value');
-  }
-}
-
-export class DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotEqualsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotEqualsOutputReference {
-    return new DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotEqualsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccBackupBackupSelectionBackupSelectionConditionsStringLikeToHclTerraform(struct);
 }
 export interface DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLike {
 }
 
 export function dataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLikeToTerraform(struct?: DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLike): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBackupBackupSelectionBackupSelectionConditionsStringLikeToTerraform(struct);
 }
-
 
 export function dataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLikeToHclTerraform(struct?: DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLike): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLikeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLike | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLike | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // condition_key - computed: true, optional: false, required: false
-  public get conditionKey() {
-    return this.getStringAttribute('condition_key');
-  }
-
-  // condition_value - computed: true, optional: false, required: false
-  public get conditionValue() {
-    return this.getStringAttribute('condition_value');
-  }
-}
-
-export class DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLikeList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLikeOutputReference {
-    return new DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLikeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccBackupBackupSelectionBackupSelectionConditionsStringLikeToHclTerraform(struct);
 }
 export interface DataAwsccBackupBackupSelectionBackupSelectionConditions {
 }
@@ -392,7 +182,7 @@ export class DataAwsccBackupBackupSelectionBackupSelectionConditionsOutputRefere
   }
 
   // string_equals - computed: true, optional: false, required: false
-  private _stringEquals = new DataAwsccBackupBackupSelectionBackupSelectionConditionsStringEqualsList(this, "string_equals", false);
+  private _stringEquals = new DataAwsccBackupBackupSelectionBackupSelectionConditionsStringLikeList(this, "string_equals", false);
   public get stringEquals() {
     return this._stringEquals;
   }
@@ -404,13 +194,13 @@ export class DataAwsccBackupBackupSelectionBackupSelectionConditionsOutputRefere
   }
 
   // string_not_equals - computed: true, optional: false, required: false
-  private _stringNotEquals = new DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotEqualsList(this, "string_not_equals", false);
+  private _stringNotEquals = new DataAwsccBackupBackupSelectionBackupSelectionConditionsStringLikeList(this, "string_not_equals", false);
   public get stringNotEquals() {
     return this._stringNotEquals;
   }
 
   // string_not_like - computed: true, optional: false, required: false
-  private _stringNotLike = new DataAwsccBackupBackupSelectionBackupSelectionConditionsStringNotLikeList(this, "string_not_like", false);
+  private _stringNotLike = new DataAwsccBackupBackupSelectionBackupSelectionConditionsStringLikeList(this, "string_not_like", false);
   public get stringNotLike() {
     return this._stringNotLike;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbAcl.MemorydbAcl.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbacl"
 
 memorydbacl.NewMemorydbAcl(scope Construct, id *string, config MemorydbAclConfig) MemorydbAcl
 ```
@@ -462,7 +462,7 @@ func ResetUserNames()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.memorydbAcl.MemorydbAcl.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbacl"
 
 memorydbacl.MemorydbAcl_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.memorydbAcl.MemorydbAcl.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbacl"
 
 memorydbacl.MemorydbAcl_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ memorydbacl.MemorydbAcl_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.memorydbAcl.MemorydbAcl.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbacl"
 
 memorydbacl.MemorydbAcl_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ memorydbacl.MemorydbAcl_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.memorydbAcl.MemorydbAcl.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbacl"
 
 memorydbacl.MemorydbAcl_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -850,7 +850,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.memorydbAcl.MemorydbAclConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbacl"
 
 &memorydbacl.MemorydbAclConfig {
 	Connection: interface{},
@@ -1000,7 +1000,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.memorydbAcl.MemorydbAclTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbacl"
 
 &memorydbacl.MemorydbAclTags {
 	Key: *string,
@@ -1056,7 +1056,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbAcl.MemorydbAclTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbacl"
 
 memorydbacl.NewMemorydbAclTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MemorydbAclTagsList
 ```
@@ -1216,7 +1216,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbAcl.MemorydbAclTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbacl"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbacl"
 
 memorydbacl.NewMemorydbAclTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MemorydbAclTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebApp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.NewDataAwsccTransferWebApp(scope Construct, id *string, config DataAwsccTransferWebAppConfig) DataAwsccTransferWebApp
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebApp.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.DataAwsccTransferWebApp_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebApp.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.DataAwsccTransferWebApp_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscctransferwebapp.DataAwsccTransferWebApp_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebApp.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.DataAwsccTransferWebApp_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscctransferwebapp.DataAwsccTransferWebApp_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebApp.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.DataAwsccTransferWebApp_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 &dataawscctransferwebapp.DataAwsccTransferWebAppConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppEndpointDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 &dataawscctransferwebapp.DataAwsccTransferWebAppEndpointDetails {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwe
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppEndpointDetailsVpc.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 &dataawscctransferwebapp.DataAwsccTransferWebAppEndpointDetailsVpc {
 
@@ -879,7 +879,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwe
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppIdentityProviderDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 &dataawscctransferwebapp.DataAwsccTransferWebAppIdentityProviderDetails {
 
@@ -892,7 +892,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwe
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 &dataawscctransferwebapp.DataAwsccTransferWebAppTags {
 
@@ -905,7 +905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwe
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppWebAppCustomization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 &dataawscctransferwebapp.DataAwsccTransferWebAppWebAppCustomization {
 
@@ -918,7 +918,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwe
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppWebAppUnits.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 &dataawscctransferwebapp.DataAwsccTransferWebAppWebAppUnits {
 
@@ -933,7 +933,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwe
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppEndpointDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.NewDataAwsccTransferWebAppEndpointDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccTransferWebAppEndpointDetailsOutputReference
 ```
@@ -1193,7 +1193,7 @@ func InternalValue() DataAwsccTransferWebAppEndpointDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppEndpointDetailsVpcOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.NewDataAwsccTransferWebAppEndpointDetailsVpcOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccTransferWebAppEndpointDetailsVpcOutputReference
 ```
@@ -1486,7 +1486,7 @@ func InternalValue() DataAwsccTransferWebAppEndpointDetailsVpc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppIdentityProviderDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.NewDataAwsccTransferWebAppIdentityProviderDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccTransferWebAppIdentityProviderDetailsOutputReference
 ```
@@ -1768,7 +1768,7 @@ func InternalValue() DataAwsccTransferWebAppIdentityProviderDetails
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.NewDataAwsccTransferWebAppTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccTransferWebAppTagsList
 ```
@@ -1917,7 +1917,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.NewDataAwsccTransferWebAppTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccTransferWebAppTagsOutputReference
 ```
@@ -2206,7 +2206,7 @@ func InternalValue() DataAwsccTransferWebAppTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppWebAppCustomizationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.NewDataAwsccTransferWebAppWebAppCustomizationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccTransferWebAppWebAppCustomizationOutputReference
 ```
@@ -2488,7 +2488,7 @@ func InternalValue() DataAwsccTransferWebAppWebAppCustomization
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTransferWebApp.DataAwsccTransferWebAppWebAppUnitsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctransferwebapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/transfer/v3/dataawscctransferwebapp"
 
 dataawscctransferwebapp.NewDataAwsccTransferWebAppWebAppUnitsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccTransferWebAppWebAppUnitsOutputReference
 ```

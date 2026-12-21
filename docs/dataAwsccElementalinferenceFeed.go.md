@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeed.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.NewDataAwsccElementalinferenceFeed(scope Construct, id *string, config DataAwsccElementalinferenceFeedConfig) DataAwsccElementalinferenceFeed
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeed.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeed_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeed.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeed_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeed_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeed.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeed_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeed_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeed.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeed_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 &dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeedConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 &dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeedOutputs {
 
@@ -833,7 +833,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementali
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 &dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeedOutputsOutputConfig {
 
@@ -846,7 +846,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementali
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigClipping.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 &dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeedOutputsOutputConfigClipping {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementali
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigClippingDataSourceConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 &dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeedOutputsOutputConfigClippingDataSourceConfiguration {
 
@@ -872,7 +872,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementali
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigCropping.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 &dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeedOutputsOutputConfigCropping {
 
@@ -885,7 +885,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementali
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigCroppingTemplateGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 &dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeedOutputsOutputConfigCroppingTemplateGroups {
 
@@ -898,7 +898,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementali
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigSubtitling.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 &dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeedOutputsOutputConfigSubtitling {
 
@@ -911,7 +911,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementali
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigSubtitlingAspectRatio.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 &dataawsccelementalinferencefeed.DataAwsccElementalinferenceFeedOutputsOutputConfigSubtitlingAspectRatio {
 
@@ -926,7 +926,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementali
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.NewDataAwsccElementalinferenceFeedOutputsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccElementalinferenceFeedOutputsList
 ```
@@ -1075,7 +1075,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigClippingDataSourceConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.NewDataAwsccElementalinferenceFeedOutputsOutputConfigClippingDataSourceConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElementalinferenceFeedOutputsOutputConfigClippingDataSourceConfigurationOutputReference
 ```
@@ -1335,7 +1335,7 @@ func InternalValue() DataAwsccElementalinferenceFeedOutputsOutputConfigClippingD
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigClippingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.NewDataAwsccElementalinferenceFeedOutputsOutputConfigClippingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElementalinferenceFeedOutputsOutputConfigClippingOutputReference
 ```
@@ -1606,7 +1606,7 @@ func InternalValue() DataAwsccElementalinferenceFeedOutputsOutputConfigClipping
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigCroppingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.NewDataAwsccElementalinferenceFeedOutputsOutputConfigCroppingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElementalinferenceFeedOutputsOutputConfigCroppingOutputReference
 ```
@@ -1866,7 +1866,7 @@ func InternalValue() DataAwsccElementalinferenceFeedOutputsOutputConfigCropping
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigCroppingTemplateGroupsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.NewDataAwsccElementalinferenceFeedOutputsOutputConfigCroppingTemplateGroupsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccElementalinferenceFeedOutputsOutputConfigCroppingTemplateGroupsList
 ```
@@ -2015,7 +2015,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigCroppingTemplateGroupsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.NewDataAwsccElementalinferenceFeedOutputsOutputConfigCroppingTemplateGroupsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccElementalinferenceFeedOutputsOutputConfigCroppingTemplateGroupsOutputReference
 ```
@@ -2304,7 +2304,7 @@ func InternalValue() DataAwsccElementalinferenceFeedOutputsOutputConfigCroppingT
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.NewDataAwsccElementalinferenceFeedOutputsOutputConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElementalinferenceFeedOutputsOutputConfigOutputReference
 ```
@@ -2586,7 +2586,7 @@ func InternalValue() DataAwsccElementalinferenceFeedOutputsOutputConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigSubtitlingAspectRatioOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.NewDataAwsccElementalinferenceFeedOutputsOutputConfigSubtitlingAspectRatioOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElementalinferenceFeedOutputsOutputConfigSubtitlingAspectRatioOutputReference
 ```
@@ -2857,7 +2857,7 @@ func InternalValue() DataAwsccElementalinferenceFeedOutputsOutputConfigSubtitlin
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputConfigSubtitlingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.NewDataAwsccElementalinferenceFeedOutputsOutputConfigSubtitlingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccElementalinferenceFeedOutputsOutputConfigSubtitlingOutputReference
 ```
@@ -3150,7 +3150,7 @@ func InternalValue() DataAwsccElementalinferenceFeedOutputsOutputConfigSubtitlin
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElementalinferenceFeed.DataAwsccElementalinferenceFeedOutputsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccelementalinferencefeed"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/elementalinference/v3/dataawsccelementalinferencefeed"
 
 dataawsccelementalinferencefeed.NewDataAwsccElementalinferenceFeedOutputsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccElementalinferenceFeedOutputsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ResolverResolverRuleAssociation.Route53ResolverResolverRuleAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverruleassociation"
 
 route53resolverresolverruleassociation.NewRoute53ResolverResolverRuleAssociation(scope Construct, id *string, config Route53ResolverResolverRuleAssociationConfig) Route53ResolverResolverRuleAssociation
 ```
@@ -442,7 +442,7 @@ func ResetName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.route53ResolverResolverRuleAssociation.Route53ResolverResolverRuleAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverruleassociation"
 
 route53resolverresolverruleassociation.Route53ResolverResolverRuleAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.route53ResolverResolverRuleAssociation.Route53ResolverResolverRuleAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverruleassociation"
 
 route53resolverresolverruleassociation.Route53ResolverResolverRuleAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ route53resolverresolverruleassociation.Route53ResolverResolverRuleAssociation_Is
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.route53ResolverResolverRuleAssociation.Route53ResolverResolverRuleAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverruleassociation"
 
 route53resolverresolverruleassociation.Route53ResolverResolverRuleAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ route53resolverresolverruleassociation.Route53ResolverResolverRuleAssociation_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.route53ResolverResolverRuleAssociation.Route53ResolverResolverRuleAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverruleassociation"
 
 route53resolverresolverruleassociation.Route53ResolverResolverRuleAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -819,7 +819,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.route53ResolverResolverRuleAssociation.Route53ResolverResolverRuleAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/route53resolverresolverruleassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/route53resolverresolverruleassociation"
 
 &route53resolverresolverruleassociation.Route53ResolverResolverRuleAssociationConfig {
 	Connection: interface{},

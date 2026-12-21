@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationPublisher.CloudformationPublisher.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublisher"
 
 cloudformationpublisher.NewCloudformationPublisher(scope Construct, id *string, config CloudformationPublisherConfig) CloudformationPublisher
 ```
@@ -442,7 +442,7 @@ func ResetConnectionArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudformationPublisher.CloudformationPublisher.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublisher"
 
 cloudformationpublisher.CloudformationPublisher_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudformationPublisher.CloudformationPublisher.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublisher"
 
 cloudformationpublisher.CloudformationPublisher_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ cloudformationpublisher.CloudformationPublisher_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudformationPublisher.CloudformationPublisher.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublisher"
 
 cloudformationpublisher.CloudformationPublisher_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ cloudformationpublisher.CloudformationPublisher_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudformationPublisher.CloudformationPublisher.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublisher"
 
 cloudformationpublisher.CloudformationPublisher_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -830,7 +830,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudformationPublisher.CloudformationPublisherConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationpublisher"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationpublisher"
 
 &cloudformationpublisher.CloudformationPublisherConfig {
 	Connection: interface{},

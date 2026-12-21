@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 dataawsccssmassociation.NewDataAwsccSsmAssociation(scope Construct, id *string, config DataAwsccSsmAssociationConfig) DataAwsccSsmAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 dataawsccssmassociation.DataAwsccSsmAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 dataawsccssmassociation.DataAwsccSsmAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssmassociation.DataAwsccSsmAssociation_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 dataawsccssmassociation.DataAwsccSsmAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssmassociation.DataAwsccSsmAssociation_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 dataawsccssmassociation.DataAwsccSsmAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -842,7 +842,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 &dataawsccssmassociation.DataAwsccSsmAssociationConfig {
 	Connection: interface{},
@@ -963,7 +963,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociationOutputLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 &dataawsccssmassociation.DataAwsccSsmAssociationOutputLocation {
 
@@ -976,7 +976,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassocia
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociationOutputLocationS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 &dataawsccssmassociation.DataAwsccSsmAssociationOutputLocationS3Location {
 
@@ -989,7 +989,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassocia
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 &dataawsccssmassociation.DataAwsccSsmAssociationTags {
 
@@ -1002,7 +1002,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassocia
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociationTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 &dataawsccssmassociation.DataAwsccSsmAssociationTargets {
 
@@ -1017,7 +1017,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassocia
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociationOutputLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 dataawsccssmassociation.NewDataAwsccSsmAssociationOutputLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsmAssociationOutputLocationOutputReference
 ```
@@ -1277,7 +1277,7 @@ func InternalValue() DataAwsccSsmAssociationOutputLocation
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociationOutputLocationS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 dataawsccssmassociation.NewDataAwsccSsmAssociationOutputLocationS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccSsmAssociationOutputLocationS3LocationOutputReference
 ```
@@ -1559,7 +1559,7 @@ func InternalValue() DataAwsccSsmAssociationOutputLocationS3Location
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 dataawsccssmassociation.NewDataAwsccSsmAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSsmAssociationTagsList
 ```
@@ -1708,7 +1708,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 dataawsccssmassociation.NewDataAwsccSsmAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSsmAssociationTagsOutputReference
 ```
@@ -1997,7 +1997,7 @@ func InternalValue() DataAwsccSsmAssociationTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociationTargetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 dataawsccssmassociation.NewDataAwsccSsmAssociationTargetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccSsmAssociationTargetsList
 ```
@@ -2146,7 +2146,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmAssociation.DataAwsccSsmAssociationTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociation"
 
 dataawsccssmassociation.NewDataAwsccSsmAssociationTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccSsmAssociationTargetsOutputReference
 ```

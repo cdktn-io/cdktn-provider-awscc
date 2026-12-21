@@ -796,142 +796,11 @@ export interface MediaconnectFlowMediaStreamsTags {
 }
 
 export function mediaconnectFlowMediaStreamsTagsToTerraform(struct?: MediaconnectFlowMediaStreamsTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return mediaconnectFlowTagsToTerraform(struct);
 }
-
 
 export function mediaconnectFlowMediaStreamsTagsToHclTerraform(struct?: MediaconnectFlowMediaStreamsTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectFlowMediaStreamsTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MediaconnectFlowMediaStreamsTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectFlowMediaStreamsTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class MediaconnectFlowMediaStreamsTagsList extends cdktn.ComplexList {
-  public internalValue? : MediaconnectFlowMediaStreamsTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MediaconnectFlowMediaStreamsTagsOutputReference {
-    return new MediaconnectFlowMediaStreamsTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mediaconnectFlowTagsToHclTerraform(struct);
 }
 export interface MediaconnectFlowMediaStreams {
   /**
@@ -1003,7 +872,7 @@ export function mediaconnectFlowMediaStreamsToTerraform(struct?: MediaconnectFlo
     media_stream_id: cdktn.numberToTerraform(struct!.mediaStreamId),
     media_stream_name: cdktn.stringToTerraform(struct!.mediaStreamName),
     media_stream_type: cdktn.stringToTerraform(struct!.mediaStreamType),
-    tags: cdktn.listMapper(mediaconnectFlowMediaStreamsTagsToTerraform, false)(struct!.tags),
+    tags: cdktn.listMapper(mediaconnectFlowTagsToTerraform, false)(struct!.tags),
     video_format: cdktn.stringToTerraform(struct!.videoFormat),
   }
 }
@@ -1058,10 +927,10 @@ export function mediaconnectFlowMediaStreamsToHclTerraform(struct?: Mediaconnect
       storageClassType: "string",
     },
     tags: {
-      value: cdktn.listMapperHcl(mediaconnectFlowMediaStreamsTagsToHclTerraform, false)(struct!.tags),
+      value: cdktn.listMapperHcl(mediaconnectFlowTagsToHclTerraform, false)(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "MediaconnectFlowMediaStreamsTagsList",
+      storageClassType: "MediaconnectFlowTagsList",
     },
     video_format: {
       value: cdktn.stringToHclTerraform(struct!.videoFormat),
@@ -1280,7 +1149,7 @@ export class MediaconnectFlowMediaStreamsOutputReference extends cdktn.ComplexOb
   }
 
   // tags - computed: true, optional: true, required: false
-  private _tags = new MediaconnectFlowMediaStreamsTagsList(this, "tags", false);
+  private _tags = new MediaconnectFlowTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -1291,7 +1160,7 @@ export class MediaconnectFlowMediaStreamsOutputReference extends cdktn.ComplexOb
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): MediaconnectFlowMediaStreamsTags[] | cdktn.IResolvable | undefined {
     return this._tags.internalValue;
   }
 
@@ -3222,142 +3091,11 @@ export interface MediaconnectFlowSourceTags {
 }
 
 export function mediaconnectFlowSourceTagsToTerraform(struct?: MediaconnectFlowSourceTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return mediaconnectFlowTagsToTerraform(struct);
 }
-
 
 export function mediaconnectFlowSourceTagsToHclTerraform(struct?: MediaconnectFlowSourceTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectFlowSourceTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MediaconnectFlowSourceTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectFlowSourceTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class MediaconnectFlowSourceTagsList extends cdktn.ComplexList {
-  public internalValue? : MediaconnectFlowSourceTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MediaconnectFlowSourceTagsOutputReference {
-    return new MediaconnectFlowSourceTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mediaconnectFlowTagsToHclTerraform(struct);
 }
 export interface MediaconnectFlowSource {
   /**
@@ -3524,7 +3262,7 @@ export function mediaconnectFlowSourceToTerraform(struct?: MediaconnectFlowSourc
     source_listener_address: cdktn.stringToTerraform(struct!.sourceListenerAddress),
     source_listener_port: cdktn.numberToTerraform(struct!.sourceListenerPort),
     stream_id: cdktn.stringToTerraform(struct!.streamId),
-    tags: cdktn.listMapper(mediaconnectFlowSourceTagsToTerraform, false)(struct!.tags),
+    tags: cdktn.listMapper(mediaconnectFlowTagsToTerraform, false)(struct!.tags),
     vpc_interface_name: cdktn.stringToTerraform(struct!.vpcInterfaceName),
     whitelist_cidr: cdktn.stringToTerraform(struct!.whitelistCidr),
   }
@@ -3658,10 +3396,10 @@ export function mediaconnectFlowSourceToHclTerraform(struct?: MediaconnectFlowSo
       storageClassType: "string",
     },
     tags: {
-      value: cdktn.listMapperHcl(mediaconnectFlowSourceTagsToHclTerraform, false)(struct!.tags),
+      value: cdktn.listMapperHcl(mediaconnectFlowTagsToHclTerraform, false)(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "MediaconnectFlowSourceTagsList",
+      storageClassType: "MediaconnectFlowTagsList",
     },
     vpc_interface_name: {
       value: cdktn.stringToHclTerraform(struct!.vpcInterfaceName),
@@ -4191,7 +3929,7 @@ export class MediaconnectFlowSourceOutputReference extends cdktn.ComplexObject {
   }
 
   // tags - computed: true, optional: true, required: false
-  private _tags = new MediaconnectFlowSourceTagsList(this, "tags", false);
+  private _tags = new MediaconnectFlowTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -4202,7 +3940,7 @@ export class MediaconnectFlowSourceOutputReference extends cdktn.ComplexObject {
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): MediaconnectFlowSourceTags[] | cdktn.IResolvable | undefined {
     return this._tags.internalValue;
   }
 
@@ -4798,120 +4536,11 @@ export interface MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBl
 }
 
 export function mediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFramesToTerraform(struct?: MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFrames | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    threshold_seconds: cdktn.numberToTerraform(struct!.thresholdSeconds),
-  }
+  return mediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToTerraform(struct);
 }
-
 
 export function mediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFramesToHclTerraform(struct?: MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFrames | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    threshold_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.thresholdSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFramesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFrames | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._thresholdSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.thresholdSeconds = this._thresholdSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFrames | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._thresholdSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._thresholdSeconds = value.thresholdSeconds;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // threshold_seconds - computed: true, optional: true, required: false
-  private _thresholdSeconds?: number; 
-  public get thresholdSeconds() {
-    return this.getNumberAttribute('threshold_seconds');
-  }
-  public set thresholdSeconds(value: number) {
-    this._thresholdSeconds = value;
-  }
-  public resetThresholdSeconds() {
-    this._thresholdSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get thresholdSecondsInput() {
-    return this._thresholdSeconds;
-  }
+  return mediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToHclTerraform(struct);
 }
 export interface MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames {
   /**
@@ -4929,120 +4558,11 @@ export interface MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFr
 }
 
 export function mediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFramesToTerraform(struct?: MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    threshold_seconds: cdktn.numberToTerraform(struct!.thresholdSeconds),
-  }
+  return mediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToTerraform(struct);
 }
-
 
 export function mediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFramesToHclTerraform(struct?: MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    threshold_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.thresholdSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFramesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._thresholdSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.thresholdSeconds = this._thresholdSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._thresholdSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._thresholdSeconds = value.thresholdSeconds;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // threshold_seconds - computed: true, optional: true, required: false
-  private _thresholdSeconds?: number; 
-  public get thresholdSeconds() {
-    return this.getNumberAttribute('threshold_seconds');
-  }
-  public set thresholdSeconds(value: number) {
-    this._thresholdSeconds = value;
-  }
-  public resetThresholdSeconds() {
-    this._thresholdSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get thresholdSecondsInput() {
-    return this._thresholdSeconds;
-  }
+  return mediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToHclTerraform(struct);
 }
 export interface MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettings {
   /**
@@ -5065,8 +4585,8 @@ export function mediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsToT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    black_frames: mediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFramesToTerraform(struct!.blackFrames),
-    frozen_frames: mediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFramesToTerraform(struct!.frozenFrames),
+    black_frames: mediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToTerraform(struct!.blackFrames),
+    frozen_frames: mediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToTerraform(struct!.frozenFrames),
   }
 }
 
@@ -5078,16 +4598,16 @@ export function mediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsToH
   }
   const attrs = {
     black_frames: {
-      value: mediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFramesToHclTerraform(struct!.blackFrames),
+      value: mediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToHclTerraform(struct!.blackFrames),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFrames",
+      storageClassType: "MediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudio",
     },
     frozen_frames: {
-      value: mediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFramesToHclTerraform(struct!.frozenFrames),
+      value: mediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioToHclTerraform(struct!.frozenFrames),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames",
+      storageClassType: "MediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudio",
     },
   };
 
@@ -5146,7 +4666,7 @@ export class MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsOutput
   }
 
   // black_frames - computed: true, optional: true, required: false
-  private _blackFrames = new MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFramesOutputReference(this, "black_frames");
+  private _blackFrames = new MediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioOutputReference(this, "black_frames");
   public get blackFrames() {
     return this._blackFrames;
   }
@@ -5157,12 +4677,12 @@ export class MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsOutput
     this._blackFrames.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get blackFramesInput() {
+  public get blackFramesInput(): MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsBlackFrames | cdktn.IResolvable | undefined {
     return this._blackFrames.internalValue;
   }
 
   // frozen_frames - computed: true, optional: true, required: false
-  private _frozenFrames = new MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFramesOutputReference(this, "frozen_frames");
+  private _frozenFrames = new MediaconnectFlowSourceMonitoringConfigAudioMonitoringSettingsSilentAudioOutputReference(this, "frozen_frames");
   public get frozenFrames() {
     return this._frozenFrames;
   }
@@ -5173,7 +4693,7 @@ export class MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsOutput
     this._frozenFrames.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get frozenFramesInput() {
+  public get frozenFramesInput(): MediaconnectFlowSourceMonitoringConfigVideoMonitoringSettingsFrozenFrames | cdktn.IResolvable | undefined {
     return this._frozenFrames.internalValue;
   }
 }
@@ -5559,142 +5079,11 @@ export interface MediaconnectFlowVpcInterfacesTags {
 }
 
 export function mediaconnectFlowVpcInterfacesTagsToTerraform(struct?: MediaconnectFlowVpcInterfacesTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return mediaconnectFlowTagsToTerraform(struct);
 }
-
 
 export function mediaconnectFlowVpcInterfacesTagsToHclTerraform(struct?: MediaconnectFlowVpcInterfacesTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectFlowVpcInterfacesTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MediaconnectFlowVpcInterfacesTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectFlowVpcInterfacesTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class MediaconnectFlowVpcInterfacesTagsList extends cdktn.ComplexList {
-  public internalValue? : MediaconnectFlowVpcInterfacesTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MediaconnectFlowVpcInterfacesTagsOutputReference {
-    return new MediaconnectFlowVpcInterfacesTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mediaconnectFlowTagsToHclTerraform(struct);
 }
 export interface MediaconnectFlowVpcInterfaces {
   /**
@@ -5753,7 +5142,7 @@ export function mediaconnectFlowVpcInterfacesToTerraform(struct?: MediaconnectFl
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
     security_group_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroupIds),
     subnet_id: cdktn.stringToTerraform(struct!.subnetId),
-    tags: cdktn.listMapper(mediaconnectFlowVpcInterfacesTagsToTerraform, false)(struct!.tags),
+    tags: cdktn.listMapper(mediaconnectFlowTagsToTerraform, false)(struct!.tags),
   }
 }
 
@@ -5801,10 +5190,10 @@ export function mediaconnectFlowVpcInterfacesToHclTerraform(struct?: Mediaconnec
       storageClassType: "string",
     },
     tags: {
-      value: cdktn.listMapperHcl(mediaconnectFlowVpcInterfacesTagsToHclTerraform, false)(struct!.tags),
+      value: cdktn.listMapperHcl(mediaconnectFlowTagsToHclTerraform, false)(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "MediaconnectFlowVpcInterfacesTagsList",
+      storageClassType: "MediaconnectFlowTagsList",
     },
   };
 
@@ -5989,7 +5378,7 @@ export class MediaconnectFlowVpcInterfacesOutputReference extends cdktn.ComplexO
   }
 
   // tags - computed: true, optional: true, required: false
-  private _tags = new MediaconnectFlowVpcInterfacesTagsList(this, "tags", false);
+  private _tags = new MediaconnectFlowTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -6000,7 +5389,7 @@ export class MediaconnectFlowVpcInterfacesOutputReference extends cdktn.ComplexO
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): MediaconnectFlowVpcInterfacesTags[] | cdktn.IResolvable | undefined {
     return this._tags.internalValue;
   }
 }

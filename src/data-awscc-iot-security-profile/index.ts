@@ -26,60 +26,11 @@ export interface DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2MetricDim
 }
 
 export function dataAwsccIotSecurityProfileAdditionalMetricsToRetainV2MetricDimensionToTerraform(struct?: DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2MetricDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotSecurityProfileBehaviorsMetricDimensionToTerraform(struct);
 }
-
 
 export function dataAwsccIotSecurityProfileAdditionalMetricsToRetainV2MetricDimensionToHclTerraform(struct?: DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2MetricDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2MetricDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2MetricDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2MetricDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // dimension_name - computed: true, optional: false, required: false
-  public get dimensionName() {
-    return this.getStringAttribute('dimension_name');
-  }
-
-  // operator - computed: true, optional: false, required: false
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
+  return dataAwsccIotSecurityProfileBehaviorsMetricDimensionToHclTerraform(struct);
 }
 export interface DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2 {
 }
@@ -143,7 +94,7 @@ export class DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2OutputReferen
   }
 
   // metric_dimension - computed: true, optional: false, required: false
-  private _metricDimension = new DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2MetricDimensionOutputReference(this, "metric_dimension");
+  private _metricDimension = new DataAwsccIotSecurityProfileBehaviorsMetricDimensionOutputReference(this, "metric_dimension");
   public get metricDimension() {
     return this._metricDimension;
   }

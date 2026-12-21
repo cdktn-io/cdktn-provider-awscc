@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorities.DataAwsccAcmpcaCertificateAuthorities.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorities"
 
 dataawsccacmpcacertificateauthorities.NewDataAwsccAcmpcaCertificateAuthorities(scope Construct, id *string, config DataAwsccAcmpcaCertificateAuthoritiesConfig) DataAwsccAcmpcaCertificateAuthorities
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorities.DataAwsccAcmpcaCertificateAuthorities.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorities"
 
 dataawsccacmpcacertificateauthorities.DataAwsccAcmpcaCertificateAuthorities_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorities.DataAwsccAcmpcaCertificateAuthorities.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorities"
 
 dataawsccacmpcacertificateauthorities.DataAwsccAcmpcaCertificateAuthorities_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccacmpcacertificateauthorities.DataAwsccAcmpcaCertificateAuthorities_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorities.DataAwsccAcmpcaCertificateAuthorities.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorities"
 
 dataawsccacmpcacertificateauthorities.DataAwsccAcmpcaCertificateAuthorities_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccacmpcacertificateauthorities.DataAwsccAcmpcaCertificateAuthorities_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorities.DataAwsccAcmpcaCertificateAuthorities.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorities"
 
 dataawsccacmpcacertificateauthorities.DataAwsccAcmpcaCertificateAuthorities_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAcmpcaCertificateAuthorities.DataAwsccAcmpcaCertificateAuthoritiesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccacmpcacertificateauthorities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/acmpca/v3/dataawsccacmpcacertificateauthorities"
 
 &dataawsccacmpcacertificateauthorities.DataAwsccAcmpcaCertificateAuthoritiesConfig {
 	Connection: interface{},

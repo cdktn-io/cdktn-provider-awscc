@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationMap.LocationMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 locationmap.NewLocationMap(scope Construct, id *string, config LocationMapConfig) LocationMap
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.locationMap.LocationMap.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 locationmap.LocationMap_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.locationMap.LocationMap.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 locationmap.LocationMap_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ locationmap.LocationMap_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.locationMap.LocationMap.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 locationmap.LocationMap_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ locationmap.LocationMap_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.locationMap.LocationMap.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 locationmap.LocationMap_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -936,7 +936,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.locationMap.LocationMapConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 &locationmap.LocationMapConfig {
 	Connection: interface{},
@@ -946,7 +946,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.locationMap.LocationMapConfiguration,
+	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/location/v3.locationMap.LocationMapConfiguration,
 	MapName: *string,
 	Description: *string,
 	PricingPlan: *string,
@@ -1110,7 +1110,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.locationMap.LocationMapConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 &locationmap.LocationMapConfiguration {
 	Style: *string,
@@ -1170,7 +1170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.locationMap.LocationMapTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 &locationmap.LocationMapTags {
 	Key: *string,
@@ -1226,7 +1226,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationMap.LocationMapConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 locationmap.NewLocationMapConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LocationMapConfigurationOutputReference
 ```
@@ -1555,7 +1555,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationMap.LocationMapTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 locationmap.NewLocationMapTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LocationMapTagsList
 ```
@@ -1715,7 +1715,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationMap.LocationMapTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/locationmap"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 locationmap.NewLocationMapTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LocationMapTagsOutputReference
 ```

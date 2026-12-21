@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLookoutequipmentInferenceSchedulers.DataAwsccLookoutequipmentInferenceSchedulers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutequipmentinferenceschedulers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutequipment/v3/dataawscclookoutequipmentinferenceschedulers"
 
 dataawscclookoutequipmentinferenceschedulers.NewDataAwsccLookoutequipmentInferenceSchedulers(scope Construct, id *string, config DataAwsccLookoutequipmentInferenceSchedulersConfig) DataAwsccLookoutequipmentInferenceSchedulers
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccLookoutequipmentInferenceSchedulers.DataAwsccLookoutequipmentInferenceSchedulers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutequipmentinferenceschedulers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutequipment/v3/dataawscclookoutequipmentinferenceschedulers"
 
 dataawscclookoutequipmentinferenceschedulers.DataAwsccLookoutequipmentInferenceSchedulers_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccLookoutequipmentInferenceSchedulers.DataAwsccLookoutequipmentInferenceSchedulers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutequipmentinferenceschedulers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutequipment/v3/dataawscclookoutequipmentinferenceschedulers"
 
 dataawscclookoutequipmentinferenceschedulers.DataAwsccLookoutequipmentInferenceSchedulers_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscclookoutequipmentinferenceschedulers.DataAwsccLookoutequipmentInferenceS
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccLookoutequipmentInferenceSchedulers.DataAwsccLookoutequipmentInferenceSchedulers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutequipmentinferenceschedulers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutequipment/v3/dataawscclookoutequipmentinferenceschedulers"
 
 dataawscclookoutequipmentinferenceschedulers.DataAwsccLookoutequipmentInferenceSchedulers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscclookoutequipmentinferenceschedulers.DataAwsccLookoutequipmentInferenceS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccLookoutequipmentInferenceSchedulers.DataAwsccLookoutequipmentInferenceSchedulers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutequipmentinferenceschedulers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutequipment/v3/dataawscclookoutequipmentinferenceschedulers"
 
 dataawscclookoutequipmentinferenceschedulers.DataAwsccLookoutequipmentInferenceSchedulers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccLookoutequipmentInferenceSchedulers.DataAwsccLookoutequipmentInferenceSchedulersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscclookoutequipmentinferenceschedulers"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lookoutequipment/v3/dataawscclookoutequipmentinferenceschedulers"
 
 &dataawscclookoutequipmentinferenceschedulers.DataAwsccLookoutequipmentInferenceSchedulersConfig {
 	Connection: interface{},

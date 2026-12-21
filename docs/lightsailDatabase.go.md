@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabase.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 lightsaildatabase.NewLightsailDatabase(scope Construct, id *string, config LightsailDatabaseConfig) LightsailDatabase
 ```
@@ -531,7 +531,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabase.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 lightsaildatabase.LightsailDatabase_IsConstruct(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabase.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 lightsaildatabase.LightsailDatabase_IsTerraformElement(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ lightsaildatabase.LightsailDatabase_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabase.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 lightsaildatabase.LightsailDatabase_IsTerraformResource(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ lightsaildatabase.LightsailDatabase_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabase.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 lightsaildatabase.LightsailDatabase_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1172,7 +1172,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 &lightsaildatabase.LightsailDatabaseConfig {
 	Connection: interface{},
@@ -1524,7 +1524,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabaseRelationalDatabaseParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 &lightsaildatabase.LightsailDatabaseRelationalDatabaseParameters {
 	AllowedValues: *string,
@@ -1670,7 +1670,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabaseTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 &lightsaildatabase.LightsailDatabaseTags {
 	Key: *string,
@@ -1726,7 +1726,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabaseRelationalDatabaseParametersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 lightsaildatabase.NewLightsailDatabaseRelationalDatabaseParametersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LightsailDatabaseRelationalDatabaseParametersList
 ```
@@ -1886,7 +1886,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabaseRelationalDatabaseParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 lightsaildatabase.NewLightsailDatabaseRelationalDatabaseParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LightsailDatabaseRelationalDatabaseParametersOutputReference
 ```
@@ -2385,7 +2385,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabaseTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 lightsaildatabase.NewLightsailDatabaseTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LightsailDatabaseTagsList
 ```
@@ -2545,7 +2545,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailDatabase.LightsailDatabaseTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsaildatabase"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsaildatabase"
 
 lightsaildatabase.NewLightsailDatabaseTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LightsailDatabaseTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMskBatchScramSecret.DataAwsccMskBatchScramSecret.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskbatchscramsecret"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskbatchscramsecret"
 
 dataawsccmskbatchscramsecret.NewDataAwsccMskBatchScramSecret(scope Construct, id *string, config DataAwsccMskBatchScramSecretConfig) DataAwsccMskBatchScramSecret
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMskBatchScramSecret.DataAwsccMskBatchScramSecret.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskbatchscramsecret"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskbatchscramsecret"
 
 dataawsccmskbatchscramsecret.DataAwsccMskBatchScramSecret_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMskBatchScramSecret.DataAwsccMskBatchScramSecret.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskbatchscramsecret"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskbatchscramsecret"
 
 dataawsccmskbatchscramsecret.DataAwsccMskBatchScramSecret_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmskbatchscramsecret.DataAwsccMskBatchScramSecret_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMskBatchScramSecret.DataAwsccMskBatchScramSecret.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskbatchscramsecret"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskbatchscramsecret"
 
 dataawsccmskbatchscramsecret.DataAwsccMskBatchScramSecret_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmskbatchscramsecret.DataAwsccMskBatchScramSecret_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMskBatchScramSecret.DataAwsccMskBatchScramSecret.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskbatchscramsecret"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskbatchscramsecret"
 
 dataawsccmskbatchscramsecret.DataAwsccMskBatchScramSecret_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -644,7 +644,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMskBatchScramSecret.DataAwsccMskBatchScramSecretConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmskbatchscramsecret"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/msk/v3/dataawsccmskbatchscramsecret"
 
 &dataawsccmskbatchscramsecret.DataAwsccMskBatchScramSecretConfig {
 	Connection: interface{},

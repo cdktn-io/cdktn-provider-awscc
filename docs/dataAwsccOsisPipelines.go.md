@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOsisPipelines.DataAwsccOsisPipelines.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccosispipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/dataawsccosispipelines"
 
 dataawsccosispipelines.NewDataAwsccOsisPipelines(scope Construct, id *string, config DataAwsccOsisPipelinesConfig) DataAwsccOsisPipelines
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOsisPipelines.DataAwsccOsisPipelines.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccosispipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/dataawsccosispipelines"
 
 dataawsccosispipelines.DataAwsccOsisPipelines_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOsisPipelines.DataAwsccOsisPipelines.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccosispipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/dataawsccosispipelines"
 
 dataawsccosispipelines.DataAwsccOsisPipelines_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccosispipelines.DataAwsccOsisPipelines_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOsisPipelines.DataAwsccOsisPipelines.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccosispipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/dataawsccosispipelines"
 
 dataawsccosispipelines.DataAwsccOsisPipelines_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccosispipelines.DataAwsccOsisPipelines_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOsisPipelines.DataAwsccOsisPipelines.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccosispipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/dataawsccosispipelines"
 
 dataawsccosispipelines.DataAwsccOsisPipelines_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOsisPipelines.DataAwsccOsisPipelinesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccosispipelines"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/osis/v3/dataawsccosispipelines"
 
 &dataawsccosispipelines.DataAwsccOsisPipelinesConfig {
 	Connection: interface{},

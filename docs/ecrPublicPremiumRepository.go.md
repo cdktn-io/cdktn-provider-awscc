@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrPublicPremiumRepository.EcrPublicPremiumRepository.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrpublicpremiumrepository"
 
 ecrpublicpremiumrepository.NewEcrPublicPremiumRepository(scope Construct, id *string, config EcrPublicPremiumRepositoryConfig) EcrPublicPremiumRepository
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecrPublicPremiumRepository.EcrPublicPremiumRepository.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrpublicpremiumrepository"
 
 ecrpublicpremiumrepository.EcrPublicPremiumRepository_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecrPublicPremiumRepository.EcrPublicPremiumRepository.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrpublicpremiumrepository"
 
 ecrpublicpremiumrepository.EcrPublicPremiumRepository_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ ecrpublicpremiumrepository.EcrPublicPremiumRepository_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecrPublicPremiumRepository.EcrPublicPremiumRepository.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrpublicpremiumrepository"
 
 ecrpublicpremiumrepository.EcrPublicPremiumRepository_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ ecrpublicpremiumrepository.EcrPublicPremiumRepository_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecrPublicPremiumRepository.EcrPublicPremiumRepository.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrpublicpremiumrepository"
 
 ecrpublicpremiumrepository.EcrPublicPremiumRepository_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -943,7 +943,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecrPublicPremiumRepository.EcrPublicPremiumRepositoryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrpublicpremiumrepository"
 
 &ecrpublicpremiumrepository.EcrPublicPremiumRepositoryConfig {
 	Connection: interface{},
@@ -955,7 +955,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrep
 	Provisioners: *[]interface{},
 	MarketplaceProducts: *[]*string,
 	RepositoryName: *string,
-	RepositoryCatalogData: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecrPublicPremiumRepository.EcrPublicPremiumRepositoryRepositoryCatalogData,
+	RepositoryCatalogData: github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3.ecrPublicPremiumRepository.EcrPublicPremiumRepositoryRepositoryCatalogData,
 	RepositoryPolicyText: *string,
 	State: *string,
 	Tags: interface{},
@@ -1149,7 +1149,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecrPublicPremiumRepository.EcrPublicPremiumRepositoryRepositoryCatalogData.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrpublicpremiumrepository"
 
 &ecrpublicpremiumrepository.EcrPublicPremiumRepositoryRepositoryCatalogData {
 	AboutText: *string,
@@ -1269,7 +1269,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecrPublicPremiumRepository.EcrPublicPremiumRepositoryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrpublicpremiumrepository"
 
 &ecrpublicpremiumrepository.EcrPublicPremiumRepositoryTags {
 	Key: *string,
@@ -1325,7 +1325,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrPublicPremiumRepository.EcrPublicPremiumRepositoryRepositoryCatalogDataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrpublicpremiumrepository"
 
 ecrpublicpremiumrepository.NewEcrPublicPremiumRepositoryRepositoryCatalogDataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcrPublicPremiumRepositoryRepositoryCatalogDataOutputReference
 ```
@@ -1748,7 +1748,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrPublicPremiumRepository.EcrPublicPremiumRepositoryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrpublicpremiumrepository"
 
 ecrpublicpremiumrepository.NewEcrPublicPremiumRepositoryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcrPublicPremiumRepositoryTagsList
 ```
@@ -1908,7 +1908,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrPublicPremiumRepository.EcrPublicPremiumRepositoryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecrpublicpremiumrepository"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/ecrpublicpremiumrepository"
 
 ecrpublicpremiumrepository.NewEcrPublicPremiumRepositoryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcrPublicPremiumRepositoryTagsOutputReference
 ```

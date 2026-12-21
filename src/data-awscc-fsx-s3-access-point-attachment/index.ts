@@ -80,55 +80,11 @@ export interface DataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystem
 }
 
 export function dataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUserToTerraform(struct?: DataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityUnixUserToTerraform(struct);
 }
-
 
 export function dataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUserToHclTerraform(struct?: DataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUserOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUser | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUser | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityUnixUserToHclTerraform(struct);
 }
 export interface DataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentity {
 }
@@ -191,7 +147,7 @@ export class DataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIden
   }
 
   // windows_user - computed: true, optional: false, required: false
-  private _windowsUser = new DataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityWindowsUserOutputReference(this, "windows_user");
+  private _windowsUser = new DataAwsccFsxS3AccessPointAttachmentOntapConfigurationFileSystemIdentityUnixUserOutputReference(this, "windows_user");
   public get windowsUser() {
     return this._windowsUser;
   }

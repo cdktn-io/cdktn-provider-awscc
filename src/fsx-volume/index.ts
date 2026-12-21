@@ -458,120 +458,11 @@ export interface FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriod
 }
 
 export function fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetentionToTerraform(struct?: FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetention | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToTerraform(struct);
 }
-
 
 export function fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetentionToHclTerraform(struct?: FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetention | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetentionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetention | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetention | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToHclTerraform(struct);
 }
 export interface FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetention {
   /**
@@ -589,120 +480,11 @@ export interface FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriod
 }
 
 export function fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetentionToTerraform(struct?: FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetention | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToTerraform(struct);
 }
-
 
 export function fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetentionToHclTerraform(struct?: FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetention | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetentionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetention | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetention | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToHclTerraform(struct);
 }
 export interface FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetention {
   /**
@@ -720,120 +502,11 @@ export interface FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriod
 }
 
 export function fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetentionToTerraform(struct?: FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetention | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToTerraform(struct);
 }
-
 
 export function fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetentionToHclTerraform(struct?: FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetention | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetentionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetention | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetention | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToHclTerraform(struct);
 }
 export interface FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriod {
   /**
@@ -862,9 +535,9 @@ export function fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    default_retention: fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetentionToTerraform(struct!.defaultRetention),
-    maximum_retention: fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetentionToTerraform(struct!.maximumRetention),
-    minimum_retention: fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetentionToTerraform(struct!.minimumRetention),
+    default_retention: fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToTerraform(struct!.defaultRetention),
+    maximum_retention: fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToTerraform(struct!.maximumRetention),
+    minimum_retention: fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToTerraform(struct!.minimumRetention),
   }
 }
 
@@ -876,22 +549,22 @@ export function fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodT
   }
   const attrs = {
     default_retention: {
-      value: fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetentionToHclTerraform(struct!.defaultRetention),
+      value: fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToHclTerraform(struct!.defaultRetention),
       isBlock: true,
       type: "struct",
-      storageClassType: "FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetention",
+      storageClassType: "FsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriod",
     },
     maximum_retention: {
-      value: fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetentionToHclTerraform(struct!.maximumRetention),
+      value: fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToHclTerraform(struct!.maximumRetention),
       isBlock: true,
       type: "struct",
-      storageClassType: "FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetention",
+      storageClassType: "FsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriod",
     },
     minimum_retention: {
-      value: fsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetentionToHclTerraform(struct!.minimumRetention),
+      value: fsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodToHclTerraform(struct!.minimumRetention),
       isBlock: true,
       type: "struct",
-      storageClassType: "FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetention",
+      storageClassType: "FsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriod",
     },
   };
 
@@ -954,7 +627,7 @@ export class FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodOutp
   }
 
   // default_retention - computed: true, optional: true, required: false
-  private _defaultRetention = new FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetentionOutputReference(this, "default_retention");
+  private _defaultRetention = new FsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodOutputReference(this, "default_retention");
   public get defaultRetention() {
     return this._defaultRetention;
   }
@@ -965,12 +638,12 @@ export class FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodOutp
     this._defaultRetention.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultRetentionInput() {
+  public get defaultRetentionInput(): FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodDefaultRetention | cdktn.IResolvable | undefined {
     return this._defaultRetention.internalValue;
   }
 
   // maximum_retention - computed: true, optional: true, required: false
-  private _maximumRetention = new FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetentionOutputReference(this, "maximum_retention");
+  private _maximumRetention = new FsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodOutputReference(this, "maximum_retention");
   public get maximumRetention() {
     return this._maximumRetention;
   }
@@ -981,12 +654,12 @@ export class FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodOutp
     this._maximumRetention.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get maximumRetentionInput() {
+  public get maximumRetentionInput(): FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMaximumRetention | cdktn.IResolvable | undefined {
     return this._maximumRetention.internalValue;
   }
 
   // minimum_retention - computed: true, optional: true, required: false
-  private _minimumRetention = new FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetentionOutputReference(this, "minimum_retention");
+  private _minimumRetention = new FsxVolumeOntapConfigurationSnaplockConfigurationAutocommitPeriodOutputReference(this, "minimum_retention");
   public get minimumRetention() {
     return this._minimumRetention;
   }
@@ -997,7 +670,7 @@ export class FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodOutp
     this._minimumRetention.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get minimumRetentionInput() {
+  public get minimumRetentionInput(): FsxVolumeOntapConfigurationSnaplockConfigurationRetentionPeriodMinimumRetention | cdktn.IResolvable | undefined {
     return this._minimumRetention.internalValue;
   }
 }

@@ -173,91 +173,11 @@ export interface MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityCli
 }
 
 export function mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIamToTerraform(struct?: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIam | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return mskClusterZookeeperAccessToTerraform(struct);
 }
-
 
 export function mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIamToHclTerraform(struct?: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIam | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIam | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIam | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return mskClusterZookeeperAccessToHclTerraform(struct);
 }
 export interface MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScram {
   /**
@@ -267,91 +187,11 @@ export interface MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityCli
 }
 
 export function mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScramToTerraform(struct?: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScram | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return mskClusterZookeeperAccessToTerraform(struct);
 }
-
 
 export function mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScramToHclTerraform(struct?: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScram | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScramOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScram | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScram | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return mskClusterZookeeperAccessToHclTerraform(struct);
 }
 export interface MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSasl {
   /**
@@ -365,120 +205,11 @@ export interface MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityCli
 }
 
 export function mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslToTerraform(struct?: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSasl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    iam: mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIamToTerraform(struct!.iam),
-    scram: mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScramToTerraform(struct!.scram),
-  }
+  return mskClusterClientAuthenticationSaslToTerraform(struct);
 }
-
 
 export function mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslToHclTerraform(struct?: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSasl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    iam: {
-      value: mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIamToHclTerraform(struct!.iam),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIam",
-    },
-    scram: {
-      value: mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScramToHclTerraform(struct!.scram),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScram",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSasl | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._iam?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iam = this._iam?.internalValue;
-    }
-    if (this._scram?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scram = this._scram?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSasl | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._iam.internalValue = undefined;
-      this._scram.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._iam.internalValue = value.iam;
-      this._scram.internalValue = value.scram;
-    }
-  }
-
-  // iam - computed: true, optional: true, required: false
-  private _iam = new MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIamOutputReference(this, "iam");
-  public get iam() {
-    return this._iam;
-  }
-  public putIam(value: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslIam) {
-    this._iam.internalValue = value;
-  }
-  public resetIam() {
-    this._iam.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iamInput() {
-    return this._iam.internalValue;
-  }
-
-  // scram - computed: true, optional: true, required: false
-  private _scram = new MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScramOutputReference(this, "scram");
-  public get scram() {
-    return this._scram;
-  }
-  public putScram(value: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslScram) {
-    this._scram.internalValue = value;
-  }
-  public resetScram() {
-    this._scram.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scramInput() {
-    return this._scram.internalValue;
-  }
+  return mskClusterClientAuthenticationSaslToHclTerraform(struct);
 }
 export interface MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTls {
   /**
@@ -488,91 +219,11 @@ export interface MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityCli
 }
 
 export function mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTlsToTerraform(struct?: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTls | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return mskClusterZookeeperAccessToTerraform(struct);
 }
-
 
 export function mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTlsToHclTerraform(struct?: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTls | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTlsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTls | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTls | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return mskClusterZookeeperAccessToHclTerraform(struct);
 }
 export interface MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthentication {
   /**
@@ -591,8 +242,8 @@ export function mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClie
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    sasl: mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslToTerraform(struct!.sasl),
-    tls: mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTlsToTerraform(struct!.tls),
+    sasl: mskClusterClientAuthenticationSaslToTerraform(struct!.sasl),
+    tls: mskClusterZookeeperAccessToTerraform(struct!.tls),
   }
 }
 
@@ -604,16 +255,16 @@ export function mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClie
   }
   const attrs = {
     sasl: {
-      value: mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslToHclTerraform(struct!.sasl),
+      value: mskClusterClientAuthenticationSaslToHclTerraform(struct!.sasl),
       isBlock: true,
       type: "struct",
-      storageClassType: "MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSasl",
+      storageClassType: "MskClusterClientAuthenticationSasl",
     },
     tls: {
-      value: mskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTlsToHclTerraform(struct!.tls),
+      value: mskClusterZookeeperAccessToHclTerraform(struct!.tls),
       isBlock: true,
       type: "struct",
-      storageClassType: "MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTls",
+      storageClassType: "MskClusterZookeeperAccess",
     },
   };
 
@@ -670,7 +321,7 @@ export class MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientA
   }
 
   // sasl - computed: true, optional: true, required: false
-  private _sasl = new MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSaslOutputReference(this, "sasl");
+  private _sasl = new MskClusterClientAuthenticationSaslOutputReference(this, "sasl");
   public get sasl() {
     return this._sasl;
   }
@@ -681,12 +332,12 @@ export class MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientA
     this._sasl.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get saslInput() {
+  public get saslInput(): MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationSasl | cdktn.IResolvable | undefined {
     return this._sasl.internalValue;
   }
 
   // tls - computed: true, optional: true, required: false
-  private _tls = new MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTlsOutputReference(this, "tls");
+  private _tls = new MskClusterZookeeperAccessOutputReference(this, "tls");
   public get tls() {
     return this._tls;
   }
@@ -697,7 +348,7 @@ export class MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientA
     this._tls.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tlsInput() {
+  public get tlsInput(): MskClusterBrokerNodeGroupInfoConnectivityInfoVpcConnectivityClientAuthenticationTls | cdktn.IResolvable | undefined {
     return this._tls.internalValue;
   }
 }
@@ -1597,91 +1248,11 @@ export interface MskClusterClientAuthenticationSaslIam {
 }
 
 export function mskClusterClientAuthenticationSaslIamToTerraform(struct?: MskClusterClientAuthenticationSaslIam | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return mskClusterZookeeperAccessToTerraform(struct);
 }
-
 
 export function mskClusterClientAuthenticationSaslIamToHclTerraform(struct?: MskClusterClientAuthenticationSaslIam | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterClientAuthenticationSaslIamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterClientAuthenticationSaslIam | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterClientAuthenticationSaslIam | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return mskClusterZookeeperAccessToHclTerraform(struct);
 }
 export interface MskClusterClientAuthenticationSaslScram {
   /**
@@ -1691,91 +1262,11 @@ export interface MskClusterClientAuthenticationSaslScram {
 }
 
 export function mskClusterClientAuthenticationSaslScramToTerraform(struct?: MskClusterClientAuthenticationSaslScram | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return mskClusterZookeeperAccessToTerraform(struct);
 }
-
 
 export function mskClusterClientAuthenticationSaslScramToHclTerraform(struct?: MskClusterClientAuthenticationSaslScram | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterClientAuthenticationSaslScramOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterClientAuthenticationSaslScram | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterClientAuthenticationSaslScram | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return mskClusterZookeeperAccessToHclTerraform(struct);
 }
 export interface MskClusterClientAuthenticationSasl {
   /**
@@ -1794,8 +1285,8 @@ export function mskClusterClientAuthenticationSaslToTerraform(struct?: MskCluste
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    iam: mskClusterClientAuthenticationSaslIamToTerraform(struct!.iam),
-    scram: mskClusterClientAuthenticationSaslScramToTerraform(struct!.scram),
+    iam: mskClusterZookeeperAccessToTerraform(struct!.iam),
+    scram: mskClusterZookeeperAccessToTerraform(struct!.scram),
   }
 }
 
@@ -1807,16 +1298,16 @@ export function mskClusterClientAuthenticationSaslToHclTerraform(struct?: MskClu
   }
   const attrs = {
     iam: {
-      value: mskClusterClientAuthenticationSaslIamToHclTerraform(struct!.iam),
+      value: mskClusterZookeeperAccessToHclTerraform(struct!.iam),
       isBlock: true,
       type: "struct",
-      storageClassType: "MskClusterClientAuthenticationSaslIam",
+      storageClassType: "MskClusterZookeeperAccess",
     },
     scram: {
-      value: mskClusterClientAuthenticationSaslScramToHclTerraform(struct!.scram),
+      value: mskClusterZookeeperAccessToHclTerraform(struct!.scram),
       isBlock: true,
       type: "struct",
-      storageClassType: "MskClusterClientAuthenticationSaslScram",
+      storageClassType: "MskClusterZookeeperAccess",
     },
   };
 
@@ -1873,7 +1364,7 @@ export class MskClusterClientAuthenticationSaslOutputReference extends cdktn.Com
   }
 
   // iam - computed: true, optional: true, required: false
-  private _iam = new MskClusterClientAuthenticationSaslIamOutputReference(this, "iam");
+  private _iam = new MskClusterZookeeperAccessOutputReference(this, "iam");
   public get iam() {
     return this._iam;
   }
@@ -1884,12 +1375,12 @@ export class MskClusterClientAuthenticationSaslOutputReference extends cdktn.Com
     this._iam.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get iamInput() {
+  public get iamInput(): MskClusterClientAuthenticationSaslIam | cdktn.IResolvable | undefined {
     return this._iam.internalValue;
   }
 
   // scram - computed: true, optional: true, required: false
-  private _scram = new MskClusterClientAuthenticationSaslScramOutputReference(this, "scram");
+  private _scram = new MskClusterZookeeperAccessOutputReference(this, "scram");
   public get scram() {
     return this._scram;
   }
@@ -1900,7 +1391,7 @@ export class MskClusterClientAuthenticationSaslOutputReference extends cdktn.Com
     this._scram.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scramInput() {
+  public get scramInput(): MskClusterClientAuthenticationSaslScram | cdktn.IResolvable | undefined {
     return this._scram.internalValue;
   }
 }
@@ -2039,91 +1530,11 @@ export interface MskClusterClientAuthenticationUnauthenticated {
 }
 
 export function mskClusterClientAuthenticationUnauthenticatedToTerraform(struct?: MskClusterClientAuthenticationUnauthenticated | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return mskClusterZookeeperAccessToTerraform(struct);
 }
-
 
 export function mskClusterClientAuthenticationUnauthenticatedToHclTerraform(struct?: MskClusterClientAuthenticationUnauthenticated | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterClientAuthenticationUnauthenticatedOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterClientAuthenticationUnauthenticated | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterClientAuthenticationUnauthenticated | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return mskClusterZookeeperAccessToHclTerraform(struct);
 }
 export interface MskClusterClientAuthentication {
   /**
@@ -2148,7 +1559,7 @@ export function mskClusterClientAuthenticationToTerraform(struct?: MskClusterCli
   return {
     sasl: mskClusterClientAuthenticationSaslToTerraform(struct!.sasl),
     tls: mskClusterClientAuthenticationTlsToTerraform(struct!.tls),
-    unauthenticated: mskClusterClientAuthenticationUnauthenticatedToTerraform(struct!.unauthenticated),
+    unauthenticated: mskClusterZookeeperAccessToTerraform(struct!.unauthenticated),
   }
 }
 
@@ -2172,10 +1583,10 @@ export function mskClusterClientAuthenticationToHclTerraform(struct?: MskCluster
       storageClassType: "MskClusterClientAuthenticationTls",
     },
     unauthenticated: {
-      value: mskClusterClientAuthenticationUnauthenticatedToHclTerraform(struct!.unauthenticated),
+      value: mskClusterZookeeperAccessToHclTerraform(struct!.unauthenticated),
       isBlock: true,
       type: "struct",
-      storageClassType: "MskClusterClientAuthenticationUnauthenticated",
+      storageClassType: "MskClusterZookeeperAccess",
     },
   };
 
@@ -2270,7 +1681,7 @@ export class MskClusterClientAuthenticationOutputReference extends cdktn.Complex
   }
 
   // unauthenticated - computed: true, optional: true, required: false
-  private _unauthenticated = new MskClusterClientAuthenticationUnauthenticatedOutputReference(this, "unauthenticated");
+  private _unauthenticated = new MskClusterZookeeperAccessOutputReference(this, "unauthenticated");
   public get unauthenticated() {
     return this._unauthenticated;
   }
@@ -2281,7 +1692,7 @@ export class MskClusterClientAuthenticationOutputReference extends cdktn.Complex
     this._unauthenticated.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get unauthenticatedInput() {
+  public get unauthenticatedInput(): MskClusterClientAuthenticationUnauthenticated | cdktn.IResolvable | undefined {
     return this._unauthenticated.internalValue;
   }
 }
@@ -2772,120 +2183,11 @@ export interface MskClusterLoggingInfoAuthorizerLogsCloudwatchLogs {
 }
 
 export function mskClusterLoggingInfoAuthorizerLogsCloudwatchLogsToTerraform(struct?: MskClusterLoggingInfoAuthorizerLogsCloudwatchLogs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group: cdktn.stringToTerraform(struct!.logGroup),
-  }
+  return mskClusterLoggingInfoBrokerLogsCloudwatchLogsToTerraform(struct);
 }
-
 
 export function mskClusterLoggingInfoAuthorizerLogsCloudwatchLogsToHclTerraform(struct?: MskClusterLoggingInfoAuthorizerLogsCloudwatchLogs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group: {
-      value: cdktn.stringToHclTerraform(struct!.logGroup),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterLoggingInfoAuthorizerLogsCloudwatchLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterLoggingInfoAuthorizerLogsCloudwatchLogs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroup !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroup = this._logGroup;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterLoggingInfoAuthorizerLogsCloudwatchLogs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroup = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroup = value.logGroup;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group - computed: true, optional: true, required: false
-  private _logGroup?: string; 
-  public get logGroup() {
-    return this.getStringAttribute('log_group');
-  }
-  public set logGroup(value: string) {
-    this._logGroup = value;
-  }
-  public resetLogGroup() {
-    this._logGroup = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupInput() {
-    return this._logGroup;
-  }
+  return mskClusterLoggingInfoBrokerLogsCloudwatchLogsToHclTerraform(struct);
 }
 export interface MskClusterLoggingInfoAuthorizerLogsFirehose {
   /**
@@ -2899,120 +2201,11 @@ export interface MskClusterLoggingInfoAuthorizerLogsFirehose {
 }
 
 export function mskClusterLoggingInfoAuthorizerLogsFirehoseToTerraform(struct?: MskClusterLoggingInfoAuthorizerLogsFirehose | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    delivery_stream: cdktn.stringToTerraform(struct!.deliveryStream),
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return mskClusterLoggingInfoBrokerLogsFirehoseToTerraform(struct);
 }
-
 
 export function mskClusterLoggingInfoAuthorizerLogsFirehoseToHclTerraform(struct?: MskClusterLoggingInfoAuthorizerLogsFirehose | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    delivery_stream: {
-      value: cdktn.stringToHclTerraform(struct!.deliveryStream),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterLoggingInfoAuthorizerLogsFirehoseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterLoggingInfoAuthorizerLogsFirehose | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._deliveryStream !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.deliveryStream = this._deliveryStream;
-    }
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterLoggingInfoAuthorizerLogsFirehose | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._deliveryStream = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._deliveryStream = value.deliveryStream;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // delivery_stream - computed: true, optional: true, required: false
-  private _deliveryStream?: string; 
-  public get deliveryStream() {
-    return this.getStringAttribute('delivery_stream');
-  }
-  public set deliveryStream(value: string) {
-    this._deliveryStream = value;
-  }
-  public resetDeliveryStream() {
-    this._deliveryStream = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get deliveryStreamInput() {
-    return this._deliveryStream;
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return mskClusterLoggingInfoBrokerLogsFirehoseToHclTerraform(struct);
 }
 export interface MskClusterLoggingInfoAuthorizerLogsS3 {
   /**
@@ -3030,149 +2223,11 @@ export interface MskClusterLoggingInfoAuthorizerLogsS3 {
 }
 
 export function mskClusterLoggingInfoAuthorizerLogsS3ToTerraform(struct?: MskClusterLoggingInfoAuthorizerLogsS3 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-  }
+  return mskClusterLoggingInfoBrokerLogsS3ToTerraform(struct);
 }
-
 
 export function mskClusterLoggingInfoAuthorizerLogsS3ToHclTerraform(struct?: MskClusterLoggingInfoAuthorizerLogsS3 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterLoggingInfoAuthorizerLogsS3OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterLoggingInfoAuthorizerLogsS3 | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterLoggingInfoAuthorizerLogsS3 | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucket = undefined;
-      this._enabled = undefined;
-      this._prefix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucket = value.bucket;
-      this._enabled = value.enabled;
-      this._prefix = value.prefix;
-    }
-  }
-
-  // bucket - computed: true, optional: true, required: false
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  public resetBucket() {
-    this._bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
+  return mskClusterLoggingInfoBrokerLogsS3ToHclTerraform(struct);
 }
 export interface MskClusterLoggingInfoAuthorizerLogs {
   /**
@@ -3190,149 +2245,11 @@ export interface MskClusterLoggingInfoAuthorizerLogs {
 }
 
 export function mskClusterLoggingInfoAuthorizerLogsToTerraform(struct?: MskClusterLoggingInfoAuthorizerLogs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cloudwatch_logs: mskClusterLoggingInfoAuthorizerLogsCloudwatchLogsToTerraform(struct!.cloudwatchLogs),
-    firehose: mskClusterLoggingInfoAuthorizerLogsFirehoseToTerraform(struct!.firehose),
-    s3: mskClusterLoggingInfoAuthorizerLogsS3ToTerraform(struct!.s3),
-  }
+  return mskClusterLoggingInfoBrokerLogsToTerraform(struct);
 }
-
 
 export function mskClusterLoggingInfoAuthorizerLogsToHclTerraform(struct?: MskClusterLoggingInfoAuthorizerLogs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cloudwatch_logs: {
-      value: mskClusterLoggingInfoAuthorizerLogsCloudwatchLogsToHclTerraform(struct!.cloudwatchLogs),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MskClusterLoggingInfoAuthorizerLogsCloudwatchLogs",
-    },
-    firehose: {
-      value: mskClusterLoggingInfoAuthorizerLogsFirehoseToHclTerraform(struct!.firehose),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MskClusterLoggingInfoAuthorizerLogsFirehose",
-    },
-    s3: {
-      value: mskClusterLoggingInfoAuthorizerLogsS3ToHclTerraform(struct!.s3),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "MskClusterLoggingInfoAuthorizerLogsS3",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterLoggingInfoAuthorizerLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterLoggingInfoAuthorizerLogs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cloudwatchLogs?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLogs = this._cloudwatchLogs?.internalValue;
-    }
-    if (this._firehose?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.firehose = this._firehose?.internalValue;
-    }
-    if (this._s3?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3 = this._s3?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterLoggingInfoAuthorizerLogs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cloudwatchLogs.internalValue = undefined;
-      this._firehose.internalValue = undefined;
-      this._s3.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cloudwatchLogs.internalValue = value.cloudwatchLogs;
-      this._firehose.internalValue = value.firehose;
-      this._s3.internalValue = value.s3;
-    }
-  }
-
-  // cloudwatch_logs - computed: true, optional: true, required: false
-  private _cloudwatchLogs = new MskClusterLoggingInfoAuthorizerLogsCloudwatchLogsOutputReference(this, "cloudwatch_logs");
-  public get cloudwatchLogs() {
-    return this._cloudwatchLogs;
-  }
-  public putCloudwatchLogs(value: MskClusterLoggingInfoAuthorizerLogsCloudwatchLogs) {
-    this._cloudwatchLogs.internalValue = value;
-  }
-  public resetCloudwatchLogs() {
-    this._cloudwatchLogs.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLogsInput() {
-    return this._cloudwatchLogs.internalValue;
-  }
-
-  // firehose - computed: true, optional: true, required: false
-  private _firehose = new MskClusterLoggingInfoAuthorizerLogsFirehoseOutputReference(this, "firehose");
-  public get firehose() {
-    return this._firehose;
-  }
-  public putFirehose(value: MskClusterLoggingInfoAuthorizerLogsFirehose) {
-    this._firehose.internalValue = value;
-  }
-  public resetFirehose() {
-    this._firehose.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firehoseInput() {
-    return this._firehose.internalValue;
-  }
-
-  // s3 - computed: true, optional: true, required: false
-  private _s3 = new MskClusterLoggingInfoAuthorizerLogsS3OutputReference(this, "s3");
-  public get s3() {
-    return this._s3;
-  }
-  public putS3(value: MskClusterLoggingInfoAuthorizerLogsS3) {
-    this._s3.internalValue = value;
-  }
-  public resetS3() {
-    this._s3.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3Input() {
-    return this._s3.internalValue;
-  }
+  return mskClusterLoggingInfoBrokerLogsToHclTerraform(struct);
 }
 export interface MskClusterLoggingInfoBrokerLogsCloudwatchLogs {
   /**
@@ -3925,7 +2842,7 @@ export function mskClusterLoggingInfoToTerraform(struct?: MskClusterLoggingInfo 
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    authorizer_logs: mskClusterLoggingInfoAuthorizerLogsToTerraform(struct!.authorizerLogs),
+    authorizer_logs: mskClusterLoggingInfoBrokerLogsToTerraform(struct!.authorizerLogs),
     broker_logs: mskClusterLoggingInfoBrokerLogsToTerraform(struct!.brokerLogs),
   }
 }
@@ -3938,10 +2855,10 @@ export function mskClusterLoggingInfoToHclTerraform(struct?: MskClusterLoggingIn
   }
   const attrs = {
     authorizer_logs: {
-      value: mskClusterLoggingInfoAuthorizerLogsToHclTerraform(struct!.authorizerLogs),
+      value: mskClusterLoggingInfoBrokerLogsToHclTerraform(struct!.authorizerLogs),
       isBlock: true,
       type: "struct",
-      storageClassType: "MskClusterLoggingInfoAuthorizerLogs",
+      storageClassType: "MskClusterLoggingInfoBrokerLogs",
     },
     broker_logs: {
       value: mskClusterLoggingInfoBrokerLogsToHclTerraform(struct!.brokerLogs),
@@ -4004,7 +2921,7 @@ export class MskClusterLoggingInfoOutputReference extends cdktn.ComplexObject {
   }
 
   // authorizer_logs - computed: true, optional: true, required: false
-  private _authorizerLogs = new MskClusterLoggingInfoAuthorizerLogsOutputReference(this, "authorizer_logs");
+  private _authorizerLogs = new MskClusterLoggingInfoBrokerLogsOutputReference(this, "authorizer_logs");
   public get authorizerLogs() {
     return this._authorizerLogs;
   }
@@ -4015,7 +2932,7 @@ export class MskClusterLoggingInfoOutputReference extends cdktn.ComplexObject {
     this._authorizerLogs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get authorizerLogsInput() {
+  public get authorizerLogsInput(): MskClusterLoggingInfoAuthorizerLogs | cdktn.IResolvable | undefined {
     return this._authorizerLogs.internalValue;
   }
 
@@ -4137,91 +3054,11 @@ export interface MskClusterOpenMonitoringPrometheusNodeExporter {
 }
 
 export function mskClusterOpenMonitoringPrometheusNodeExporterToTerraform(struct?: MskClusterOpenMonitoringPrometheusNodeExporter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled_in_broker: cdktn.booleanToTerraform(struct!.enabledInBroker),
-  }
+  return mskClusterOpenMonitoringPrometheusJmxExporterToTerraform(struct);
 }
-
 
 export function mskClusterOpenMonitoringPrometheusNodeExporterToHclTerraform(struct?: MskClusterOpenMonitoringPrometheusNodeExporter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled_in_broker: {
-      value: cdktn.booleanToHclTerraform(struct!.enabledInBroker),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskClusterOpenMonitoringPrometheusNodeExporterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MskClusterOpenMonitoringPrometheusNodeExporter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabledInBroker !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabledInBroker = this._enabledInBroker;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskClusterOpenMonitoringPrometheusNodeExporter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabledInBroker = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabledInBroker = value.enabledInBroker;
-    }
-  }
-
-  // enabled_in_broker - computed: true, optional: true, required: false
-  private _enabledInBroker?: boolean | cdktn.IResolvable; 
-  public get enabledInBroker() {
-    return this.getBooleanAttribute('enabled_in_broker');
-  }
-  public set enabledInBroker(value: boolean | cdktn.IResolvable) {
-    this._enabledInBroker = value;
-  }
-  public resetEnabledInBroker() {
-    this._enabledInBroker = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInBrokerInput() {
-    return this._enabledInBroker;
-  }
+  return mskClusterOpenMonitoringPrometheusJmxExporterToHclTerraform(struct);
 }
 export interface MskClusterOpenMonitoringPrometheus {
   /**
@@ -4241,7 +3078,7 @@ export function mskClusterOpenMonitoringPrometheusToTerraform(struct?: MskCluste
   }
   return {
     jmx_exporter: mskClusterOpenMonitoringPrometheusJmxExporterToTerraform(struct!.jmxExporter),
-    node_exporter: mskClusterOpenMonitoringPrometheusNodeExporterToTerraform(struct!.nodeExporter),
+    node_exporter: mskClusterOpenMonitoringPrometheusJmxExporterToTerraform(struct!.nodeExporter),
   }
 }
 
@@ -4259,10 +3096,10 @@ export function mskClusterOpenMonitoringPrometheusToHclTerraform(struct?: MskClu
       storageClassType: "MskClusterOpenMonitoringPrometheusJmxExporter",
     },
     node_exporter: {
-      value: mskClusterOpenMonitoringPrometheusNodeExporterToHclTerraform(struct!.nodeExporter),
+      value: mskClusterOpenMonitoringPrometheusJmxExporterToHclTerraform(struct!.nodeExporter),
       isBlock: true,
       type: "struct",
-      storageClassType: "MskClusterOpenMonitoringPrometheusNodeExporter",
+      storageClassType: "MskClusterOpenMonitoringPrometheusJmxExporter",
     },
   };
 
@@ -4335,7 +3172,7 @@ export class MskClusterOpenMonitoringPrometheusOutputReference extends cdktn.Com
   }
 
   // node_exporter - computed: true, optional: true, required: false
-  private _nodeExporter = new MskClusterOpenMonitoringPrometheusNodeExporterOutputReference(this, "node_exporter");
+  private _nodeExporter = new MskClusterOpenMonitoringPrometheusJmxExporterOutputReference(this, "node_exporter");
   public get nodeExporter() {
     return this._nodeExporter;
   }
@@ -4346,7 +3183,7 @@ export class MskClusterOpenMonitoringPrometheusOutputReference extends cdktn.Com
     this._nodeExporter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get nodeExporterInput() {
+  public get nodeExporterInput(): MskClusterOpenMonitoringPrometheusNodeExporter | cdktn.IResolvable | undefined {
     return this._nodeExporter.internalValue;
   }
 }

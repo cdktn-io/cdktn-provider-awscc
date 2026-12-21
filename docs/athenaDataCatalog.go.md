@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaDataCatalog.AthenaDataCatalog.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenadatacatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenadatacatalog"
 
 athenadatacatalog.NewAthenaDataCatalog(scope Construct, id *string, config AthenaDataCatalogConfig) AthenaDataCatalog
 ```
@@ -490,7 +490,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.athenaDataCatalog.AthenaDataCatalog.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenadatacatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenadatacatalog"
 
 athenadatacatalog.AthenaDataCatalog_IsConstruct(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.athenaDataCatalog.AthenaDataCatalog.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenadatacatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenadatacatalog"
 
 athenadatacatalog.AthenaDataCatalog_IsTerraformElement(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ athenadatacatalog.AthenaDataCatalog_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.athenaDataCatalog.AthenaDataCatalog.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenadatacatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenadatacatalog"
 
 athenadatacatalog.AthenaDataCatalog_IsTerraformResource(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ athenadatacatalog.AthenaDataCatalog_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.athenaDataCatalog.AthenaDataCatalog.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenadatacatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenadatacatalog"
 
 athenadatacatalog.AthenaDataCatalog_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -966,7 +966,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.athenaDataCatalog.AthenaDataCatalogConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenadatacatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenadatacatalog"
 
 &athenadatacatalog.AthenaDataCatalogConfig {
 	Connection: interface{},
@@ -1204,7 +1204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.athenaDataCatalog.AthenaDataCatalogTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenadatacatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenadatacatalog"
 
 &athenadatacatalog.AthenaDataCatalogTags {
 	Key: *string,
@@ -1252,7 +1252,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaDataCatalog.AthenaDataCatalogTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenadatacatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenadatacatalog"
 
 athenadatacatalog.NewAthenaDataCatalogTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AthenaDataCatalogTagsList
 ```
@@ -1412,7 +1412,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaDataCatalog.AthenaDataCatalogTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenadatacatalog"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenadatacatalog"
 
 athenadatacatalog.NewAthenaDataCatalogTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AthenaDataCatalogTagsOutputReference
 ```

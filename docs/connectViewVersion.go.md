@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectViewVersion.ConnectViewVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectviewversion"
 
 connectviewversion.NewConnectViewVersion(scope Construct, id *string, config ConnectViewVersionConfig) ConnectViewVersion
 ```
@@ -449,7 +449,7 @@ func ResetViewContentSha256()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.connectViewVersion.ConnectViewVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectviewversion"
 
 connectviewversion.ConnectViewVersion_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.connectViewVersion.ConnectViewVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectviewversion"
 
 connectviewversion.ConnectViewVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ connectviewversion.ConnectViewVersion_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.connectViewVersion.ConnectViewVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectviewversion"
 
 connectviewversion.ConnectViewVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ connectviewversion.ConnectViewVersion_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.connectViewVersion.ConnectViewVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectviewversion"
 
 connectviewversion.ConnectViewVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -837,7 +837,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectViewVersion.ConnectViewVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectviewversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectviewversion"
 
 &connectviewversion.ConnectViewVersionConfig {
 	Connection: interface{},

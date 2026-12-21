@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsclustersnapshot"
 
 rdsclustersnapshot.NewRdsClusterSnapshot(scope Construct, id *string, config RdsClusterSnapshotConfig) RdsClusterSnapshot
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsclustersnapshot"
 
 rdsclustersnapshot.RdsClusterSnapshot_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsclustersnapshot"
 
 rdsclustersnapshot.RdsClusterSnapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ rdsclustersnapshot.RdsClusterSnapshot_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshot.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsclustersnapshot"
 
 rdsclustersnapshot.RdsClusterSnapshot_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ rdsclustersnapshot.RdsClusterSnapshot_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsclustersnapshot"
 
 rdsclustersnapshot.RdsClusterSnapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1019,7 +1019,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsclustersnapshot"
 
 &rdsclustersnapshot.RdsClusterSnapshotConfig {
 	Connection: interface{},
@@ -1171,7 +1171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsclustersnapshot"
 
 &rdsclustersnapshot.RdsClusterSnapshotTags {
 	Key: *string,
@@ -1223,7 +1223,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsclustersnapshot"
 
 rdsclustersnapshot.NewRdsClusterSnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RdsClusterSnapshotTagsList
 ```
@@ -1383,7 +1383,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rdsclustersnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsclustersnapshot"
 
 rdsclustersnapshot.NewRdsClusterSnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RdsClusterSnapshotTagsOutputReference
 ```

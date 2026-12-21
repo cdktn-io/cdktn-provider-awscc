@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 ssmassociation.NewSsmAssociation(scope Construct, id *string, config SsmAssociationConfig) SsmAssociation
 ```
@@ -600,7 +600,7 @@ func ResetWaitForSuccessTimeoutSeconds()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 ssmassociation.SsmAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -632,7 +632,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 ssmassociation.SsmAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -646,7 +646,7 @@ ssmassociation.SsmAssociation_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 ssmassociation.SsmAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -660,7 +660,7 @@ ssmassociation.SsmAssociation_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 ssmassociation.SsmAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1329,7 +1329,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 &ssmassociation.SsmAssociationConfig {
 	Connection: interface{},
@@ -1350,7 +1350,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
 	InstanceId: *string,
 	MaxConcurrency: *string,
 	MaxErrors: *string,
-	OutputLocation: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmAssociation.SsmAssociationOutputLocation,
+	OutputLocation: github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3.ssmAssociation.SsmAssociationOutputLocation,
 	Parameters: interface{},
 	ScheduleExpression: *string,
 	ScheduleOffset: *f64,
@@ -1715,10 +1715,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociationOutputLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 &ssmassociation.SsmAssociationOutputLocation {
-	S3Location: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ssmAssociation.SsmAssociationOutputLocationS3Location,
+	S3Location: github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3.ssmAssociation.SsmAssociationOutputLocationS3Location,
 }
 ```
 
@@ -1747,7 +1747,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociationOutputLocationS3Location.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 &ssmassociation.SsmAssociationOutputLocationS3Location {
 	OutputS3BucketName: *string,
@@ -1807,7 +1807,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 &ssmassociation.SsmAssociationTags {
 	Key: *string,
@@ -1857,7 +1857,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociationTargets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 &ssmassociation.SsmAssociationTargets {
 	Key: *string,
@@ -1905,7 +1905,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociationOutputLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 ssmassociation.NewSsmAssociationOutputLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmAssociationOutputLocationOutputReference
 ```
@@ -2196,7 +2196,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociationOutputLocationS3LocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 ssmassociation.NewSsmAssociationOutputLocationS3LocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SsmAssociationOutputLocationS3LocationOutputReference
 ```
@@ -2532,7 +2532,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 ssmassociation.NewSsmAssociationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmAssociationTagsList
 ```
@@ -2692,7 +2692,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 ssmassociation.NewSsmAssociationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmAssociationTagsOutputReference
 ```
@@ -3017,7 +3017,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociationTargetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 ssmassociation.NewSsmAssociationTargetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SsmAssociationTargetsList
 ```
@@ -3177,7 +3177,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmAssociation.SsmAssociationTargetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ssmassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/ssmassociation"
 
 ssmassociation.NewSsmAssociationTargetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SsmAssociationTargetsOutputReference
 ```

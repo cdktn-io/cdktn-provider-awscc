@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOdbCloudVmClusters.DataAwsccOdbCloudVmClusters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbcloudvmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbcloudvmclusters"
 
 dataawsccodbcloudvmclusters.NewDataAwsccOdbCloudVmClusters(scope Construct, id *string, config DataAwsccOdbCloudVmClustersConfig) DataAwsccOdbCloudVmClusters
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccOdbCloudVmClusters.DataAwsccOdbCloudVmClusters.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbcloudvmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbcloudvmclusters"
 
 dataawsccodbcloudvmclusters.DataAwsccOdbCloudVmClusters_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccOdbCloudVmClusters.DataAwsccOdbCloudVmClusters.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbcloudvmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbcloudvmclusters"
 
 dataawsccodbcloudvmclusters.DataAwsccOdbCloudVmClusters_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccodbcloudvmclusters.DataAwsccOdbCloudVmClusters_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccOdbCloudVmClusters.DataAwsccOdbCloudVmClusters.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbcloudvmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbcloudvmclusters"
 
 dataawsccodbcloudvmclusters.DataAwsccOdbCloudVmClusters_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccodbcloudvmclusters.DataAwsccOdbCloudVmClusters_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccOdbCloudVmClusters.DataAwsccOdbCloudVmClusters.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbcloudvmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbcloudvmclusters"
 
 dataawsccodbcloudvmclusters.DataAwsccOdbCloudVmClusters_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccOdbCloudVmClusters.DataAwsccOdbCloudVmClustersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccodbcloudvmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/dataawsccodbcloudvmclusters"
 
 &dataawsccodbcloudvmclusters.DataAwsccOdbCloudVmClustersConfig {
 	Connection: interface{},

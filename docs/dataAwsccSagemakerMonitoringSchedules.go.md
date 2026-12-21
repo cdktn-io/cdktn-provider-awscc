@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerMonitoringSchedules.DataAwsccSagemakerMonitoringSchedules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermonitoringschedules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermonitoringschedules"
 
 dataawsccsagemakermonitoringschedules.NewDataAwsccSagemakerMonitoringSchedules(scope Construct, id *string, config DataAwsccSagemakerMonitoringSchedulesConfig) DataAwsccSagemakerMonitoringSchedules
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSagemakerMonitoringSchedules.DataAwsccSagemakerMonitoringSchedules.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermonitoringschedules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermonitoringschedules"
 
 dataawsccsagemakermonitoringschedules.DataAwsccSagemakerMonitoringSchedules_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSagemakerMonitoringSchedules.DataAwsccSagemakerMonitoringSchedules.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermonitoringschedules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermonitoringschedules"
 
 dataawsccsagemakermonitoringschedules.DataAwsccSagemakerMonitoringSchedules_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsagemakermonitoringschedules.DataAwsccSagemakerMonitoringSchedules_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSagemakerMonitoringSchedules.DataAwsccSagemakerMonitoringSchedules.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermonitoringschedules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermonitoringschedules"
 
 dataawsccsagemakermonitoringschedules.DataAwsccSagemakerMonitoringSchedules_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsagemakermonitoringschedules.DataAwsccSagemakerMonitoringSchedules_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSagemakerMonitoringSchedules.DataAwsccSagemakerMonitoringSchedules.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermonitoringschedules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermonitoringschedules"
 
 dataawsccsagemakermonitoringschedules.DataAwsccSagemakerMonitoringSchedules_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSagemakerMonitoringSchedules.DataAwsccSagemakerMonitoringSchedulesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakermonitoringschedules"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakermonitoringschedules"
 
 &dataawsccsagemakermonitoringschedules.DataAwsccSagemakerMonitoringSchedulesConfig {
 	Connection: interface{},

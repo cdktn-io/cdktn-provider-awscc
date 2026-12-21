@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinitions.DataAwsccEcsDaemonTaskDefinitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsdaemontaskdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsdaemontaskdefinitions"
 
 dataawsccecsdaemontaskdefinitions.NewDataAwsccEcsDaemonTaskDefinitions(scope Construct, id *string, config DataAwsccEcsDaemonTaskDefinitionsConfig) DataAwsccEcsDaemonTaskDefinitions
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinitions.DataAwsccEcsDaemonTaskDefinitions.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsdaemontaskdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsdaemontaskdefinitions"
 
 dataawsccecsdaemontaskdefinitions.DataAwsccEcsDaemonTaskDefinitions_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinitions.DataAwsccEcsDaemonTaskDefinitions.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsdaemontaskdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsdaemontaskdefinitions"
 
 dataawsccecsdaemontaskdefinitions.DataAwsccEcsDaemonTaskDefinitions_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccecsdaemontaskdefinitions.DataAwsccEcsDaemonTaskDefinitions_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinitions.DataAwsccEcsDaemonTaskDefinitions.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsdaemontaskdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsdaemontaskdefinitions"
 
 dataawsccecsdaemontaskdefinitions.DataAwsccEcsDaemonTaskDefinitions_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccecsdaemontaskdefinitions.DataAwsccEcsDaemonTaskDefinitions_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinitions.DataAwsccEcsDaemonTaskDefinitions.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsdaemontaskdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsdaemontaskdefinitions"
 
 dataawsccecsdaemontaskdefinitions.DataAwsccEcsDaemonTaskDefinitions_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinitions.DataAwsccEcsDaemonTaskDefinitionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecsdaemontaskdefinitions"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsdaemontaskdefinitions"
 
 &dataawsccecsdaemontaskdefinitions.DataAwsccEcsDaemonTaskDefinitionsConfig {
 	Connection: interface{},

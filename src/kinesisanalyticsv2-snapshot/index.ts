@@ -71,120 +71,11 @@ export interface Kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryp
 }
 
 export function kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfigurationToTerraform(struct?: Kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key_id: cdktn.stringToTerraform(struct!.keyId),
-    key_type: cdktn.stringToTerraform(struct!.keyType),
-  }
+  return kinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionToTerraform(struct);
 }
-
 
 export function kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfigurationToHclTerraform(struct?: Kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key_id: {
-      value: cdktn.stringToHclTerraform(struct!.keyId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_type: {
-      value: cdktn.stringToHclTerraform(struct!.keyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._keyId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyId = this._keyId;
-    }
-    if (this._keyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyType = this._keyType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._keyId = undefined;
-      this._keyType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._keyId = value.keyId;
-      this._keyType = value.keyType;
-    }
-  }
-
-  // key_id - computed: true, optional: true, required: false
-  private _keyId?: string; 
-  public get keyId() {
-    return this.getStringAttribute('key_id');
-  }
-  public set keyId(value: string) {
-    this._keyId = value;
-  }
-  public resetKeyId() {
-    this._keyId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyIdInput() {
-    return this._keyId;
-  }
-
-  // key_type - computed: true, optional: true, required: false
-  private _keyType?: string; 
-  public get keyType() {
-    return this.getStringAttribute('key_type');
-  }
-  public set keyType(value: string) {
-    this._keyType = value;
-  }
-  public resetKeyType() {
-    this._keyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyTypeInput() {
-    return this._keyType;
-  }
+  return kinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionToHclTerraform(struct);
 }
 export interface Kinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocation {
   /**
@@ -351,7 +242,7 @@ export function kinesisanalyticsv2SnapshotImportSourceConfigurationToTerraform(s
   }
   return {
     import_role_arn: cdktn.stringToTerraform(struct!.importRoleArn),
-    source_encryption_configuration: kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfigurationToTerraform(struct!.sourceEncryptionConfiguration),
+    source_encryption_configuration: kinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionToTerraform(struct!.sourceEncryptionConfiguration),
     source_s3_prefix_location: kinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocationToTerraform(struct!.sourceS3PrefixLocation),
     source_type: cdktn.stringToTerraform(struct!.sourceType),
   }
@@ -371,10 +262,10 @@ export function kinesisanalyticsv2SnapshotImportSourceConfigurationToHclTerrafor
       storageClassType: "string",
     },
     source_encryption_configuration: {
-      value: kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfigurationToHclTerraform(struct!.sourceEncryptionConfiguration),
+      value: kinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionToHclTerraform(struct!.sourceEncryptionConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "Kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfiguration",
+      storageClassType: "Kinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescription",
     },
     source_s3_prefix_location: {
       value: kinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocationToHclTerraform(struct!.sourceS3PrefixLocation),
@@ -471,7 +362,7 @@ export class Kinesisanalyticsv2SnapshotImportSourceConfigurationOutputReference 
   }
 
   // source_encryption_configuration - computed: true, optional: true, required: false
-  private _sourceEncryptionConfiguration = new Kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfigurationOutputReference(this, "source_encryption_configuration");
+  private _sourceEncryptionConfiguration = new Kinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionOutputReference(this, "source_encryption_configuration");
   public get sourceEncryptionConfiguration() {
     return this._sourceEncryptionConfiguration;
   }
@@ -482,7 +373,7 @@ export class Kinesisanalyticsv2SnapshotImportSourceConfigurationOutputReference 
     this._sourceEncryptionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceEncryptionConfigurationInput() {
+  public get sourceEncryptionConfigurationInput(): Kinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfiguration | cdktn.IResolvable | undefined {
     return this._sourceEncryptionConfiguration.internalValue;
   }
 

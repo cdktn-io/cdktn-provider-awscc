@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightCustomization.QuicksightCustomization.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustomization"
 
 quicksightcustomization.NewQuicksightCustomization(scope Construct, id *string, config QuicksightCustomizationConfig) QuicksightCustomization
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.quicksightCustomization.QuicksightCustomization.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustomization"
 
 quicksightcustomization.QuicksightCustomization_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.quicksightCustomization.QuicksightCustomization.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustomization"
 
 quicksightcustomization.QuicksightCustomization_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ quicksightcustomization.QuicksightCustomization_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.quicksightCustomization.QuicksightCustomization.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustomization"
 
 quicksightcustomization.QuicksightCustomization_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ quicksightcustomization.QuicksightCustomization_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.quicksightCustomization.QuicksightCustomization.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustomization"
 
 quicksightcustomization.QuicksightCustomization_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -843,7 +843,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightCustomization.QuicksightCustomizationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustomization"
 
 &quicksightcustomization.QuicksightCustomizationConfig {
 	Connection: interface{},
@@ -999,7 +999,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightCustomization.QuicksightCustomizationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustomization"
 
 &quicksightcustomization.QuicksightCustomizationTags {
 	Key: *string,
@@ -1051,7 +1051,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightCustomization.QuicksightCustomizationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustomization"
 
 quicksightcustomization.NewQuicksightCustomizationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightCustomizationTagsList
 ```
@@ -1211,7 +1211,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightCustomization.QuicksightCustomizationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightcustomization"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightcustomization"
 
 quicksightcustomization.NewQuicksightCustomizationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightCustomizationTagsOutputReference
 ```

@@ -495,120 +495,11 @@ export interface SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbs
 }
 
 export function sagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartitionToTerraform(struct?: SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    count: cdktn.numberToTerraform(struct!.count),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return sagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesAcceleratorPartitionToTerraform(struct);
 }
-
 
 export function sagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartitionToHclTerraform(struct?: SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    count: {
-      value: cdktn.numberToHclTerraform(struct!.count),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartitionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartition | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._count !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.count = this._count;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartition | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._count = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._count = value.count;
-      this._type = value.type;
-    }
-  }
-
-  // count - computed: true, optional: true, required: false
-  private _count?: number; 
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-  public set count(value: number) {
-    this._count = value;
-  }
-  public resetCount() {
-    this._count = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countInput() {
-    return this._count;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return sagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesAcceleratorPartitionToHclTerraform(struct);
 }
 export interface SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimits {
   /**
@@ -650,258 +541,11 @@ export interface SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbs
 }
 
 export function sagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsToTerraform(struct?: SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimits | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    accelerator_partition: sagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartitionToTerraform(struct!.acceleratorPartition),
-    accelerators: cdktn.numberToTerraform(struct!.accelerators),
-    count: cdktn.numberToTerraform(struct!.count),
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    memory_in_gi_b: cdktn.numberToTerraform(struct!.memoryInGiB),
-    v_cpu: cdktn.numberToTerraform(struct!.vCpu),
-  }
+  return sagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesToTerraform(struct);
 }
-
 
 export function sagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsToHclTerraform(struct?: SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimits | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    accelerator_partition: {
-      value: sagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartitionToHclTerraform(struct!.acceleratorPartition),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartition",
-    },
-    accelerators: {
-      value: cdktn.numberToHclTerraform(struct!.accelerators),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    count: {
-      value: cdktn.numberToHclTerraform(struct!.count),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    memory_in_gi_b: {
-      value: cdktn.numberToHclTerraform(struct!.memoryInGiB),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    v_cpu: {
-      value: cdktn.numberToHclTerraform(struct!.vCpu),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimits | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._acceleratorPartition?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.acceleratorPartition = this._acceleratorPartition?.internalValue;
-    }
-    if (this._accelerators !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accelerators = this._accelerators;
-    }
-    if (this._count !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.count = this._count;
-    }
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._memoryInGiB !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.memoryInGiB = this._memoryInGiB;
-    }
-    if (this._vCpu !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vCpu = this._vCpu;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimits | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._acceleratorPartition.internalValue = undefined;
-      this._accelerators = undefined;
-      this._count = undefined;
-      this._instanceType = undefined;
-      this._memoryInGiB = undefined;
-      this._vCpu = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._acceleratorPartition.internalValue = value.acceleratorPartition;
-      this._accelerators = value.accelerators;
-      this._count = value.count;
-      this._instanceType = value.instanceType;
-      this._memoryInGiB = value.memoryInGiB;
-      this._vCpu = value.vCpu;
-    }
-  }
-
-  // accelerator_partition - computed: true, optional: true, required: false
-  private _acceleratorPartition = new SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartitionOutputReference(this, "accelerator_partition");
-  public get acceleratorPartition() {
-    return this._acceleratorPartition;
-  }
-  public putAcceleratorPartition(value: SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsAcceleratorPartition) {
-    this._acceleratorPartition.internalValue = value;
-  }
-  public resetAcceleratorPartition() {
-    this._acceleratorPartition.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get acceleratorPartitionInput() {
-    return this._acceleratorPartition.internalValue;
-  }
-
-  // accelerators - computed: true, optional: true, required: false
-  private _accelerators?: number; 
-  public get accelerators() {
-    return this.getNumberAttribute('accelerators');
-  }
-  public set accelerators(value: number) {
-    this._accelerators = value;
-  }
-  public resetAccelerators() {
-    this._accelerators = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get acceleratorsInput() {
-    return this._accelerators;
-  }
-
-  // count - computed: true, optional: true, required: false
-  private _count?: number; 
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-  public set count(value: number) {
-    this._count = value;
-  }
-  public resetCount() {
-    this._count = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countInput() {
-    return this._count;
-  }
-
-  // instance_type - computed: true, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // memory_in_gi_b - computed: true, optional: true, required: false
-  private _memoryInGiB?: number; 
-  public get memoryInGiB() {
-    return this.getNumberAttribute('memory_in_gi_b');
-  }
-  public set memoryInGiB(value: number) {
-    this._memoryInGiB = value;
-  }
-  public resetMemoryInGiB() {
-    this._memoryInGiB = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get memoryInGiBInput() {
-    return this._memoryInGiB;
-  }
-
-  // v_cpu - computed: true, optional: true, required: false
-  private _vCpu?: number; 
-  public get vCpu() {
-    return this.getNumberAttribute('v_cpu');
-  }
-  public set vCpu(value: number) {
-    this._vCpu = value;
-  }
-  public resetVCpu() {
-    this._vCpu = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vCpuInput() {
-    return this._vCpu;
-  }
-}
-
-export class SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsList extends cdktn.ComplexList {
-  public internalValue? : SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimits[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsOutputReference {
-    return new SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesToHclTerraform(struct);
 }
 export interface SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfig {
   /**
@@ -930,7 +574,7 @@ export function sagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigToTe
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    absolute_borrow_limits: cdktn.listMapper(sagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsToTerraform, false)(struct!.absoluteBorrowLimits),
+    absolute_borrow_limits: cdktn.listMapper(sagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesToTerraform, false)(struct!.absoluteBorrowLimits),
     borrow_limit: cdktn.numberToTerraform(struct!.borrowLimit),
     strategy: cdktn.stringToTerraform(struct!.strategy),
   }
@@ -944,10 +588,10 @@ export function sagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigToHc
   }
   const attrs = {
     absolute_borrow_limits: {
-      value: cdktn.listMapperHcl(sagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsToHclTerraform, false)(struct!.absoluteBorrowLimits),
+      value: cdktn.listMapperHcl(sagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesToHclTerraform, false)(struct!.absoluteBorrowLimits),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsList",
+      storageClassType: "SagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesList",
     },
     borrow_limit: {
       value: cdktn.numberToHclTerraform(struct!.borrowLimit),
@@ -1022,7 +666,7 @@ export class SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigOutputR
   }
 
   // absolute_borrow_limits - computed: true, optional: true, required: false
-  private _absoluteBorrowLimits = new SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimitsList(this, "absolute_borrow_limits", false);
+  private _absoluteBorrowLimits = new SagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesList(this, "absolute_borrow_limits", false);
   public get absoluteBorrowLimits() {
     return this._absoluteBorrowLimits;
   }
@@ -1033,7 +677,7 @@ export class SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigOutputR
     this._absoluteBorrowLimits.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get absoluteBorrowLimitsInput() {
+  public get absoluteBorrowLimitsInput(): SagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigAbsoluteBorrowLimits[] | cdktn.IResolvable | undefined {
     return this._absoluteBorrowLimits.internalValue;
   }
 

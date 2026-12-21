@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperience.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.NewQbusinessWebExperience(scope Construct, id *string, config QbusinessWebExperienceConfig) QbusinessWebExperience
 ```
@@ -557,7 +557,7 @@ func ResetWelcomeMessage()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperience.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.QbusinessWebExperience_IsConstruct(x interface{}) *bool
 ```
@@ -589,7 +589,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperience.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.QbusinessWebExperience_IsTerraformElement(x interface{}) *bool
 ```
@@ -603,7 +603,7 @@ qbusinesswebexperience.QbusinessWebExperience_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperience.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.QbusinessWebExperience_IsTerraformResource(x interface{}) *bool
 ```
@@ -617,7 +617,7 @@ qbusinesswebexperience.QbusinessWebExperience_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperience.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.QbusinessWebExperience_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1165,7 +1165,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceBrowserExtensionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 &qbusinesswebexperience.QbusinessWebExperienceBrowserExtensionConfiguration {
 	EnabledBrowserExtensions: *[]*string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 &qbusinesswebexperience.QbusinessWebExperienceConfig {
 	Connection: interface{},
@@ -1208,9 +1208,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperie
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ApplicationId: *string,
-	BrowserExtensionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessWebExperience.QbusinessWebExperienceBrowserExtensionConfiguration,
-	CustomizationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessWebExperience.QbusinessWebExperienceCustomizationConfiguration,
-	IdentityProviderConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfiguration,
+	BrowserExtensionConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessWebExperience.QbusinessWebExperienceBrowserExtensionConfiguration,
+	CustomizationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessWebExperience.QbusinessWebExperienceCustomizationConfiguration,
+	IdentityProviderConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfiguration,
 	Origins: *[]*string,
 	RoleArn: *string,
 	SamplePromptsControlMode: *string,
@@ -1453,7 +1453,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceCustomizationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 &qbusinesswebexperience.QbusinessWebExperienceCustomizationConfiguration {
 	CustomCssUrl: *string,
@@ -1527,11 +1527,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 &qbusinesswebexperience.QbusinessWebExperienceIdentityProviderConfiguration {
-	OpenIdConnectConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfigurationOpenIdConnectConfiguration,
-	SamlConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfigurationSamlConfiguration,
+	OpenIdConnectConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfigurationOpenIdConnectConfiguration,
+	SamlConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfigurationSamlConfiguration,
 }
 ```
 
@@ -1573,7 +1573,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfigurationOpenIdConnectConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 &qbusinesswebexperience.QbusinessWebExperienceIdentityProviderConfigurationOpenIdConnectConfiguration {
 	SecretsArn: *string,
@@ -1619,7 +1619,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfigurationSamlConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 &qbusinesswebexperience.QbusinessWebExperienceIdentityProviderConfigurationSamlConfiguration {
 	AuthenticationUrl: *string,
@@ -1651,7 +1651,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 &qbusinesswebexperience.QbusinessWebExperienceTags {
 	Key: *string,
@@ -1699,7 +1699,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceBrowserExtensionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.NewQbusinessWebExperienceBrowserExtensionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessWebExperienceBrowserExtensionConfigurationOutputReference
 ```
@@ -1977,7 +1977,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceCustomizationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.NewQbusinessWebExperienceCustomizationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessWebExperienceCustomizationConfigurationOutputReference
 ```
@@ -2342,7 +2342,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfigurationOpenIdConnectConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.NewQbusinessWebExperienceIdentityProviderConfigurationOpenIdConnectConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessWebExperienceIdentityProviderConfigurationOpenIdConnectConfigurationOutputReference
 ```
@@ -2649,7 +2649,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.NewQbusinessWebExperienceIdentityProviderConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessWebExperienceIdentityProviderConfigurationOutputReference
 ```
@@ -2982,7 +2982,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceIdentityProviderConfigurationSamlConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.NewQbusinessWebExperienceIdentityProviderConfigurationSamlConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QbusinessWebExperienceIdentityProviderConfigurationSamlConfigurationOutputReference
 ```
@@ -3260,7 +3260,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.NewQbusinessWebExperienceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QbusinessWebExperienceTagsList
 ```
@@ -3420,7 +3420,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.qbusinessWebExperience.QbusinessWebExperienceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/qbusinesswebexperience"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/qbusiness/v3/qbusinesswebexperience"
 
 qbusinesswebexperience.NewQbusinessWebExperienceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QbusinessWebExperienceTagsOutputReference
 ```

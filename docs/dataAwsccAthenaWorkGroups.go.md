@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAthenaWorkGroups.DataAwsccAthenaWorkGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenaworkgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenaworkgroups"
 
 dataawsccathenaworkgroups.NewDataAwsccAthenaWorkGroups(scope Construct, id *string, config DataAwsccAthenaWorkGroupsConfig) DataAwsccAthenaWorkGroups
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAthenaWorkGroups.DataAwsccAthenaWorkGroups.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenaworkgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenaworkgroups"
 
 dataawsccathenaworkgroups.DataAwsccAthenaWorkGroups_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAthenaWorkGroups.DataAwsccAthenaWorkGroups.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenaworkgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenaworkgroups"
 
 dataawsccathenaworkgroups.DataAwsccAthenaWorkGroups_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccathenaworkgroups.DataAwsccAthenaWorkGroups_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAthenaWorkGroups.DataAwsccAthenaWorkGroups.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenaworkgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenaworkgroups"
 
 dataawsccathenaworkgroups.DataAwsccAthenaWorkGroups_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccathenaworkgroups.DataAwsccAthenaWorkGroups_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAthenaWorkGroups.DataAwsccAthenaWorkGroups.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenaworkgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenaworkgroups"
 
 dataawsccathenaworkgroups.DataAwsccAthenaWorkGroups_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAthenaWorkGroups.DataAwsccAthenaWorkGroupsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccathenaworkgroups"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/dataawsccathenaworkgroups"
 
 &dataawsccathenaworkgroups.DataAwsccAthenaWorkGroupsConfig {
 	Connection: interface{},

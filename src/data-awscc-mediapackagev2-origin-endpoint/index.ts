@@ -375,145 +375,21 @@ export interface DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigu
 }
 
 export function dataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiviewToTerraform(struct?: DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiview): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagev2OriginEndpointHlsManifestsFilterConfigurationMultiviewToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiviewToHclTerraform(struct?: DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiview): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiviewOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiview | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiview | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // layout - computed: true, optional: false, required: false
-  public get layout() {
-    return this.getStringAttribute('layout');
-  }
-
-  // sources - computed: true, optional: false, required: false
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
+  return dataAwsccMediapackagev2OriginEndpointHlsManifestsFilterConfigurationMultiviewToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfiguration {
 }
 
 export function dataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationToTerraform(struct?: DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagev2OriginEndpointHlsManifestsFilterConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationToHclTerraform(struct?: DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // clip_start_time - computed: true, optional: false, required: false
-  public get clipStartTime() {
-    return this.getStringAttribute('clip_start_time');
-  }
-
-  // drm_settings - computed: true, optional: false, required: false
-  public get drmSettings() {
-    return this.getStringAttribute('drm_settings');
-  }
-
-  // end - computed: true, optional: false, required: false
-  public get end() {
-    return this.getStringAttribute('end');
-  }
-
-  // manifest_filter - computed: true, optional: false, required: false
-  public get manifestFilter() {
-    return this.getStringAttribute('manifest_filter');
-  }
-
-  // multiview - computed: true, optional: false, required: false
-  private _multiview = new DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiviewOutputReference(this, "multiview");
-  public get multiview() {
-    return this._multiview;
-  }
-
-  // start - computed: true, optional: false, required: false
-  public get start() {
-    return this.getStringAttribute('start');
-  }
-
-  // time_delay_seconds - computed: true, optional: false, required: false
-  public get timeDelaySeconds() {
-    return this.getNumberAttribute('time_delay_seconds');
-  }
+  return dataAwsccMediapackagev2OriginEndpointHlsManifestsFilterConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagev2OriginEndpointDashManifestsProgramInformation {
 }
@@ -906,7 +782,7 @@ export class DataAwsccMediapackagev2OriginEndpointDashManifestsOutputReference e
   }
 
   // filter_configuration - computed: true, optional: false, required: false
-  private _filterConfiguration = new DataAwsccMediapackagev2OriginEndpointDashManifestsFilterConfigurationOutputReference(this, "filter_configuration");
+  private _filterConfiguration = new DataAwsccMediapackagev2OriginEndpointHlsManifestsFilterConfigurationOutputReference(this, "filter_configuration");
   public get filterConfiguration() {
     return this._filterConfiguration;
   }
@@ -1442,198 +1318,31 @@ export interface DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsFilt
 }
 
 export function dataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfigurationToTerraform(struct?: DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagev2OriginEndpointMssManifestsFilterConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfigurationToHclTerraform(struct?: DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // clip_start_time - computed: true, optional: false, required: false
-  public get clipStartTime() {
-    return this.getStringAttribute('clip_start_time');
-  }
-
-  // drm_settings - computed: true, optional: false, required: false
-  public get drmSettings() {
-    return this.getStringAttribute('drm_settings');
-  }
-
-  // end - computed: true, optional: false, required: false
-  public get end() {
-    return this.getStringAttribute('end');
-  }
-
-  // manifest_filter - computed: true, optional: false, required: false
-  public get manifestFilter() {
-    return this.getStringAttribute('manifest_filter');
-  }
-
-  // start - computed: true, optional: false, required: false
-  public get start() {
-    return this.getStringAttribute('start');
-  }
-
-  // time_delay_seconds - computed: true, optional: false, required: false
-  public get timeDelaySeconds() {
-    return this.getNumberAttribute('time_delay_seconds');
-  }
+  return dataAwsccMediapackagev2OriginEndpointMssManifestsFilterConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls {
 }
 
 export function dataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsScteHlsToTerraform(struct?: DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagev2OriginEndpointHlsManifestsScteHlsToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsScteHlsToHclTerraform(struct?: DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsScteHlsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // ad_marker_hls - computed: true, optional: false, required: false
-  public get adMarkerHls() {
-    return this.getStringAttribute('ad_marker_hls');
-  }
-
-  // scte_in_manifests - computed: true, optional: false, required: false
-  public get scteInManifests() {
-    return this.getStringAttribute('scte_in_manifests');
-  }
+  return dataAwsccMediapackagev2OriginEndpointHlsManifestsScteHlsToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag {
 }
 
 export function dataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsStartTagToTerraform(struct?: DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediapackagev2OriginEndpointHlsManifestsStartTagToTerraform(struct);
 }
-
 
 export function dataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsStartTagToHclTerraform(struct?: DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsStartTagOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // precise - computed: true, optional: false, required: false
-  public get precise() {
-    return this.getBooleanAttribute('precise');
-  }
-
-  // time_offset - computed: true, optional: false, required: false
-  public get timeOffset() {
-    return this.getNumberAttribute('time_offset');
-  }
+  return dataAwsccMediapackagev2OriginEndpointHlsManifestsStartTagToHclTerraform(struct);
 }
 export interface DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifests {
 }
@@ -1692,7 +1401,7 @@ export class DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsOutputRe
   }
 
   // filter_configuration - computed: true, optional: false, required: false
-  private _filterConfiguration = new DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfigurationOutputReference(this, "filter_configuration");
+  private _filterConfiguration = new DataAwsccMediapackagev2OriginEndpointMssManifestsFilterConfigurationOutputReference(this, "filter_configuration");
   public get filterConfiguration() {
     return this._filterConfiguration;
   }
@@ -1713,13 +1422,13 @@ export class DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsOutputRe
   }
 
   // scte_hls - computed: true, optional: false, required: false
-  private _scteHls = new DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsScteHlsOutputReference(this, "scte_hls");
+  private _scteHls = new DataAwsccMediapackagev2OriginEndpointHlsManifestsScteHlsOutputReference(this, "scte_hls");
   public get scteHls() {
     return this._scteHls;
   }
 
   // start_tag - computed: true, optional: false, required: false
-  private _startTag = new DataAwsccMediapackagev2OriginEndpointLowLatencyHlsManifestsStartTagOutputReference(this, "start_tag");
+  private _startTag = new DataAwsccMediapackagev2OriginEndpointHlsManifestsStartTagOutputReference(this, "start_tag");
   public get startTag() {
     return this._startTag;
   }

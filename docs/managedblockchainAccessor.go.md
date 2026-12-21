@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.managedblockchainAccessor.ManagedblockchainAccessor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/managedblockchainaccessor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/managedblockchain/v3/managedblockchainaccessor"
 
 managedblockchainaccessor.NewManagedblockchainAccessor(scope Construct, id *string, config ManagedblockchainAccessorConfig) ManagedblockchainAccessor
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.managedblockchainAccessor.ManagedblockchainAccessor.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/managedblockchainaccessor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/managedblockchain/v3/managedblockchainaccessor"
 
 managedblockchainaccessor.ManagedblockchainAccessor_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.managedblockchainAccessor.ManagedblockchainAccessor.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/managedblockchainaccessor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/managedblockchain/v3/managedblockchainaccessor"
 
 managedblockchainaccessor.ManagedblockchainAccessor_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ managedblockchainaccessor.ManagedblockchainAccessor_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.managedblockchainAccessor.ManagedblockchainAccessor.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/managedblockchainaccessor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/managedblockchain/v3/managedblockchainaccessor"
 
 managedblockchainaccessor.ManagedblockchainAccessor_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ managedblockchainaccessor.ManagedblockchainAccessor_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.managedblockchainAccessor.ManagedblockchainAccessor.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/managedblockchainaccessor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/managedblockchain/v3/managedblockchainaccessor"
 
 managedblockchainaccessor.ManagedblockchainAccessor_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -883,7 +883,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.managedblockchainAccessor.ManagedblockchainAccessorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/managedblockchainaccessor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/managedblockchain/v3/managedblockchainaccessor"
 
 &managedblockchainaccessor.ManagedblockchainAccessorConfig {
 	Connection: interface{},
@@ -1029,7 +1029,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.managedblockchainAccessor.ManagedblockchainAccessorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/managedblockchainaccessor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/managedblockchain/v3/managedblockchainaccessor"
 
 &managedblockchainaccessor.ManagedblockchainAccessorTags {
 	Key: *string,
@@ -1085,7 +1085,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.managedblockchainAccessor.ManagedblockchainAccessorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/managedblockchainaccessor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/managedblockchain/v3/managedblockchainaccessor"
 
 managedblockchainaccessor.NewManagedblockchainAccessorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ManagedblockchainAccessorTagsList
 ```
@@ -1245,7 +1245,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.managedblockchainAccessor.ManagedblockchainAccessorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/managedblockchainaccessor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/managedblockchain/v3/managedblockchainaccessor"
 
 managedblockchainaccessor.NewManagedblockchainAccessorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ManagedblockchainAccessorTagsOutputReference
 ```

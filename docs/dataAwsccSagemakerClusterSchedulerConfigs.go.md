@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerClusterSchedulerConfigs.DataAwsccSagemakerClusterSchedulerConfigs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerclusterschedulerconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerclusterschedulerconfigs"
 
 dataawsccsagemakerclusterschedulerconfigs.NewDataAwsccSagemakerClusterSchedulerConfigs(scope Construct, id *string, config DataAwsccSagemakerClusterSchedulerConfigsConfig) DataAwsccSagemakerClusterSchedulerConfigs
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSagemakerClusterSchedulerConfigs.DataAwsccSagemakerClusterSchedulerConfigs.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerclusterschedulerconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerclusterschedulerconfigs"
 
 dataawsccsagemakerclusterschedulerconfigs.DataAwsccSagemakerClusterSchedulerConfigs_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSagemakerClusterSchedulerConfigs.DataAwsccSagemakerClusterSchedulerConfigs.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerclusterschedulerconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerclusterschedulerconfigs"
 
 dataawsccsagemakerclusterschedulerconfigs.DataAwsccSagemakerClusterSchedulerConfigs_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsagemakerclusterschedulerconfigs.DataAwsccSagemakerClusterSchedulerConf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSagemakerClusterSchedulerConfigs.DataAwsccSagemakerClusterSchedulerConfigs.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerclusterschedulerconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerclusterschedulerconfigs"
 
 dataawsccsagemakerclusterschedulerconfigs.DataAwsccSagemakerClusterSchedulerConfigs_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsagemakerclusterschedulerconfigs.DataAwsccSagemakerClusterSchedulerConf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSagemakerClusterSchedulerConfigs.DataAwsccSagemakerClusterSchedulerConfigs.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerclusterschedulerconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerclusterschedulerconfigs"
 
 dataawsccsagemakerclusterschedulerconfigs.DataAwsccSagemakerClusterSchedulerConfigs_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSagemakerClusterSchedulerConfigs.DataAwsccSagemakerClusterSchedulerConfigsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsagemakerclusterschedulerconfigs"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagemakerclusterschedulerconfigs"
 
 &dataawsccsagemakerclusterschedulerconfigs.DataAwsccSagemakerClusterSchedulerConfigsConfig {
 	Connection: interface{},

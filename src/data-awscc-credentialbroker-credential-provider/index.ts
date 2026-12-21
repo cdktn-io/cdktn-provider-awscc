@@ -259,2804 +259,431 @@ export interface DataAwsccCredentialbrokerCredentialProviderProviderConfiguratio
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryAuthorizationServerMetadata {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_endpoint - computed: true, optional: false, required: false
-  public get authorizationEndpoint() {
-    return this.getStringAttribute('authorization_endpoint');
-  }
-
-  // issuer - computed: true, optional: false, required: false
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscovery {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscovery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscovery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_server_metadata - computed: true, optional: false, required: false
-  private _authorizationServerMetadata = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference(this, "authorization_server_metadata");
-  public get authorizationServerMetadata() {
-    return this._authorizationServerMetadata;
-  }
-
-  // discovery_url - computed: true, optional: false, required: false
-  public get discoveryUrl() {
-    return this.getStringAttribute('discovery_url');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
-
-  // oauth_discovery - computed: true, optional: false, required: false
-  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
-  public get oauthDiscovery() {
-    return this._oauthDiscovery;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryAuthorizationServerMetadata {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_endpoint - computed: true, optional: false, required: false
-  public get authorizationEndpoint() {
-    return this.getStringAttribute('authorization_endpoint');
-  }
-
-  // issuer - computed: true, optional: false, required: false
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscovery {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscovery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscovery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_server_metadata - computed: true, optional: false, required: false
-  private _authorizationServerMetadata = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference(this, "authorization_server_metadata");
-  public get authorizationServerMetadata() {
-    return this._authorizationServerMetadata;
-  }
-
-  // discovery_url - computed: true, optional: false, required: false
-  public get discoveryUrl() {
-    return this.getStringAttribute('discovery_url');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider - computed: true, optional: false, required: false
-  public get credentialProvider() {
-    return this.getStringAttribute('credential_provider');
-  }
-
-  // credential_provider_self - computed: true, optional: false, required: false
-  public get credentialProviderSelf() {
-    return this.getStringAttribute('credential_provider_self');
-  }
-
-  // iam_identity_center - computed: true, optional: false, required: false
-  public get iamIdentityCenter() {
-    return this.getStringAttribute('iam_identity_center');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // actor_token_content - computed: true, optional: false, required: false
-  public get actorTokenContent() {
-    return this.getStringAttribute('actor_token_content');
-  }
-
-  // actor_token_scopes - computed: true, optional: false, required: false
-  public get actorTokenScopes() {
-    return cdktn.Fn.tolist(this.getListAttribute('actor_token_scopes'));
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderb65897e6ConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderb65897e6ConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderb65897e6ConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderb65897e6ConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderb65897e6ConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderb65897e6ConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderb65897e6ConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderb65897e6ConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // no_client - computed: true, optional: false, required: false
-  public get noClient() {
-    return this.getStringAttribute('no_client');
-  }
-
-  // requester_client_authentication_configuration - computed: true, optional: false, required: false
-  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderb65897e6ConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
-  public get requesterClientAuthenticationConfiguration() {
-    return this._requesterClientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // subject_token_source - computed: true, optional: false, required: false
-  private _subjectTokenSource = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference(this, "subject_token_source");
-  public get subjectTokenSource() {
-    return this._subjectTokenSource;
-  }
-
-  // token_exchange_actor_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeActorConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference(this, "token_exchange_actor_configuration");
-  public get tokenExchangeActorConfiguration() {
-    return this._tokenExchangeActorConfiguration;
-  }
-
-  // token_exchange_requester_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeRequesterConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference(this, "token_exchange_requester_configuration");
-  public get tokenExchangeRequesterConfiguration() {
-    return this._tokenExchangeRequesterConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
-
-  // oauth_discovery - computed: true, optional: false, required: false
-  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
-  public get oauthDiscovery() {
-    return this._oauthDiscovery;
-  }
-
-  // on_behalf_of_token_exchange_configuration - computed: true, optional: false, required: false
-  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
-  public get onBehalfOfTokenExchangeConfiguration() {
-    return this._onBehalfOfTokenExchangeConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_endpoint - computed: true, optional: false, required: false
-  public get authorizationEndpoint() {
-    return this.getStringAttribute('authorization_endpoint');
-  }
-
-  // issuer - computed: true, optional: false, required: false
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscovery {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscovery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscovery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_server_metadata - computed: true, optional: false, required: false
-  private _authorizationServerMetadata = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference(this, "authorization_server_metadata");
-  public get authorizationServerMetadata() {
-    return this._authorizationServerMetadata;
-  }
-
-  // discovery_url - computed: true, optional: false, required: false
-  public get discoveryUrl() {
-    return this.getStringAttribute('discovery_url');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider - computed: true, optional: false, required: false
-  public get credentialProvider() {
-    return this.getStringAttribute('credential_provider');
-  }
-
-  // credential_provider_self - computed: true, optional: false, required: false
-  public get credentialProviderSelf() {
-    return this.getStringAttribute('credential_provider_self');
-  }
-
-  // iam_identity_center - computed: true, optional: false, required: false
-  public get iamIdentityCenter() {
-    return this.getStringAttribute('iam_identity_center');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // actor_token_content - computed: true, optional: false, required: false
-  public get actorTokenContent() {
-    return this.getStringAttribute('actor_token_content');
-  }
-
-  // actor_token_scopes - computed: true, optional: false, required: false
-  public get actorTokenScopes() {
-    return cdktn.Fn.tolist(this.getListAttribute('actor_token_scopes'));
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider2a0a9378OauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider2a0a9378OauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider2a0a9378OauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider2a0a9378OauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider2a0a9378OauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider2a0a9378OauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider2a0a9378OauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider2a0a9378OauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // no_client - computed: true, optional: false, required: false
-  public get noClient() {
-    return this.getStringAttribute('no_client');
-  }
-
-  // requester_client_authentication_configuration - computed: true, optional: false, required: false
-  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProvider2a0a9378OauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
-  public get requesterClientAuthenticationConfiguration() {
-    return this._requesterClientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // subject_token_source - computed: true, optional: false, required: false
-  private _subjectTokenSource = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference(this, "subject_token_source");
-  public get subjectTokenSource() {
-    return this._subjectTokenSource;
-  }
-
-  // token_exchange_actor_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeActorConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference(this, "token_exchange_actor_configuration");
-  public get tokenExchangeActorConfiguration() {
-    return this._tokenExchangeActorConfiguration;
-  }
-
-  // token_exchange_requester_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeRequesterConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference(this, "token_exchange_requester_configuration");
-  public get tokenExchangeRequesterConfiguration() {
-    return this._tokenExchangeRequesterConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
-
-  // oauth_discovery - computed: true, optional: false, required: false
-  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
-  public get oauthDiscovery() {
-    return this._oauthDiscovery;
-  }
-
-  // on_behalf_of_token_exchange_configuration - computed: true, optional: false, required: false
-  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
-  public get onBehalfOfTokenExchangeConfiguration() {
-    return this._onBehalfOfTokenExchangeConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryAuthorizationServerMetadata {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_endpoint - computed: true, optional: false, required: false
-  public get authorizationEndpoint() {
-    return this.getStringAttribute('authorization_endpoint');
-  }
-
-  // issuer - computed: true, optional: false, required: false
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscovery {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscovery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscovery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_server_metadata - computed: true, optional: false, required: false
-  private _authorizationServerMetadata = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference(this, "authorization_server_metadata");
-  public get authorizationServerMetadata() {
-    return this._authorizationServerMetadata;
-  }
-
-  // discovery_url - computed: true, optional: false, required: false
-  public get discoveryUrl() {
-    return this.getStringAttribute('discovery_url');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
-
-  // oauth_discovery - computed: true, optional: false, required: false
-  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
-  public get oauthDiscovery() {
-    return this._oauthDiscovery;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryAuthorizationServerMetadata {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_endpoint - computed: true, optional: false, required: false
-  public get authorizationEndpoint() {
-    return this.getStringAttribute('authorization_endpoint');
-  }
-
-  // issuer - computed: true, optional: false, required: false
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscovery {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscovery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscovery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_server_metadata - computed: true, optional: false, required: false
-  private _authorizationServerMetadata = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference(this, "authorization_server_metadata");
-  public get authorizationServerMetadata() {
-    return this._authorizationServerMetadata;
-  }
-
-  // discovery_url - computed: true, optional: false, required: false
-  public get discoveryUrl() {
-    return this.getStringAttribute('discovery_url');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
-
-  // oauth_discovery - computed: true, optional: false, required: false
-  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
-  public get oauthDiscovery() {
-    return this._oauthDiscovery;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryAuthorizationServerMetadata {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_endpoint - computed: true, optional: false, required: false
-  public get authorizationEndpoint() {
-    return this.getStringAttribute('authorization_endpoint');
-  }
-
-  // issuer - computed: true, optional: false, required: false
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscovery {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscovery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscovery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_server_metadata - computed: true, optional: false, required: false
-  private _authorizationServerMetadata = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference(this, "authorization_server_metadata");
-  public get authorizationServerMetadata() {
-    return this._authorizationServerMetadata;
-  }
-
-  // discovery_url - computed: true, optional: false, required: false
-  public get discoveryUrl() {
-    return this.getStringAttribute('discovery_url');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
-
-  // oauth_discovery - computed: true, optional: false, required: false
-  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
-  public get oauthDiscovery() {
-    return this._oauthDiscovery;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryAuthorizationServerMetadata {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_endpoint - computed: true, optional: false, required: false
-  public get authorizationEndpoint() {
-    return this.getStringAttribute('authorization_endpoint');
-  }
-
-  // issuer - computed: true, optional: false, required: false
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscovery {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscovery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscovery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_server_metadata - computed: true, optional: false, required: false
-  private _authorizationServerMetadata = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference(this, "authorization_server_metadata");
-  public get authorizationServerMetadata() {
-    return this._authorizationServerMetadata;
-  }
-
-  // discovery_url - computed: true, optional: false, required: false
-  public get discoveryUrl() {
-    return this.getStringAttribute('discovery_url');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider - computed: true, optional: false, required: false
-  public get credentialProvider() {
-    return this.getStringAttribute('credential_provider');
-  }
-
-  // credential_provider_self - computed: true, optional: false, required: false
-  public get credentialProviderSelf() {
-    return this.getStringAttribute('credential_provider_self');
-  }
-
-  // iam_identity_center - computed: true, optional: false, required: false
-  public get iamIdentityCenter() {
-    return this.getStringAttribute('iam_identity_center');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // actor_token_content - computed: true, optional: false, required: false
-  public get actorTokenContent() {
-    return this.getStringAttribute('actor_token_content');
-  }
-
-  // actor_token_scopes - computed: true, optional: false, required: false
-  public get actorTokenScopes() {
-    return cdktn.Fn.tolist(this.getListAttribute('actor_token_scopes'));
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvideref2a0ebeConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvideref2a0ebeConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvideref2a0ebeConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvideref2a0ebeConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvideref2a0ebeConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvideref2a0ebeConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvideref2a0ebeConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvideref2a0ebeConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // no_client - computed: true, optional: false, required: false
-  public get noClient() {
-    return this.getStringAttribute('no_client');
-  }
-
-  // requester_client_authentication_configuration - computed: true, optional: false, required: false
-  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProvideref2a0ebeConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
-  public get requesterClientAuthenticationConfiguration() {
-    return this._requesterClientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // subject_token_source - computed: true, optional: false, required: false
-  private _subjectTokenSource = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference(this, "subject_token_source");
-  public get subjectTokenSource() {
-    return this._subjectTokenSource;
-  }
-
-  // token_exchange_actor_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeActorConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference(this, "token_exchange_actor_configuration");
-  public get tokenExchangeActorConfiguration() {
-    return this._tokenExchangeActorConfiguration;
-  }
-
-  // token_exchange_requester_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeRequesterConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference(this, "token_exchange_requester_configuration");
-  public get tokenExchangeRequesterConfiguration() {
-    return this._tokenExchangeRequesterConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
-
-  // oauth_discovery - computed: true, optional: false, required: false
-  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
-  public get oauthDiscovery() {
-    return this._oauthDiscovery;
-  }
-
-  // on_behalf_of_token_exchange_configuration - computed: true, optional: false, required: false
-  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
-  public get onBehalfOfTokenExchangeConfiguration() {
-    return this._onBehalfOfTokenExchangeConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfiguration {
 }
@@ -3383,75 +1010,11 @@ export interface DataAwsccCredentialbrokerCredentialProvider179d5281OauthConfigu
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider179d5281OauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider179d5281OauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider179d5281OauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider179d5281OauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider179d5281OauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider179d5281OauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider179d5281OauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration {
 }
@@ -3508,7 +1071,7 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOau
   }
 
   // requester_client_authentication_configuration - computed: true, optional: false, required: false
-  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProvider179d5281OauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
+  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
   public get requesterClientAuthenticationConfiguration() {
     return this._requesterClientAuthenticationConfiguration;
   }
@@ -3651,788 +1214,121 @@ export interface DataAwsccCredentialbrokerCredentialProviderProviderConfiguratio
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryAuthorizationServerMetadata {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_endpoint - computed: true, optional: false, required: false
-  public get authorizationEndpoint() {
-    return this.getStringAttribute('authorization_endpoint');
-  }
-
-  // issuer - computed: true, optional: false, required: false
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscovery {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscovery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscovery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_server_metadata - computed: true, optional: false, required: false
-  private _authorizationServerMetadata = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference(this, "authorization_server_metadata");
-  public get authorizationServerMetadata() {
-    return this._authorizationServerMetadata;
-  }
-
-  // discovery_url - computed: true, optional: false, required: false
-  public get discoveryUrl() {
-    return this.getStringAttribute('discovery_url');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider - computed: true, optional: false, required: false
-  public get credentialProvider() {
-    return this.getStringAttribute('credential_provider');
-  }
-
-  // credential_provider_self - computed: true, optional: false, required: false
-  public get credentialProviderSelf() {
-    return this.getStringAttribute('credential_provider_self');
-  }
-
-  // iam_identity_center - computed: true, optional: false, required: false
-  public get iamIdentityCenter() {
-    return this.getStringAttribute('iam_identity_center');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // actor_token_content - computed: true, optional: false, required: false
-  public get actorTokenContent() {
-    return this.getStringAttribute('actor_token_content');
-  }
-
-  // actor_token_scopes - computed: true, optional: false, required: false
-  public get actorTokenScopes() {
-    return cdktn.Fn.tolist(this.getListAttribute('actor_token_scopes'));
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider6ce67d76ConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider6ce67d76ConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider6ce67d76ConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider6ce67d76ConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider6ce67d76ConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider6ce67d76ConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider6ce67d76ConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider6ce67d76ConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // no_client - computed: true, optional: false, required: false
-  public get noClient() {
-    return this.getStringAttribute('no_client');
-  }
-
-  // requester_client_authentication_configuration - computed: true, optional: false, required: false
-  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProvider6ce67d76ConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
-  public get requesterClientAuthenticationConfiguration() {
-    return this._requesterClientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // subject_token_source - computed: true, optional: false, required: false
-  private _subjectTokenSource = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference(this, "subject_token_source");
-  public get subjectTokenSource() {
-    return this._subjectTokenSource;
-  }
-
-  // token_exchange_actor_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeActorConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference(this, "token_exchange_actor_configuration");
-  public get tokenExchangeActorConfiguration() {
-    return this._tokenExchangeActorConfiguration;
-  }
-
-  // token_exchange_requester_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeRequesterConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference(this, "token_exchange_requester_configuration");
-  public get tokenExchangeRequesterConfiguration() {
-    return this._tokenExchangeRequesterConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
-
-  // oauth_discovery - computed: true, optional: false, required: false
-  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
-  public get oauthDiscovery() {
-    return this._oauthDiscovery;
-  }
-
-  // on_behalf_of_token_exchange_configuration - computed: true, optional: false, required: false
-  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
-  public get onBehalfOfTokenExchangeConfiguration() {
-    return this._onBehalfOfTokenExchangeConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret_arn - computed: true, optional: false, required: false
-  public get clientSecretArn() {
-    return this.getStringAttribute('client_secret_arn');
-  }
-
-  // client_secret_json_key - computed: true, optional: false, required: false
-  public get clientSecretJsonKey() {
-    return this.getStringAttribute('client_secret_json_key');
-  }
-
-  // client_secret_source - computed: true, optional: false, required: false
-  public get clientSecretSource() {
-    return this.getStringAttribute('client_secret_source');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryAuthorizationServerMetadata {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_endpoint - computed: true, optional: false, required: false
-  public get authorizationEndpoint() {
-    return this.getStringAttribute('authorization_endpoint');
-  }
-
-  // issuer - computed: true, optional: false, required: false
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscovery {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscovery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscovery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_server_metadata - computed: true, optional: false, required: false
-  private _authorizationServerMetadata = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference(this, "authorization_server_metadata");
-  public get authorizationServerMetadata() {
-    return this._authorizationServerMetadata;
-  }
-
-  // discovery_url - computed: true, optional: false, required: false
-  public get discoveryUrl() {
-    return this.getStringAttribute('discovery_url');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfiguration {
 }
@@ -4484,13 +1380,13 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOau
   }
 
   // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
+  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
   public get clientAuthenticationConfiguration() {
     return this._clientAuthenticationConfiguration;
   }
 
   // oauth_discovery - computed: true, optional: false, required: false
-  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
+  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
   public get oauthDiscovery() {
     return this._oauthDiscovery;
   }
@@ -4545,43 +1441,43 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOau
   }
 
   // atlassian_configuration - computed: true, optional: false, required: false
-  private _atlassianConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputAtlassianConfigurationOutputReference(this, "atlassian_configuration");
+  private _atlassianConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference(this, "atlassian_configuration");
   public get atlassianConfiguration() {
     return this._atlassianConfiguration;
   }
 
   // cognito_configuration - computed: true, optional: false, required: false
-  private _cognitoConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCognitoConfigurationOutputReference(this, "cognito_configuration");
+  private _cognitoConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference(this, "cognito_configuration");
   public get cognitoConfiguration() {
     return this._cognitoConfiguration;
   }
 
   // custom_configuration - computed: true, optional: false, required: false
-  private _customConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputCustomConfigurationOutputReference(this, "custom_configuration");
+  private _customConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference(this, "custom_configuration");
   public get customConfiguration() {
     return this._customConfiguration;
   }
 
   // github_configuration - computed: true, optional: false, required: false
-  private _githubConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGithubConfigurationOutputReference(this, "github_configuration");
+  private _githubConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference(this, "github_configuration");
   public get githubConfiguration() {
     return this._githubConfiguration;
   }
 
   // google_configuration - computed: true, optional: false, required: false
-  private _googleConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputGoogleConfigurationOutputReference(this, "google_configuration");
+  private _googleConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference(this, "google_configuration");
   public get googleConfiguration() {
     return this._googleConfiguration;
   }
 
   // linkedin_configuration - computed: true, optional: false, required: false
-  private _linkedinConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputLinkedinConfigurationOutputReference(this, "linkedin_configuration");
+  private _linkedinConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference(this, "linkedin_configuration");
   public get linkedinConfiguration() {
     return this._linkedinConfiguration;
   }
 
   // microsoft_configuration - computed: true, optional: false, required: false
-  private _microsoftConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputMicrosoftConfigurationOutputReference(this, "microsoft_configuration");
+  private _microsoftConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference(this, "microsoft_configuration");
   public get microsoftConfiguration() {
     return this._microsoftConfiguration;
   }
@@ -4593,7 +1489,7 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOau
   }
 
   // salesforce_configuration - computed: true, optional: false, required: false
-  private _salesforceConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSalesforceConfigurationOutputReference(this, "salesforce_configuration");
+  private _salesforceConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference(this, "salesforce_configuration");
   public get salesforceConfiguration() {
     return this._salesforceConfiguration;
   }
@@ -4934,55 +1830,11 @@ export interface DataAwsccCredentialbrokerCredentialProviderProviderConfiguratio
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManagedToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationCustomerManagedToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManagedToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManagedOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // kms_key_identifier - computed: true, optional: false, required: false
-  public get kmsKeyIdentifier() {
-    return this.getStringAttribute('kms_key_identifier');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationCustomerManagedToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfiguration {
 }
@@ -5034,7 +1886,7 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // customer_managed - computed: true, optional: false, required: false
-  private _customerManaged = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManagedOutputReference(this, "customer_managed");
+  private _customerManaged = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationCustomerManagedOutputReference(this, "customer_managed");
   public get customerManaged() {
     return this._customerManaged;
   }
@@ -5048,858 +1900,141 @@ export interface DataAwsccCredentialbrokerCredentialProviderProviderConfiguratio
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider - computed: true, optional: false, required: false
-  public get credentialProvider() {
-    return this.getStringAttribute('credential_provider');
-  }
-
-  // credential_provider_self - computed: true, optional: false, required: false
-  public get credentialProviderSelf() {
-    return this.getStringAttribute('credential_provider_self');
-  }
-
-  // iam_identity_center - computed: true, optional: false, required: false
-  public get iamIdentityCenter() {
-    return this.getStringAttribute('iam_identity_center');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // actor_token_content - computed: true, optional: false, required: false
-  public get actorTokenContent() {
-    return this.getStringAttribute('actor_token_content');
-  }
-
-  // actor_token_scopes - computed: true, optional: false, required: false
-  public get actorTokenScopes() {
-    return cdktn.Fn.tolist(this.getListAttribute('actor_token_scopes'));
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider3c49f2f4InputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider3c49f2f4InputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider3c49f2f4InputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider3c49f2f4InputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider3c49f2f4InputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider3c49f2f4InputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider3c49f2f4InputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider3c49f2f4InputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider77c9d2ffVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider77c9d2ffVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider77c9d2ffVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider77c9d2ffVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider77c9d2ffVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider77c9d2ffVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider77c9d2ffVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider77c9d2ffVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProvider3c49f2f4InputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderfdc22ff1OauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderfdc22ff1OauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderfdc22ff1OauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderfdc22ff1OauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderfdc22ff1OauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderfdc22ff1OauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderfdc22ff1OauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderfdc22ff1OauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProvider77c9d2ffVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // no_client - computed: true, optional: false, required: false
-  public get noClient() {
-    return this.getStringAttribute('no_client');
-  }
-
-  // requester_client_authentication_configuration - computed: true, optional: false, required: false
-  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderfdc22ff1OauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
-  public get requesterClientAuthenticationConfiguration() {
-    return this._requesterClientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // subject_token_source - computed: true, optional: false, required: false
-  private _subjectTokenSource = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference(this, "subject_token_source");
-  public get subjectTokenSource() {
-    return this._subjectTokenSource;
-  }
-
-  // token_exchange_actor_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeActorConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference(this, "token_exchange_actor_configuration");
-  public get tokenExchangeActorConfiguration() {
-    return this._tokenExchangeActorConfiguration;
-  }
-
-  // token_exchange_requester_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeRequesterConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference(this, "token_exchange_requester_configuration");
-  public get tokenExchangeRequesterConfiguration() {
-    return this._tokenExchangeRequesterConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration {
 }
@@ -5951,7 +2086,7 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
+  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
   public get clientAuthenticationConfiguration() {
     return this._clientAuthenticationConfiguration;
   }
@@ -5962,7 +2097,7 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // on_behalf_of_token_exchange_configuration - computed: true, optional: false, required: false
-  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
+  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
   public get onBehalfOfTokenExchangeConfiguration() {
     return this._onBehalfOfTokenExchangeConfiguration;
   }
@@ -5976,743 +2111,121 @@ export interface DataAwsccCredentialbrokerCredentialProviderProviderConfiguratio
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_endpoint - computed: true, optional: false, required: false
-  public get authorizationEndpoint() {
-    return this.getStringAttribute('authorization_endpoint');
-  }
-
-  // issuer - computed: true, optional: false, required: false
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-
-  // token_endpoint - computed: true, optional: false, required: false
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_server_metadata - computed: true, optional: false, required: false
-  private _authorizationServerMetadata = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference(this, "authorization_server_metadata");
-  public get authorizationServerMetadata() {
-    return this._authorizationServerMetadata;
-  }
-
-  // discovery_url - computed: true, optional: false, required: false
-  public get discoveryUrl() {
-    return this.getStringAttribute('discovery_url');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider - computed: true, optional: false, required: false
-  public get credentialProvider() {
-    return this.getStringAttribute('credential_provider');
-  }
-
-  // credential_provider_self - computed: true, optional: false, required: false
-  public get credentialProviderSelf() {
-    return this.getStringAttribute('credential_provider_self');
-  }
-
-  // iam_identity_center - computed: true, optional: false, required: false
-  public get iamIdentityCenter() {
-    return this.getStringAttribute('iam_identity_center');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // actor_token_content - computed: true, optional: false, required: false
-  public get actorTokenContent() {
-    return this.getStringAttribute('actor_token_content');
-  }
-
-  // actor_token_scopes - computed: true, optional: false, required: false
-  public get actorTokenScopes() {
-    return cdktn.Fn.tolist(this.getListAttribute('actor_token_scopes'));
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider975ac5afInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider975ac5afInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider975ac5afInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider975ac5afInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider975ac5afInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider975ac5afInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider975ac5afInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider975ac5afInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider4f347fdeVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider4f347fdeVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider4f347fdeVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider4f347fdeVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider4f347fdeVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider4f347fdeVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider4f347fdeVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider4f347fdeVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProvider975ac5afInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider6a29ce26OauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider6a29ce26OauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider6a29ce26OauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider6a29ce26OauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider6a29ce26OauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider6a29ce26OauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider6a29ce26OauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider6a29ce26OauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProvider4f347fdeVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // no_client - computed: true, optional: false, required: false
-  public get noClient() {
-    return this.getStringAttribute('no_client');
-  }
-
-  // requester_client_authentication_configuration - computed: true, optional: false, required: false
-  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProvider6a29ce26OauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
-  public get requesterClientAuthenticationConfiguration() {
-    return this._requesterClientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // subject_token_source - computed: true, optional: false, required: false
-  private _subjectTokenSource = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference(this, "subject_token_source");
-  public get subjectTokenSource() {
-    return this._subjectTokenSource;
-  }
-
-  // token_exchange_actor_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeActorConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference(this, "token_exchange_actor_configuration");
-  public get tokenExchangeActorConfiguration() {
-    return this._tokenExchangeActorConfiguration;
-  }
-
-  // token_exchange_requester_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeRequesterConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference(this, "token_exchange_requester_configuration");
-  public get tokenExchangeRequesterConfiguration() {
-    return this._tokenExchangeRequesterConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration {
 }
@@ -6764,19 +2277,19 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
+  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
   public get clientAuthenticationConfiguration() {
     return this._clientAuthenticationConfiguration;
   }
 
   // oauth_discovery - computed: true, optional: false, required: false
-  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
+  private _oauthDiscovery = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryOutputReference(this, "oauth_discovery");
   public get oauthDiscovery() {
     return this._oauthDiscovery;
   }
 
   // on_behalf_of_token_exchange_configuration - computed: true, optional: false, required: false
-  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
+  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
   public get onBehalfOfTokenExchangeConfiguration() {
     return this._onBehalfOfTokenExchangeConfiguration;
   }
@@ -6785,1336 +2298,221 @@ export interface DataAwsccCredentialbrokerCredentialProviderProviderConfiguratio
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
-  public get clientAuthenticationConfiguration() {
-    return this._clientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider - computed: true, optional: false, required: false
-  public get credentialProvider() {
-    return this.getStringAttribute('credential_provider');
-  }
-
-  // credential_provider_self - computed: true, optional: false, required: false
-  public get credentialProviderSelf() {
-    return this.getStringAttribute('credential_provider_self');
-  }
-
-  // iam_identity_center - computed: true, optional: false, required: false
-  public get iamIdentityCenter() {
-    return this.getStringAttribute('iam_identity_center');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // actor_token_content - computed: true, optional: false, required: false
-  public get actorTokenContent() {
-    return this.getStringAttribute('actor_token_content');
-  }
-
-  // actor_token_scopes - computed: true, optional: false, required: false
-  public get actorTokenScopes() {
-    return cdktn.Fn.tolist(this.getListAttribute('actor_token_scopes'));
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider3b054f2dInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider3b054f2dInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider3b054f2dInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider3b054f2dInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider3b054f2dInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider3b054f2dInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider3b054f2dInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider3b054f2dInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider327455a1VendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider327455a1VendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider327455a1VendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider327455a1VendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider327455a1VendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider327455a1VendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider327455a1VendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider327455a1VendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProvider3b054f2dInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderc0693544ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderc0693544ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderc0693544ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderc0693544ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderc0693544ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderc0693544ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderc0693544ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderc0693544ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProvider327455a1VendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // no_client - computed: true, optional: false, required: false
-  public get noClient() {
-    return this.getStringAttribute('no_client');
-  }
-
-  // requester_client_authentication_configuration - computed: true, optional: false, required: false
-  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderc0693544ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
-  public get requesterClientAuthenticationConfiguration() {
-    return this._requesterClientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // subject_token_source - computed: true, optional: false, required: false
-  private _subjectTokenSource = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference(this, "subject_token_source");
-  public get subjectTokenSource() {
-    return this._subjectTokenSource;
-  }
-
-  // token_exchange_actor_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeActorConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference(this, "token_exchange_actor_configuration");
-  public get tokenExchangeActorConfiguration() {
-    return this._tokenExchangeActorConfiguration;
-  }
-
-  // token_exchange_requester_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeRequesterConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference(this, "token_exchange_requester_configuration");
-  public get tokenExchangeRequesterConfiguration() {
-    return this._tokenExchangeRequesterConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration {
 }
@@ -8166,13 +2564,13 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
+  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
   public get clientAuthenticationConfiguration() {
     return this._clientAuthenticationConfiguration;
   }
 
   // on_behalf_of_token_exchange_configuration - computed: true, optional: false, required: false
-  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
+  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
   public get onBehalfOfTokenExchangeConfiguration() {
     return this._onBehalfOfTokenExchangeConfiguration;
   }
@@ -8186,60 +2584,11 @@ export interface DataAwsccCredentialbrokerCredentialProviderProviderConfiguratio
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecret {
 }
@@ -8296,7 +2645,7 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
+  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceOutputReference(this, "client_secret_reference");
   public get clientSecretReference() {
     return this._clientSecretReference;
   }
@@ -8370,308 +2719,51 @@ export interface DataAwsccCredentialbrokerCredentialProviderProviderConfiguratio
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider - computed: true, optional: false, required: false
-  public get credentialProvider() {
-    return this.getStringAttribute('credential_provider');
-  }
-
-  // credential_provider_self - computed: true, optional: false, required: false
-  public get credentialProviderSelf() {
-    return this.getStringAttribute('credential_provider_self');
-  }
-
-  // iam_identity_center - computed: true, optional: false, required: false
-  public get iamIdentityCenter() {
-    return this.getStringAttribute('iam_identity_center');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // actor_token_content - computed: true, optional: false, required: false
-  public get actorTokenContent() {
-    return this.getStringAttribute('actor_token_content');
-  }
-
-  // actor_token_scopes - computed: true, optional: false, required: false
-  public get actorTokenScopes() {
-    return cdktn.Fn.tolist(this.getListAttribute('actor_token_scopes'));
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider65487466InputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider65487466InputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider65487466InputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider65487466InputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider65487466InputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider65487466InputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider65487466InputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider65487466InputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider1110e2dbVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider1110e2dbVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider1110e2dbVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider1110e2dbVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider1110e2dbVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider1110e2dbVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider1110e2dbVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider1110e2dbVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProvider65487466InputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvidere5bb28aeOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvidere5bb28aeOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvidere5bb28aeOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvidere5bb28aeOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvidere5bb28aeOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvidere5bb28aeOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvidere5bb28aeOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvidere5bb28aeOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProvider1110e2dbVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration {
 }
@@ -8728,7 +2820,7 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // requester_client_authentication_configuration - computed: true, optional: false, required: false
-  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProvidere5bb28aeOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
+  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
   public get requesterClientAuthenticationConfiguration() {
     return this._requesterClientAuthenticationConfiguration;
   }
@@ -8783,13 +2875,13 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // subject_token_source - computed: true, optional: false, required: false
-  private _subjectTokenSource = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference(this, "subject_token_source");
+  private _subjectTokenSource = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference(this, "subject_token_source");
   public get subjectTokenSource() {
     return this._subjectTokenSource;
   }
 
   // token_exchange_actor_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeActorConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference(this, "token_exchange_actor_configuration");
+  private _tokenExchangeActorConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference(this, "token_exchange_actor_configuration");
   public get tokenExchangeActorConfiguration() {
     return this._tokenExchangeActorConfiguration;
   }
@@ -8870,619 +2962,101 @@ export interface DataAwsccCredentialbrokerCredentialProviderProviderConfiguratio
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credential_provider - computed: true, optional: false, required: false
-  public get credentialProvider() {
-    return this.getStringAttribute('credential_provider');
-  }
-
-  // credential_provider_self - computed: true, optional: false, required: false
-  public get credentialProviderSelf() {
-    return this.getStringAttribute('credential_provider_self');
-  }
-
-  // iam_identity_center - computed: true, optional: false, required: false
-  public get iamIdentityCenter() {
-    return this.getStringAttribute('iam_identity_center');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // actor_token_content - computed: true, optional: false, required: false
-  public get actorTokenContent() {
-    return this.getStringAttribute('actor_token_content');
-  }
-
-  // actor_token_scopes - computed: true, optional: false, required: false
-  public get actorTokenScopes() {
-    return cdktn.Fn.tolist(this.getListAttribute('actor_token_scopes'));
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider2b3e00cbInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider2b3e00cbInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider2b3e00cbInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider2b3e00cbInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider2b3e00cbInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider2b3e00cbInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider2b3e00cbInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider2b3e00cbInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProvider243939d4VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProvider243939d4VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider243939d4VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProvider243939d4VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProvider243939d4VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProvider243939d4VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProvider243939d4VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProvider243939d4VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProvider2b3e00cbInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderb0e18d1cConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderb0e18d1cConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderb0e18d1cConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderb0e18d1cConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderb0e18d1cConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderb0e18d1cConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderb0e18d1cConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderb0e18d1cConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProvider243939d4VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // no_client - computed: true, optional: false, required: false
-  public get noClient() {
-    return this.getStringAttribute('no_client');
-  }
-
-  // requester_client_authentication_configuration - computed: true, optional: false, required: false
-  private _requesterClientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderb0e18d1cConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationOutputReference(this, "requester_client_authentication_configuration");
-  public get requesterClientAuthenticationConfiguration() {
-    return this._requesterClientAuthenticationConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // subject_token_source - computed: true, optional: false, required: false
-  private _subjectTokenSource = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference(this, "subject_token_source");
-  public get subjectTokenSource() {
-    return this._subjectTokenSource;
-  }
-
-  // token_exchange_actor_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeActorConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference(this, "token_exchange_actor_configuration");
-  public get tokenExchangeActorConfiguration() {
-    return this._tokenExchangeActorConfiguration;
-  }
-
-  // token_exchange_requester_configuration - computed: true, optional: false, required: false
-  private _tokenExchangeRequesterConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference(this, "token_exchange_requester_configuration");
-  public get tokenExchangeRequesterConfiguration() {
-    return this._tokenExchangeRequesterConfiguration;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration {
 }
@@ -9534,7 +3108,7 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
+  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
   public get clientAuthenticationConfiguration() {
     return this._clientAuthenticationConfiguration;
   }
@@ -9545,7 +3119,7 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // on_behalf_of_token_exchange_configuration - computed: true, optional: false, required: false
-  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
+  private _onBehalfOfTokenExchangeConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference(this, "on_behalf_of_token_exchange_configuration");
   public get onBehalfOfTokenExchangeConfiguration() {
     return this._onBehalfOfTokenExchangeConfiguration;
   }
@@ -9554,185 +3128,31 @@ export interface DataAwsccCredentialbrokerCredentialProviderProviderConfiguratio
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // json_key - computed: true, optional: false, required: false
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-
-  // secret_id - computed: true, optional: false, required: false
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // client_secret_reference - computed: true, optional: false, required: false
-  private _clientSecretReference = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReferenceOutputReference(this, "client_secret_reference");
-  public get clientSecretReference() {
-    return this._clientSecretReference;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration {
 }
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationToTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationToHclTerraform(struct?: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_authentication_method - computed: true, optional: false, required: false
-  public get clientAuthenticationMethod() {
-    return this.getStringAttribute('client_authentication_method');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  private _clientSecret = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
+  return dataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfiguration {
 }
@@ -9784,7 +3204,7 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // client_authentication_configuration - computed: true, optional: false, required: false
-  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
+  private _clientAuthenticationConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference(this, "client_authentication_configuration");
   public get clientAuthenticationConfiguration() {
     return this._clientAuthenticationConfiguration;
   }
@@ -9839,7 +3259,7 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // atlassian_configuration - computed: true, optional: false, required: false
-  private _atlassianConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationOutputReference(this, "atlassian_configuration");
+  private _atlassianConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference(this, "atlassian_configuration");
   public get atlassianConfiguration() {
     return this._atlassianConfiguration;
   }
@@ -9857,19 +3277,19 @@ export class DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInp
   }
 
   // github_configuration - computed: true, optional: false, required: false
-  private _githubConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationOutputReference(this, "github_configuration");
+  private _githubConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference(this, "github_configuration");
   public get githubConfiguration() {
     return this._githubConfiguration;
   }
 
   // google_configuration - computed: true, optional: false, required: false
-  private _googleConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationOutputReference(this, "google_configuration");
+  private _googleConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference(this, "google_configuration");
   public get googleConfiguration() {
     return this._googleConfiguration;
   }
 
   // linkedin_configuration - computed: true, optional: false, required: false
-  private _linkedinConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationOutputReference(this, "linkedin_configuration");
+  private _linkedinConfiguration = new DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference(this, "linkedin_configuration");
   public get linkedinConfiguration() {
     return this._linkedinConfiguration;
   }

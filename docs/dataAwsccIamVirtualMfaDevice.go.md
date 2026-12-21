@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamVirtualMfaDevice.DataAwsccIamVirtualMfaDevice.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamvirtualmfadevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamvirtualmfadevice"
 
 dataawscciamvirtualmfadevice.NewDataAwsccIamVirtualMfaDevice(scope Construct, id *string, config DataAwsccIamVirtualMfaDeviceConfig) DataAwsccIamVirtualMfaDevice
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIamVirtualMfaDevice.DataAwsccIamVirtualMfaDevice.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamvirtualmfadevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamvirtualmfadevice"
 
 dataawscciamvirtualmfadevice.DataAwsccIamVirtualMfaDevice_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIamVirtualMfaDevice.DataAwsccIamVirtualMfaDevice.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamvirtualmfadevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamvirtualmfadevice"
 
 dataawscciamvirtualmfadevice.DataAwsccIamVirtualMfaDevice_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciamvirtualmfadevice.DataAwsccIamVirtualMfaDevice_IsTerraformElement(x i
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIamVirtualMfaDevice.DataAwsccIamVirtualMfaDevice.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamvirtualmfadevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamvirtualmfadevice"
 
 dataawscciamvirtualmfadevice.DataAwsccIamVirtualMfaDevice_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciamvirtualmfadevice.DataAwsccIamVirtualMfaDevice_IsTerraformDataSource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIamVirtualMfaDevice.DataAwsccIamVirtualMfaDevice.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamvirtualmfadevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamvirtualmfadevice"
 
 dataawscciamvirtualmfadevice.DataAwsccIamVirtualMfaDevice_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamVirtualMfaDevice.DataAwsccIamVirtualMfaDeviceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamvirtualmfadevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamvirtualmfadevice"
 
 &dataawscciamvirtualmfadevice.DataAwsccIamVirtualMfaDeviceConfig {
 	Connection: interface{},
@@ -798,7 +798,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIamVirtualMfaDevice.DataAwsccIamVirtualMfaDeviceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamvirtualmfadevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamvirtualmfadevice"
 
 &dataawscciamvirtualmfadevice.DataAwsccIamVirtualMfaDeviceTags {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamvirtual
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamVirtualMfaDevice.DataAwsccIamVirtualMfaDeviceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamvirtualmfadevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamvirtualmfadevice"
 
 dataawscciamvirtualmfadevice.NewDataAwsccIamVirtualMfaDeviceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIamVirtualMfaDeviceTagsList
 ```
@@ -962,7 +962,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamVirtualMfaDevice.DataAwsccIamVirtualMfaDeviceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciamvirtualmfadevice"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/dataawscciamvirtualmfadevice"
 
 dataawscciamvirtualmfadevice.NewDataAwsccIamVirtualMfaDeviceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIamVirtualMfaDeviceTagsOutputReference
 ```

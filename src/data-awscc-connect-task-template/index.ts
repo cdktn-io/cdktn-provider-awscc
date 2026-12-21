@@ -26,185 +26,31 @@ export interface DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsId {
 }
 
 export function dataAwsccConnectTaskTemplateConstraintsInvisibleFieldsIdToTerraform(struct?: DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectTaskTemplateFieldsIdToTerraform(struct);
 }
-
 
 export function dataAwsccConnectTaskTemplateConstraintsInvisibleFieldsIdToHclTerraform(struct?: DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsId | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsId | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccConnectTaskTemplateFieldsIdToHclTerraform(struct);
 }
 export interface DataAwsccConnectTaskTemplateConstraintsInvisibleFields {
 }
 
 export function dataAwsccConnectTaskTemplateConstraintsInvisibleFieldsToTerraform(struct?: DataAwsccConnectTaskTemplateConstraintsInvisibleFields): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsToTerraform(struct);
 }
-
 
 export function dataAwsccConnectTaskTemplateConstraintsInvisibleFieldsToHclTerraform(struct?: DataAwsccConnectTaskTemplateConstraintsInvisibleFields): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccConnectTaskTemplateConstraintsInvisibleFields | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectTaskTemplateConstraintsInvisibleFields | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // id - computed: true, optional: false, required: false
-  private _id = new DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsIdOutputReference(this, "id");
-  public get id() {
-    return this._id;
-  }
-}
-
-export class DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsOutputReference {
-    return new DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsToHclTerraform(struct);
 }
 export interface DataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsId {
 }
 
 export function dataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsIdToTerraform(struct?: DataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectTaskTemplateFieldsIdToTerraform(struct);
 }
-
 
 export function dataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsIdToHclTerraform(struct?: DataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsId | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsId | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccConnectTaskTemplateFieldsIdToHclTerraform(struct);
 }
 export interface DataAwsccConnectTaskTemplateConstraintsReadOnlyFields {
 }
@@ -258,7 +104,7 @@ export class DataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsOutputReferenc
   }
 
   // id - computed: true, optional: false, required: false
-  private _id = new DataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsIdOutputReference(this, "id");
+  private _id = new DataAwsccConnectTaskTemplateFieldsIdOutputReference(this, "id");
   public get id() {
     return this._id;
   }
@@ -286,131 +132,21 @@ export interface DataAwsccConnectTaskTemplateConstraintsRequiredFieldsId {
 }
 
 export function dataAwsccConnectTaskTemplateConstraintsRequiredFieldsIdToTerraform(struct?: DataAwsccConnectTaskTemplateConstraintsRequiredFieldsId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectTaskTemplateFieldsIdToTerraform(struct);
 }
-
 
 export function dataAwsccConnectTaskTemplateConstraintsRequiredFieldsIdToHclTerraform(struct?: DataAwsccConnectTaskTemplateConstraintsRequiredFieldsId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectTaskTemplateConstraintsRequiredFieldsIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectTaskTemplateConstraintsRequiredFieldsId | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectTaskTemplateConstraintsRequiredFieldsId | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccConnectTaskTemplateFieldsIdToHclTerraform(struct);
 }
 export interface DataAwsccConnectTaskTemplateConstraintsRequiredFields {
 }
 
 export function dataAwsccConnectTaskTemplateConstraintsRequiredFieldsToTerraform(struct?: DataAwsccConnectTaskTemplateConstraintsRequiredFields): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsToTerraform(struct);
 }
-
 
 export function dataAwsccConnectTaskTemplateConstraintsRequiredFieldsToHclTerraform(struct?: DataAwsccConnectTaskTemplateConstraintsRequiredFields): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectTaskTemplateConstraintsRequiredFieldsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccConnectTaskTemplateConstraintsRequiredFields | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectTaskTemplateConstraintsRequiredFields | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // id - computed: true, optional: false, required: false
-  private _id = new DataAwsccConnectTaskTemplateConstraintsRequiredFieldsIdOutputReference(this, "id");
-  public get id() {
-    return this._id;
-  }
-}
-
-export class DataAwsccConnectTaskTemplateConstraintsRequiredFieldsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccConnectTaskTemplateConstraintsRequiredFieldsOutputReference {
-    return new DataAwsccConnectTaskTemplateConstraintsRequiredFieldsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsToHclTerraform(struct);
 }
 export interface DataAwsccConnectTaskTemplateConstraints {
 }
@@ -462,7 +198,7 @@ export class DataAwsccConnectTaskTemplateConstraintsOutputReference extends cdkt
   }
 
   // invisible_fields - computed: true, optional: false, required: false
-  private _invisibleFields = new DataAwsccConnectTaskTemplateConstraintsInvisibleFieldsList(this, "invisible_fields", false);
+  private _invisibleFields = new DataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsList(this, "invisible_fields", false);
   public get invisibleFields() {
     return this._invisibleFields;
   }
@@ -474,7 +210,7 @@ export class DataAwsccConnectTaskTemplateConstraintsOutputReference extends cdkt
   }
 
   // required_fields - computed: true, optional: false, required: false
-  private _requiredFields = new DataAwsccConnectTaskTemplateConstraintsRequiredFieldsList(this, "required_fields", false);
+  private _requiredFields = new DataAwsccConnectTaskTemplateConstraintsReadOnlyFieldsList(this, "required_fields", false);
   public get requiredFields() {
     return this._requiredFields;
   }
@@ -537,55 +273,11 @@ export interface DataAwsccConnectTaskTemplateDefaultsId {
 }
 
 export function dataAwsccConnectTaskTemplateDefaultsIdToTerraform(struct?: DataAwsccConnectTaskTemplateDefaultsId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectTaskTemplateFieldsIdToTerraform(struct);
 }
-
 
 export function dataAwsccConnectTaskTemplateDefaultsIdToHclTerraform(struct?: DataAwsccConnectTaskTemplateDefaultsId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectTaskTemplateDefaultsIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectTaskTemplateDefaultsId | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectTaskTemplateDefaultsId | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccConnectTaskTemplateFieldsIdToHclTerraform(struct);
 }
 export interface DataAwsccConnectTaskTemplateDefaults {
 }
@@ -644,7 +336,7 @@ export class DataAwsccConnectTaskTemplateDefaultsOutputReference extends cdktn.C
   }
 
   // id - computed: true, optional: false, required: false
-  private _id = new DataAwsccConnectTaskTemplateDefaultsIdOutputReference(this, "id");
+  private _id = new DataAwsccConnectTaskTemplateFieldsIdOutputReference(this, "id");
   public get id() {
     return this._id;
   }

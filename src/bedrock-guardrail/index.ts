@@ -232,91 +232,11 @@ export interface BedrockGuardrailContentPolicyConfigContentFiltersTierConfig {
 }
 
 export function bedrockGuardrailContentPolicyConfigContentFiltersTierConfigToTerraform(struct?: BedrockGuardrailContentPolicyConfigContentFiltersTierConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tier_name: cdktn.stringToTerraform(struct!.tierName),
-  }
+  return bedrockGuardrailTopicPolicyConfigTopicsTierConfigToTerraform(struct);
 }
-
 
 export function bedrockGuardrailContentPolicyConfigContentFiltersTierConfigToHclTerraform(struct?: BedrockGuardrailContentPolicyConfigContentFiltersTierConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tier_name: {
-      value: cdktn.stringToHclTerraform(struct!.tierName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockGuardrailContentPolicyConfigContentFiltersTierConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockGuardrailContentPolicyConfigContentFiltersTierConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tierName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tierName = this._tierName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockGuardrailContentPolicyConfigContentFiltersTierConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._tierName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._tierName = value.tierName;
-    }
-  }
-
-  // tier_name - computed: true, optional: true, required: false
-  private _tierName?: string; 
-  public get tierName() {
-    return this.getStringAttribute('tier_name');
-  }
-  public set tierName(value: string) {
-    this._tierName = value;
-  }
-  public resetTierName() {
-    this._tierName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tierNameInput() {
-    return this._tierName;
-  }
+  return bedrockGuardrailTopicPolicyConfigTopicsTierConfigToHclTerraform(struct);
 }
 export interface BedrockGuardrailContentPolicyConfigFiltersConfig {
   /**
@@ -729,7 +649,7 @@ export function bedrockGuardrailContentPolicyConfigToTerraform(struct?: BedrockG
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    content_filters_tier_config: bedrockGuardrailContentPolicyConfigContentFiltersTierConfigToTerraform(struct!.contentFiltersTierConfig),
+    content_filters_tier_config: bedrockGuardrailTopicPolicyConfigTopicsTierConfigToTerraform(struct!.contentFiltersTierConfig),
     filters_config: cdktn.listMapper(bedrockGuardrailContentPolicyConfigFiltersConfigToTerraform, false)(struct!.filtersConfig),
   }
 }
@@ -742,10 +662,10 @@ export function bedrockGuardrailContentPolicyConfigToHclTerraform(struct?: Bedro
   }
   const attrs = {
     content_filters_tier_config: {
-      value: bedrockGuardrailContentPolicyConfigContentFiltersTierConfigToHclTerraform(struct!.contentFiltersTierConfig),
+      value: bedrockGuardrailTopicPolicyConfigTopicsTierConfigToHclTerraform(struct!.contentFiltersTierConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockGuardrailContentPolicyConfigContentFiltersTierConfig",
+      storageClassType: "BedrockGuardrailTopicPolicyConfigTopicsTierConfig",
     },
     filters_config: {
       value: cdktn.listMapperHcl(bedrockGuardrailContentPolicyConfigFiltersConfigToHclTerraform, false)(struct!.filtersConfig),
@@ -808,7 +728,7 @@ export class BedrockGuardrailContentPolicyConfigOutputReference extends cdktn.Co
   }
 
   // content_filters_tier_config - computed: true, optional: true, required: false
-  private _contentFiltersTierConfig = new BedrockGuardrailContentPolicyConfigContentFiltersTierConfigOutputReference(this, "content_filters_tier_config");
+  private _contentFiltersTierConfig = new BedrockGuardrailTopicPolicyConfigTopicsTierConfigOutputReference(this, "content_filters_tier_config");
   public get contentFiltersTierConfig() {
     return this._contentFiltersTierConfig;
   }
@@ -819,7 +739,7 @@ export class BedrockGuardrailContentPolicyConfigOutputReference extends cdktn.Co
     this._contentFiltersTierConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get contentFiltersTierConfigInput() {
+  public get contentFiltersTierConfigInput(): BedrockGuardrailContentPolicyConfigContentFiltersTierConfig | cdktn.IResolvable | undefined {
     return this._contentFiltersTierConfig.internalValue;
   }
 

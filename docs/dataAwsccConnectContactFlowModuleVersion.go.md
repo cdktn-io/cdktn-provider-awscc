@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectContactFlowModuleVersion.DataAwsccConnectContactFlowModuleVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectcontactflowmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectcontactflowmoduleversion"
 
 dataawsccconnectcontactflowmoduleversion.NewDataAwsccConnectContactFlowModuleVersion(scope Construct, id *string, config DataAwsccConnectContactFlowModuleVersionConfig) DataAwsccConnectContactFlowModuleVersion
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccConnectContactFlowModuleVersion.DataAwsccConnectContactFlowModuleVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectcontactflowmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectcontactflowmoduleversion"
 
 dataawsccconnectcontactflowmoduleversion.DataAwsccConnectContactFlowModuleVersion_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccConnectContactFlowModuleVersion.DataAwsccConnectContactFlowModuleVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectcontactflowmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectcontactflowmoduleversion"
 
 dataawsccconnectcontactflowmoduleversion.DataAwsccConnectContactFlowModuleVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccconnectcontactflowmoduleversion.DataAwsccConnectContactFlowModuleVersio
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccConnectContactFlowModuleVersion.DataAwsccConnectContactFlowModuleVersion.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectcontactflowmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectcontactflowmoduleversion"
 
 dataawsccconnectcontactflowmoduleversion.DataAwsccConnectContactFlowModuleVersion_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccconnectcontactflowmoduleversion.DataAwsccConnectContactFlowModuleVersio
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccConnectContactFlowModuleVersion.DataAwsccConnectContactFlowModuleVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectcontactflowmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectcontactflowmoduleversion"
 
 dataawsccconnectcontactflowmoduleversion.DataAwsccConnectContactFlowModuleVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -677,7 +677,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccConnectContactFlowModuleVersion.DataAwsccConnectContactFlowModuleVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccconnectcontactflowmoduleversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectcontactflowmoduleversion"
 
 &dataawsccconnectcontactflowmoduleversion.DataAwsccConnectContactFlowModuleVersionConfig {
 	Connection: interface{},

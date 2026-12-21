@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.NewEcsGateway(scope Construct, id *string, config EcsGatewayConfig) EcsGateway
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.EcsGateway_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.EcsGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ ecsgateway.EcsGateway_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.EcsGateway_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ ecsgateway.EcsGateway_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.EcsGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -969,7 +969,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 &ecsgateway.EcsGatewayConfig {
 	Connection: interface{},
@@ -979,7 +979,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsGateway.EcsGatewayConfiguration,
+	Configuration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsGateway.EcsGatewayConfiguration,
 	GatewayName: *string,
 	InfrastructureRoleArn: *string,
 	DeletionProtection: interface{},
@@ -1167,10 +1167,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 &ecsgateway.EcsGatewayConfiguration {
-	HostSharedAlb: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsGateway.EcsGatewayConfigurationHostSharedAlb,
+	HostSharedAlb: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsGateway.EcsGatewayConfigurationHostSharedAlb,
 }
 ```
 
@@ -1201,17 +1201,17 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlb.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 &ecsgateway.EcsGatewayConfigurationHostSharedAlb {
-	AccessLogs: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogs,
+	AccessLogs: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogs,
 	HttpDesync: *string,
 	MaxAlbCount: *f64,
-	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsGateway.EcsGatewayConfigurationHostSharedAlbNetworkConfiguration,
+	NetworkConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsGateway.EcsGatewayConfigurationHostSharedAlbNetworkConfiguration,
 	Port: *f64,
 	Protocol: *string,
 	Scheme: *string,
-	TestTrafficRules: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsGateway.EcsGatewayConfigurationHostSharedAlbTestTrafficRules,
+	TestTrafficRules: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsGateway.EcsGatewayConfigurationHostSharedAlbTestTrafficRules,
 	WebAclArn: *string,
 }
 ```
@@ -1363,10 +1363,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 &ecsgateway.EcsGatewayConfigurationHostSharedAlbAccessLogs {
-	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogsDestination,
+	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogsDestination,
 }
 ```
 
@@ -1397,10 +1397,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 &ecsgateway.EcsGatewayConfigurationHostSharedAlbAccessLogsDestination {
-	S3: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3,
+	S3: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3,
 }
 ```
 
@@ -1431,7 +1431,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 &ecsgateway.EcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3 {
 	Bucket: *string,
@@ -1481,7 +1481,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbNetworkConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 &ecsgateway.EcsGatewayConfigurationHostSharedAlbNetworkConfiguration {
 	InboundSecurityGroup: *string,
@@ -1547,10 +1547,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbTestTrafficRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 &ecsgateway.EcsGatewayConfigurationHostSharedAlbTestTrafficRules {
-	Header: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ecsGateway.EcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeader,
+	Header: github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3.ecsGateway.EcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeader,
 }
 ```
 
@@ -1581,7 +1581,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeader.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 &ecsgateway.EcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeader {
 	Name: *string,
@@ -1631,7 +1631,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 &ecsgateway.EcsGatewayTags {
 	Key: *string,
@@ -1679,7 +1679,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.NewEcsGatewayConfigurationHostSharedAlbAccessLogsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsGatewayConfigurationHostSharedAlbAccessLogsDestinationOutputReference
 ```
@@ -1970,7 +1970,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3OutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.NewEcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3OutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3OutputReference
 ```
@@ -2277,7 +2277,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbAccessLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.NewEcsGatewayConfigurationHostSharedAlbAccessLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsGatewayConfigurationHostSharedAlbAccessLogsOutputReference
 ```
@@ -2568,7 +2568,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.NewEcsGatewayConfigurationHostSharedAlbNetworkConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsGatewayConfigurationHostSharedAlbNetworkConfigurationOutputReference
 ```
@@ -2904,7 +2904,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.NewEcsGatewayConfigurationHostSharedAlbOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsGatewayConfigurationHostSharedAlbOutputReference
 ```
@@ -3464,7 +3464,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeaderOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.NewEcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeaderOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsGatewayConfigurationHostSharedAlbTestTrafficRulesHeaderOutputReference
 ```
@@ -3771,7 +3771,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationHostSharedAlbTestTrafficRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.NewEcsGatewayConfigurationHostSharedAlbTestTrafficRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsGatewayConfigurationHostSharedAlbTestTrafficRulesOutputReference
 ```
@@ -4062,7 +4062,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.NewEcsGatewayConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) EcsGatewayConfigurationOutputReference
 ```
@@ -4346,7 +4346,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.NewEcsGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) EcsGatewayTagsList
 ```
@@ -4506,7 +4506,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsgateway"
 
 ecsgateway.NewEcsGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) EcsGatewayTagsOutputReference
 ```

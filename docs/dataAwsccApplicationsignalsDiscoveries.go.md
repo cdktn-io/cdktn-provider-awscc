@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsDiscoveries.DataAwsccApplicationsignalsDiscoveries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsdiscoveries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsdiscoveries"
 
 dataawsccapplicationsignalsdiscoveries.NewDataAwsccApplicationsignalsDiscoveries(scope Construct, id *string, config DataAwsccApplicationsignalsDiscoveriesConfig) DataAwsccApplicationsignalsDiscoveries
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsDiscoveries.DataAwsccApplicationsignalsDiscoveries.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsdiscoveries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsdiscoveries"
 
 dataawsccapplicationsignalsdiscoveries.DataAwsccApplicationsignalsDiscoveries_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsDiscoveries.DataAwsccApplicationsignalsDiscoveries.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsdiscoveries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsdiscoveries"
 
 dataawsccapplicationsignalsdiscoveries.DataAwsccApplicationsignalsDiscoveries_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccapplicationsignalsdiscoveries.DataAwsccApplicationsignalsDiscoveries_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsDiscoveries.DataAwsccApplicationsignalsDiscoveries.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsdiscoveries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsdiscoveries"
 
 dataawsccapplicationsignalsdiscoveries.DataAwsccApplicationsignalsDiscoveries_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccapplicationsignalsdiscoveries.DataAwsccApplicationsignalsDiscoveries_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsDiscoveries.DataAwsccApplicationsignalsDiscoveries.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsdiscoveries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsdiscoveries"
 
 dataawsccapplicationsignalsdiscoveries.DataAwsccApplicationsignalsDiscoveries_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsDiscoveries.DataAwsccApplicationsignalsDiscoveriesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccapplicationsignalsdiscoveries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/applicationsignals/v3/dataawsccapplicationsignalsdiscoveries"
 
 &dataawsccapplicationsignalsdiscoveries.DataAwsccApplicationsignalsDiscoveriesConfig {
 	Connection: interface{},

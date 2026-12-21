@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieFindingsFilters.DataAwsccMacieFindingsFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciefindingsfilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciefindingsfilters"
 
 dataawsccmaciefindingsfilters.NewDataAwsccMacieFindingsFilters(scope Construct, id *string, config DataAwsccMacieFindingsFiltersConfig) DataAwsccMacieFindingsFilters
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMacieFindingsFilters.DataAwsccMacieFindingsFilters.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciefindingsfilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciefindingsfilters"
 
 dataawsccmaciefindingsfilters.DataAwsccMacieFindingsFilters_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMacieFindingsFilters.DataAwsccMacieFindingsFilters.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciefindingsfilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciefindingsfilters"
 
 dataawsccmaciefindingsfilters.DataAwsccMacieFindingsFilters_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmaciefindingsfilters.DataAwsccMacieFindingsFilters_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMacieFindingsFilters.DataAwsccMacieFindingsFilters.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciefindingsfilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciefindingsfilters"
 
 dataawsccmaciefindingsfilters.DataAwsccMacieFindingsFilters_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmaciefindingsfilters.DataAwsccMacieFindingsFilters_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMacieFindingsFilters.DataAwsccMacieFindingsFilters.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciefindingsfilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciefindingsfilters"
 
 dataawsccmaciefindingsfilters.DataAwsccMacieFindingsFilters_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMacieFindingsFilters.DataAwsccMacieFindingsFiltersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciefindingsfilters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciefindingsfilters"
 
 &dataawsccmaciefindingsfilters.DataAwsccMacieFindingsFiltersConfig {
 	Connection: interface{},

@@ -115,142 +115,11 @@ export interface SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFil
 }
 
 export function ssmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersToTerraform(struct?: SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return ssmPatchBaselineGlobalFiltersPatchFiltersToTerraform(struct);
 }
-
 
 export function ssmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersToHclTerraform(struct?: SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersList extends cdktn.ComplexList {
-  public internalValue? : SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersOutputReference {
-    return new SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ssmPatchBaselineGlobalFiltersPatchFiltersToHclTerraform(struct);
 }
 export interface SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup {
   /**
@@ -260,91 +129,11 @@ export interface SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup {
 }
 
 export function ssmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupToTerraform(struct?: SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    patch_filters: cdktn.listMapper(ssmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersToTerraform, false)(struct!.patchFilters),
-  }
+  return ssmPatchBaselineGlobalFiltersToTerraform(struct);
 }
-
 
 export function ssmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupToHclTerraform(struct?: SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    patch_filters: {
-      value: cdktn.listMapperHcl(ssmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersToHclTerraform, false)(struct!.patchFilters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._patchFilters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.patchFilters = this._patchFilters?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._patchFilters.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._patchFilters.internalValue = value.patchFilters;
-    }
-  }
-
-  // patch_filters - computed: true, optional: true, required: false
-  private _patchFilters = new SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersList(this, "patch_filters", false);
-  public get patchFilters() {
-    return this._patchFilters;
-  }
-  public putPatchFilters(value: SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFilters[] | cdktn.IResolvable) {
-    this._patchFilters.internalValue = value;
-  }
-  public resetPatchFilters() {
-    this._patchFilters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patchFiltersInput() {
-    return this._patchFilters.internalValue;
-  }
+  return ssmPatchBaselineGlobalFiltersToHclTerraform(struct);
 }
 export interface SsmPatchBaselineApprovalRulesPatchRules {
   /**
@@ -381,7 +170,7 @@ export function ssmPatchBaselineApprovalRulesPatchRulesToTerraform(struct?: SsmP
     approve_until_date: cdktn.stringToTerraform(struct!.approveUntilDate),
     compliance_level: cdktn.stringToTerraform(struct!.complianceLevel),
     enable_non_security: cdktn.booleanToTerraform(struct!.enableNonSecurity),
-    patch_filter_group: ssmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupToTerraform(struct!.patchFilterGroup),
+    patch_filter_group: ssmPatchBaselineGlobalFiltersToTerraform(struct!.patchFilterGroup),
   }
 }
 
@@ -417,10 +206,10 @@ export function ssmPatchBaselineApprovalRulesPatchRulesToHclTerraform(struct?: S
       storageClassType: "boolean",
     },
     patch_filter_group: {
-      value: ssmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupToHclTerraform(struct!.patchFilterGroup),
+      value: ssmPatchBaselineGlobalFiltersToHclTerraform(struct!.patchFilterGroup),
       isBlock: true,
       type: "struct",
-      storageClassType: "SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup",
+      storageClassType: "SsmPatchBaselineGlobalFilters",
     },
   };
 
@@ -561,7 +350,7 @@ export class SsmPatchBaselineApprovalRulesPatchRulesOutputReference extends cdkt
   }
 
   // patch_filter_group - computed: true, optional: true, required: false
-  private _patchFilterGroup = new SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupOutputReference(this, "patch_filter_group");
+  private _patchFilterGroup = new SsmPatchBaselineGlobalFiltersOutputReference(this, "patch_filter_group");
   public get patchFilterGroup() {
     return this._patchFilterGroup;
   }
@@ -572,7 +361,7 @@ export class SsmPatchBaselineApprovalRulesPatchRulesOutputReference extends cdkt
     this._patchFilterGroup.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get patchFilterGroupInput() {
+  public get patchFilterGroupInput(): SsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup | cdktn.IResolvable | undefined {
     return this._patchFilterGroup.internalValue;
   }
 }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsPrimaryTaskSet.EcsPrimaryTaskSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsprimarytaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsprimarytaskset"
 
 ecsprimarytaskset.NewEcsPrimaryTaskSet(scope Construct, id *string, config EcsPrimaryTaskSetConfig) EcsPrimaryTaskSet
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ecsPrimaryTaskSet.EcsPrimaryTaskSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsprimarytaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsprimarytaskset"
 
 ecsprimarytaskset.EcsPrimaryTaskSet_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ecsPrimaryTaskSet.EcsPrimaryTaskSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsprimarytaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsprimarytaskset"
 
 ecsprimarytaskset.EcsPrimaryTaskSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ ecsprimarytaskset.EcsPrimaryTaskSet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ecsPrimaryTaskSet.EcsPrimaryTaskSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsprimarytaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsprimarytaskset"
 
 ecsprimarytaskset.EcsPrimaryTaskSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ecsprimarytaskset.EcsPrimaryTaskSet_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ecsPrimaryTaskSet.EcsPrimaryTaskSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsprimarytaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsprimarytaskset"
 
 ecsprimarytaskset.EcsPrimaryTaskSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -801,7 +801,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ecsPrimaryTaskSet.EcsPrimaryTaskSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ecsprimarytaskset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/ecsprimarytaskset"
 
 &ecsprimarytaskset.EcsPrimaryTaskSetConfig {
 	Connection: interface{},

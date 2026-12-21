@@ -140,60 +140,11 @@ export interface DataAwsccInspectorv2CisScanConfigurationScheduleMonthlyStartTim
 }
 
 export function dataAwsccInspectorv2CisScanConfigurationScheduleMonthlyStartTimeToTerraform(struct?: DataAwsccInspectorv2CisScanConfigurationScheduleMonthlyStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccInspectorv2CisScanConfigurationScheduleDailyStartTimeToTerraform(struct);
 }
-
 
 export function dataAwsccInspectorv2CisScanConfigurationScheduleMonthlyStartTimeToHclTerraform(struct?: DataAwsccInspectorv2CisScanConfigurationScheduleMonthlyStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccInspectorv2CisScanConfigurationScheduleMonthlyStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccInspectorv2CisScanConfigurationScheduleMonthlyStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccInspectorv2CisScanConfigurationScheduleMonthlyStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // time_of_day - computed: true, optional: false, required: false
-  public get timeOfDay() {
-    return this.getStringAttribute('time_of_day');
-  }
-
-  // time_zone - computed: true, optional: false, required: false
-  public get timeZone() {
-    return this.getStringAttribute('time_zone');
-  }
+  return dataAwsccInspectorv2CisScanConfigurationScheduleDailyStartTimeToHclTerraform(struct);
 }
 export interface DataAwsccInspectorv2CisScanConfigurationScheduleMonthly {
 }
@@ -250,7 +201,7 @@ export class DataAwsccInspectorv2CisScanConfigurationScheduleMonthlyOutputRefere
   }
 
   // start_time - computed: true, optional: false, required: false
-  private _startTime = new DataAwsccInspectorv2CisScanConfigurationScheduleMonthlyStartTimeOutputReference(this, "start_time");
+  private _startTime = new DataAwsccInspectorv2CisScanConfigurationScheduleDailyStartTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -259,60 +210,11 @@ export interface DataAwsccInspectorv2CisScanConfigurationScheduleWeeklyStartTime
 }
 
 export function dataAwsccInspectorv2CisScanConfigurationScheduleWeeklyStartTimeToTerraform(struct?: DataAwsccInspectorv2CisScanConfigurationScheduleWeeklyStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccInspectorv2CisScanConfigurationScheduleDailyStartTimeToTerraform(struct);
 }
-
 
 export function dataAwsccInspectorv2CisScanConfigurationScheduleWeeklyStartTimeToHclTerraform(struct?: DataAwsccInspectorv2CisScanConfigurationScheduleWeeklyStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccInspectorv2CisScanConfigurationScheduleWeeklyStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccInspectorv2CisScanConfigurationScheduleWeeklyStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccInspectorv2CisScanConfigurationScheduleWeeklyStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // time_of_day - computed: true, optional: false, required: false
-  public get timeOfDay() {
-    return this.getStringAttribute('time_of_day');
-  }
-
-  // time_zone - computed: true, optional: false, required: false
-  public get timeZone() {
-    return this.getStringAttribute('time_zone');
-  }
+  return dataAwsccInspectorv2CisScanConfigurationScheduleDailyStartTimeToHclTerraform(struct);
 }
 export interface DataAwsccInspectorv2CisScanConfigurationScheduleWeekly {
 }
@@ -369,7 +271,7 @@ export class DataAwsccInspectorv2CisScanConfigurationScheduleWeeklyOutputReferen
   }
 
   // start_time - computed: true, optional: false, required: false
-  private _startTime = new DataAwsccInspectorv2CisScanConfigurationScheduleWeeklyStartTimeOutputReference(this, "start_time");
+  private _startTime = new DataAwsccInspectorv2CisScanConfigurationScheduleDailyStartTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }

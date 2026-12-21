@@ -26,129 +26,21 @@ export interface DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLev
 }
 
 export function dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFiveToTerraform(struct?: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFive): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFiveToHclTerraform(struct?: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFive): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFiveOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFive | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFive | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // hierarchy_level_arn - computed: true, optional: false, required: false
-  public get hierarchyLevelArn() {
-    return this.getStringAttribute('hierarchy_level_arn');
-  }
-
-  // hierarchy_level_id - computed: true, optional: false, required: false
-  public get hierarchyLevelId() {
-    return this.getStringAttribute('hierarchy_level_id');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFour {
 }
 
 export function dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFourToTerraform(struct?: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFour): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFourToHclTerraform(struct?: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFour): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFourOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFour | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFour | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // hierarchy_level_arn - computed: true, optional: false, required: false
-  public get hierarchyLevelArn() {
-    return this.getStringAttribute('hierarchy_level_arn');
-  }
-
-  // hierarchy_level_id - computed: true, optional: false, required: false
-  public get hierarchyLevelId() {
-    return this.getStringAttribute('hierarchy_level_id');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOne {
 }
@@ -218,129 +110,21 @@ export interface DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLev
 }
 
 export function dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelThreeToTerraform(struct?: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelThree): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelThreeToHclTerraform(struct?: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelThree): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelThreeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelThree | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelThree | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // hierarchy_level_arn - computed: true, optional: false, required: false
-  public get hierarchyLevelArn() {
-    return this.getStringAttribute('hierarchy_level_arn');
-  }
-
-  // hierarchy_level_id - computed: true, optional: false, required: false
-  public get hierarchyLevelId() {
-    return this.getStringAttribute('hierarchy_level_id');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelTwo {
 }
 
 export function dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelTwoToTerraform(struct?: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelTwo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelTwoToHclTerraform(struct?: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelTwo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelTwoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelTwo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelTwo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // hierarchy_level_arn - computed: true, optional: false, required: false
-  public get hierarchyLevelArn() {
-    return this.getStringAttribute('hierarchy_level_arn');
-  }
-
-  // hierarchy_level_id - computed: true, optional: false, required: false
-  public get hierarchyLevelId() {
-    return this.getStringAttribute('hierarchy_level_id');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface DataAwsccConnectUserHierarchyStructureUserHierarchyStructure {
 }
@@ -392,13 +176,13 @@ export class DataAwsccConnectUserHierarchyStructureUserHierarchyStructureOutputR
   }
 
   // level_five - computed: true, optional: false, required: false
-  private _levelFive = new DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFiveOutputReference(this, "level_five");
+  private _levelFive = new DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference(this, "level_five");
   public get levelFive() {
     return this._levelFive;
   }
 
   // level_four - computed: true, optional: false, required: false
-  private _levelFour = new DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelFourOutputReference(this, "level_four");
+  private _levelFour = new DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference(this, "level_four");
   public get levelFour() {
     return this._levelFour;
   }
@@ -410,13 +194,13 @@ export class DataAwsccConnectUserHierarchyStructureUserHierarchyStructureOutputR
   }
 
   // level_three - computed: true, optional: false, required: false
-  private _levelThree = new DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelThreeOutputReference(this, "level_three");
+  private _levelThree = new DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference(this, "level_three");
   public get levelThree() {
     return this._levelThree;
   }
 
   // level_two - computed: true, optional: false, required: false
-  private _levelTwo = new DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelTwoOutputReference(this, "level_two");
+  private _levelTwo = new DataAwsccConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference(this, "level_two");
   public get levelTwo() {
     return this._levelTwo;
   }

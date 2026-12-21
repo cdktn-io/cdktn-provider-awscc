@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobQueues.DataAwsccBatchJobQueues.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchjobqueues"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchjobqueues"
 
 dataawsccbatchjobqueues.NewDataAwsccBatchJobQueues(scope Construct, id *string, config DataAwsccBatchJobQueuesConfig) DataAwsccBatchJobQueues
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccBatchJobQueues.DataAwsccBatchJobQueues.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchjobqueues"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchjobqueues"
 
 dataawsccbatchjobqueues.DataAwsccBatchJobQueues_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccBatchJobQueues.DataAwsccBatchJobQueues.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchjobqueues"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchjobqueues"
 
 dataawsccbatchjobqueues.DataAwsccBatchJobQueues_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccbatchjobqueues.DataAwsccBatchJobQueues_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccBatchJobQueues.DataAwsccBatchJobQueues.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchjobqueues"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchjobqueues"
 
 dataawsccbatchjobqueues.DataAwsccBatchJobQueues_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccbatchjobqueues.DataAwsccBatchJobQueues_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccBatchJobQueues.DataAwsccBatchJobQueues.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchjobqueues"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchjobqueues"
 
 dataawsccbatchjobqueues.DataAwsccBatchJobQueues_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccBatchJobQueues.DataAwsccBatchJobQueuesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccbatchjobqueues"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/batch/v3/dataawsccbatchjobqueues"
 
 &dataawsccbatchjobqueues.DataAwsccBatchJobQueuesConfig {
 	Connection: interface{},

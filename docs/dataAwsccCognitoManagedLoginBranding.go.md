@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoManagedLoginBranding.DataAwsccCognitoManagedLoginBranding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitomanagedloginbranding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitomanagedloginbranding"
 
 dataawscccognitomanagedloginbranding.NewDataAwsccCognitoManagedLoginBranding(scope Construct, id *string, config DataAwsccCognitoManagedLoginBrandingConfig) DataAwsccCognitoManagedLoginBranding
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCognitoManagedLoginBranding.DataAwsccCognitoManagedLoginBranding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitomanagedloginbranding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitomanagedloginbranding"
 
 dataawscccognitomanagedloginbranding.DataAwsccCognitoManagedLoginBranding_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCognitoManagedLoginBranding.DataAwsccCognitoManagedLoginBranding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitomanagedloginbranding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitomanagedloginbranding"
 
 dataawscccognitomanagedloginbranding.DataAwsccCognitoManagedLoginBranding_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccognitomanagedloginbranding.DataAwsccCognitoManagedLoginBranding_IsTerr
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCognitoManagedLoginBranding.DataAwsccCognitoManagedLoginBranding.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitomanagedloginbranding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitomanagedloginbranding"
 
 dataawscccognitomanagedloginbranding.DataAwsccCognitoManagedLoginBranding_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccognitomanagedloginbranding.DataAwsccCognitoManagedLoginBranding_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCognitoManagedLoginBranding.DataAwsccCognitoManagedLoginBranding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitomanagedloginbranding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitomanagedloginbranding"
 
 dataawscccognitomanagedloginbranding.DataAwsccCognitoManagedLoginBranding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoManagedLoginBranding.DataAwsccCognitoManagedLoginBrandingAssets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitomanagedloginbranding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitomanagedloginbranding"
 
 &dataawscccognitomanagedloginbranding.DataAwsccCognitoManagedLoginBrandingAssets {
 
@@ -712,7 +712,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitoman
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoManagedLoginBranding.DataAwsccCognitoManagedLoginBrandingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitomanagedloginbranding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitomanagedloginbranding"
 
 &dataawscccognitomanagedloginbranding.DataAwsccCognitoManagedLoginBrandingConfig {
 	Connection: interface{},
@@ -835,7 +835,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoManagedLoginBranding.DataAwsccCognitoManagedLoginBrandingAssetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitomanagedloginbranding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitomanagedloginbranding"
 
 dataawscccognitomanagedloginbranding.NewDataAwsccCognitoManagedLoginBrandingAssetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccCognitoManagedLoginBrandingAssetsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoManagedLoginBranding.DataAwsccCognitoManagedLoginBrandingAssetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitomanagedloginbranding"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitomanagedloginbranding"
 
 dataawscccognitomanagedloginbranding.NewDataAwsccCognitoManagedLoginBrandingAssetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccCognitoManagedLoginBrandingAssetsOutputReference
 ```

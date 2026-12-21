@@ -259,111 +259,11 @@ export interface NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSets {
 }
 
 export function networkfirewallRuleGroupRuleGroupRuleVariablesContextSetsToTerraform(struct?: NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSets | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    definition: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.definition),
-  }
+  return networkfirewallRuleGroupRuleGroupRuleVariablesIpSetsToTerraform(struct);
 }
-
 
 export function networkfirewallRuleGroupRuleGroupRuleVariablesContextSetsToHclTerraform(struct?: NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSets | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    definition: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.definition),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectKey the key of this item in the map
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
-    super(terraformResource, terraformAttribute, false, complexObjectKey);
-  }
-
-  public get internalValue(): NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSets | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._definition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.definition = this._definition;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSets | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._definition = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._definition = value.definition;
-    }
-  }
-
-  // definition - computed: true, optional: true, required: false
-  private _definition?: string[]; 
-  public get definition() {
-    return this.getListAttribute('definition');
-  }
-  public set definition(value: string[]) {
-    this._definition = value;
-  }
-  public resetDefinition() {
-    this._definition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get definitionInput() {
-    return this._definition;
-  }
-}
-
-export class NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSetsMap extends cdktn.ComplexMap {
-  public internalValue? : { [key: string]: NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSets } | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute);
-  }
-
-  /**
-  * @param key the key of the item to return
-  */
-  public get(key: string): NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSetsOutputReference {
-    return new NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSetsOutputReference(this.terraformResource, this.terraformAttribute, key);
-  }
+  return networkfirewallRuleGroupRuleGroupRuleVariablesIpSetsToHclTerraform(struct);
 }
 export interface NetworkfirewallRuleGroupRuleGroupRuleVariablesIpSets {
   /**
@@ -487,111 +387,11 @@ export interface NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSets {
 }
 
 export function networkfirewallRuleGroupRuleGroupRuleVariablesPortSetsToTerraform(struct?: NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSets | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    definition: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.definition),
-  }
+  return networkfirewallRuleGroupRuleGroupRuleVariablesIpSetsToTerraform(struct);
 }
-
 
 export function networkfirewallRuleGroupRuleGroupRuleVariablesPortSetsToHclTerraform(struct?: NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSets | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    definition: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.definition),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectKey the key of this item in the map
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
-    super(terraformResource, terraformAttribute, false, complexObjectKey);
-  }
-
-  public get internalValue(): NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSets | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._definition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.definition = this._definition;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSets | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._definition = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._definition = value.definition;
-    }
-  }
-
-  // definition - computed: true, optional: true, required: false
-  private _definition?: string[]; 
-  public get definition() {
-    return this.getListAttribute('definition');
-  }
-  public set definition(value: string[]) {
-    this._definition = value;
-  }
-  public resetDefinition() {
-    this._definition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get definitionInput() {
-    return this._definition;
-  }
-}
-
-export class NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSetsMap extends cdktn.ComplexMap {
-  public internalValue? : { [key: string]: NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSets } | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute);
-  }
-
-  /**
-  * @param key the key of the item to return
-  */
-  public get(key: string): NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSetsOutputReference {
-    return new NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSetsOutputReference(this.terraformResource, this.terraformAttribute, key);
-  }
+  return networkfirewallRuleGroupRuleGroupRuleVariablesIpSetsToHclTerraform(struct);
 }
 export interface NetworkfirewallRuleGroupRuleGroupRuleVariables {
   /**
@@ -614,9 +414,9 @@ export function networkfirewallRuleGroupRuleGroupRuleVariablesToTerraform(struct
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    context_sets: cdktn.hashMapper(networkfirewallRuleGroupRuleGroupRuleVariablesContextSetsToTerraform)(struct!.contextSets),
+    context_sets: cdktn.hashMapper(networkfirewallRuleGroupRuleGroupRuleVariablesIpSetsToTerraform)(struct!.contextSets),
     ip_sets: cdktn.hashMapper(networkfirewallRuleGroupRuleGroupRuleVariablesIpSetsToTerraform)(struct!.ipSets),
-    port_sets: cdktn.hashMapper(networkfirewallRuleGroupRuleGroupRuleVariablesPortSetsToTerraform)(struct!.portSets),
+    port_sets: cdktn.hashMapper(networkfirewallRuleGroupRuleGroupRuleVariablesIpSetsToTerraform)(struct!.portSets),
   }
 }
 
@@ -628,10 +428,10 @@ export function networkfirewallRuleGroupRuleGroupRuleVariablesToHclTerraform(str
   }
   const attrs = {
     context_sets: {
-      value: cdktn.hashMapperHcl(networkfirewallRuleGroupRuleGroupRuleVariablesContextSetsToHclTerraform)(struct!.contextSets),
+      value: cdktn.hashMapperHcl(networkfirewallRuleGroupRuleGroupRuleVariablesIpSetsToHclTerraform)(struct!.contextSets),
       isBlock: true,
       type: "map",
-      storageClassType: "NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSetsMap",
+      storageClassType: "NetworkfirewallRuleGroupRuleGroupRuleVariablesIpSetsMap",
     },
     ip_sets: {
       value: cdktn.hashMapperHcl(networkfirewallRuleGroupRuleGroupRuleVariablesIpSetsToHclTerraform)(struct!.ipSets),
@@ -640,10 +440,10 @@ export function networkfirewallRuleGroupRuleGroupRuleVariablesToHclTerraform(str
       storageClassType: "NetworkfirewallRuleGroupRuleGroupRuleVariablesIpSetsMap",
     },
     port_sets: {
-      value: cdktn.hashMapperHcl(networkfirewallRuleGroupRuleGroupRuleVariablesPortSetsToHclTerraform)(struct!.portSets),
+      value: cdktn.hashMapperHcl(networkfirewallRuleGroupRuleGroupRuleVariablesIpSetsToHclTerraform)(struct!.portSets),
       isBlock: true,
       type: "map",
-      storageClassType: "NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSetsMap",
+      storageClassType: "NetworkfirewallRuleGroupRuleGroupRuleVariablesIpSetsMap",
     },
   };
 
@@ -706,7 +506,7 @@ export class NetworkfirewallRuleGroupRuleGroupRuleVariablesOutputReference exten
   }
 
   // context_sets - computed: true, optional: true, required: false
-  private _contextSets = new NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSetsMap(this, "context_sets");
+  private _contextSets = new NetworkfirewallRuleGroupRuleGroupRuleVariablesIpSetsMap(this, "context_sets");
   public get contextSets() {
     return this._contextSets;
   }
@@ -717,7 +517,7 @@ export class NetworkfirewallRuleGroupRuleGroupRuleVariablesOutputReference exten
     this._contextSets.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get contextSetsInput() {
+  public get contextSetsInput(): { [key: string]: NetworkfirewallRuleGroupRuleGroupRuleVariablesContextSets } | cdktn.IResolvable | undefined {
     return this._contextSets.internalValue;
   }
 
@@ -738,7 +538,7 @@ export class NetworkfirewallRuleGroupRuleGroupRuleVariablesOutputReference exten
   }
 
   // port_sets - computed: true, optional: true, required: false
-  private _portSets = new NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSetsMap(this, "port_sets");
+  private _portSets = new NetworkfirewallRuleGroupRuleGroupRuleVariablesIpSetsMap(this, "port_sets");
   public get portSets() {
     return this._portSets;
   }
@@ -749,7 +549,7 @@ export class NetworkfirewallRuleGroupRuleGroupRuleVariablesOutputReference exten
     this._portSets.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get portSetsInput() {
+  public get portSetsInput(): { [key: string]: NetworkfirewallRuleGroupRuleGroupRuleVariablesPortSets } | cdktn.IResolvable | undefined {
     return this._portSets.internalValue;
   }
 }
@@ -1968,142 +1768,11 @@ export interface NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCu
 }
 
 export function networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPortsToTerraform(struct?: NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPorts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from_port: cdktn.numberToTerraform(struct!.fromPort),
-    to_port: cdktn.numberToTerraform(struct!.toPort),
-  }
+  return networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcePortsToTerraform(struct);
 }
-
 
 export function networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPortsToHclTerraform(struct?: NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPorts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from_port: {
-      value: cdktn.numberToHclTerraform(struct!.fromPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    to_port: {
-      value: cdktn.numberToHclTerraform(struct!.toPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPortsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPorts | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fromPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromPort = this._fromPort;
-    }
-    if (this._toPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toPort = this._toPort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPorts | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fromPort = undefined;
-      this._toPort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fromPort = value.fromPort;
-      this._toPort = value.toPort;
-    }
-  }
-
-  // from_port - computed: true, optional: true, required: false
-  private _fromPort?: number; 
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-  public set fromPort(value: number) {
-    this._fromPort = value;
-  }
-  public resetFromPort() {
-    this._fromPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromPortInput() {
-    return this._fromPort;
-  }
-
-  // to_port - computed: true, optional: true, required: false
-  private _toPort?: number; 
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-  public set toPort(value: number) {
-    this._toPort = value;
-  }
-  public resetToPort() {
-    this._toPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toPortInput() {
-    return this._toPort;
-  }
-}
-
-export class NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPortsList extends cdktn.ComplexList {
-  public internalValue? : NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPorts[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPortsOutputReference {
-    return new NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPortsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcePortsToHclTerraform(struct);
 }
 export interface NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinations {
   /**
@@ -2113,113 +1782,11 @@ export interface NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCu
 }
 
 export function networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationsToTerraform(struct?: NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_definition: cdktn.stringToTerraform(struct!.addressDefinition),
-  }
+  return networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcesToTerraform(struct);
 }
-
 
 export function networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationsToHclTerraform(struct?: NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_definition: {
-      value: cdktn.stringToHclTerraform(struct!.addressDefinition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._addressDefinition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressDefinition = this._addressDefinition;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._addressDefinition = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._addressDefinition = value.addressDefinition;
-    }
-  }
-
-  // address_definition - computed: true, optional: true, required: false
-  private _addressDefinition?: string; 
-  public get addressDefinition() {
-    return this.getStringAttribute('address_definition');
-  }
-  public set addressDefinition(value: string) {
-    this._addressDefinition = value;
-  }
-  public resetAddressDefinition() {
-    this._addressDefinition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressDefinitionInput() {
-    return this._addressDefinition;
-  }
-}
-
-export class NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationsList extends cdktn.ComplexList {
-  public internalValue? : NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationsOutputReference {
-    return new NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcesToHclTerraform(struct);
 }
 export interface NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcePorts {
   /**
@@ -2668,8 +2235,8 @@ export function networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCus
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    destination_ports: cdktn.listMapper(networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPortsToTerraform, false)(struct!.destinationPorts),
-    destinations: cdktn.listMapper(networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationsToTerraform, false)(struct!.destinations),
+    destination_ports: cdktn.listMapper(networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcePortsToTerraform, false)(struct!.destinationPorts),
+    destinations: cdktn.listMapper(networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcesToTerraform, false)(struct!.destinations),
     protocols: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.protocols),
     source_ports: cdktn.listMapper(networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcePortsToTerraform, false)(struct!.sourcePorts),
     sources: cdktn.listMapper(networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcesToTerraform, false)(struct!.sources),
@@ -2685,16 +2252,16 @@ export function networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCus
   }
   const attrs = {
     destination_ports: {
-      value: cdktn.listMapperHcl(networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPortsToHclTerraform, false)(struct!.destinationPorts),
+      value: cdktn.listMapperHcl(networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcePortsToHclTerraform, false)(struct!.destinationPorts),
       isBlock: true,
       type: "list",
-      storageClassType: "NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPortsList",
+      storageClassType: "NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcePortsList",
     },
     destinations: {
-      value: cdktn.listMapperHcl(networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationsToHclTerraform, false)(struct!.destinations),
+      value: cdktn.listMapperHcl(networkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcesToHclTerraform, false)(struct!.destinations),
       isBlock: true,
       type: "list",
-      storageClassType: "NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationsList",
+      storageClassType: "NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcesList",
     },
     protocols: {
       value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.protocols),
@@ -2799,7 +2366,7 @@ export class NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustom
   }
 
   // destination_ports - computed: true, optional: true, required: false
-  private _destinationPorts = new NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPortsList(this, "destination_ports", false);
+  private _destinationPorts = new NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcePortsList(this, "destination_ports", false);
   public get destinationPorts() {
     return this._destinationPorts;
   }
@@ -2810,12 +2377,12 @@ export class NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustom
     this._destinationPorts.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationPortsInput() {
+  public get destinationPortsInput(): NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationPorts[] | cdktn.IResolvable | undefined {
     return this._destinationPorts.internalValue;
   }
 
   // destinations - computed: true, optional: true, required: false
-  private _destinations = new NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinationsList(this, "destinations", false);
+  private _destinations = new NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesSourcesList(this, "destinations", false);
   public get destinations() {
     return this._destinations;
   }
@@ -2826,7 +2393,7 @@ export class NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustom
     this._destinations.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationsInput() {
+  public get destinationsInput(): NetworkfirewallRuleGroupRuleGroupRulesSourceStatelessRulesAndCustomActionsStatelessRulesRuleDefinitionMatchAttributesDestinations[] | cdktn.IResolvable | undefined {
     return this._destinations.internalValue;
   }
 

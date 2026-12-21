@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 bedrockintelligentpromptrouter.NewBedrockIntelligentPromptRouter(scope Construct, id *string, config BedrockIntelligentPromptRouterConfig) BedrockIntelligentPromptRouter
 ```
@@ -501,7 +501,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouter.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 bedrockintelligentpromptrouter.BedrockIntelligentPromptRouter_IsConstruct(x interface{}) *bool
 ```
@@ -533,7 +533,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouter.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 bedrockintelligentpromptrouter.BedrockIntelligentPromptRouter_IsTerraformElement(x interface{}) *bool
 ```
@@ -547,7 +547,7 @@ bedrockintelligentpromptrouter.BedrockIntelligentPromptRouter_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouter.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 bedrockintelligentpromptrouter.BedrockIntelligentPromptRouter_IsTerraformResource(x interface{}) *bool
 ```
@@ -561,7 +561,7 @@ bedrockintelligentpromptrouter.BedrockIntelligentPromptRouter_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouter.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 bedrockintelligentpromptrouter.BedrockIntelligentPromptRouter_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -988,7 +988,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 &bedrockintelligentpromptrouter.BedrockIntelligentPromptRouterConfig {
 	Connection: interface{},
@@ -998,10 +998,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentp
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	FallbackModel: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterFallbackModel,
+	FallbackModel: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterFallbackModel,
 	Models: interface{},
 	PromptRouterName: *string,
-	RoutingCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterRoutingCriteria,
+	RoutingCriteria: github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterRoutingCriteria,
 	Description: *string,
 	Tags: interface{},
 }
@@ -1186,7 +1186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterFallbackModel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 &bedrockintelligentpromptrouter.BedrockIntelligentPromptRouterFallbackModel {
 	ModelArn: *string,
@@ -1220,7 +1220,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterModels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 &bedrockintelligentpromptrouter.BedrockIntelligentPromptRouterModels {
 	ModelArn: *string,
@@ -1254,7 +1254,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterRoutingCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 &bedrockintelligentpromptrouter.BedrockIntelligentPromptRouterRoutingCriteria {
 	ResponseQualityDifference: *f64,
@@ -1286,7 +1286,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 &bedrockintelligentpromptrouter.BedrockIntelligentPromptRouterTags {
 	Key: *string,
@@ -1338,7 +1338,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterFallbackModelOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 bedrockintelligentpromptrouter.NewBedrockIntelligentPromptRouterFallbackModelOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockIntelligentPromptRouterFallbackModelOutputReference
 ```
@@ -1609,7 +1609,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterModelsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 bedrockintelligentpromptrouter.NewBedrockIntelligentPromptRouterModelsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockIntelligentPromptRouterModelsList
 ```
@@ -1769,7 +1769,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterModelsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 bedrockintelligentpromptrouter.NewBedrockIntelligentPromptRouterModelsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockIntelligentPromptRouterModelsOutputReference
 ```
@@ -2058,7 +2058,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterRoutingCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 bedrockintelligentpromptrouter.NewBedrockIntelligentPromptRouterRoutingCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) BedrockIntelligentPromptRouterRoutingCriteriaOutputReference
 ```
@@ -2329,7 +2329,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 bedrockintelligentpromptrouter.NewBedrockIntelligentPromptRouterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BedrockIntelligentPromptRouterTagsList
 ```
@@ -2489,7 +2489,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockIntelligentPromptRouter.BedrockIntelligentPromptRouterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/bedrockintelligentpromptrouter"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/bedrock/v3/bedrockintelligentpromptrouter"
 
 bedrockintelligentpromptrouter.NewBedrockIntelligentPromptRouterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BedrockIntelligentPromptRouterTagsOutputReference
 ```

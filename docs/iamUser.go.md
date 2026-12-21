@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamUser.IamUser.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 iamuser.NewIamUser(scope Construct, id *string, config IamUserConfig) IamUser
 ```
@@ -530,7 +530,7 @@ func ResetUserName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.iamUser.IamUser.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 iamuser.IamUser_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.iamUser.IamUser.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 iamuser.IamUser_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ iamuser.IamUser_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.iamUser.IamUser.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 iamuser.IamUser_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ iamuser.IamUser_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.iamUser.IamUser.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 iamuser.IamUser_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1017,7 +1017,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iamUser.IamUserConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 &iamuser.IamUserConfig {
 	Connection: interface{},
@@ -1028,7 +1028,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Groups: *[]*string,
-	LoginProfile: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.iamUser.IamUserLoginProfile,
+	LoginProfile: github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3.iamUser.IamUserLoginProfile,
 	ManagedPolicyArns: *[]*string,
 	Path: *string,
 	PermissionsBoundary: *string,
@@ -1273,7 +1273,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iamUser.IamUserLoginProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 &iamuser.IamUserLoginProfile {
 	Password: *string,
@@ -1323,7 +1323,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iamUser.IamUserPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 &iamuser.IamUserPolicies {
 	PolicyDocument: *string,
@@ -1373,7 +1373,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.iamUser.IamUserTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 &iamuser.IamUserTags {
 	Key: *string,
@@ -1429,7 +1429,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamUser.IamUserLoginProfileOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 iamuser.NewIamUserLoginProfileOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IamUserLoginProfileOutputReference
 ```
@@ -1736,7 +1736,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamUser.IamUserPoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 iamuser.NewIamUserPoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IamUserPoliciesList
 ```
@@ -1896,7 +1896,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamUser.IamUserPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 iamuser.NewIamUserPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IamUserPoliciesOutputReference
 ```
@@ -2221,7 +2221,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamUser.IamUserTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 iamuser.NewIamUserTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IamUserTagsList
 ```
@@ -2381,7 +2381,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamUser.IamUserTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/iamuser"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iam/v3/iamuser"
 
 iamuser.NewIamUserTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IamUserTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterface.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterface(scope Construct, id *string, config Ec2NetworkInterfaceConfig) Ec2NetworkInterface
 ```
@@ -632,7 +632,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterface.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.Ec2NetworkInterface_IsConstruct(x interface{}) *bool
 ```
@@ -664,7 +664,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterface.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.Ec2NetworkInterface_IsTerraformElement(x interface{}) *bool
 ```
@@ -678,7 +678,7 @@ ec2networkinterface.Ec2NetworkInterface_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterface.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.Ec2NetworkInterface_IsTerraformResource(x interface{}) *bool
 ```
@@ -692,7 +692,7 @@ ec2networkinterface.Ec2NetworkInterface_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterface.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.Ec2NetworkInterface_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1394,7 +1394,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 &ec2networkinterface.Ec2NetworkInterfaceConfig {
 	Connection: interface{},
@@ -1405,7 +1405,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	SubnetId: *string,
-	ConnectionTrackingSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2NetworkInterface.Ec2NetworkInterfaceConnectionTrackingSpecification,
+	ConnectionTrackingSpecification: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2NetworkInterface.Ec2NetworkInterfaceConnectionTrackingSpecification,
 	Description: *string,
 	EnablePrimaryIpv6: interface{},
 	GroupSet: *[]*string,
@@ -1802,7 +1802,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceConnectionTrackingSpecification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 &ec2networkinterface.Ec2NetworkInterfaceConnectionTrackingSpecification {
 	TcpEstablishedTimeout: *f64,
@@ -1862,7 +1862,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceIpv4Prefixes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 &ec2networkinterface.Ec2NetworkInterfaceIpv4Prefixes {
 	Ipv4Prefix: *string,
@@ -1894,7 +1894,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceIpv6Addresses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 &ec2networkinterface.Ec2NetworkInterfaceIpv6Addresses {
 	Ipv6Address: *string,
@@ -1926,7 +1926,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceIpv6Prefixes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 &ec2networkinterface.Ec2NetworkInterfaceIpv6Prefixes {
 	Ipv6Prefix: *string,
@@ -1958,7 +1958,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfacePrivateIpAddresses.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 &ec2networkinterface.Ec2NetworkInterfacePrivateIpAddresses {
 	Primary: interface{},
@@ -2004,7 +2004,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfacePublicIpDnsNameOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 &ec2networkinterface.Ec2NetworkInterfacePublicIpDnsNameOptions {
 
@@ -2017,7 +2017,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 &ec2networkinterface.Ec2NetworkInterfaceTags {
 	Key: *string,
@@ -2065,7 +2065,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceConnectionTrackingSpecificationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfaceConnectionTrackingSpecificationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2NetworkInterfaceConnectionTrackingSpecificationOutputReference
 ```
@@ -2401,7 +2401,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceIpv4PrefixesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfaceIpv4PrefixesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2NetworkInterfaceIpv4PrefixesList
 ```
@@ -2561,7 +2561,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceIpv4PrefixesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfaceIpv4PrefixesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2NetworkInterfaceIpv4PrefixesOutputReference
 ```
@@ -2857,7 +2857,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceIpv6AddressesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfaceIpv6AddressesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2NetworkInterfaceIpv6AddressesList
 ```
@@ -3017,7 +3017,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceIpv6AddressesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfaceIpv6AddressesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2NetworkInterfaceIpv6AddressesOutputReference
 ```
@@ -3313,7 +3313,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceIpv6PrefixesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfaceIpv6PrefixesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2NetworkInterfaceIpv6PrefixesList
 ```
@@ -3473,7 +3473,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceIpv6PrefixesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfaceIpv6PrefixesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2NetworkInterfaceIpv6PrefixesOutputReference
 ```
@@ -3769,7 +3769,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfacePrivateIpAddressesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfacePrivateIpAddressesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2NetworkInterfacePrivateIpAddressesList
 ```
@@ -3929,7 +3929,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfacePrivateIpAddressesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfacePrivateIpAddressesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2NetworkInterfacePrivateIpAddressesOutputReference
 ```
@@ -4254,7 +4254,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfacePublicIpDnsNameOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfacePublicIpDnsNameOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2NetworkInterfacePublicIpDnsNameOptionsOutputReference
 ```
@@ -4547,7 +4547,7 @@ func InternalValue() Ec2NetworkInterfacePublicIpDnsNameOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Ec2NetworkInterfaceTagsList
 ```
@@ -4707,7 +4707,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkInterface.Ec2NetworkInterfaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkinterface"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkinterface"
 
 ec2networkinterface.NewEc2NetworkInterfaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Ec2NetworkInterfaceTagsOutputReference
 ```

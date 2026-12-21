@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolControlPanels.DataAwsccRoute53RecoverycontrolControlPanels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcontrolpanels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcontrolpanels"
 
 dataawsccroute53recoverycontrolcontrolpanels.NewDataAwsccRoute53RecoverycontrolControlPanels(scope Construct, id *string, config DataAwsccRoute53RecoverycontrolControlPanelsConfig) DataAwsccRoute53RecoverycontrolControlPanels
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolControlPanels.DataAwsccRoute53RecoverycontrolControlPanels.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcontrolpanels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcontrolpanels"
 
 dataawsccroute53recoverycontrolcontrolpanels.DataAwsccRoute53RecoverycontrolControlPanels_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolControlPanels.DataAwsccRoute53RecoverycontrolControlPanels.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcontrolpanels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcontrolpanels"
 
 dataawsccroute53recoverycontrolcontrolpanels.DataAwsccRoute53RecoverycontrolControlPanels_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53recoverycontrolcontrolpanels.DataAwsccRoute53RecoverycontrolCont
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolControlPanels.DataAwsccRoute53RecoverycontrolControlPanels.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcontrolpanels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcontrolpanels"
 
 dataawsccroute53recoverycontrolcontrolpanels.DataAwsccRoute53RecoverycontrolControlPanels_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53recoverycontrolcontrolpanels.DataAwsccRoute53RecoverycontrolCont
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolControlPanels.DataAwsccRoute53RecoverycontrolControlPanels.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcontrolpanels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcontrolpanels"
 
 dataawsccroute53recoverycontrolcontrolpanels.DataAwsccRoute53RecoverycontrolControlPanels_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53RecoverycontrolControlPanels.DataAwsccRoute53RecoverycontrolControlPanelsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoverycontrolcontrolpanels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoverycontrol/v3/dataawsccroute53recoverycontrolcontrolpanels"
 
 &dataawsccroute53recoverycontrolcontrolpanels.DataAwsccRoute53RecoverycontrolControlPanelsConfig {
 	Connection: interface{},

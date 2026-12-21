@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfiles.DataAwsccWellarchitectedAgentOrganizationalProfiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentorganizationalprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentorganizationalprofiles"
 
 dataawsccwellarchitectedagentorganizationalprofiles.NewDataAwsccWellarchitectedAgentOrganizationalProfiles(scope Construct, id *string, config DataAwsccWellarchitectedAgentOrganizationalProfilesConfig) DataAwsccWellarchitectedAgentOrganizationalProfiles
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfiles.DataAwsccWellarchitectedAgentOrganizationalProfiles.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentorganizationalprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentorganizationalprofiles"
 
 dataawsccwellarchitectedagentorganizationalprofiles.DataAwsccWellarchitectedAgentOrganizationalProfiles_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfiles.DataAwsccWellarchitectedAgentOrganizationalProfiles.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentorganizationalprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentorganizationalprofiles"
 
 dataawsccwellarchitectedagentorganizationalprofiles.DataAwsccWellarchitectedAgentOrganizationalProfiles_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccwellarchitectedagentorganizationalprofiles.DataAwsccWellarchitectedAgen
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfiles.DataAwsccWellarchitectedAgentOrganizationalProfiles.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentorganizationalprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentorganizationalprofiles"
 
 dataawsccwellarchitectedagentorganizationalprofiles.DataAwsccWellarchitectedAgentOrganizationalProfiles_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccwellarchitectedagentorganizationalprofiles.DataAwsccWellarchitectedAgen
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfiles.DataAwsccWellarchitectedAgentOrganizationalProfiles.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentorganizationalprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentorganizationalprofiles"
 
 dataawsccwellarchitectedagentorganizationalprofiles.DataAwsccWellarchitectedAgentOrganizationalProfiles_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfiles.DataAwsccWellarchitectedAgentOrganizationalProfilesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwellarchitectedagentorganizationalprofiles"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/dataawsccwellarchitectedagentorganizationalprofiles"
 
 &dataawsccwellarchitectedagentorganizationalprofiles.DataAwsccWellarchitectedAgentOrganizationalProfilesConfig {
 	Connection: interface{},

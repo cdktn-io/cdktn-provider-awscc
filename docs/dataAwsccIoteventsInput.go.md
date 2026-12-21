@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInput.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 dataawsccioteventsinput.NewDataAwsccIoteventsInput(scope Construct, id *string, config DataAwsccIoteventsInputConfig) DataAwsccIoteventsInput
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInput.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 dataawsccioteventsinput.DataAwsccIoteventsInput_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInput.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 dataawsccioteventsinput.DataAwsccIoteventsInput_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccioteventsinput.DataAwsccIoteventsInput_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInput.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 dataawsccioteventsinput.DataAwsccIoteventsInput_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccioteventsinput.DataAwsccIoteventsInput_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInput.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 dataawsccioteventsinput.DataAwsccIoteventsInput_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 &dataawsccioteventsinput.DataAwsccIoteventsInputConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputInputDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 &dataawsccioteventsinput.DataAwsccIoteventsInputInputDefinition {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputInputDefinitionAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 &dataawsccioteventsinput.DataAwsccIoteventsInputInputDefinitionAttributes {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 &dataawsccioteventsinput.DataAwsccIoteventsInputTags {
 
@@ -828,7 +828,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputInputDefinitionAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 dataawsccioteventsinput.NewDataAwsccIoteventsInputInputDefinitionAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIoteventsInputInputDefinitionAttributesList
 ```
@@ -977,7 +977,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputInputDefinitionAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 dataawsccioteventsinput.NewDataAwsccIoteventsInputInputDefinitionAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIoteventsInputInputDefinitionAttributesOutputReference
 ```
@@ -1255,7 +1255,7 @@ func InternalValue() DataAwsccIoteventsInputInputDefinitionAttributes
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputInputDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 dataawsccioteventsinput.NewDataAwsccIoteventsInputInputDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccIoteventsInputInputDefinitionOutputReference
 ```
@@ -1515,7 +1515,7 @@ func InternalValue() DataAwsccIoteventsInputInputDefinition
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 dataawsccioteventsinput.NewDataAwsccIoteventsInputTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIoteventsInputTagsList
 ```
@@ -1664,7 +1664,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccioteventsinput"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iotevents/v3/dataawsccioteventsinput"
 
 dataawsccioteventsinput.NewDataAwsccIoteventsInputTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIoteventsInputTagsOutputReference
 ```

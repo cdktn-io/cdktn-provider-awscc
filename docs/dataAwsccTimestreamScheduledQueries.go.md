@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamScheduledQueries.DataAwsccTimestreamScheduledQueries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamscheduledqueries"
 
 dataawscctimestreamscheduledqueries.NewDataAwsccTimestreamScheduledQueries(scope Construct, id *string, config DataAwsccTimestreamScheduledQueriesConfig) DataAwsccTimestreamScheduledQueries
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccTimestreamScheduledQueries.DataAwsccTimestreamScheduledQueries.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamscheduledqueries"
 
 dataawscctimestreamscheduledqueries.DataAwsccTimestreamScheduledQueries_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccTimestreamScheduledQueries.DataAwsccTimestreamScheduledQueries.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamscheduledqueries"
 
 dataawscctimestreamscheduledqueries.DataAwsccTimestreamScheduledQueries_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscctimestreamscheduledqueries.DataAwsccTimestreamScheduledQueries_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccTimestreamScheduledQueries.DataAwsccTimestreamScheduledQueries.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamscheduledqueries"
 
 dataawscctimestreamscheduledqueries.DataAwsccTimestreamScheduledQueries_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscctimestreamscheduledqueries.DataAwsccTimestreamScheduledQueries_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccTimestreamScheduledQueries.DataAwsccTimestreamScheduledQueries.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamscheduledqueries"
 
 dataawscctimestreamscheduledqueries.DataAwsccTimestreamScheduledQueries_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccTimestreamScheduledQueries.DataAwsccTimestreamScheduledQueriesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscctimestreamscheduledqueries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/timestream/v3/dataawscctimestreamscheduledqueries"
 
 &dataawscctimestreamscheduledqueries.DataAwsccTimestreamScheduledQueriesConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraper.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraper(scope Construct, id *string, config ApsScraperConfig) ApsScraper
 ```
@@ -541,7 +541,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apsScraper.ApsScraper.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.ApsScraper_IsConstruct(x interface{}) *bool
 ```
@@ -573,7 +573,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apsScraper.ApsScraper.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.ApsScraper_IsTerraformElement(x interface{}) *bool
 ```
@@ -587,7 +587,7 @@ apsscraper.ApsScraper_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apsScraper.ApsScraper.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.ApsScraper_IsTerraformResource(x interface{}) *bool
 ```
@@ -601,7 +601,7 @@ apsscraper.ApsScraper_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apsScraper.ApsScraper.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.ApsScraper_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1028,7 +1028,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperConfig {
 	Connection: interface{},
@@ -1038,12 +1038,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperDestination,
-	ScrapeConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperScrapeConfiguration,
-	Source: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperSource,
+	Destination: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperDestination,
+	ScrapeConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperScrapeConfiguration,
+	Source: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperSource,
 	Alias: *string,
-	RoleConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperRoleConfiguration,
-	ScraperLoggingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperScraperLoggingConfiguration,
+	RoleConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperRoleConfiguration,
+	ScraperLoggingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperScraperLoggingConfiguration,
 	Tags: interface{},
 }
 ```
@@ -1242,11 +1242,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperDestination {
-	AmpConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperDestinationAmpConfiguration,
-	CloudwatchConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperDestinationCloudwatchConfiguration,
+	AmpConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperDestinationAmpConfiguration,
+	CloudwatchConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperDestinationCloudwatchConfiguration,
 }
 ```
 
@@ -1292,7 +1292,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperDestinationAmpConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperDestinationAmpConfiguration {
 	WorkspaceArn: *string,
@@ -1326,7 +1326,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperDestinationCloudwatchConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperDestinationCloudwatchConfiguration {
 	DatasetArn: *string,
@@ -1360,7 +1360,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperRoleConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperRoleConfiguration {
 	SourceRoleArn: *string,
@@ -1410,7 +1410,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperScrapeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperScrapeConfiguration {
 	ConfigurationBlob: *string,
@@ -1444,10 +1444,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperScraperLoggingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperScraperLoggingConfiguration {
-	LoggingDestination: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperScraperLoggingConfigurationLoggingDestination,
+	LoggingDestination: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperScraperLoggingConfigurationLoggingDestination,
 	ScraperComponents: interface{},
 }
 ```
@@ -1492,10 +1492,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperScraperLoggingConfigurationLoggingDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperScraperLoggingConfigurationLoggingDestination {
-	CloudwatchLogs: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogs,
+	CloudwatchLogs: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogs,
 }
 ```
 
@@ -1526,7 +1526,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogs {
 	LogGroupArn: *string,
@@ -1560,10 +1560,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperScraperLoggingConfigurationScraperComponents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperScraperLoggingConfigurationScraperComponents {
-	Config: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperScraperLoggingConfigurationScraperComponentsConfig,
+	Config: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperScraperLoggingConfigurationScraperComponentsConfig,
 	Type: *string,
 }
 ```
@@ -1608,7 +1608,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperScraperLoggingConfigurationScraperComponentsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperScraperLoggingConfigurationScraperComponentsConfig {
 	Options: *map[string]*string,
@@ -1640,11 +1640,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperSource {
-	EksConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperSourceEksConfiguration,
-	VpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.apsScraper.ApsScraperSourceVpcConfiguration,
+	EksConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperSourceEksConfiguration,
+	VpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3.apsScraper.ApsScraperSourceVpcConfiguration,
 }
 ```
 
@@ -1690,7 +1690,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperSourceEksConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperSourceEksConfiguration {
 	ClusterArn: *string,
@@ -1756,7 +1756,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperSourceVpcConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperSourceVpcConfiguration {
 	SecurityGroupIds: *[]*string,
@@ -1806,7 +1806,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apsScraper.ApsScraperTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 &apsscraper.ApsScraperTags {
 	Key: *string,
@@ -1862,7 +1862,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperDestinationAmpConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperDestinationAmpConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperDestinationAmpConfigurationOutputReference
 ```
@@ -2140,7 +2140,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperDestinationCloudwatchConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperDestinationCloudwatchConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperDestinationCloudwatchConfigurationOutputReference
 ```
@@ -2418,7 +2418,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperDestinationOutputReference
 ```
@@ -2751,7 +2751,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperRoleConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperRoleConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperRoleConfigurationOutputReference
 ```
@@ -3058,7 +3058,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperScrapeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperScrapeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperScrapeConfigurationOutputReference
 ```
@@ -3336,7 +3336,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperScraperLoggingConfigurationLoggingDestinationCloudwatchLogsOutputReference
 ```
@@ -3614,7 +3614,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperScraperLoggingConfigurationLoggingDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperScraperLoggingConfigurationLoggingDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperScraperLoggingConfigurationLoggingDestinationOutputReference
 ```
@@ -3905,7 +3905,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperScraperLoggingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperScraperLoggingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperScraperLoggingConfigurationOutputReference
 ```
@@ -4238,7 +4238,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperScraperLoggingConfigurationScraperComponentsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperScraperLoggingConfigurationScraperComponentsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperScraperLoggingConfigurationScraperComponentsConfigOutputReference
 ```
@@ -4516,7 +4516,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperScraperLoggingConfigurationScraperComponentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperScraperLoggingConfigurationScraperComponentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApsScraperScraperLoggingConfigurationScraperComponentsList
 ```
@@ -4676,7 +4676,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperScraperLoggingConfigurationScraperComponentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperScraperLoggingConfigurationScraperComponentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApsScraperScraperLoggingConfigurationScraperComponentsOutputReference
 ```
@@ -5014,7 +5014,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperSourceEksConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperSourceEksConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperSourceEksConfigurationOutputReference
 ```
@@ -5350,7 +5350,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperSourceOutputReference
 ```
@@ -5683,7 +5683,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperSourceVpcConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperSourceVpcConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ApsScraperSourceVpcConfigurationOutputReference
 ```
@@ -5990,7 +5990,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApsScraperTagsList
 ```
@@ -6150,7 +6150,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsScraper.ApsScraperTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apsscraper"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/aps/v3/apsscraper"
 
 apsscraper.NewApsScraperTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApsScraperTagsOutputReference
 ```

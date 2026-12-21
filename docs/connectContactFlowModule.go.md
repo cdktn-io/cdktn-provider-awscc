@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowmodule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectcontactflowmodule"
 
 connectcontactflowmodule.NewConnectContactFlowModule(scope Construct, id *string, config ConnectContactFlowModuleConfig) ConnectContactFlowModule
 ```
@@ -496,7 +496,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowmodule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectcontactflowmodule"
 
 connectcontactflowmodule.ConnectContactFlowModule_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowmodule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectcontactflowmodule"
 
 connectcontactflowmodule.ConnectContactFlowModule_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ connectcontactflowmodule.ConnectContactFlowModule_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowmodule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectcontactflowmodule"
 
 connectcontactflowmodule.ConnectContactFlowModule_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ connectcontactflowmodule.ConnectContactFlowModule_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowmodule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectcontactflowmodule"
 
 connectcontactflowmodule.ConnectContactFlowModule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -994,7 +994,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowmodule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectcontactflowmodule"
 
 &connectcontactflowmodule.ConnectContactFlowModuleConfig {
 	Connection: interface{},
@@ -1008,7 +1008,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowm
 	InstanceArn: *string,
 	Name: *string,
 	Description: *string,
-	ExternalInvocationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.connectContactFlowModule.ConnectContactFlowModuleExternalInvocationConfiguration,
+	ExternalInvocationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3.connectContactFlowModule.ConnectContactFlowModuleExternalInvocationConfiguration,
 	Settings: *string,
 	State: *string,
 	Tags: interface{},
@@ -1224,7 +1224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleExternalInvocationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowmodule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectcontactflowmodule"
 
 &connectcontactflowmodule.ConnectContactFlowModuleExternalInvocationConfiguration {
 	Enabled: interface{},
@@ -1258,7 +1258,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowmodule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectcontactflowmodule"
 
 &connectcontactflowmodule.ConnectContactFlowModuleTags {
 	Key: *string,
@@ -1314,7 +1314,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleExternalInvocationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowmodule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectcontactflowmodule"
 
 connectcontactflowmodule.NewConnectContactFlowModuleExternalInvocationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) ConnectContactFlowModuleExternalInvocationConfigurationOutputReference
 ```
@@ -1592,7 +1592,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowmodule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectcontactflowmodule"
 
 connectcontactflowmodule.NewConnectContactFlowModuleTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ConnectContactFlowModuleTagsList
 ```
@@ -1752,7 +1752,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/connectcontactflowmodule"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/connectcontactflowmodule"
 
 connectcontactflowmodule.NewConnectContactFlowModuleTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ConnectContactFlowModuleTagsOutputReference
 ```

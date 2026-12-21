@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPcaconnectorscepChallenge.DataAwsccPcaconnectorscepChallenge.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectorscepchallenge"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/dataawsccpcaconnectorscepchallenge"
 
 dataawsccpcaconnectorscepchallenge.NewDataAwsccPcaconnectorscepChallenge(scope Construct, id *string, config DataAwsccPcaconnectorscepChallengeConfig) DataAwsccPcaconnectorscepChallenge
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccPcaconnectorscepChallenge.DataAwsccPcaconnectorscepChallenge.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectorscepchallenge"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/dataawsccpcaconnectorscepchallenge"
 
 dataawsccpcaconnectorscepchallenge.DataAwsccPcaconnectorscepChallenge_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccPcaconnectorscepChallenge.DataAwsccPcaconnectorscepChallenge.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectorscepchallenge"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/dataawsccpcaconnectorscepchallenge"
 
 dataawsccpcaconnectorscepchallenge.DataAwsccPcaconnectorscepChallenge_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccpcaconnectorscepchallenge.DataAwsccPcaconnectorscepChallenge_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccPcaconnectorscepChallenge.DataAwsccPcaconnectorscepChallenge.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectorscepchallenge"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/dataawsccpcaconnectorscepchallenge"
 
 dataawsccpcaconnectorscepchallenge.DataAwsccPcaconnectorscepChallenge_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccpcaconnectorscepchallenge.DataAwsccPcaconnectorscepChallenge_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccPcaconnectorscepChallenge.DataAwsccPcaconnectorscepChallenge.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectorscepchallenge"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/dataawsccpcaconnectorscepchallenge"
 
 dataawsccpcaconnectorscepchallenge.DataAwsccPcaconnectorscepChallenge_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccPcaconnectorscepChallenge.DataAwsccPcaconnectorscepChallengeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccpcaconnectorscepchallenge"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/pcaconnectorscep/v3/dataawsccpcaconnectorscepchallenge"
 
 &dataawsccpcaconnectorscepchallenge.DataAwsccPcaconnectorscepChallengeConfig {
 	Connection: interface{},

@@ -1298,142 +1298,11 @@ export interface TransferServerWorkflowDetailsOnPartialUpload {
 }
 
 export function transferServerWorkflowDetailsOnPartialUploadToTerraform(struct?: TransferServerWorkflowDetailsOnPartialUpload | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    execution_role: cdktn.stringToTerraform(struct!.executionRole),
-    workflow_id: cdktn.stringToTerraform(struct!.workflowId),
-  }
+  return transferServerWorkflowDetailsOnUploadToTerraform(struct);
 }
-
 
 export function transferServerWorkflowDetailsOnPartialUploadToHclTerraform(struct?: TransferServerWorkflowDetailsOnPartialUpload | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    execution_role: {
-      value: cdktn.stringToHclTerraform(struct!.executionRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    workflow_id: {
-      value: cdktn.stringToHclTerraform(struct!.workflowId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class TransferServerWorkflowDetailsOnPartialUploadOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): TransferServerWorkflowDetailsOnPartialUpload | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._executionRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.executionRole = this._executionRole;
-    }
-    if (this._workflowId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.workflowId = this._workflowId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TransferServerWorkflowDetailsOnPartialUpload | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._executionRole = undefined;
-      this._workflowId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._executionRole = value.executionRole;
-      this._workflowId = value.workflowId;
-    }
-  }
-
-  // execution_role - computed: true, optional: true, required: false
-  private _executionRole?: string; 
-  public get executionRole() {
-    return this.getStringAttribute('execution_role');
-  }
-  public set executionRole(value: string) {
-    this._executionRole = value;
-  }
-  public resetExecutionRole() {
-    this._executionRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get executionRoleInput() {
-    return this._executionRole;
-  }
-
-  // workflow_id - computed: true, optional: true, required: false
-  private _workflowId?: string; 
-  public get workflowId() {
-    return this.getStringAttribute('workflow_id');
-  }
-  public set workflowId(value: string) {
-    this._workflowId = value;
-  }
-  public resetWorkflowId() {
-    this._workflowId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get workflowIdInput() {
-    return this._workflowId;
-  }
-}
-
-export class TransferServerWorkflowDetailsOnPartialUploadList extends cdktn.ComplexList {
-  public internalValue? : TransferServerWorkflowDetailsOnPartialUpload[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): TransferServerWorkflowDetailsOnPartialUploadOutputReference {
-    return new TransferServerWorkflowDetailsOnPartialUploadOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return transferServerWorkflowDetailsOnUploadToHclTerraform(struct);
 }
 export interface TransferServerWorkflowDetailsOnUpload {
   /**
@@ -1601,7 +1470,7 @@ export function transferServerWorkflowDetailsToTerraform(struct?: TransferServer
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    on_partial_upload: cdktn.listMapper(transferServerWorkflowDetailsOnPartialUploadToTerraform, false)(struct!.onPartialUpload),
+    on_partial_upload: cdktn.listMapper(transferServerWorkflowDetailsOnUploadToTerraform, false)(struct!.onPartialUpload),
     on_upload: cdktn.listMapper(transferServerWorkflowDetailsOnUploadToTerraform, false)(struct!.onUpload),
   }
 }
@@ -1614,10 +1483,10 @@ export function transferServerWorkflowDetailsToHclTerraform(struct?: TransferSer
   }
   const attrs = {
     on_partial_upload: {
-      value: cdktn.listMapperHcl(transferServerWorkflowDetailsOnPartialUploadToHclTerraform, false)(struct!.onPartialUpload),
+      value: cdktn.listMapperHcl(transferServerWorkflowDetailsOnUploadToHclTerraform, false)(struct!.onPartialUpload),
       isBlock: true,
       type: "list",
-      storageClassType: "TransferServerWorkflowDetailsOnPartialUploadList",
+      storageClassType: "TransferServerWorkflowDetailsOnUploadList",
     },
     on_upload: {
       value: cdktn.listMapperHcl(transferServerWorkflowDetailsOnUploadToHclTerraform, false)(struct!.onUpload),
@@ -1680,7 +1549,7 @@ export class TransferServerWorkflowDetailsOutputReference extends cdktn.ComplexO
   }
 
   // on_partial_upload - computed: true, optional: true, required: false
-  private _onPartialUpload = new TransferServerWorkflowDetailsOnPartialUploadList(this, "on_partial_upload", false);
+  private _onPartialUpload = new TransferServerWorkflowDetailsOnUploadList(this, "on_partial_upload", false);
   public get onPartialUpload() {
     return this._onPartialUpload;
   }
@@ -1691,7 +1560,7 @@ export class TransferServerWorkflowDetailsOutputReference extends cdktn.ComplexO
     this._onPartialUpload.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get onPartialUploadInput() {
+  public get onPartialUploadInput(): TransferServerWorkflowDetailsOnPartialUpload[] | cdktn.IResolvable | undefined {
     return this._onPartialUpload.internalValue;
   }
 

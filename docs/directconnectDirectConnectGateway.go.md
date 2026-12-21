@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectDirectConnectGateway.DirectconnectDirectConnectGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgateway"
 
 directconnectdirectconnectgateway.NewDirectconnectDirectConnectGateway(scope Construct, id *string, config DirectconnectDirectConnectGatewayConfig) DirectconnectDirectConnectGateway
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.directconnectDirectConnectGateway.DirectconnectDirectConnectGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgateway"
 
 directconnectdirectconnectgateway.DirectconnectDirectConnectGateway_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.directconnectDirectConnectGateway.DirectconnectDirectConnectGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgateway"
 
 directconnectdirectconnectgateway.DirectconnectDirectConnectGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ directconnectdirectconnectgateway.DirectconnectDirectConnectGateway_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.directconnectDirectConnectGateway.DirectconnectDirectConnectGateway.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgateway"
 
 directconnectdirectconnectgateway.DirectconnectDirectConnectGateway_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ directconnectdirectconnectgateway.DirectconnectDirectConnectGateway_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.directconnectDirectConnectGateway.DirectconnectDirectConnectGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgateway"
 
 directconnectdirectconnectgateway.DirectconnectDirectConnectGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -850,7 +850,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directconnectDirectConnectGateway.DirectconnectDirectConnectGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgateway"
 
 &directconnectdirectconnectgateway.DirectconnectDirectConnectGatewayConfig {
 	Connection: interface{},
@@ -1000,7 +1000,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.directconnectDirectConnectGateway.DirectconnectDirectConnectGatewayTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgateway"
 
 &directconnectdirectconnectgateway.DirectconnectDirectConnectGatewayTags {
 	Key: *string,
@@ -1056,7 +1056,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectDirectConnectGateway.DirectconnectDirectConnectGatewayTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgateway"
 
 directconnectdirectconnectgateway.NewDirectconnectDirectConnectGatewayTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DirectconnectDirectConnectGatewayTagsList
 ```
@@ -1216,7 +1216,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectDirectConnectGateway.DirectconnectDirectConnectGatewayTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/directconnectdirectconnectgateway"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/directconnect/v3/directconnectdirectconnectgateway"
 
 directconnectdirectconnectgateway.NewDirectconnectDirectConnectGatewayTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DirectconnectDirectConnectGatewayTagsOutputReference
 ```

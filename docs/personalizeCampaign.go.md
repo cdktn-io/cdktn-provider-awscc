@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaign.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizecampaign"
 
 personalizecampaign.NewPersonalizeCampaign(scope Construct, id *string, config PersonalizeCampaignConfig) PersonalizeCampaign
 ```
@@ -482,7 +482,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaign.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizecampaign"
 
 personalizecampaign.PersonalizeCampaign_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaign.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizecampaign"
 
 personalizecampaign.PersonalizeCampaign_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ personalizecampaign.PersonalizeCampaign_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaign.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizecampaign"
 
 personalizecampaign.PersonalizeCampaign_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ personalizecampaign.PersonalizeCampaign_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaign.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizecampaign"
 
 personalizecampaign.PersonalizeCampaign_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -936,7 +936,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignCampaignConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizecampaign"
 
 &personalizecampaign.PersonalizeCampaignCampaignConfig {
 	EnableMetadataWithRecommendations: interface{},
@@ -1018,7 +1018,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizecampaign"
 
 &personalizecampaign.PersonalizeCampaignConfig {
 	Connection: interface{},
@@ -1030,7 +1030,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign
 	Provisioners: *[]interface{},
 	Name: *string,
 	SolutionVersionArn: *string,
-	CampaignConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.personalizeCampaign.PersonalizeCampaignCampaignConfig,
+	CampaignConfig: github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3.personalizeCampaign.PersonalizeCampaignCampaignConfig,
 	MinProvisionedTps: *f64,
 	Tags: interface{},
 }
@@ -1200,7 +1200,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizecampaign"
 
 &personalizecampaign.PersonalizeCampaignTags {
 	Key: *string,
@@ -1252,7 +1252,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignCampaignConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizecampaign"
 
 personalizecampaign.NewPersonalizeCampaignCampaignConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) PersonalizeCampaignCampaignConfigOutputReference
 ```
@@ -1617,7 +1617,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizecampaign"
 
 personalizecampaign.NewPersonalizeCampaignTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) PersonalizeCampaignTagsList
 ```
@@ -1777,7 +1777,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/personalizecampaign"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/personalize/v3/personalizecampaign"
 
 personalizecampaign.NewPersonalizeCampaignTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) PersonalizeCampaignTagsOutputReference
 ```

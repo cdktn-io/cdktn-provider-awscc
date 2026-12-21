@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTables.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenasystemtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenasystemtables"
 
 athenasystemtables.NewAthenaSystemTables(scope Construct, id *string, config AthenaSystemTablesConfig) AthenaSystemTables
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTables.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenasystemtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenasystemtables"
 
 athenasystemtables.AthenaSystemTables_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTables.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenasystemtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenasystemtables"
 
 athenasystemtables.AthenaSystemTables_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ athenasystemtables.AthenaSystemTables_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTables.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenasystemtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenasystemtables"
 
 athenasystemtables.AthenaSystemTables_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ athenasystemtables.AthenaSystemTables_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTables.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenasystemtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenasystemtables"
 
 athenasystemtables.AthenaSystemTables_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -850,7 +850,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTablesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenasystemtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenasystemtables"
 
 &athenasystemtables.AthenaSystemTablesConfig {
 	Connection: interface{},
@@ -1004,7 +1004,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTablesTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenasystemtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenasystemtables"
 
 &athenasystemtables.AthenaSystemTablesTags {
 	Key: *string,
@@ -1056,7 +1056,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTablesTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenasystemtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenasystemtables"
 
 athenasystemtables.NewAthenaSystemTablesTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AthenaSystemTablesTagsList
 ```
@@ -1216,7 +1216,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTablesTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/athenasystemtables"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/athena/v3/athenasystemtables"
 
 athenasystemtables.NewAthenaSystemTablesTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AthenaSystemTablesTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotPolicies.DataAwsccIotPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicies"
 
 dataawscciotpolicies.NewDataAwsccIotPolicies(scope Construct, id *string, config DataAwsccIotPoliciesConfig) DataAwsccIotPolicies
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotPolicies.DataAwsccIotPolicies.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicies"
 
 dataawscciotpolicies.DataAwsccIotPolicies_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotPolicies.DataAwsccIotPolicies.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicies"
 
 dataawscciotpolicies.DataAwsccIotPolicies_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotpolicies.DataAwsccIotPolicies_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotPolicies.DataAwsccIotPolicies.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicies"
 
 dataawscciotpolicies.DataAwsccIotPolicies_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotpolicies.DataAwsccIotPolicies_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotPolicies.DataAwsccIotPolicies.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicies"
 
 dataawscciotpolicies.DataAwsccIotPolicies_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotPolicies.DataAwsccIotPoliciesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotpolicies"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotpolicies"
 
 &dataawscciotpolicies.DataAwsccIotPoliciesConfig {
 	Connection: interface{},

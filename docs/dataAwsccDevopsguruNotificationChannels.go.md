@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsguruNotificationChannels.DataAwsccDevopsguruNotificationChannels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgurunotificationchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgurunotificationchannels"
 
 dataawsccdevopsgurunotificationchannels.NewDataAwsccDevopsguruNotificationChannels(scope Construct, id *string, config DataAwsccDevopsguruNotificationChannelsConfig) DataAwsccDevopsguruNotificationChannels
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccDevopsguruNotificationChannels.DataAwsccDevopsguruNotificationChannels.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgurunotificationchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgurunotificationchannels"
 
 dataawsccdevopsgurunotificationchannels.DataAwsccDevopsguruNotificationChannels_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccDevopsguruNotificationChannels.DataAwsccDevopsguruNotificationChannels.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgurunotificationchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgurunotificationchannels"
 
 dataawsccdevopsgurunotificationchannels.DataAwsccDevopsguruNotificationChannels_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccdevopsgurunotificationchannels.DataAwsccDevopsguruNotificationChannels_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccDevopsguruNotificationChannels.DataAwsccDevopsguruNotificationChannels.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgurunotificationchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgurunotificationchannels"
 
 dataawsccdevopsgurunotificationchannels.DataAwsccDevopsguruNotificationChannels_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccdevopsgurunotificationchannels.DataAwsccDevopsguruNotificationChannels_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccDevopsguruNotificationChannels.DataAwsccDevopsguruNotificationChannels.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgurunotificationchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgurunotificationchannels"
 
 dataawsccdevopsgurunotificationchannels.DataAwsccDevopsguruNotificationChannels_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccDevopsguruNotificationChannels.DataAwsccDevopsguruNotificationChannelsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccdevopsgurunotificationchannels"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsguru/v3/dataawsccdevopsgurunotificationchannels"
 
 &dataawsccdevopsgurunotificationchannels.DataAwsccDevopsguruNotificationChannelsConfig {
 	Connection: interface{},

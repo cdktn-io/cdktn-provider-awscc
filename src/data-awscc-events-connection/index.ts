@@ -144,115 +144,21 @@ export interface DataAwsccEventsConnectionAuthParametersConnectivityParametersRe
 }
 
 export function dataAwsccEventsConnectionAuthParametersConnectivityParametersResourceParametersToTerraform(struct?: DataAwsccEventsConnectionAuthParametersConnectivityParametersResourceParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEventsConnectionInvocationConnectivityParametersResourceParametersToTerraform(struct);
 }
-
 
 export function dataAwsccEventsConnectionAuthParametersConnectivityParametersResourceParametersToHclTerraform(struct?: DataAwsccEventsConnectionAuthParametersConnectivityParametersResourceParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEventsConnectionAuthParametersConnectivityParametersResourceParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEventsConnectionAuthParametersConnectivityParametersResourceParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEventsConnectionAuthParametersConnectivityParametersResourceParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // resource_association_arn - computed: true, optional: false, required: false
-  public get resourceAssociationArn() {
-    return this.getStringAttribute('resource_association_arn');
-  }
-
-  // resource_configuration_arn - computed: true, optional: false, required: false
-  public get resourceConfigurationArn() {
-    return this.getStringAttribute('resource_configuration_arn');
-  }
+  return dataAwsccEventsConnectionInvocationConnectivityParametersResourceParametersToHclTerraform(struct);
 }
 export interface DataAwsccEventsConnectionAuthParametersConnectivityParameters {
 }
 
 export function dataAwsccEventsConnectionAuthParametersConnectivityParametersToTerraform(struct?: DataAwsccEventsConnectionAuthParametersConnectivityParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEventsConnectionInvocationConnectivityParametersToTerraform(struct);
 }
-
 
 export function dataAwsccEventsConnectionAuthParametersConnectivityParametersToHclTerraform(struct?: DataAwsccEventsConnectionAuthParametersConnectivityParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEventsConnectionAuthParametersConnectivityParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEventsConnectionAuthParametersConnectivityParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEventsConnectionAuthParametersConnectivityParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // resource_parameters - computed: true, optional: false, required: false
-  private _resourceParameters = new DataAwsccEventsConnectionAuthParametersConnectivityParametersResourceParametersOutputReference(this, "resource_parameters");
-  public get resourceParameters() {
-    return this._resourceParameters;
-  }
+  return dataAwsccEventsConnectionInvocationConnectivityParametersToHclTerraform(struct);
 }
 export interface DataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParameters {
 }
@@ -343,171 +249,21 @@ export interface DataAwsccEventsConnectionAuthParametersInvocationHttpParameters
 }
 
 export function dataAwsccEventsConnectionAuthParametersInvocationHttpParametersHeaderParametersToTerraform(struct?: DataAwsccEventsConnectionAuthParametersInvocationHttpParametersHeaderParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform(struct);
 }
-
 
 export function dataAwsccEventsConnectionAuthParametersInvocationHttpParametersHeaderParametersToHclTerraform(struct?: DataAwsccEventsConnectionAuthParametersInvocationHttpParametersHeaderParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEventsConnectionAuthParametersInvocationHttpParametersHeaderParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEventsConnectionAuthParametersInvocationHttpParametersHeaderParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEventsConnectionAuthParametersInvocationHttpParametersHeaderParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_value_secret - computed: true, optional: false, required: false
-  public get isValueSecret() {
-    return this.getBooleanAttribute('is_value_secret');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccEventsConnectionAuthParametersInvocationHttpParametersHeaderParametersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEventsConnectionAuthParametersInvocationHttpParametersHeaderParametersOutputReference {
-    return new DataAwsccEventsConnectionAuthParametersInvocationHttpParametersHeaderParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform(struct);
 }
 export interface DataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters {
 }
 
 export function dataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersToTerraform(struct?: DataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform(struct);
 }
-
 
 export function dataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersToHclTerraform(struct?: DataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_value_secret - computed: true, optional: false, required: false
-  public get isValueSecret() {
-    return this.getBooleanAttribute('is_value_secret');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersOutputReference {
-    return new DataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform(struct);
 }
 export interface DataAwsccEventsConnectionAuthParametersInvocationHttpParameters {
 }
@@ -565,13 +321,13 @@ export class DataAwsccEventsConnectionAuthParametersInvocationHttpParametersOutp
   }
 
   // header_parameters - computed: true, optional: false, required: false
-  private _headerParameters = new DataAwsccEventsConnectionAuthParametersInvocationHttpParametersHeaderParametersList(this, "header_parameters", false);
+  private _headerParameters = new DataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersList(this, "header_parameters", false);
   public get headerParameters() {
     return this._headerParameters;
   }
 
   // query_string_parameters - computed: true, optional: false, required: false
-  private _queryStringParameters = new DataAwsccEventsConnectionAuthParametersInvocationHttpParametersQueryStringParametersList(this, "query_string_parameters", false);
+  private _queryStringParameters = new DataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersList(this, "query_string_parameters", false);
   public get queryStringParameters() {
     return this._queryStringParameters;
   }
@@ -639,323 +395,41 @@ export interface DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttp
 }
 
 export function dataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersToTerraform(struct?: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform(struct);
 }
-
 
 export function dataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersToHclTerraform(struct?: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_value_secret - computed: true, optional: false, required: false
-  public get isValueSecret() {
-    return this.getBooleanAttribute('is_value_secret');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersOutputReference {
-    return new DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform(struct);
 }
 export interface DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters {
 }
 
 export function dataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersToTerraform(struct?: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform(struct);
 }
-
 
 export function dataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersToHclTerraform(struct?: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_value_secret - computed: true, optional: false, required: false
-  public get isValueSecret() {
-    return this.getBooleanAttribute('is_value_secret');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersOutputReference {
-    return new DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform(struct);
 }
 export interface DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters {
 }
 
 export function dataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersToTerraform(struct?: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersToTerraform(struct);
 }
-
 
 export function dataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersToHclTerraform(struct?: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_value_secret - computed: true, optional: false, required: false
-  public get isValueSecret() {
-    return this.getBooleanAttribute('is_value_secret');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersOutputReference {
-    return new DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersBodyParametersToHclTerraform(struct);
 }
 export interface DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParameters {
 }
 
 export function dataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersToTerraform(struct?: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersToTerraform(struct);
 }
-
 
 export function dataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersToHclTerraform(struct?: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // body_parameters - computed: true, optional: false, required: false
-  private _bodyParameters = new DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersBodyParametersList(this, "body_parameters", false);
-  public get bodyParameters() {
-    return this._bodyParameters;
-  }
-
-  // header_parameters - computed: true, optional: false, required: false
-  private _headerParameters = new DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersHeaderParametersList(this, "header_parameters", false);
-  public get headerParameters() {
-    return this._headerParameters;
-  }
-
-  // query_string_parameters - computed: true, optional: false, required: false
-  private _queryStringParameters = new DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersQueryStringParametersList(this, "query_string_parameters", false);
-  public get queryStringParameters() {
-    return this._queryStringParameters;
-  }
+  return dataAwsccEventsConnectionAuthParametersInvocationHttpParametersToHclTerraform(struct);
 }
 export interface DataAwsccEventsConnectionAuthParametersOAuthParameters {
 }
@@ -1023,7 +497,7 @@ export class DataAwsccEventsConnectionAuthParametersOAuthParametersOutputReferen
   }
 
   // o_auth_http_parameters - computed: true, optional: false, required: false
-  private _oAuthHttpParameters = new DataAwsccEventsConnectionAuthParametersOAuthParametersOAuthHttpParametersOutputReference(this, "o_auth_http_parameters");
+  private _oAuthHttpParameters = new DataAwsccEventsConnectionAuthParametersInvocationHttpParametersOutputReference(this, "o_auth_http_parameters");
   public get oAuthHttpParameters() {
     return this._oAuthHttpParameters;
   }
@@ -1090,7 +564,7 @@ export class DataAwsccEventsConnectionAuthParametersOutputReference extends cdkt
   }
 
   // connectivity_parameters - computed: true, optional: false, required: false
-  private _connectivityParameters = new DataAwsccEventsConnectionAuthParametersConnectivityParametersOutputReference(this, "connectivity_parameters");
+  private _connectivityParameters = new DataAwsccEventsConnectionInvocationConnectivityParametersOutputReference(this, "connectivity_parameters");
   public get connectivityParameters() {
     return this._connectivityParameters;
   }

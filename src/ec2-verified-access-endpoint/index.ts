@@ -479,142 +479,11 @@ export interface Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRanges {
 }
 
 export function ec2VerifiedAccessEndpointLoadBalancerOptionsPortRangesToTerraform(struct?: Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRanges | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from_port: cdktn.numberToTerraform(struct!.fromPort),
-    to_port: cdktn.numberToTerraform(struct!.toPort),
-  }
+  return ec2VerifiedAccessEndpointCidrOptionsPortRangesToTerraform(struct);
 }
-
 
 export function ec2VerifiedAccessEndpointLoadBalancerOptionsPortRangesToHclTerraform(struct?: Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRanges | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from_port: {
-      value: cdktn.numberToHclTerraform(struct!.fromPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    to_port: {
-      value: cdktn.numberToHclTerraform(struct!.toPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRangesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRanges | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fromPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromPort = this._fromPort;
-    }
-    if (this._toPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toPort = this._toPort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRanges | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fromPort = undefined;
-      this._toPort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fromPort = value.fromPort;
-      this._toPort = value.toPort;
-    }
-  }
-
-  // from_port - computed: true, optional: true, required: false
-  private _fromPort?: number; 
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-  public set fromPort(value: number) {
-    this._fromPort = value;
-  }
-  public resetFromPort() {
-    this._fromPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromPortInput() {
-    return this._fromPort;
-  }
-
-  // to_port - computed: true, optional: true, required: false
-  private _toPort?: number; 
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-  public set toPort(value: number) {
-    this._toPort = value;
-  }
-  public resetToPort() {
-    this._toPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toPortInput() {
-    return this._toPort;
-  }
-}
-
-export class Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRangesList extends cdktn.ComplexList {
-  public internalValue? : Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRanges[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRangesOutputReference {
-    return new Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRangesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ec2VerifiedAccessEndpointCidrOptionsPortRangesToHclTerraform(struct);
 }
 export interface Ec2VerifiedAccessEndpointLoadBalancerOptions {
   /**
@@ -657,7 +526,7 @@ export function ec2VerifiedAccessEndpointLoadBalancerOptionsToTerraform(struct?:
   return {
     load_balancer_arn: cdktn.stringToTerraform(struct!.loadBalancerArn),
     port: cdktn.numberToTerraform(struct!.port),
-    port_ranges: cdktn.listMapper(ec2VerifiedAccessEndpointLoadBalancerOptionsPortRangesToTerraform, false)(struct!.portRanges),
+    port_ranges: cdktn.listMapper(ec2VerifiedAccessEndpointCidrOptionsPortRangesToTerraform, false)(struct!.portRanges),
     protocol: cdktn.stringToTerraform(struct!.protocol),
     subnet_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.subnetIds),
   }
@@ -683,10 +552,10 @@ export function ec2VerifiedAccessEndpointLoadBalancerOptionsToHclTerraform(struc
       storageClassType: "number",
     },
     port_ranges: {
-      value: cdktn.listMapperHcl(ec2VerifiedAccessEndpointLoadBalancerOptionsPortRangesToHclTerraform, false)(struct!.portRanges),
+      value: cdktn.listMapperHcl(ec2VerifiedAccessEndpointCidrOptionsPortRangesToHclTerraform, false)(struct!.portRanges),
       isBlock: true,
       type: "set",
-      storageClassType: "Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRangesList",
+      storageClassType: "Ec2VerifiedAccessEndpointCidrOptionsPortRangesList",
     },
     protocol: {
       value: cdktn.stringToHclTerraform(struct!.protocol),
@@ -805,7 +674,7 @@ export class Ec2VerifiedAccessEndpointLoadBalancerOptionsOutputReference extends
   }
 
   // port_ranges - computed: true, optional: true, required: false
-  private _portRanges = new Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRangesList(this, "port_ranges", true);
+  private _portRanges = new Ec2VerifiedAccessEndpointCidrOptionsPortRangesList(this, "port_ranges", true);
   public get portRanges() {
     return this._portRanges;
   }
@@ -816,7 +685,7 @@ export class Ec2VerifiedAccessEndpointLoadBalancerOptionsOutputReference extends
     this._portRanges.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get portRangesInput() {
+  public get portRangesInput(): Ec2VerifiedAccessEndpointLoadBalancerOptionsPortRanges[] | cdktn.IResolvable | undefined {
     return this._portRanges.internalValue;
   }
 
@@ -868,142 +737,11 @@ export interface Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRanges {
 }
 
 export function ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesToTerraform(struct?: Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRanges | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from_port: cdktn.numberToTerraform(struct!.fromPort),
-    to_port: cdktn.numberToTerraform(struct!.toPort),
-  }
+  return ec2VerifiedAccessEndpointCidrOptionsPortRangesToTerraform(struct);
 }
-
 
 export function ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesToHclTerraform(struct?: Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRanges | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from_port: {
-      value: cdktn.numberToHclTerraform(struct!.fromPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    to_port: {
-      value: cdktn.numberToHclTerraform(struct!.toPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRanges | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fromPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromPort = this._fromPort;
-    }
-    if (this._toPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toPort = this._toPort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRanges | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fromPort = undefined;
-      this._toPort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fromPort = value.fromPort;
-      this._toPort = value.toPort;
-    }
-  }
-
-  // from_port - computed: true, optional: true, required: false
-  private _fromPort?: number; 
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-  public set fromPort(value: number) {
-    this._fromPort = value;
-  }
-  public resetFromPort() {
-    this._fromPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromPortInput() {
-    return this._fromPort;
-  }
-
-  // to_port - computed: true, optional: true, required: false
-  private _toPort?: number; 
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-  public set toPort(value: number) {
-    this._toPort = value;
-  }
-  public resetToPort() {
-    this._toPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toPortInput() {
-    return this._toPort;
-  }
-}
-
-export class Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesList extends cdktn.ComplexList {
-  public internalValue? : Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRanges[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesOutputReference {
-    return new Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ec2VerifiedAccessEndpointCidrOptionsPortRangesToHclTerraform(struct);
 }
 export interface Ec2VerifiedAccessEndpointNetworkInterfaceOptions {
   /**
@@ -1040,7 +778,7 @@ export function ec2VerifiedAccessEndpointNetworkInterfaceOptionsToTerraform(stru
   return {
     network_interface_id: cdktn.stringToTerraform(struct!.networkInterfaceId),
     port: cdktn.numberToTerraform(struct!.port),
-    port_ranges: cdktn.listMapper(ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesToTerraform, false)(struct!.portRanges),
+    port_ranges: cdktn.listMapper(ec2VerifiedAccessEndpointCidrOptionsPortRangesToTerraform, false)(struct!.portRanges),
     protocol: cdktn.stringToTerraform(struct!.protocol),
   }
 }
@@ -1065,10 +803,10 @@ export function ec2VerifiedAccessEndpointNetworkInterfaceOptionsToHclTerraform(s
       storageClassType: "number",
     },
     port_ranges: {
-      value: cdktn.listMapperHcl(ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesToHclTerraform, false)(struct!.portRanges),
+      value: cdktn.listMapperHcl(ec2VerifiedAccessEndpointCidrOptionsPortRangesToHclTerraform, false)(struct!.portRanges),
       isBlock: true,
       type: "set",
-      storageClassType: "Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesList",
+      storageClassType: "Ec2VerifiedAccessEndpointCidrOptionsPortRangesList",
     },
     protocol: {
       value: cdktn.stringToHclTerraform(struct!.protocol),
@@ -1175,7 +913,7 @@ export class Ec2VerifiedAccessEndpointNetworkInterfaceOptionsOutputReference ext
   }
 
   // port_ranges - computed: true, optional: true, required: false
-  private _portRanges = new Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRangesList(this, "port_ranges", true);
+  private _portRanges = new Ec2VerifiedAccessEndpointCidrOptionsPortRangesList(this, "port_ranges", true);
   public get portRanges() {
     return this._portRanges;
   }
@@ -1186,7 +924,7 @@ export class Ec2VerifiedAccessEndpointNetworkInterfaceOptionsOutputReference ext
     this._portRanges.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get portRangesInput() {
+  public get portRangesInput(): Ec2VerifiedAccessEndpointNetworkInterfaceOptionsPortRanges[] | cdktn.IResolvable | undefined {
     return this._portRanges.internalValue;
   }
 

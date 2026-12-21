@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhook.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 codepipelinewebhook.NewCodepipelineWebhook(scope Construct, id *string, config CodepipelineWebhookConfig) CodepipelineWebhook
 ```
@@ -502,7 +502,7 @@ func ResetTargetPipelineVersion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhook.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 codepipelinewebhook.CodepipelineWebhook_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhook.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 codepipelinewebhook.CodepipelineWebhook_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ codepipelinewebhook.CodepipelineWebhook_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhook.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 codepipelinewebhook.CodepipelineWebhook_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ codepipelinewebhook.CodepipelineWebhook_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhook.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 codepipelinewebhook.CodepipelineWebhook_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1022,7 +1022,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhookAuthenticationConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 &codepipelinewebhook.CodepipelineWebhookAuthenticationConfiguration {
 	AllowedIpRange: *string,
@@ -1074,7 +1074,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhookConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 &codepipelinewebhook.CodepipelineWebhookConfig {
 	Connection: interface{},
@@ -1085,7 +1085,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Authentication: *string,
-	AuthenticationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.codepipelineWebhook.CodepipelineWebhookAuthenticationConfiguration,
+	AuthenticationConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3.codepipelineWebhook.CodepipelineWebhookAuthenticationConfiguration,
 	Filters: interface{},
 	TargetAction: *string,
 	TargetPipeline: *string,
@@ -1320,7 +1320,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhookFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 &codepipelinewebhook.CodepipelineWebhookFilters {
 	JsonPath: *string,
@@ -1374,7 +1374,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhookTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 &codepipelinewebhook.CodepipelineWebhookTags {
 	Key: *string,
@@ -1430,7 +1430,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhookAuthenticationConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 codepipelinewebhook.NewCodepipelineWebhookAuthenticationConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CodepipelineWebhookAuthenticationConfigurationOutputReference
 ```
@@ -1737,7 +1737,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhookFiltersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 codepipelinewebhook.NewCodepipelineWebhookFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CodepipelineWebhookFiltersList
 ```
@@ -1897,7 +1897,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhookFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 codepipelinewebhook.NewCodepipelineWebhookFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CodepipelineWebhookFiltersOutputReference
 ```
@@ -2215,7 +2215,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhookTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 codepipelinewebhook.NewCodepipelineWebhookTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CodepipelineWebhookTagsList
 ```
@@ -2375,7 +2375,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelineWebhook.CodepipelineWebhookTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/codepipelinewebhook"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/codepipeline/v3/codepipelinewebhook"
 
 codepipelinewebhook.NewCodepipelineWebhookTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CodepipelineWebhookTagsOutputReference
 ```

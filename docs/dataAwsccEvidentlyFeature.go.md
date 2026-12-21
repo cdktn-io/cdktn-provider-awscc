@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeature.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 dataawsccevidentlyfeature.NewDataAwsccEvidentlyFeature(scope Construct, id *string, config DataAwsccEvidentlyFeatureConfig) DataAwsccEvidentlyFeature
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeature.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 dataawsccevidentlyfeature.DataAwsccEvidentlyFeature_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeature.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 dataawsccevidentlyfeature.DataAwsccEvidentlyFeature_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccevidentlyfeature.DataAwsccEvidentlyFeature_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeature.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 dataawsccevidentlyfeature.DataAwsccEvidentlyFeature_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccevidentlyfeature.DataAwsccEvidentlyFeature_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeature.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 dataawsccevidentlyfeature.DataAwsccEvidentlyFeature_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeatureConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 &dataawsccevidentlyfeature.DataAwsccEvidentlyFeatureConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeatureEntityOverrides.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 &dataawsccevidentlyfeature.DataAwsccEvidentlyFeatureEntityOverrides {
 
@@ -855,7 +855,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeatureTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 &dataawsccevidentlyfeature.DataAwsccEvidentlyFeatureTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyf
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeatureVariations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 &dataawsccevidentlyfeature.DataAwsccEvidentlyFeatureVariations {
 
@@ -883,7 +883,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyf
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeatureEntityOverridesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 dataawsccevidentlyfeature.NewDataAwsccEvidentlyFeatureEntityOverridesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEvidentlyFeatureEntityOverridesList
 ```
@@ -1032,7 +1032,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeatureEntityOverridesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 dataawsccevidentlyfeature.NewDataAwsccEvidentlyFeatureEntityOverridesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEvidentlyFeatureEntityOverridesOutputReference
 ```
@@ -1321,7 +1321,7 @@ func InternalValue() DataAwsccEvidentlyFeatureEntityOverrides
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeatureTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 dataawsccevidentlyfeature.NewDataAwsccEvidentlyFeatureTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEvidentlyFeatureTagsList
 ```
@@ -1470,7 +1470,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeatureTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 dataawsccevidentlyfeature.NewDataAwsccEvidentlyFeatureTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEvidentlyFeatureTagsOutputReference
 ```
@@ -1759,7 +1759,7 @@ func InternalValue() DataAwsccEvidentlyFeatureTags
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeatureVariationsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 dataawsccevidentlyfeature.NewDataAwsccEvidentlyFeatureVariationsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEvidentlyFeatureVariationsList
 ```
@@ -1908,7 +1908,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyFeature.DataAwsccEvidentlyFeatureVariationsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccevidentlyfeature"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawsccevidentlyfeature"
 
 dataawsccevidentlyfeature.NewDataAwsccEvidentlyFeatureVariationsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEvidentlyFeatureVariationsOutputReference
 ```

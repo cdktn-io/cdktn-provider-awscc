@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupgatewayHypervisor.BackupgatewayHypervisor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupgatewayhypervisor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backupgateway/v3/backupgatewayhypervisor"
 
 backupgatewayhypervisor.NewBackupgatewayHypervisor(scope Construct, id *string, config BackupgatewayHypervisorConfig) BackupgatewayHypervisor
 ```
@@ -497,7 +497,7 @@ func ResetUsername()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.backupgatewayHypervisor.BackupgatewayHypervisor.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupgatewayhypervisor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backupgateway/v3/backupgatewayhypervisor"
 
 backupgatewayhypervisor.BackupgatewayHypervisor_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.backupgatewayHypervisor.BackupgatewayHypervisor.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupgatewayhypervisor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backupgateway/v3/backupgatewayhypervisor"
 
 backupgatewayhypervisor.BackupgatewayHypervisor_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ backupgatewayhypervisor.BackupgatewayHypervisor_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.backupgatewayHypervisor.BackupgatewayHypervisor.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupgatewayhypervisor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backupgateway/v3/backupgatewayhypervisor"
 
 backupgatewayhypervisor.BackupgatewayHypervisor_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ backupgatewayhypervisor.BackupgatewayHypervisor_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.backupgatewayHypervisor.BackupgatewayHypervisor.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupgatewayhypervisor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backupgateway/v3/backupgatewayhypervisor"
 
 backupgatewayhypervisor.BackupgatewayHypervisor_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -962,7 +962,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.backupgatewayHypervisor.BackupgatewayHypervisorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupgatewayhypervisor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backupgateway/v3/backupgatewayhypervisor"
 
 &backupgatewayhypervisor.BackupgatewayHypervisorConfig {
 	Connection: interface{},
@@ -1162,7 +1162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.backupgatewayHypervisor.BackupgatewayHypervisorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupgatewayhypervisor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backupgateway/v3/backupgatewayhypervisor"
 
 &backupgatewayhypervisor.BackupgatewayHypervisorTags {
 	Key: *string,
@@ -1210,7 +1210,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupgatewayHypervisor.BackupgatewayHypervisorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupgatewayhypervisor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backupgateway/v3/backupgatewayhypervisor"
 
 backupgatewayhypervisor.NewBackupgatewayHypervisorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) BackupgatewayHypervisorTagsList
 ```
@@ -1370,7 +1370,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupgatewayHypervisor.BackupgatewayHypervisorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/backupgatewayhypervisor"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/backupgateway/v3/backupgatewayhypervisor"
 
 backupgatewayhypervisor.NewBackupgatewayHypervisorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) BackupgatewayHypervisorTagsOutputReference
 ```

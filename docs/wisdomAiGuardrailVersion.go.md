@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrailVersion.WisdomAiGuardrailVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrailversion"
 
 wisdomaiguardrailversion.NewWisdomAiGuardrailVersion(scope Construct, id *string, config WisdomAiGuardrailVersionConfig) WisdomAiGuardrailVersion
 ```
@@ -442,7 +442,7 @@ func ResetModifiedTimeSeconds()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wisdomAiGuardrailVersion.WisdomAiGuardrailVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrailversion"
 
 wisdomaiguardrailversion.WisdomAiGuardrailVersion_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wisdomAiGuardrailVersion.WisdomAiGuardrailVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrailversion"
 
 wisdomaiguardrailversion.WisdomAiGuardrailVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ wisdomaiguardrailversion.WisdomAiGuardrailVersion_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wisdomAiGuardrailVersion.WisdomAiGuardrailVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrailversion"
 
 wisdomaiguardrailversion.WisdomAiGuardrailVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ wisdomaiguardrailversion.WisdomAiGuardrailVersion_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wisdomAiGuardrailVersion.WisdomAiGuardrailVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrailversion"
 
 wisdomaiguardrailversion.WisdomAiGuardrailVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -852,7 +852,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrailVersion.WisdomAiGuardrailVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrailversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrailversion"
 
 &wisdomaiguardrailversion.WisdomAiGuardrailVersionConfig {
 	Connection: interface{},

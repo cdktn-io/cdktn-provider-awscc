@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NetworkPerformanceMetricSubscription.Ec2NetworkPerformanceMetricSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkperformancemetricsubscription"
 
 ec2networkperformancemetricsubscription.NewEc2NetworkPerformanceMetricSubscription(scope Construct, id *string, config Ec2NetworkPerformanceMetricSubscriptionConfig) Ec2NetworkPerformanceMetricSubscription
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2NetworkPerformanceMetricSubscription.Ec2NetworkPerformanceMetricSubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkperformancemetricsubscription"
 
 ec2networkperformancemetricsubscription.Ec2NetworkPerformanceMetricSubscription_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2NetworkPerformanceMetricSubscription.Ec2NetworkPerformanceMetricSubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkperformancemetricsubscription"
 
 ec2networkperformancemetricsubscription.Ec2NetworkPerformanceMetricSubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ ec2networkperformancemetricsubscription.Ec2NetworkPerformanceMetricSubscription_
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2NetworkPerformanceMetricSubscription.Ec2NetworkPerformanceMetricSubscription.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkperformancemetricsubscription"
 
 ec2networkperformancemetricsubscription.Ec2NetworkPerformanceMetricSubscription_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ec2networkperformancemetricsubscription.Ec2NetworkPerformanceMetricSubscription_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2NetworkPerformanceMetricSubscription.Ec2NetworkPerformanceMetricSubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkperformancemetricsubscription"
 
 ec2networkperformancemetricsubscription.Ec2NetworkPerformanceMetricSubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -823,7 +823,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2NetworkPerformanceMetricSubscription.Ec2NetworkPerformanceMetricSubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2networkperformancemetricsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2networkperformancemetricsubscription"
 
 &ec2networkperformancemetricsubscription.Ec2NetworkPerformanceMetricSubscriptionConfig {
 	Connection: interface{},

@@ -239,60 +239,11 @@ export interface DataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMe
 }
 
 export function dataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadataToTerraform(struct?: DataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcSourceMetadataToTerraform(struct);
 }
-
 
 export function dataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadataToHclTerraform(struct?: DataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // capture_tool - computed: true, optional: false, required: false
-  public get captureTool() {
-    return this.getStringAttribute('capture_tool');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcSourceMetadataToHclTerraform(struct);
 }
 export interface DataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdc {
 }
@@ -350,7 +301,7 @@ export class DataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetada
   }
 
   // target_metadata - computed: true, optional: false, required: false
-  private _targetMetadata = new DataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadataOutputReference(this, "target_metadata");
+  private _targetMetadata = new DataAwsccApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcSourceMetadataOutputReference(this, "target_metadata");
   public get targetMetadata() {
     return this._targetMetadata;
   }
@@ -1258,60 +1209,11 @@ export interface DataAwsccApptestTestCaseStepsActionResourceActionM2NonManagedAp
 }
 
 export function dataAwsccApptestTestCaseStepsActionResourceActionM2NonManagedApplicationActionToTerraform(struct?: DataAwsccApptestTestCaseStepsActionResourceActionM2NonManagedApplicationAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccApptestTestCaseStepsActionResourceActionCloudformationActionToTerraform(struct);
 }
-
 
 export function dataAwsccApptestTestCaseStepsActionResourceActionM2NonManagedApplicationActionToHclTerraform(struct?: DataAwsccApptestTestCaseStepsActionResourceActionM2NonManagedApplicationAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccApptestTestCaseStepsActionResourceActionM2NonManagedApplicationActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccApptestTestCaseStepsActionResourceActionM2NonManagedApplicationAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccApptestTestCaseStepsActionResourceActionM2NonManagedApplicationAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // action_type - computed: true, optional: false, required: false
-  public get actionType() {
-    return this.getStringAttribute('action_type');
-  }
-
-  // resource - computed: true, optional: false, required: false
-  public get resource() {
-    return this.getStringAttribute('resource');
-  }
+  return dataAwsccApptestTestCaseStepsActionResourceActionCloudformationActionToHclTerraform(struct);
 }
 export interface DataAwsccApptestTestCaseStepsActionResourceAction {
 }
@@ -1375,7 +1277,7 @@ export class DataAwsccApptestTestCaseStepsActionResourceActionOutputReference ex
   }
 
   // m2_non_managed_application_action - computed: true, optional: false, required: false
-  private _m2NonManagedApplicationAction = new DataAwsccApptestTestCaseStepsActionResourceActionM2NonManagedApplicationActionOutputReference(this, "m2_non_managed_application_action");
+  private _m2NonManagedApplicationAction = new DataAwsccApptestTestCaseStepsActionResourceActionCloudformationActionOutputReference(this, "m2_non_managed_application_action");
   public get m2NonManagedApplicationAction() {
     return this._m2NonManagedApplicationAction;
   }

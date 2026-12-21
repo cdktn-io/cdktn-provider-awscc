@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectory.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectory(scope Construct, id *string, config WorkspacesDirectoryConfig) WorkspacesDirectory
 ```
@@ -685,7 +685,7 @@ func ResetWorkspaceType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectory.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.WorkspacesDirectory_IsConstruct(x interface{}) *bool
 ```
@@ -717,7 +717,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectory.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.WorkspacesDirectory_IsTerraformElement(x interface{}) *bool
 ```
@@ -731,7 +731,7 @@ workspacesdirectory.WorkspacesDirectory_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectory.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.WorkspacesDirectory_IsTerraformResource(x interface{}) *bool
 ```
@@ -745,7 +745,7 @@ workspacesdirectory.WorkspacesDirectory_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectory.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.WorkspacesDirectory_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1546,7 +1546,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryActiveDirectoryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryActiveDirectoryConfig {
 	DomainName: *string,
@@ -1596,7 +1596,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryCertificateBasedAuthProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryCertificateBasedAuthProperties {
 	CertificateAuthorityArn: *string,
@@ -1646,7 +1646,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryConfig {
 	Connection: interface{},
@@ -1656,22 +1656,22 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ActiveDirectoryConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspacesDirectory.WorkspacesDirectoryActiveDirectoryConfig,
-	CertificateBasedAuthProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspacesDirectory.WorkspacesDirectoryCertificateBasedAuthProperties,
+	ActiveDirectoryConfig: github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3.workspacesDirectory.WorkspacesDirectoryActiveDirectoryConfig,
+	CertificateBasedAuthProperties: github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3.workspacesDirectory.WorkspacesDirectoryCertificateBasedAuthProperties,
 	EnableSelfService: interface{},
 	EndpointEncryptionMode: *string,
 	IdcInstanceArn: *string,
 	IpGroupIds: *[]*string,
-	MicrosoftEntraConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspacesDirectory.WorkspacesDirectoryMicrosoftEntraConfig,
-	SamlProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspacesDirectory.WorkspacesDirectorySamlProperties,
-	SelfservicePermissions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspacesDirectory.WorkspacesDirectorySelfservicePermissions,
-	StreamingProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspacesDirectory.WorkspacesDirectoryStreamingProperties,
+	MicrosoftEntraConfig: github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3.workspacesDirectory.WorkspacesDirectoryMicrosoftEntraConfig,
+	SamlProperties: github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3.workspacesDirectory.WorkspacesDirectorySamlProperties,
+	SelfservicePermissions: github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3.workspacesDirectory.WorkspacesDirectorySelfservicePermissions,
+	StreamingProperties: github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3.workspacesDirectory.WorkspacesDirectoryStreamingProperties,
 	SubnetIds: *[]*string,
 	Tags: interface{},
 	Tenancy: *string,
 	UserIdentityType: *string,
-	WorkspaceAccessProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessProperties,
-	WorkspaceCreationProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspacesDirectory.WorkspacesDirectoryWorkspaceCreationProperties,
+	WorkspaceAccessProperties: github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessProperties,
+	WorkspaceCreationProperties: github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3.workspacesDirectory.WorkspacesDirectoryWorkspaceCreationProperties,
 	WorkspaceDirectoryDescription: *string,
 	WorkspaceDirectoryName: *string,
 	WorkspaceType: *string,
@@ -2052,7 +2052,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryIdcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryIdcConfig {
 
@@ -2065,7 +2065,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryMicrosoftEntraConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryMicrosoftEntraConfig {
 	ApplicationConfigSecretArn: *string,
@@ -2115,7 +2115,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySamlProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectorySamlProperties {
 	RelayStateParameterName: *string,
@@ -2181,7 +2181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySelfservicePermissions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectorySelfservicePermissions {
 	ChangeComputeType: *string,
@@ -2279,10 +2279,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryStreamingProperties {
-	GlobalAccelerator: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesGlobalAccelerator,
+	GlobalAccelerator: github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesGlobalAccelerator,
 	StorageConnectors: interface{},
 	StreamingExperiencePreferredProtocol: *string,
 	UserSettings: interface{},
@@ -2361,7 +2361,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesGlobalAccelerator.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryStreamingPropertiesGlobalAccelerator {
 	Mode: *string,
@@ -2411,7 +2411,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectors {
 	ConnectorType: *string,
@@ -2461,7 +2461,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesUserSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryStreamingPropertiesUserSettings {
 	Action: *string,
@@ -2527,7 +2527,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryTags {
 	Key: *string,
@@ -2577,10 +2577,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryWorkspaceAccessProperties {
-	AccessEndpointConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfig,
+	AccessEndpointConfig: github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfig,
 	DeviceTypeAndroid: *string,
 	DeviceTypeChromeOs: *string,
 	DeviceTypeIos: *string,
@@ -2755,7 +2755,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfig {
 	AccessEndpoints: interface{},
@@ -2805,7 +2805,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpoints {
 	AccessEndpointType: *string,
@@ -2855,7 +2855,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceCreationProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 &workspacesdirectory.WorkspacesDirectoryWorkspaceCreationProperties {
 	CustomSecurityGroupId: *string,
@@ -2971,7 +2971,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryActiveDirectoryConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryActiveDirectoryConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspacesDirectoryActiveDirectoryConfigOutputReference
 ```
@@ -3278,7 +3278,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryCertificateBasedAuthPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryCertificateBasedAuthPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspacesDirectoryCertificateBasedAuthPropertiesOutputReference
 ```
@@ -3585,7 +3585,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryIdcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryIdcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspacesDirectoryIdcConfigOutputReference
 ```
@@ -3856,7 +3856,7 @@ func InternalValue() WorkspacesDirectoryIdcConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryMicrosoftEntraConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryMicrosoftEntraConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspacesDirectoryMicrosoftEntraConfigOutputReference
 ```
@@ -4163,7 +4163,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySamlPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectorySamlPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspacesDirectorySamlPropertiesOutputReference
 ```
@@ -4499,7 +4499,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySelfservicePermissionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectorySelfservicePermissionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspacesDirectorySelfservicePermissionsOutputReference
 ```
@@ -4893,7 +4893,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesGlobalAcceleratorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryStreamingPropertiesGlobalAcceleratorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspacesDirectoryStreamingPropertiesGlobalAcceleratorOutputReference
 ```
@@ -5200,7 +5200,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryStreamingPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspacesDirectoryStreamingPropertiesOutputReference
 ```
@@ -5604,7 +5604,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryStreamingPropertiesStorageConnectorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WorkspacesDirectoryStreamingPropertiesStorageConnectorsList
 ```
@@ -5764,7 +5764,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryStreamingPropertiesStorageConnectorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WorkspacesDirectoryStreamingPropertiesStorageConnectorsOutputReference
 ```
@@ -6089,7 +6089,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesUserSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryStreamingPropertiesUserSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WorkspacesDirectoryStreamingPropertiesUserSettingsList
 ```
@@ -6249,7 +6249,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesUserSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryStreamingPropertiesUserSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WorkspacesDirectoryStreamingPropertiesUserSettingsOutputReference
 ```
@@ -6603,7 +6603,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WorkspacesDirectoryTagsList
 ```
@@ -6763,7 +6763,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WorkspacesDirectoryTagsOutputReference
 ```
@@ -7088,7 +7088,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsList
 ```
@@ -7248,7 +7248,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsOutputReference
 ```
@@ -7573,7 +7573,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigOutputReference
 ```
@@ -7893,7 +7893,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryWorkspaceAccessPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspacesDirectoryWorkspaceAccessPropertiesOutputReference
 ```
@@ -8445,7 +8445,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceCreationPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/workspacesdirectory"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/workspaces/v3/workspacesdirectory"
 
 workspacesdirectory.NewWorkspacesDirectoryWorkspaceCreationPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WorkspacesDirectoryWorkspaceCreationPropertiesOutputReference
 ```

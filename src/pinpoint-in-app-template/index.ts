@@ -369,120 +369,11 @@ export interface PinpointInAppTemplateContentPrimaryBtnAndroid {
 }
 
 export function pinpointInAppTemplateContentPrimaryBtnAndroidToTerraform(struct?: PinpointInAppTemplateContentPrimaryBtnAndroid | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    button_action: cdktn.stringToTerraform(struct!.buttonAction),
-    link: cdktn.stringToTerraform(struct!.link),
-  }
+  return pinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct);
 }
-
 
 export function pinpointInAppTemplateContentPrimaryBtnAndroidToHclTerraform(struct?: PinpointInAppTemplateContentPrimaryBtnAndroid | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    button_action: {
-      value: cdktn.stringToHclTerraform(struct!.buttonAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    link: {
-      value: cdktn.stringToHclTerraform(struct!.link),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PinpointInAppTemplateContentPrimaryBtnAndroidOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PinpointInAppTemplateContentPrimaryBtnAndroid | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._buttonAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.buttonAction = this._buttonAction;
-    }
-    if (this._link !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.link = this._link;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PinpointInAppTemplateContentPrimaryBtnAndroid | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._buttonAction = undefined;
-      this._link = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._buttonAction = value.buttonAction;
-      this._link = value.link;
-    }
-  }
-
-  // button_action - computed: true, optional: true, required: false
-  private _buttonAction?: string; 
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-  public set buttonAction(value: string) {
-    this._buttonAction = value;
-  }
-  public resetButtonAction() {
-    this._buttonAction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get buttonActionInput() {
-    return this._buttonAction;
-  }
-
-  // link - computed: true, optional: true, required: false
-  private _link?: string; 
-  public get link() {
-    return this.getStringAttribute('link');
-  }
-  public set link(value: string) {
-    this._link = value;
-  }
-  public resetLink() {
-    this._link = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get linkInput() {
-    return this._link;
-  }
+  return pinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct);
 }
 export interface PinpointInAppTemplateContentPrimaryBtnDefaultConfig {
   /**
@@ -882,120 +773,11 @@ export interface PinpointInAppTemplateContentPrimaryBtnWeb {
 }
 
 export function pinpointInAppTemplateContentPrimaryBtnWebToTerraform(struct?: PinpointInAppTemplateContentPrimaryBtnWeb | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    button_action: cdktn.stringToTerraform(struct!.buttonAction),
-    link: cdktn.stringToTerraform(struct!.link),
-  }
+  return pinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct);
 }
-
 
 export function pinpointInAppTemplateContentPrimaryBtnWebToHclTerraform(struct?: PinpointInAppTemplateContentPrimaryBtnWeb | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    button_action: {
-      value: cdktn.stringToHclTerraform(struct!.buttonAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    link: {
-      value: cdktn.stringToHclTerraform(struct!.link),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PinpointInAppTemplateContentPrimaryBtnWebOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PinpointInAppTemplateContentPrimaryBtnWeb | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._buttonAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.buttonAction = this._buttonAction;
-    }
-    if (this._link !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.link = this._link;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PinpointInAppTemplateContentPrimaryBtnWeb | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._buttonAction = undefined;
-      this._link = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._buttonAction = value.buttonAction;
-      this._link = value.link;
-    }
-  }
-
-  // button_action - computed: true, optional: true, required: false
-  private _buttonAction?: string; 
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-  public set buttonAction(value: string) {
-    this._buttonAction = value;
-  }
-  public resetButtonAction() {
-    this._buttonAction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get buttonActionInput() {
-    return this._buttonAction;
-  }
-
-  // link - computed: true, optional: true, required: false
-  private _link?: string; 
-  public get link() {
-    return this.getStringAttribute('link');
-  }
-  public set link(value: string) {
-    this._link = value;
-  }
-  public resetLink() {
-    this._link = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get linkInput() {
-    return this._link;
-  }
+  return pinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct);
 }
 export interface PinpointInAppTemplateContentPrimaryBtn {
   /**
@@ -1022,10 +804,10 @@ export function pinpointInAppTemplateContentPrimaryBtnToTerraform(struct?: Pinpo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    android: pinpointInAppTemplateContentPrimaryBtnAndroidToTerraform(struct!.android),
+    android: pinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct!.android),
     default_config: pinpointInAppTemplateContentPrimaryBtnDefaultConfigToTerraform(struct!.defaultConfig),
     ios: pinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct!.ios),
-    web: pinpointInAppTemplateContentPrimaryBtnWebToTerraform(struct!.web),
+    web: pinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct!.web),
   }
 }
 
@@ -1037,10 +819,10 @@ export function pinpointInAppTemplateContentPrimaryBtnToHclTerraform(struct?: Pi
   }
   const attrs = {
     android: {
-      value: pinpointInAppTemplateContentPrimaryBtnAndroidToHclTerraform(struct!.android),
+      value: pinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct!.android),
       isBlock: true,
       type: "struct",
-      storageClassType: "PinpointInAppTemplateContentPrimaryBtnAndroid",
+      storageClassType: "PinpointInAppTemplateContentPrimaryBtnIos",
     },
     default_config: {
       value: pinpointInAppTemplateContentPrimaryBtnDefaultConfigToHclTerraform(struct!.defaultConfig),
@@ -1055,10 +837,10 @@ export function pinpointInAppTemplateContentPrimaryBtnToHclTerraform(struct?: Pi
       storageClassType: "PinpointInAppTemplateContentPrimaryBtnIos",
     },
     web: {
-      value: pinpointInAppTemplateContentPrimaryBtnWebToHclTerraform(struct!.web),
+      value: pinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct!.web),
       isBlock: true,
       type: "struct",
-      storageClassType: "PinpointInAppTemplateContentPrimaryBtnWeb",
+      storageClassType: "PinpointInAppTemplateContentPrimaryBtnIos",
     },
   };
 
@@ -1127,7 +909,7 @@ export class PinpointInAppTemplateContentPrimaryBtnOutputReference extends cdktn
   }
 
   // android - computed: true, optional: true, required: false
-  private _android = new PinpointInAppTemplateContentPrimaryBtnAndroidOutputReference(this, "android");
+  private _android = new PinpointInAppTemplateContentPrimaryBtnIosOutputReference(this, "android");
   public get android() {
     return this._android;
   }
@@ -1138,7 +920,7 @@ export class PinpointInAppTemplateContentPrimaryBtnOutputReference extends cdktn
     this._android.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get androidInput() {
+  public get androidInput(): PinpointInAppTemplateContentPrimaryBtnAndroid | cdktn.IResolvable | undefined {
     return this._android.internalValue;
   }
 
@@ -1175,7 +957,7 @@ export class PinpointInAppTemplateContentPrimaryBtnOutputReference extends cdktn
   }
 
   // web - computed: true, optional: true, required: false
-  private _web = new PinpointInAppTemplateContentPrimaryBtnWebOutputReference(this, "web");
+  private _web = new PinpointInAppTemplateContentPrimaryBtnIosOutputReference(this, "web");
   public get web() {
     return this._web;
   }
@@ -1186,7 +968,7 @@ export class PinpointInAppTemplateContentPrimaryBtnOutputReference extends cdktn
     this._web.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get webInput() {
+  public get webInput(): PinpointInAppTemplateContentPrimaryBtnWeb | cdktn.IResolvable | undefined {
     return this._web.internalValue;
   }
 }
@@ -1202,120 +984,11 @@ export interface PinpointInAppTemplateContentSecondaryBtnAndroid {
 }
 
 export function pinpointInAppTemplateContentSecondaryBtnAndroidToTerraform(struct?: PinpointInAppTemplateContentSecondaryBtnAndroid | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    button_action: cdktn.stringToTerraform(struct!.buttonAction),
-    link: cdktn.stringToTerraform(struct!.link),
-  }
+  return pinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct);
 }
-
 
 export function pinpointInAppTemplateContentSecondaryBtnAndroidToHclTerraform(struct?: PinpointInAppTemplateContentSecondaryBtnAndroid | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    button_action: {
-      value: cdktn.stringToHclTerraform(struct!.buttonAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    link: {
-      value: cdktn.stringToHclTerraform(struct!.link),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PinpointInAppTemplateContentSecondaryBtnAndroidOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PinpointInAppTemplateContentSecondaryBtnAndroid | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._buttonAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.buttonAction = this._buttonAction;
-    }
-    if (this._link !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.link = this._link;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PinpointInAppTemplateContentSecondaryBtnAndroid | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._buttonAction = undefined;
-      this._link = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._buttonAction = value.buttonAction;
-      this._link = value.link;
-    }
-  }
-
-  // button_action - computed: true, optional: true, required: false
-  private _buttonAction?: string; 
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-  public set buttonAction(value: string) {
-    this._buttonAction = value;
-  }
-  public resetButtonAction() {
-    this._buttonAction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get buttonActionInput() {
-    return this._buttonAction;
-  }
-
-  // link - computed: true, optional: true, required: false
-  private _link?: string; 
-  public get link() {
-    return this.getStringAttribute('link');
-  }
-  public set link(value: string) {
-    this._link = value;
-  }
-  public resetLink() {
-    this._link = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get linkInput() {
-    return this._link;
-  }
+  return pinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct);
 }
 export interface PinpointInAppTemplateContentSecondaryBtnDefaultConfig {
   /**
@@ -1345,236 +1018,11 @@ export interface PinpointInAppTemplateContentSecondaryBtnDefaultConfig {
 }
 
 export function pinpointInAppTemplateContentSecondaryBtnDefaultConfigToTerraform(struct?: PinpointInAppTemplateContentSecondaryBtnDefaultConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    background_color: cdktn.stringToTerraform(struct!.backgroundColor),
-    border_radius: cdktn.numberToTerraform(struct!.borderRadius),
-    button_action: cdktn.stringToTerraform(struct!.buttonAction),
-    link: cdktn.stringToTerraform(struct!.link),
-    text: cdktn.stringToTerraform(struct!.text),
-    text_color: cdktn.stringToTerraform(struct!.textColor),
-  }
+  return pinpointInAppTemplateContentPrimaryBtnDefaultConfigToTerraform(struct);
 }
-
 
 export function pinpointInAppTemplateContentSecondaryBtnDefaultConfigToHclTerraform(struct?: PinpointInAppTemplateContentSecondaryBtnDefaultConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    background_color: {
-      value: cdktn.stringToHclTerraform(struct!.backgroundColor),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    border_radius: {
-      value: cdktn.numberToHclTerraform(struct!.borderRadius),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    button_action: {
-      value: cdktn.stringToHclTerraform(struct!.buttonAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    link: {
-      value: cdktn.stringToHclTerraform(struct!.link),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text: {
-      value: cdktn.stringToHclTerraform(struct!.text),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text_color: {
-      value: cdktn.stringToHclTerraform(struct!.textColor),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PinpointInAppTemplateContentSecondaryBtnDefaultConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PinpointInAppTemplateContentSecondaryBtnDefaultConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._backgroundColor !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.backgroundColor = this._backgroundColor;
-    }
-    if (this._borderRadius !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.borderRadius = this._borderRadius;
-    }
-    if (this._buttonAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.buttonAction = this._buttonAction;
-    }
-    if (this._link !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.link = this._link;
-    }
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    if (this._textColor !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.textColor = this._textColor;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PinpointInAppTemplateContentSecondaryBtnDefaultConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._backgroundColor = undefined;
-      this._borderRadius = undefined;
-      this._buttonAction = undefined;
-      this._link = undefined;
-      this._text = undefined;
-      this._textColor = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._backgroundColor = value.backgroundColor;
-      this._borderRadius = value.borderRadius;
-      this._buttonAction = value.buttonAction;
-      this._link = value.link;
-      this._text = value.text;
-      this._textColor = value.textColor;
-    }
-  }
-
-  // background_color - computed: true, optional: true, required: false
-  private _backgroundColor?: string; 
-  public get backgroundColor() {
-    return this.getStringAttribute('background_color');
-  }
-  public set backgroundColor(value: string) {
-    this._backgroundColor = value;
-  }
-  public resetBackgroundColor() {
-    this._backgroundColor = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get backgroundColorInput() {
-    return this._backgroundColor;
-  }
-
-  // border_radius - computed: true, optional: true, required: false
-  private _borderRadius?: number; 
-  public get borderRadius() {
-    return this.getNumberAttribute('border_radius');
-  }
-  public set borderRadius(value: number) {
-    this._borderRadius = value;
-  }
-  public resetBorderRadius() {
-    this._borderRadius = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get borderRadiusInput() {
-    return this._borderRadius;
-  }
-
-  // button_action - computed: true, optional: true, required: false
-  private _buttonAction?: string; 
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-  public set buttonAction(value: string) {
-    this._buttonAction = value;
-  }
-  public resetButtonAction() {
-    this._buttonAction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get buttonActionInput() {
-    return this._buttonAction;
-  }
-
-  // link - computed: true, optional: true, required: false
-  private _link?: string; 
-  public get link() {
-    return this.getStringAttribute('link');
-  }
-  public set link(value: string) {
-    this._link = value;
-  }
-  public resetLink() {
-    this._link = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get linkInput() {
-    return this._link;
-  }
-
-  // text - computed: true, optional: true, required: false
-  private _text?: string; 
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-  public set text(value: string) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
-
-  // text_color - computed: true, optional: true, required: false
-  private _textColor?: string; 
-  public get textColor() {
-    return this.getStringAttribute('text_color');
-  }
-  public set textColor(value: string) {
-    this._textColor = value;
-  }
-  public resetTextColor() {
-    this._textColor = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textColorInput() {
-    return this._textColor;
-  }
+  return pinpointInAppTemplateContentPrimaryBtnDefaultConfigToHclTerraform(struct);
 }
 export interface PinpointInAppTemplateContentSecondaryBtnIos {
   /**
@@ -1588,120 +1036,11 @@ export interface PinpointInAppTemplateContentSecondaryBtnIos {
 }
 
 export function pinpointInAppTemplateContentSecondaryBtnIosToTerraform(struct?: PinpointInAppTemplateContentSecondaryBtnIos | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    button_action: cdktn.stringToTerraform(struct!.buttonAction),
-    link: cdktn.stringToTerraform(struct!.link),
-  }
+  return pinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct);
 }
-
 
 export function pinpointInAppTemplateContentSecondaryBtnIosToHclTerraform(struct?: PinpointInAppTemplateContentSecondaryBtnIos | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    button_action: {
-      value: cdktn.stringToHclTerraform(struct!.buttonAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    link: {
-      value: cdktn.stringToHclTerraform(struct!.link),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PinpointInAppTemplateContentSecondaryBtnIosOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PinpointInAppTemplateContentSecondaryBtnIos | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._buttonAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.buttonAction = this._buttonAction;
-    }
-    if (this._link !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.link = this._link;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PinpointInAppTemplateContentSecondaryBtnIos | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._buttonAction = undefined;
-      this._link = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._buttonAction = value.buttonAction;
-      this._link = value.link;
-    }
-  }
-
-  // button_action - computed: true, optional: true, required: false
-  private _buttonAction?: string; 
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-  public set buttonAction(value: string) {
-    this._buttonAction = value;
-  }
-  public resetButtonAction() {
-    this._buttonAction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get buttonActionInput() {
-    return this._buttonAction;
-  }
-
-  // link - computed: true, optional: true, required: false
-  private _link?: string; 
-  public get link() {
-    return this.getStringAttribute('link');
-  }
-  public set link(value: string) {
-    this._link = value;
-  }
-  public resetLink() {
-    this._link = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get linkInput() {
-    return this._link;
-  }
+  return pinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct);
 }
 export interface PinpointInAppTemplateContentSecondaryBtnWeb {
   /**
@@ -1715,120 +1054,11 @@ export interface PinpointInAppTemplateContentSecondaryBtnWeb {
 }
 
 export function pinpointInAppTemplateContentSecondaryBtnWebToTerraform(struct?: PinpointInAppTemplateContentSecondaryBtnWeb | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    button_action: cdktn.stringToTerraform(struct!.buttonAction),
-    link: cdktn.stringToTerraform(struct!.link),
-  }
+  return pinpointInAppTemplateContentPrimaryBtnIosToTerraform(struct);
 }
-
 
 export function pinpointInAppTemplateContentSecondaryBtnWebToHclTerraform(struct?: PinpointInAppTemplateContentSecondaryBtnWeb | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    button_action: {
-      value: cdktn.stringToHclTerraform(struct!.buttonAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    link: {
-      value: cdktn.stringToHclTerraform(struct!.link),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PinpointInAppTemplateContentSecondaryBtnWebOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PinpointInAppTemplateContentSecondaryBtnWeb | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._buttonAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.buttonAction = this._buttonAction;
-    }
-    if (this._link !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.link = this._link;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PinpointInAppTemplateContentSecondaryBtnWeb | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._buttonAction = undefined;
-      this._link = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._buttonAction = value.buttonAction;
-      this._link = value.link;
-    }
-  }
-
-  // button_action - computed: true, optional: true, required: false
-  private _buttonAction?: string; 
-  public get buttonAction() {
-    return this.getStringAttribute('button_action');
-  }
-  public set buttonAction(value: string) {
-    this._buttonAction = value;
-  }
-  public resetButtonAction() {
-    this._buttonAction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get buttonActionInput() {
-    return this._buttonAction;
-  }
-
-  // link - computed: true, optional: true, required: false
-  private _link?: string; 
-  public get link() {
-    return this.getStringAttribute('link');
-  }
-  public set link(value: string) {
-    this._link = value;
-  }
-  public resetLink() {
-    this._link = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get linkInput() {
-    return this._link;
-  }
+  return pinpointInAppTemplateContentPrimaryBtnIosToHclTerraform(struct);
 }
 export interface PinpointInAppTemplateContentSecondaryBtn {
   /**
@@ -1850,178 +1080,11 @@ export interface PinpointInAppTemplateContentSecondaryBtn {
 }
 
 export function pinpointInAppTemplateContentSecondaryBtnToTerraform(struct?: PinpointInAppTemplateContentSecondaryBtn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    android: pinpointInAppTemplateContentSecondaryBtnAndroidToTerraform(struct!.android),
-    default_config: pinpointInAppTemplateContentSecondaryBtnDefaultConfigToTerraform(struct!.defaultConfig),
-    ios: pinpointInAppTemplateContentSecondaryBtnIosToTerraform(struct!.ios),
-    web: pinpointInAppTemplateContentSecondaryBtnWebToTerraform(struct!.web),
-  }
+  return pinpointInAppTemplateContentPrimaryBtnToTerraform(struct);
 }
-
 
 export function pinpointInAppTemplateContentSecondaryBtnToHclTerraform(struct?: PinpointInAppTemplateContentSecondaryBtn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    android: {
-      value: pinpointInAppTemplateContentSecondaryBtnAndroidToHclTerraform(struct!.android),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "PinpointInAppTemplateContentSecondaryBtnAndroid",
-    },
-    default_config: {
-      value: pinpointInAppTemplateContentSecondaryBtnDefaultConfigToHclTerraform(struct!.defaultConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "PinpointInAppTemplateContentSecondaryBtnDefaultConfig",
-    },
-    ios: {
-      value: pinpointInAppTemplateContentSecondaryBtnIosToHclTerraform(struct!.ios),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "PinpointInAppTemplateContentSecondaryBtnIos",
-    },
-    web: {
-      value: pinpointInAppTemplateContentSecondaryBtnWebToHclTerraform(struct!.web),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "PinpointInAppTemplateContentSecondaryBtnWeb",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PinpointInAppTemplateContentSecondaryBtnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PinpointInAppTemplateContentSecondaryBtn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._android?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.android = this._android?.internalValue;
-    }
-    if (this._defaultConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultConfig = this._defaultConfig?.internalValue;
-    }
-    if (this._ios?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ios = this._ios?.internalValue;
-    }
-    if (this._web?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.web = this._web?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PinpointInAppTemplateContentSecondaryBtn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._android.internalValue = undefined;
-      this._defaultConfig.internalValue = undefined;
-      this._ios.internalValue = undefined;
-      this._web.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._android.internalValue = value.android;
-      this._defaultConfig.internalValue = value.defaultConfig;
-      this._ios.internalValue = value.ios;
-      this._web.internalValue = value.web;
-    }
-  }
-
-  // android - computed: true, optional: true, required: false
-  private _android = new PinpointInAppTemplateContentSecondaryBtnAndroidOutputReference(this, "android");
-  public get android() {
-    return this._android;
-  }
-  public putAndroid(value: PinpointInAppTemplateContentSecondaryBtnAndroid) {
-    this._android.internalValue = value;
-  }
-  public resetAndroid() {
-    this._android.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get androidInput() {
-    return this._android.internalValue;
-  }
-
-  // default_config - computed: true, optional: true, required: false
-  private _defaultConfig = new PinpointInAppTemplateContentSecondaryBtnDefaultConfigOutputReference(this, "default_config");
-  public get defaultConfig() {
-    return this._defaultConfig;
-  }
-  public putDefaultConfig(value: PinpointInAppTemplateContentSecondaryBtnDefaultConfig) {
-    this._defaultConfig.internalValue = value;
-  }
-  public resetDefaultConfig() {
-    this._defaultConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultConfigInput() {
-    return this._defaultConfig.internalValue;
-  }
-
-  // ios - computed: true, optional: true, required: false
-  private _ios = new PinpointInAppTemplateContentSecondaryBtnIosOutputReference(this, "ios");
-  public get ios() {
-    return this._ios;
-  }
-  public putIos(value: PinpointInAppTemplateContentSecondaryBtnIos) {
-    this._ios.internalValue = value;
-  }
-  public resetIos() {
-    this._ios.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iosInput() {
-    return this._ios.internalValue;
-  }
-
-  // web - computed: true, optional: true, required: false
-  private _web = new PinpointInAppTemplateContentSecondaryBtnWebOutputReference(this, "web");
-  public get web() {
-    return this._web;
-  }
-  public putWeb(value: PinpointInAppTemplateContentSecondaryBtnWeb) {
-    this._web.internalValue = value;
-  }
-  public resetWeb() {
-    this._web.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get webInput() {
-    return this._web.internalValue;
-  }
+  return pinpointInAppTemplateContentPrimaryBtnToHclTerraform(struct);
 }
 export interface PinpointInAppTemplateContent {
   /**
@@ -2061,7 +1124,7 @@ export function pinpointInAppTemplateContentToTerraform(struct?: PinpointInAppTe
     header_config: pinpointInAppTemplateContentHeaderConfigToTerraform(struct!.headerConfig),
     image_url: cdktn.stringToTerraform(struct!.imageUrl),
     primary_btn: pinpointInAppTemplateContentPrimaryBtnToTerraform(struct!.primaryBtn),
-    secondary_btn: pinpointInAppTemplateContentSecondaryBtnToTerraform(struct!.secondaryBtn),
+    secondary_btn: pinpointInAppTemplateContentPrimaryBtnToTerraform(struct!.secondaryBtn),
   }
 }
 
@@ -2103,10 +1166,10 @@ export function pinpointInAppTemplateContentToHclTerraform(struct?: PinpointInAp
       storageClassType: "PinpointInAppTemplateContentPrimaryBtn",
     },
     secondary_btn: {
-      value: pinpointInAppTemplateContentSecondaryBtnToHclTerraform(struct!.secondaryBtn),
+      value: pinpointInAppTemplateContentPrimaryBtnToHclTerraform(struct!.secondaryBtn),
       isBlock: true,
       type: "struct",
-      storageClassType: "PinpointInAppTemplateContentSecondaryBtn",
+      storageClassType: "PinpointInAppTemplateContentPrimaryBtn",
     },
   };
 
@@ -2269,7 +1332,7 @@ export class PinpointInAppTemplateContentOutputReference extends cdktn.ComplexOb
   }
 
   // secondary_btn - computed: true, optional: true, required: false
-  private _secondaryBtn = new PinpointInAppTemplateContentSecondaryBtnOutputReference(this, "secondary_btn");
+  private _secondaryBtn = new PinpointInAppTemplateContentPrimaryBtnOutputReference(this, "secondary_btn");
   public get secondaryBtn() {
     return this._secondaryBtn;
   }
@@ -2280,7 +1343,7 @@ export class PinpointInAppTemplateContentOutputReference extends cdktn.ComplexOb
     this._secondaryBtn.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secondaryBtnInput() {
+  public get secondaryBtnInput(): PinpointInAppTemplateContentSecondaryBtn | cdktn.IResolvable | undefined {
     return this._secondaryBtn.internalValue;
   }
 }

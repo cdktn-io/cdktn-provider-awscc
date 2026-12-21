@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraFaq.DataAwsccKendraFaq.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrafaq"
 
 dataawscckendrafaq.NewDataAwsccKendraFaq(scope Construct, id *string, config DataAwsccKendraFaqConfig) DataAwsccKendraFaq
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccKendraFaq.DataAwsccKendraFaq.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrafaq"
 
 dataawscckendrafaq.DataAwsccKendraFaq_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccKendraFaq.DataAwsccKendraFaq.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrafaq"
 
 dataawscckendrafaq.DataAwsccKendraFaq_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscckendrafaq.DataAwsccKendraFaq_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccKendraFaq.DataAwsccKendraFaq.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrafaq"
 
 dataawscckendrafaq.DataAwsccKendraFaq_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscckendrafaq.DataAwsccKendraFaq_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccKendraFaq.DataAwsccKendraFaq.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrafaq"
 
 dataawscckendrafaq.DataAwsccKendraFaq_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraFaq.DataAwsccKendraFaqConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrafaq"
 
 &dataawscckendrafaq.DataAwsccKendraFaqConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraFaq.DataAwsccKendraFaqS3Path.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrafaq"
 
 &dataawscckendrafaq.DataAwsccKendraFaqS3Path {
 
@@ -866,7 +866,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccKendraFaq.DataAwsccKendraFaqTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrafaq"
 
 &dataawscckendrafaq.DataAwsccKendraFaqTags {
 
@@ -881,7 +881,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraFaq.DataAwsccKendraFaqS3PathOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrafaq"
 
 dataawscckendrafaq.NewDataAwsccKendraFaqS3PathOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccKendraFaqS3PathOutputReference
 ```
@@ -1152,7 +1152,7 @@ func InternalValue() DataAwsccKendraFaqS3Path
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraFaq.DataAwsccKendraFaqTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrafaq"
 
 dataawscckendrafaq.NewDataAwsccKendraFaqTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccKendraFaqTagsList
 ```
@@ -1301,7 +1301,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraFaq.DataAwsccKendraFaqTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscckendrafaq"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kendra/v3/dataawscckendrafaq"
 
 dataawscckendrafaq.NewDataAwsccKendraFaqTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccKendraFaqTagsOutputReference
 ```

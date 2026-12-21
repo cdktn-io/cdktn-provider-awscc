@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportappSlackWorkspaceConfigurations.DataAwsccSupportappSlackWorkspaceConfigurations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackworkspaceconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackworkspaceconfigurations"
 
 dataawsccsupportappslackworkspaceconfigurations.NewDataAwsccSupportappSlackWorkspaceConfigurations(scope Construct, id *string, config DataAwsccSupportappSlackWorkspaceConfigurationsConfig) DataAwsccSupportappSlackWorkspaceConfigurations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSupportappSlackWorkspaceConfigurations.DataAwsccSupportappSlackWorkspaceConfigurations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackworkspaceconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackworkspaceconfigurations"
 
 dataawsccsupportappslackworkspaceconfigurations.DataAwsccSupportappSlackWorkspaceConfigurations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSupportappSlackWorkspaceConfigurations.DataAwsccSupportappSlackWorkspaceConfigurations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackworkspaceconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackworkspaceconfigurations"
 
 dataawsccsupportappslackworkspaceconfigurations.DataAwsccSupportappSlackWorkspaceConfigurations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsupportappslackworkspaceconfigurations.DataAwsccSupportappSlackWorkspac
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSupportappSlackWorkspaceConfigurations.DataAwsccSupportappSlackWorkspaceConfigurations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackworkspaceconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackworkspaceconfigurations"
 
 dataawsccsupportappslackworkspaceconfigurations.DataAwsccSupportappSlackWorkspaceConfigurations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsupportappslackworkspaceconfigurations.DataAwsccSupportappSlackWorkspac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSupportappSlackWorkspaceConfigurations.DataAwsccSupportappSlackWorkspaceConfigurations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackworkspaceconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackworkspaceconfigurations"
 
 dataawsccsupportappslackworkspaceconfigurations.DataAwsccSupportappSlackWorkspaceConfigurations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSupportappSlackWorkspaceConfigurations.DataAwsccSupportappSlackWorkspaceConfigurationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsupportappslackworkspaceconfigurations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/dataawsccsupportappslackworkspaceconfigurations"
 
 &dataawsccsupportappslackworkspaceconfigurations.DataAwsccSupportappSlackWorkspaceConfigurationsConfig {
 	Connection: interface{},

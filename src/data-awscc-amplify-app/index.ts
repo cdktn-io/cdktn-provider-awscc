@@ -26,145 +26,21 @@ export interface DataAwsccAmplifyAppAutoBranchCreationConfigBasicAuthConfig {
 }
 
 export function dataAwsccAmplifyAppAutoBranchCreationConfigBasicAuthConfigToTerraform(struct?: DataAwsccAmplifyAppAutoBranchCreationConfigBasicAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifyAppBasicAuthConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifyAppAutoBranchCreationConfigBasicAuthConfigToHclTerraform(struct?: DataAwsccAmplifyAppAutoBranchCreationConfigBasicAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifyAppAutoBranchCreationConfigBasicAuthConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAmplifyAppAutoBranchCreationConfigBasicAuthConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifyAppAutoBranchCreationConfigBasicAuthConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enable_basic_auth - computed: true, optional: false, required: false
-  public get enableBasicAuth() {
-    return this.getBooleanAttribute('enable_basic_auth');
-  }
-
-  // password - computed: true, optional: false, required: false
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-
-  // username - computed: true, optional: false, required: false
-  public get username() {
-    return this.getStringAttribute('username');
-  }
+  return dataAwsccAmplifyAppBasicAuthConfigToHclTerraform(struct);
 }
 export interface DataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariables {
 }
 
 export function dataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariablesToTerraform(struct?: DataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariables): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAmplifyAppEnvironmentVariablesToTerraform(struct);
 }
-
 
 export function dataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariablesToHclTerraform(struct?: DataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariables): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariablesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariables | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariables | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariablesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariablesOutputReference {
-    return new DataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariablesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccAmplifyAppEnvironmentVariablesToHclTerraform(struct);
 }
 export interface DataAwsccAmplifyAppAutoBranchCreationConfig {
 }
@@ -221,7 +97,7 @@ export class DataAwsccAmplifyAppAutoBranchCreationConfigOutputReference extends 
   }
 
   // basic_auth_config - computed: true, optional: false, required: false
-  private _basicAuthConfig = new DataAwsccAmplifyAppAutoBranchCreationConfigBasicAuthConfigOutputReference(this, "basic_auth_config");
+  private _basicAuthConfig = new DataAwsccAmplifyAppBasicAuthConfigOutputReference(this, "basic_auth_config");
   public get basicAuthConfig() {
     return this._basicAuthConfig;
   }
@@ -252,7 +128,7 @@ export class DataAwsccAmplifyAppAutoBranchCreationConfigOutputReference extends 
   }
 
   // environment_variables - computed: true, optional: false, required: false
-  private _environmentVariables = new DataAwsccAmplifyAppAutoBranchCreationConfigEnvironmentVariablesList(this, "environment_variables", false);
+  private _environmentVariables = new DataAwsccAmplifyAppEnvironmentVariablesList(this, "environment_variables", false);
   public get environmentVariables() {
     return this._environmentVariables;
   }

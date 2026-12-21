@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.NewGameliftGameServerGroup(scope Construct, id *string, config GameliftGameServerGroupConfig) GameliftGameServerGroup
 ```
@@ -550,7 +550,7 @@ func ResetVpcSubnets()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.GameliftGameServerGroup_IsConstruct(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.GameliftGameServerGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ gameliftgameservergroup.GameliftGameServerGroup_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.GameliftGameServerGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -610,7 +610,7 @@ gameliftgameservergroup.GameliftGameServerGroup_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.GameliftGameServerGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1136,11 +1136,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 &gameliftgameservergroup.GameliftGameServerGroupAutoScalingPolicy {
 	EstimatedInstanceWarmup: *f64,
-	TargetTrackingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicyTargetTrackingConfiguration,
+	TargetTrackingConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicyTargetTrackingConfiguration,
 }
 ```
 
@@ -1186,7 +1186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicyTargetTrackingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 &gameliftgameservergroup.GameliftGameServerGroupAutoScalingPolicyTargetTrackingConfiguration {
 	TargetValue: *f64,
@@ -1220,7 +1220,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 &gameliftgameservergroup.GameliftGameServerGroupConfig {
 	Connection: interface{},
@@ -1233,11 +1233,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameserverg
 	GameServerGroupName: *string,
 	InstanceDefinitions: interface{},
 	RoleArn: *string,
-	AutoScalingPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicy,
+	AutoScalingPolicy: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicy,
 	BalancingStrategy: *string,
 	DeleteOption: *string,
 	GameServerProtectionPolicy: *string,
-	LaunchTemplate: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.gameliftGameServerGroup.GameliftGameServerGroupLaunchTemplate,
+	LaunchTemplate: github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3.gameliftGameServerGroup.GameliftGameServerGroupLaunchTemplate,
 	MaxSize: *f64,
 	MinSize: *f64,
 	Tags: interface{},
@@ -1526,7 +1526,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupInstanceDefinitions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 &gameliftgameservergroup.GameliftGameServerGroupInstanceDefinitions {
 	InstanceType: *string,
@@ -1576,7 +1576,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupLaunchTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 &gameliftgameservergroup.GameliftGameServerGroupLaunchTemplate {
 	LaunchTemplateId: *string,
@@ -1642,7 +1642,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 &gameliftgameservergroup.GameliftGameServerGroupTags {
 	Key: *string,
@@ -1694,7 +1694,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.NewGameliftGameServerGroupAutoScalingPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftGameServerGroupAutoScalingPolicyOutputReference
 ```
@@ -2014,7 +2014,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicyTargetTrackingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.NewGameliftGameServerGroupAutoScalingPolicyTargetTrackingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftGameServerGroupAutoScalingPolicyTargetTrackingConfigurationOutputReference
 ```
@@ -2292,7 +2292,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupInstanceDefinitionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.NewGameliftGameServerGroupInstanceDefinitionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftGameServerGroupInstanceDefinitionsList
 ```
@@ -2452,7 +2452,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupInstanceDefinitionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.NewGameliftGameServerGroupInstanceDefinitionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftGameServerGroupInstanceDefinitionsOutputReference
 ```
@@ -2770,7 +2770,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupLaunchTemplateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.NewGameliftGameServerGroupLaunchTemplateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GameliftGameServerGroupLaunchTemplateOutputReference
 ```
@@ -3106,7 +3106,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.NewGameliftGameServerGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GameliftGameServerGroupTagsList
 ```
@@ -3266,7 +3266,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/gameliftgameservergroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/gamelift/v3/gameliftgameservergroup"
 
 gameliftgameservergroup.NewGameliftGameServerGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GameliftGameServerGroupTagsOutputReference
 ```

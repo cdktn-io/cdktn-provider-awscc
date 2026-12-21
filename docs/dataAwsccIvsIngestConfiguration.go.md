@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsIngestConfiguration.DataAwsccIvsIngestConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsingestconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsingestconfiguration"
 
 dataawsccivsingestconfiguration.NewDataAwsccIvsIngestConfiguration(scope Construct, id *string, config DataAwsccIvsIngestConfigurationConfig) DataAwsccIvsIngestConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIvsIngestConfiguration.DataAwsccIvsIngestConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsingestconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsingestconfiguration"
 
 dataawsccivsingestconfiguration.DataAwsccIvsIngestConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIvsIngestConfiguration.DataAwsccIvsIngestConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsingestconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsingestconfiguration"
 
 dataawsccivsingestconfiguration.DataAwsccIvsIngestConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccivsingestconfiguration.DataAwsccIvsIngestConfiguration_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIvsIngestConfiguration.DataAwsccIvsIngestConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsingestconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsingestconfiguration"
 
 dataawsccivsingestconfiguration.DataAwsccIvsIngestConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccivsingestconfiguration.DataAwsccIvsIngestConfiguration_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIvsIngestConfiguration.DataAwsccIvsIngestConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsingestconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsingestconfiguration"
 
 dataawsccivsingestconfiguration.DataAwsccIvsIngestConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -732,7 +732,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsIngestConfiguration.DataAwsccIvsIngestConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsingestconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsingestconfiguration"
 
 &dataawsccivsingestconfiguration.DataAwsccIvsIngestConfigurationConfig {
 	Connection: interface{},
@@ -853,7 +853,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsIngestConfiguration.DataAwsccIvsIngestConfigurationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsingestconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsingestconfiguration"
 
 &dataawsccivsingestconfiguration.DataAwsccIvsIngestConfigurationTags {
 
@@ -868,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsingestc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsIngestConfiguration.DataAwsccIvsIngestConfigurationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsingestconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsingestconfiguration"
 
 dataawsccivsingestconfiguration.NewDataAwsccIvsIngestConfigurationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIvsIngestConfigurationTagsList
 ```
@@ -1017,7 +1017,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsIngestConfiguration.DataAwsccIvsIngestConfigurationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsingestconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsingestconfiguration"
 
 dataawsccivsingestconfiguration.NewDataAwsccIvsIngestConfigurationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIvsIngestConfigurationTagsOutputReference
 ```

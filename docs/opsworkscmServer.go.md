@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 opsworkscmserver.NewOpsworkscmServer(scope Construct, id *string, config OpsworkscmServerConfig) OpsworkscmServer
 ```
@@ -587,7 +587,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 opsworkscmserver.OpsworkscmServer_IsConstruct(x interface{}) *bool
 ```
@@ -619,7 +619,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 opsworkscmserver.OpsworkscmServer_IsTerraformElement(x interface{}) *bool
 ```
@@ -633,7 +633,7 @@ opsworkscmserver.OpsworkscmServer_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServer.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 opsworkscmserver.OpsworkscmServer_IsTerraformResource(x interface{}) *bool
 ```
@@ -647,7 +647,7 @@ opsworkscmserver.OpsworkscmServer_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 opsworkscmserver.OpsworkscmServer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1382,7 +1382,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 &opsworkscmserver.OpsworkscmServerConfig {
 	Connection: interface{},
@@ -1778,7 +1778,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServerEngineAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 &opsworkscmserver.OpsworkscmServerEngineAttributes {
 	Name: *string,
@@ -1824,7 +1824,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServerTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 &opsworkscmserver.OpsworkscmServerTags {
 	Key: *string,
@@ -1872,7 +1872,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServerEngineAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 opsworkscmserver.NewOpsworkscmServerEngineAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OpsworkscmServerEngineAttributesList
 ```
@@ -2032,7 +2032,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServerEngineAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 opsworkscmserver.NewOpsworkscmServerEngineAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OpsworkscmServerEngineAttributesOutputReference
 ```
@@ -2357,7 +2357,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServerTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 opsworkscmserver.NewOpsworkscmServerTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OpsworkscmServerTagsList
 ```
@@ -2517,7 +2517,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opsworkscmServer.OpsworkscmServerTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/opsworkscmserver"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/opsworkscm/v3/opsworkscmserver"
 
 opsworkscmserver.NewOpsworkscmServerTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OpsworkscmServerTagsOutputReference
 ```

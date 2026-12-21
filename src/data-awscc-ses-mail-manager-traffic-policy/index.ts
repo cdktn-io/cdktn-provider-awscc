@@ -26,60 +26,11 @@ export interface DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsB
 }
 
 export function dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysisToTerraform(struct?: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysisToHclTerraform(struct?: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysis | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysis | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // analyzer - computed: true, optional: false, required: false
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-
-  // result_field - computed: true, optional: false, required: false
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
+  return dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateIsInAddressListStruct {
 }
@@ -190,7 +141,7 @@ export class DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsBoole
   }
 
   // analysis - computed: true, optional: false, required: false
-  private _analysis = new DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysisOutputReference(this, "analysis");
+  private _analysis = new DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionEvaluateAnalysisOutputReference(this, "analysis");
   public get analysis() {
     return this._analysis;
   }
@@ -384,120 +335,21 @@ export interface DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsI
 }
 
 export function dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluateToTerraform(struct?: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluateToHclTerraform(struct?: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // attribute - computed: true, optional: false, required: false
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
+  return dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression {
 }
 
 export function dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionToTerraform(struct?: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionToHclTerraform(struct?: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // evaluate - computed: true, optional: false, required: false
-  private _evaluate = new DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-
-  // operator - computed: true, optional: false, required: false
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
+  return dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionEvaluateAnalysis {
 }
@@ -687,55 +539,11 @@ export interface DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsT
 }
 
 export function dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluateToTerraform(struct?: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluateToHclTerraform(struct?: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // attribute - computed: true, optional: false, required: false
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
+  return dataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpression {
 }
@@ -787,7 +595,7 @@ export class DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsTlsEx
   }
 
   // evaluate - computed: true, optional: false, required: false
-  private _evaluate = new DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluateOutputReference(this, "evaluate");
+  private _evaluate = new DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateOutputReference(this, "evaluate");
   public get evaluate() {
     return this._evaluate;
   }
@@ -866,7 +674,7 @@ export class DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsOutpu
   }
 
   // ipv_6_expression - computed: true, optional: false, required: false
-  private _ipv6Expression = new DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionOutputReference(this, "ipv_6_expression");
+  private _ipv6Expression = new DataAwsccSesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionOutputReference(this, "ipv_6_expression");
   public get ipv6Expression() {
     return this._ipv6Expression;
   }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLink.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLink(scope Construct, id *string, config RtbfabricLinkConfig) RtbfabricLink
 ```
@@ -515,7 +515,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLink.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.RtbfabricLink_IsConstruct(x interface{}) *bool
 ```
@@ -547,7 +547,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLink.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.RtbfabricLink_IsTerraformElement(x interface{}) *bool
 ```
@@ -561,7 +561,7 @@ rtbfabriclink.RtbfabricLink_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLink.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.RtbfabricLink_IsTerraformResource(x interface{}) *bool
 ```
@@ -575,7 +575,7 @@ rtbfabriclink.RtbfabricLink_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLink.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.RtbfabricLink_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1035,7 +1035,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkConfig {
 	Connection: interface{},
@@ -1046,10 +1046,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	GatewayId: *string,
-	LinkLogSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLink.RtbfabricLinkLinkLogSettings,
+	LinkLogSettings: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLink.RtbfabricLinkLinkLogSettings,
 	PeerGatewayId: *string,
 	HttpResponderAllowed: interface{},
-	LinkAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLink.RtbfabricLinkLinkAttributes,
+	LinkAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLink.RtbfabricLinkLinkAttributes,
 	ModuleConfigurationList: interface{},
 	Tags: interface{},
 }
@@ -1237,7 +1237,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkLinkAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkLinkAttributes {
 	CustomerProvidedId: *string,
@@ -1283,7 +1283,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkLinkAttributesResponderErrorMasking.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkLinkAttributesResponderErrorMasking {
 	Action: *string,
@@ -1357,10 +1357,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkLinkLogSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkLinkLogSettings {
-	ApplicationLogs: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLink.RtbfabricLinkLinkLogSettingsApplicationLogs,
+	ApplicationLogs: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLink.RtbfabricLinkLinkLogSettingsApplicationLogs,
 }
 ```
 
@@ -1389,10 +1389,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkLinkLogSettingsApplicationLogs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkLinkLogSettingsApplicationLogs {
-	LinkApplicationLogSampling: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLink.RtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSampling,
+	LinkApplicationLogSampling: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLink.RtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSampling,
 }
 ```
 
@@ -1421,7 +1421,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSampling.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSampling {
 	ErrorLog: *f64,
@@ -1467,11 +1467,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParameters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkModuleConfigurationListModuleParameters {
-	NoBid: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersNoBid,
-	OpenRtbAttribute: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttribute,
+	NoBid: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersNoBid,
+	OpenRtbAttribute: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttribute,
 }
 ```
 
@@ -1513,7 +1513,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersNoBid.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkModuleConfigurationListModuleParametersNoBid {
 	PassThroughPercentage: *f64,
@@ -1573,10 +1573,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttribute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttribute {
-	Action: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeAction,
+	Action: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeAction,
 	FilterConfiguration: interface{},
 	FilterType: *string,
 	HoldbackPercentage: *f64,
@@ -1647,11 +1647,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeAction {
-	HeaderTag: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTag,
-	NoBid: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBid,
+	HeaderTag: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTag,
+	NoBid: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBid,
 }
 ```
 
@@ -1693,7 +1693,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTag.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTag {
 	Name: *string,
@@ -1739,7 +1739,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBid.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBid {
 	NoBidReasonCode: *f64,
@@ -1771,7 +1771,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfiguration {
 	Criteria: interface{},
@@ -1803,7 +1803,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteria {
 	Path: *string,
@@ -1849,11 +1849,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkModuleConfigurationListStruct {
 	DependsOn: *[]*string,
-	ModuleParameters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParameters,
+	ModuleParameters: github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParameters,
 	Name: *string,
 	Version: *string,
 }
@@ -1923,7 +1923,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 &rtbfabriclink.RtbfabricLinkTags {
 	Key: *string,
@@ -1979,7 +1979,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkLinkAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkLinkAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkLinkAttributesOutputReference
 ```
@@ -2299,7 +2299,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkLinkAttributesResponderErrorMaskingList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkLinkAttributesResponderErrorMaskingList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RtbfabricLinkLinkAttributesResponderErrorMaskingList
 ```
@@ -2459,7 +2459,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkLinkAttributesResponderErrorMaskingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkLinkAttributesResponderErrorMaskingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RtbfabricLinkLinkAttributesResponderErrorMaskingOutputReference
 ```
@@ -2842,7 +2842,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSamplingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSamplingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkLinkLogSettingsApplicationLogsLinkApplicationLogSamplingOutputReference
 ```
@@ -3135,7 +3135,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkLinkLogSettingsApplicationLogsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkLinkLogSettingsApplicationLogsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkLinkLogSettingsApplicationLogsOutputReference
 ```
@@ -3419,7 +3419,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkLinkLogSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkLinkLogSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkLinkLogSettingsOutputReference
 ```
@@ -3703,7 +3703,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersNoBidOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListModuleParametersNoBidOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkModuleConfigurationListModuleParametersNoBidOutputReference
 ```
@@ -4039,7 +4039,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTagOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTagOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionHeaderTagOutputReference
 ```
@@ -4346,7 +4346,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBidOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBidOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionNoBidOutputReference
 ```
@@ -4624,7 +4624,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeActionOutputReference
 ```
@@ -4957,7 +4957,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaList
 ```
@@ -5117,7 +5117,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationCriteriaOutputReference
 ```
@@ -5442,7 +5442,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationList
 ```
@@ -5602,7 +5602,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeFilterConfigurationOutputReference
 ```
@@ -5911,7 +5911,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkModuleConfigurationListModuleParametersOpenRtbAttributeOutputReference
 ```
@@ -6302,7 +6302,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListModuleParametersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListModuleParametersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) RtbfabricLinkModuleConfigurationListModuleParametersOutputReference
 ```
@@ -6635,7 +6635,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RtbfabricLinkModuleConfigurationListStructList
 ```
@@ -6795,7 +6795,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkModuleConfigurationListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkModuleConfigurationListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RtbfabricLinkModuleConfigurationListStructOutputReference
 ```
@@ -7191,7 +7191,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) RtbfabricLinkTagsList
 ```
@@ -7351,7 +7351,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricLink.RtbfabricLinkTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/rtbfabriclink"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/rtbfabric/v3/rtbfabriclink"
 
 rtbfabriclink.NewRtbfabricLinkTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) RtbfabricLinkTagsOutputReference
 ```

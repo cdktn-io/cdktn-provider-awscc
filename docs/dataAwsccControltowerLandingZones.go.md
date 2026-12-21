@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccControltowerLandingZones.DataAwsccControltowerLandingZones.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerlandingzones"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerlandingzones"
 
 dataawscccontroltowerlandingzones.NewDataAwsccControltowerLandingZones(scope Construct, id *string, config DataAwsccControltowerLandingZonesConfig) DataAwsccControltowerLandingZones
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccControltowerLandingZones.DataAwsccControltowerLandingZones.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerlandingzones"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerlandingzones"
 
 dataawscccontroltowerlandingzones.DataAwsccControltowerLandingZones_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccControltowerLandingZones.DataAwsccControltowerLandingZones.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerlandingzones"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerlandingzones"
 
 dataawscccontroltowerlandingzones.DataAwsccControltowerLandingZones_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccontroltowerlandingzones.DataAwsccControltowerLandingZones_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccControltowerLandingZones.DataAwsccControltowerLandingZones.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerlandingzones"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerlandingzones"
 
 dataawscccontroltowerlandingzones.DataAwsccControltowerLandingZones_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccontroltowerlandingzones.DataAwsccControltowerLandingZones_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccControltowerLandingZones.DataAwsccControltowerLandingZones.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerlandingzones"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerlandingzones"
 
 dataawscccontroltowerlandingzones.DataAwsccControltowerLandingZones_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccControltowerLandingZones.DataAwsccControltowerLandingZonesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccontroltowerlandingzones"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/controltower/v3/dataawscccontroltowerlandingzones"
 
 &dataawscccontroltowerlandingzones.DataAwsccControltowerLandingZonesConfig {
 	Connection: interface{},

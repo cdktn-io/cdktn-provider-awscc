@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 quicksightspace.NewQuicksightSpace(scope Construct, id *string, config QuicksightSpaceConfig) QuicksightSpace
 ```
@@ -502,7 +502,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 quicksightspace.QuicksightSpace_IsConstruct(x interface{}) *bool
 ```
@@ -534,7 +534,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 quicksightspace.QuicksightSpace_IsTerraformElement(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ quicksightspace.QuicksightSpace_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 quicksightspace.QuicksightSpace_IsTerraformResource(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ quicksightspace.QuicksightSpace_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 quicksightspace.QuicksightSpace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1000,7 +1000,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 &quicksightspace.QuicksightSpaceConfig {
 	Connection: interface{},
@@ -1214,7 +1214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpacePermissions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 &quicksightspace.QuicksightSpacePermissions {
 	Actions: *[]*string,
@@ -1264,7 +1264,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 &quicksightspace.QuicksightSpaceResources {
 	ResourceArn: *string,
@@ -1314,7 +1314,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 &quicksightspace.QuicksightSpaceTags {
 	Key: *string,
@@ -1366,7 +1366,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpacePermissionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 quicksightspace.NewQuicksightSpacePermissionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightSpacePermissionsList
 ```
@@ -1526,7 +1526,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpacePermissionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 quicksightspace.NewQuicksightSpacePermissionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightSpacePermissionsOutputReference
 ```
@@ -1851,7 +1851,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceResourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 quicksightspace.NewQuicksightSpaceResourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightSpaceResourcesList
 ```
@@ -2011,7 +2011,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 quicksightspace.NewQuicksightSpaceResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightSpaceResourcesOutputReference
 ```
@@ -2336,7 +2336,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 quicksightspace.NewQuicksightSpaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightSpaceTagsList
 ```
@@ -2496,7 +2496,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightspace"
 
 quicksightspace.NewQuicksightSpaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightSpaceTagsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailInstanceSnapshot.LightsailInstanceSnapshot.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailinstancesnapshot"
 
 lightsailinstancesnapshot.NewLightsailInstanceSnapshot(scope Construct, id *string, config LightsailInstanceSnapshotConfig) LightsailInstanceSnapshot
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lightsailInstanceSnapshot.LightsailInstanceSnapshot.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailinstancesnapshot"
 
 lightsailinstancesnapshot.LightsailInstanceSnapshot_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lightsailInstanceSnapshot.LightsailInstanceSnapshot.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailinstancesnapshot"
 
 lightsailinstancesnapshot.LightsailInstanceSnapshot_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ lightsailinstancesnapshot.LightsailInstanceSnapshot_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lightsailInstanceSnapshot.LightsailInstanceSnapshot.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailinstancesnapshot"
 
 lightsailinstancesnapshot.LightsailInstanceSnapshot_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ lightsailinstancesnapshot.LightsailInstanceSnapshot_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lightsailInstanceSnapshot.LightsailInstanceSnapshot.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailinstancesnapshot"
 
 lightsailinstancesnapshot.LightsailInstanceSnapshot_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -920,7 +920,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailInstanceSnapshot.LightsailInstanceSnapshotConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailinstancesnapshot"
 
 &lightsailinstancesnapshot.LightsailInstanceSnapshotConfig {
 	Connection: interface{},
@@ -1070,7 +1070,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailInstanceSnapshot.LightsailInstanceSnapshotLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailinstancesnapshot"
 
 &lightsailinstancesnapshot.LightsailInstanceSnapshotLocation {
 
@@ -1083,7 +1083,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesn
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lightsailInstanceSnapshot.LightsailInstanceSnapshotTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailinstancesnapshot"
 
 &lightsailinstancesnapshot.LightsailInstanceSnapshotTags {
 	Key: *string,
@@ -1139,7 +1139,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailInstanceSnapshot.LightsailInstanceSnapshotLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailinstancesnapshot"
 
 lightsailinstancesnapshot.NewLightsailInstanceSnapshotLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LightsailInstanceSnapshotLocationOutputReference
 ```
@@ -1410,7 +1410,7 @@ func InternalValue() LightsailInstanceSnapshotLocation
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailInstanceSnapshot.LightsailInstanceSnapshotTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailinstancesnapshot"
 
 lightsailinstancesnapshot.NewLightsailInstanceSnapshotTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LightsailInstanceSnapshotTagsList
 ```
@@ -1570,7 +1570,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailInstanceSnapshot.LightsailInstanceSnapshotTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lightsailinstancesnapshot"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lightsail/v3/lightsailinstancesnapshot"
 
 lightsailinstancesnapshot.NewLightsailInstanceSnapshotTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LightsailInstanceSnapshotTagsOutputReference
 ```

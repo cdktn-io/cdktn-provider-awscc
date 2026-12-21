@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWisdomMessageTemplateVersion.DataAwsccWisdomMessageTemplateVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdommessagetemplateversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdommessagetemplateversion"
 
 dataawsccwisdommessagetemplateversion.NewDataAwsccWisdomMessageTemplateVersion(scope Construct, id *string, config DataAwsccWisdomMessageTemplateVersionConfig) DataAwsccWisdomMessageTemplateVersion
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccWisdomMessageTemplateVersion.DataAwsccWisdomMessageTemplateVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdommessagetemplateversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdommessagetemplateversion"
 
 dataawsccwisdommessagetemplateversion.DataAwsccWisdomMessageTemplateVersion_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccWisdomMessageTemplateVersion.DataAwsccWisdomMessageTemplateVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdommessagetemplateversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdommessagetemplateversion"
 
 dataawsccwisdommessagetemplateversion.DataAwsccWisdomMessageTemplateVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccwisdommessagetemplateversion.DataAwsccWisdomMessageTemplateVersion_IsTe
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccWisdomMessageTemplateVersion.DataAwsccWisdomMessageTemplateVersion.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdommessagetemplateversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdommessagetemplateversion"
 
 dataawsccwisdommessagetemplateversion.DataAwsccWisdomMessageTemplateVersion_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccwisdommessagetemplateversion.DataAwsccWisdomMessageTemplateVersion_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccWisdomMessageTemplateVersion.DataAwsccWisdomMessageTemplateVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdommessagetemplateversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdommessagetemplateversion"
 
 dataawsccwisdommessagetemplateversion.DataAwsccWisdomMessageTemplateVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccWisdomMessageTemplateVersion.DataAwsccWisdomMessageTemplateVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccwisdommessagetemplateversion"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/dataawsccwisdommessagetemplateversion"
 
 &dataawsccwisdommessagetemplateversion.DataAwsccWisdomMessageTemplateVersionConfig {
 	Connection: interface{},

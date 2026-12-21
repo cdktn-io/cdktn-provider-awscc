@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccB2BiCapabilities.DataAwsccB2BiCapabilities.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bicapabilities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bicapabilities"
 
 dataawsccb2bicapabilities.NewDataAwsccB2BiCapabilities(scope Construct, id *string, config DataAwsccB2BiCapabilitiesConfig) DataAwsccB2BiCapabilities
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccB2BiCapabilities.DataAwsccB2BiCapabilities.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bicapabilities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bicapabilities"
 
 dataawsccb2bicapabilities.DataAwsccB2BiCapabilities_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccB2BiCapabilities.DataAwsccB2BiCapabilities.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bicapabilities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bicapabilities"
 
 dataawsccb2bicapabilities.DataAwsccB2BiCapabilities_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccb2bicapabilities.DataAwsccB2BiCapabilities_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccB2BiCapabilities.DataAwsccB2BiCapabilities.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bicapabilities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bicapabilities"
 
 dataawsccb2bicapabilities.DataAwsccB2BiCapabilities_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccb2bicapabilities.DataAwsccB2BiCapabilities_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccB2BiCapabilities.DataAwsccB2BiCapabilities.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bicapabilities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bicapabilities"
 
 dataawsccb2bicapabilities.DataAwsccB2BiCapabilities_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccB2BiCapabilities.DataAwsccB2BiCapabilitiesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccb2bicapabilities"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/b2bi/v3/dataawsccb2bicapabilities"
 
 &dataawsccb2bicapabilities.DataAwsccB2BiCapabilitiesConfig {
 	Connection: interface{},

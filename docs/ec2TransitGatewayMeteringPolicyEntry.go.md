@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayMeteringPolicyEntry.Ec2TransitGatewayMeteringPolicyEntry.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymeteringpolicyentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymeteringpolicyentry"
 
 ec2transitgatewaymeteringpolicyentry.NewEc2TransitGatewayMeteringPolicyEntry(scope Construct, id *string, config Ec2TransitGatewayMeteringPolicyEntryConfig) Ec2TransitGatewayMeteringPolicyEntry
 ```
@@ -498,7 +498,7 @@ func ResetSourceTransitGatewayAttachmentType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2TransitGatewayMeteringPolicyEntry.Ec2TransitGatewayMeteringPolicyEntry.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymeteringpolicyentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymeteringpolicyentry"
 
 ec2transitgatewaymeteringpolicyentry.Ec2TransitGatewayMeteringPolicyEntry_IsConstruct(x interface{}) *bool
 ```
@@ -530,7 +530,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2TransitGatewayMeteringPolicyEntry.Ec2TransitGatewayMeteringPolicyEntry.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymeteringpolicyentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymeteringpolicyentry"
 
 ec2transitgatewaymeteringpolicyentry.Ec2TransitGatewayMeteringPolicyEntry_IsTerraformElement(x interface{}) *bool
 ```
@@ -544,7 +544,7 @@ ec2transitgatewaymeteringpolicyentry.Ec2TransitGatewayMeteringPolicyEntry_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2TransitGatewayMeteringPolicyEntry.Ec2TransitGatewayMeteringPolicyEntry.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymeteringpolicyentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymeteringpolicyentry"
 
 ec2transitgatewaymeteringpolicyentry.Ec2TransitGatewayMeteringPolicyEntry_IsTerraformResource(x interface{}) *bool
 ```
@@ -558,7 +558,7 @@ ec2transitgatewaymeteringpolicyentry.Ec2TransitGatewayMeteringPolicyEntry_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2TransitGatewayMeteringPolicyEntry.Ec2TransitGatewayMeteringPolicyEntry.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymeteringpolicyentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymeteringpolicyentry"
 
 ec2transitgatewaymeteringpolicyentry.Ec2TransitGatewayMeteringPolicyEntry_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1084,7 +1084,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayMeteringPolicyEntry.Ec2TransitGatewayMeteringPolicyEntryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaymeteringpolicyentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaymeteringpolicyentry"
 
 &ec2transitgatewaymeteringpolicyentry.Ec2TransitGatewayMeteringPolicyEntryConfig {
 	Connection: interface{},

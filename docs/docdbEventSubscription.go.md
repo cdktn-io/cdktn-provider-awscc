@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.docdbEventSubscription.DocdbEventSubscription.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbeventsubscription"
 
 docdbeventsubscription.NewDocdbEventSubscription(scope Construct, id *string, config DocdbEventSubscriptionConfig) DocdbEventSubscription
 ```
@@ -470,7 +470,7 @@ func ResetSubscriptionName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.docdbEventSubscription.DocdbEventSubscription.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbeventsubscription"
 
 docdbeventsubscription.DocdbEventSubscription_IsConstruct(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.docdbEventSubscription.DocdbEventSubscription.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbeventsubscription"
 
 docdbeventsubscription.DocdbEventSubscription_IsTerraformElement(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ docdbeventsubscription.DocdbEventSubscription_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.docdbEventSubscription.DocdbEventSubscription.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbeventsubscription"
 
 docdbeventsubscription.DocdbEventSubscription_IsTerraformResource(x interface{}) *bool
 ```
@@ -530,7 +530,7 @@ docdbeventsubscription.DocdbEventSubscription_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.docdbEventSubscription.DocdbEventSubscription.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbeventsubscription"
 
 docdbeventsubscription.DocdbEventSubscription_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -902,7 +902,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.docdbEventSubscription.DocdbEventSubscriptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/docdbeventsubscription"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/docdb/v3/docdbeventsubscription"
 
 &docdbeventsubscription.DocdbEventSubscriptionConfig {
 	Connection: interface{},

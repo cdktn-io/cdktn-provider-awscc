@@ -80,55 +80,11 @@ export interface DataAwsccApsWorkspaceQueryLoggingConfigurationDestinationsCloud
 }
 
 export function dataAwsccApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogsToTerraform(struct?: DataAwsccApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccApsWorkspaceLoggingConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogsToHclTerraform(struct?: DataAwsccApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // log_group_arn - computed: true, optional: false, required: false
-  public get logGroupArn() {
-    return this.getStringAttribute('log_group_arn');
-  }
+  return dataAwsccApsWorkspaceLoggingConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccApsWorkspaceQueryLoggingConfigurationDestinationsFilters {
 }
@@ -236,7 +192,7 @@ export class DataAwsccApsWorkspaceQueryLoggingConfigurationDestinationsOutputRef
   }
 
   // cloudwatch_logs - computed: true, optional: false, required: false
-  private _cloudwatchLogs = new DataAwsccApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogsOutputReference(this, "cloudwatch_logs");
+  private _cloudwatchLogs = new DataAwsccApsWorkspaceLoggingConfigurationOutputReference(this, "cloudwatch_logs");
   public get cloudwatchLogs() {
     return this._cloudwatchLogs;
   }

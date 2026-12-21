@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationGeneratedTemplate.CloudformationGeneratedTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgeneratedtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationgeneratedtemplate"
 
 cloudformationgeneratedtemplate.NewCloudformationGeneratedTemplate(scope Construct, id *string, config CloudformationGeneratedTemplateConfig) CloudformationGeneratedTemplate
 ```
@@ -462,7 +462,7 @@ func ResetTemplateConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.cloudformationGeneratedTemplate.CloudformationGeneratedTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgeneratedtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationgeneratedtemplate"
 
 cloudformationgeneratedtemplate.CloudformationGeneratedTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.cloudformationGeneratedTemplate.CloudformationGeneratedTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgeneratedtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationgeneratedtemplate"
 
 cloudformationgeneratedtemplate.CloudformationGeneratedTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ cloudformationgeneratedtemplate.CloudformationGeneratedTemplate_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.cloudformationGeneratedTemplate.CloudformationGeneratedTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgeneratedtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationgeneratedtemplate"
 
 cloudformationgeneratedtemplate.CloudformationGeneratedTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ cloudformationgeneratedtemplate.CloudformationGeneratedTemplate_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.cloudformationGeneratedTemplate.CloudformationGeneratedTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgeneratedtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationgeneratedtemplate"
 
 cloudformationgeneratedtemplate.CloudformationGeneratedTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -894,7 +894,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudformationGeneratedTemplate.CloudformationGeneratedTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgeneratedtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationgeneratedtemplate"
 
 &cloudformationgeneratedtemplate.CloudformationGeneratedTemplateConfig {
 	Connection: interface{},
@@ -906,7 +906,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgener
 	Provisioners: *[]interface{},
 	GeneratedTemplateName: *string,
 	StackId: *string,
-	TemplateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.cloudformationGeneratedTemplate.CloudformationGeneratedTemplateTemplateConfiguration,
+	TemplateConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3.cloudformationGeneratedTemplate.CloudformationGeneratedTemplateTemplateConfiguration,
 }
 ```
 
@@ -1044,7 +1044,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudformationGeneratedTemplate.CloudformationGeneratedTemplateProgress.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgeneratedtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationgeneratedtemplate"
 
 &cloudformationgeneratedtemplate.CloudformationGeneratedTemplateProgress {
 
@@ -1057,7 +1057,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgener
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudformationGeneratedTemplate.CloudformationGeneratedTemplateTemplateConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgeneratedtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationgeneratedtemplate"
 
 &cloudformationgeneratedtemplate.CloudformationGeneratedTemplateTemplateConfiguration {
 	DeletionPolicy: *string,
@@ -1109,7 +1109,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationGeneratedTemplate.CloudformationGeneratedTemplateProgressOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgeneratedtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationgeneratedtemplate"
 
 cloudformationgeneratedtemplate.NewCloudformationGeneratedTemplateProgressOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudformationGeneratedTemplateProgressOutputReference
 ```
@@ -1402,7 +1402,7 @@ func InternalValue() CloudformationGeneratedTemplateProgress
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationGeneratedTemplate.CloudformationGeneratedTemplateTemplateConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/cloudformationgeneratedtemplate"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudformation/v3/cloudformationgeneratedtemplate"
 
 cloudformationgeneratedtemplate.NewCloudformationGeneratedTemplateTemplateConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CloudformationGeneratedTemplateTemplateConfigurationOutputReference
 ```

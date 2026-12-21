@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRamSourceAssociation.DataAwsccRamSourceAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramsourceassociation"
 
 dataawsccramsourceassociation.NewDataAwsccRamSourceAssociation(scope Construct, id *string, config DataAwsccRamSourceAssociationConfig) DataAwsccRamSourceAssociation
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRamSourceAssociation.DataAwsccRamSourceAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramsourceassociation"
 
 dataawsccramsourceassociation.DataAwsccRamSourceAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRamSourceAssociation.DataAwsccRamSourceAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramsourceassociation"
 
 dataawsccramsourceassociation.DataAwsccRamSourceAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccramsourceassociation.DataAwsccRamSourceAssociation_IsTerraformElement(x
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRamSourceAssociation.DataAwsccRamSourceAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramsourceassociation"
 
 dataawsccramsourceassociation.DataAwsccRamSourceAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccramsourceassociation.DataAwsccRamSourceAssociation_IsTerraformDataSourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRamSourceAssociation.DataAwsccRamSourceAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramsourceassociation"
 
 dataawsccramsourceassociation.DataAwsccRamSourceAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -688,7 +688,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRamSourceAssociation.DataAwsccRamSourceAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccramsourceassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ram/v3/dataawsccramsourceassociation"
 
 &dataawsccramsourceassociation.DataAwsccRamSourceAssociationConfig {
 	Connection: interface{},

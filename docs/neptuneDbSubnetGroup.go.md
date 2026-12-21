@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneDbSubnetGroup.NeptuneDbSubnetGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbsubnetgroup"
 
 neptunedbsubnetgroup.NewNeptuneDbSubnetGroup(scope Construct, id *string, config NeptuneDbSubnetGroupConfig) NeptuneDbSubnetGroup
 ```
@@ -462,7 +462,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.neptuneDbSubnetGroup.NeptuneDbSubnetGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbsubnetgroup"
 
 neptunedbsubnetgroup.NeptuneDbSubnetGroup_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.neptuneDbSubnetGroup.NeptuneDbSubnetGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbsubnetgroup"
 
 neptunedbsubnetgroup.NeptuneDbSubnetGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ neptunedbsubnetgroup.NeptuneDbSubnetGroup_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.neptuneDbSubnetGroup.NeptuneDbSubnetGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbsubnetgroup"
 
 neptunedbsubnetgroup.NeptuneDbSubnetGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ neptunedbsubnetgroup.NeptuneDbSubnetGroup_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.neptuneDbSubnetGroup.NeptuneDbSubnetGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbsubnetgroup"
 
 neptunedbsubnetgroup.NeptuneDbSubnetGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -850,7 +850,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptuneDbSubnetGroup.NeptuneDbSubnetGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbsubnetgroup"
 
 &neptunedbsubnetgroup.NeptuneDbSubnetGroupConfig {
 	Connection: interface{},
@@ -1020,7 +1020,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.neptuneDbSubnetGroup.NeptuneDbSubnetGroupTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbsubnetgroup"
 
 &neptunedbsubnetgroup.NeptuneDbSubnetGroupTags {
 	Key: *string,
@@ -1076,7 +1076,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneDbSubnetGroup.NeptuneDbSubnetGroupTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbsubnetgroup"
 
 neptunedbsubnetgroup.NewNeptuneDbSubnetGroupTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) NeptuneDbSubnetGroupTagsList
 ```
@@ -1236,7 +1236,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.neptuneDbSubnetGroup.NeptuneDbSubnetGroupTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/neptunedbsubnetgroup"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/neptune/v3/neptunedbsubnetgroup"
 
 neptunedbsubnetgroup.NewNeptuneDbSubnetGroupTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) NeptuneDbSubnetGroupTagsOutputReference
 ```

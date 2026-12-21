@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaPermission.LambdaPermission.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdapermission"
 
 lambdapermission.NewLambdaPermission(scope Construct, id *string, config LambdaPermissionConfig) LambdaPermission
 ```
@@ -477,7 +477,7 @@ func ResetSourceArn()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.lambdaPermission.LambdaPermission.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdapermission"
 
 lambdapermission.LambdaPermission_IsConstruct(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.lambdaPermission.LambdaPermission.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdapermission"
 
 lambdapermission.LambdaPermission_IsTerraformElement(x interface{}) *bool
 ```
@@ -523,7 +523,7 @@ lambdapermission.LambdaPermission_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.lambdaPermission.LambdaPermission.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdapermission"
 
 lambdapermission.LambdaPermission_IsTerraformResource(x interface{}) *bool
 ```
@@ -537,7 +537,7 @@ lambdapermission.LambdaPermission_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.lambdaPermission.LambdaPermission.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdapermission"
 
 lambdapermission.LambdaPermission_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -986,7 +986,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.lambdaPermission.LambdaPermissionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/lambdapermission"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/lambda/v3/lambdapermission"
 
 &lambdapermission.LambdaPermissionConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilder.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.NewAppstreamImageBuilder(scope Construct, id *string, config AppstreamImageBuilderConfig) AppstreamImageBuilder
 ```
@@ -625,7 +625,7 @@ func ResetVpcConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilder.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.AppstreamImageBuilder_IsConstruct(x interface{}) *bool
 ```
@@ -657,7 +657,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilder.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.AppstreamImageBuilder_IsTerraformElement(x interface{}) *bool
 ```
@@ -671,7 +671,7 @@ appstreamimagebuilder.AppstreamImageBuilder_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilder.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.AppstreamImageBuilder_IsTerraformResource(x interface{}) *bool
 ```
@@ -685,7 +685,7 @@ appstreamimagebuilder.AppstreamImageBuilder_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilder.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.AppstreamImageBuilder_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1332,7 +1332,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderAccessEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 &appstreamimagebuilder.AppstreamImageBuilderAccessEndpoints {
 	EndpointType: *string,
@@ -1378,7 +1378,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderAgentAccessConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 &appstreamimagebuilder.AppstreamImageBuilderAgentAccessConfig {
 	S3BucketArn: *string,
@@ -1498,7 +1498,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderAgentAccessConfigSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 &appstreamimagebuilder.AppstreamImageBuilderAgentAccessConfigSettings {
 	AgentAction: *string,
@@ -1550,7 +1550,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 &appstreamimagebuilder.AppstreamImageBuilderConfig {
 	Connection: interface{},
@@ -1563,21 +1563,21 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuild
 	InstanceType: *string,
 	Name: *string,
 	AccessEndpoints: interface{},
-	AgentAccessConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamImageBuilder.AppstreamImageBuilderAgentAccessConfig,
+	AgentAccessConfig: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamImageBuilder.AppstreamImageBuilderAgentAccessConfig,
 	AppstreamAgentVersion: *string,
 	Description: *string,
 	DisableImdsv1: interface{},
 	DisplayName: *string,
-	DomainJoinInfo: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamImageBuilder.AppstreamImageBuilderDomainJoinInfo,
+	DomainJoinInfo: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamImageBuilder.AppstreamImageBuilderDomainJoinInfo,
 	EnableDefaultInternetAccess: interface{},
 	IamRoleArn: *string,
 	ImageArn: *string,
 	ImageName: *string,
-	RootVolumeConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamImageBuilder.AppstreamImageBuilderRootVolumeConfig,
+	RootVolumeConfig: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamImageBuilder.AppstreamImageBuilderRootVolumeConfig,
 	SoftwaresToInstall: *[]*string,
 	SoftwaresToUninstall: *[]*string,
 	Tags: interface{},
-	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.appstreamImageBuilder.AppstreamImageBuilderVpcConfig,
+	VpcConfig: github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3.appstreamImageBuilder.AppstreamImageBuilderVpcConfig,
 }
 ```
 
@@ -1906,7 +1906,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderDomainJoinInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 &appstreamimagebuilder.AppstreamImageBuilderDomainJoinInfo {
 	DirectoryName: *string,
@@ -1952,7 +1952,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderRootVolumeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 &appstreamimagebuilder.AppstreamImageBuilderRootVolumeConfig {
 	VolumeSizeInGb: *f64,
@@ -1984,7 +1984,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 &appstreamimagebuilder.AppstreamImageBuilderTags {
 	Key: *string,
@@ -2030,7 +2030,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderVpcConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 &appstreamimagebuilder.AppstreamImageBuilderVpcConfig {
 	SecurityGroupIds: *[]*string,
@@ -2078,7 +2078,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderAccessEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.NewAppstreamImageBuilderAccessEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppstreamImageBuilderAccessEndpointsList
 ```
@@ -2238,7 +2238,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderAccessEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.NewAppstreamImageBuilderAccessEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppstreamImageBuilderAccessEndpointsOutputReference
 ```
@@ -2563,7 +2563,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderAgentAccessConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.NewAppstreamImageBuilderAgentAccessConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamImageBuilderAgentAccessConfigOutputReference
 ```
@@ -2999,7 +2999,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderAgentAccessConfigSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.NewAppstreamImageBuilderAgentAccessConfigSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppstreamImageBuilderAgentAccessConfigSettingsList
 ```
@@ -3159,7 +3159,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderAgentAccessConfigSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.NewAppstreamImageBuilderAgentAccessConfigSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppstreamImageBuilderAgentAccessConfigSettingsOutputReference
 ```
@@ -3484,7 +3484,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderDomainJoinInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.NewAppstreamImageBuilderDomainJoinInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamImageBuilderDomainJoinInfoOutputReference
 ```
@@ -3791,7 +3791,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderRootVolumeConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.NewAppstreamImageBuilderRootVolumeConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamImageBuilderRootVolumeConfigOutputReference
 ```
@@ -4069,7 +4069,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.NewAppstreamImageBuilderTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) AppstreamImageBuilderTagsList
 ```
@@ -4229,7 +4229,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.NewAppstreamImageBuilderTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) AppstreamImageBuilderTagsOutputReference
 ```
@@ -4554,7 +4554,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamImageBuilder.AppstreamImageBuilderVpcConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamimagebuilder"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamimagebuilder"
 
 appstreamimagebuilder.NewAppstreamImageBuilderVpcConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) AppstreamImageBuilderVpcConfigOutputReference
 ```

@@ -26,487 +26,91 @@ export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelActiv
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelActivityMetricsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelActivityMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelActivityMetricsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelActivityMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelActivityMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationAccountLevelActivityMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelActivityMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedCostOptimizationMetrics {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedCostOptimizationMetricsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedCostOptimizationMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedCostOptimizationMetricsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedCostOptimizationMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedCostOptimizationMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedCostOptimizationMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedCostOptimizationMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedDataProtectionMetrics {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedDataProtectionMetricsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedDataProtectionMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedDataProtectionMetricsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedDataProtectionMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedDataProtectionMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedDataProtectionMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedDataProtectionMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedPerformanceMetrics {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedPerformanceMetricsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedPerformanceMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedPerformanceMetricsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedPerformanceMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedPerformanceMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedPerformanceMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedPerformanceMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelActivityMetrics {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelActivityMetricsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelActivityMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelActivityMetricsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelActivityMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelActivityMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelActivityMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelActivityMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedCostOptimizationMetrics {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedCostOptimizationMetricsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedCostOptimizationMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedCostOptimizationMetricsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedCostOptimizationMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedCostOptimizationMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedCostOptimizationMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedCostOptimizationMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedDataProtectionMetrics {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedDataProtectionMetricsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedDataProtectionMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedDataProtectionMetricsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedDataProtectionMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedDataProtectionMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedDataProtectionMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedDataProtectionMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedPerformanceMetrics {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedPerformanceMetricsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedPerformanceMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedPerformanceMetricsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedPerformanceMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedPerformanceMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedPerformanceMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedPerformanceMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelDetailedStatusCodesMetrics {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelDetailedStatusCodesMetricsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelDetailedStatusCodesMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelDetailedStatusCodesMetricsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelDetailedStatusCodesMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelDetailedStatusCodesMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelDetailedStatusCodesMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelDetailedStatusCodesMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelPrefixLevelStorageMetricsSelectionCriteria {
 }
@@ -737,31 +341,31 @@ export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLev
   }
 
   // activity_metrics - computed: true, optional: false, required: false
-  private _activityMetrics = new DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelActivityMetricsOutputReference(this, "activity_metrics");
+  private _activityMetrics = new DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersOutputReference(this, "activity_metrics");
   public get activityMetrics() {
     return this._activityMetrics;
   }
 
   // advanced_cost_optimization_metrics - computed: true, optional: false, required: false
-  private _advancedCostOptimizationMetrics = new DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedCostOptimizationMetricsOutputReference(this, "advanced_cost_optimization_metrics");
+  private _advancedCostOptimizationMetrics = new DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersOutputReference(this, "advanced_cost_optimization_metrics");
   public get advancedCostOptimizationMetrics() {
     return this._advancedCostOptimizationMetrics;
   }
 
   // advanced_data_protection_metrics - computed: true, optional: false, required: false
-  private _advancedDataProtectionMetrics = new DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedDataProtectionMetricsOutputReference(this, "advanced_data_protection_metrics");
+  private _advancedDataProtectionMetrics = new DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersOutputReference(this, "advanced_data_protection_metrics");
   public get advancedDataProtectionMetrics() {
     return this._advancedDataProtectionMetrics;
   }
 
   // advanced_performance_metrics - computed: true, optional: false, required: false
-  private _advancedPerformanceMetrics = new DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelAdvancedPerformanceMetricsOutputReference(this, "advanced_performance_metrics");
+  private _advancedPerformanceMetrics = new DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersOutputReference(this, "advanced_performance_metrics");
   public get advancedPerformanceMetrics() {
     return this._advancedPerformanceMetrics;
   }
 
   // detailed_status_codes_metrics - computed: true, optional: false, required: false
-  private _detailedStatusCodesMetrics = new DataAwsccS3StorageLensStorageLensConfigurationAccountLevelBucketLevelDetailedStatusCodesMetricsOutputReference(this, "detailed_status_codes_metrics");
+  private _detailedStatusCodesMetrics = new DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersOutputReference(this, "detailed_status_codes_metrics");
   public get detailedStatusCodesMetrics() {
     return this._detailedStatusCodesMetrics;
   }
@@ -776,55 +380,11 @@ export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelDetai
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelDetailedStatusCodesMetricsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelDetailedStatusCodesMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationAccountLevelDetailedStatusCodesMetricsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelDetailedStatusCodesMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelDetailedStatusCodesMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationAccountLevelDetailedStatusCodesMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationAccountLevelDetailedStatusCodesMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationAccountLevelStorageLensGroupLevelStorageLensGroupSelectionCriteria {
 }
@@ -990,25 +550,25 @@ export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelOutputRef
   }
 
   // activity_metrics - computed: true, optional: false, required: false
-  private _activityMetrics = new DataAwsccS3StorageLensStorageLensConfigurationAccountLevelActivityMetricsOutputReference(this, "activity_metrics");
+  private _activityMetrics = new DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersOutputReference(this, "activity_metrics");
   public get activityMetrics() {
     return this._activityMetrics;
   }
 
   // advanced_cost_optimization_metrics - computed: true, optional: false, required: false
-  private _advancedCostOptimizationMetrics = new DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedCostOptimizationMetricsOutputReference(this, "advanced_cost_optimization_metrics");
+  private _advancedCostOptimizationMetrics = new DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersOutputReference(this, "advanced_cost_optimization_metrics");
   public get advancedCostOptimizationMetrics() {
     return this._advancedCostOptimizationMetrics;
   }
 
   // advanced_data_protection_metrics - computed: true, optional: false, required: false
-  private _advancedDataProtectionMetrics = new DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedDataProtectionMetricsOutputReference(this, "advanced_data_protection_metrics");
+  private _advancedDataProtectionMetrics = new DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersOutputReference(this, "advanced_data_protection_metrics");
   public get advancedDataProtectionMetrics() {
     return this._advancedDataProtectionMetrics;
   }
 
   // advanced_performance_metrics - computed: true, optional: false, required: false
-  private _advancedPerformanceMetrics = new DataAwsccS3StorageLensStorageLensConfigurationAccountLevelAdvancedPerformanceMetricsOutputReference(this, "advanced_performance_metrics");
+  private _advancedPerformanceMetrics = new DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersOutputReference(this, "advanced_performance_metrics");
   public get advancedPerformanceMetrics() {
     return this._advancedPerformanceMetrics;
   }
@@ -1020,7 +580,7 @@ export class DataAwsccS3StorageLensStorageLensConfigurationAccountLevelOutputRef
   }
 
   // detailed_status_codes_metrics - computed: true, optional: false, required: false
-  private _detailedStatusCodesMetrics = new DataAwsccS3StorageLensStorageLensConfigurationAccountLevelDetailedStatusCodesMetricsOutputReference(this, "detailed_status_codes_metrics");
+  private _detailedStatusCodesMetrics = new DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersOutputReference(this, "detailed_status_codes_metrics");
   public get detailedStatusCodesMetrics() {
     return this._detailedStatusCodesMetrics;
   }
@@ -1263,55 +823,11 @@ export interface DataAwsccS3StorageLensStorageLensConfigurationDataExportCloudwa
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationDataExportCloudwatchMetricsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationDataExportCloudwatchMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationDataExportCloudwatchMetricsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationDataExportCloudwatchMetrics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationDataExportCloudwatchMetricsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationDataExportCloudwatchMetrics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationDataExportCloudwatchMetrics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionSsekms {
 }
@@ -1511,115 +1027,21 @@ export interface DataAwsccS3StorageLensStorageLensConfigurationDataExportStorage
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionSsekmsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionSsekms): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionSsekmsToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionSsekmsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionSsekms): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionSsekmsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionSsekms | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionSsekms | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key_id - computed: true, optional: false, required: false
-  public get keyId() {
-    return this.getStringAttribute('key_id');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionSsekmsToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryption {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // ssekms - computed: true, optional: false, required: false
-  private _ssekms = new DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionSsekmsOutputReference(this, "ssekms");
-  public get ssekms() {
-    return this._ssekms;
-  }
-
-  // sses3 - computed: true, optional: false, required: false
-  public get sses3() {
-    return this.getStringAttribute('sses3');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestination {
 }
@@ -1671,7 +1093,7 @@ export class DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLens
   }
 
   // encryption - computed: true, optional: false, required: false
-  private _encryption = new DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationEncryptionOutputReference(this, "encryption");
+  private _encryption = new DataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionOutputReference(this, "encryption");
   public get encryption() {
     return this._encryption;
   }
@@ -1731,7 +1153,7 @@ export class DataAwsccS3StorageLensStorageLensConfigurationDataExportOutputRefer
   }
 
   // cloudwatch_metrics - computed: true, optional: false, required: false
-  private _cloudwatchMetrics = new DataAwsccS3StorageLensStorageLensConfigurationDataExportCloudwatchMetricsOutputReference(this, "cloudwatch_metrics");
+  private _cloudwatchMetrics = new DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiersOutputReference(this, "cloudwatch_metrics");
   public get cloudwatchMetrics() {
     return this._cloudwatchMetrics;
   }
@@ -1811,369 +1233,61 @@ export interface DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesD
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionSsekmsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionSsekms): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionSsekmsToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionSsekmsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionSsekms): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionSsekmsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionSsekms | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionSsekms | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key_id - computed: true, optional: false, required: false
-  public get keyId() {
-    return this.getStringAttribute('key_id');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionSsekmsToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryption {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // ssekms - computed: true, optional: false, required: false
-  private _ssekms = new DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionSsekmsOutputReference(this, "ssekms");
-  public get ssekms() {
-    return this._ssekms;
-  }
-
-  // sses3 - computed: true, optional: false, required: false
-  public get sses3() {
-    return this.getStringAttribute('sses3');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestination {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestination): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestination): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestination | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestination | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // account_id - computed: true, optional: false, required: false
-  public get accountId() {
-    return this.getStringAttribute('account_id');
-  }
-
-  // arn - computed: true, optional: false, required: false
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-
-  // encryption - computed: true, optional: false, required: false
-  private _encryption = new DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationEncryptionOutputReference(this, "encryption");
-  public get encryption() {
-    return this._encryption;
-  }
-
-  // format - computed: true, optional: false, required: false
-  public get format() {
-    return this.getStringAttribute('format');
-  }
-
-  // output_schema_version - computed: true, optional: false, required: false
-  public get outputSchemaVersion() {
-    return this.getStringAttribute('output_schema_version');
-  }
-
-  // prefix - computed: true, optional: false, required: false
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionSsekms {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionSsekmsToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionSsekms): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionSsekmsToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionSsekmsToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionSsekms): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionSsekmsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionSsekms | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionSsekms | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key_id - computed: true, optional: false, required: false
-  public get keyId() {
-    return this.getStringAttribute('key_id');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionSsekmsToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryption {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // ssekms - computed: true, optional: false, required: false
-  private _ssekms = new DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionSsekmsOutputReference(this, "ssekms");
-  public get ssekms() {
-    return this._ssekms;
-  }
-
-  // sses3 - computed: true, optional: false, required: false
-  public get sses3() {
-    return this.getStringAttribute('sses3');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationEncryptionToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestination {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestination): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestination): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestination | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestination | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // encryption - computed: true, optional: false, required: false
-  private _encryption = new DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationEncryptionOutputReference(this, "encryption");
-  public get encryption() {
-    return this._encryption;
-  }
-
-  // is_enabled - computed: true, optional: false, required: false
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExport {
 }
@@ -2225,13 +1339,13 @@ export class DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataE
   }
 
   // s3_bucket_destination - computed: true, optional: false, required: false
-  private _s3BucketDestination = new DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportS3BucketDestinationOutputReference(this, "s3_bucket_destination");
+  private _s3BucketDestination = new DataAwsccS3StorageLensStorageLensConfigurationDataExportS3BucketDestinationOutputReference(this, "s3_bucket_destination");
   public get s3BucketDestination() {
     return this._s3BucketDestination;
   }
 
   // storage_lens_table_destination - computed: true, optional: false, required: false
-  private _storageLensTableDestination = new DataAwsccS3StorageLensStorageLensConfigurationExpandedPrefixesDataExportStorageLensTableDestinationOutputReference(this, "storage_lens_table_destination");
+  private _storageLensTableDestination = new DataAwsccS3StorageLensStorageLensConfigurationDataExportStorageLensTableDestinationOutputReference(this, "storage_lens_table_destination");
   public get storageLensTableDestination() {
     return this._storageLensTableDestination;
   }
@@ -2240,60 +1354,11 @@ export interface DataAwsccS3StorageLensStorageLensConfigurationInclude {
 }
 
 export function dataAwsccS3StorageLensStorageLensConfigurationIncludeToTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationInclude): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationExcludeToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensStorageLensConfigurationIncludeToHclTerraform(struct?: DataAwsccS3StorageLensStorageLensConfigurationInclude): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensStorageLensConfigurationIncludeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensStorageLensConfigurationInclude | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensStorageLensConfigurationInclude | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // buckets - computed: true, optional: false, required: false
-  public get buckets() {
-    return cdktn.Fn.tolist(this.getListAttribute('buckets'));
-  }
-
-  // regions - computed: true, optional: false, required: false
-  public get regions() {
-    return cdktn.Fn.tolist(this.getListAttribute('regions'));
-  }
+  return dataAwsccS3StorageLensStorageLensConfigurationExcludeToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensStorageLensConfigurationIntAccessTiers {
 }
@@ -2440,7 +1505,7 @@ export class DataAwsccS3StorageLensStorageLensConfigurationOutputReference exten
   }
 
   // include - computed: true, optional: false, required: false
-  private _include = new DataAwsccS3StorageLensStorageLensConfigurationIncludeOutputReference(this, "include");
+  private _include = new DataAwsccS3StorageLensStorageLensConfigurationExcludeOutputReference(this, "include");
   public get include() {
     return this._include;
   }

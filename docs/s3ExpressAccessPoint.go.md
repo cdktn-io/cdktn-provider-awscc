@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 s3expressaccesspoint.NewS3ExpressAccessPoint(scope Construct, id *string, config S3ExpressAccessPointConfig) S3ExpressAccessPoint
 ```
@@ -536,7 +536,7 @@ func ResetVpcConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 s3expressaccesspoint.S3ExpressAccessPoint_IsConstruct(x interface{}) *bool
 ```
@@ -568,7 +568,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 s3expressaccesspoint.S3ExpressAccessPoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ s3expressaccesspoint.S3ExpressAccessPoint_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 s3expressaccesspoint.S3ExpressAccessPoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ s3expressaccesspoint.S3ExpressAccessPoint_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 s3expressaccesspoint.S3ExpressAccessPoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1034,7 +1034,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 &s3expressaccesspoint.S3ExpressAccessPointConfig {
 	Connection: interface{},
@@ -1048,10 +1048,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoin
 	BucketAccountId: *string,
 	Name: *string,
 	Policy: *string,
-	PublicAccessBlockConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3ExpressAccessPoint.S3ExpressAccessPointPublicAccessBlockConfiguration,
-	Scope: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3ExpressAccessPoint.S3ExpressAccessPointScope,
+	PublicAccessBlockConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3.s3ExpressAccessPoint.S3ExpressAccessPointPublicAccessBlockConfiguration,
+	Scope: github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3.s3ExpressAccessPoint.S3ExpressAccessPointScope,
 	Tags: interface{},
-	VpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.s3ExpressAccessPoint.S3ExpressAccessPointVpcConfiguration,
+	VpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3.s3ExpressAccessPoint.S3ExpressAccessPointVpcConfiguration,
 }
 ```
 
@@ -1264,7 +1264,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPointPublicAccessBlockConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 &s3expressaccesspoint.S3ExpressAccessPointPublicAccessBlockConfiguration {
 	BlockPublicAcls: interface{},
@@ -1360,7 +1360,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPointScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 &s3expressaccesspoint.S3ExpressAccessPointScope {
 	Permissions: *[]*string,
@@ -1410,7 +1410,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPointTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 &s3expressaccesspoint.S3ExpressAccessPointTags {
 	Key: *string,
@@ -1456,7 +1456,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPointVpcConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 &s3expressaccesspoint.S3ExpressAccessPointVpcConfiguration {
 	VpcId: *string,
@@ -1492,7 +1492,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPointPublicAccessBlockConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 s3expressaccesspoint.NewS3ExpressAccessPointPublicAccessBlockConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ExpressAccessPointPublicAccessBlockConfigurationOutputReference
 ```
@@ -1857,7 +1857,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPointScopeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 s3expressaccesspoint.NewS3ExpressAccessPointScopeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ExpressAccessPointScopeOutputReference
 ```
@@ -2164,7 +2164,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPointTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 s3expressaccesspoint.NewS3ExpressAccessPointTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) S3ExpressAccessPointTagsList
 ```
@@ -2324,7 +2324,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPointTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 s3expressaccesspoint.NewS3ExpressAccessPointTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) S3ExpressAccessPointTagsOutputReference
 ```
@@ -2649,7 +2649,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3ExpressAccessPoint.S3ExpressAccessPointVpcConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/s3expressaccesspoint"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/s3express/v3/s3expressaccesspoint"
 
 s3expressaccesspoint.NewS3ExpressAccessPointVpcConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) S3ExpressAccessPointVpcConfigurationOutputReference
 ```

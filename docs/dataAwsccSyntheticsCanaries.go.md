@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanaries.DataAwsccSyntheticsCanaries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsyntheticscanaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/dataawsccsyntheticscanaries"
 
 dataawsccsyntheticscanaries.NewDataAwsccSyntheticsCanaries(scope Construct, id *string, config DataAwsccSyntheticsCanariesConfig) DataAwsccSyntheticsCanaries
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanaries.DataAwsccSyntheticsCanaries.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsyntheticscanaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/dataawsccsyntheticscanaries"
 
 dataawsccsyntheticscanaries.DataAwsccSyntheticsCanaries_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanaries.DataAwsccSyntheticsCanaries.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsyntheticscanaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/dataawsccsyntheticscanaries"
 
 dataawsccsyntheticscanaries.DataAwsccSyntheticsCanaries_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccsyntheticscanaries.DataAwsccSyntheticsCanaries_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanaries.DataAwsccSyntheticsCanaries.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsyntheticscanaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/dataawsccsyntheticscanaries"
 
 dataawsccsyntheticscanaries.DataAwsccSyntheticsCanaries_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccsyntheticscanaries.DataAwsccSyntheticsCanaries_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanaries.DataAwsccSyntheticsCanaries.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsyntheticscanaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/dataawsccsyntheticscanaries"
 
 dataawsccsyntheticscanaries.DataAwsccSyntheticsCanaries_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanaries.DataAwsccSyntheticsCanariesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccsyntheticscanaries"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/synthetics/v3/dataawsccsyntheticscanaries"
 
 &dataawsccsyntheticscanaries.DataAwsccSyntheticsCanariesConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrail.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrail(scope Construct, id *string, config WisdomAiGuardrailConfig) WisdomAiGuardrail
 ```
@@ -556,7 +556,7 @@ func ResetWordPolicyConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrail.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.WisdomAiGuardrail_IsConstruct(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrail.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.WisdomAiGuardrail_IsTerraformElement(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ wisdomaiguardrail.WisdomAiGuardrail_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrail.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.WisdomAiGuardrail_IsTerraformResource(x interface{}) *bool
 ```
@@ -616,7 +616,7 @@ wisdomaiguardrail.WisdomAiGuardrail_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrail.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.WisdomAiGuardrail_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1142,7 +1142,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailConfig {
 	Connection: interface{},
@@ -1155,14 +1155,14 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
 	AssistantId: *string,
 	BlockedInputMessaging: *string,
 	BlockedOutputsMessaging: *string,
-	ContentPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomAiGuardrail.WisdomAiGuardrailContentPolicyConfig,
-	ContextualGroundingPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomAiGuardrail.WisdomAiGuardrailContextualGroundingPolicyConfig,
+	ContentPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomAiGuardrail.WisdomAiGuardrailContentPolicyConfig,
+	ContextualGroundingPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomAiGuardrail.WisdomAiGuardrailContextualGroundingPolicyConfig,
 	Description: *string,
 	Name: *string,
-	SensitiveInformationPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomAiGuardrail.WisdomAiGuardrailSensitiveInformationPolicyConfig,
+	SensitiveInformationPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomAiGuardrail.WisdomAiGuardrailSensitiveInformationPolicyConfig,
 	Tags: *map[string]*string,
-	TopicPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomAiGuardrail.WisdomAiGuardrailTopicPolicyConfig,
-	WordPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.wisdomAiGuardrail.WisdomAiGuardrailWordPolicyConfig,
+	TopicPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomAiGuardrail.WisdomAiGuardrailTopicPolicyConfig,
+	WordPolicyConfig: github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3.wisdomAiGuardrail.WisdomAiGuardrailWordPolicyConfig,
 }
 ```
 
@@ -1414,7 +1414,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailContentPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailContentPolicyConfig {
 	FiltersConfig: interface{},
@@ -1448,7 +1448,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailContentPolicyConfigFiltersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailContentPolicyConfigFiltersConfig {
 	InputStrength: *string,
@@ -1514,7 +1514,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailContextualGroundingPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailContextualGroundingPolicyConfig {
 	FiltersConfig: interface{},
@@ -1548,7 +1548,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailContextualGroundingPolicyConfigFiltersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailContextualGroundingPolicyConfigFiltersConfig {
 	Threshold: *f64,
@@ -1598,7 +1598,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailSensitiveInformationPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailSensitiveInformationPolicyConfig {
 	PiiEntitiesConfig: interface{},
@@ -1648,7 +1648,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailSensitiveInformationPolicyConfigPiiEntitiesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailSensitiveInformationPolicyConfigPiiEntitiesConfig {
 	Action: *string,
@@ -1698,7 +1698,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailSensitiveInformationPolicyConfigRegexesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailSensitiveInformationPolicyConfigRegexesConfig {
 	Action: *string,
@@ -1780,7 +1780,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailTopicPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailTopicPolicyConfig {
 	TopicsConfig: interface{},
@@ -1814,7 +1814,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailTopicPolicyConfigTopicsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailTopicPolicyConfigTopicsConfig {
 	Definition: *string,
@@ -1896,7 +1896,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailWordPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailWordPolicyConfig {
 	ManagedWordListsConfig: interface{},
@@ -1946,7 +1946,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailWordPolicyConfigManagedWordListsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailWordPolicyConfigManagedWordListsConfig {
 	Type: *string,
@@ -1980,7 +1980,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailWordPolicyConfigWordsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 &wisdomaiguardrail.WisdomAiGuardrailWordPolicyConfigWordsConfig {
 	Text: *string,
@@ -2016,7 +2016,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailContentPolicyConfigFiltersConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailContentPolicyConfigFiltersConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomAiGuardrailContentPolicyConfigFiltersConfigList
 ```
@@ -2176,7 +2176,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailContentPolicyConfigFiltersConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailContentPolicyConfigFiltersConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomAiGuardrailContentPolicyConfigFiltersConfigOutputReference
 ```
@@ -2530,7 +2530,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailContentPolicyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailContentPolicyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomAiGuardrailContentPolicyConfigOutputReference
 ```
@@ -2821,7 +2821,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailContextualGroundingPolicyConfigFiltersConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailContextualGroundingPolicyConfigFiltersConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomAiGuardrailContextualGroundingPolicyConfigFiltersConfigList
 ```
@@ -2981,7 +2981,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailContextualGroundingPolicyConfigFiltersConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailContextualGroundingPolicyConfigFiltersConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomAiGuardrailContextualGroundingPolicyConfigFiltersConfigOutputReference
 ```
@@ -3306,7 +3306,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailContextualGroundingPolicyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailContextualGroundingPolicyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomAiGuardrailContextualGroundingPolicyConfigOutputReference
 ```
@@ -3597,7 +3597,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailSensitiveInformationPolicyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailSensitiveInformationPolicyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomAiGuardrailSensitiveInformationPolicyConfigOutputReference
 ```
@@ -3930,7 +3930,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailSensitiveInformationPolicyConfigPiiEntitiesConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailSensitiveInformationPolicyConfigPiiEntitiesConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomAiGuardrailSensitiveInformationPolicyConfigPiiEntitiesConfigList
 ```
@@ -4090,7 +4090,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailSensitiveInformationPolicyConfigPiiEntitiesConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailSensitiveInformationPolicyConfigPiiEntitiesConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomAiGuardrailSensitiveInformationPolicyConfigPiiEntitiesConfigOutputReference
 ```
@@ -4415,7 +4415,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailSensitiveInformationPolicyConfigRegexesConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailSensitiveInformationPolicyConfigRegexesConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomAiGuardrailSensitiveInformationPolicyConfigRegexesConfigList
 ```
@@ -4575,7 +4575,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailSensitiveInformationPolicyConfigRegexesConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailSensitiveInformationPolicyConfigRegexesConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomAiGuardrailSensitiveInformationPolicyConfigRegexesConfigOutputReference
 ```
@@ -4958,7 +4958,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailTopicPolicyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailTopicPolicyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomAiGuardrailTopicPolicyConfigOutputReference
 ```
@@ -5249,7 +5249,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailTopicPolicyConfigTopicsConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailTopicPolicyConfigTopicsConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomAiGuardrailTopicPolicyConfigTopicsConfigList
 ```
@@ -5409,7 +5409,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailTopicPolicyConfigTopicsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailTopicPolicyConfigTopicsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomAiGuardrailTopicPolicyConfigTopicsConfigOutputReference
 ```
@@ -5792,7 +5792,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailWordPolicyConfigManagedWordListsConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailWordPolicyConfigManagedWordListsConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomAiGuardrailWordPolicyConfigManagedWordListsConfigList
 ```
@@ -5952,7 +5952,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailWordPolicyConfigManagedWordListsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailWordPolicyConfigManagedWordListsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomAiGuardrailWordPolicyConfigManagedWordListsConfigOutputReference
 ```
@@ -6248,7 +6248,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailWordPolicyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailWordPolicyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) WisdomAiGuardrailWordPolicyConfigOutputReference
 ```
@@ -6581,7 +6581,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailWordPolicyConfigWordsConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailWordPolicyConfigWordsConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WisdomAiGuardrailWordPolicyConfigWordsConfigList
 ```
@@ -6741,7 +6741,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomAiGuardrail.WisdomAiGuardrailWordPolicyConfigWordsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/wisdomaiguardrail"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/wisdom/v3/wisdomaiguardrail"
 
 wisdomaiguardrail.NewWisdomAiGuardrailWordPolicyConfigWordsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WisdomAiGuardrailWordPolicyConfigWordsConfigOutputReference
 ```

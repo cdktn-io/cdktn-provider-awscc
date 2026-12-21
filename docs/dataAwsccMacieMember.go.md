@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieMember.DataAwsccMacieMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciemember"
 
 dataawsccmaciemember.NewDataAwsccMacieMember(scope Construct, id *string, config DataAwsccMacieMemberConfig) DataAwsccMacieMember
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccMacieMember.DataAwsccMacieMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciemember"
 
 dataawsccmaciemember.DataAwsccMacieMember_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccMacieMember.DataAwsccMacieMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciemember"
 
 dataawsccmaciemember.DataAwsccMacieMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccmaciemember.DataAwsccMacieMember_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccMacieMember.DataAwsccMacieMember.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciemember"
 
 dataawsccmaciemember.DataAwsccMacieMember_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccmaciemember.DataAwsccMacieMember_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccMacieMember.DataAwsccMacieMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciemember"
 
 dataawsccmaciemember.DataAwsccMacieMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -699,7 +699,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMacieMember.DataAwsccMacieMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciemember"
 
 &dataawsccmaciemember.DataAwsccMacieMemberConfig {
 	Connection: interface{},
@@ -820,7 +820,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccMacieMember.DataAwsccMacieMemberTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciemember"
 
 &dataawsccmaciemember.DataAwsccMacieMemberTags {
 
@@ -835,7 +835,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciemembe
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieMember.DataAwsccMacieMemberTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciemember"
 
 dataawsccmaciemember.NewDataAwsccMacieMemberTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccMacieMemberTagsList
 ```
@@ -984,7 +984,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMacieMember.DataAwsccMacieMemberTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccmaciemember"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/macie/v3/dataawsccmaciemember"
 
 dataawsccmaciemember.NewDataAwsccMacieMemberTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccMacieMemberTagsOutputReference
 ```

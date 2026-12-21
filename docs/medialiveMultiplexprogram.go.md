@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogram.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.NewMedialiveMultiplexprogram(scope Construct, id *string, config MedialiveMultiplexprogramConfig) MedialiveMultiplexprogram
 ```
@@ -516,7 +516,7 @@ func ResetProgramName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogram.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.MedialiveMultiplexprogram_IsConstruct(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogram.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.MedialiveMultiplexprogram_IsTerraformElement(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ medialivemultiplexprogram.MedialiveMultiplexprogram_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogram.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.MedialiveMultiplexprogram_IsTerraformResource(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ medialivemultiplexprogram.MedialiveMultiplexprogram_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogram.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.MedialiveMultiplexprogram_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -959,7 +959,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 &medialivemultiplexprogram.MedialiveMultiplexprogramConfig {
 	Connection: interface{},
@@ -970,8 +970,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexp
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	MultiplexId: *string,
-	MultiplexProgramSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettings,
-	PacketIdentifiersMap: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.medialiveMultiplexprogram.MedialiveMultiplexprogramPacketIdentifiersMap,
+	MultiplexProgramSettings: github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettings,
+	PacketIdentifiersMap: github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3.medialiveMultiplexprogram.MedialiveMultiplexprogramPacketIdentifiersMap,
 	PipelineDetails: interface{},
 	PreferredChannelPipeline: *string,
 	ProgramName: *string,
@@ -1159,13 +1159,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 &medialivemultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettings {
 	PreferredChannelPipeline: *string,
 	ProgramNumber: *f64,
-	ServiceDescriptor: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsServiceDescriptor,
-	VideoSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettings,
+	ServiceDescriptor: github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsServiceDescriptor,
+	VideoSettings: github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettings,
 }
 ```
 
@@ -1246,7 +1246,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsServiceDescriptor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 &medialivemultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsServiceDescriptor {
 	ProviderName: *string,
@@ -1296,11 +1296,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 &medialivemultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettings {
 	ConstantBitrate: *f64,
-	StatmuxSettings: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettingsStatmuxSettings,
+	StatmuxSettings: github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettingsStatmuxSettings,
 }
 ```
 
@@ -1346,7 +1346,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettingsStatmuxSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 &medialivemultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettingsStatmuxSettings {
 	MaximumBitrate: *f64,
@@ -1414,7 +1414,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramPacketIdentifiersMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 &medialivemultiplexprogram.MedialiveMultiplexprogramPacketIdentifiersMap {
 	AudioPids: *[]*f64,
@@ -1614,7 +1614,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramPipelineDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 &medialivemultiplexprogram.MedialiveMultiplexprogramPipelineDetails {
 	ActiveChannelPipeline: *string,
@@ -1666,7 +1666,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.NewMedialiveMultiplexprogramMultiplexProgramSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MedialiveMultiplexprogramMultiplexProgramSettingsOutputReference
 ```
@@ -2057,7 +2057,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsServiceDescriptorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.NewMedialiveMultiplexprogramMultiplexProgramSettingsServiceDescriptorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MedialiveMultiplexprogramMultiplexProgramSettingsServiceDescriptorOutputReference
 ```
@@ -2364,7 +2364,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.NewMedialiveMultiplexprogramMultiplexProgramSettingsVideoSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettingsOutputReference
 ```
@@ -2684,7 +2684,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettingsStatmuxSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.NewMedialiveMultiplexprogramMultiplexProgramSettingsVideoSettingsStatmuxSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MedialiveMultiplexprogramMultiplexProgramSettingsVideoSettingsStatmuxSettingsOutputReference
 ```
@@ -3020,7 +3020,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramPacketIdentifiersMapOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.NewMedialiveMultiplexprogramPacketIdentifiersMapOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MedialiveMultiplexprogramPacketIdentifiersMapOutputReference
 ```
@@ -3646,7 +3646,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramPipelineDetailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.NewMedialiveMultiplexprogramPipelineDetailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MedialiveMultiplexprogramPipelineDetailsList
 ```
@@ -3806,7 +3806,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplexprogram.MedialiveMultiplexprogramPipelineDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/medialivemultiplexprogram"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/medialivemultiplexprogram"
 
 medialivemultiplexprogram.NewMedialiveMultiplexprogramPipelineDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MedialiveMultiplexprogramPipelineDetailsOutputReference
 ```

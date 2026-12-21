@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 dataawsccecrregistryscanningconfiguration.NewDataAwsccEcrRegistryScanningConfiguration(scope Construct, id *string, config DataAwsccEcrRegistryScanningConfigurationConfig) DataAwsccEcrRegistryScanningConfiguration
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 dataawsccecrregistryscanningconfiguration.DataAwsccEcrRegistryScanningConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 dataawsccecrregistryscanningconfiguration.DataAwsccEcrRegistryScanningConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccecrregistryscanningconfiguration.DataAwsccEcrRegistryScanningConfigurat
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfiguration.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 dataawsccecrregistryscanningconfiguration.DataAwsccEcrRegistryScanningConfiguration_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccecrregistryscanningconfiguration.DataAwsccEcrRegistryScanningConfigurat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 dataawsccecrregistryscanningconfiguration.DataAwsccEcrRegistryScanningConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -655,7 +655,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 &dataawsccecrregistryscanningconfiguration.DataAwsccEcrRegistryScanningConfigurationConfig {
 	Connection: interface{},
@@ -776,7 +776,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfigurationRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 &dataawsccecrregistryscanningconfiguration.DataAwsccEcrRegistryScanningConfigurationRules {
 
@@ -789,7 +789,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistr
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfigurationRulesRepositoryFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 &dataawsccecrregistryscanningconfiguration.DataAwsccEcrRegistryScanningConfigurationRulesRepositoryFilters {
 
@@ -804,7 +804,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfigurationRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 dataawsccecrregistryscanningconfiguration.NewDataAwsccEcrRegistryScanningConfigurationRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEcrRegistryScanningConfigurationRulesList
 ```
@@ -953,7 +953,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfigurationRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 dataawsccecrregistryscanningconfiguration.NewDataAwsccEcrRegistryScanningConfigurationRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEcrRegistryScanningConfigurationRulesOutputReference
 ```
@@ -1242,7 +1242,7 @@ func InternalValue() DataAwsccEcrRegistryScanningConfigurationRules
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfigurationRulesRepositoryFiltersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 dataawsccecrregistryscanningconfiguration.NewDataAwsccEcrRegistryScanningConfigurationRulesRepositoryFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccEcrRegistryScanningConfigurationRulesRepositoryFiltersList
 ```
@@ -1391,7 +1391,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfiguration.DataAwsccEcrRegistryScanningConfigurationRulesRepositoryFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccecrregistryscanningconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ecr/v3/dataawsccecrregistryscanningconfiguration"
 
 dataawsccecrregistryscanningconfiguration.NewDataAwsccEcrRegistryScanningConfigurationRulesRepositoryFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccEcrRegistryScanningConfigurationRulesRepositoryFiltersOutputReference
 ```

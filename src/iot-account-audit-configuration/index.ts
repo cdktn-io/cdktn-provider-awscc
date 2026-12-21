@@ -47,91 +47,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsAuthenticat
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheck {
   /**
@@ -143,91 +63,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsCaCertifica
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheck {
   /**
@@ -239,91 +79,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsCaCertifica
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheck {
   /**
@@ -335,91 +95,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsConflicting
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeCheckConfiguration {
   /**
@@ -885,91 +565,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCerti
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheck {
   /**
@@ -981,91 +581,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCerti
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheck {
   /**
@@ -1077,91 +597,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsIntermediat
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheck {
   /**
@@ -1173,91 +613,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPo
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheck {
   /**
@@ -1269,91 +629,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOv
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheck {
   /**
@@ -1365,91 +645,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAlia
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheck {
   /**
@@ -1461,91 +661,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAlia
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck {
   /**
@@ -1653,91 +773,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCe
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheck {
   /**
@@ -1749,91 +789,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsRevokedDevi
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheck {
   /**
@@ -1845,91 +805,11 @@ export interface IotAccountAuditConfigurationAuditCheckConfigurationsUnauthentic
 }
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheckToTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct);
 }
-
 
 export function iotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheckToHclTerraform(struct?: IotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheck | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheck | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheck | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct);
 }
 export interface IotAccountAuditConfigurationAuditCheckConfigurations {
   /**
@@ -2042,23 +922,23 @@ export function iotAccountAuditConfigurationAuditCheckConfigurationsToTerraform(
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    authenticated_cognito_role_overly_permissive_check: iotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheckToTerraform(struct!.authenticatedCognitoRoleOverlyPermissiveCheck),
-    ca_certificate_expiring_check: iotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheckToTerraform(struct!.caCertificateExpiringCheck),
-    ca_certificate_key_quality_check: iotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheckToTerraform(struct!.caCertificateKeyQualityCheck),
-    conflicting_client_ids_check: iotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheckToTerraform(struct!.conflictingClientIdsCheck),
+    authenticated_cognito_role_overly_permissive_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.authenticatedCognitoRoleOverlyPermissiveCheck),
+    ca_certificate_expiring_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.caCertificateExpiringCheck),
+    ca_certificate_key_quality_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.caCertificateKeyQualityCheck),
+    conflicting_client_ids_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.conflictingClientIdsCheck),
     device_certificate_age_check: iotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeCheckToTerraform(struct!.deviceCertificateAgeCheck),
     device_certificate_expiring_check: iotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpiringCheckToTerraform(struct!.deviceCertificateExpiringCheck),
-    device_certificate_key_quality_check: iotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheckToTerraform(struct!.deviceCertificateKeyQualityCheck),
-    device_certificate_shared_check: iotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheckToTerraform(struct!.deviceCertificateSharedCheck),
-    intermediate_ca_revoked_for_active_device_certificates_check: iotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheckToTerraform(struct!.intermediateCaRevokedForActiveDeviceCertificatesCheck),
-    io_t_policy_potential_mis_configuration_check: iotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheckToTerraform(struct!.ioTPolicyPotentialMisConfigurationCheck),
-    iot_policy_overly_permissive_check: iotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheckToTerraform(struct!.iotPolicyOverlyPermissiveCheck),
-    iot_role_alias_allows_access_to_unused_services_check: iotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheckToTerraform(struct!.iotRoleAliasAllowsAccessToUnusedServicesCheck),
-    iot_role_alias_overly_permissive_check: iotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheckToTerraform(struct!.iotRoleAliasOverlyPermissiveCheck),
+    device_certificate_key_quality_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.deviceCertificateKeyQualityCheck),
+    device_certificate_shared_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.deviceCertificateSharedCheck),
+    intermediate_ca_revoked_for_active_device_certificates_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.intermediateCaRevokedForActiveDeviceCertificatesCheck),
+    io_t_policy_potential_mis_configuration_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.ioTPolicyPotentialMisConfigurationCheck),
+    iot_policy_overly_permissive_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.iotPolicyOverlyPermissiveCheck),
+    iot_role_alias_allows_access_to_unused_services_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.iotRoleAliasAllowsAccessToUnusedServicesCheck),
+    iot_role_alias_overly_permissive_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.iotRoleAliasOverlyPermissiveCheck),
     logging_disabled_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.loggingDisabledCheck),
-    revoked_ca_certificate_still_active_check: iotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheckToTerraform(struct!.revokedCaCertificateStillActiveCheck),
-    revoked_device_certificate_still_active_check: iotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheckToTerraform(struct!.revokedDeviceCertificateStillActiveCheck),
-    unauthenticated_cognito_role_overly_permissive_check: iotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheckToTerraform(struct!.unauthenticatedCognitoRoleOverlyPermissiveCheck),
+    revoked_ca_certificate_still_active_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.revokedCaCertificateStillActiveCheck),
+    revoked_device_certificate_still_active_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.revokedDeviceCertificateStillActiveCheck),
+    unauthenticated_cognito_role_overly_permissive_check: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToTerraform(struct!.unauthenticatedCognitoRoleOverlyPermissiveCheck),
   }
 }
 
@@ -2070,28 +950,28 @@ export function iotAccountAuditConfigurationAuditCheckConfigurationsToHclTerrafo
   }
   const attrs = {
     authenticated_cognito_role_overly_permissive_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheckToHclTerraform(struct!.authenticatedCognitoRoleOverlyPermissiveCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.authenticatedCognitoRoleOverlyPermissiveCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     ca_certificate_expiring_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheckToHclTerraform(struct!.caCertificateExpiringCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.caCertificateExpiringCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     ca_certificate_key_quality_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheckToHclTerraform(struct!.caCertificateKeyQualityCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.caCertificateKeyQualityCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     conflicting_client_ids_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheckToHclTerraform(struct!.conflictingClientIdsCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.conflictingClientIdsCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     device_certificate_age_check: {
       value: iotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeCheckToHclTerraform(struct!.deviceCertificateAgeCheck),
@@ -2106,46 +986,46 @@ export function iotAccountAuditConfigurationAuditCheckConfigurationsToHclTerrafo
       storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpiringCheck",
     },
     device_certificate_key_quality_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheckToHclTerraform(struct!.deviceCertificateKeyQualityCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.deviceCertificateKeyQualityCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     device_certificate_shared_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheckToHclTerraform(struct!.deviceCertificateSharedCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.deviceCertificateSharedCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     intermediate_ca_revoked_for_active_device_certificates_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheckToHclTerraform(struct!.intermediateCaRevokedForActiveDeviceCertificatesCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.intermediateCaRevokedForActiveDeviceCertificatesCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     io_t_policy_potential_mis_configuration_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheckToHclTerraform(struct!.ioTPolicyPotentialMisConfigurationCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.ioTPolicyPotentialMisConfigurationCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     iot_policy_overly_permissive_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheckToHclTerraform(struct!.iotPolicyOverlyPermissiveCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.iotPolicyOverlyPermissiveCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     iot_role_alias_allows_access_to_unused_services_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheckToHclTerraform(struct!.iotRoleAliasAllowsAccessToUnusedServicesCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.iotRoleAliasAllowsAccessToUnusedServicesCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     iot_role_alias_overly_permissive_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheckToHclTerraform(struct!.iotRoleAliasOverlyPermissiveCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.iotRoleAliasOverlyPermissiveCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     logging_disabled_check: {
       value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.loggingDisabledCheck),
@@ -2154,22 +1034,22 @@ export function iotAccountAuditConfigurationAuditCheckConfigurationsToHclTerrafo
       storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     revoked_ca_certificate_still_active_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheckToHclTerraform(struct!.revokedCaCertificateStillActiveCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.revokedCaCertificateStillActiveCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     revoked_device_certificate_still_active_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheckToHclTerraform(struct!.revokedDeviceCertificateStillActiveCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.revokedDeviceCertificateStillActiveCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
     unauthenticated_cognito_role_overly_permissive_check: {
-      value: iotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheckToHclTerraform(struct!.unauthenticatedCognitoRoleOverlyPermissiveCheck),
+      value: iotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckToHclTerraform(struct!.unauthenticatedCognitoRoleOverlyPermissiveCheck),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheck",
+      storageClassType: "IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck",
     },
   };
 
@@ -2316,7 +1196,7 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
   }
 
   // authenticated_cognito_role_overly_permissive_check - computed: true, optional: true, required: false
-  private _authenticatedCognitoRoleOverlyPermissiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheckOutputReference(this, "authenticated_cognito_role_overly_permissive_check");
+  private _authenticatedCognitoRoleOverlyPermissiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "authenticated_cognito_role_overly_permissive_check");
   public get authenticatedCognitoRoleOverlyPermissiveCheck() {
     return this._authenticatedCognitoRoleOverlyPermissiveCheck;
   }
@@ -2327,12 +1207,12 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._authenticatedCognitoRoleOverlyPermissiveCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get authenticatedCognitoRoleOverlyPermissiveCheckInput() {
+  public get authenticatedCognitoRoleOverlyPermissiveCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoRoleOverlyPermissiveCheck | cdktn.IResolvable | undefined {
     return this._authenticatedCognitoRoleOverlyPermissiveCheck.internalValue;
   }
 
   // ca_certificate_expiring_check - computed: true, optional: true, required: false
-  private _caCertificateExpiringCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheckOutputReference(this, "ca_certificate_expiring_check");
+  private _caCertificateExpiringCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "ca_certificate_expiring_check");
   public get caCertificateExpiringCheck() {
     return this._caCertificateExpiringCheck;
   }
@@ -2343,12 +1223,12 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._caCertificateExpiringCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get caCertificateExpiringCheckInput() {
+  public get caCertificateExpiringCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiringCheck | cdktn.IResolvable | undefined {
     return this._caCertificateExpiringCheck.internalValue;
   }
 
   // ca_certificate_key_quality_check - computed: true, optional: true, required: false
-  private _caCertificateKeyQualityCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheckOutputReference(this, "ca_certificate_key_quality_check");
+  private _caCertificateKeyQualityCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "ca_certificate_key_quality_check");
   public get caCertificateKeyQualityCheck() {
     return this._caCertificateKeyQualityCheck;
   }
@@ -2359,12 +1239,12 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._caCertificateKeyQualityCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get caCertificateKeyQualityCheckInput() {
+  public get caCertificateKeyQualityCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQualityCheck | cdktn.IResolvable | undefined {
     return this._caCertificateKeyQualityCheck.internalValue;
   }
 
   // conflicting_client_ids_check - computed: true, optional: true, required: false
-  private _conflictingClientIdsCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheckOutputReference(this, "conflicting_client_ids_check");
+  private _conflictingClientIdsCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "conflicting_client_ids_check");
   public get conflictingClientIdsCheck() {
     return this._conflictingClientIdsCheck;
   }
@@ -2375,7 +1255,7 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._conflictingClientIdsCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conflictingClientIdsCheckInput() {
+  public get conflictingClientIdsCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsCheck | cdktn.IResolvable | undefined {
     return this._conflictingClientIdsCheck.internalValue;
   }
 
@@ -2412,7 +1292,7 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
   }
 
   // device_certificate_key_quality_check - computed: true, optional: true, required: false
-  private _deviceCertificateKeyQualityCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheckOutputReference(this, "device_certificate_key_quality_check");
+  private _deviceCertificateKeyQualityCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "device_certificate_key_quality_check");
   public get deviceCertificateKeyQualityCheck() {
     return this._deviceCertificateKeyQualityCheck;
   }
@@ -2423,12 +1303,12 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._deviceCertificateKeyQualityCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deviceCertificateKeyQualityCheckInput() {
+  public get deviceCertificateKeyQualityCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQualityCheck | cdktn.IResolvable | undefined {
     return this._deviceCertificateKeyQualityCheck.internalValue;
   }
 
   // device_certificate_shared_check - computed: true, optional: true, required: false
-  private _deviceCertificateSharedCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheckOutputReference(this, "device_certificate_shared_check");
+  private _deviceCertificateSharedCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "device_certificate_shared_check");
   public get deviceCertificateSharedCheck() {
     return this._deviceCertificateSharedCheck;
   }
@@ -2439,12 +1319,12 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._deviceCertificateSharedCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deviceCertificateSharedCheckInput() {
+  public get deviceCertificateSharedCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateSharedCheck | cdktn.IResolvable | undefined {
     return this._deviceCertificateSharedCheck.internalValue;
   }
 
   // intermediate_ca_revoked_for_active_device_certificates_check - computed: true, optional: true, required: false
-  private _intermediateCaRevokedForActiveDeviceCertificatesCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheckOutputReference(this, "intermediate_ca_revoked_for_active_device_certificates_check");
+  private _intermediateCaRevokedForActiveDeviceCertificatesCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "intermediate_ca_revoked_for_active_device_certificates_check");
   public get intermediateCaRevokedForActiveDeviceCertificatesCheck() {
     return this._intermediateCaRevokedForActiveDeviceCertificatesCheck;
   }
@@ -2455,12 +1335,12 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._intermediateCaRevokedForActiveDeviceCertificatesCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get intermediateCaRevokedForActiveDeviceCertificatesCheckInput() {
+  public get intermediateCaRevokedForActiveDeviceCertificatesCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevokedForActiveDeviceCertificatesCheck | cdktn.IResolvable | undefined {
     return this._intermediateCaRevokedForActiveDeviceCertificatesCheck.internalValue;
   }
 
   // io_t_policy_potential_mis_configuration_check - computed: true, optional: true, required: false
-  private _ioTPolicyPotentialMisConfigurationCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheckOutputReference(this, "io_t_policy_potential_mis_configuration_check");
+  private _ioTPolicyPotentialMisConfigurationCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "io_t_policy_potential_mis_configuration_check");
   public get ioTPolicyPotentialMisConfigurationCheck() {
     return this._ioTPolicyPotentialMisConfigurationCheck;
   }
@@ -2471,12 +1351,12 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._ioTPolicyPotentialMisConfigurationCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ioTPolicyPotentialMisConfigurationCheckInput() {
+  public get ioTPolicyPotentialMisConfigurationCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMisConfigurationCheck | cdktn.IResolvable | undefined {
     return this._ioTPolicyPotentialMisConfigurationCheck.internalValue;
   }
 
   // iot_policy_overly_permissive_check - computed: true, optional: true, required: false
-  private _iotPolicyOverlyPermissiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheckOutputReference(this, "iot_policy_overly_permissive_check");
+  private _iotPolicyOverlyPermissiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "iot_policy_overly_permissive_check");
   public get iotPolicyOverlyPermissiveCheck() {
     return this._iotPolicyOverlyPermissiveCheck;
   }
@@ -2487,12 +1367,12 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._iotPolicyOverlyPermissiveCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get iotPolicyOverlyPermissiveCheckInput() {
+  public get iotPolicyOverlyPermissiveCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermissiveCheck | cdktn.IResolvable | undefined {
     return this._iotPolicyOverlyPermissiveCheck.internalValue;
   }
 
   // iot_role_alias_allows_access_to_unused_services_check - computed: true, optional: true, required: false
-  private _iotRoleAliasAllowsAccessToUnusedServicesCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheckOutputReference(this, "iot_role_alias_allows_access_to_unused_services_check");
+  private _iotRoleAliasAllowsAccessToUnusedServicesCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "iot_role_alias_allows_access_to_unused_services_check");
   public get iotRoleAliasAllowsAccessToUnusedServicesCheck() {
     return this._iotRoleAliasAllowsAccessToUnusedServicesCheck;
   }
@@ -2503,12 +1383,12 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._iotRoleAliasAllowsAccessToUnusedServicesCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get iotRoleAliasAllowsAccessToUnusedServicesCheckInput() {
+  public get iotRoleAliasAllowsAccessToUnusedServicesCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAccessToUnusedServicesCheck | cdktn.IResolvable | undefined {
     return this._iotRoleAliasAllowsAccessToUnusedServicesCheck.internalValue;
   }
 
   // iot_role_alias_overly_permissive_check - computed: true, optional: true, required: false
-  private _iotRoleAliasOverlyPermissiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheckOutputReference(this, "iot_role_alias_overly_permissive_check");
+  private _iotRoleAliasOverlyPermissiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "iot_role_alias_overly_permissive_check");
   public get iotRoleAliasOverlyPermissiveCheck() {
     return this._iotRoleAliasOverlyPermissiveCheck;
   }
@@ -2519,7 +1399,7 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._iotRoleAliasOverlyPermissiveCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get iotRoleAliasOverlyPermissiveCheckInput() {
+  public get iotRoleAliasOverlyPermissiveCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPermissiveCheck | cdktn.IResolvable | undefined {
     return this._iotRoleAliasOverlyPermissiveCheck.internalValue;
   }
 
@@ -2540,7 +1420,7 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
   }
 
   // revoked_ca_certificate_still_active_check - computed: true, optional: true, required: false
-  private _revokedCaCertificateStillActiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheckOutputReference(this, "revoked_ca_certificate_still_active_check");
+  private _revokedCaCertificateStillActiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "revoked_ca_certificate_still_active_check");
   public get revokedCaCertificateStillActiveCheck() {
     return this._revokedCaCertificateStillActiveCheck;
   }
@@ -2551,12 +1431,12 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._revokedCaCertificateStillActiveCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get revokedCaCertificateStillActiveCheckInput() {
+  public get revokedCaCertificateStillActiveCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateStillActiveCheck | cdktn.IResolvable | undefined {
     return this._revokedCaCertificateStillActiveCheck.internalValue;
   }
 
   // revoked_device_certificate_still_active_check - computed: true, optional: true, required: false
-  private _revokedDeviceCertificateStillActiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheckOutputReference(this, "revoked_device_certificate_still_active_check");
+  private _revokedDeviceCertificateStillActiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "revoked_device_certificate_still_active_check");
   public get revokedDeviceCertificateStillActiveCheck() {
     return this._revokedDeviceCertificateStillActiveCheck;
   }
@@ -2567,12 +1447,12 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._revokedDeviceCertificateStillActiveCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get revokedDeviceCertificateStillActiveCheckInput() {
+  public get revokedDeviceCertificateStillActiveCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertificateStillActiveCheck | cdktn.IResolvable | undefined {
     return this._revokedDeviceCertificateStillActiveCheck.internalValue;
   }
 
   // unauthenticated_cognito_role_overly_permissive_check - computed: true, optional: true, required: false
-  private _unauthenticatedCognitoRoleOverlyPermissiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheckOutputReference(this, "unauthenticated_cognito_role_overly_permissive_check");
+  private _unauthenticatedCognitoRoleOverlyPermissiveCheck = new IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference(this, "unauthenticated_cognito_role_overly_permissive_check");
   public get unauthenticatedCognitoRoleOverlyPermissiveCheck() {
     return this._unauthenticatedCognitoRoleOverlyPermissiveCheck;
   }
@@ -2583,7 +1463,7 @@ export class IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference
     this._unauthenticatedCognitoRoleOverlyPermissiveCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get unauthenticatedCognitoRoleOverlyPermissiveCheckInput() {
+  public get unauthenticatedCognitoRoleOverlyPermissiveCheckInput(): IotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognitoRoleOverlyPermissiveCheck | cdktn.IResolvable | undefined {
     return this._unauthenticatedCognitoRoleOverlyPermissiveCheck.internalValue;
   }
 }

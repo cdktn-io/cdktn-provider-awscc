@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCognitoIdentityPoolPrincipalTag.DataAwsccCognitoIdentityPoolPrincipalTag.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitoidentitypoolprincipaltag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitoidentitypoolprincipaltag"
 
 dataawscccognitoidentitypoolprincipaltag.NewDataAwsccCognitoIdentityPoolPrincipalTag(scope Construct, id *string, config DataAwsccCognitoIdentityPoolPrincipalTagConfig) DataAwsccCognitoIdentityPoolPrincipalTag
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCognitoIdentityPoolPrincipalTag.DataAwsccCognitoIdentityPoolPrincipalTag.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitoidentitypoolprincipaltag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitoidentitypoolprincipaltag"
 
 dataawscccognitoidentitypoolprincipaltag.DataAwsccCognitoIdentityPoolPrincipalTag_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCognitoIdentityPoolPrincipalTag.DataAwsccCognitoIdentityPoolPrincipalTag.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitoidentitypoolprincipaltag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitoidentitypoolprincipaltag"
 
 dataawscccognitoidentitypoolprincipaltag.DataAwsccCognitoIdentityPoolPrincipalTag_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccognitoidentitypoolprincipaltag.DataAwsccCognitoIdentityPoolPrincipalTa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCognitoIdentityPoolPrincipalTag.DataAwsccCognitoIdentityPoolPrincipalTag.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitoidentitypoolprincipaltag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitoidentitypoolprincipaltag"
 
 dataawscccognitoidentitypoolprincipaltag.DataAwsccCognitoIdentityPoolPrincipalTag_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccognitoidentitypoolprincipaltag.DataAwsccCognitoIdentityPoolPrincipalTa
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCognitoIdentityPoolPrincipalTag.DataAwsccCognitoIdentityPoolPrincipalTag.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitoidentitypoolprincipaltag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitoidentitypoolprincipaltag"
 
 dataawscccognitoidentitypoolprincipaltag.DataAwsccCognitoIdentityPoolPrincipalTag_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCognitoIdentityPoolPrincipalTag.DataAwsccCognitoIdentityPoolPrincipalTagConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccognitoidentitypoolprincipaltag"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cognito/v3/dataawscccognitoidentitypoolprincipaltag"
 
 &dataawscccognitoidentitypoolprincipaltag.DataAwsccCognitoIdentityPoolPrincipalTagConfig {
 	Connection: interface{},

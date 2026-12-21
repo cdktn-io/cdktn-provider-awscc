@@ -1660,149 +1660,11 @@ export interface CloudwatchAlertRuleTelemetryRuleEvaluation {
 }
 
 export function cloudwatchAlertRuleTelemetryRuleEvaluationToTerraform(struct?: CloudwatchAlertRuleTelemetryRuleEvaluation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_seconds: cdktn.numberToTerraform(struct!.intervalSeconds),
-    pending_duration_seconds: cdktn.numberToTerraform(struct!.pendingDurationSeconds),
-    recovery_duration_seconds: cdktn.numberToTerraform(struct!.recoveryDurationSeconds),
-  }
+  return cloudwatchAlertRuleSloRuleEvaluationToTerraform(struct);
 }
-
 
 export function cloudwatchAlertRuleTelemetryRuleEvaluationToHclTerraform(struct?: CloudwatchAlertRuleTelemetryRuleEvaluation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    pending_duration_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.pendingDurationSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    recovery_duration_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.recoveryDurationSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchAlertRuleTelemetryRuleEvaluationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CloudwatchAlertRuleTelemetryRuleEvaluation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalSeconds = this._intervalSeconds;
-    }
-    if (this._pendingDurationSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pendingDurationSeconds = this._pendingDurationSeconds;
-    }
-    if (this._recoveryDurationSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recoveryDurationSeconds = this._recoveryDurationSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchAlertRuleTelemetryRuleEvaluation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalSeconds = undefined;
-      this._pendingDurationSeconds = undefined;
-      this._recoveryDurationSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalSeconds = value.intervalSeconds;
-      this._pendingDurationSeconds = value.pendingDurationSeconds;
-      this._recoveryDurationSeconds = value.recoveryDurationSeconds;
-    }
-  }
-
-  // interval_seconds - computed: true, optional: true, required: false
-  private _intervalSeconds?: number; 
-  public get intervalSeconds() {
-    return this.getNumberAttribute('interval_seconds');
-  }
-  public set intervalSeconds(value: number) {
-    this._intervalSeconds = value;
-  }
-  public resetIntervalSeconds() {
-    this._intervalSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalSecondsInput() {
-    return this._intervalSeconds;
-  }
-
-  // pending_duration_seconds - computed: true, optional: true, required: false
-  private _pendingDurationSeconds?: number; 
-  public get pendingDurationSeconds() {
-    return this.getNumberAttribute('pending_duration_seconds');
-  }
-  public set pendingDurationSeconds(value: number) {
-    this._pendingDurationSeconds = value;
-  }
-  public resetPendingDurationSeconds() {
-    this._pendingDurationSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pendingDurationSecondsInput() {
-    return this._pendingDurationSeconds;
-  }
-
-  // recovery_duration_seconds - computed: true, optional: true, required: false
-  private _recoveryDurationSeconds?: number; 
-  public get recoveryDurationSeconds() {
-    return this.getNumberAttribute('recovery_duration_seconds');
-  }
-  public set recoveryDurationSeconds(value: number) {
-    this._recoveryDurationSeconds = value;
-  }
-  public resetRecoveryDurationSeconds() {
-    this._recoveryDurationSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recoveryDurationSecondsInput() {
-    return this._recoveryDurationSeconds;
-  }
+  return cloudwatchAlertRuleSloRuleEvaluationToHclTerraform(struct);
 }
 export interface CloudwatchAlertRuleTelemetryRuleNoData {
   /**
@@ -1814,91 +1676,11 @@ export interface CloudwatchAlertRuleTelemetryRuleNoData {
 }
 
 export function cloudwatchAlertRuleTelemetryRuleNoDataToTerraform(struct?: CloudwatchAlertRuleTelemetryRuleNoData | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    treat_as: cdktn.stringToTerraform(struct!.treatAs),
-  }
+  return cloudwatchAlertRuleSloRuleNoDataToTerraform(struct);
 }
-
 
 export function cloudwatchAlertRuleTelemetryRuleNoDataToHclTerraform(struct?: CloudwatchAlertRuleTelemetryRuleNoData | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    treat_as: {
-      value: cdktn.stringToHclTerraform(struct!.treatAs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchAlertRuleTelemetryRuleNoDataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CloudwatchAlertRuleTelemetryRuleNoData | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._treatAs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.treatAs = this._treatAs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchAlertRuleTelemetryRuleNoData | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._treatAs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._treatAs = value.treatAs;
-    }
-  }
-
-  // treat_as - computed: true, optional: true, required: false
-  private _treatAs?: string; 
-  public get treatAs() {
-    return this.getStringAttribute('treat_as');
-  }
-  public set treatAs(value: string) {
-    this._treatAs = value;
-  }
-  public resetTreatAs() {
-    this._treatAs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get treatAsInput() {
-    return this._treatAs;
-  }
+  return cloudwatchAlertRuleSloRuleNoDataToHclTerraform(struct);
 }
 export interface CloudwatchAlertRuleTelemetryRuleQuery {
   /**
@@ -2065,8 +1847,8 @@ export function cloudwatchAlertRuleTelemetryRuleToTerraform(struct?: CloudwatchA
   }
   return {
     condition: cloudwatchAlertRuleTelemetryRuleConditionToTerraform(struct!.condition),
-    evaluation: cloudwatchAlertRuleTelemetryRuleEvaluationToTerraform(struct!.evaluation),
-    no_data: cloudwatchAlertRuleTelemetryRuleNoDataToTerraform(struct!.noData),
+    evaluation: cloudwatchAlertRuleSloRuleEvaluationToTerraform(struct!.evaluation),
+    no_data: cloudwatchAlertRuleSloRuleNoDataToTerraform(struct!.noData),
     query: cloudwatchAlertRuleTelemetryRuleQueryToTerraform(struct!.query),
   }
 }
@@ -2085,16 +1867,16 @@ export function cloudwatchAlertRuleTelemetryRuleToHclTerraform(struct?: Cloudwat
       storageClassType: "CloudwatchAlertRuleTelemetryRuleCondition",
     },
     evaluation: {
-      value: cloudwatchAlertRuleTelemetryRuleEvaluationToHclTerraform(struct!.evaluation),
+      value: cloudwatchAlertRuleSloRuleEvaluationToHclTerraform(struct!.evaluation),
       isBlock: true,
       type: "struct",
-      storageClassType: "CloudwatchAlertRuleTelemetryRuleEvaluation",
+      storageClassType: "CloudwatchAlertRuleSloRuleEvaluation",
     },
     no_data: {
-      value: cloudwatchAlertRuleTelemetryRuleNoDataToHclTerraform(struct!.noData),
+      value: cloudwatchAlertRuleSloRuleNoDataToHclTerraform(struct!.noData),
       isBlock: true,
       type: "struct",
-      storageClassType: "CloudwatchAlertRuleTelemetryRuleNoData",
+      storageClassType: "CloudwatchAlertRuleSloRuleNoData",
     },
     query: {
       value: cloudwatchAlertRuleTelemetryRuleQueryToHclTerraform(struct!.query),
@@ -2185,7 +1967,7 @@ export class CloudwatchAlertRuleTelemetryRuleOutputReference extends cdktn.Compl
   }
 
   // evaluation - computed: true, optional: true, required: false
-  private _evaluation = new CloudwatchAlertRuleTelemetryRuleEvaluationOutputReference(this, "evaluation");
+  private _evaluation = new CloudwatchAlertRuleSloRuleEvaluationOutputReference(this, "evaluation");
   public get evaluation() {
     return this._evaluation;
   }
@@ -2196,12 +1978,12 @@ export class CloudwatchAlertRuleTelemetryRuleOutputReference extends cdktn.Compl
     this._evaluation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get evaluationInput() {
+  public get evaluationInput(): CloudwatchAlertRuleTelemetryRuleEvaluation | cdktn.IResolvable | undefined {
     return this._evaluation.internalValue;
   }
 
   // no_data - computed: true, optional: true, required: false
-  private _noData = new CloudwatchAlertRuleTelemetryRuleNoDataOutputReference(this, "no_data");
+  private _noData = new CloudwatchAlertRuleSloRuleNoDataOutputReference(this, "no_data");
   public get noData() {
     return this._noData;
   }
@@ -2212,7 +1994,7 @@ export class CloudwatchAlertRuleTelemetryRuleOutputReference extends cdktn.Compl
     this._noData.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get noDataInput() {
+  public get noDataInput(): CloudwatchAlertRuleTelemetryRuleNoData | cdktn.IResolvable | undefined {
     return this._noData.internalValue;
   }
 

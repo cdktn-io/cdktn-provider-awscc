@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediapackagev2ChannelPolicy.Mediapackagev2ChannelPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelpolicy"
 
 mediapackagev2channelpolicy.NewMediapackagev2ChannelPolicy(scope Construct, id *string, config Mediapackagev2ChannelPolicyConfig) Mediapackagev2ChannelPolicy
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.mediapackagev2ChannelPolicy.Mediapackagev2ChannelPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelpolicy"
 
 mediapackagev2channelpolicy.Mediapackagev2ChannelPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.mediapackagev2ChannelPolicy.Mediapackagev2ChannelPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelpolicy"
 
 mediapackagev2channelpolicy.Mediapackagev2ChannelPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ mediapackagev2channelpolicy.Mediapackagev2ChannelPolicy_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.mediapackagev2ChannelPolicy.Mediapackagev2ChannelPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelpolicy"
 
 mediapackagev2channelpolicy.Mediapackagev2ChannelPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ mediapackagev2channelpolicy.Mediapackagev2ChannelPolicy_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.mediapackagev2ChannelPolicy.Mediapackagev2ChannelPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelpolicy"
 
 mediapackagev2channelpolicy.Mediapackagev2ChannelPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -801,7 +801,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.mediapackagev2ChannelPolicy.Mediapackagev2ChannelPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/mediapackagev2channelpolicy"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/mediapackagev2/v3/mediapackagev2channelpolicy"
 
 &mediapackagev2channelpolicy.Mediapackagev2ChannelPolicyConfig {
 	Connection: interface{},

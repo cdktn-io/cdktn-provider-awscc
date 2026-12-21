@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpcEndpointConnectionNotification.Ec2VpcEndpointConnectionNotification.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointconnectionnotification"
 
 ec2vpcendpointconnectionnotification.NewEc2VpcEndpointConnectionNotification(scope Construct, id *string, config Ec2VpcEndpointConnectionNotificationConfig) Ec2VpcEndpointConnectionNotification
 ```
@@ -449,7 +449,7 @@ func ResetVpcEndpointId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2VpcEndpointConnectionNotification.Ec2VpcEndpointConnectionNotification.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointconnectionnotification"
 
 ec2vpcendpointconnectionnotification.Ec2VpcEndpointConnectionNotification_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2VpcEndpointConnectionNotification.Ec2VpcEndpointConnectionNotification.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointconnectionnotification"
 
 ec2vpcendpointconnectionnotification.Ec2VpcEndpointConnectionNotification_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ ec2vpcendpointconnectionnotification.Ec2VpcEndpointConnectionNotification_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2VpcEndpointConnectionNotification.Ec2VpcEndpointConnectionNotification.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointconnectionnotification"
 
 ec2vpcendpointconnectionnotification.Ec2VpcEndpointConnectionNotification_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ ec2vpcendpointconnectionnotification.Ec2VpcEndpointConnectionNotification_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2VpcEndpointConnectionNotification.Ec2VpcEndpointConnectionNotification.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointconnectionnotification"
 
 ec2vpcendpointconnectionnotification.Ec2VpcEndpointConnectionNotification_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -848,7 +848,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpcEndpointConnectionNotification.Ec2VpcEndpointConnectionNotificationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpcendpointconnectionnotification"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpcendpointconnectionnotification"
 
 &ec2vpcendpointconnectionnotification.Ec2VpcEndpointConnectionNotificationConfig {
 	Connection: interface{},

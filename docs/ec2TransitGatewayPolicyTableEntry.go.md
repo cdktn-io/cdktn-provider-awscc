@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayPolicyTableEntry.Ec2TransitGatewayPolicyTableEntry.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypolicytableentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypolicytableentry"
 
 ec2transitgatewaypolicytableentry.NewEc2TransitGatewayPolicyTableEntry(scope Construct, id *string, config Ec2TransitGatewayPolicyTableEntryConfig) Ec2TransitGatewayPolicyTableEntry
 ```
@@ -448,7 +448,7 @@ func PutPolicyRule(value Ec2TransitGatewayPolicyTableEntryPolicyRule)
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2TransitGatewayPolicyTableEntry.Ec2TransitGatewayPolicyTableEntry.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypolicytableentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypolicytableentry"
 
 ec2transitgatewaypolicytableentry.Ec2TransitGatewayPolicyTableEntry_IsConstruct(x interface{}) *bool
 ```
@@ -480,7 +480,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2TransitGatewayPolicyTableEntry.Ec2TransitGatewayPolicyTableEntry.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypolicytableentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypolicytableentry"
 
 ec2transitgatewaypolicytableentry.Ec2TransitGatewayPolicyTableEntry_IsTerraformElement(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ ec2transitgatewaypolicytableentry.Ec2TransitGatewayPolicyTableEntry_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2TransitGatewayPolicyTableEntry.Ec2TransitGatewayPolicyTableEntry.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypolicytableentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypolicytableentry"
 
 ec2transitgatewaypolicytableentry.Ec2TransitGatewayPolicyTableEntry_IsTerraformResource(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ ec2transitgatewaypolicytableentry.Ec2TransitGatewayPolicyTableEntry_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2TransitGatewayPolicyTableEntry.Ec2TransitGatewayPolicyTableEntry.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypolicytableentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypolicytableentry"
 
 ec2transitgatewaypolicytableentry.Ec2TransitGatewayPolicyTableEntry_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -847,7 +847,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayPolicyTableEntry.Ec2TransitGatewayPolicyTableEntryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypolicytableentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypolicytableentry"
 
 &ec2transitgatewaypolicytableentry.Ec2TransitGatewayPolicyTableEntryConfig {
 	Connection: interface{},
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypo
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	PolicyRule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.ec2TransitGatewayPolicyTableEntry.Ec2TransitGatewayPolicyTableEntryPolicyRule,
+	PolicyRule: github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3.ec2TransitGatewayPolicyTableEntry.Ec2TransitGatewayPolicyTableEntryPolicyRule,
 	PolicyRuleNumber: *string,
 	TargetRouteTableId: *string,
 	TransitGatewayPolicyTableId: *string,
@@ -1013,7 +1013,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2TransitGatewayPolicyTableEntry.Ec2TransitGatewayPolicyTableEntryPolicyRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypolicytableentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypolicytableentry"
 
 &ec2transitgatewaypolicytableentry.Ec2TransitGatewayPolicyTableEntryPolicyRule {
 	DestinationCidrBlock: *string,
@@ -1113,7 +1113,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayPolicyTableEntry.Ec2TransitGatewayPolicyTableEntryPolicyRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2transitgatewaypolicytableentry"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2transitgatewaypolicytableentry"
 
 ec2transitgatewaypolicytableentry.NewEc2TransitGatewayPolicyTableEntryPolicyRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Ec2TransitGatewayPolicyTableEntryPolicyRuleOutputReference
 ```

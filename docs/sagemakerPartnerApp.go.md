@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerApp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 sagemakerpartnerapp.NewSagemakerPartnerApp(scope Construct, id *string, config SagemakerPartnerAppConfig) SagemakerPartnerApp
 ```
@@ -530,7 +530,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerApp.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 sagemakerpartnerapp.SagemakerPartnerApp_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerApp.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 sagemakerpartnerapp.SagemakerPartnerApp_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ sagemakerpartnerapp.SagemakerPartnerApp_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerApp.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 sagemakerpartnerapp.SagemakerPartnerApp_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ sagemakerpartnerapp.SagemakerPartnerApp_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerApp.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 sagemakerpartnerapp.SagemakerPartnerApp_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1149,7 +1149,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerAppApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 &sagemakerpartnerapp.SagemakerPartnerAppApplicationConfig {
 	AdminUsers: *[]*string,
@@ -1199,7 +1199,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerAppConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 &sagemakerpartnerapp.SagemakerPartnerAppConfig {
 	Connection: interface{},
@@ -1214,13 +1214,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp
 	Name: *string,
 	Tier: *string,
 	Type: *string,
-	ApplicationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerPartnerApp.SagemakerPartnerAppApplicationConfig,
+	ApplicationConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerPartnerApp.SagemakerPartnerAppApplicationConfig,
 	AppVersion: *string,
 	ClientToken: *string,
 	EnableAutoMinorVersionUpgrade: interface{},
 	EnableIamSessionBasedIdentity: interface{},
 	KmsKeyId: *string,
-	MaintenanceConfig: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.sagemakerPartnerApp.SagemakerPartnerAppMaintenanceConfig,
+	MaintenanceConfig: github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3.sagemakerPartnerApp.SagemakerPartnerAppMaintenanceConfig,
 	Tags: interface{},
 }
 ```
@@ -1509,7 +1509,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerAppMaintenanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 &sagemakerpartnerapp.SagemakerPartnerAppMaintenanceConfig {
 	MaintenanceWindowStart: *string,
@@ -1543,7 +1543,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerAppTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 &sagemakerpartnerapp.SagemakerPartnerAppTags {
 	Key: *string,
@@ -1591,7 +1591,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerAppApplicationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 sagemakerpartnerapp.NewSagemakerPartnerAppApplicationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerPartnerAppApplicationConfigOutputReference
 ```
@@ -1898,7 +1898,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerAppMaintenanceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 sagemakerpartnerapp.NewSagemakerPartnerAppMaintenanceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SagemakerPartnerAppMaintenanceConfigOutputReference
 ```
@@ -2176,7 +2176,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerAppTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 sagemakerpartnerapp.NewSagemakerPartnerAppTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) SagemakerPartnerAppTagsList
 ```
@@ -2336,7 +2336,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerPartnerApp.SagemakerPartnerAppTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sagemakerpartnerapp"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakerpartnerapp"
 
 sagemakerpartnerapp.NewSagemakerPartnerAppTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) SagemakerPartnerAppTagsOutputReference
 ```

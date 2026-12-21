@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGreengrassv2Deployments.DataAwsccGreengrassv2Deployments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgreengrassv2deployments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/dataawsccgreengrassv2deployments"
 
 dataawsccgreengrassv2deployments.NewDataAwsccGreengrassv2Deployments(scope Construct, id *string, config DataAwsccGreengrassv2DeploymentsConfig) DataAwsccGreengrassv2Deployments
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccGreengrassv2Deployments.DataAwsccGreengrassv2Deployments.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgreengrassv2deployments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/dataawsccgreengrassv2deployments"
 
 dataawsccgreengrassv2deployments.DataAwsccGreengrassv2Deployments_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccGreengrassv2Deployments.DataAwsccGreengrassv2Deployments.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgreengrassv2deployments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/dataawsccgreengrassv2deployments"
 
 dataawsccgreengrassv2deployments.DataAwsccGreengrassv2Deployments_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccgreengrassv2deployments.DataAwsccGreengrassv2Deployments_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccGreengrassv2Deployments.DataAwsccGreengrassv2Deployments.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgreengrassv2deployments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/dataawsccgreengrassv2deployments"
 
 dataawsccgreengrassv2deployments.DataAwsccGreengrassv2Deployments_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccgreengrassv2deployments.DataAwsccGreengrassv2Deployments_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccGreengrassv2Deployments.DataAwsccGreengrassv2Deployments.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgreengrassv2deployments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/dataawsccgreengrassv2deployments"
 
 dataawsccgreengrassv2deployments.DataAwsccGreengrassv2Deployments_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccGreengrassv2Deployments.DataAwsccGreengrassv2DeploymentsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccgreengrassv2deployments"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/greengrassv2/v3/dataawsccgreengrassv2deployments"
 
 &dataawsccgreengrassv2deployments.DataAwsccGreengrassv2DeploymentsConfig {
 	Connection: interface{},

@@ -53,120 +53,11 @@ export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationI
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfigToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfigToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfiguration {
   /**
@@ -221,7 +112,7 @@ export function bedrockagentcorePaymentCredentialProviderProviderConfigurationIn
   return {
     amazon_pay_region: cdktn.stringToTerraform(struct!.amazonPayRegion),
     authorization_token: cdktn.stringToTerraform(struct!.authorizationToken),
-    authorization_token_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfigToTerraform(struct!.authorizationTokenConfig),
+    authorization_token_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct!.authorizationTokenConfig),
     authorization_token_source: cdktn.stringToTerraform(struct!.authorizationTokenSource),
     environment: cdktn.stringToTerraform(struct!.environment),
     merchant_id: cdktn.stringToTerraform(struct!.merchantId),
@@ -249,10 +140,10 @@ export function bedrockagentcorePaymentCredentialProviderProviderConfigurationIn
       storageClassType: "string",
     },
     authorization_token_config: {
-      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfigToHclTerraform(struct!.authorizationTokenConfig),
+      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct!.authorizationTokenConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfig",
+      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfig",
     },
     authorization_token_source: {
       value: cdktn.stringToHclTerraform(struct!.authorizationTokenSource),
@@ -395,7 +286,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
   }
 
   // authorization_token_config - computed: true, optional: true, required: false
-  private _authorizationTokenConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfigOutputReference(this, "authorization_token_config");
+  private _authorizationTokenConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigOutputReference(this, "authorization_token_config");
   public get authorizationTokenConfig() {
     return this._authorizationTokenConfig;
   }
@@ -406,7 +297,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
     this._authorizationTokenConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get authorizationTokenConfigInput() {
+  public get authorizationTokenConfigInput(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputAmazonPayConfigurationAuthorizationTokenConfig | cdktn.IResolvable | undefined {
     return this._authorizationTokenConfig.internalValue;
   }
 
@@ -490,120 +381,11 @@ export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationI
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfigToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfigToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfig {
   /**
@@ -621,120 +403,11 @@ export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationI
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfigToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfigToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfiguration {
   /**
@@ -789,10 +462,10 @@ export function bedrockagentcorePaymentCredentialProviderProviderConfigurationIn
   return {
     api_key_id: cdktn.stringToTerraform(struct!.apiKeyId),
     api_key_secret: cdktn.stringToTerraform(struct!.apiKeySecret),
-    api_key_secret_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfigToTerraform(struct!.apiKeySecretConfig),
+    api_key_secret_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct!.apiKeySecretConfig),
     api_key_secret_source: cdktn.stringToTerraform(struct!.apiKeySecretSource),
     wallet_secret: cdktn.stringToTerraform(struct!.walletSecret),
-    wallet_secret_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfigToTerraform(struct!.walletSecretConfig),
+    wallet_secret_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct!.walletSecretConfig),
     wallet_secret_source: cdktn.stringToTerraform(struct!.walletSecretSource),
   }
 }
@@ -817,10 +490,10 @@ export function bedrockagentcorePaymentCredentialProviderProviderConfigurationIn
       storageClassType: "string",
     },
     api_key_secret_config: {
-      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfigToHclTerraform(struct!.apiKeySecretConfig),
+      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct!.apiKeySecretConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfig",
+      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfig",
     },
     api_key_secret_source: {
       value: cdktn.stringToHclTerraform(struct!.apiKeySecretSource),
@@ -835,10 +508,10 @@ export function bedrockagentcorePaymentCredentialProviderProviderConfigurationIn
       storageClassType: "string",
     },
     wallet_secret_config: {
-      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfigToHclTerraform(struct!.walletSecretConfig),
+      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct!.walletSecretConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfig",
+      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfig",
     },
     wallet_secret_source: {
       value: cdktn.stringToHclTerraform(struct!.walletSecretSource),
@@ -963,7 +636,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
   }
 
   // api_key_secret_config - computed: true, optional: true, required: false
-  private _apiKeySecretConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfigOutputReference(this, "api_key_secret_config");
+  private _apiKeySecretConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigOutputReference(this, "api_key_secret_config");
   public get apiKeySecretConfig() {
     return this._apiKeySecretConfig;
   }
@@ -974,7 +647,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
     this._apiKeySecretConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get apiKeySecretConfigInput() {
+  public get apiKeySecretConfigInput(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationApiKeySecretConfig | cdktn.IResolvable | undefined {
     return this._apiKeySecretConfig.internalValue;
   }
 
@@ -1011,7 +684,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
   }
 
   // wallet_secret_config - computed: true, optional: true, required: false
-  private _walletSecretConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfigOutputReference(this, "wallet_secret_config");
+  private _walletSecretConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigOutputReference(this, "wallet_secret_config");
   public get walletSecretConfig() {
     return this._walletSecretConfig;
   }
@@ -1022,7 +695,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
     this._walletSecretConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get walletSecretConfigInput() {
+  public get walletSecretConfigInput(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputCoinbaseCdpConfigurationWalletSecretConfig | cdktn.IResolvable | undefined {
     return this._walletSecretConfig.internalValue;
   }
 
@@ -1425,120 +1098,11 @@ export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationI
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfigToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfigToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfiguration {
   /**
@@ -1575,7 +1139,7 @@ export function bedrockagentcorePaymentCredentialProviderProviderConfigurationIn
   return {
     publishable_key: cdktn.stringToTerraform(struct!.publishableKey),
     restricted_key: cdktn.stringToTerraform(struct!.restrictedKey),
-    restricted_key_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfigToTerraform(struct!.restrictedKeyConfig),
+    restricted_key_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct!.restrictedKeyConfig),
     restricted_key_source: cdktn.stringToTerraform(struct!.restrictedKeySource),
   }
 }
@@ -1600,10 +1164,10 @@ export function bedrockagentcorePaymentCredentialProviderProviderConfigurationIn
       storageClassType: "string",
     },
     restricted_key_config: {
-      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfigToHclTerraform(struct!.restrictedKeyConfig),
+      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct!.restrictedKeyConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfig",
+      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfig",
     },
     restricted_key_source: {
       value: cdktn.stringToHclTerraform(struct!.restrictedKeySource),
@@ -1710,7 +1274,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
   }
 
   // restricted_key_config - computed: true, optional: true, required: false
-  private _restrictedKeyConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfigOutputReference(this, "restricted_key_config");
+  private _restrictedKeyConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigOutputReference(this, "restricted_key_config");
   public get restrictedKeyConfig() {
     return this._restrictedKeyConfig;
   }
@@ -1721,7 +1285,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
     this._restrictedKeyConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get restrictedKeyConfigInput() {
+  public get restrictedKeyConfigInput(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripeConfigurationRestrictedKeyConfig | cdktn.IResolvable | undefined {
     return this._restrictedKeyConfig.internalValue;
   }
 
@@ -1757,120 +1321,11 @@ export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationI
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfigToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfigToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfig {
   /**
@@ -1888,120 +1343,11 @@ export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationI
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfigToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    json_key: cdktn.stringToTerraform(struct!.jsonKey),
-    secret_id: cdktn.stringToTerraform(struct!.secretId),
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfigToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    json_key: {
-      value: cdktn.stringToHclTerraform(struct!.jsonKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonKey = this._jsonKey;
-    }
-    if (this._secretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretId = this._secretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._jsonKey = undefined;
-      this._secretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._jsonKey = value.jsonKey;
-      this._secretId = value.secretId;
-    }
-  }
-
-  // json_key - computed: true, optional: true, required: false
-  private _jsonKey?: string; 
-  public get jsonKey() {
-    return this.getStringAttribute('json_key');
-  }
-  public set jsonKey(value: string) {
-    this._jsonKey = value;
-  }
-  public resetJsonKey() {
-    this._jsonKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonKeyInput() {
-    return this._jsonKey;
-  }
-
-  // secret_id - computed: true, optional: true, required: false
-  private _secretId?: string; 
-  public get secretId() {
-    return this.getStringAttribute('secret_id');
-  }
-  public set secretId(value: string) {
-    this._secretId = value;
-  }
-  public resetSecretId() {
-    this._secretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretIdInput() {
-    return this._secretId;
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfiguration {
   /**
@@ -2062,11 +1408,11 @@ export function bedrockagentcorePaymentCredentialProviderProviderConfigurationIn
   return {
     app_id: cdktn.stringToTerraform(struct!.appId),
     app_secret: cdktn.stringToTerraform(struct!.appSecret),
-    app_secret_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfigToTerraform(struct!.appSecretConfig),
+    app_secret_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct!.appSecretConfig),
     app_secret_source: cdktn.stringToTerraform(struct!.appSecretSource),
     authorization_id: cdktn.stringToTerraform(struct!.authorizationId),
     authorization_private_key: cdktn.stringToTerraform(struct!.authorizationPrivateKey),
-    authorization_private_key_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfigToTerraform(struct!.authorizationPrivateKeyConfig),
+    authorization_private_key_config: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToTerraform(struct!.authorizationPrivateKeyConfig),
     authorization_private_key_source: cdktn.stringToTerraform(struct!.authorizationPrivateKeySource),
   }
 }
@@ -2091,10 +1437,10 @@ export function bedrockagentcorePaymentCredentialProviderProviderConfigurationIn
       storageClassType: "string",
     },
     app_secret_config: {
-      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfigToHclTerraform(struct!.appSecretConfig),
+      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct!.appSecretConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfig",
+      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfig",
     },
     app_secret_source: {
       value: cdktn.stringToHclTerraform(struct!.appSecretSource),
@@ -2115,10 +1461,10 @@ export function bedrockagentcorePaymentCredentialProviderProviderConfigurationIn
       storageClassType: "string",
     },
     authorization_private_key_config: {
-      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfigToHclTerraform(struct!.authorizationPrivateKeyConfig),
+      value: bedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigToHclTerraform(struct!.authorizationPrivateKeyConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfig",
+      storageClassType: "BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfig",
     },
     authorization_private_key_source: {
       value: cdktn.stringToHclTerraform(struct!.authorizationPrivateKeySource),
@@ -2249,7 +1595,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
   }
 
   // app_secret_config - computed: true, optional: true, required: false
-  private _appSecretConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfigOutputReference(this, "app_secret_config");
+  private _appSecretConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigOutputReference(this, "app_secret_config");
   public get appSecretConfig() {
     return this._appSecretConfig;
   }
@@ -2260,7 +1606,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
     this._appSecretConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get appSecretConfigInput() {
+  public get appSecretConfigInput(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAppSecretConfig | cdktn.IResolvable | undefined {
     return this._appSecretConfig.internalValue;
   }
 
@@ -2313,7 +1659,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
   }
 
   // authorization_private_key_config - computed: true, optional: true, required: false
-  private _authorizationPrivateKeyConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfigOutputReference(this, "authorization_private_key_config");
+  private _authorizationPrivateKeyConfig = new BedrockagentcorePaymentCredentialProviderProviderConfigurationInputPayPalConfigurationClientSecretConfigOutputReference(this, "authorization_private_key_config");
   public get authorizationPrivateKeyConfig() {
     return this._authorizationPrivateKeyConfig;
   }
@@ -2324,7 +1670,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationInput
     this._authorizationPrivateKeyConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get authorizationPrivateKeyConfigInput() {
+  public get authorizationPrivateKeyConfigInput(): BedrockagentcorePaymentCredentialProviderProviderConfigurationInputStripePrivyConfigurationAuthorizationPrivateKeyConfig | cdktn.IResolvable | undefined {
     return this._authorizationPrivateKeyConfig.internalValue;
   }
 
@@ -2584,55 +1930,11 @@ export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationO
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputAmazonPayConfigurationAuthorizationTokenArnToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputAmazonPayConfigurationAuthorizationTokenArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputAmazonPayConfigurationAuthorizationTokenArnToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputAmazonPayConfigurationAuthorizationTokenArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputAmazonPayConfigurationAuthorizationTokenArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputAmazonPayConfigurationAuthorizationTokenArn | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputAmazonPayConfigurationAuthorizationTokenArn | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // secret_arn - computed: true, optional: false, required: false
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputAmazonPayConfiguration {
 }
@@ -2689,7 +1991,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutpu
   }
 
   // authorization_token_arn - computed: true, optional: false, required: false
-  private _authorizationTokenArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputAmazonPayConfigurationAuthorizationTokenArnOutputReference(this, "authorization_token_arn");
+  private _authorizationTokenArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnOutputReference(this, "authorization_token_arn");
   public get authorizationTokenArn() {
     return this._authorizationTokenArn;
   }
@@ -2723,109 +2025,21 @@ export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationO
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationApiKeySecretArnToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationApiKeySecretArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationApiKeySecretArnToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationApiKeySecretArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationApiKeySecretArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationApiKeySecretArn | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationApiKeySecretArn | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // secret_arn - computed: true, optional: false, required: false
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationWalletSecretArn {
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationWalletSecretArnToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationWalletSecretArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationWalletSecretArnToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationWalletSecretArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationWalletSecretArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationWalletSecretArn | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationWalletSecretArn | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // secret_arn - computed: true, optional: false, required: false
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfiguration {
 }
@@ -2882,7 +2096,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutpu
   }
 
   // api_key_secret_arn - computed: true, optional: false, required: false
-  private _apiKeySecretArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationApiKeySecretArnOutputReference(this, "api_key_secret_arn");
+  private _apiKeySecretArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnOutputReference(this, "api_key_secret_arn");
   public get apiKeySecretArn() {
     return this._apiKeySecretArn;
   }
@@ -2898,7 +2112,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutpu
   }
 
   // wallet_secret_arn - computed: true, optional: false, required: false
-  private _walletSecretArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputCoinbaseCdpConfigurationWalletSecretArnOutputReference(this, "wallet_secret_arn");
+  private _walletSecretArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnOutputReference(this, "wallet_secret_arn");
   public get walletSecretArn() {
     return this._walletSecretArn;
   }
@@ -3046,55 +2260,11 @@ export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationO
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripeConfigurationRestrictedKeyArnToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripeConfigurationRestrictedKeyArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripeConfigurationRestrictedKeyArnToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripeConfigurationRestrictedKeyArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripeConfigurationRestrictedKeyArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripeConfigurationRestrictedKeyArn | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripeConfigurationRestrictedKeyArn | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // secret_arn - computed: true, optional: false, required: false
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripeConfiguration {
 }
@@ -3151,7 +2321,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutpu
   }
 
   // restricted_key_arn - computed: true, optional: false, required: false
-  private _restrictedKeyArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripeConfigurationRestrictedKeyArnOutputReference(this, "restricted_key_arn");
+  private _restrictedKeyArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnOutputReference(this, "restricted_key_arn");
   public get restrictedKeyArn() {
     return this._restrictedKeyArn;
   }
@@ -3170,109 +2340,21 @@ export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationO
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAppSecretArnToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAppSecretArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAppSecretArnToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAppSecretArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAppSecretArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAppSecretArn | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAppSecretArn | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // secret_arn - computed: true, optional: false, required: false
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAuthorizationPrivateKeyArn {
 }
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAuthorizationPrivateKeyArnToTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAuthorizationPrivateKeyArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToTerraform(struct);
 }
-
 
 export function bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAuthorizationPrivateKeyArnToHclTerraform(struct?: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAuthorizationPrivateKeyArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAuthorizationPrivateKeyArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAuthorizationPrivateKeyArn | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAuthorizationPrivateKeyArn | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // secret_arn - computed: true, optional: false, required: false
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
+  return bedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnToHclTerraform(struct);
 }
 export interface BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfiguration {
 }
@@ -3329,7 +2411,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutpu
   }
 
   // app_secret_arn - computed: true, optional: false, required: false
-  private _appSecretArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAppSecretArnOutputReference(this, "app_secret_arn");
+  private _appSecretArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnOutputReference(this, "app_secret_arn");
   public get appSecretArn() {
     return this._appSecretArn;
   }
@@ -3350,7 +2432,7 @@ export class BedrockagentcorePaymentCredentialProviderProviderConfigurationOutpu
   }
 
   // authorization_private_key_arn - computed: true, optional: false, required: false
-  private _authorizationPrivateKeyArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputStripePrivyConfigurationAuthorizationPrivateKeyArnOutputReference(this, "authorization_private_key_arn");
+  private _authorizationPrivateKeyArn = new BedrockagentcorePaymentCredentialProviderProviderConfigurationOutputPayPalConfigurationClientSecretArnOutputReference(this, "authorization_private_key_arn");
   public get authorizationPrivateKeyArn() {
     return this._authorizationPrivateKeyArn;
   }

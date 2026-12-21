@@ -26,163 +26,31 @@ export interface DataAwsccDatazonePolicyGrantDetailAddToProjectMemberPool {
 }
 
 export function dataAwsccDatazonePolicyGrantDetailAddToProjectMemberPoolToTerraform(struct?: DataAwsccDatazonePolicyGrantDetailAddToProjectMemberPool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function dataAwsccDatazonePolicyGrantDetailAddToProjectMemberPoolToHclTerraform(struct?: DataAwsccDatazonePolicyGrantDetailAddToProjectMemberPool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatazonePolicyGrantDetailAddToProjectMemberPoolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatazonePolicyGrantDetailAddToProjectMemberPool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatazonePolicyGrantDetailAddToProjectMemberPool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // include_child_domain_units - computed: true, optional: false, required: false
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DataAwsccDatazonePolicyGrantDetailCreateAssetType {
 }
 
 export function dataAwsccDatazonePolicyGrantDetailCreateAssetTypeToTerraform(struct?: DataAwsccDatazonePolicyGrantDetailCreateAssetType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function dataAwsccDatazonePolicyGrantDetailCreateAssetTypeToHclTerraform(struct?: DataAwsccDatazonePolicyGrantDetailCreateAssetType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatazonePolicyGrantDetailCreateAssetTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatazonePolicyGrantDetailCreateAssetType | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatazonePolicyGrantDetailCreateAssetType | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // include_child_domain_units - computed: true, optional: false, required: false
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DataAwsccDatazonePolicyGrantDetailCreateDomainUnit {
 }
 
 export function dataAwsccDatazonePolicyGrantDetailCreateDomainUnitToTerraform(struct?: DataAwsccDatazonePolicyGrantDetailCreateDomainUnit): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function dataAwsccDatazonePolicyGrantDetailCreateDomainUnitToHclTerraform(struct?: DataAwsccDatazonePolicyGrantDetailCreateDomainUnit): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatazonePolicyGrantDetailCreateDomainUnitOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatazonePolicyGrantDetailCreateDomainUnit | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatazonePolicyGrantDetailCreateDomainUnit | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // include_child_domain_units - computed: true, optional: false, required: false
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DataAwsccDatazonePolicyGrantDetailCreateEnvironmentProfile {
 }
@@ -242,109 +110,21 @@ export interface DataAwsccDatazonePolicyGrantDetailCreateFormType {
 }
 
 export function dataAwsccDatazonePolicyGrantDetailCreateFormTypeToTerraform(struct?: DataAwsccDatazonePolicyGrantDetailCreateFormType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function dataAwsccDatazonePolicyGrantDetailCreateFormTypeToHclTerraform(struct?: DataAwsccDatazonePolicyGrantDetailCreateFormType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatazonePolicyGrantDetailCreateFormTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatazonePolicyGrantDetailCreateFormType | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatazonePolicyGrantDetailCreateFormType | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // include_child_domain_units - computed: true, optional: false, required: false
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DataAwsccDatazonePolicyGrantDetailCreateGlossary {
 }
 
 export function dataAwsccDatazonePolicyGrantDetailCreateGlossaryToTerraform(struct?: DataAwsccDatazonePolicyGrantDetailCreateGlossary): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function dataAwsccDatazonePolicyGrantDetailCreateGlossaryToHclTerraform(struct?: DataAwsccDatazonePolicyGrantDetailCreateGlossary): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatazonePolicyGrantDetailCreateGlossaryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatazonePolicyGrantDetailCreateGlossary | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatazonePolicyGrantDetailCreateGlossary | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // include_child_domain_units - computed: true, optional: false, required: false
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DataAwsccDatazonePolicyGrantDetailCreateProject {
 }
@@ -463,109 +243,21 @@ export interface DataAwsccDatazonePolicyGrantDetailOverrideDomainUnitOwners {
 }
 
 export function dataAwsccDatazonePolicyGrantDetailOverrideDomainUnitOwnersToTerraform(struct?: DataAwsccDatazonePolicyGrantDetailOverrideDomainUnitOwners): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function dataAwsccDatazonePolicyGrantDetailOverrideDomainUnitOwnersToHclTerraform(struct?: DataAwsccDatazonePolicyGrantDetailOverrideDomainUnitOwners): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatazonePolicyGrantDetailOverrideDomainUnitOwnersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatazonePolicyGrantDetailOverrideDomainUnitOwners | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatazonePolicyGrantDetailOverrideDomainUnitOwners | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // include_child_domain_units - computed: true, optional: false, required: false
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DataAwsccDatazonePolicyGrantDetailOverrideProjectOwners {
 }
 
 export function dataAwsccDatazonePolicyGrantDetailOverrideProjectOwnersToTerraform(struct?: DataAwsccDatazonePolicyGrantDetailOverrideProjectOwners): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function dataAwsccDatazonePolicyGrantDetailOverrideProjectOwnersToHclTerraform(struct?: DataAwsccDatazonePolicyGrantDetailOverrideProjectOwners): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatazonePolicyGrantDetailOverrideProjectOwnersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatazonePolicyGrantDetailOverrideProjectOwners | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatazonePolicyGrantDetailOverrideProjectOwners | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // include_child_domain_units - computed: true, optional: false, required: false
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
+  return dataAwsccDatazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DataAwsccDatazonePolicyGrantDetail {
 }
@@ -617,19 +309,19 @@ export class DataAwsccDatazonePolicyGrantDetailOutputReference extends cdktn.Com
   }
 
   // add_to_project_member_pool - computed: true, optional: false, required: false
-  private _addToProjectMemberPool = new DataAwsccDatazonePolicyGrantDetailAddToProjectMemberPoolOutputReference(this, "add_to_project_member_pool");
+  private _addToProjectMemberPool = new DataAwsccDatazonePolicyGrantDetailCreateProjectOutputReference(this, "add_to_project_member_pool");
   public get addToProjectMemberPool() {
     return this._addToProjectMemberPool;
   }
 
   // create_asset_type - computed: true, optional: false, required: false
-  private _createAssetType = new DataAwsccDatazonePolicyGrantDetailCreateAssetTypeOutputReference(this, "create_asset_type");
+  private _createAssetType = new DataAwsccDatazonePolicyGrantDetailCreateProjectOutputReference(this, "create_asset_type");
   public get createAssetType() {
     return this._createAssetType;
   }
 
   // create_domain_unit - computed: true, optional: false, required: false
-  private _createDomainUnit = new DataAwsccDatazonePolicyGrantDetailCreateDomainUnitOutputReference(this, "create_domain_unit");
+  private _createDomainUnit = new DataAwsccDatazonePolicyGrantDetailCreateProjectOutputReference(this, "create_domain_unit");
   public get createDomainUnit() {
     return this._createDomainUnit;
   }
@@ -651,13 +343,13 @@ export class DataAwsccDatazonePolicyGrantDetailOutputReference extends cdktn.Com
   }
 
   // create_form_type - computed: true, optional: false, required: false
-  private _createFormType = new DataAwsccDatazonePolicyGrantDetailCreateFormTypeOutputReference(this, "create_form_type");
+  private _createFormType = new DataAwsccDatazonePolicyGrantDetailCreateProjectOutputReference(this, "create_form_type");
   public get createFormType() {
     return this._createFormType;
   }
 
   // create_glossary - computed: true, optional: false, required: false
-  private _createGlossary = new DataAwsccDatazonePolicyGrantDetailCreateGlossaryOutputReference(this, "create_glossary");
+  private _createGlossary = new DataAwsccDatazonePolicyGrantDetailCreateProjectOutputReference(this, "create_glossary");
   public get createGlossary() {
     return this._createGlossary;
   }
@@ -680,13 +372,13 @@ export class DataAwsccDatazonePolicyGrantDetailOutputReference extends cdktn.Com
   }
 
   // override_domain_unit_owners - computed: true, optional: false, required: false
-  private _overrideDomainUnitOwners = new DataAwsccDatazonePolicyGrantDetailOverrideDomainUnitOwnersOutputReference(this, "override_domain_unit_owners");
+  private _overrideDomainUnitOwners = new DataAwsccDatazonePolicyGrantDetailCreateProjectOutputReference(this, "override_domain_unit_owners");
   public get overrideDomainUnitOwners() {
     return this._overrideDomainUnitOwners;
   }
 
   // override_project_owners - computed: true, optional: false, required: false
-  private _overrideProjectOwners = new DataAwsccDatazonePolicyGrantDetailOverrideProjectOwnersOutputReference(this, "override_project_owners");
+  private _overrideProjectOwners = new DataAwsccDatazonePolicyGrantDetailCreateProjectOutputReference(this, "override_project_owners");
   public get overrideProjectOwners() {
     return this._overrideProjectOwners;
   }

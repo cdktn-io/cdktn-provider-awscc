@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessResourceSets.DataAwsccRoute53RecoveryreadinessResourceSets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessresourcesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessresourcesets"
 
 dataawsccroute53recoveryreadinessresourcesets.NewDataAwsccRoute53RecoveryreadinessResourceSets(scope Construct, id *string, config DataAwsccRoute53RecoveryreadinessResourceSetsConfig) DataAwsccRoute53RecoveryreadinessResourceSets
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessResourceSets.DataAwsccRoute53RecoveryreadinessResourceSets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessresourcesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessresourcesets"
 
 dataawsccroute53recoveryreadinessresourcesets.DataAwsccRoute53RecoveryreadinessResourceSets_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessResourceSets.DataAwsccRoute53RecoveryreadinessResourceSets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessresourcesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessresourcesets"
 
 dataawsccroute53recoveryreadinessresourcesets.DataAwsccRoute53RecoveryreadinessResourceSets_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53recoveryreadinessresourcesets.DataAwsccRoute53RecoveryreadinessR
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessResourceSets.DataAwsccRoute53RecoveryreadinessResourceSets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessresourcesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessresourcesets"
 
 dataawsccroute53recoveryreadinessresourcesets.DataAwsccRoute53RecoveryreadinessResourceSets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53recoveryreadinessresourcesets.DataAwsccRoute53RecoveryreadinessR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessResourceSets.DataAwsccRoute53RecoveryreadinessResourceSets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessresourcesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessresourcesets"
 
 dataawsccroute53recoveryreadinessresourcesets.DataAwsccRoute53RecoveryreadinessResourceSets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessResourceSets.DataAwsccRoute53RecoveryreadinessResourceSetsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53recoveryreadinessresourcesets"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53recoveryreadiness/v3/dataawsccroute53recoveryreadinessresourcesets"
 
 &dataawsccroute53recoveryreadinessresourcesets.DataAwsccRoute53RecoveryreadinessResourceSetsConfig {
 	Connection: interface{},

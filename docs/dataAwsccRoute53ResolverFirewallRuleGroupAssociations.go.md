@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroupAssociations.DataAwsccRoute53ResolverFirewallRuleGroupAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroupassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroupassociations"
 
 dataawsccroute53resolverfirewallrulegroupassociations.NewDataAwsccRoute53ResolverFirewallRuleGroupAssociations(scope Construct, id *string, config DataAwsccRoute53ResolverFirewallRuleGroupAssociationsConfig) DataAwsccRoute53ResolverFirewallRuleGroupAssociations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroupAssociations.DataAwsccRoute53ResolverFirewallRuleGroupAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroupassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroupassociations"
 
 dataawsccroute53resolverfirewallrulegroupassociations.DataAwsccRoute53ResolverFirewallRuleGroupAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroupAssociations.DataAwsccRoute53ResolverFirewallRuleGroupAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroupassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroupassociations"
 
 dataawsccroute53resolverfirewallrulegroupassociations.DataAwsccRoute53ResolverFirewallRuleGroupAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccroute53resolverfirewallrulegroupassociations.DataAwsccRoute53ResolverFi
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroupAssociations.DataAwsccRoute53ResolverFirewallRuleGroupAssociations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroupassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroupassociations"
 
 dataawsccroute53resolverfirewallrulegroupassociations.DataAwsccRoute53ResolverFirewallRuleGroupAssociations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccroute53resolverfirewallrulegroupassociations.DataAwsccRoute53ResolverFi
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroupAssociations.DataAwsccRoute53ResolverFirewallRuleGroupAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroupassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroupassociations"
 
 dataawsccroute53resolverfirewallrulegroupassociations.DataAwsccRoute53ResolverFirewallRuleGroupAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallRuleGroupAssociations.DataAwsccRoute53ResolverFirewallRuleGroupAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccroute53resolverfirewallrulegroupassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/route53resolver/v3/dataawsccroute53resolverfirewallrulegroupassociations"
 
 &dataawsccroute53resolverfirewallrulegroupassociations.DataAwsccRoute53ResolverFirewallRuleGroupAssociationsConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTrigger.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagenttrigger"
 
 devopsagenttrigger.NewDevopsagentTrigger(scope Construct, id *string, config DevopsagentTriggerConfig) DevopsagentTrigger
 ```
@@ -455,7 +455,7 @@ func ResetStatus()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTrigger.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagenttrigger"
 
 devopsagenttrigger.DevopsagentTrigger_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTrigger.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagenttrigger"
 
 devopsagenttrigger.DevopsagentTrigger_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ devopsagenttrigger.DevopsagentTrigger_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTrigger.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagenttrigger"
 
 devopsagenttrigger.DevopsagentTrigger_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ devopsagenttrigger.DevopsagentTrigger_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTrigger.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagenttrigger"
 
 devopsagenttrigger.DevopsagentTrigger_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -909,10 +909,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTriggerCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagenttrigger"
 
 &devopsagenttrigger.DevopsagentTriggerCondition {
-	Schedule: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.devopsagentTrigger.DevopsagentTriggerConditionSchedule,
+	Schedule: github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3.devopsagentTrigger.DevopsagentTriggerConditionSchedule,
 }
 ```
 
@@ -943,7 +943,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTriggerConditionSchedule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagenttrigger"
 
 &devopsagenttrigger.DevopsagentTriggerConditionSchedule {
 	Expression: *string,
@@ -977,7 +977,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTriggerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagenttrigger"
 
 &devopsagenttrigger.DevopsagentTriggerConfig {
 	Connection: interface{},
@@ -989,7 +989,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagenttrigger"
 	Provisioners: *[]interface{},
 	Action: *string,
 	AgentSpaceId: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.devopsagentTrigger.DevopsagentTriggerCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3.devopsagentTrigger.DevopsagentTriggerCondition,
 	Type: *string,
 	Status: *string,
 }
@@ -1161,7 +1161,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTriggerConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagenttrigger"
 
 devopsagenttrigger.NewDevopsagentTriggerConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DevopsagentTriggerConditionOutputReference
 ```
@@ -1445,7 +1445,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTriggerConditionScheduleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/devopsagenttrigger"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/devopsagent/v3/devopsagenttrigger"
 
 devopsagenttrigger.NewDevopsagentTriggerConditionScheduleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DevopsagentTriggerConditionScheduleOutputReference
 ```

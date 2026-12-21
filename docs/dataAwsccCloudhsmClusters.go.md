@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudhsmClusters.DataAwsccCloudhsmClusters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmclusters"
 
 dataawscccloudhsmclusters.NewDataAwsccCloudhsmClusters(scope Construct, id *string, config DataAwsccCloudhsmClustersConfig) DataAwsccCloudhsmClusters
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudhsmClusters.DataAwsccCloudhsmClusters.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmclusters"
 
 dataawscccloudhsmclusters.DataAwsccCloudhsmClusters_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudhsmClusters.DataAwsccCloudhsmClusters.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmclusters"
 
 dataawscccloudhsmclusters.DataAwsccCloudhsmClusters_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudhsmclusters.DataAwsccCloudhsmClusters_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudhsmClusters.DataAwsccCloudhsmClusters.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmclusters"
 
 dataawscccloudhsmclusters.DataAwsccCloudhsmClusters_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudhsmclusters.DataAwsccCloudhsmClusters_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudhsmClusters.DataAwsccCloudhsmClusters.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmclusters"
 
 dataawscccloudhsmclusters.DataAwsccCloudhsmClusters_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudhsmClusters.DataAwsccCloudhsmClustersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudhsmclusters"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudhsm/v3/dataawscccloudhsmclusters"
 
 &dataawscccloudhsmclusters.DataAwsccCloudhsmClustersConfig {
 	Connection: interface{},

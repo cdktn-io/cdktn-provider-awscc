@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kmsReplicaKey.KmsReplicaKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/kmsreplicakey"
 
 kmsreplicakey.NewKmsReplicaKey(scope Construct, id *string, config KmsReplicaKeyConfig) KmsReplicaKey
 ```
@@ -476,7 +476,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.kmsReplicaKey.KmsReplicaKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/kmsreplicakey"
 
 kmsreplicakey.KmsReplicaKey_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.kmsReplicaKey.KmsReplicaKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/kmsreplicakey"
 
 kmsreplicakey.KmsReplicaKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ kmsreplicakey.KmsReplicaKey_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.kmsReplicaKey.KmsReplicaKey.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/kmsreplicakey"
 
 kmsreplicakey.KmsReplicaKey_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ kmsreplicakey.KmsReplicaKey_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.kmsReplicaKey.KmsReplicaKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/kmsreplicakey"
 
 kmsreplicakey.KmsReplicaKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kmsReplicaKey.KmsReplicaKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/kmsreplicakey"
 
 &kmsreplicakey.KmsReplicaKeyConfig {
 	Connection: interface{},
@@ -1134,7 +1134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.kmsReplicaKey.KmsReplicaKeyTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/kmsreplicakey"
 
 &kmsreplicakey.KmsReplicaKeyTags {
 	Key: *string,
@@ -1190,7 +1190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kmsReplicaKey.KmsReplicaKeyTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/kmsreplicakey"
 
 kmsreplicakey.NewKmsReplicaKeyTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) KmsReplicaKeyTagsList
 ```
@@ -1350,7 +1350,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kmsReplicaKey.KmsReplicaKeyTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/kmsreplicakey"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/kms/v3/kmsreplicakey"
 
 kmsreplicakey.NewKmsReplicaKeyTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) KmsReplicaKeyTagsOutputReference
 ```

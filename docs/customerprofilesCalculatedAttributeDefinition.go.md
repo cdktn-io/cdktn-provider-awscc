@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinition(scope Construct, id *string, config CustomerprofilesCalculatedAttributeDefinitionConfig) CustomerprofilesCalculatedAttributeDefinition
 ```
@@ -529,7 +529,7 @@ func ResetUseHistoricalData()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -561,7 +561,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -575,7 +575,7 @@ customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttribut
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinition.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinition_IsTerraformResource(x interface{}) *bool
 ```
@@ -589,7 +589,7 @@ customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttribut
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1093,7 +1093,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionAttributeDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionAttributeDetails {
 	Attributes: interface{},
@@ -1145,7 +1145,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionAttributeDetailsAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionAttributeDetailsAttributes {
 	Name: *string,
@@ -1179,12 +1179,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionConditions {
 	ObjectCount: *f64,
-	Range: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsRange,
-	Threshold: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsThreshold,
+	Range: github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsRange,
+	Threshold: github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsThreshold,
 }
 ```
 
@@ -1245,14 +1245,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsRange.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsRange {
 	TimestampFormat: *string,
 	TimestampSource: *string,
 	Unit: *string,
 	Value: *f64,
-	ValueRange: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsRangeValueRange,
+	ValueRange: github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsRangeValueRange,
 }
 ```
 
@@ -1347,7 +1347,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsRangeValueRange.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsRangeValueRange {
 	End: *f64,
@@ -1401,7 +1401,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsThreshold.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsThreshold {
 	Operator: *string,
@@ -1451,7 +1451,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionConfig {
 	Connection: interface{},
@@ -1461,14 +1461,14 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescal
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	AttributeDetails: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionAttributeDetails,
+	AttributeDetails: github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionAttributeDetails,
 	CalculatedAttributeName: *string,
 	DomainName: *string,
 	Statistic: *string,
-	Conditions: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditions,
+	Conditions: github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditions,
 	Description: *string,
 	DisplayName: *string,
-	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilter,
+	Filter: github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilter,
 	Tags: interface{},
 	UseHistoricalData: interface{},
 }
@@ -1713,7 +1713,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionFilter {
 	Groups: interface{},
@@ -1763,7 +1763,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroups.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroups {
 	Dimensions: interface{},
@@ -1813,7 +1813,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensions {
 	Attributes: interface{},
@@ -1847,7 +1847,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsAttributes {
 	DimensionType: *string,
@@ -1897,7 +1897,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionReadiness.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionReadiness {
 
@@ -1910,7 +1910,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescal
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 &customerprofilescalculatedattributedefinition.CustomerprofilesCalculatedAttributeDefinitionTags {
 	Key: *string,
@@ -1966,7 +1966,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionAttributeDetailsAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionAttributeDetailsAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesCalculatedAttributeDefinitionAttributeDetailsAttributesList
 ```
@@ -2126,7 +2126,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionAttributeDetailsAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionAttributeDetailsAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesCalculatedAttributeDefinitionAttributeDetailsAttributesOutputReference
 ```
@@ -2415,7 +2415,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionAttributeDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionAttributeDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesCalculatedAttributeDefinitionAttributeDetailsOutputReference
 ```
@@ -2721,7 +2721,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesCalculatedAttributeDefinitionConditionsOutputReference
 ```
@@ -3083,7 +3083,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsRangeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionConditionsRangeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesCalculatedAttributeDefinitionConditionsRangeOutputReference
 ```
@@ -3490,7 +3490,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsRangeValueRangeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionConditionsRangeValueRangeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesCalculatedAttributeDefinitionConditionsRangeValueRangeOutputReference
 ```
@@ -3797,7 +3797,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionConditionsThresholdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionConditionsThresholdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesCalculatedAttributeDefinitionConditionsThresholdOutputReference
 ```
@@ -4104,7 +4104,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsAttributesMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsAttributesMap(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsAttributesMap
 ```
@@ -4251,7 +4251,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectKey *string) CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsAttributesOutputReference
 ```
@@ -4567,7 +4567,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsList
 ```
@@ -4727,7 +4727,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesCalculatedAttributeDefinitionFilterGroupsDimensionsOutputReference
 ```
@@ -5036,7 +5036,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroupsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionFilterGroupsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesCalculatedAttributeDefinitionFilterGroupsList
 ```
@@ -5196,7 +5196,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilterGroupsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionFilterGroupsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesCalculatedAttributeDefinitionFilterGroupsOutputReference
 ```
@@ -5534,7 +5534,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesCalculatedAttributeDefinitionFilterOutputReference
 ```
@@ -5854,7 +5854,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionReadinessOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionReadinessOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) CustomerprofilesCalculatedAttributeDefinitionReadinessOutputReference
 ```
@@ -6125,7 +6125,7 @@ func InternalValue() CustomerprofilesCalculatedAttributeDefinitionReadiness
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) CustomerprofilesCalculatedAttributeDefinitionTagsList
 ```
@@ -6285,7 +6285,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesCalculatedAttributeDefinition.CustomerprofilesCalculatedAttributeDefinitionTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/customerprofilescalculatedattributedefinition"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/customerprofiles/v3/customerprofilescalculatedattributedefinition"
 
 customerprofilescalculatedattributedefinition.NewCustomerprofilesCalculatedAttributeDefinitionTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) CustomerprofilesCalculatedAttributeDefinitionTagsOutputReference
 ```

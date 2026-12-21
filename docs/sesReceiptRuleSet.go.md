@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesReceiptRuleSet.SesReceiptRuleSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptruleset"
 
 sesreceiptruleset.NewSesReceiptRuleSet(scope Construct, id *string, config SesReceiptRuleSetConfig) SesReceiptRuleSet
 ```
@@ -442,7 +442,7 @@ func ResetRuleSetName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.sesReceiptRuleSet.SesReceiptRuleSet.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptruleset"
 
 sesreceiptruleset.SesReceiptRuleSet_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.sesReceiptRuleSet.SesReceiptRuleSet.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptruleset"
 
 sesreceiptruleset.SesReceiptRuleSet_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ sesreceiptruleset.SesReceiptRuleSet_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.sesReceiptRuleSet.SesReceiptRuleSet.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptruleset"
 
 sesreceiptruleset.SesReceiptRuleSet_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ sesreceiptruleset.SesReceiptRuleSet_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.sesReceiptRuleSet.SesReceiptRuleSet.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptruleset"
 
 sesreceiptruleset.SesReceiptRuleSet_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -764,7 +764,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.sesReceiptRuleSet.SesReceiptRuleSetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/sesreceiptruleset"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesreceiptruleset"
 
 &sesreceiptruleset.SesReceiptRuleSetConfig {
 	Connection: interface{},

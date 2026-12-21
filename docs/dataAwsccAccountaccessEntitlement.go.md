@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 dataawsccaccountaccessentitlement.NewDataAwsccAccountaccessEntitlement(scope Construct, id *string, config DataAwsccAccountaccessEntitlementConfig) DataAwsccAccountaccessEntitlement
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlement.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 dataawsccaccountaccessentitlement.DataAwsccAccountaccessEntitlement_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlement.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 dataawsccaccountaccessentitlement.DataAwsccAccountaccessEntitlement_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccaccountaccessentitlement.DataAwsccAccountaccessEntitlement_IsTerraformE
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlement.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 dataawsccaccountaccessentitlement.DataAwsccAccountaccessEntitlement_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccaccountaccessentitlement.DataAwsccAccountaccessEntitlement_IsTerraformD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlement.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 dataawsccaccountaccessentitlement.DataAwsccAccountaccessEntitlement_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 &dataawsccaccountaccessentitlement.DataAwsccAccountaccessEntitlementConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlement.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 &dataawsccaccountaccessentitlement.DataAwsccAccountaccessEntitlementEntitlement {
 
@@ -800,7 +800,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountacc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRole.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 &dataawsccaccountaccessentitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRole {
 
@@ -813,7 +813,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountacc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipal.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 &dataawsccaccountaccessentitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipal {
 
@@ -826,7 +826,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountacc
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 &dataawsccaccountaccessentitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenter {
 
@@ -841,7 +841,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountacc
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 dataawsccaccountaccessentitlement.NewDataAwsccAccountaccessEntitlementEntitlementOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAccountaccessEntitlementEntitlementOutputReference
 ```
@@ -1101,7 +1101,7 @@ func InternalValue() DataAwsccAccountaccessEntitlementEntitlement
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRoleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 dataawsccaccountaccessentitlement.NewDataAwsccAccountaccessEntitlementEntitlementPrincipalRoleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAccountaccessEntitlementEntitlementPrincipalRoleOutputReference
 ```
@@ -1383,7 +1383,7 @@ func InternalValue() DataAwsccAccountaccessEntitlementEntitlementPrincipalRole
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 dataawsccaccountaccessentitlement.NewDataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenterOutputReference
 ```
@@ -1654,7 +1654,7 @@ func InternalValue() DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePr
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccaccountaccessentitlement"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccaccountaccessentitlement"
 
 dataawsccaccountaccessentitlement.NewDataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalOutputReference
 ```

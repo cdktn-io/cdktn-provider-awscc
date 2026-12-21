@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.NewGrafanaWorkspace(scope Construct, id *string, config GrafanaWorkspaceConfig) GrafanaWorkspace
 ```
@@ -592,7 +592,7 @@ func ResetVpcConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.GrafanaWorkspace_IsConstruct(x interface{}) *bool
 ```
@@ -624,7 +624,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.GrafanaWorkspace_IsTerraformElement(x interface{}) *bool
 ```
@@ -638,7 +638,7 @@ grafanaworkspace.GrafanaWorkspace_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.GrafanaWorkspace_IsTerraformResource(x interface{}) *bool
 ```
@@ -652,7 +652,7 @@ grafanaworkspace.GrafanaWorkspace_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.GrafanaWorkspace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1365,7 +1365,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 &grafanaworkspace.GrafanaWorkspaceConfig {
 	Connection: interface{},
@@ -1383,16 +1383,16 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
 	Description: *string,
 	GrafanaVersion: *string,
 	Name: *string,
-	NetworkAccessControl: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.grafanaWorkspace.GrafanaWorkspaceNetworkAccessControl,
+	NetworkAccessControl: github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3.grafanaWorkspace.GrafanaWorkspaceNetworkAccessControl,
 	NotificationDestinations: *[]*string,
 	OrganizationalUnits: *[]*string,
 	OrganizationRoleName: *string,
 	PluginAdminEnabled: interface{},
 	RoleArn: *string,
-	SamlConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.grafanaWorkspace.GrafanaWorkspaceSamlConfiguration,
+	SamlConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3.grafanaWorkspace.GrafanaWorkspaceSamlConfiguration,
 	StackSetName: *string,
 	Tags: interface{},
-	VpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.grafanaWorkspace.GrafanaWorkspaceVpcConfiguration,
+	VpcConfiguration: github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3.grafanaWorkspace.GrafanaWorkspaceVpcConfiguration,
 }
 ```
 
@@ -1759,7 +1759,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceNetworkAccessControl.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 &grafanaworkspace.GrafanaWorkspaceNetworkAccessControl {
 	PrefixListIds: *[]*string,
@@ -1813,14 +1813,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 &grafanaworkspace.GrafanaWorkspaceSamlConfiguration {
 	AllowedOrganizations: *[]*string,
-	AssertionAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationAssertionAttributes,
-	IdpMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationIdpMetadata,
+	AssertionAttributes: github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationAssertionAttributes,
+	IdpMetadata: github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationIdpMetadata,
 	LoginValidityDuration: *f64,
-	RoleValues: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationRoleValues,
+	RoleValues: github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationRoleValues,
 }
 ```
 
@@ -1911,7 +1911,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationAssertionAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 &grafanaworkspace.GrafanaWorkspaceSamlConfigurationAssertionAttributes {
 	Email: *string,
@@ -2025,7 +2025,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationIdpMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 &grafanaworkspace.GrafanaWorkspaceSamlConfigurationIdpMetadata {
 	Url: *string,
@@ -2075,7 +2075,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationRoleValues.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 &grafanaworkspace.GrafanaWorkspaceSamlConfigurationRoleValues {
 	Admin: *[]*string,
@@ -2125,7 +2125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 &grafanaworkspace.GrafanaWorkspaceTags {
 	Key: *string,
@@ -2171,7 +2171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceVpcConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 &grafanaworkspace.GrafanaWorkspaceVpcConfiguration {
 	SecurityGroupIds: *[]*string,
@@ -2223,7 +2223,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceNetworkAccessControlOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.NewGrafanaWorkspaceNetworkAccessControlOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GrafanaWorkspaceNetworkAccessControlOutputReference
 ```
@@ -2530,7 +2530,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationAssertionAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.NewGrafanaWorkspaceSamlConfigurationAssertionAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GrafanaWorkspaceSamlConfigurationAssertionAttributesOutputReference
 ```
@@ -2953,7 +2953,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationIdpMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.NewGrafanaWorkspaceSamlConfigurationIdpMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GrafanaWorkspaceSamlConfigurationIdpMetadataOutputReference
 ```
@@ -3260,7 +3260,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.NewGrafanaWorkspaceSamlConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GrafanaWorkspaceSamlConfigurationOutputReference
 ```
@@ -3693,7 +3693,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationRoleValuesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.NewGrafanaWorkspaceSamlConfigurationRoleValuesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GrafanaWorkspaceSamlConfigurationRoleValuesOutputReference
 ```
@@ -4000,7 +4000,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.NewGrafanaWorkspaceTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GrafanaWorkspaceTagsList
 ```
@@ -4160,7 +4160,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.NewGrafanaWorkspaceTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GrafanaWorkspaceTagsOutputReference
 ```
@@ -4485,7 +4485,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceVpcConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/grafanaworkspace"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/grafana/v3/grafanaworkspace"
 
 grafanaworkspace.NewGrafanaWorkspaceVpcConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GrafanaWorkspaceVpcConfigurationOutputReference
 ```

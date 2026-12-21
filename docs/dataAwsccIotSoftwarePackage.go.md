@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSoftwarePackage.DataAwsccIotSoftwarePackage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotsoftwarepackage"
 
 dataawscciotsoftwarepackage.NewDataAwsccIotSoftwarePackage(scope Construct, id *string, config DataAwsccIotSoftwarePackageConfig) DataAwsccIotSoftwarePackage
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIotSoftwarePackage.DataAwsccIotSoftwarePackage.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotsoftwarepackage"
 
 dataawscciotsoftwarepackage.DataAwsccIotSoftwarePackage_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIotSoftwarePackage.DataAwsccIotSoftwarePackage.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotsoftwarepackage"
 
 dataawscciotsoftwarepackage.DataAwsccIotSoftwarePackage_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscciotsoftwarepackage.DataAwsccIotSoftwarePackage_IsTerraformElement(x int
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIotSoftwarePackage.DataAwsccIotSoftwarePackage.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotsoftwarepackage"
 
 dataawscciotsoftwarepackage.DataAwsccIotSoftwarePackage_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscciotsoftwarepackage.DataAwsccIotSoftwarePackage_IsTerraformDataSource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIotSoftwarePackage.DataAwsccIotSoftwarePackage.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotsoftwarepackage"
 
 dataawscciotsoftwarepackage.DataAwsccIotSoftwarePackage_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -666,7 +666,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotSoftwarePackage.DataAwsccIotSoftwarePackageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotsoftwarepackage"
 
 &dataawscciotsoftwarepackage.DataAwsccIotSoftwarePackageConfig {
 	Connection: interface{},
@@ -787,7 +787,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIotSoftwarePackage.DataAwsccIotSoftwarePackageTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotsoftwarepackage"
 
 &dataawscciotsoftwarepackage.DataAwsccIotSoftwarePackageTags {
 
@@ -802,7 +802,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsoftwar
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSoftwarePackage.DataAwsccIotSoftwarePackageTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotsoftwarepackage"
 
 dataawscciotsoftwarepackage.NewDataAwsccIotSoftwarePackageTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsccIotSoftwarePackageTagsList
 ```
@@ -951,7 +951,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSoftwarePackage.DataAwsccIotSoftwarePackageTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscciotsoftwarepackage"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotsoftwarepackage"
 
 dataawscciotsoftwarepackage.NewDataAwsccIotSoftwarePackageTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsccIotSoftwarePackageTagsOutputReference
 ```

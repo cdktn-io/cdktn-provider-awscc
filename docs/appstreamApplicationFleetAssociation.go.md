@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplicationfleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplicationfleetassociation"
 
 appstreamapplicationfleetassociation.NewAppstreamApplicationFleetAssociation(scope Construct, id *string, config AppstreamApplicationFleetAssociationConfig) AppstreamApplicationFleetAssociation
 ```
@@ -435,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplicationfleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplicationfleetassociation"
 
 appstreamapplicationfleetassociation.AppstreamApplicationFleetAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplicationfleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplicationfleetassociation"
 
 appstreamapplicationfleetassociation.AppstreamApplicationFleetAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ appstreamapplicationfleetassociation.AppstreamApplicationFleetAssociation_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplicationfleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplicationfleetassociation"
 
 appstreamapplicationfleetassociation.AppstreamApplicationFleetAssociation_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ appstreamapplicationfleetassociation.AppstreamApplicationFleetAssociation_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplicationfleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplicationfleetassociation"
 
 appstreamapplicationfleetassociation.AppstreamApplicationFleetAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -779,7 +779,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/appstreamapplicationfleetassociation"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/appstream/v3/appstreamapplicationfleetassociation"
 
 &appstreamapplicationfleetassociation.AppstreamApplicationFleetAssociationConfig {
 	Connection: interface{},

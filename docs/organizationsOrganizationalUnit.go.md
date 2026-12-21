@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnit.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsorganizationalunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsorganizationalunit"
 
 organizationsorganizationalunit.NewOrganizationsOrganizationalUnit(scope Construct, id *string, config OrganizationsOrganizationalUnitConfig) OrganizationsOrganizationalUnit
 ```
@@ -455,7 +455,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnit.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsorganizationalunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsorganizationalunit"
 
 organizationsorganizationalunit.OrganizationsOrganizationalUnit_IsConstruct(x interface{}) *bool
 ```
@@ -487,7 +487,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnit.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsorganizationalunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsorganizationalunit"
 
 organizationsorganizationalunit.OrganizationsOrganizationalUnit_IsTerraformElement(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ organizationsorganizationalunit.OrganizationsOrganizationalUnit_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnit.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsorganizationalunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsorganizationalunit"
 
 organizationsorganizationalunit.OrganizationsOrganizationalUnit_IsTerraformResource(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ organizationsorganizationalunit.OrganizationsOrganizationalUnit_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnit.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsorganizationalunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsorganizationalunit"
 
 organizationsorganizationalunit.OrganizationsOrganizationalUnit_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -854,7 +854,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnitConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsorganizationalunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsorganizationalunit"
 
 &organizationsorganizationalunit.OrganizationsOrganizationalUnitConfig {
 	Connection: interface{},
@@ -1004,7 +1004,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnitTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsorganizationalunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsorganizationalunit"
 
 &organizationsorganizationalunit.OrganizationsOrganizationalUnitTags {
 	Key: *string,
@@ -1058,7 +1058,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnitTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsorganizationalunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsorganizationalunit"
 
 organizationsorganizationalunit.NewOrganizationsOrganizationalUnitTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) OrganizationsOrganizationalUnitTagsList
 ```
@@ -1218,7 +1218,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnitTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/organizationsorganizationalunit"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/organizationsorganizationalunit"
 
 organizationsorganizationalunit.NewOrganizationsOrganizationalUnitTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) OrganizationsOrganizationalUnitTagsOutputReference
 ```

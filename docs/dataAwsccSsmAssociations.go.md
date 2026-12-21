@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmAssociations.DataAwsccSsmAssociations.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociations"
 
 dataawsccssmassociations.NewDataAwsccSsmAssociations(scope Construct, id *string, config DataAwsccSsmAssociationsConfig) DataAwsccSsmAssociations
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccSsmAssociations.DataAwsccSsmAssociations.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociations"
 
 dataawsccssmassociations.DataAwsccSsmAssociations_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccSsmAssociations.DataAwsccSsmAssociations.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociations"
 
 dataawsccssmassociations.DataAwsccSsmAssociations_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccssmassociations.DataAwsccSsmAssociations_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccSsmAssociations.DataAwsccSsmAssociations.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociations"
 
 dataawsccssmassociations.DataAwsccSsmAssociations_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccssmassociations.DataAwsccSsmAssociations_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccSsmAssociations.DataAwsccSsmAssociations.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociations"
 
 dataawsccssmassociations.DataAwsccSsmAssociations_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccSsmAssociations.DataAwsccSsmAssociationsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccssmassociations"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ssm/v3/dataawsccssmassociations"
 
 &dataawsccssmassociations.DataAwsccSsmAssociationsConfig {
 	Connection: interface{},

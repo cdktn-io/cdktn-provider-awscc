@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbCluster.MemorydbCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbcluster"
 
 memorydbcluster.NewMemorydbCluster(scope Construct, id *string, config MemorydbClusterConfig) MemorydbCluster
 ```
@@ -643,7 +643,7 @@ func ResetTlsEnabled()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.memorydbCluster.MemorydbCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbcluster"
 
 memorydbcluster.MemorydbCluster_IsConstruct(x interface{}) *bool
 ```
@@ -675,7 +675,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.memorydbCluster.MemorydbCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbcluster"
 
 memorydbcluster.MemorydbCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -689,7 +689,7 @@ memorydbcluster.MemorydbCluster_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.memorydbCluster.MemorydbCluster.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbcluster"
 
 memorydbcluster.MemorydbCluster_IsTerraformResource(x interface{}) *bool
 ```
@@ -703,7 +703,7 @@ memorydbcluster.MemorydbCluster_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.memorydbCluster.MemorydbCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbcluster"
 
 memorydbcluster.MemorydbCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1614,7 +1614,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.memorydbCluster.MemorydbClusterClusterEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbcluster"
 
 &memorydbcluster.MemorydbClusterClusterEndpoint {
 
@@ -1627,7 +1627,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.memorydbCluster.MemorydbClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbcluster"
 
 &memorydbcluster.MemorydbClusterConfig {
 	Connection: interface{},
@@ -1641,7 +1641,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
 	ClusterName: *string,
 	NodeType: *string,
 	AutoMinorVersionUpgrade: interface{},
-	ClusterEndpoint: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.memorydbCluster.MemorydbClusterClusterEndpoint,
+	ClusterEndpoint: github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3.memorydbCluster.MemorydbClusterClusterEndpoint,
 	DataTiering: *string,
 	Description: *string,
 	Engine: *string,
@@ -2209,7 +2209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.memorydbCluster.MemorydbClusterTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbcluster"
 
 &memorydbcluster.MemorydbClusterTags {
 	Key: *string,
@@ -2261,7 +2261,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbCluster.MemorydbClusterClusterEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbcluster"
 
 memorydbcluster.NewMemorydbClusterClusterEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) MemorydbClusterClusterEndpointOutputReference
 ```
@@ -2532,7 +2532,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbCluster.MemorydbClusterTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbcluster"
 
 memorydbcluster.NewMemorydbClusterTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) MemorydbClusterTagsList
 ```
@@ -2692,7 +2692,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbCluster.MemorydbClusterTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/memorydbcluster"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/memorydbcluster"
 
 memorydbcluster.NewMemorydbClusterTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) MemorydbClusterTagsOutputReference
 ```

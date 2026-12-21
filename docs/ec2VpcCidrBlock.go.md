@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpcCidrBlock.Ec2VpcCidrBlock.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpccidrblock"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpccidrblock"
 
 ec2vpccidrblock.NewEc2VpcCidrBlock(scope Construct, id *string, config Ec2VpcCidrBlockConfig) Ec2VpcCidrBlock
 ```
@@ -498,7 +498,7 @@ func ResetIpv6Pool()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.ec2VpcCidrBlock.Ec2VpcCidrBlock.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpccidrblock"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpccidrblock"
 
 ec2vpccidrblock.Ec2VpcCidrBlock_IsConstruct(x interface{}) *bool
 ```
@@ -530,7 +530,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.ec2VpcCidrBlock.Ec2VpcCidrBlock.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpccidrblock"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpccidrblock"
 
 ec2vpccidrblock.Ec2VpcCidrBlock_IsTerraformElement(x interface{}) *bool
 ```
@@ -544,7 +544,7 @@ ec2vpccidrblock.Ec2VpcCidrBlock_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.ec2VpcCidrBlock.Ec2VpcCidrBlock.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpccidrblock"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpccidrblock"
 
 ec2vpccidrblock.Ec2VpcCidrBlock_IsTerraformResource(x interface{}) *bool
 ```
@@ -558,7 +558,7 @@ ec2vpccidrblock.Ec2VpcCidrBlock_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.ec2VpcCidrBlock.Ec2VpcCidrBlock.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpccidrblock"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpccidrblock"
 
 ec2vpccidrblock.Ec2VpcCidrBlock_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1051,7 +1051,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.ec2VpcCidrBlock.Ec2VpcCidrBlockConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/ec2vpccidrblock"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2vpccidrblock"
 
 &ec2vpccidrblock.Ec2VpcCidrBlockConfig {
 	Connection: interface{},

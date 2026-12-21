@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportappSlackChannelConfiguration.SupportappSlackChannelConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackchannelconfiguration"
 
 supportappslackchannelconfiguration.NewSupportappSlackChannelConfiguration(scope Construct, id *string, config SupportappSlackChannelConfigurationConfig) SupportappSlackChannelConfiguration
 ```
@@ -463,7 +463,7 @@ func ResetNotifyOnResolveCase()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.supportappSlackChannelConfiguration.SupportappSlackChannelConfiguration.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackchannelconfiguration"
 
 supportappslackchannelconfiguration.SupportappSlackChannelConfiguration_IsConstruct(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.supportappSlackChannelConfiguration.SupportappSlackChannelConfiguration.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackchannelconfiguration"
 
 supportappslackchannelconfiguration.SupportappSlackChannelConfiguration_IsTerraformElement(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ supportappslackchannelconfiguration.SupportappSlackChannelConfiguration_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.supportappSlackChannelConfiguration.SupportappSlackChannelConfiguration.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackchannelconfiguration"
 
 supportappslackchannelconfiguration.SupportappSlackChannelConfiguration_IsTerraformResource(x interface{}) *bool
 ```
@@ -523,7 +523,7 @@ supportappslackchannelconfiguration.SupportappSlackChannelConfiguration_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.supportappSlackChannelConfiguration.SupportappSlackChannelConfiguration.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackchannelconfiguration"
 
 supportappslackchannelconfiguration.SupportappSlackChannelConfiguration_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -939,7 +939,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.supportappSlackChannelConfiguration.SupportappSlackChannelConfigurationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/supportappslackchannelconfiguration"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/supportapp/v3/supportappslackchannelconfiguration"
 
 &supportappslackchannelconfiguration.SupportappSlackChannelConfigurationConfig {
 	Connection: interface{},

@@ -101,81 +101,11 @@ export interface DataAwsccDlmLifecyclePolicyExclusionsExcludeTags {
 }
 
 export function dataAwsccDlmLifecyclePolicyExclusionsExcludeTagsToTerraform(struct?: DataAwsccDlmLifecyclePolicyExclusionsExcludeTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyExclusionsExcludeTagsToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyExclusionsExcludeTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyExclusionsExcludeTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyExclusionsExcludeTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyExclusionsExcludeTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccDlmLifecyclePolicyExclusionsExcludeTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDlmLifecyclePolicyExclusionsExcludeTagsOutputReference {
-    return new DataAwsccDlmLifecyclePolicyExclusionsExcludeTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyExclusions {
 }
@@ -232,7 +162,7 @@ export class DataAwsccDlmLifecyclePolicyExclusionsOutputReference extends cdktn.
   }
 
   // exclude_tags - computed: true, optional: false, required: false
-  private _excludeTags = new DataAwsccDlmLifecyclePolicyExclusionsExcludeTagsList(this, "exclude_tags", false);
+  private _excludeTags = new DataAwsccDlmLifecyclePolicyTagsList(this, "exclude_tags", false);
   public get excludeTags() {
     return this._excludeTags;
   }
@@ -532,76 +462,11 @@ export interface DataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargets 
 }
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargetsToTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyCrossRegionCopyTargetsToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargetsToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // target_region - computed: true, optional: false, required: false
-  public get targetRegion() {
-    return this.getStringAttribute('target_region');
-  }
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargetsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargetsOutputReference {
-    return new DataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargetsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDlmLifecyclePolicyCrossRegionCopyTargetsToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyPolicyDetailsEventSourceParameters {
 }
@@ -731,226 +596,31 @@ export interface DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTags {
 }
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTagsToTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTagsToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTagsOutputReference {
-    return new DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyPolicyDetailsExclusions {
 }
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsToTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsExclusions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyExclusionsToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsExclusions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyPolicyDetailsExclusions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyPolicyDetailsExclusions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // exclude_boot_volumes - computed: true, optional: false, required: false
-  public get excludeBootVolumes() {
-    return this.getBooleanAttribute('exclude_boot_volumes');
-  }
-
-  // exclude_tags - computed: true, optional: false, required: false
-  private _excludeTags = new DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsExcludeTagsList(this, "exclude_tags", false);
-  public get excludeTags() {
-    return this._excludeTags;
-  }
-
-  // exclude_volume_types - computed: true, optional: false, required: false
-  public get excludeVolumeTypes() {
-    return this.getListAttribute('exclude_volume_types');
-  }
+  return dataAwsccDlmLifecyclePolicyExclusionsToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTags {
 }
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTagsToTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTagsToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTagsOutputReference {
-    return new DataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyPolicyDetailsParameters {
 }
@@ -1007,7 +677,7 @@ export class DataAwsccDlmLifecyclePolicyPolicyDetailsParametersOutputReference e
   }
 
   // exclude_data_volume_tags - computed: true, optional: false, required: false
-  private _excludeDataVolumeTags = new DataAwsccDlmLifecyclePolicyPolicyDetailsParametersExcludeDataVolumeTagsList(this, "exclude_data_volume_tags", false);
+  private _excludeDataVolumeTags = new DataAwsccDlmLifecyclePolicyTagsList(this, "exclude_data_volume_tags", false);
   public get excludeDataVolumeTags() {
     return this._excludeDataVolumeTags;
   }
@@ -1021,65 +691,11 @@ export interface DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesArchiveRuleRet
 }
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesArchiveRuleRetainRuleRetentionArchiveTierToTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesArchiveRuleRetainRuleRetentionArchiveTier): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesRetainRuleToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesArchiveRuleRetainRuleRetentionArchiveTierToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesArchiveRuleRetainRuleRetentionArchiveTier): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesArchiveRuleRetainRuleRetentionArchiveTierOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesArchiveRuleRetainRuleRetentionArchiveTier | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesArchiveRuleRetainRuleRetentionArchiveTier | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // count - computed: true, optional: false, required: false
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-
-  // interval - computed: true, optional: false, required: false
-  public get interval() {
-    return this.getNumberAttribute('interval');
-  }
-
-  // interval_unit - computed: true, optional: false, required: false
-  public get intervalUnit() {
-    return this.getStringAttribute('interval_unit');
-  }
+  return dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesRetainRuleToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesArchiveRuleRetainRule {
 }
@@ -1131,7 +747,7 @@ export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesArchiveRuleRetainR
   }
 
   // retention_archive_tier - computed: true, optional: false, required: false
-  private _retentionArchiveTier = new DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesArchiveRuleRetainRuleRetentionArchiveTierOutputReference(this, "retention_archive_tier");
+  private _retentionArchiveTier = new DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesRetainRuleOutputReference(this, "retention_archive_tier");
   public get retentionArchiveTier() {
     return this._retentionArchiveTier;
   }
@@ -1375,119 +991,21 @@ export interface DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCop
 }
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesDeprecateRuleToTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesDeprecateRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyPolicyDetailsActionsCrossRegionCopyRetainRuleToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesDeprecateRuleToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesDeprecateRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesDeprecateRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesDeprecateRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesDeprecateRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // interval - computed: true, optional: false, required: false
-  public get interval() {
-    return this.getNumberAttribute('interval');
-  }
-
-  // interval_unit - computed: true, optional: false, required: false
-  public get intervalUnit() {
-    return this.getStringAttribute('interval_unit');
-  }
+  return dataAwsccDlmLifecyclePolicyPolicyDetailsActionsCrossRegionCopyRetainRuleToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesRetainRule {
 }
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesRetainRuleToTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesRetainRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyPolicyDetailsActionsCrossRegionCopyRetainRuleToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesRetainRuleToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesRetainRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesRetainRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesRetainRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesRetainRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // interval - computed: true, optional: false, required: false
-  public get interval() {
-    return this.getNumberAttribute('interval');
-  }
-
-  // interval_unit - computed: true, optional: false, required: false
-  public get intervalUnit() {
-    return this.getStringAttribute('interval_unit');
-  }
+  return dataAwsccDlmLifecyclePolicyPolicyDetailsActionsCrossRegionCopyRetainRuleToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRules {
 }
@@ -1551,7 +1069,7 @@ export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRul
   }
 
   // deprecate_rule - computed: true, optional: false, required: false
-  private _deprecateRule = new DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesDeprecateRuleOutputReference(this, "deprecate_rule");
+  private _deprecateRule = new DataAwsccDlmLifecyclePolicyPolicyDetailsActionsCrossRegionCopyRetainRuleOutputReference(this, "deprecate_rule");
   public get deprecateRule() {
     return this._deprecateRule;
   }
@@ -1562,7 +1080,7 @@ export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRul
   }
 
   // retain_rule - computed: true, optional: false, required: false
-  private _retainRule = new DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesCrossRegionCopyRulesRetainRuleOutputReference(this, "retain_rule");
+  private _retainRule = new DataAwsccDlmLifecyclePolicyPolicyDetailsActionsCrossRegionCopyRetainRuleOutputReference(this, "retain_rule");
   public get retainRule() {
     return this._retainRule;
   }
@@ -1600,65 +1118,11 @@ export interface DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesDeprecateRule 
 }
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesDeprecateRuleToTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesDeprecateRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesRetainRuleToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesDeprecateRuleToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesDeprecateRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesDeprecateRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesDeprecateRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesDeprecateRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // count - computed: true, optional: false, required: false
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-
-  // interval - computed: true, optional: false, required: false
-  public get interval() {
-    return this.getNumberAttribute('interval');
-  }
-
-  // interval_unit - computed: true, optional: false, required: false
-  public get intervalUnit() {
-    return this.getStringAttribute('interval_unit');
-  }
+  return dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesRetainRuleToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesFastRestoreRule {
 }
@@ -1887,161 +1351,21 @@ export interface DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAdd {
 }
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAddToTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAdd): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAddToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAdd): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAddOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAdd | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAdd | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAddList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAddOutputReference {
-    return new DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAddOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTags {
 }
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTagsToTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTagsToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTagsOutputReference {
-    return new DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyPolicyDetailsSchedules {
 }
@@ -2118,7 +1442,7 @@ export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesOutputReference ex
   }
 
   // deprecate_rule - computed: true, optional: false, required: false
-  private _deprecateRule = new DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesDeprecateRuleOutputReference(this, "deprecate_rule");
+  private _deprecateRule = new DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesRetainRuleOutputReference(this, "deprecate_rule");
   public get deprecateRule() {
     return this._deprecateRule;
   }
@@ -2147,13 +1471,13 @@ export class DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesOutputReference ex
   }
 
   // tags_to_add - computed: true, optional: false, required: false
-  private _tagsToAdd = new DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesTagsToAddList(this, "tags_to_add", false);
+  private _tagsToAdd = new DataAwsccDlmLifecyclePolicyTagsList(this, "tags_to_add", false);
   public get tagsToAdd() {
     return this._tagsToAdd;
   }
 
   // variable_tags - computed: true, optional: false, required: false
-  private _variableTags = new DataAwsccDlmLifecyclePolicyPolicyDetailsSchedulesVariableTagsList(this, "variable_tags", false);
+  private _variableTags = new DataAwsccDlmLifecyclePolicyTagsList(this, "variable_tags", false);
   public get variableTags() {
     return this._variableTags;
   }
@@ -2181,81 +1505,11 @@ export interface DataAwsccDlmLifecyclePolicyPolicyDetailsTargetTags {
 }
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsTargetTagsToTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsTargetTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToTerraform(struct);
 }
-
 
 export function dataAwsccDlmLifecyclePolicyPolicyDetailsTargetTagsToHclTerraform(struct?: DataAwsccDlmLifecyclePolicyPolicyDetailsTargetTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsTargetTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDlmLifecyclePolicyPolicyDetailsTargetTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDlmLifecyclePolicyPolicyDetailsTargetTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccDlmLifecyclePolicyPolicyDetailsTargetTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDlmLifecyclePolicyPolicyDetailsTargetTagsOutputReference {
-    return new DataAwsccDlmLifecyclePolicyPolicyDetailsTargetTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDlmLifecyclePolicyTagsToHclTerraform(struct);
 }
 export interface DataAwsccDlmLifecyclePolicyPolicyDetails {
 }
@@ -2323,7 +1577,7 @@ export class DataAwsccDlmLifecyclePolicyPolicyDetailsOutputReference extends cdk
   }
 
   // cross_region_copy_targets - computed: true, optional: false, required: false
-  private _crossRegionCopyTargets = new DataAwsccDlmLifecyclePolicyPolicyDetailsCrossRegionCopyTargetsList(this, "cross_region_copy_targets", false);
+  private _crossRegionCopyTargets = new DataAwsccDlmLifecyclePolicyCrossRegionCopyTargetsList(this, "cross_region_copy_targets", false);
   public get crossRegionCopyTargets() {
     return this._crossRegionCopyTargets;
   }
@@ -2335,7 +1589,7 @@ export class DataAwsccDlmLifecyclePolicyPolicyDetailsOutputReference extends cdk
   }
 
   // exclusions - computed: true, optional: false, required: false
-  private _exclusions = new DataAwsccDlmLifecyclePolicyPolicyDetailsExclusionsOutputReference(this, "exclusions");
+  private _exclusions = new DataAwsccDlmLifecyclePolicyExclusionsOutputReference(this, "exclusions");
   public get exclusions() {
     return this._exclusions;
   }
@@ -2388,7 +1642,7 @@ export class DataAwsccDlmLifecyclePolicyPolicyDetailsOutputReference extends cdk
   }
 
   // target_tags - computed: true, optional: false, required: false
-  private _targetTags = new DataAwsccDlmLifecyclePolicyPolicyDetailsTargetTagsList(this, "target_tags", false);
+  private _targetTags = new DataAwsccDlmLifecyclePolicyTagsList(this, "target_tags", false);
   public get targetTags() {
     return this._targetTags;
   }

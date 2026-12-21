@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightOAuthClientApplication.QuicksightOAuthClientApplication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclientapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightoauthclientapplication"
 
 quicksightoauthclientapplication.NewQuicksightOAuthClientApplication(scope Construct, id *string, config QuicksightOAuthClientApplicationConfig) QuicksightOAuthClientApplication
 ```
@@ -510,7 +510,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.quicksightOAuthClientApplication.QuicksightOAuthClientApplication.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclientapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightoauthclientapplication"
 
 quicksightoauthclientapplication.QuicksightOAuthClientApplication_IsConstruct(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.quicksightOAuthClientApplication.QuicksightOAuthClientApplication.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclientapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightoauthclientapplication"
 
 quicksightoauthclientapplication.QuicksightOAuthClientApplication_IsTerraformElement(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ quicksightoauthclientapplication.QuicksightOAuthClientApplication_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.quicksightOAuthClientApplication.QuicksightOAuthClientApplication.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclientapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightoauthclientapplication"
 
 quicksightoauthclientapplication.QuicksightOAuthClientApplication_IsTerraformResource(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ quicksightoauthclientapplication.QuicksightOAuthClientApplication_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.quicksightOAuthClientApplication.QuicksightOAuthClientApplication.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclientapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightoauthclientapplication"
 
 quicksightoauthclientapplication.QuicksightOAuthClientApplication_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1085,7 +1085,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightOAuthClientApplication.QuicksightOAuthClientApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclientapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightoauthclientapplication"
 
 &quicksightoauthclientapplication.QuicksightOAuthClientApplicationConfig {
 	Connection: interface{},
@@ -1102,7 +1102,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclie
 	ClientId: *string,
 	ClientSecret: *string,
 	DataSourceType: *string,
-	IdentityProviderVpcConnectionProperties: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.quicksightOAuthClientApplication.QuicksightOAuthClientApplicationIdentityProviderVpcConnectionProperties,
+	IdentityProviderVpcConnectionProperties: github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3.quicksightOAuthClientApplication.QuicksightOAuthClientApplicationIdentityProviderVpcConnectionProperties,
 	OAuthAuthorizationEndpointUrl: *string,
 	OAuthScopes: *string,
 	Tags: interface{},
@@ -1341,7 +1341,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightOAuthClientApplication.QuicksightOAuthClientApplicationIdentityProviderVpcConnectionProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclientapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightoauthclientapplication"
 
 &quicksightoauthclientapplication.QuicksightOAuthClientApplicationIdentityProviderVpcConnectionProperties {
 	VpcConnectionArn: *string,
@@ -1373,7 +1373,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.quicksightOAuthClientApplication.QuicksightOAuthClientApplicationTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclientapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightoauthclientapplication"
 
 &quicksightoauthclientapplication.QuicksightOAuthClientApplicationTags {
 	Key: *string,
@@ -1421,7 +1421,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightOAuthClientApplication.QuicksightOAuthClientApplicationIdentityProviderVpcConnectionPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclientapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightoauthclientapplication"
 
 quicksightoauthclientapplication.NewQuicksightOAuthClientApplicationIdentityProviderVpcConnectionPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) QuicksightOAuthClientApplicationIdentityProviderVpcConnectionPropertiesOutputReference
 ```
@@ -1699,7 +1699,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightOAuthClientApplication.QuicksightOAuthClientApplicationTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclientapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightoauthclientapplication"
 
 quicksightoauthclientapplication.NewQuicksightOAuthClientApplicationTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) QuicksightOAuthClientApplicationTagsList
 ```
@@ -1859,7 +1859,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightOAuthClientApplication.QuicksightOAuthClientApplicationTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightoauthclientapplication"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/quicksightoauthclientapplication"
 
 quicksightoauthclientapplication.NewQuicksightOAuthClientApplicationTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) QuicksightOAuthClientApplicationTagsOutputReference
 ```

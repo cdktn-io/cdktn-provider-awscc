@@ -1731,91 +1731,11 @@ export interface EksClusterKubernetesNetworkConfigElasticLoadBalancing {
 }
 
 export function eksClusterKubernetesNetworkConfigElasticLoadBalancingToTerraform(struct?: EksClusterKubernetesNetworkConfigElasticLoadBalancing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return eksClusterZonalShiftConfigToTerraform(struct);
 }
-
 
 export function eksClusterKubernetesNetworkConfigElasticLoadBalancingToHclTerraform(struct?: EksClusterKubernetesNetworkConfigElasticLoadBalancing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EksClusterKubernetesNetworkConfigElasticLoadBalancingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EksClusterKubernetesNetworkConfigElasticLoadBalancing | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EksClusterKubernetesNetworkConfigElasticLoadBalancing | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return eksClusterZonalShiftConfigToHclTerraform(struct);
 }
 export interface EksClusterKubernetesNetworkConfig {
   /**
@@ -1844,7 +1764,7 @@ export function eksClusterKubernetesNetworkConfigToTerraform(struct?: EksCluster
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    elastic_load_balancing: eksClusterKubernetesNetworkConfigElasticLoadBalancingToTerraform(struct!.elasticLoadBalancing),
+    elastic_load_balancing: eksClusterZonalShiftConfigToTerraform(struct!.elasticLoadBalancing),
     ip_family: cdktn.stringToTerraform(struct!.ipFamily),
     service_ipv_4_cidr: cdktn.stringToTerraform(struct!.serviceIpv4Cidr),
   }
@@ -1858,10 +1778,10 @@ export function eksClusterKubernetesNetworkConfigToHclTerraform(struct?: EksClus
   }
   const attrs = {
     elastic_load_balancing: {
-      value: eksClusterKubernetesNetworkConfigElasticLoadBalancingToHclTerraform(struct!.elasticLoadBalancing),
+      value: eksClusterZonalShiftConfigToHclTerraform(struct!.elasticLoadBalancing),
       isBlock: true,
       type: "struct",
-      storageClassType: "EksClusterKubernetesNetworkConfigElasticLoadBalancing",
+      storageClassType: "EksClusterZonalShiftConfig",
     },
     ip_family: {
       value: cdktn.stringToHclTerraform(struct!.ipFamily),
@@ -1936,7 +1856,7 @@ export class EksClusterKubernetesNetworkConfigOutputReference extends cdktn.Comp
   }
 
   // elastic_load_balancing - computed: true, optional: true, required: false
-  private _elasticLoadBalancing = new EksClusterKubernetesNetworkConfigElasticLoadBalancingOutputReference(this, "elastic_load_balancing");
+  private _elasticLoadBalancing = new EksClusterZonalShiftConfigOutputReference(this, "elastic_load_balancing");
   public get elasticLoadBalancing() {
     return this._elasticLoadBalancing;
   }
@@ -1947,7 +1867,7 @@ export class EksClusterKubernetesNetworkConfigOutputReference extends cdktn.Comp
     this._elasticLoadBalancing.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get elasticLoadBalancingInput() {
+  public get elasticLoadBalancingInput(): EksClusterKubernetesNetworkConfigElasticLoadBalancing | cdktn.IResolvable | undefined {
     return this._elasticLoadBalancing.internalValue;
   }
 
@@ -2771,113 +2691,11 @@ export interface EksClusterRemoteNetworkConfigRemoteNodeNetworks {
 }
 
 export function eksClusterRemoteNetworkConfigRemoteNodeNetworksToTerraform(struct?: EksClusterRemoteNetworkConfigRemoteNodeNetworks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidrs: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.cidrs),
-  }
+  return eksClusterRemoteNetworkConfigRemotePodNetworksToTerraform(struct);
 }
-
 
 export function eksClusterRemoteNetworkConfigRemoteNodeNetworksToHclTerraform(struct?: EksClusterRemoteNetworkConfigRemoteNodeNetworks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidrs: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.cidrs),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EksClusterRemoteNetworkConfigRemoteNodeNetworksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EksClusterRemoteNetworkConfigRemoteNodeNetworks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidrs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidrs = this._cidrs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EksClusterRemoteNetworkConfigRemoteNodeNetworks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidrs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidrs = value.cidrs;
-    }
-  }
-
-  // cidrs - computed: true, optional: true, required: false
-  private _cidrs?: string[]; 
-  public get cidrs() {
-    return this.getListAttribute('cidrs');
-  }
-  public set cidrs(value: string[]) {
-    this._cidrs = value;
-  }
-  public resetCidrs() {
-    this._cidrs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrsInput() {
-    return this._cidrs;
-  }
-}
-
-export class EksClusterRemoteNetworkConfigRemoteNodeNetworksList extends cdktn.ComplexList {
-  public internalValue? : EksClusterRemoteNetworkConfigRemoteNodeNetworks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EksClusterRemoteNetworkConfigRemoteNodeNetworksOutputReference {
-    return new EksClusterRemoteNetworkConfigRemoteNodeNetworksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return eksClusterRemoteNetworkConfigRemotePodNetworksToHclTerraform(struct);
 }
 export interface EksClusterRemoteNetworkConfigRemotePodNetworks {
   /**
@@ -3018,7 +2836,7 @@ export function eksClusterRemoteNetworkConfigToTerraform(struct?: EksClusterRemo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    remote_node_networks: cdktn.listMapper(eksClusterRemoteNetworkConfigRemoteNodeNetworksToTerraform, false)(struct!.remoteNodeNetworks),
+    remote_node_networks: cdktn.listMapper(eksClusterRemoteNetworkConfigRemotePodNetworksToTerraform, false)(struct!.remoteNodeNetworks),
     remote_pod_networks: cdktn.listMapper(eksClusterRemoteNetworkConfigRemotePodNetworksToTerraform, false)(struct!.remotePodNetworks),
   }
 }
@@ -3031,10 +2849,10 @@ export function eksClusterRemoteNetworkConfigToHclTerraform(struct?: EksClusterR
   }
   const attrs = {
     remote_node_networks: {
-      value: cdktn.listMapperHcl(eksClusterRemoteNetworkConfigRemoteNodeNetworksToHclTerraform, false)(struct!.remoteNodeNetworks),
+      value: cdktn.listMapperHcl(eksClusterRemoteNetworkConfigRemotePodNetworksToHclTerraform, false)(struct!.remoteNodeNetworks),
       isBlock: true,
       type: "list",
-      storageClassType: "EksClusterRemoteNetworkConfigRemoteNodeNetworksList",
+      storageClassType: "EksClusterRemoteNetworkConfigRemotePodNetworksList",
     },
     remote_pod_networks: {
       value: cdktn.listMapperHcl(eksClusterRemoteNetworkConfigRemotePodNetworksToHclTerraform, false)(struct!.remotePodNetworks),
@@ -3097,7 +2915,7 @@ export class EksClusterRemoteNetworkConfigOutputReference extends cdktn.ComplexO
   }
 
   // remote_node_networks - computed: true, optional: true, required: false
-  private _remoteNodeNetworks = new EksClusterRemoteNetworkConfigRemoteNodeNetworksList(this, "remote_node_networks", false);
+  private _remoteNodeNetworks = new EksClusterRemoteNetworkConfigRemotePodNetworksList(this, "remote_node_networks", false);
   public get remoteNodeNetworks() {
     return this._remoteNodeNetworks;
   }
@@ -3108,7 +2926,7 @@ export class EksClusterRemoteNetworkConfigOutputReference extends cdktn.ComplexO
     this._remoteNodeNetworks.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get remoteNodeNetworksInput() {
+  public get remoteNodeNetworksInput(): EksClusterRemoteNetworkConfigRemoteNodeNetworks[] | cdktn.IResolvable | undefined {
     return this._remoteNodeNetworks.internalValue;
   }
 
@@ -3502,91 +3320,11 @@ export interface EksClusterStorageConfigBlockStorage {
 }
 
 export function eksClusterStorageConfigBlockStorageToTerraform(struct?: EksClusterStorageConfigBlockStorage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return eksClusterZonalShiftConfigToTerraform(struct);
 }
-
 
 export function eksClusterStorageConfigBlockStorageToHclTerraform(struct?: EksClusterStorageConfigBlockStorage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EksClusterStorageConfigBlockStorageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EksClusterStorageConfigBlockStorage | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EksClusterStorageConfigBlockStorage | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return eksClusterZonalShiftConfigToHclTerraform(struct);
 }
 export interface EksClusterStorageConfig {
   /**
@@ -3603,7 +3341,7 @@ export function eksClusterStorageConfigToTerraform(struct?: EksClusterStorageCon
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    block_storage: eksClusterStorageConfigBlockStorageToTerraform(struct!.blockStorage),
+    block_storage: eksClusterZonalShiftConfigToTerraform(struct!.blockStorage),
   }
 }
 
@@ -3615,10 +3353,10 @@ export function eksClusterStorageConfigToHclTerraform(struct?: EksClusterStorage
   }
   const attrs = {
     block_storage: {
-      value: eksClusterStorageConfigBlockStorageToHclTerraform(struct!.blockStorage),
+      value: eksClusterZonalShiftConfigToHclTerraform(struct!.blockStorage),
       isBlock: true,
       type: "struct",
-      storageClassType: "EksClusterStorageConfigBlockStorage",
+      storageClassType: "EksClusterZonalShiftConfig",
     },
   };
 
@@ -3669,7 +3407,7 @@ export class EksClusterStorageConfigOutputReference extends cdktn.ComplexObject 
   }
 
   // block_storage - computed: true, optional: true, required: false
-  private _blockStorage = new EksClusterStorageConfigBlockStorageOutputReference(this, "block_storage");
+  private _blockStorage = new EksClusterZonalShiftConfigOutputReference(this, "block_storage");
   public get blockStorage() {
     return this._blockStorage;
   }
@@ -3680,7 +3418,7 @@ export class EksClusterStorageConfigOutputReference extends cdktn.ComplexObject 
     this._blockStorage.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get blockStorageInput() {
+  public get blockStorageInput(): EksClusterStorageConfigBlockStorage | cdktn.IResolvable | undefined {
     return this._blockStorage.internalValue;
   }
 }

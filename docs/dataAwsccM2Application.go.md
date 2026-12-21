@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccM2Application.DataAwsccM2Application.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccm2application"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/m2/v3/dataawsccm2application"
 
 dataawsccm2application.NewDataAwsccM2Application(scope Construct, id *string, config DataAwsccM2ApplicationConfig) DataAwsccM2Application
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccM2Application.DataAwsccM2Application.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccm2application"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/m2/v3/dataawsccm2application"
 
 dataawsccm2application.DataAwsccM2Application_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccM2Application.DataAwsccM2Application.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccm2application"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/m2/v3/dataawsccm2application"
 
 dataawsccm2application.DataAwsccM2Application_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccm2application.DataAwsccM2Application_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccM2Application.DataAwsccM2Application.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccm2application"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/m2/v3/dataawsccm2application"
 
 dataawsccm2application.DataAwsccM2Application_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccm2application.DataAwsccM2Application_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccM2Application.DataAwsccM2Application.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccm2application"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/m2/v3/dataawsccm2application"
 
 dataawsccm2application.DataAwsccM2Application_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccM2Application.DataAwsccM2ApplicationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccm2application"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/m2/v3/dataawsccm2application"
 
 &dataawsccm2application.DataAwsccM2ApplicationConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccM2Application.DataAwsccM2ApplicationDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccm2application"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/m2/v3/dataawsccm2application"
 
 &dataawsccm2application.DataAwsccM2ApplicationDefinition {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccm2applicat
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccM2Application.DataAwsccM2ApplicationDefinitionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccm2application"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/m2/v3/dataawsccm2application"
 
 dataawsccm2application.NewDataAwsccM2ApplicationDefinitionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsccM2ApplicationDefinitionOutputReference
 ```

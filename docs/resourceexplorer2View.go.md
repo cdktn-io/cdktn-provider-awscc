@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourceexplorer2View.Resourceexplorer2View.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2view"
 
 resourceexplorer2view.NewResourceexplorer2View(scope Construct, id *string, config Resourceexplorer2ViewConfig) Resourceexplorer2View
 ```
@@ -489,7 +489,7 @@ func ResetTags()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.resourceexplorer2View.Resourceexplorer2View.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2view"
 
 resourceexplorer2view.Resourceexplorer2View_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.resourceexplorer2View.Resourceexplorer2View.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2view"
 
 resourceexplorer2view.Resourceexplorer2View_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ resourceexplorer2view.Resourceexplorer2View_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.resourceexplorer2View.Resourceexplorer2View.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2view"
 
 resourceexplorer2view.Resourceexplorer2View_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ resourceexplorer2view.Resourceexplorer2View_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.resourceexplorer2View.Resourceexplorer2View.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2view"
 
 resourceexplorer2view.Resourceexplorer2View_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -910,7 +910,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resourceexplorer2View.Resourceexplorer2ViewConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2view"
 
 &resourceexplorer2view.Resourceexplorer2ViewConfig {
 	Connection: interface{},
@@ -921,7 +921,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2vi
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	ViewName: *string,
-	Filters: github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2.resourceexplorer2View.Resourceexplorer2ViewFilters,
+	Filters: github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3.resourceexplorer2View.Resourceexplorer2ViewFilters,
 	IncludedProperties: interface{},
 	Scope: *string,
 	Tags: *map[string]*string,
@@ -1082,7 +1082,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resourceexplorer2View.Resourceexplorer2ViewFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2view"
 
 &resourceexplorer2view.Resourceexplorer2ViewFilters {
 	FilterString: *string,
@@ -1114,7 +1114,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.resourceexplorer2View.Resourceexplorer2ViewIncludedProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2view"
 
 &resourceexplorer2view.Resourceexplorer2ViewIncludedProperties {
 	Name: *string,
@@ -1148,7 +1148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourceexplorer2View.Resourceexplorer2ViewFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2view"
 
 resourceexplorer2view.NewResourceexplorer2ViewFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) Resourceexplorer2ViewFiltersOutputReference
 ```
@@ -1426,7 +1426,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourceexplorer2View.Resourceexplorer2ViewIncludedPropertiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2view"
 
 resourceexplorer2view.NewResourceexplorer2ViewIncludedPropertiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) Resourceexplorer2ViewIncludedPropertiesList
 ```
@@ -1586,7 +1586,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourceexplorer2View.Resourceexplorer2ViewIncludedPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/resourceexplorer2view"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/resourceexplorer2/v3/resourceexplorer2view"
 
 resourceexplorer2view.NewResourceexplorer2ViewIncludedPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) Resourceexplorer2ViewIncludedPropertiesOutputReference
 ```

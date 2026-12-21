@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apprunnerVpcConnector.ApprunnerVpcConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnervpcconnector"
 
 apprunnervpcconnector.NewApprunnerVpcConnector(scope Construct, id *string, config ApprunnerVpcConnectorConfig) ApprunnerVpcConnector
 ```
@@ -469,7 +469,7 @@ func ResetVpcConnectorName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.apprunnerVpcConnector.ApprunnerVpcConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnervpcconnector"
 
 apprunnervpcconnector.ApprunnerVpcConnector_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.apprunnerVpcConnector.ApprunnerVpcConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnervpcconnector"
 
 apprunnervpcconnector.ApprunnerVpcConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ apprunnervpcconnector.ApprunnerVpcConnector_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-awscc.apprunnerVpcConnector.ApprunnerVpcConnector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnervpcconnector"
 
 apprunnervpcconnector.ApprunnerVpcConnector_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ apprunnervpcconnector.ApprunnerVpcConnector_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.apprunnerVpcConnector.ApprunnerVpcConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnervpcconnector"
 
 apprunnervpcconnector.ApprunnerVpcConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -879,7 +879,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apprunnerVpcConnector.ApprunnerVpcConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnervpcconnector"
 
 &apprunnervpcconnector.ApprunnerVpcConnectorConfig {
 	Connection: interface{},
@@ -1053,7 +1053,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.apprunnerVpcConnector.ApprunnerVpcConnectorTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnervpcconnector"
 
 &apprunnervpcconnector.ApprunnerVpcConnectorTags {
 	Key: *string,
@@ -1101,7 +1101,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apprunnerVpcConnector.ApprunnerVpcConnectorTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnervpcconnector"
 
 apprunnervpcconnector.NewApprunnerVpcConnectorTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ApprunnerVpcConnectorTagsList
 ```
@@ -1261,7 +1261,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apprunnerVpcConnector.ApprunnerVpcConnectorTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/apprunnervpcconnector"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/apprunner/v3/apprunnervpcconnector"
 
 apprunnervpcconnector.NewApprunnerVpcConnectorTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ApprunnerVpcConnectorTagsOutputReference
 ```

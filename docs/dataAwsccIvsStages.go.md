@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsStages.DataAwsccIvsStages.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsstages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsstages"
 
 dataawsccivsstages.NewDataAwsccIvsStages(scope Construct, id *string, config DataAwsccIvsStagesConfig) DataAwsccIvsStages
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccIvsStages.DataAwsccIvsStages.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsstages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsstages"
 
 dataawsccivsstages.DataAwsccIvsStages_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccIvsStages.DataAwsccIvsStages.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsstages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsstages"
 
 dataawsccivsstages.DataAwsccIvsStages_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawsccivsstages.DataAwsccIvsStages_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccIvsStages.DataAwsccIvsStages.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsstages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsstages"
 
 dataawsccivsstages.DataAwsccIvsStages_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawsccivsstages.DataAwsccIvsStages_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccIvsStages.DataAwsccIvsStages.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsstages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsstages"
 
 dataawsccivsstages.DataAwsccIvsStages_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccIvsStages.DataAwsccIvsStagesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawsccivsstages"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/dataawsccivsstages"
 
 &dataawsccivsstages.DataAwsccIvsStagesConfig {
 	Connection: interface{},

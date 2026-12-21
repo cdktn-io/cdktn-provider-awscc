@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchAnomalyDetectors.DataAwsccCloudwatchAnomalyDetectors.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchanomalydetectors"
 
 dataawscccloudwatchanomalydetectors.NewDataAwsccCloudwatchAnomalyDetectors(scope Construct, id *string, config DataAwsccCloudwatchAnomalyDetectorsConfig) DataAwsccCloudwatchAnomalyDetectors
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-awscc.dataAwsccCloudwatchAnomalyDetectors.DataAwsccCloudwatchAnomalyDetectors.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchanomalydetectors"
 
 dataawscccloudwatchanomalydetectors.DataAwsccCloudwatchAnomalyDetectors_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-awscc.dataAwsccCloudwatchAnomalyDetectors.DataAwsccCloudwatchAnomalyDetectors.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchanomalydetectors"
 
 dataawscccloudwatchanomalydetectors.DataAwsccCloudwatchAnomalyDetectors_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ dataawscccloudwatchanomalydetectors.DataAwsccCloudwatchAnomalyDetectors_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-awscc.dataAwsccCloudwatchAnomalyDetectors.DataAwsccCloudwatchAnomalyDetectors.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchanomalydetectors"
 
 dataawscccloudwatchanomalydetectors.DataAwsccCloudwatchAnomalyDetectors_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ dataawscccloudwatchanomalydetectors.DataAwsccCloudwatchAnomalyDetectors_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-awscc.dataAwsccCloudwatchAnomalyDetectors.DataAwsccCloudwatchAnomalyDetectors.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchanomalydetectors"
 
 dataawscccloudwatchanomalydetectors.DataAwsccCloudwatchAnomalyDetectors_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -622,7 +622,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-awscc.dataAwsccCloudwatchAnomalyDetectors.DataAwsccCloudwatchAnomalyDetectorsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/dataawscccloudwatchanomalydetectors"
+import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloudwatchanomalydetectors"
 
 &dataawscccloudwatchanomalydetectors.DataAwsccCloudwatchAnomalyDetectorsConfig {
 	Connection: interface{},
